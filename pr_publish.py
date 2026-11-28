@@ -338,6 +338,25 @@ def yt_schedule(vid, publish_at):
     if e: raise RuntimeError(f"set publishAt: {str(e)[:300]}")
     return (r.get("data", r) if isinstance(r, dict) else {}).get("status")
 
+def yt_processing(vids):
+    """owner's yes (29 Nov 2026 00:52, proposal 2): an upload is recorded "done" only after YouTube's processing reports
+    succeeded. -> {video id: "succeeded" | "processing" | "failed: <reason>" | "missing"} (videos.list, 1 unit per 50 ids)"""
+    ids = [vids] if isinstance(vids, str) else list(vids); out = {}
+    for k in range(0, len(ids), 50):
+        part = ids[k:k + 50]
+        r, e = proxy_execute("GET", "/videos", "youtube", query_params={"part": "status,processingDetails", "id": ",".join(part)})
+        if e: raise RuntimeError(f"read processing: {str(e)[:200]}")
+        for it in (r.get("data", r) if isinstance(r, dict) else {}).get("items") or []:
+            st, pd = it.get("status") or {}, it.get("processingDetails") or {}
+            ps, us = pd.get("processingStatus"), st.get("uploadStatus")
+            if ps in ("failed", "terminated") or us in ("failed", "rejected", "deleted"):
+                why = pd.get("processingFailureReason") or st.get("failureReason") or st.get("rejectionReason") or ""
+                out[it["id"]] = f"failed: {ps or us} {why}".strip()
+            elif ps == "succeeded" or (us == "processed" and not ps): out[it["id"]] = "succeeded"
+            else: out[it["id"]] = "processing"
+        for v in part: out.setdefault(v, "missing")
+    return out
+
 def _head(u):
     r = urllib.request.urlopen(urllib.request.Request(u, method="HEAD"), timeout=60)
     return r.status, r.headers.get("Content-Type"), r.headers.get("Content-Length")
