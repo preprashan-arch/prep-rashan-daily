@@ -559,7 +559,9 @@
    "tries": 0,
    "time": "2026-11-28T17:56+05:30",
    "scheduled": "2026-11-28T20:15:00+05:30",
-   "premiere": "not set – Chrome not linked; publishAt 20:15 kept"
+   "premiere": "not set – went public as a normal video",
+   "desc_pdf_link": "https://t.me/Prep_Rashan/1173",
+   "publishedAt": "2026-11-28T20:15:04+05:30"
   },
   "live-promo-2026-11-28-te": {
    "status": "done",
