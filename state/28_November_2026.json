@@ -883,7 +883,9 @@
    "id": "3390743697980803",
    "url": "https://www.facebook.com/reel/3390743697980803/",
    "time": "2026-11-29T17:48+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa2911-fa-1c": {
    "status": "done",
