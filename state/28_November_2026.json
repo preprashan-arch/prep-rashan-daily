@@ -1368,7 +1368,9 @@
    "id": "18400870087160350",
    "url": "https://www.instagram.com/reel/DgVDe6QhVqY/",
    "time": "2026-11-29T20:03+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "tg-links-d1": {
    "status": "done",
