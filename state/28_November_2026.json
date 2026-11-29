@@ -1034,6 +1034,14 @@
    "poll": 1239,
    "time": "2026-11-29T18:08+05:30",
    "tries": 0
+  },
+  "pa2911-te-7q2": {
+   "status": "done",
+   "id": 1240,
+   "url": "https://t.me/Prep_Rashan/1240",
+   "poll": 1241,
+   "time": "2026-11-29T18:08+05:30",
+   "tries": 0
   }
  },
  "links": {
