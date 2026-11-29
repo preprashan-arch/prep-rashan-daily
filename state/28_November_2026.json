@@ -1158,7 +1158,9 @@
    "url": "https://youtu.be/MkVuf_oO1Rs",
    "time": "2026-11-29T18:24+05:30",
    "scheduled": "2026-11-29T20:55:00+05:30",
-   "tries": 0
+   "tries": 0,
+   "captions": "added",
+   "playlist": "added"
   }
  },
  "links": {
