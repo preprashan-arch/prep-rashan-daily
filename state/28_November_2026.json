@@ -394,7 +394,7 @@
    "error": null
   },
   "d1-yo-067": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-11-29T13:31+05:30",
    "id": "OiDLv0CPLBI",
@@ -402,7 +402,9 @@
    "uploaded": "2026-11-29T13:31+05:30",
    "thumb": "set",
    "scheduled": "2026-11-29T20:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "ci2911-yo-16": {
    "status": "done",
