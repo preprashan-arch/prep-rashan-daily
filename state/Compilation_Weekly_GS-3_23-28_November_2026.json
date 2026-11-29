@@ -1,7 +1,7 @@
 {
  "posts": {
   "c3-yo-22": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-11-29T13:33+05:30",
    "id": "meLrL48_VRo",
@@ -9,7 +9,9 @@
    "uploaded": "2026-11-29T13:33+05:30",
    "thumb": "set",
    "scheduled": "2026-11-30T06:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "c3-yo-23": {
    "status": "done",
