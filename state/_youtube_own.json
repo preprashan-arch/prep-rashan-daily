@@ -3,15 +3,15 @@
  "links": {},
  "run": {
   "date": "2026-11-29",
-  "started": "2026-11-29T12:51+05:30",
-  "phase": "processing",
-  "items": 34,
+  "started": "2026-11-29T14:16+05:30",
+  "phase": "staging",
+  "items": 1,
   "done": [],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "midday",
-  "updated": "2026-11-29T13:59+05:30"
+  "updated": "2026-11-29T14:16+05:30"
  }
 }
