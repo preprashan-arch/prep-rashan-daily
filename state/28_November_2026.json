@@ -1480,7 +1480,9 @@
    "photo_id": "122114237937531280",
    "url": "https://www.facebook.com/122107782309531280/posts/122114237955531280",
    "time": "2026-11-29T21:32+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa2911-fa-8c": {
    "status": "done",
