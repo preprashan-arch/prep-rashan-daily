@@ -1019,7 +1019,7 @@
    "tries": 0,
    "time": "2026-11-29T18:02+05:30",
    "scheduled": "2026-11-29T20:15:00+05:30",
-   "premiere": "not set – Chrome not reachable (chat not linked); publishAt 20:15",
+   "premiere": "live (set by the owner from his phone)",
    "questions": [
     1,
     2,
@@ -1027,7 +1027,9 @@
     4,
     6,
     9
-   ]
+   ],
+   "publishedAt": "2026-11-29T20:15:06+05:30",
+   "desc_pdf_link": "https://t.me/Prep_Rashan/1255"
   },
   "live-promo-2026-11-29-te": {
    "status": "done",
