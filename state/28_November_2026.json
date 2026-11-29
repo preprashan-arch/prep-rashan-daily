@@ -1515,7 +1515,8 @@
    "handover": "uploaded (7 ZIPs, 28 parts)",
    "archive": "posted shelf skipped – disk too small (771 MB free)",
    "tries": 0,
-   "time": "2026-11-29T22:25+05:30"
+   "time": "2026-11-29T22:25+05:30",
+   "local_copies": "deleted 00:31 with the owner yes (30 Nov 00:30) – copies on the handover branch (md5) + in the chat"
   }
  },
  "links": {
