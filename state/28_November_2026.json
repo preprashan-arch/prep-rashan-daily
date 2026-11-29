@@ -664,7 +664,9 @@
    "id": "2187450131859364",
    "url": "https://www.facebook.com/reel/2187450131859364/",
    "tries": 0,
-   "time": "2026-11-29T14:03+05:30"
+   "time": "2026-11-29T14:03+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa2911-in-5q": {
    "status": "done",
