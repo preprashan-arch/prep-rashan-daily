@@ -1237,6 +1237,14 @@
    "scheduled": "2026-11-29T21:45:00+05:30",
    "time": "2026-11-29T18:30+05:30",
    "tries": 0
+  },
+  "tg-links-ppt": {
+   "status": "done",
+   "id": 1244,
+   "url": "https://t.me/Prep_Rashan/1244",
+   "reply_to": 1177,
+   "tries": 0,
+   "time": "2026-11-29T18:30+05:30"
   }
  },
  "links": {
