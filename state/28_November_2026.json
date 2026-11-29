@@ -198,7 +198,9 @@
    "photo_id": "122114104347531280",
    "url": "https://www.facebook.com/122107782309531280/posts/122114104365531280",
    "tries": 0,
-   "time": "2026-11-29T11:30+05:30"
+   "time": "2026-11-29T11:30+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa2911-fa-2p": {
    "status": "done",
