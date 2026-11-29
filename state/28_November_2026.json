@@ -1499,6 +1499,16 @@
    "url": "https://www.instagram.com/reel/DgVN3t-Ok6l/",
    "time": "2026-11-29T21:35+05:30",
    "tries": 0
+  },
+  "day-zip-2026-11-29": {
+   "status": "done",
+   "parts": 7,
+   "size_mb": 2315,
+   "sent": "2026-11-29T22:20+05:30",
+   "handover": "uploaded (7 ZIPs, 28 parts)",
+   "archive": "posted shelf skipped – disk too small (771 MB free)",
+   "tries": 0,
+   "time": "2026-11-29T22:25+05:30"
   }
  },
  "links": {
