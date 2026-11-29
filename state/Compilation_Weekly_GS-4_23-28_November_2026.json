@@ -1,20 +1,42 @@
 {
  "posts": {
   "c4-yo-21": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-11-29T13:31+05:30"
+   "time": "2026-11-29T13:33+05:30",
+   "id": "AnTYlzUDrAM",
+   "url": "https://youtu.be/AnTYlzUDrAM",
+   "uploaded": "2026-11-29T13:33+05:30",
+   "thumb": "set",
+   "scheduled": "2026-11-30T06:00+05:30",
+   "lang": "hi"
   },
   "c4-yo-22": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-11-29T13:31+05:30"
+   "time": "2026-11-29T13:33+05:30",
+   "id": "O5o9Udt2oZw",
+   "url": "https://youtu.be/O5o9Udt2oZw",
+   "uploaded": "2026-11-29T13:33+05:30",
+   "thumb": "set",
+   "scheduled": "2026-11-30T06:00+05:30",
+   "lang": "hi"
   },
   "c4-yo-23": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-11-29T13:31+05:30"
+   "time": "2026-11-29T13:33+05:30",
+   "id": "Uq_UuvlFyDU",
+   "url": "https://youtu.be/Uq_UuvlFyDU",
+   "uploaded": "2026-11-29T13:33+05:30",
+   "thumb": "set",
+   "scheduled": "2026-11-30T20:55+05:30",
+   "lang": "hi"
   }
  },
- "links": {}
+ "links": {
+  "YT_PPT": "https://youtu.be/AnTYlzUDrAM",
+  "YT_MCQ": "https://youtu.be/O5o9Udt2oZw",
+  "YT_EXP": "https://youtu.be/Uq_UuvlFyDU"
+ }
 }
