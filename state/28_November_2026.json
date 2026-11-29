@@ -867,7 +867,9 @@
    "id": "18095813228201858",
    "url": "https://www.instagram.com/reel/DgU0eXVBY-r/",
    "time": "2026-11-29T17:48+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa2911-fa-1q": {
    "status": "done",
