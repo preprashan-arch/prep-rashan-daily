@@ -359,9 +359,15 @@
    "time": "2026-11-29T13:31+05:30"
   },
   "d1-yo-067": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-11-29T13:31+05:30"
+   "time": "2026-11-29T13:31+05:30",
+   "id": "OiDLv0CPLBI",
+   "url": "https://youtu.be/OiDLv0CPLBI",
+   "uploaded": "2026-11-29T13:31+05:30",
+   "thumb": "set",
+   "scheduled": "2026-11-29T20:00+05:30",
+   "lang": "hi"
   },
   "ci2911-yo-16": {
    "status": "uploading",
@@ -451,5 +457,7 @@
    "time": "2026-11-29T13:06+05:30"
   }
  },
- "links": {}
+ "links": {
+  "YT_MCQ": "https://youtu.be/OiDLv0CPLBI"
+ }
 }
