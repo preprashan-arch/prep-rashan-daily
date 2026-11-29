@@ -11,7 +11,9 @@
    "scheduled": "2026-11-30T06:00+05:30",
    "lang": "hi",
    "processing": "succeeded",
-   "error": null
+   "error": null,
+   "playlist": "added",
+   "tries": 0
   },
   "c3-yo-23": {
    "status": "done",
