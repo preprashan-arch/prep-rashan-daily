@@ -1148,7 +1148,9 @@
    "url": "https://youtu.be/8MP7MlCaKIw",
    "time": "2026-11-29T18:24+05:30",
    "note": "uploaded late – held by sync FAIL until the 17:36 PASS",
-   "tries": 0
+   "tries": 0,
+   "captions": "added",
+   "playlist": "added"
   },
   "d2-yo-068": {
    "status": "done",
