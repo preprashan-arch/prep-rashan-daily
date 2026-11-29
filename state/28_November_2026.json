@@ -406,7 +406,8 @@
    "processing": "succeeded",
    "error": null,
    "playlist": "added",
-   "tries": 0
+   "tries": 0,
+   "captions": "added"
   },
   "ci2911-yo-16": {
    "status": "done",
