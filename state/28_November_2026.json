@@ -980,6 +980,25 @@
    "url": "https://www.instagram.com/reel/DgU1OBXtrpM/",
    "time": "2026-11-29T17:53+05:30",
    "tries": 0
+  },
+  "mains-premiere-2026-11-29": {
+   "status": "done",
+   "id": "1mw1brxnHbs",
+   "url": "https://youtu.be/1mw1brxnHbs",
+   "av_check": "PASS",
+   "av_md5": "460d91ae29a8319233b3485786e5b50b",
+   "tries": 0,
+   "time": "2026-11-29T18:02+05:30",
+   "scheduled": "2026-11-29T20:15:00+05:30",
+   "premiere": "not set – Chrome not reachable (chat not linked); publishAt 20:15",
+   "questions": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    9
+   ]
   }
  },
  "links": {
