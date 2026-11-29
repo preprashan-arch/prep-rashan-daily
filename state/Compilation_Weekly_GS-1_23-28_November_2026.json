@@ -1,7 +1,7 @@
 {
  "posts": {
   "c1-yo-21": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-11-29T13:31+05:30",
    "id": "A-ehSgF0WSc",
@@ -9,7 +9,9 @@
    "uploaded": "2026-11-29T13:31+05:30",
    "thumb": "set",
    "scheduled": "2026-11-30T06:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "c1-yo-22": {
    "status": "done",
