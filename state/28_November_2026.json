@@ -1004,7 +1004,9 @@
    "id": "18348644512250885",
    "url": "https://www.instagram.com/reel/DgU1OBXtrpM/",
    "time": "2026-11-29T17:53+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "mains-premiere-2026-11-29": {
    "status": "done",
