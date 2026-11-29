@@ -1141,9 +1141,18 @@
    "url": "https://www.instagram.com/reel/DgU22NVske4/",
    "time": "2026-11-29T18:14+05:30",
    "tries": 0
+  },
+  "d1-yo-066": {
+   "status": "done",
+   "id": "8MP7MlCaKIw",
+   "url": "https://youtu.be/8MP7MlCaKIw",
+   "time": "2026-11-29T18:24+05:30",
+   "note": "uploaded late – held by sync FAIL until the 17:36 PASS",
+   "tries": 0
   }
  },
  "links": {
-  "YT_MCQ": "https://youtu.be/OiDLv0CPLBI"
+  "YT_MCQ": "https://youtu.be/OiDLv0CPLBI",
+  "YT_PPT": "https://youtu.be/8MP7MlCaKIw"
  }
 }
