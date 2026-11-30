@@ -2518,6 +2518,14 @@
    "poll": 1364,
    "time": "2026-11-30T16:02+05:30",
    "tries": 0
+  },
+  "wk3011-te-6q2": {
+   "status": "done",
+   "id": 1365,
+   "url": "https://t.me/Prep_Rashan/1365",
+   "poll": 1366,
+   "time": "2026-11-30T16:02+05:30",
+   "tries": 0
   }
  },
  "links": {
