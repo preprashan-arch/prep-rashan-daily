@@ -2612,6 +2612,12 @@
    "time": "2026-11-30T17:35+05:30",
    "tries": 0,
    "boost": "done"
+  },
+  "wk3011-in-6c": {
+   "status": "error",
+   "error": "Instagram 2207042 Media Publish Limit Exceeded (50 per 24 h)",
+   "time": "2026-11-30T17:38+05:30",
+   "tries": 2
   }
  },
  "links": {
