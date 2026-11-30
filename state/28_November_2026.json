@@ -2468,7 +2468,9 @@
    "id": "1134591909389859",
    "url": "https://www.facebook.com/reel/1134591909389859/",
    "time": "2026-11-30T15:05+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "wk3011-in-5a": {
    "status": "done",
