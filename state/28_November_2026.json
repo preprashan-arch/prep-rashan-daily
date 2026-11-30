@@ -2614,10 +2614,12 @@
    "boost": "done"
   },
   "wk3011-in-6c": {
-   "status": "error",
+   "status": "done",
    "error": "Instagram 2207042 Media Publish Limit Exceeded (50 per 24 h)",
-   "time": "2026-11-30T17:38+05:30",
-   "tries": 2
+   "time": "2026-11-30T17:59+05:30",
+   "tries": 1,
+   "id": "18089219066981722",
+   "url": "https://www.instagram.com/reel/DgXaeYlqSfg/"
   },
   "mains-premiere-2026-11-30": {
    "status": "done",
