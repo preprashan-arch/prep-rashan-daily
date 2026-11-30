@@ -2631,7 +2631,7 @@
    "url": "https://youtu.be/b4PUNTRPhyc",
    "privacy": "private",
    "scheduled": "2026-11-30T20:15:00+05:30",
-   "premiere": "publishAt only – Set as Premiere by hand (Chrome not linked)",
+   "premiere": "not set – went public as a normal video at 20:15",
    "questions": [
     1,
     2,
@@ -2643,7 +2643,9 @@
    "av_check": "PASS",
    "av_md5": "6d54348bbd046fa6a0994eed58e6e2ff",
    "time": "2026-11-30T17:53+05:30",
-   "tries": 0
+   "tries": 0,
+   "publishedAt": "2026-11-30T20:15:21+05:30",
+   "desc_pdf_link": "https://t.me/Prep_Rashan/1388"
   },
   "live-promo-2026-11-30-te": {
    "status": "done",
