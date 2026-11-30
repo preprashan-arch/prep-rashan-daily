@@ -2892,7 +2892,9 @@
    "id": "18381330961208187",
    "url": "https://www.instagram.com/reel/DgXvuuNMfCm/",
    "time": "2026-11-30T21:09+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "wk3011-fa-8a": {
    "status": "done",
