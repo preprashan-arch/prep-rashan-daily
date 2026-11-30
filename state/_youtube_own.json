@@ -2,18 +2,16 @@
  "posts": {},
  "links": {},
  "run": {
-  "date": "2026-11-29",
-  "started": "2026-11-29T14:25+05:30",
-  "phase": "finished",
-  "items": 0,
+  "date": "2026-11-30",
+  "started": "2026-11-30T12:51+05:30",
+  "phase": "staging",
+  "items": 32,
   "done": [],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "midday",
-  "finished": "2026-11-29T14:25+05:30",
-  "note": "nothing to upload today",
-  "updated": "2026-11-29T14:25+05:30"
+  "updated": "2026-11-30T12:51+05:30"
  }
 }
