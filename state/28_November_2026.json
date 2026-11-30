@@ -2618,6 +2618,26 @@
    "error": "Instagram 2207042 Media Publish Limit Exceeded (50 per 24 h)",
    "time": "2026-11-30T17:38+05:30",
    "tries": 2
+  },
+  "mains-premiere-2026-11-30": {
+   "status": "done",
+   "id": "b4PUNTRPhyc",
+   "url": "https://youtu.be/b4PUNTRPhyc",
+   "privacy": "private",
+   "scheduled": "2026-11-30T20:15:00+05:30",
+   "premiere": "publishAt only – Set as Premiere by hand (Chrome not linked)",
+   "questions": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "av_check": "PASS",
+   "av_md5": "6d54348bbd046fa6a0994eed58e6e2ff",
+   "time": "2026-11-30T17:53+05:30",
+   "tries": 0
   }
  },
  "links": {
