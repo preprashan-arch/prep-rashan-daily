@@ -1266,10 +1266,24 @@
    "url": null,
    "time": "2026-12-01T18:05+05:30",
    "tries": 0
+  },
+  "d2-yo-067": {
+   "platform": "youtube",
+   "status": "done",
+   "id": "hyxSoLLtmSU",
+   "url": "https://youtu.be/hyxSoLLtmSU",
+   "time": "2026-12-01T18:06+05:30",
+   "publish_at": "2026-12-01T20:55:00+05:30",
+   "route": "old connection",
+   "thumb": "set",
+   "lang": "hi",
+   "playlist": "added",
+   "tries": 0
   }
  },
  "links": {
   "YT_MCQ": "https://youtu.be/GkxPx73Y78g",
-  "YT_PPT": "https://youtu.be/AYWBB7lz8XQ"
+  "YT_PPT": "https://youtu.be/AYWBB7lz8XQ",
+  "YT_EXP": "https://youtu.be/hyxSoLLtmSU"
  }
 }
