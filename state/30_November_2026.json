@@ -119,6 +119,15 @@
    "poll": 1397,
    "time": "2026-12-01T06:14+05:30",
    "tries": 0
+  },
+  "pa0112-te-1q2": {
+   "platform": "telegram",
+   "status": "done",
+   "id": 1398,
+   "url": "https://t.me/Prep_Rashan/1398",
+   "poll": 1399,
+   "time": "2026-12-01T06:14+05:30",
+   "tries": 0
   }
  },
  "links": {}
