@@ -1678,5 +1678,15 @@
   "YT_MCQ": "https://youtu.be/GkxPx73Y78g",
   "YT_PPT": "https://youtu.be/gjilCmFfkoQ",
   "YT_EXP": "https://youtu.be/hyxSoLLtmSU"
+ },
+ "swaps": {
+  "d1-yo-065": {
+   "md5": "294578ffb50958299f867718d3efe632",
+   "live": "gjilCmFfkoQ",
+   "live_url": "https://youtu.be/gjilCmFfkoQ",
+   "why": "slide 7 re-voiced (repeated Bhupen Hazarika PYQ sentence removed) – owner 18:39 Yes, 23:22 '1'",
+   "marked": "2026-12-01T23:30+05:30",
+   "status": "waiting"
+  }
  }
 }
