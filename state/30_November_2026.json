@@ -1255,7 +1255,9 @@
    "id": "18654793471024242",
    "url": "https://www.instagram.com/reel/DgZ_XK8BSD-/",
    "time": "2026-12-01T18:04+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "v51-18-is": {
    "platform": "instagram",
