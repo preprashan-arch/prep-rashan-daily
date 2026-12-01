@@ -4,7 +4,7 @@
  "run": {
   "date": "2026-12-01",
   "started": "2026-12-01T05:51+05:30",
-  "phase": "uploading",
+  "phase": "processing",
   "items": 8,
   "done": [],
   "processing": [],
@@ -12,6 +12,6 @@
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
-  "updated": "2026-12-01T05:51+05:30"
+  "updated": "2026-12-01T05:52+05:30"
  }
 }
