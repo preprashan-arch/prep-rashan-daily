@@ -442,6 +442,14 @@
    "tries": 0,
    "route": "old connection",
    "todo": "thumbnail + Hindi language after the 13:30 quota reset"
+  },
+  "pa0112-fa-2a": {
+   "platform": "facebook",
+   "status": "done",
+   "id": "3109618982709532",
+   "url": "https://www.facebook.com/reel/3109618982709532/",
+   "time": "2026-12-01T09:53+05:30",
+   "tries": 0
   }
  },
  "links": {
