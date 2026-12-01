@@ -437,18 +437,21 @@
   },
   "d1-yo-065": {
    "platform": "youtube",
-   "status": "done",
-   "id": "gjilCmFfkoQ",
-   "url": "https://youtu.be/gjilCmFfkoQ",
-   "time": "2026-12-01T18:13+05:30",
+   "status": "processing",
+   "id": "qwii-sWnmHM",
+   "url": "https://youtu.be/qwii-sWnmHM",
+   "time": "2026-12-01T23:39+05:30",
    "tries": 0,
-   "route": "old connection",
+   "route": "old connection (DAC7 swap #2 – owner 18:39 Yes, 23:22 \"1\")",
    "todo": "",
    "thumb": "set",
    "lang": "hi",
    "playlist": "added",
    "replaced": "AYWBB7lz8XQ",
-   "old_deleted": "AYWBB7lz8XQ deleted 2026-12-01T18:31+05:30 (owner 17:30 \"Delete it\")"
+   "old_deleted": "AYWBB7lz8XQ deleted 2026-12-01T18:31+05:30 (owner 17:30 \"Delete it\")",
+   "uploaded": "2026-12-01T23:32+05:30",
+   "captions": "hi uploaded",
+   "replaces": "gjilCmFfkoQ (re-voiced slide 7)"
   },
   "pa0112-fa-2a": {
    "platform": "facebook",
