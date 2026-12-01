@@ -4,7 +4,7 @@
  "run": {
   "date": "2026-12-01",
   "started": "2026-12-01T12:52+05:30",
-  "phase": "staging",
+  "phase": "uploading",
   "items": 10,
   "done": [],
   "processing": [],

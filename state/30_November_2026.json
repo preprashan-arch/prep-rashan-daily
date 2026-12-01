@@ -658,54 +658,101 @@
    "yt_in_comment": false
   },
   "pa0112-yo-2a": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-01T12:52+05:30"
+   "time": "2026-12-01T12:52+05:30",
+   "id": "u9NLBvaXGtY",
+   "url": "https://youtu.be/u9NLBvaXGtY",
+   "uploaded": "2026-12-01T12:52+05:30",
+   "lang": "hi"
   },
   "pa0112-yo-3a": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-01T12:52+05:30"
+   "time": "2026-12-01T12:52+05:30",
+   "id": "dCiVJToYXkE",
+   "url": "https://youtu.be/dCiVJToYXkE",
+   "uploaded": "2026-12-01T12:52+05:30",
+   "lang": "hi"
   },
   "pa0112-yo-3c": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-01T12:52+05:30"
+   "time": "2026-12-01T12:52+05:30",
+   "id": "xJbzSAVjL7s",
+   "url": "https://youtu.be/xJbzSAVjL7s",
+   "uploaded": "2026-12-01T12:52+05:30",
+   "lang": "hi"
   },
   "pa0112-yo-4q": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-01T12:52+05:30"
+   "time": "2026-12-01T12:52+05:30",
+   "id": "nktF1YY8ptA",
+   "url": "https://youtu.be/nktF1YY8ptA",
+   "uploaded": "2026-12-01T12:52+05:30",
+   "thumb": "set",
+   "lang": "hi"
   },
   "pa0112-yo-4a": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-01T12:52+05:30"
+   "time": "2026-12-01T12:52+05:30",
+   "id": "riVqdnUwwh4",
+   "url": "https://youtu.be/riVqdnUwwh4",
+   "uploaded": "2026-12-01T12:52+05:30",
+   "scheduled": "2026-12-01T13:04:00+05:30",
+   "lang": "hi"
   },
   "pa0112-yo-4c": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-01T12:52+05:30"
+   "time": "2026-12-01T12:52+05:30",
+   "id": "0m3Aor19XQo",
+   "url": "https://youtu.be/0m3Aor19XQo",
+   "uploaded": "2026-12-01T12:52+05:30",
+   "scheduled": "2026-12-01T13:34:00+05:30",
+   "lang_error": "set language: YouTube HTTP 403: {\"error\": {\"code\": 403, \"message\": \"Forbidden\", \"errors\": [{\"message\": \"Forbidden\", \"domain\": \"youtube.video\", \"reason\": \"forbidden\"}]}}"
   },
   "pa0112-yo-5q": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-01T12:52+05:30"
+   "time": "2026-12-01T12:52+05:30",
+   "id": "KbeONqdDa4M",
+   "url": "https://youtu.be/KbeONqdDa4M",
+   "uploaded": "2026-12-01T12:52+05:30",
+   "thumb": "set",
+   "scheduled": "2026-12-01T14:10:00+05:30",
+   "lang": "hi"
   },
   "pa0112-yo-6q": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-01T12:52+05:30"
+   "time": "2026-12-01T12:52+05:30",
+   "id": "IMOcPSc-WKE",
+   "url": "https://youtu.be/IMOcPSc-WKE",
+   "uploaded": "2026-12-01T12:52+05:30",
+   "thumb": "set",
+   "scheduled": "2026-12-01T16:05:00+05:30",
+   "lang": "hi"
   },
   "pa0112-yo-7q": {
-   "status": "uploading",
+   "status": "error",
    "via": "own",
-   "time": "2026-12-01T12:52+05:30"
+   "time": "2026-12-01T12:52+05:30",
+   "error": "own connection: staging failed: HTTP Error 429: Too Many Requests",
+   "tries": 1
   },
   "pa0112-yo-8q": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-01T12:52+05:30"
+   "time": "2026-12-01T12:52+05:30",
+   "id": "RdyTCuRQPEU",
+   "url": "https://youtu.be/RdyTCuRQPEU",
+   "uploaded": "2026-12-01T12:52+05:30",
+   "thumb": "set",
+   "scheduled": "2026-12-01T20:06:00+05:30",
+   "lang": "hi"
   }
  },
  "links": {
