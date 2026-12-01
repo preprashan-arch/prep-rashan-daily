@@ -658,64 +658,76 @@
    "yt_in_comment": false
   },
   "pa0112-yo-2a": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-01T12:52+05:30",
    "id": "u9NLBvaXGtY",
    "url": "https://youtu.be/u9NLBvaXGtY",
    "uploaded": "2026-12-01T12:52+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "pa0112-yo-3a": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-01T12:52+05:30",
    "id": "dCiVJToYXkE",
    "url": "https://youtu.be/dCiVJToYXkE",
    "uploaded": "2026-12-01T12:52+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "pa0112-yo-3c": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-01T12:52+05:30",
    "id": "xJbzSAVjL7s",
    "url": "https://youtu.be/xJbzSAVjL7s",
    "uploaded": "2026-12-01T12:52+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "pa0112-yo-4q": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-01T12:52+05:30",
    "id": "nktF1YY8ptA",
    "url": "https://youtu.be/nktF1YY8ptA",
    "uploaded": "2026-12-01T12:52+05:30",
    "thumb": "set",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "pa0112-yo-4a": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-01T12:52+05:30",
    "id": "riVqdnUwwh4",
    "url": "https://youtu.be/riVqdnUwwh4",
    "uploaded": "2026-12-01T12:52+05:30",
    "scheduled": "2026-12-01T13:04:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "pa0112-yo-4c": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-01T12:52+05:30",
    "id": "0m3Aor19XQo",
    "url": "https://youtu.be/0m3Aor19XQo",
    "uploaded": "2026-12-01T12:52+05:30",
    "scheduled": "2026-12-01T13:34:00+05:30",
-   "lang_error": "set language: YouTube HTTP 403: {\"error\": {\"code\": 403, \"message\": \"Forbidden\", \"errors\": [{\"message\": \"Forbidden\", \"domain\": \"youtube.video\", \"reason\": \"forbidden\"}]}}"
+   "lang_error": "set language: YouTube HTTP 403: {\"error\": {\"code\": 403, \"message\": \"Forbidden\", \"errors\": [{\"message\": \"Forbidden\", \"domain\": \"youtube.video\", \"reason\": \"forbidden\"}]}}",
+   "processing": "succeeded",
+   "error": null
   },
   "pa0112-yo-5q": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-01T12:52+05:30",
    "id": "KbeONqdDa4M",
@@ -723,10 +735,12 @@
    "uploaded": "2026-12-01T12:52+05:30",
    "thumb": "set",
    "scheduled": "2026-12-01T14:10:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "pa0112-yo-6q": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-01T12:52+05:30",
    "id": "IMOcPSc-WKE",
@@ -734,7 +748,9 @@
    "uploaded": "2026-12-01T12:52+05:30",
    "thumb": "set",
    "scheduled": "2026-12-01T16:05:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "pa0112-yo-7q": {
    "status": "error",
@@ -744,7 +760,7 @@
    "tries": 1
   },
   "pa0112-yo-8q": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-01T12:52+05:30",
    "id": "RdyTCuRQPEU",
@@ -752,7 +768,9 @@
    "uploaded": "2026-12-01T12:52+05:30",
    "thumb": "set",
    "scheduled": "2026-12-01T20:06:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   }
  },
  "links": {
