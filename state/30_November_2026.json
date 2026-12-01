@@ -95,6 +95,14 @@
    "lang": "hi",
    "processing": "succeeded",
    "error": null
+  },
+  "v51-06-is": {
+   "platform": "instagram",
+   "status": "done",
+   "id": "18015476804995758",
+   "url": "https://www.instagram.com/stories/prep_rashan/4042177844255117237",
+   "time": "2026-12-01T06:03+05:30",
+   "tries": 0
   }
  },
  "links": {}
