@@ -1085,6 +1085,14 @@
    "tries": 0,
    "boost": "done",
    "yt_in_comment": false
+  },
+  "pa0112-te-6c": {
+   "platform": "telegram",
+   "status": "done",
+   "id": 1454,
+   "url": "https://t.me/Prep_Rashan/1454",
+   "time": "2026-12-01T17:36+05:30",
+   "tries": 0
   }
  },
  "links": {
