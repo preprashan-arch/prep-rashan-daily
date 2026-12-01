@@ -438,15 +438,16 @@
   "d1-yo-065": {
    "platform": "youtube",
    "status": "done",
-   "id": "AYWBB7lz8XQ",
-   "url": "https://youtu.be/AYWBB7lz8XQ",
-   "time": "2026-12-01T09:56+05:30",
+   "id": "gjilCmFfkoQ",
+   "url": "https://youtu.be/gjilCmFfkoQ",
+   "time": "2026-12-01T18:13+05:30",
    "tries": 0,
    "route": "old connection",
    "todo": "",
-   "thumb": "set 13:36",
+   "thumb": "set",
    "lang": "hi",
-   "playlist": "added"
+   "playlist": "added",
+   "replaced": "AYWBB7lz8XQ"
   },
   "pa0112-fa-2a": {
    "platform": "facebook",
@@ -1286,7 +1287,7 @@
  },
  "links": {
   "YT_MCQ": "https://youtu.be/GkxPx73Y78g",
-  "YT_PPT": "https://youtu.be/AYWBB7lz8XQ",
+  "YT_PPT": "https://youtu.be/gjilCmFfkoQ",
   "YT_EXP": "https://youtu.be/hyxSoLLtmSU"
  }
 }
