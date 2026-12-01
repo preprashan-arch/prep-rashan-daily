@@ -627,7 +627,9 @@
    "id": "2577041852797610",
    "url": "https://www.facebook.com/reel/2577041852797610/",
    "time": "2026-12-01T12:04+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "v51-12-is": {
    "platform": "instagram",
