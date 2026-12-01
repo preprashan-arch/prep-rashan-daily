@@ -1210,6 +1210,14 @@
    "url": "https://www.instagram.com/stories/prep_rashan/4042539782277201517",
    "time": "2026-12-01T18:08+05:30",
    "tries": 0
+  },
+  "pa0112-te-7q1": {
+   "platform": "telegram",
+   "status": "done",
+   "id": 1457,
+   "url": "https://t.me/Prep_Rashan/1457",
+   "time": "2026-12-01T18:03+05:30",
+   "tries": 0
   }
  },
  "links": {
