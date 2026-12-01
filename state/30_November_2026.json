@@ -448,7 +448,7 @@
    "lang": "hi",
    "playlist": "added",
    "replaced": "gjilCmFfkoQ",
-   "old_deleted": "AYWBB7lz8XQ deleted 2026-12-01T18:31+05:30 (owner 17:30 \"Delete it\")",
+   "old_deleted": "gjilCmFfkoQ deleted 2026-12-01T23:43+05:30 (swap.py – owner 1 Dec 2026 23:22)",
    "uploaded": "2026-12-01T23:32+05:30",
    "captions": "hi uploaded",
    "replaces": "gjilCmFfkoQ (re-voiced slide 7)",
@@ -1687,9 +1687,10 @@
    "live_url": "https://youtu.be/gjilCmFfkoQ",
    "why": "slide 7 re-voiced (repeated Bhupen Hazarika PYQ sentence removed) – owner 18:39 Yes, 23:22 '1'",
    "marked": "2026-12-01T23:30+05:30",
-   "status": "uploaded",
+   "status": "done",
    "new": "qwii-sWnmHM",
-   "uploaded": "2026-12-01T23:42+05:30"
+   "uploaded": "2026-12-01T23:42+05:30",
+   "deleted": "2026-12-01T23:43+05:30"
   }
  }
 }
