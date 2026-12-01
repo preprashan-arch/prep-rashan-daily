@@ -755,16 +755,18 @@
   "pa0112-yo-7q": {
    "status": "done",
    "via": "own",
-   "time": "2026-12-01T12:54+05:30",
+   "time": "2026-12-01T13:34+05:30",
    "error": null,
-   "tries": 1,
-   "id": "TaphsB16eow",
-   "url": "https://youtu.be/TaphsB16eow",
+   "tries": 0,
+   "id": "Y4C9wMYAVeo",
+   "url": "https://youtu.be/Y4C9wMYAVeo",
    "uploaded": "2026-12-01T12:54+05:30",
    "thumb": "set",
    "scheduled": "2026-12-01T18:04:00+05:30",
    "lang": "hi",
-   "processing": "succeeded"
+   "processing": "succeeded",
+   "platform": "youtube",
+   "publish_at": "2026-12-01T18:04:00+05:30"
   },
   "pa0112-yo-8q": {
    "status": "done",
