@@ -3,8 +3,8 @@
  "links": {},
  "run": {
   "date": "2026-12-01",
-  "started": "2026-12-01T06:57+05:30",
-  "phase": "processing",
+  "started": "2026-12-01T07:18+05:30",
+  "phase": "staging",
   "items": 1,
   "done": [],
   "processing": [],
@@ -12,6 +12,6 @@
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
-  "updated": "2026-12-01T06:58+05:30"
+  "updated": "2026-12-01T07:18+05:30"
  }
 }
