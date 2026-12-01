@@ -152,7 +152,9 @@
    "id": "18117113348273425",
    "url": "https://www.instagram.com/reel/DgYy_0ihNeb/",
    "time": "2026-12-01T06:57+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0112-yo-1q": {
    "status": "processing",
