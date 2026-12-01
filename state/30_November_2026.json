@@ -968,7 +968,9 @@
    "url": "https://www.instagram.com/reel/DgZrak2BTwi/",
    "time": "2026-12-01T15:10+05:30",
    "tries": 0,
-   "note": "post() result lost to a workbench timeout – id read back from the live account"
+   "note": "post() result lost to a workbench timeout – id read back from the live account",
+   "boost": "done",
+   "yt_in_comment": false
   }
  },
  "links": {
