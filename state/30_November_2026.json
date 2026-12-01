@@ -960,6 +960,15 @@
    "time": "2026-12-01T15:06+05:30",
    "tries": 0,
    "boost": "done"
+  },
+  "pa0112-in-5a": {
+   "platform": "instagram",
+   "status": "done",
+   "id": "18035473778684044",
+   "url": "https://www.instagram.com/reel/DgZrak2BTwi/",
+   "time": "2026-12-01T15:10+05:30",
+   "tries": 0,
+   "note": "post() result lost to a workbench timeout – id read back from the live account"
   }
  },
  "links": {
