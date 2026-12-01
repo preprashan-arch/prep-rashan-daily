@@ -219,7 +219,7 @@
    "yt_in_comment": false
   },
   "d1-yo-066": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-01T07:55+05:30",
    "id": "GkxPx73Y78g",
@@ -227,7 +227,9 @@
    "uploaded": "2026-12-01T07:55+05:30",
    "thumb": "set",
    "scheduled": "2026-12-01T10:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "pa0112-yo-3q": {
    "status": "done",
