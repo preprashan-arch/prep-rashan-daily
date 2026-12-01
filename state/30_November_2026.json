@@ -1072,7 +1072,9 @@
    "id": "1851804105958936",
    "url": "https://www.facebook.com/reel/1851804105958936/",
    "time": "2026-12-01T17:02+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0112-in-6a": {
    "platform": "instagram",
