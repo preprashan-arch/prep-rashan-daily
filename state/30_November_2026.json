@@ -1663,6 +1663,12 @@
    "time": "2026-12-01T21:38+05:30",
    "tries": 0,
    "boost": "done"
+  },
+  "day-zip-2026-12-01": {
+   "status": "done",
+   "note": "2 parts (328 + 282 MiB) sent in the chat at 22:13 and handed over (branch handover, md5 2a2d2dae…, ce469199…); local copies kept in scratch/endday until the Manager's verified copy – archive.py add skipped: 835 MB free, it needs 3 GB",
+   "time": "2026-12-01T22:10+05:30",
+   "tries": 0
   }
  },
  "links": {
