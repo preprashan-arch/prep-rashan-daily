@@ -753,11 +753,17 @@
    "error": null
   },
   "pa0112-yo-7q": {
-   "status": "error",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-01T12:52+05:30",
+   "time": "2026-12-01T12:54+05:30",
    "error": "own connection: staging failed: HTTP Error 429: Too Many Requests",
-   "tries": 1
+   "tries": 1,
+   "id": "TaphsB16eow",
+   "url": "https://youtu.be/TaphsB16eow",
+   "uploaded": "2026-12-01T12:54+05:30",
+   "thumb": "set",
+   "scheduled": "2026-12-01T18:04:00+05:30",
+   "lang": "hi"
   },
   "pa0112-yo-8q": {
    "status": "done",
