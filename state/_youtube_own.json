@@ -3,15 +3,18 @@
  "links": {},
  "run": {
   "date": "2026-12-01",
-  "started": "2026-12-01T08:23+05:30",
-  "phase": "processing",
-  "items": 1,
+  "mode": "morning",
+  "phase": "finished",
+  "started": "2026-12-01T09:00+05:30",
+  "finished": "2026-12-01T09:00+05:30",
+  "items": 0,
   "done": [],
   "processing": [],
   "fallback": [],
-  "alerts": [],
   "todo_old": [],
-  "mode": "morning",
-  "updated": "2026-12-01T08:24+05:30"
+  "alerts": [
+   "Prep-Rashan ALERT: no YouTube posts staged for today by 09:00 – the night run's YouTube items are missing"
+  ],
+  "updated": "2026-12-01T09:00+05:30"
  }
 }
