@@ -441,7 +441,9 @@
    "time": "2026-12-01T09:56+05:30",
    "tries": 0,
    "route": "old connection",
-   "todo": "thumbnail + Hindi language after the 13:30 quota reset"
+   "todo": "",
+   "thumb": "set 13:36",
+   "lang": "hi"
   },
   "pa0112-fa-2a": {
    "platform": "facebook",
