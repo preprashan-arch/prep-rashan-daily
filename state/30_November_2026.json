@@ -511,7 +511,9 @@
    "id": "2483076725431443",
    "url": "https://www.facebook.com/reel/2483076725431443/",
    "time": "2026-12-01T10:08+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0112-in-3q": {
    "platform": "instagram",
