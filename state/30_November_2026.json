@@ -432,9 +432,20 @@
    "time": "2026-12-01T09:39+05:30",
    "tries": 0,
    "boost": "done"
+  },
+  "d1-yo-065": {
+   "platform": "youtube",
+   "status": "done",
+   "id": "AYWBB7lz8XQ",
+   "url": "https://youtu.be/AYWBB7lz8XQ",
+   "time": "2026-12-01T09:56+05:30",
+   "tries": 0,
+   "route": "old connection",
+   "todo": "thumbnail + Hindi language after the 13:30 quota reset"
   }
  },
  "links": {
-  "YT_MCQ": "https://youtu.be/GkxPx73Y78g"
+  "YT_MCQ": "https://youtu.be/GkxPx73Y78g",
+  "YT_PPT": "https://youtu.be/AYWBB7lz8XQ"
  }
 }
