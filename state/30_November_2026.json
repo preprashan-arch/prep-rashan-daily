@@ -352,6 +352,15 @@
    "tries": 0,
    "boost": "done",
    "yt_in_comment": false
+  },
+  "v51-mains-am-te": {
+   "platform": "telegram",
+   "status": "done",
+   "id": 1413,
+   "url": "https://t.me/Prep_Rashan/1413",
+   "poll": 1414,
+   "time": "2026-12-01T09:00+05:30",
+   "tries": 0
   }
  },
  "links": {
