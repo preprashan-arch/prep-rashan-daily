@@ -110,6 +110,15 @@
    "id": "1097238753290077",
    "time": "2026-12-01T06:03+05:30",
    "tries": 0
+  },
+  "pa0112-te-1q1": {
+   "platform": "telegram",
+   "status": "done",
+   "id": 1396,
+   "url": "https://t.me/Prep_Rashan/1396",
+   "poll": 1397,
+   "time": "2026-12-01T06:14+05:30",
+   "tries": 0
   }
  },
  "links": {}
