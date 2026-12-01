@@ -179,7 +179,7 @@
    "tries": 0
   },
   "pa0112-yo-2q": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-01T07:18+05:30",
    "id": "n5Q6ME-RxKY",
@@ -187,7 +187,9 @@
    "uploaded": "2026-12-01T07:18+05:30",
    "thumb": "set",
    "scheduled": "2026-12-01T08:10:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   }
  },
  "links": {}
