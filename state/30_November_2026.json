@@ -888,7 +888,9 @@
    "id": "1633606887807436",
    "url": "https://www.facebook.com/reel/1633606887807436/",
    "time": "2026-12-01T14:17+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0112-in-5q": {
    "platform": "instagram",
