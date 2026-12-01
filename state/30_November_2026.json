@@ -25,14 +25,16 @@
    "error": null
   },
   "ci0112-yo-10": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-01T05:51+05:30",
    "id": "x0CfMH9Tj-w",
    "url": "https://youtu.be/x0CfMH9Tj-w",
    "uploaded": "2026-12-01T05:51+05:30",
    "scheduled": "2026-12-01T15:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "ci0112-yo-12": {
    "status": "done",
