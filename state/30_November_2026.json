@@ -1153,7 +1153,8 @@
    "url": "https://www.instagram.com/reel/DgZ8UHrznkH/",
    "time": "2026-12-01T17:38+05:30",
    "tries": 0,
-   "boost": "done"
+   "boost": "done",
+   "replace_pending": "full clip pa0112-in-5c_B3.mp4 (PASS) staged; the live short Reel DgZ8UHrznkH cannot be deleted through the API – waiting for the owner to delete it in the app, then post (owner 00:02 \"Full version\")"
   },
   "pa0112-fa-6c": {
    "platform": "facebook",
