@@ -1480,6 +1480,14 @@
    "url": "https://t.me/Prep_Rashan/1468",
    "time": "2026-12-01T20:03+05:30",
    "tries": 0
+  },
+  "pa0112-te-8q3": {
+   "platform": "telegram",
+   "status": "done",
+   "id": 1470,
+   "url": "https://t.me/Prep_Rashan/1470",
+   "time": "2026-12-01T20:03+05:30",
+   "tries": 0
   }
  },
  "links": {
