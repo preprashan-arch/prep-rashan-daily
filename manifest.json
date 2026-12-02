@@ -1850,25 +1850,15 @@
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/Daily_Current_Affairs_-_Rashan_01_December_2026_PPT_Video_Complete.mp4.part00",
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/Daily_Current_Affairs_-_Rashan_01_December_2026_PPT_Video_Complete.mp4.part01"
      ],
-     "md5": "66cd74b026f5c4aaa6ce01a7035ed158",
-     "size": 133669353,
+     "md5": "b4103a723d04e53e08119380f8002e42",
+     "size": 133664721,
      "name": "Daily_Current_Affairs_-_Rashan_01_December_2026_PPT_Video_Complete.mp4"
     }
    ],
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/Daily_Current_Affairs_-_Rashan_01_December_2026_PPT_Video_Hindi_Captions.srt",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/thumb_ppt.jpg",
    "v51": true,
-   "v51_publish": "05:30",
-   "sync": {
-    "result": "FAIL",
-    "md5": "66cd74b026f5c4aaa6ce01a7035ed158",
-    "why": [
-     "T0 MISSING voice 2416.0s: \"ACC PLI at एक point चार of पचास gigawatt hour by March दो हज़ार छब्बीस\" (heard 46%)",
-     "T0 MISSING voice 3303.3s: \"अब बाईस sub sectors और services GVA का अठहत्तर point चार percent cover\" (heard 47%)",
-     "T1 voice vs slide 1595.6s off by +4.6s: \"और दो हज़ार छब्बीस की theme है Ending AIDS Starts \""
-    ],
-    "checked": "2026-12-02T12:00+05:30"
-   }
+   "v51_publish": "05:30"
   },
   {
    "platform": "youtube",
