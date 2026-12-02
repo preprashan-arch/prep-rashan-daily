@@ -9075,12 +9075,10 @@
    "next_tag": "Next Question Tests your Knowledge on Women in legislatures at 8 PM",
    "title": "GS-III | Concept – ElectrolyteGPT | 1 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "4f2192601d7bd536fc6cbb6888894d79",
-    "why": [
-     "T3 line missing in the voice: \"ACC PLI at एक point चार of पचास gigawatt hour by March दो हज\""
-    ],
-    "checked": "2026-12-02T12:00+05:30"
+    "why": [],
+    "checked": "2026-12-02T12:08+05:30"
    }
   },
   {
