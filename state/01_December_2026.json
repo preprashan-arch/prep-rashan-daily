@@ -927,6 +927,14 @@
    "why": "PPT Complete video rebuilt 11:05-12:02 after the Clip & Sync check (slide timings re-made for GS-1/GS-2/GS-3, re-voiced FQ piece); the 08:22 upload is the older build – restaged md5 b4103a72 with PASS stamp",
    "marked": "2026-12-02T13:15+05:30",
    "status": "waiting"
+  },
+  "d1-yo-063": {
+   "md5": "0c03abcbee697c4b8fd447d32edbd7bf",
+   "live": "Al0oZm122ro",
+   "live_url": "https://youtu.be/Al0oZm122ro",
+   "why": "MCQs Complete video rebuilt ~10:40 (Q-set 8 and slide timings fixed after the sync check); the 08:22 upload is the older build – restaged with PASS stamp",
+   "marked": "2026-12-02T13:15+05:30",
+   "status": "waiting"
   }
  }
 }
