@@ -1047,7 +1047,9 @@
    "id": "18165438544501190",
    "url": "https://www.instagram.com/reel/DgcPcqgzJib/",
    "time": "2026-12-02T15:04+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0212-fa-5a": {
    "status": "done",
