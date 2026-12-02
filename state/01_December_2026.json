@@ -315,7 +315,9 @@
    "id": "17982734394171817",
    "url": "https://www.instagram.com/reel/DgbpposBRsH/",
    "time": "2026-12-02T09:33+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0212-fa-1a": {
    "status": "done",
