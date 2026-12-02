@@ -8774,14 +8774,10 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "83042f5a21a4f90bbb26ea243f21644e",
-    "why": [
-     "T3 Q16: line missing in the voice: \"यानी सवाल Delimitation Second Bill के पीछे के concept पर है,\"",
-     "T2 a spoken word is cut at the clip start (1039.2s): \"one.\"",
-     "T2 the clip's audio matches only 38% of its source span (wrong cut/offset?)"
-    ],
-    "checked": "2026-12-02T10:56+05:30"
+    "why": [],
+    "checked": "2026-12-02T10:58+05:30"
    }
   },
   {
