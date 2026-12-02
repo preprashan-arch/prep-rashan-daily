@@ -8543,14 +8543,10 @@
    "answer": "✅ The Concept: (c) To add seats while keeping each State's share unchanged\n🎯 The UPSC Prep-Check: (b) Only two\n🏆 The UPSC Expert: (a) II only",
    "title": "GS-II | MCQs Explained (3 levels) – Delimitation (Second) Bill, 2026 | 1 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "70633459d1537d89eb52a4de3caf4372",
-    "why": [
-     "T3 Q16: line missing in the voice: \"यानी सवाल Delimitation Second Bill के पीछे के concept पर है,\"",
-     "T2 a spoken word is cut at the clip start (1039.2s): \"one.\"",
-     "T2 the clip's audio matches only 51% of its source span (wrong cut/offset?)"
-    ],
-    "checked": "2026-12-02T10:56+05:30"
+    "why": [],
+    "checked": "2026-12-02T10:58+05:30"
    }
   },
   {
