@@ -1337,7 +1337,9 @@
    "id": "18683830981008171",
    "url": "https://www.instagram.com/reel/Dgcq612BoUD/",
    "time": "2026-12-02T19:03+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0212-te-7a": {
    "status": "done",
