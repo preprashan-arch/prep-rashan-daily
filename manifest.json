@@ -2994,12 +2994,10 @@
    "ig_cover": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/mains_01_December_2026_am_cover.jpg",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "a64a68149e1fc08ef13d5f0aee9352bb",
-    "why": [
-     "clip without clip_at/deck – cannot be checked"
-    ],
-    "checked": "2026-12-02T10:56+05:30"
+    "why": [],
+    "checked": "2026-12-02T12:48+05:30"
    }
   },
   {
@@ -3113,12 +3111,10 @@
    "ig_cover": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/mains_01_December_2026_pm_cover.jpg",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "e41c255d263cee130abe8ecc501212b1",
-    "why": [
-     "clip without clip_at/deck – cannot be checked"
-    ],
-    "checked": "2026-12-02T10:56+05:30"
+    "why": [],
+    "checked": "2026-12-02T12:48+05:30"
    }
   },
   {
