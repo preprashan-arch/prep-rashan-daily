@@ -566,7 +566,7 @@
    "yt_in_comment": false
   },
   "d2-yo-064": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-02T12:51+05:30",
    "id": "PPZMxc2PGS0",
@@ -574,7 +574,9 @@
    "uploaded": "2026-12-02T12:51+05:30",
    "thumb": "set",
    "scheduled": "2026-12-02T20:55+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "pa0212-yo-1a": {
    "status": "done",
