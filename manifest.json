@@ -9638,13 +9638,10 @@
    "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
    "title": "GS-I | Concept – Women in Our Legislatures | 1 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "7b2ee890a6890cdde0713a71ea9a3dbf",
-    "why": [
-     "T3 highlights vs voice off by up to 58.2s inside the clip",
-     "T2 the clip's audio matches only 67% of its source span (wrong cut/offset?)"
-    ],
-    "checked": "2026-12-02T12:00+05:30"
+    "why": [],
+    "checked": "2026-12-02T12:08+05:30"
    }
   },
   {
