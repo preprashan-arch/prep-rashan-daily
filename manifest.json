@@ -1850,24 +1850,15 @@
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/Daily_Current_Affairs_-_Rashan_01_December_2026_PPT_Video_Complete.mp4.part00",
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/Daily_Current_Affairs_-_Rashan_01_December_2026_PPT_Video_Complete.mp4.part01"
      ],
-     "md5": "40410b71cee9a692973ab688edf61b1a",
-     "size": 133636335,
+     "md5": "66cd74b026f5c4aaa6ce01a7035ed158",
+     "size": 133669353,
      "name": "Daily_Current_Affairs_-_Rashan_01_December_2026_PPT_Video_Complete.mp4"
     }
    ],
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/Daily_Current_Affairs_-_Rashan_01_December_2026_PPT_Video_Hindi_Captions.srt",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/thumb_ppt.jpg",
    "v51": true,
-   "v51_publish": "05:30",
-   "sync": {
-    "result": "FAIL",
-    "md5": "40410b71cee9a692973ab688edf61b1a",
-    "why": [
-     "T0 MISSING voice 2416.1s: \"ACC PLI at एक point चार of पचास gigawatt hour by March दो हज़ार छब्बीस\" (heard 46%)",
-     "T0 MISSING voice 3674.5s: \"ACC PLI पचास में से एक point चार gigawatt hour,\" (heard 42%)"
-    ],
-    "checked": "2026-12-02T10:56+05:30"
-   }
+   "v51_publish": "05:30"
   },
   {
    "platform": "youtube",
