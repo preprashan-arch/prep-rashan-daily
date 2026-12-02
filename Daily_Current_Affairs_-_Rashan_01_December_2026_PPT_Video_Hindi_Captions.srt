@@ -1,0 +1,3472 @@
+1
+00:00:00,000 --> 00:00:04,892
+नमस्ते students. प्रेप राशन, यानी प्रेप राशन ट्यूटोरियल की एक unit,
+
+2
+00:00:04,892 --> 00:00:07,762
+के Daily Current Affairs राशन में आपका स्वागत है।
+
+3
+00:00:07,762 --> 00:00:12,036
+आज की date है एक December दो हज़ार छब्बीस, और आज World AIDS Day भी है।
+
+4
+00:00:12,036 --> 00:00:15,424
+आज हम सोलह topics cover करेंगे, चारों GS papers से।
+
+5
+00:00:15,424 --> 00:00:18,683
+हर topic के बाद उसी विषय के PYQ और FQ आएँगे,
+
+6
+00:00:18,683 --> 00:00:21,701
+और हर topic के साथ Prelims hook और Mains angle भी।
+
+7
+00:00:21,701 --> 00:00:26,631
+आज की list में मौसम से लेकर Parliament तक, और सेहत से लेकर ethics तक, बहुत कुछ है,
+
+8
+00:00:26,631 --> 00:00:31,314
+तो ध्यान से सुनिए और साथ में notes बनाते चलिए। तो चलिए शुरू करते हैं।
+
+9
+00:00:31,314 --> 00:00:35,841
+पहले आज का plan देख लेते हैं। GS Paper एक में चार topics हैं:
+
+10
+00:00:35,841 --> 00:00:40,684
+very strong एल नीनो और गरम सर्दी, नागरहोले में लौटे जेनु कुरुबा,
+
+11
+00:00:40,684 --> 00:00:44,910
+legislatures में women का representation, और mapping में Philippines।
+
+12
+00:00:44,910 --> 00:00:48,268
+GS Paper दो में पाँच topics हैं: gerrymandering,
+
+13
+00:00:48,268 --> 00:00:53,050
+Delimitation Second Bill दो हज़ार छब्बीस, World AIDS Day पर India का HIV response,
+
+14
+00:00:53,050 --> 00:00:57,742
+Defence Security and Resilience Bank, और Global Technology Summit दो हज़ार छब्बीस।
+
+15
+00:00:57,742 --> 00:01:02,226
+GS Paper तीन में छह topics हैं: livestock feed crisis,
+
+16
+00:01:02,226 --> 00:01:07,684
+AI से battery electrolytes, HIV one और HIV two, Primary Ciliary Dyskinesia,
+
+17
+00:01:07,684 --> 00:01:11,415
+CyberEx दो हज़ार छब्बीस, और Index of Services Production।
+
+18
+00:01:11,415 --> 00:01:17,372
+और GS Paper चार में आज की news से fairness, compassion, justice और inclusion।
+
+19
+00:01:17,372 --> 00:01:23,100
+चलिए शुरू करते हैं GS Paper एक से, यानी geography, Indian society और mapping।
+
+20
+00:01:23,100 --> 00:01:27,985
+इस section में चार topics हैं। पहला topic, physical geography,
+
+21
+00:01:27,985 --> 00:01:31,886
+climatology यानी ENSO: एक very strong एल नीनो,
+
+22
+00:01:31,886 --> 00:01:34,529
+India को इस बार गरम सर्दी की उम्मीद क्यों है।
+
+23
+00:01:34,529 --> 00:01:40,223
+IMD ने December दो हज़ार छब्बीस से February दो हज़ार सत्ताईस के लिए warmer winter और
+
+24
+00:01:40,223 --> 00:01:45,235
+कम cold wave days का forecast दिया है, क्योंकि एक very strong एल नीनो चल रहा है,
+
+25
+00:01:45,235 --> 00:01:50,479
+जो May दो हज़ार सत्ताईस तक रह सकता है। Figures देखिए। plus दो degree Celsius,
+
+26
+00:01:50,479 --> 00:01:55,542
+यानी very strong threshold। दो से सात years, यानी recurrence। December से February,
+
+27
+00:01:55,542 --> 00:02:00,380
+यानी warmer winter forecast। और May दो हज़ार सत्ताईस, यानी expected to persist।
+
+28
+00:02:00,380 --> 00:02:04,791
+Illustration में चार steps हैं: पहला, trade winds weaken,
+
+29
+00:02:04,791 --> 00:02:10,618
+easterlies slow or reverse; दूसरा, warm water moves east, towards South America;
+
+30
+00:02:10,618 --> 00:02:16,100
+तीसरा, upwelling suppressed, पेरू का cold water ऊपर आना रुक जाता है; और चौथा,
+
+31
+00:02:16,100 --> 00:02:20,592
+India this winter, warmer nights, fewer cold waves। नीचे forecast,
+
+32
+00:02:20,592 --> 00:02:25,652
+very strong एल नीनो may last until May दो हज़ार सत्ताईस। Key terms: ENSO,
+
+33
+00:02:25,652 --> 00:02:30,430
+यानी Pacific ocean air swing। Upwelling, यानी rise of cold,
+
+34
+00:02:30,430 --> 00:02:35,645
+nutrient rich water। और ONI, यानी नीनो तीन point चार temperature anomaly।
+
+35
+00:02:35,645 --> 00:02:40,080
+अब चार cards। पहला card, cause: trade winds weaken, warm water moves east,
+
+36
+00:02:40,080 --> 00:02:44,480
+और upwelling suppressed। दूसरा card, measure: ONI, नीनो तीन point चार,
+
+37
+00:02:44,480 --> 00:02:47,160
+plus शून्य point पाँच degree Celsius threshold,
+
+38
+00:02:47,160 --> 00:02:51,507
+और above plus दो degree Celsius very strong। तीसरा card, world:
+
+39
+00:02:51,507 --> 00:02:57,364
+floods in South America, drought in Australia, और global warmth rises। चौथा card,
+
+40
+00:02:57,364 --> 00:03:01,993
+India: warmer nights, rabi heat stress, और monsoon risk in दो हज़ार सत्ताईस।
+
+41
+00:03:01,993 --> 00:03:06,259
+Prelims hook, in English: El Niño: trade winds weaken;
+
+42
+00:03:06,259 --> 00:03:09,350
+ONI at least plus zero point five degrees Celsius;
+
+43
+00:03:09,350 --> 00:03:12,823
+very strong above plus two degrees Celsius; warmer winter,
+
+44
+00:03:12,823 --> 00:03:17,739
+lasts till May twenty twenty seven. यानी एल नीनो में trade winds कमज़ोर होती हैं,
+
+45
+00:03:17,739 --> 00:03:21,999
+ONI plus शून्य point पाँच degree Celsius या उससे ज़्यादा हो तो एल नीनो,
+
+46
+00:03:21,999 --> 00:03:24,731
+plus दो degree Celsius से ऊपर हो तो very strong,
+
+47
+00:03:24,731 --> 00:03:29,373
+और ये warmer winter लाकर May दो हज़ार सत्ताईस तक रह सकता है। Mains angle,
+
+48
+00:03:29,373 --> 00:03:33,011
+in English: Climate variability, rabi output and food inflation,
+
+49
+00:03:33,011 --> 00:03:36,611
+planning beyond the monsoon. यानी Mains में climate variability,
+
+50
+00:03:36,611 --> 00:03:41,324
+rabi output और food inflation पर, monsoon से आगे planning का सवाल बन सकता है।
+
+51
+00:03:41,324 --> 00:03:46,066
+इस topic पर answer लिखते समय cause, effect और India पर असर, तीनों को जोड़िए।
+
+52
+00:03:46,066 --> 00:03:49,916
+अब इसी विषय के PYQ और FQ।
+
+53
+00:03:49,916 --> 00:03:55,814
+Previous year and possible questions. PYQ, Prelims, in English:
+
+54
+00:03:55,814 --> 00:03:58,724
+UPSC CSE Prelims twenty seventeen:
+
+55
+00:03:58,724 --> 00:04:03,296
+With reference to Indian Ocean Dipole IOD sometimes mentioned in the news while
+
+56
+00:04:03,296 --> 00:04:07,279
+forecasting Indian monsoon, which of the following statements is or are correct?
+
+57
+00:04:07,279 --> 00:04:07,850
+one.
+
+58
+00:04:07,850 --> 00:04:12,072
+IOD phenomenon is characterised by a difference in sea surface temperature between
+
+59
+00:04:12,072 --> 00:04:15,469
+tropical Western Indian Ocean and tropical Eastern Pacific Ocean. two.
+
+60
+00:04:15,469 --> 00:04:19,485
+An IOD phenomenon can influence an El Nino impact on the monsoon.
+
+61
+00:04:19,485 --> 00:04:24,109
+Select the correct answer using the code given below: option a, one only option b,
+
+62
+00:04:24,109 --> 00:04:28,809
+two only option c, Both one and two option d, Neither one nor two PYQ, Mains,
+
+63
+00:04:28,809 --> 00:04:33,009
+in English: UPSC CSE Mains twenty fourteen, GS one:
+
+64
+00:04:33,009 --> 00:04:37,026
+Most of the unusual climatic happenings are explained as an outcome of the El Nino
+
+65
+00:04:37,026 --> 00:04:42,635
+effect. Do you agree? FQ, Prelims, in English: During an El Niño event,
+
+66
+00:04:42,635 --> 00:04:48,383
+which one of the following happens in the equatorial Pacific Ocean? option a,
+
+67
+00:04:48,383 --> 00:04:52,564
+Trade winds strengthen and upwelling off Peru increases option b,
+
+68
+00:04:52,564 --> 00:04:56,433
+Trade winds weaken and warm water shifts eastward option c,
+
+69
+00:04:56,433 --> 00:05:00,011
+Cold water spreads westward towards Indonesia option d,
+
+70
+00:05:00,011 --> 00:05:03,732
+Sea surface temperature falls in the Niño three point four region Answer:
+
+71
+00:05:03,732 --> 00:05:06,769
+option b FQ, Mains, in English:
+
+72
+00:05:06,769 --> 00:05:11,151
+A very strong El Niño can affect India well beyond the monsoon season.
+
+73
+00:05:11,151 --> 00:05:15,443
+Examine its likely impact on India winter weather and rabi agriculture.
+
+74
+00:05:15,443 --> 00:05:21,323
+Answer in one hundred fifty words, ten marks. दूसरा topic, Indian society,
+
+75
+00:05:21,323 --> 00:05:26,270
+tribes and forest rights: जेनु कुरुबा, honey gatherers नागरहोले लौट आए।
+
+76
+00:05:26,270 --> 00:05:31,131
+बावन से ज़्यादा जेनु कुरुबा families कर्नाटक के नागरहोले Tiger Reserve के अंदर अपने
+
+77
+00:05:31,131 --> 00:05:34,789
+ancestral hamlet में लौट आई हैं, eviction के चार दशक बाद,
+
+78
+00:05:34,789 --> 00:05:39,187
+और forest rights पर forest department से standoff चल रहा है। Figures देखिए।
+
+79
+00:05:39,187 --> 00:05:44,455
+बावन plus, यानी families returned। पचहत्तर, यानी PVTGs in India। दो,
+
+80
+00:05:44,455 --> 00:05:50,088
+यानी PVTGs in कर्नाटक। और दो हज़ार सात, यानी नागरहोले Tiger Reserve।
+
+81
+00:05:50,088 --> 00:05:55,031
+Illustration में बीच में जेनु कुरुबा, a PVTG, और चारों तरफ़:
+
+82
+00:05:55,031 --> 00:06:00,108
+wild honey and forest produce; हाडी hamlets, led by a यजमान; मैसूरु, कोडगु,
+
+83
+00:06:00,108 --> 00:06:04,328
+चामराजनगर; और rights under FRA, दो हज़ार छह। नीचे नागरहोले,
+
+84
+00:06:04,328 --> 00:06:07,348
+sanctuary उन्नीस सौ पचपन, National Park उन्नीस सौ तिरासी,
+
+85
+00:06:07,348 --> 00:06:11,008
+और Tiger Reserve दो हज़ार सात। Key terms: PVTG,
+
+86
+00:06:11,008 --> 00:06:15,368
+यानी Particularly Vulnerable Tribal Group। हाडी, यानी forest hamlet। और कुमरी,
+
+87
+00:06:15,368 --> 00:06:19,208
+यानी shifting cultivation। अब चार cards। पहला card, people: honey gatherers,
+
+88
+00:06:19,208 --> 00:06:24,688
+PVTG of कर्नाटक, और कोरगा के साथ। दूसरा card, home: मैसूरु, कोडगु, चामराजनगर,
+
+89
+00:06:24,688 --> 00:06:29,528
+और नीलगिरि Biosphere। तीसरा card, life: wild honey, NTFP, हाडी hamlets,
+
+90
+00:06:29,528 --> 00:06:34,348
+और जेनु नुडी dialect। चौथा card, rights: FRA, दो हज़ार छह, ग्राम सभा consent,
+
+91
+00:06:34,348 --> 00:06:39,409
+और PM जनमन। Prelims hook, in English: जेनु कुरुबा: honey gatherers;
+
+92
+00:06:39,409 --> 00:06:44,721
+PVTG with कोरगा; हाडी; नागरहोले Tiger Reserve two thousand seven; FRA,
+
+93
+00:06:44,721 --> 00:06:48,937
+two thousand six. यानी जेनु कुरुबा honey gatherers हैं,
+
+94
+00:06:48,937 --> 00:06:54,388
+कोरगा के साथ कर्नाटक के दो PVTGs में से एक, ये हाडी नाम की hamlets में रहते हैं,
+
+95
+00:06:54,388 --> 00:06:59,026
+नागरहोले दो हज़ार सात में Tiger Reserve बना, और इनके rights Forest Rights Act,
+
+96
+00:06:59,026 --> 00:07:01,667
+दो हज़ार छह में हैं। Mains angle, in English:
+
+97
+00:07:01,667 --> 00:07:06,000
+Reconciling tribal forest rights with tiger conservation through consent and
+
+98
+00:07:06,000 --> 00:07:06,970
+community rights.
+
+99
+00:07:06,970 --> 00:07:11,604
+यानी Mains में consent और community rights के ज़रिए tribal forest rights और tiger
+
+100
+00:07:11,604 --> 00:07:14,064
+conservation के balance पर सवाल बन सकता है।
+
+101
+00:07:14,064 --> 00:07:18,458
+Answer में ग्राम सभा की भूमिका और community forest rights के उदाहरण ज़रूर दीजिए।
+
+102
+00:07:18,458 --> 00:07:23,730
+अब इसी विषय के PYQ और FQ। Previous year and possible questions. PYQ,
+
+103
+00:07:23,730 --> 00:07:28,674
+Prelims, in English: UPSC CSE Prelims twenty nineteen:
+
+104
+00:07:28,674 --> 00:07:33,968
+Consider the following statements about Particularly Vulnerable Tribal Groups PVTGs
+
+105
+00:07:33,968 --> 00:07:39,752
+in India: one. PVTGs reside in eighteen States and one Union Territory. two.
+
+106
+00:07:39,752 --> 00:07:44,910
+A stagnant or declining population is one of the criteria for determining PVTG
+
+107
+00:07:44,910 --> 00:07:46,291
+status. three.
+
+108
+00:07:46,291 --> 00:07:50,791
+There are ninety five PVTGs officially notified in the country so far.
+
+109
+00:07:50,791 --> 00:07:56,656
+four. इरुलर and कोंडा रेड्डी tribes are included in the list of PVTGs.
+
+110
+00:07:56,656 --> 00:08:00,374
+Which of the statements given above are correct? option a, one,
+
+111
+00:08:00,374 --> 00:08:04,591
+two and three option b, two, three and four option c, one, two and four option d,
+
+112
+00:08:04,591 --> 00:08:09,394
+one, three and four PYQ, Mains, in English: No direct PYQ. Nearest:
+
+113
+00:08:09,394 --> 00:08:12,143
+UPSC CSE Prelims twenty nineteen:
+
+114
+00:08:12,143 --> 00:08:17,505
+Consider the following statements about Particularly Vulnerable Tribal Groups PVTGs
+
+115
+00:08:17,505 --> 00:08:22,005
+in India: one. PVTGs reside in eighteen States and one Union Territory. two.
+
+116
+00:08:22,005 --> 00:08:26,720
+A stagnant or declining population is one of the criteria for determining PVTG
+
+117
+00:08:26,720 --> 00:08:27,936
+status. three.
+
+118
+00:08:27,936 --> 00:08:32,311
+There are ninety five PVTGs officially notified in the country so far. four.
+
+119
+00:08:32,311 --> 00:08:36,607
+इरुलर and कोंडा रेड्डी tribes are included in the list of PVTGs.
+
+120
+00:08:36,607 --> 00:08:40,981
+Which of the statements given above are correct? FQ, Prelims, in English:
+
+121
+00:08:40,981 --> 00:08:44,058
+The जेनु कुरुबा, recently in the news,
+
+122
+00:08:44,058 --> 00:08:48,896
+are a Particularly Vulnerable Tribal Group found mainly in which State? option a,
+
+123
+00:08:48,896 --> 00:08:54,044
+ओडिशा option b, कर्नाटक option c, झारखंड option d, मध्य प्रदेश Answer:
+
+124
+00:08:54,044 --> 00:08:57,005
+option b FQ, Mains, in English:
+
+125
+00:08:57,005 --> 00:09:01,025
+The return of evicted forest dwellers to protected areas tests the balance between
+
+126
+00:09:01,025 --> 00:09:02,986
+tribal rights and wildlife conservation.
+
+127
+00:09:02,986 --> 00:09:06,495
+Discuss with reference to the Forest Rights Act, two thousand six.
+
+128
+00:09:06,495 --> 00:09:11,204
+Answer in one hundred fifty words, ten marks. तीसरा topic, Indian society,
+
+129
+00:09:11,204 --> 00:09:15,004
+role of women and political empowerment: हमारी legislatures में women,
+
+130
+00:09:15,004 --> 00:09:17,865
+आबादी में उनचास percent, Parliament में चौदह percent।
+
+131
+00:09:17,865 --> 00:09:19,984
+Association for Democratic Reforms,
+
+132
+00:09:19,984 --> 00:09:25,122
+यानी ADR की एक report बताती है कि women India की आबादी का उनचास percent हैं,
+
+133
+00:09:25,122 --> 00:09:28,172
+पर Parliament में सिर्फ़ चौदह percent,
+
+134
+00:09:28,172 --> 00:09:31,926
+जबकि delimitation reforms women के लिए तैंतीस percent reservation लाना चाहते हैं।
+
+135
+00:09:31,926 --> 00:09:37,683
+Figures देखिए। उनचास percent, यानी share in population। चौदह percent,
+
+136
+00:09:37,683 --> 00:09:42,543
+यानी share in Parliament। चार सौ चौंसठ of चार हज़ार छह सौ छियासठ,
+
+137
+00:09:42,543 --> 00:09:47,542
+यानी women MPs and MLAs। और एक सौ बावन, यानी IPU rank।
+
+138
+00:09:47,542 --> 00:09:52,097
+Illustration में लोकसभा में women की एक timeline है: उन्नीस सौ इक्यावन से बावन,
+
+139
+00:09:52,097 --> 00:09:57,185
+बाईस women MPs, about पाँच percent; दो हज़ार उन्नीस, अठहत्तर women MPs,
+
+140
+00:09:57,185 --> 00:10:02,319
+पंद्रह percent; दो हज़ार तेईस, एक सौ छह Amendment, तैंतीस percent reservation;
+
+141
+00:10:02,319 --> 00:10:06,507
+और दो हज़ार चौबीस, पचहत्तर women MPs, चौदह percent। नीचे gap,
+
+142
+00:10:06,507 --> 00:10:10,867
+उनचास percent of the people, but चौदह percent of Parliament। Key terms: IPU,
+
+143
+00:10:10,867 --> 00:10:15,586
+यानी Inter Parliamentary Union। Gender quota, यानी seats reserved for women। और ADR,
+
+144
+00:10:15,586 --> 00:10:20,313
+यानी Association for Democratic Reforms। अब चार cards। पहला card, gap:
+
+145
+00:10:20,313 --> 00:10:24,187
+उनचास percent versus चौदह percent, दस percent of MPs and MLAs,
+
+146
+00:10:24,187 --> 00:10:27,017
+और IPU rank एक सौ बावन। दूसरा card, trend:
+
+147
+00:10:27,017 --> 00:10:32,258
+बाईस in उन्नीस सौ इक्यावन से बावन, अठहत्तर in दो हज़ार उन्नीस,
+
+148
+00:10:32,258 --> 00:10:37,673
+और पचहत्तर in दो हज़ार चौबीस। तीसरा card, barriers: money power,
+
+149
+00:10:37,673 --> 00:10:43,293
+party structures, और दो सौ उन्यासी independents में से zero। चौथा card, reform:
+
+150
+00:10:43,293 --> 00:10:46,736
+एक सौ छह Amendment, तैंतीस percent after delimitation,
+
+151
+00:10:46,736 --> 00:10:51,904
+और एक सौ तीस से ज़्यादा nations के quotas। Prelims hook, in English: Women MPs:
+
+152
+00:10:51,904 --> 00:10:55,613
+fourteen percent vs forty nine percent population;
+
+153
+00:10:55,613 --> 00:10:58,313
+seventy five in twenty twenty four; IPU rank one hundred fifty two;
+
+154
+00:10:58,313 --> 00:11:02,397
+one hundred and sixth Amendment, thirty three percent reservation.
+
+155
+00:11:02,397 --> 00:11:06,938
+यानी लोकसभा में women MPs चौदह percent हैं जबकि आबादी में उनचास percent,
+
+156
+00:11:06,938 --> 00:11:09,955
+दो हज़ार चौबीस में पचहत्तर women MPs चुनी गईं,
+
+157
+00:11:09,955 --> 00:11:13,008
+IPU ranking में India एक सौ बावनवें नंबर पर है,
+
+158
+00:11:13,008 --> 00:11:18,030
+और एक सौ छठा Amendment तैंतीस percent reservation देता है। Mains angle, in English:
+
+159
+00:11:18,030 --> 00:11:20,273
+From descriptive to substantive representation,
+
+160
+00:11:20,273 --> 00:11:22,493
+reservation plus party and funding reform.
+
+161
+00:11:22,493 --> 00:11:26,513
+यानी Mains में descriptive से substantive representation तक,
+
+162
+00:11:26,513 --> 00:11:30,718
+reservation के साथ party और funding reform पर सवाल बन सकता है।
+
+163
+00:11:30,718 --> 00:11:34,441
+Answer में numbers के साथ barriers और reforms,
+
+164
+00:11:34,441 --> 00:11:39,585
+दोनों को सामने रखिए। अब इसी विषय के PYQ और FQ।
+
+165
+00:11:39,585 --> 00:11:45,185
+Previous year and possible questions. PYQ, Prelims, in English: No direct PYQ.
+
+166
+00:11:45,185 --> 00:11:49,096
+Nearest: UPSC CSE Mains twenty eighteen, GS one:
+
+167
+00:11:49,096 --> 00:11:53,277
+Women movement in India has not addressed the issues of women of lower social
+
+168
+00:11:53,277 --> 00:11:57,132
+strata. Substantiate your view. PYQ, Mains, in English:
+
+169
+00:11:57,132 --> 00:11:59,493
+UPSC CSE Mains twenty eighteen, GS one:
+
+170
+00:11:59,493 --> 00:12:03,847
+Women movement in India has not addressed the issues of women of lower social
+
+171
+00:12:03,847 --> 00:12:06,898
+strata. Substantiate your view. FQ, Prelims, in English:
+
+172
+00:12:06,898 --> 00:12:08,978
+The नारी शक्ति वंदन अधिनियम,
+
+173
+00:12:08,978 --> 00:12:12,811
+which reserves one third of the seats in the लोकसभा and the State Assemblies for
+
+174
+00:12:12,811 --> 00:12:16,289
+women, was enacted as which Constitutional Amendment Act? option a,
+
+175
+00:12:16,289 --> 00:12:20,440
+one hundred and third Amendment Act, twenty nineteen option b,
+
+176
+00:12:20,440 --> 00:12:24,075
+one hundred and fourth Amendment Act, twenty twenty option c,
+
+177
+00:12:24,075 --> 00:12:28,596
+one hundred and sixth Amendment Act, twenty twenty three option d,
+
+178
+00:12:28,596 --> 00:12:34,231
+one hundred and eighth Amendment Act, two thousand eight Answer: option c FQ, Mains,
+
+179
+00:12:34,231 --> 00:12:37,666
+in English: Reservation can bring more women into legislatures,
+
+180
+00:12:37,666 --> 00:12:41,507
+but deeper barriers keep them out of politics. Examine.
+
+181
+00:12:41,507 --> 00:12:47,105
+Answer in one hundred fifty words, ten marks. चौथा topic, world geography,
+
+182
+00:12:47,105 --> 00:12:51,760
+mapping: Philippines, South China Sea के किनारे एक archipelago।
+
+183
+00:12:51,760 --> 00:12:56,460
+India और Philippines ने New दिल्ली में छठी Joint Defence Cooperation Committee,
+
+184
+00:12:56,460 --> 00:12:59,753
+यानी JDCC की meeting में joint defence research,
+
+185
+00:12:59,753 --> 00:13:05,669
+co development और co production पर बात की। Figures देखिए। सात हज़ार छह सौ इकतालीस,
+
+186
+00:13:05,669 --> 00:13:10,354
+यानी islands। छत्तीस हज़ार दो सौ नवासी kilometre, यानी coastline।
+
+187
+00:13:10,354 --> 00:13:16,260
+दो हज़ार नौ सौ चौवन metre, यानी माउंट आपो। और छह, यानी India Philippines JDCC।
+
+188
+00:13:16,260 --> 00:13:21,329
+Illustration में बीच में Philippines, सात हज़ार छह सौ इकतालीस islands,
+
+189
+00:13:21,329 --> 00:13:27,020
+और चारों तरफ़: capital मनीला, on लूज़ोन; माउंट आपो, दो हज़ार नौ सौ चौवन metre;
+
+190
+00:13:27,020 --> 00:13:31,236
+South China Sea, लूज़ोन Strait; और BrahMos buyer, Strategic Partner।
+
+191
+00:13:31,236 --> 00:13:36,344
+नीचे island groups, लूज़ोन, विसायस और मिंडानाओ, no land borders। Key terms:
+
+192
+00:13:36,344 --> 00:13:41,505
+archipelago, यानी a group of islands। लूज़ोन Strait, यानी लूज़ोन Taiwan sea passage।
+
+193
+00:13:41,505 --> 00:13:46,400
+और Coral Triangle, यानी richest coral region। अब चार cards। पहला card, place:
+
+194
+00:13:46,400 --> 00:13:50,880
+Southeast Asia, capital मनीला, और लूज़ोन, विसायस, मिंडानाओ। दूसरा card, neighbours:
+
+195
+00:13:50,880 --> 00:13:56,200
+Taiwan, Japan, पलाऊ, Indonesia, Malaysia, और Vietnam, China। तीसरा card, relief:
+
+196
+00:13:56,200 --> 00:14:00,960
+Ring of Fire, माउंट आपो, मायोन, और typhoons। चौथा card, India: BrahMos buyer,
+
+197
+00:14:00,960 --> 00:14:05,802
+Strategic Partner दो हज़ार पच्चीस, और ASEAN Chair दो हज़ार छब्बीस। Prelims hook,
+
+198
+00:14:05,802 --> 00:14:09,772
+in English: Philippines:
+
+199
+00:14:09,772 --> 00:14:12,957
+seven thousand six hundred forty one islands; Manila on Luzon;
+
+200
+00:14:12,957 --> 00:14:16,232
+Mount Apo two thousand nine hundred fifty four metres; BrahMos buyer;
+
+201
+00:14:16,232 --> 00:14:18,545
+ASEAN Chair twenty twenty six.
+
+202
+00:14:18,545 --> 00:14:22,127
+यानी Philippines में सात हज़ार छह सौ इकतालीस islands हैं,
+
+203
+00:14:22,127 --> 00:14:24,489
+capital मनीला लूज़ोन island पर है,
+
+204
+00:14:24,489 --> 00:14:28,666
+सबसे ऊँची चोटी माउंट आपो दो हज़ार नौ सौ चौवन metre की है,
+
+205
+00:14:28,666 --> 00:14:31,593
+ये India से BrahMos ख़रीदने वाला पहला देश है,
+
+206
+00:14:31,593 --> 00:14:35,672
+और दो हज़ार छब्बीस में ASEAN का Chair है। Mains angle, in English:
+
+207
+00:14:35,672 --> 00:14:40,810
+Act East in the South China Sea, defence co production and freedom of navigation.
+
+208
+00:14:40,810 --> 00:14:43,544
+यानी Mains में South China Sea में Act East,
+
+209
+00:14:43,544 --> 00:14:48,508
+defence co production और freedom of navigation पर सवाल बन सकता है। Answer में map,
+
+210
+00:14:48,508 --> 00:14:52,679
+maritime security और defence partnership को साथ में लिखिए।
+
+211
+00:14:52,679 --> 00:14:57,737
+अब इसी विषय के PYQ और FQ। Previous year and possible questions.
+
+212
+00:14:57,737 --> 00:15:03,715
+PYQ, Prelims, in English: No direct PYQ. Nearest:
+
+213
+00:15:03,715 --> 00:15:09,680
+UPSC CSE Mains twenty fourteen, GS two: With respect to the South China Sea,
+
+214
+00:15:09,680 --> 00:15:14,317
+maritime territorial disputes and rising tension affirm the need for safeguarding
+
+215
+00:15:14,317 --> 00:15:18,897
+maritime security to ensure freedom of navigation and over flight throughout the
+
+216
+00:15:18,897 --> 00:15:23,478
+region. In this context, discuss the bilateral issues between India and China. PYQ,
+
+217
+00:15:23,478 --> 00:15:28,884
+Mains, in English: UPSC CSE Mains twenty fourteen, GS two:
+
+218
+00:15:28,884 --> 00:15:31,164
+With respect to the South China Sea,
+
+219
+00:15:31,164 --> 00:15:35,569
+maritime territorial disputes and rising tension affirm the need for safeguarding
+
+220
+00:15:35,569 --> 00:15:39,919
+maritime security to ensure freedom of navigation and over flight throughout the
+
+221
+00:15:39,919 --> 00:15:44,364
+region. In this context, discuss the bilateral issues between India and China. FQ,
+
+222
+00:15:44,364 --> 00:15:48,464
+Prelims, in English: Mount Apo, the highest peak of the Philippines,
+
+223
+00:15:48,464 --> 00:15:53,522
+lies on which island group? option a, Luzon option b,
+
+224
+00:15:53,522 --> 00:15:59,028
+Visayas option c, Mindanao option d, Palawan Answer: option c FQ, Mains, in English:
+
+225
+00:15:59,028 --> 00:16:03,485
+The Philippines has emerged as a key partner in India Act East Policy.
+
+226
+00:16:03,485 --> 00:16:07,462
+Discuss the strategic significance of this partnership for the Indo Pacific.
+
+227
+00:16:07,462 --> 00:16:12,896
+Answer in one hundred fifty words, ten marks. अब GS Paper दो,
+
+228
+00:16:12,896 --> 00:16:16,904
+यानी polity, elections, health और international relations।
+
+229
+00:16:16,904 --> 00:16:22,700
+यहाँ पाँच topics हैं। पाँचवाँ topic, polity, elections and representation:
+
+230
+00:16:22,700 --> 00:16:26,041
+gerrymandering, जब map की lines ही result तय कर दें।
+
+231
+00:16:26,041 --> 00:16:30,502
+Union Cabinet ने सत्ताईस November दो हज़ार छब्बीस को Constitution एक सौ बत्तीस
+
+232
+00:16:30,502 --> 00:16:33,761
+Amendment Bill और Delimitation Second Bill को clear किया,
+
+233
+00:16:33,761 --> 00:16:36,552
+और तीस November को दोनों लोकसभा में पेश हुए।
+
+234
+00:16:36,552 --> 00:16:39,072
+Opposition को boundaries में हेरफेर का डर है,
+
+235
+00:16:39,072 --> 00:16:43,427
+इसलिए gerrymandering India की बहस में आ गया है। Figures देखिए। अठारह सौ बारह,
+
+236
+00:16:43,427 --> 00:16:48,580
+यानी term coined। चार, यानी main techniques। दो सौ चौंतीस of चार सौ पैंतीस,
+
+237
+00:16:48,580 --> 00:16:53,109
+यानी US House seats, दो हज़ार बारह। और दो हज़ार दो,
+
+238
+00:16:53,109 --> 00:16:57,650
+यानी Delimitation Act। Illustration में बीच में biased boundaries,
+
+239
+00:16:57,650 --> 00:17:03,226
+और चारों तरफ़ चार तरीके: packing, rivals in few seats; cracking,
+
+240
+00:17:03,226 --> 00:17:09,021
+rivals split up; hijacking, two MPs, one seat; और kidnapping, home drawn out।
+
+241
+00:17:09,021 --> 00:17:14,864
+नीचे safeguards, SC judge chair, public hearings, और GIS audits। Key terms: packing,
+
+242
+00:17:14,864 --> 00:17:19,923
+यानी rivals crowded into few seats। Cracking, यानी rivals split across seats।
+
+243
+00:17:19,923 --> 00:17:24,891
+और kidnapping, यानी incumbent का घर seat से बाहर कर देना। अब चार cards। पहला card,
+
+244
+00:17:24,891 --> 00:17:30,415
+origin: Massachusetts, अठारह सौ बारह, एल्ब्रिज गेरी, और salamander shaped seat।
+
+245
+00:17:30,415 --> 00:17:35,228
+दूसरा card, techniques: packing, cracking, hijacking, और kidnapping। तीसरा card,
+
+246
+00:17:35,228 --> 00:17:39,468
+harm: votes के हिसाब से seats नहीं, safe seats, और basic structure पर चोट।
+
+247
+00:17:39,468 --> 00:17:45,096
+चौथा card, safeguards: SC judge chair, public hearings, और GIS audits। Prelims hook,
+
+248
+00:17:45,096 --> 00:17:49,796
+in English: Gerrymandering: eighteen twelve, Elbridge Gerry; packing, cracking,
+
+249
+00:17:49,796 --> 00:17:53,809
+hijacking, kidnapping; Article three hundred twenty nine a;
+
+250
+00:17:53,809 --> 00:17:54,837
+राठौड़ case twenty twenty four.
+
+251
+00:17:54,837 --> 00:17:59,606
+यानी gerrymandering शब्द अठारह सौ बारह में Massachusetts के Governor एल्ब्रिज गेरी
+
+252
+00:17:59,606 --> 00:18:03,876
+के नाम से बना, इसके चार तरीके हैं, packing, cracking, hijacking और kidnapping,
+
+253
+00:18:03,876 --> 00:18:08,187
+Article तीन सौ उनतीस a delimitation laws को court में चुनौती से बचाता है,
+
+254
+00:18:08,187 --> 00:18:12,316
+और दो हज़ार चौबीस का राठौड़ case भी याद रखिए। Mains angle, in English:
+
+255
+00:18:12,316 --> 00:18:14,276
+Keeping delimitation neutral, independence,
+
+256
+00:18:14,276 --> 00:18:16,909
+transparency and technology backed audits.
+
+257
+00:18:16,909 --> 00:18:19,556
+यानी Mains में delimitation को neutral रखने के लिए independence,
+
+258
+00:18:19,556 --> 00:18:24,702
+transparency और technology से audit पर सवाल बन सकता है। Answer में इसके तरीके,
+
+259
+00:18:24,702 --> 00:18:28,370
+नुकसान और India के safeguards, तीनों हिस्से रखिए।
+
+260
+00:18:28,370 --> 00:18:33,897
+अब इसी विषय के PYQ और FQ। Previous year and possible questions.
+
+261
+00:18:33,897 --> 00:18:37,511
+PYQ, Prelims, in English:
+
+262
+00:18:37,511 --> 00:18:42,584
+UPSC CSE Prelims twenty twelve: With reference to the Delimitation Commission,
+
+263
+00:18:42,584 --> 00:18:45,421
+consider the following statements: one.
+
+264
+00:18:45,421 --> 00:18:49,737
+The orders of the Delimitation Commission cannot be challenged in a Court of Law.
+
+265
+00:18:49,737 --> 00:18:50,445
+two.
+
+266
+00:18:50,445 --> 00:18:54,788
+When the orders of the Delimitation Commission are laid before the लोकसभा or State
+
+267
+00:18:54,788 --> 00:18:59,131
+Legislative Assembly, they cannot effect any modifications in the orders.
+
+268
+00:18:59,131 --> 00:19:04,779
+Which of the statements given above is or are correct? option a, one only option b,
+
+269
+00:19:04,779 --> 00:19:10,180
+two only option c, Both one and two option d, Neither one nor two PYQ,
+
+270
+00:19:10,180 --> 00:19:14,340
+Mains, in English: No direct PYQ. Nearest:
+
+271
+00:19:14,340 --> 00:19:18,177
+UPSC CSE Prelims twenty twelve: With reference to the Delimitation Commission,
+
+272
+00:19:18,177 --> 00:19:21,197
+consider the following statements: one.
+
+273
+00:19:21,197 --> 00:19:25,655
+The orders of the Delimitation Commission cannot be challenged in a Court of Law.
+
+274
+00:19:25,655 --> 00:19:26,428
+two.
+
+275
+00:19:26,428 --> 00:19:31,002
+When the orders of the Delimitation Commission are laid before the लोकसभा or State
+
+276
+00:19:31,002 --> 00:19:35,254
+Legislative Assembly, they cannot effect any modifications in the orders.
+
+277
+00:19:35,254 --> 00:19:40,679
+Which of the statements given above is or are correct? FQ, Prelims,
+
+278
+00:19:40,679 --> 00:19:43,872
+in English: In the context of electoral boundaries,
+
+279
+00:19:43,872 --> 00:19:48,250
+the practice of splitting a geographically concentrated group of voters across
+
+280
+00:19:48,250 --> 00:19:52,634
+several constituencies to weaken their influence is called: option a,
+
+281
+00:19:52,634 --> 00:19:57,115
+Packing option b, Cracking option c, Hijacking a seat option d,
+
+282
+00:19:57,115 --> 00:20:01,955
+Kidnapping an incumbent Answer: option b FQ, Mains, in English:
+
+283
+00:20:01,955 --> 00:20:07,169
+Examine how gerrymandering threatens the principle of one person, one vote,
+
+284
+00:20:07,169 --> 00:20:12,125
+one value, and suggest safeguards for India next delimitation exercise.
+
+285
+00:20:12,125 --> 00:20:16,914
+Answer in one hundred fifty words, ten marks. छठा topic, polity,
+
+286
+00:20:16,914 --> 00:20:21,519
+Parliament and delimitation: Delimitation Second Bill, दो हज़ार छब्बीस,
+
+287
+00:20:21,519 --> 00:20:24,163
+बड़ा सदन और women के लिए तैंतीस percent।
+
+288
+00:20:24,163 --> 00:20:28,269
+सरकार ने दो related Bills के साथ Delimitation Second Bill,
+
+289
+00:20:28,269 --> 00:20:31,098
+दो हज़ार छब्बीस को लोकसभा में पेश किया है,
+
+290
+00:20:31,098 --> 00:20:35,811
+जिसमें legislative seats में uniform पचास percent बढ़ोतरी और दो हज़ार उनतीस के
+
+291
+00:20:35,811 --> 00:20:40,101
+elections से पहले women के लिए तैंतीस percent reservation का रास्ता है।
+
+292
+00:20:40,101 --> 00:20:44,863
+Figures देखिए। आठ सौ पचास, यानी proposed लोकसभा ceiling। पचास percent,
+
+293
+00:20:44,863 --> 00:20:49,186
+यानी uniform seat increase। दो हज़ार इक्यावन, यानी freeze on State shares।
+
+294
+00:20:49,186 --> 00:20:53,776
+और पंद्रह years, यानी women के reservation की अवधि। Illustration में दो तरफ़ हैं:
+
+295
+00:20:53,776 --> 00:20:57,686
+today, यानी लोकसभा ceiling पाँच सौ पचास, Assembly ceiling पाँच सौ,
+
+296
+00:20:57,686 --> 00:21:01,639
+और freeze on उन्नीस सौ इकहत्तर Census; और proposed, दो हज़ार छब्बीस,
+
+297
+00:21:01,639 --> 00:21:05,377
+यानी लोकसभा ceiling आठ सौ पचास, Assembly ceiling छह सौ पचास,
+
+298
+00:21:05,377 --> 00:21:08,799
+और State shares frozen to दो हज़ार इक्यावन। नीचे women,
+
+299
+00:21:08,799 --> 00:21:14,075
+तैंतीस percent reservation for पंद्रह years after the first delimitation। Key terms:
+
+300
+00:21:14,075 --> 00:21:18,578
+seat freeze, यानी State shares kept fixed। Associate member,
+
+301
+00:21:18,578 --> 00:21:23,685
+यानी non voting MP or MLA। और rotation, यानी changing reserved seats।
+
+302
+00:21:23,685 --> 00:21:27,565
+अब चार cards। पहला card, seats:
+
+303
+00:21:27,565 --> 00:21:32,867
+plus पचास percent for every State, लोकसभा पाँच सौ पचास से आठ सौ पचास,
+
+304
+00:21:32,867 --> 00:21:36,326
+और Assembly पाँच सौ से छह सौ पचास। दूसरा card, freeze:
+
+305
+00:21:36,326 --> 00:21:41,982
+State shares to दो हज़ार इक्यावन, दो हज़ार ग्यारह Census base, और federal balance।
+
+306
+00:21:41,982 --> 00:21:45,885
+तीसरा card, women: तैंतीस percent reservation, for पंद्रह years,
+
+307
+00:21:45,885 --> 00:21:51,125
+और rotation by Commission। चौथा card, Commission: SC judge chair, CEC or EC,
+
+308
+00:21:51,125 --> 00:21:55,525
+और पाँच MPs, पाँच MLAs, no vote। Prelims hook, in English:
+
+309
+00:21:55,525 --> 00:21:58,785
+Delimitation Bill twenty twenty six: लोकसभा eight hundred fifty;
+
+310
+00:21:58,785 --> 00:22:02,819
+plus fifty percent seats; freeze to twenty fifty one; twenty eleven Census;
+
+311
+00:22:02,819 --> 00:22:05,245
+thirty three percent women for fifteen years.
+
+312
+00:22:05,245 --> 00:22:09,101
+यानी Delimitation Bill में लोकसभा की ceiling आठ सौ पचास होगी,
+
+313
+00:22:09,101 --> 00:22:11,652
+हर State की seats पचास percent बढ़ेंगी,
+
+314
+00:22:11,652 --> 00:22:16,863
+State shares दो हज़ार इक्यावन तक freeze रहेंगे, base दो हज़ार ग्यारह की Census होगी,
+
+315
+00:22:16,863 --> 00:22:22,305
+और women को पंद्रह साल के लिए तैंतीस percent reservation मिलेगा। Mains angle,
+
+316
+00:22:22,305 --> 00:22:24,305
+in English: Federal balance,
+
+317
+00:22:24,305 --> 00:22:27,886
+women representation and the credibility of delimitation.
+
+318
+00:22:27,886 --> 00:22:30,156
+यानी Mains में federal balance,
+
+319
+00:22:30,156 --> 00:22:34,930
+women के representation और delimitation की credibility पर सवाल बन सकता है।
+
+320
+00:22:34,930 --> 00:22:40,459
+Answer में federal balance और women के reservation, दोनों पहलुओं पर बात कीजिए।
+
+321
+00:22:40,459 --> 00:22:45,663
+अब इसी विषय के PYQ और FQ। Previous year and possible questions.
+
+322
+00:22:45,663 --> 00:22:50,807
+PYQ, Prelims, in English: UPSC CSE Prelims twenty twelve:
+
+323
+00:22:50,807 --> 00:22:54,933
+With reference to the Delimitation Commission, consider the following statements:
+
+324
+00:22:54,933 --> 00:22:55,571
+one.
+
+325
+00:22:55,571 --> 00:23:00,084
+The orders of the Delimitation Commission cannot be challenged in a Court of Law.
+
+326
+00:23:00,084 --> 00:23:00,652
+two.
+
+327
+00:23:00,652 --> 00:23:05,105
+When the orders of the Delimitation Commission are laid before the लोकसभा or State
+
+328
+00:23:05,105 --> 00:23:09,472
+Legislative Assembly, they cannot effect any modifications in the orders.
+
+329
+00:23:09,472 --> 00:23:14,660
+Which of the statements given above is or are correct? option a, one only option b,
+
+330
+00:23:14,660 --> 00:23:19,587
+two only option c, Both one and two option d, Neither one nor two PYQ, Mains,
+
+331
+00:23:19,587 --> 00:23:23,243
+in English: No direct PYQ. Nearest:
+
+332
+00:23:23,243 --> 00:23:28,642
+UPSC CSE Prelims twenty twelve: With reference to the Delimitation Commission,
+
+333
+00:23:28,642 --> 00:23:31,398
+consider the following statements: one.
+
+334
+00:23:31,398 --> 00:23:35,637
+The orders of the Delimitation Commission cannot be challenged in a Court of Law.
+
+335
+00:23:35,637 --> 00:23:36,308
+two.
+
+336
+00:23:36,308 --> 00:23:40,785
+When the orders of the Delimitation Commission are laid before the लोकसभा or State
+
+337
+00:23:40,785 --> 00:23:44,994
+Legislative Assembly, they cannot effect any modifications in the orders.
+
+338
+00:23:44,994 --> 00:23:49,530
+Which of the statements given above is or are correct? FQ, Prelims, in English:
+
+339
+00:23:49,530 --> 00:23:53,269
+Under the Delimitation Second Bill, twenty twenty six package,
+
+340
+00:23:53,269 --> 00:23:57,530
+the proportional share of States in लोकसभा seats is proposed to be frozen until:
+
+341
+00:23:57,530 --> 00:24:01,431
+option a, twenty thirty one option b, twenty forty one option c,
+
+342
+00:24:01,431 --> 00:24:06,903
+twenty fifty one option d, twenty sixty one Answer: option c FQ, Mains,
+
+343
+00:24:06,903 --> 00:24:07,590
+in English:
+
+344
+00:24:07,590 --> 00:24:12,167
+A uniform increase in seats seeks to protect federal balance while enabling women
+
+345
+00:24:12,167 --> 00:24:15,754
+reservation. Critically examine the proposed delimitation package.
+
+346
+00:24:15,754 --> 00:24:21,639
+Answer in one hundred fifty words, ten marks. सातवाँ topic, social justice,
+
+347
+00:24:21,639 --> 00:24:26,852
+health: World AIDS Day दो हज़ार छब्बीस, India पचानवे पचानवे पचानवे के क़रीब,
+
+348
+00:24:26,852 --> 00:24:29,693
+पर HIV ख़त्म नहीं हुआ। World AIDS Day,
+
+349
+00:24:29,693 --> 00:24:34,529
+यानी एक December दो हज़ार छब्बीस को India की theme है Ending AIDS Starts with
+
+350
+00:24:34,529 --> 00:24:34,969
+Access,
+
+351
+00:24:34,969 --> 00:24:41,698
+और India में पहले HIV cases चेन्नई में उन्नीस सौ छियासी में मिले थे,
+
+352
+00:24:41,698 --> 00:24:44,606
+उसके चालीस साल पूरे हो रहे हैं। Figures देखिए। शून्य point दो शून्य percent,
+
+353
+00:24:44,606 --> 00:24:49,999
+यानी adult prevalence। चौरानवे point तीन, बानवे point दो, छियानवे point आठ,
+
+354
+00:24:49,999 --> 00:24:55,352
+यानी India का पचानवे पचानवे पचानवे। दो सौ पचास, यानी districts at target।
+
+355
+00:24:55,352 --> 00:24:58,266
+और उन्नीस सौ छियासी, यानी first cases, चेन्नई।
+
+356
+00:24:58,266 --> 00:25:02,968
+Illustration में India की HIV journey की timeline है: उन्नीस सौ छियासी,
+
+357
+00:25:02,968 --> 00:25:07,835
+first cases found in चेन्नई; उन्नीस सौ बानवे, National AIDS Control Project;
+
+358
+00:25:07,835 --> 00:25:13,510
+दो हज़ार सत्रह, HIV and AIDS Act; और दो हज़ार छब्बीस, चौरानवे point तीन,
+
+359
+00:25:13,510 --> 00:25:18,231
+बानवे point दो, छियानवे point आठ on पचानवे पचानवे पचानवे।
+
+360
+00:25:18,231 --> 00:25:20,012
+नीचे progress,
+
+361
+00:25:20,012 --> 00:25:25,347
+adult prevalence from शून्य point पाँच पाँच percent in दो हज़ार to शून्य point दो
+
+362
+00:25:25,347 --> 00:25:30,512
+शून्य percent। Key terms: ART, यानी antiretroviral therapy। NACO,
+
+363
+00:25:30,512 --> 00:25:36,020
+यानी National AIDS Control Organisation। और पचानवे पचानवे पचानवे, यानी status,
+
+364
+00:25:36,020 --> 00:25:41,371
+treatment, suppression। अब चार cards। पहला card, journey: उन्नीस सौ छियासी चेन्नई,
+
+365
+00:25:41,371 --> 00:25:46,931
+उन्नीस सौ बानवे NACP, और उन्नीस सौ चौरानवे TNSACS। दूसरा card, progress:
+
+366
+00:25:46,931 --> 00:25:51,791
+शून्य point पाँच पाँच percent से शून्य point दो शून्य percent, चौरानवे point तीन,
+
+367
+00:25:51,791 --> 00:25:57,211
+बानवे point दो, छियानवे point आठ, और दस States, दो सौ पचास districts। तीसरा card,
+
+368
+00:25:57,211 --> 00:26:02,471
+gaps: no vaccine or cure, North East States एक से दो percent, और stigma। चौथा card,
+
+369
+00:26:02,471 --> 00:26:08,191
+next: youth prevention, HIV TB care, और दो हज़ार सत्रह Act, NACP six।
+
+370
+00:26:08,191 --> 00:26:12,084
+Prelims hook, in English: HIV: चेन्नई nineteen eighty six; NACP nineteen ninety two;
+
+371
+00:26:12,084 --> 00:26:14,634
+zero point two zero percent prevalence; ninety four point three,
+
+372
+00:26:14,634 --> 00:26:15,770
+ninety two point two, ninety six point eight;
+
+373
+00:26:15,770 --> 00:26:25,006
+twenty twenty six theme Ending AIDS Starts with Access.
+
+374
+00:26:25,006 --> 00:26:29,242
+यानी India में पहले HIV cases उन्नीस सौ छियासी में चेन्नई में मिले,
+
+375
+00:26:29,242 --> 00:26:31,079
+NACP उन्नीस सौ बानवे में शुरू हुआ,
+
+376
+00:26:31,079 --> 00:26:32,964
+adult prevalence अब शून्य point दो शून्य percent है,
+
+377
+00:26:32,964 --> 00:26:35,587
+India के figures चौरानवे point तीन, बानवे point दो और छियानवे point आठ हैं,
+
+378
+00:26:35,587 --> 00:26:39,401
+और दो हज़ार छब्बीस की theme है Ending AIDS Starts with Access। Mains angle,
+
+379
+00:26:39,401 --> 00:26:44,312
+in English: Ending AIDS by twenty thirty, access, stigma,
+
+380
+00:26:44,312 --> 00:26:47,288
+HIV TB care and steady funding.
+
+381
+00:26:47,288 --> 00:26:52,398
+यानी Mains में दो हज़ार तीस तक AIDS ख़त्म करने के लिए access, stigma,
+
+382
+00:26:52,398 --> 00:26:56,745
+HIV TB care और steady funding पर सवाल बन सकता है।
+
+383
+00:26:56,745 --> 00:27:00,549
+Answer में अब तक की progress और आगे की चुनौतियाँ,
+
+384
+00:27:00,549 --> 00:27:06,011
+दोनों को balance कीजिए। अब इसी विषय के PYQ और FQ।
+
+385
+00:27:06,011 --> 00:27:10,743
+Previous year and possible questions. PYQ, Prelims, in English:
+
+386
+00:27:10,743 --> 00:27:16,743
+No direct PYQ. Nearest: UPSC CSE Mains twenty fifteen,
+
+387
+00:27:16,743 --> 00:27:17,454
+GS two:
+
+388
+00:27:17,454 --> 00:27:21,881
+The Public health system has limitations in providing universal health coverage.
+
+389
+00:27:21,881 --> 00:27:25,197
+Do you think that the private sector can help in bridging the gap?
+
+390
+00:27:25,197 --> 00:27:29,383
+What other viable alternatives do you suggest? PYQ, Mains, in English:
+
+391
+00:27:29,383 --> 00:27:32,463
+UPSC CSE Mains twenty fifteen, GS two:
+
+392
+00:27:32,463 --> 00:27:37,116
+The Public health system has limitations in providing universal health coverage.
+
+393
+00:27:37,116 --> 00:27:40,249
+Do you think that the private sector can help in bridging the gap?
+
+394
+00:27:40,249 --> 00:27:45,987
+What other viable alternatives do you suggest? FQ, Prelims, in English:
+
+395
+00:27:45,987 --> 00:27:50,159
+In the global ninety five, ninety five, ninety five targets for HIV,
+
+396
+00:27:50,159 --> 00:27:54,203
+the third ninety five refers to the share of people: option a,
+
+397
+00:27:54,203 --> 00:27:56,785
+who know their HIV status option b,
+
+398
+00:27:56,785 --> 00:28:00,638
+on antiretroviral therapy whose virus is suppressed option c,
+
+399
+00:28:00,638 --> 00:28:05,182
+tested at least once a year option d, given pre exposure prophylaxis Answer:
+
+400
+00:28:05,182 --> 00:28:08,241
+option b FQ, Mains, in English:
+
+401
+00:28:08,241 --> 00:28:11,465
+India HIV response has come close to the ninety five, ninety five,
+
+402
+00:28:11,465 --> 00:28:16,206
+ninety five benchmarks, yet ending AIDS by twenty thirty needs more than medicines.
+
+403
+00:28:16,206 --> 00:28:21,761
+Discuss. Answer in one hundred fifty words, ten marks. आठवाँ topic,
+
+404
+00:28:21,761 --> 00:28:25,413
+international relations, multilateral institutions: Defence,
+
+405
+00:28:25,413 --> 00:28:29,199
+Security and Resilience Bank, defence के लिए एक lender।
+
+406
+00:28:29,199 --> 00:28:33,970
+नौ देशों ने लक्ज़मबर्ग में founding charter पर sign किया, ताकि Canada led Defence,
+
+407
+00:28:33,970 --> 00:28:38,825
+Security and Resilience Bank, यानी DSRB बन सके। Figures देखिए। नौ,
+
+408
+00:28:38,825 --> 00:28:43,505
+यानी founding members। एक सौ billion euro, यानी authorised capital। AAA,
+
+409
+00:28:43,505 --> 00:28:49,467
+यानी target rating। और दो हज़ार सत्ताईस, यानी fully operational।
+
+410
+00:28:49,467 --> 00:28:55,009
+Illustration में बीच में DSRB, Canada led, और चारों तरफ़: nine founding members;
+
+411
+00:28:55,009 --> 00:28:58,969
+HQ Canada, hub लक्ज़मबर्ग; एक सौ billion euro capital;
+
+412
+00:28:58,969 --> 00:29:02,206
+और loans for defence production। नीचे timeline,
+
+413
+00:29:02,206 --> 00:29:05,104
+founders window till January दो हज़ार सत्ताईस,
+
+414
+00:29:05,104 --> 00:29:09,506
+fully operational in दो हज़ार सत्ताईस। Key terms: authorised capital,
+
+415
+00:29:09,506 --> 00:29:14,588
+यानी maximum capital allowed। AAA, यानी highest credit rating। और guarantee,
+
+416
+00:29:14,588 --> 00:29:19,381
+यानी promise to cover a loan। अब चार cards। पहला card, founders: Canada led,
+
+417
+00:29:19,381 --> 00:29:24,611
+nine countries, और लिथुआनिया to join। दूसरा card, seat: HQ in Canada,
+
+418
+00:29:24,611 --> 00:29:28,824
+hub in लक्ज़मबर्ग, और live in दो हज़ार सत्ताईस। तीसरा card, money:
+
+419
+00:29:28,824 --> 00:29:34,331
+एक सौ billion euro capital, AAA aim, और public plus private। चौथा card, role:
+
+420
+00:29:34,331 --> 00:29:38,991
+low cost loans, guarantees, और supply chains। Prelims hook, in English: DSRB:
+
+421
+00:29:38,991 --> 00:29:42,967
+Canada led; nine founders; HQ Canada, hub Luxembourg;
+
+422
+00:29:42,967 --> 00:29:46,790
+one hundred billion euros capital; operational twenty twenty seven.
+
+423
+00:29:46,790 --> 00:29:51,580
+यानी DSRB Canada led है, इसके नौ founding members हैं,
+
+424
+00:29:51,580 --> 00:29:54,524
+headquarters Canada में और hub लक्ज़मबर्ग में होगा,
+
+425
+00:29:54,524 --> 00:29:56,943
+authorised capital एक सौ billion euro है,
+
+426
+00:29:56,943 --> 00:30:01,405
+और ये दो हज़ार सत्ताईस में पूरी तरह काम करने लगेगा। Mains angle, in English:
+
+427
+00:30:01,405 --> 00:30:06,181
+Financing rearmament, collective security, debt and the global arms market.
+
+428
+00:30:06,181 --> 00:30:09,530
+यानी Mains में rearmament की financing, collective security,
+
+429
+00:30:09,530 --> 00:30:14,110
+debt और global arms market पर सवाल बन सकता है। Answer में इसके फ़ायदे और ख़तरे,
+
+430
+00:30:14,110 --> 00:30:17,688
+दोनों के साथ India का नज़रिया भी जोड़िए।
+
+431
+00:30:17,688 --> 00:30:22,824
+अब इसी विषय के PYQ और FQ। Previous year and possible questions. PYQ,
+
+432
+00:30:22,824 --> 00:30:27,033
+Prelims, in English: No direct PYQ. Nearest:
+
+433
+00:30:27,033 --> 00:30:29,778
+UPSC CSE Prelims twenty nineteen:
+
+434
+00:30:29,778 --> 00:30:33,314
+With reference to Asian Infrastructure Investment Bank AIIB,
+
+435
+00:30:33,314 --> 00:30:38,248
+consider the following statements: one. AIIB has more than eighty member nations.
+
+436
+00:30:38,248 --> 00:30:42,015
+two. India is the largest shareholder in AIIB. three.
+
+437
+00:30:42,015 --> 00:30:45,130
+AIIB does not have any members from outside Asia.
+
+438
+00:30:45,130 --> 00:30:48,675
+Which of the statements given above is or are correct? option a,
+
+439
+00:30:48,675 --> 00:30:53,319
+one only option b, two and three only option c,
+
+440
+00:30:53,319 --> 00:30:58,021
+one and three only option d, one, two and three PYQ, Mains, in English:
+
+441
+00:30:58,021 --> 00:31:04,018
+No direct PYQ. Nearest: UPSC CSE Prelims twenty nineteen:
+
+442
+00:31:04,018 --> 00:31:07,579
+With reference to Asian Infrastructure Investment Bank AIIB,
+
+443
+00:31:07,579 --> 00:31:12,862
+consider the following statements: one. AIIB has more than eighty member nations.
+
+444
+00:31:12,862 --> 00:31:16,592
+two. India is the largest shareholder in AIIB. three.
+
+445
+00:31:16,592 --> 00:31:19,525
+AIIB does not have any members from outside Asia.
+
+446
+00:31:19,525 --> 00:31:24,167
+Which of the statements given above is or are correct? FQ, Prelims, in English:
+
+447
+00:31:24,167 --> 00:31:28,176
+The Defence, Security and Resilience Bank DSRB,
+
+448
+00:31:28,176 --> 00:31:32,205
+whose founding charter was recently signed, will have its global headquarters in:
+
+449
+00:31:32,205 --> 00:31:38,125
+option a, Luxembourg option b, Belgium option c, Canada option d, Romania Answer:
+
+450
+00:31:38,125 --> 00:31:41,145
+option c FQ, Mains, in English:
+
+451
+00:31:41,145 --> 00:31:45,847
+A dedicated multilateral bank for defence reflects a changing global security order.
+
+452
+00:31:45,847 --> 00:31:49,126
+Discuss its implications for developing countries such as India.
+
+453
+00:31:49,126 --> 00:31:54,518
+Answer in one hundred fifty words, ten marks. नौवाँ topic,
+
+454
+00:31:54,518 --> 00:31:57,589
+international relations, technology and geopolitics:
+
+455
+00:31:57,589 --> 00:32:00,691
+Global Technology Summit दो हज़ार छब्बीस, प्रवाह,
+
+456
+00:32:00,691 --> 00:32:04,690
+जहाँ tech और geopolitics मिलते हैं। Global Technology Summit,
+
+457
+00:32:04,690 --> 00:32:09,807
+यानी GTS का दसवाँ edition New दिल्ली में दो से चार December दो हज़ार छब्बीस तक होगा।
+
+458
+00:32:09,807 --> 00:32:15,778
+Figures देखिए। दस, यानी edition। तीन सौ पचास plus, यानी speakers and participants।
+
+459
+00:32:15,778 --> 00:32:19,961
+बीस plus, यानी countries। और चार, यानी discussion tracks।
+
+460
+00:32:19,961 --> 00:32:24,658
+Illustration में चार tracks हैं: AI at Scale; Strategic Technology Partnerships;
+
+461
+00:32:24,658 --> 00:32:29,564
+Security and Geopolitics; और Digital Governance and Society। नीचे दस edition,
+
+462
+00:32:29,564 --> 00:32:33,724
+New दिल्ली, दो से चार December दो हज़ार छब्बीस, theme प्रवाह। Key terms:
+
+463
+00:32:33,724 --> 00:32:38,586
+geo technology, यानी tech meets geopolitics। प्रवाह, यानी flow। और closed door,
+
+464
+00:32:38,586 --> 00:32:44,584
+यानी off the record session। अब चार cards। पहला card, about: since दो हज़ार सोलह,
+
+465
+00:32:44,584 --> 00:32:50,353
+Carnegie India और MEA, और theme प्रवाह। दूसरा card, scale:
+
+466
+00:32:50,353 --> 00:32:55,696
+तीन सौ पचास plus participants, बीस plus countries, और दस closed door sessions।
+
+467
+00:32:55,696 --> 00:33:01,064
+तीसरा card, tracks: AI at Scale, partnerships, security, और digital governance।
+
+468
+00:33:01,064 --> 00:33:06,933
+चौथा card, value: AI rules में India की आवाज़, tech diplomacy, और Young Ambassadors।
+
+469
+00:33:06,933 --> 00:33:10,685
+Prelims hook, in English: GTS twenty twenty six: tenth edition;
+
+470
+00:33:10,685 --> 00:33:14,069
+Carnegie India and MEA; theme प्रवाह; three hundred fifty and speakers,
+
+471
+00:33:14,069 --> 00:33:18,635
+twenty and countries; four tracks. यानी GTS का ये दसवाँ edition है,
+
+472
+00:33:18,635 --> 00:33:22,455
+इसे Carnegie India और Ministry of External Affairs मिलकर करते हैं,
+
+473
+00:33:22,455 --> 00:33:23,875
+इस बार की theme प्रवाह है,
+
+474
+00:33:23,875 --> 00:33:28,795
+साढ़े तीन सौ से ज़्यादा speakers और बीस से ज़्यादा देश आ रहे हैं, और चार tracks हैं।
+
+475
+00:33:28,795 --> 00:33:30,835
+Mains angle, in English: Tech diplomacy,
+
+476
+00:33:30,835 --> 00:33:34,370
+India role in shaping rules for AI and critical technologies.
+
+477
+00:33:34,370 --> 00:33:36,449
+यानी Mains में tech diplomacy,
+
+478
+00:33:36,449 --> 00:33:42,366
+और AI और critical technologies के rules बनाने में India के role पर सवाल बन सकता है।
+
+479
+00:33:42,366 --> 00:33:46,965
+Answer में India की भूमिका और global rules बनाने की ज़रूरत, दोनों पर लिखिए।
+
+480
+00:33:46,965 --> 00:33:52,860
+अब इसी विषय के PYQ और FQ। Previous year and possible questions.
+
+481
+00:33:52,860 --> 00:33:57,505
+PYQ, Prelims, in English: No direct PYQ. Nearest:
+
+482
+00:33:57,505 --> 00:34:02,746
+UPSC CSE Prelims twenty twenty: With the present state of development,
+
+483
+00:34:02,746 --> 00:34:07,343
+Artificial Intelligence can effectively do which of the following? one.
+
+484
+00:34:07,343 --> 00:34:10,795
+Bring down electricity consumption in industrial units two.
+
+485
+00:34:10,795 --> 00:34:15,477
+Create meaningful short stories and songs three. Disease diagnosis four.
+
+486
+00:34:15,477 --> 00:34:19,864
+Text to Speech Conversion five. Wireless transmission of electrical energy.
+
+487
+00:34:19,864 --> 00:34:24,298
+Select the correct answer using the code given below: option a, one, two,
+
+488
+00:34:24,298 --> 00:34:28,420
+three and five only option b, one, three and four only option c, two,
+
+489
+00:34:28,420 --> 00:34:33,667
+four and five only option d, one, two, three, four and five PYQ, Mains, in English:
+
+490
+00:34:33,667 --> 00:34:39,312
+No direct PYQ. Nearest: UPSC CSE Prelims twenty twenty:
+
+491
+00:34:39,312 --> 00:34:41,389
+With the present state of development,
+
+492
+00:34:41,389 --> 00:34:45,888
+Artificial Intelligence can effectively do which of the following? one.
+
+493
+00:34:45,888 --> 00:34:49,285
+Bring down electricity consumption in industrial units two.
+
+494
+00:34:49,285 --> 00:34:54,645
+Create meaningful short stories and songs three. Disease diagnosis four.
+
+495
+00:34:54,645 --> 00:34:59,955
+Text to Speech Conversion five. Wireless transmission of electrical energy. FQ,
+
+496
+00:34:59,955 --> 00:35:03,158
+Prelims, in English: The Global Technology Summit,
+
+497
+00:35:03,158 --> 00:35:05,235
+whose tenth edition is themed प्रवाह,
+
+498
+00:35:05,235 --> 00:35:09,342
+is jointly organised by the Ministry of External Affairs and: option a,
+
+499
+00:35:09,342 --> 00:35:13,628
+नीति आयोग option b, Carnegie India option c, NASSCOM option d,
+
+500
+00:35:13,628 --> 00:35:17,321
+Observer Research Foundation Answer: option b FQ, Mains, in English:
+
+501
+00:35:17,321 --> 00:35:20,681
+Technology has become a central arena of geopolitics.
+
+502
+00:35:20,681 --> 00:35:25,116
+Discuss how forums like the Global Technology Summit can help India shape global
+
+503
+00:35:25,116 --> 00:35:29,736
+technology governance. Answer in one hundred fifty words, ten marks.
+
+504
+00:35:29,736 --> 00:35:34,805
+अब GS Paper तीन, यानी economy, agriculture, science and technology,
+
+505
+00:35:34,805 --> 00:35:40,520
+health और internal security। इस section में छह topics हैं। दसवाँ topic,
+
+506
+00:35:40,520 --> 00:35:46,411
+Indian economy, agriculture and animal husbandry: India का livestock feed crisis,
+
+507
+00:35:46,411 --> 00:35:48,871
+महँगा दूध, अंडे और chicken।
+
+508
+00:35:48,871 --> 00:35:53,686
+India में livestock और poultry feed की भारी कमी है, यानी maize,
+
+509
+00:35:53,686 --> 00:35:56,347
+soyabean meal और de oiled rice bran,
+
+510
+00:35:56,347 --> 00:36:01,302
+क्योंकि दो हज़ार छब्बीस में कमज़ोर southwest monsoon और strong एल नीनो ने पैदावार
+
+511
+00:36:01,302 --> 00:36:05,609
+घटाई और दाम बढ़ा दिए। Figures देखिए। छब्बीस point एक million tonnes,
+
+512
+00:36:05,609 --> 00:36:11,415
+यानी kharif maize दो हज़ार छब्बीस। दस point दो million tonnes, यानी soyabean output।
+
+513
+00:36:11,415 --> 00:36:16,151
+बासठ रुपये, यानी toned milk, a litre।
+
+514
+00:36:16,151 --> 00:36:18,028
+और एक point दो से एक point पाँच रुपये, यानी loss per egg।
+
+515
+00:36:18,028 --> 00:36:23,346
+Illustration में चार steps हैं: पहला, strong एल नीनो, weak दो हज़ार छब्बीस monsoon;
+
+516
+00:36:23,346 --> 00:36:26,931
+दूसरा, less feed grain, maize छब्बीस point एक million tonnes,
+
+517
+00:36:26,931 --> 00:36:30,891
+soyabean दस point दो million tonnes; तीसरा, feed costs jump,
+
+518
+00:36:30,891 --> 00:36:34,937
+layer feed अड़तीस से चालीस रुपये a kg; और चौथा, prices rise,
+
+519
+00:36:34,937 --> 00:36:40,098
+toned milk चौवन से बासठ रुपये। नीचे fixes, import maize and DDGS,
+
+520
+00:36:40,098 --> 00:36:44,994
+cut sorghum duty, और FCI rice for feed। Key terms: DORB,
+
+521
+00:36:44,994 --> 00:36:50,538
+यानी de oiled rice bran। DDGS, यानी distillery grain by product।
+
+522
+00:36:50,538 --> 00:36:55,542
+और NLMO, यानी processed GM that cannot grow। अब चार cards।
+
+523
+00:36:55,542 --> 00:36:59,862
+पहला card, cause: strong एल नीनो, weak monsoon,
+
+524
+00:36:59,862 --> 00:37:03,044
+और low soil moisture। दूसरा card, output:
+
+525
+00:37:03,044 --> 00:37:06,496
+maize इकतीस point एक से छब्बीस point एक million tonnes,
+
+526
+00:37:06,496 --> 00:37:10,802
+soyabean दस point दो million tonnes, और prices up। तीसरा card, impact:
+
+527
+00:37:10,802 --> 00:37:15,165
+milk चौवन से बासठ रुपये, egg loss एक point दो से एक point पाँच रुपये,
+
+528
+00:37:15,165 --> 00:37:21,008
+और broiler below cost। चौथा card, fixes: import maize, DDGS, cut sorghum duty,
+
+529
+00:37:21,008 --> 00:37:25,022
+और FCI rice for feed। Prelims hook, in English: Feed crisis:
+
+530
+00:37:25,022 --> 00:37:29,260
+maize twenty six point one million tonnes; soyabean ten point two million tonnes;
+
+531
+00:37:29,260 --> 00:37:31,549
+milk fifty four rupees to sixty two rupees;
+
+532
+00:37:31,549 --> 00:37:35,542
+egg loss one point two to one point five rupees; sorghum duty fifty percent.
+
+533
+00:37:35,542 --> 00:37:40,452
+यानी kharif दो हज़ार छब्बीस में maize छब्बीस point एक million tonnes रहा,
+
+534
+00:37:40,452 --> 00:37:45,556
+soyabean दस point दो million tonnes, toned milk चौवन से बासठ रुपये हो गया,
+
+535
+00:37:45,556 --> 00:37:49,155
+अंडे पर एक point दो से एक point पाँच रुपये का घाटा है,
+
+536
+00:37:49,155 --> 00:37:53,899
+और sorghum पर पचास percent import duty है। Mains angle, in English:
+
+537
+00:37:53,899 --> 00:37:58,039
+Climate shocks, livestock economics and food inflation,
+
+538
+00:37:58,039 --> 00:38:02,171
+building a resilient feed supply. यानी Mains में climate shocks,
+
+539
+00:38:02,171 --> 00:38:04,528
+livestock economics और food inflation,
+
+540
+00:38:04,528 --> 00:38:09,294
+और एक resilient feed supply बनाने पर सवाल बन सकता है। Answer में कारण,
+
+541
+00:38:09,294 --> 00:38:13,450
+असर और समाधान, तीनों को numbers के साथ लिखिए।
+
+542
+00:38:13,450 --> 00:38:19,437
+अब इसी विषय के PYQ और FQ। Previous year and possible questions. PYQ,
+
+543
+00:38:19,437 --> 00:38:23,200
+Prelims, in English: No direct PYQ. Nearest:
+
+544
+00:38:23,200 --> 00:38:26,577
+UPSC CSE Mains twenty fifteen, GS three:
+
+545
+00:38:26,577 --> 00:38:31,357
+Livestock rearing has a big potential for providing non farm employment and income
+
+546
+00:38:31,357 --> 00:38:32,232
+in rural areas.
+
+547
+00:38:32,232 --> 00:38:36,917
+Discuss suggesting suitable measures to promote this sector in India. PYQ, Mains,
+
+548
+00:38:36,917 --> 00:38:40,637
+in English: UPSC CSE Mains twenty fifteen, GS three:
+
+549
+00:38:40,637 --> 00:38:45,042
+Livestock rearing has a big potential for providing non farm employment and income
+
+550
+00:38:45,042 --> 00:38:45,848
+in rural areas.
+
+551
+00:38:45,848 --> 00:38:50,919
+Discuss suggesting suitable measures to promote this sector in India. FQ,
+
+552
+00:38:50,919 --> 00:38:52,770
+Prelims, in English:
+
+553
+00:38:52,770 --> 00:38:57,271
+Which one of the following forms the largest share of a typical broiler feed in
+
+554
+00:38:57,271 --> 00:39:02,765
+India? option a, De oiled rice bran option b, Soyabean meal option c,
+
+555
+00:39:02,765 --> 00:39:08,018
+Maize option d, Limestone Answer: option c FQ, Mains,
+
+556
+00:39:08,018 --> 00:39:08,810
+in English:
+
+557
+00:39:08,810 --> 00:39:13,299
+A climate shock in crop farming quickly becomes a crisis for the livestock sector.
+
+558
+00:39:13,299 --> 00:39:17,025
+Examine the causes of India feed shortage and suggest measures.
+
+559
+00:39:17,025 --> 00:39:21,609
+Answer in one hundred fifty words, ten marks. ग्यारहवाँ topic,
+
+560
+00:39:21,609 --> 00:39:25,842
+science and technology, AI and energy storage: ElectrolyteGPT,
+
+561
+00:39:25,842 --> 00:39:29,152
+क्या AI India के battery future को तेज़ कर सकता है।
+
+562
+00:39:29,152 --> 00:39:33,943
+ElectrolyteGPT जैसे AI models बेहतर battery electrolytes की खोज तेज़ कर सकते हैं,
+
+563
+00:39:33,943 --> 00:39:38,332
+जबकि India अपनी battery technology और materials base बनाने में संघर्ष कर रहा है।
+
+564
+00:39:38,332 --> 00:39:41,692
+Figures देखिए। ग्यारह million, यानी candidate molecules।
+
+565
+00:39:41,692 --> 00:39:46,102
+एक point चार of पचास gigawatt hour, यानी ACC PLI progress।
+
+566
+00:39:46,102 --> 00:39:50,137
+अठारह हज़ार एक सौ करोड़ रुपये, यानी ACC PLI outlay।
+
+567
+00:39:50,137 --> 00:39:55,345
+और दो हज़ार आठ सौ चौदह करोड़ रुपये, यानी mineral processing scheme।
+
+568
+00:39:55,345 --> 00:40:01,212
+Illustration में चार steps हैं: पहला, vast search, about ग्यारह million candidates;
+
+569
+00:40:01,212 --> 00:40:06,889
+दूसरा, AI model learns, ElectrolyteGPT, एक million molecules; तीसरा,
+
+570
+00:40:06,889 --> 00:40:12,477
+proposes mixes, solvents, salts, temperature; और चौथा, better battery,
+
+571
+00:40:12,477 --> 00:40:16,037
+conductivity, stability, efficiency। नीचे India का gap,
+
+572
+00:40:16,037 --> 00:40:22,317
+ACC PLI at एक point चार of पचास gigawatt hour by March दो हज़ार छब्बीस।
+
+573
+00:40:22,317 --> 00:40:27,010
+Key terms: electrolyte, यानी medium for ion flow। Coulombic efficiency,
+
+574
+00:40:27,010 --> 00:40:31,807
+यानी charge recovered। और oxidative stability, यानी resistance to breakdown।
+
+575
+00:40:31,807 --> 00:40:37,457
+अब चार cards। पहला card, AI model: transformer based, एक million molecules,
+
+576
+00:40:37,457 --> 00:40:42,197
+और SMILES notation। दूसरा card, improves: ionic conductivity,
+
+577
+00:40:42,197 --> 00:40:47,132
+oxidative stability, और Coulombic efficiency। तीसरा card, gaps:
+
+578
+00:40:47,132 --> 00:40:52,222
+PLI एक point चार of पचास gigawatt hour, mineral imports,
+
+579
+00:40:52,222 --> 00:40:57,944
+और hot climate। चौथा card, openings: दो हज़ार आठ सौ चौदह करोड़ रुपये की scheme,
+
+580
+00:40:57,944 --> 00:41:02,177
+sodium ion, और EVs, grid storage। Prelims hook, in English:
+
+581
+00:41:02,177 --> 00:41:05,305
+ElectrolyteGPT: AI for electrolytes;
+
+582
+00:41:05,305 --> 00:41:08,842
+ACC PLI one point four of fifty gigawatt hours;
+
+583
+00:41:08,842 --> 00:41:13,516
+two thousand eight hundred fourteen करोड़ rupees mineral scheme; sodium ion option.
+
+584
+00:41:13,516 --> 00:41:17,516
+यानी ElectrolyteGPT battery electrolytes के लिए एक AI model है,
+
+585
+00:41:17,516 --> 00:41:22,457
+ACC PLI पचास gigawatt hour के target में से सिर्फ़ एक point चार तक पहुँची,
+
+586
+00:41:22,457 --> 00:41:26,772
+critical minerals processing के लिए दो हज़ार आठ सौ चौदह करोड़ रुपये की scheme है,
+
+587
+00:41:26,772 --> 00:41:30,250
+और sodium ion एक विकल्प है। Mains angle, in English:
+
+588
+00:41:30,250 --> 00:41:34,159
+AI led materials research and domestic processing for battery self reliance.
+
+589
+00:41:34,159 --> 00:41:38,574
+यानी Mains में AI से materials research और domestic processing के ज़रिए battery में
+
+590
+00:41:38,574 --> 00:41:43,010
+self reliance पर सवाल बन सकता है। Answer में AI की भूमिका और India की कमियाँ,
+
+591
+00:41:43,010 --> 00:41:45,710
+दोनों के साथ आगे का रास्ता बताइए।
+
+592
+00:41:45,710 --> 00:41:51,477
+अब इसी विषय के PYQ और FQ। Previous year and possible questions. PYQ,
+
+593
+00:41:51,477 --> 00:41:57,214
+Prelims, in English: UPSC CSE Prelims twenty twenty five:
+
+594
+00:41:57,214 --> 00:42:01,885
+In the context of electric vehicle batteries, consider the following elements: I.
+
+595
+00:42:01,885 --> 00:42:07,289
+Cobalt II. Graphite III. Lithium IV. Nickel.
+
+596
+00:42:07,289 --> 00:42:11,948
+How many of the above usually make up battery cathodes? option a,
+
+597
+00:42:11,948 --> 00:42:16,724
+Only one option b, Only two option c, Only three option d,
+
+598
+00:42:16,724 --> 00:42:22,425
+All the four PYQ, Mains, in English: No direct PYQ. Nearest:
+
+599
+00:42:22,425 --> 00:42:26,252
+UPSC CSE Prelims twenty twenty five:
+
+600
+00:42:26,252 --> 00:42:31,587
+In the context of electric vehicle batteries, consider the following elements: I.
+
+601
+00:42:31,587 --> 00:42:35,605
+Cobalt II. Graphite III. Lithium IV. Nickel.
+
+602
+00:42:35,605 --> 00:42:41,305
+How many of the above usually make up battery cathodes? FQ, Prelims, in English:
+
+603
+00:42:41,305 --> 00:42:42,270
+In a battery,
+
+604
+00:42:42,270 --> 00:42:46,788
+the property that measures the share of charge recovered during discharge is called:
+
+605
+00:42:46,788 --> 00:42:51,780
+option a, Ionic conductivity option b, Oxidative stability option c,
+
+606
+00:42:51,780 --> 00:42:57,012
+Coulombic efficiency option d, Energy density Answer: option c FQ, Mains,
+
+607
+00:42:57,012 --> 00:42:57,862
+in English:
+
+608
+00:42:57,862 --> 00:43:02,166
+Artificial Intelligence can shorten the path from laboratory to factory in battery
+
+609
+00:43:02,166 --> 00:43:06,107
+innovation. Discuss its role in strengthening India energy security.
+
+610
+00:43:06,107 --> 00:43:12,015
+Answer in one hundred fifty words, ten marks. बारहवाँ topic, science and technology,
+
+611
+00:43:12,015 --> 00:43:17,574
+health and biotechnology: HIV one और HIV two, दो virus, एक नया test।
+
+612
+00:43:17,574 --> 00:43:23,618
+ICMR नितवार ने India में HIV two की पहचान बेहतर करने के लिए एक DNA based PCR test
+
+613
+00:43:23,618 --> 00:43:29,206
+बनाया है। Figures देखिए। पचानवे percent, यानी HIV cases that are HIV one। दो,
+
+614
+00:43:29,206 --> 00:43:34,216
+यानी types of HIV। PCR, यानी new HIV two test। और zero,
+
+615
+00:43:34,216 --> 00:43:37,249
+यानी cure so far। Illustration में दो तरफ़ हैं: HIV one,
+
+616
+00:43:37,249 --> 00:43:42,545
+यानी about पचानवे percent of cases, higher viral load, और main type in India;
+
+617
+00:43:42,545 --> 00:43:47,848
+और HIV two, यानी mostly West Africa, lower viral load, और missed by HIV one tests।
+
+618
+00:43:47,848 --> 00:43:53,076
+नीचे new test, ICMR नितवार का DNA based PCR test for HIV two। Key terms: PCR,
+
+619
+00:43:53,076 --> 00:43:58,236
+यानी copies genetic material। p twenty four antigen, यानी early HIV one marker।
+
+620
+00:43:58,236 --> 00:44:03,034
+और PrEP, यानी pre exposure prophylaxis। अब चार cards। पहला card, HIV one:
+
+621
+00:44:03,034 --> 00:44:08,930
+about पचानवे percent of cases, main type in India, और higher viral load।
+
+622
+00:44:08,930 --> 00:44:13,220
+दूसरा card, HIV two: mostly West Africa, lower viral load,
+
+623
+00:44:13,220 --> 00:44:18,791
+और slower to progress। तीसरा card, new test: ICMR नितवार,
+
+624
+00:44:18,791 --> 00:44:24,563
+DNA based PCR, और no cross reaction। चौथा card, care: ART, no cure, condoms,
+
+625
+00:44:24,563 --> 00:44:30,112
+testing, और PrEP। Prelims hook, in English: HIV one ~ninety five percent of cases;
+
+626
+00:44:30,112 --> 00:44:35,974
+HIV two lower viral load, missed by HIV one tests; ICMR नितवार PCR test for HIV two.
+
+627
+00:44:35,974 --> 00:44:38,983
+यानी HIV one दुनिया के लगभग पचानवे percent cases में है,
+
+628
+00:44:38,983 --> 00:44:44,244
+HIV two का viral load कम होता है और HIV one वाले tests इसे miss कर सकते हैं,
+
+629
+00:44:44,244 --> 00:44:48,853
+और ICMR नितवार ने इसके लिए नया PCR test बनाया है। Mains angle, in English:
+
+630
+00:44:48,853 --> 00:44:52,924
+Type specific diagnosis as the foundation of effective HIV treatment.
+
+631
+00:44:52,924 --> 00:44:57,883
+यानी Mains में type specific diagnosis को असरदार HIV treatment की नींव मानकर सवाल बन
+
+632
+00:44:57,883 --> 00:45:02,847
+सकता है। Answer में सही पहचान को इलाज की पहली सीढ़ी बताकर अपनी बात रखिए।
+
+633
+00:45:02,847 --> 00:45:08,256
+अब इसी विषय के PYQ और FQ। Previous year and possible questions. PYQ,
+
+634
+00:45:08,256 --> 00:45:12,656
+Prelims, in English: No direct PYQ. Nearest:
+
+635
+00:45:12,656 --> 00:45:15,781
+UPSC CSE Mains twenty fifteen, GS two:
+
+636
+00:45:15,781 --> 00:45:19,777
+The Public health system has limitations in providing universal health coverage.
+
+637
+00:45:19,777 --> 00:45:24,025
+Do you think that the private sector can help in bridging the gap?
+
+638
+00:45:24,025 --> 00:45:29,337
+What other viable alternatives do you suggest? PYQ, Mains, in English:
+
+639
+00:45:29,337 --> 00:45:34,897
+No direct PYQ. Nearest: UPSC CSE Mains twenty fifteen, GS two:
+
+640
+00:45:34,897 --> 00:45:39,117
+The Public health system has limitations in providing universal health coverage.
+
+641
+00:45:39,117 --> 00:45:42,177
+Do you think that the private sector can help in bridging the gap?
+
+642
+00:45:42,177 --> 00:45:46,997
+What other viable alternatives do you suggest? FQ, Prelims, in English:
+
+643
+00:45:46,997 --> 00:45:50,537
+With reference to HIV two, which one of the following statements is correct?
+
+644
+00:45:50,537 --> 00:45:56,384
+option a, It accounts for about ninety five percent of HIV cases worldwide option b,
+
+645
+00:45:56,384 --> 00:46:00,482
+It usually has a higher viral load than HIV one option c,
+
+646
+00:46:00,482 --> 00:46:03,526
+Tests designed for HIV one may miss it option d,
+
+647
+00:46:03,526 --> 00:46:08,169
+It is found only in West Africa Answer: option c FQ, Mains, in English:
+
+648
+00:46:08,169 --> 00:46:12,673
+Accurate diagnosis is the first step of any disease control programme.
+
+649
+00:46:12,673 --> 00:46:17,465
+Discuss the significance of type specific HIV testing for India HIV response.
+
+650
+00:46:17,465 --> 00:46:23,142
+Answer in one hundred fifty words, ten marks. तेरहवाँ topic,
+
+651
+00:46:23,142 --> 00:46:27,379
+science and technology, genetics and health: Primary Ciliary Dyskinesia,
+
+652
+00:46:27,379 --> 00:46:29,655
+जब शरीर की छोटी झाड़ुएँ रुक जाएँ।
+
+653
+00:46:29,655 --> 00:46:33,961
+Harvard Medical School और म्यूंस्टर के एक बच्चों के hospital के researchers ने
+
+654
+00:46:33,961 --> 00:46:38,125
+Primary Ciliary Dyskinesia, यानी PCD से जुड़े दो और genes खोजे हैं,
+
+655
+00:46:38,125 --> 00:46:44,031
+जो एक rare genetic disorder है। Figures देखिए। पचास plus, यानी genes linked। दो,
+
+656
+00:46:44,031 --> 00:46:48,835
+यानी new genes found। about half, यानी cases with organ shift। और zero,
+
+657
+00:46:48,835 --> 00:46:53,111
+यानी cure so far। Illustration में चार steps हैं: पहला, healthy cilia,
+
+658
+00:46:53,111 --> 00:46:56,965
+beat to move mucus out; दूसरा, faulty genes, पचास plus genes,
+
+659
+00:46:56,965 --> 00:47:02,813
+E C T two L और D Z A N K one; तीसरा, mucus stays, cough, infections;
+
+660
+00:47:02,813 --> 00:47:06,334
+और चौथा, lasting damage, bronchiectasis, infertility। नीचे care,
+
+661
+00:47:06,334 --> 00:47:11,310
+screened by nasal nitric oxide, no cure yet। Key terms: cilia,
+
+662
+00:47:11,310 --> 00:47:17,029
+यानी hair like cell structures। Bronchiectasis, यानी damaged, widened airways।
+
+663
+00:47:17,029 --> 00:47:22,721
+और autosomal recessive, यानी two faulty copies needed। अब चार cards।
+
+664
+00:47:22,721 --> 00:47:27,943
+पहला card, cilia: hair like, move mucus, और clear germs।
+
+665
+00:47:27,943 --> 00:47:33,563
+दूसरा card, cause: पचास plus genes, autosomal recessive, और E C T two L,
+
+666
+00:47:33,563 --> 00:47:38,925
+D Z A N K one। तीसरा card, effects: wet cough, bronchiectasis,
+
+667
+00:47:38,925 --> 00:47:44,863
+और infertility। चौथा card, care: nasal NO test, genetic test, और no cure।
+
+668
+00:47:44,863 --> 00:47:50,239
+Prelims hook, in English: PCD: cilia disorder; fifty and genes; autosomal recessive;
+
+669
+00:47:50,239 --> 00:47:54,570
+E C T two L, D Z A N K one; nasal NO test; no cure.
+
+670
+00:47:54,570 --> 00:47:58,967
+यानी PCD cilia का disorder है, पचास से ज़्यादा genes इससे जुड़े हैं,
+
+671
+00:47:58,967 --> 00:48:04,021
+ये आम तौर पर autosomal recessive है, नए genes E C T two L और D Z A N K one हैं,
+
+672
+00:48:04,021 --> 00:48:09,361
+nasal nitric oxide test से screening होती है, और इसका कोई cure नहीं है। Mains angle,
+
+673
+00:48:09,361 --> 00:48:11,681
+in English: Rare diseases, early diagnosis,
+
+674
+00:48:11,681 --> 00:48:16,221
+genetic testing and affordable long term care. यानी Mains में rare diseases,
+
+675
+00:48:16,221 --> 00:48:21,701
+early diagnosis, genetic testing और सस्ती long term care पर सवाल बन सकता है।
+
+676
+00:48:21,701 --> 00:48:27,180
+Answer में जल्दी पहचान, सस्ती जाँच और लंबे इलाज की ज़रूरत को जोड़िए।
+
+677
+00:48:27,180 --> 00:48:30,171
+अब इसी विषय के PYQ और FQ।
+
+678
+00:48:30,171 --> 00:48:35,170
+Previous year and possible questions. PYQ, Prelims, in English:
+
+679
+00:48:35,170 --> 00:48:41,021
+No direct PYQ. Nearest: UPSC CSE Prelims twenty nineteen:
+
+680
+00:48:41,021 --> 00:48:45,634
+What is Cas nine protein that is often mentioned in news? option a,
+
+681
+00:48:45,634 --> 00:48:49,389
+A molecular scissors used in targeted gene editing option b,
+
+682
+00:48:49,389 --> 00:48:53,937
+A biosensor used in the accurate detection of pathogens in patients option c,
+
+683
+00:48:53,937 --> 00:48:57,031
+A gene that makes plants pest resistant option d,
+
+684
+00:48:57,031 --> 00:49:01,842
+A herbicidal substance synthesized in genetically modified crops PYQ, Mains,
+
+685
+00:49:01,842 --> 00:49:04,929
+in English: No direct PYQ. Nearest:
+
+686
+00:49:04,929 --> 00:49:08,077
+UPSC CSE Prelims twenty nineteen:
+
+687
+00:49:08,077 --> 00:49:12,824
+What is Cas nine protein that is often mentioned in news? option a,
+
+688
+00:49:12,824 --> 00:49:16,382
+A molecular scissors used in targeted gene editing option b,
+
+689
+00:49:16,382 --> 00:49:20,695
+A biosensor used in the accurate detection of pathogens in patients option c,
+
+690
+00:49:20,695 --> 00:49:23,745
+A gene that makes plants pest resistant option d,
+
+691
+00:49:23,745 --> 00:49:28,794
+A herbicidal substance synthesized in genetically modified crops FQ, Prelims,
+
+692
+00:49:28,794 --> 00:49:33,251
+in English: Primary Ciliary Dyskinesia, recently in the news, mainly affects:
+
+693
+00:49:33,251 --> 00:49:37,705
+option a, the clotting of blood option b, the movement of cilia option c,
+
+694
+00:49:37,705 --> 00:49:42,376
+the production of insulin option d, the absorption of iron Answer: option b FQ,
+
+695
+00:49:42,376 --> 00:49:43,844
+Mains, in English:
+
+696
+00:49:43,844 --> 00:49:48,085
+Rare genetic disorders pose special challenges for diagnosis and care in India.
+
+697
+00:49:48,085 --> 00:49:51,893
+Discuss with reference to recent research on Primary Ciliary Dyskinesia.
+
+698
+00:49:51,893 --> 00:49:56,766
+Answer in one hundred fifty words, ten marks. चौदहवाँ topic,
+
+699
+00:49:56,766 --> 00:50:01,273
+internal security, cyber security: CyberEx दो हज़ार छब्बीस,
+
+700
+00:50:01,273 --> 00:50:06,647
+अगले cyber attack की तैयारी का drill। Headquarters Integrated Defence Staff,
+
+701
+00:50:06,647 --> 00:50:12,637
+यानी HQ IDS के तहत बारह दिन की Joint Cyber Exercise, CyberEx दो हज़ार छब्बीस,
+
+702
+00:50:12,637 --> 00:50:17,021
+New दिल्ली में तीस November दो हज़ार छब्बीस को शुरू हुई। Figures देखिए।
+
+703
+00:50:17,021 --> 00:50:21,316
+बारह days, यानी duration। एक सौ बीस plus, यानी participants।
+
+704
+00:50:21,316 --> 00:50:25,834
+तीस November से ग्यारह December, यानी dates। और HQ IDS, यानी organiser।
+
+705
+00:50:25,834 --> 00:50:30,967
+Illustration में बीच में CyberEx दो हज़ार छब्बीस, और चारों तरफ़: under HQ IDS;
+
+706
+00:50:30,967 --> 00:50:35,365
+तीस November से ग्यारह December दो हज़ार छब्बीस; एक सौ बीस plus participants;
+
+707
+00:50:35,365 --> 00:50:40,372
+और simulated cyber attacks। नीचे aim, inter agency coordination and shared SOPs।
+
+708
+00:50:40,372 --> 00:50:43,451
+Key terms: HQ IDS, यानी Integrated Defence Staff। SOP,
+
+709
+00:50:43,451 --> 00:50:46,672
+यानी standard operating procedure। और hybrid threat,
+
+710
+00:50:46,672 --> 00:50:50,917
+यानी mixed cyber and other attacks। अब चार cards। पहला card, about: multi phased,
+
+711
+00:50:50,917 --> 00:50:56,604
+national level, और HQ IDS। दूसरा card, who: एक सौ बीस plus participants,
+
+712
+00:50:56,604 --> 00:51:01,854
+national agencies, और defence domain। तीसरा card, how: training sessions,
+
+713
+00:51:01,854 --> 00:51:06,448
+hands on drills, और simulated attacks। चौथा card, gains:
+
+714
+00:51:06,448 --> 00:51:11,208
+inter agency SOPs, critical infrastructure, और cyber workforce। Prelims hook,
+
+715
+00:51:11,208 --> 00:51:15,024
+in English: CyberEx twenty twenty six: HQ IDS; thirty Nov,
+
+716
+00:51:15,024 --> 00:51:18,948
+eleven Dec twenty twenty six; one hundred twenty and participants;
+
+717
+00:51:18,948 --> 00:51:24,148
+simulated threats; SOPs. यानी CyberEx दो हज़ार छब्बीस HQ IDS के तहत है,
+
+718
+00:51:24,148 --> 00:51:28,231
+तीस November से ग्यारह December दो हज़ार छब्बीस तक चलेगा,
+
+719
+00:51:28,231 --> 00:51:30,602
+इसमें एक सौ बीस से ज़्यादा participants हैं,
+
+720
+00:51:30,602 --> 00:51:35,503
+real जैसे simulated threats पर drill होती है, और SOPs एक जैसे किए जाते हैं।
+
+721
+00:51:35,503 --> 00:51:36,748
+Mains angle, in English:
+
+722
+00:51:36,748 --> 00:51:40,827
+Jointness and inter agency drills as the core of national cyber defence.
+
+723
+00:51:40,827 --> 00:51:45,443
+यानी Mains में jointness और inter agency drills को national cyber defence का आधार
+
+724
+00:51:45,443 --> 00:51:46,697
+मानकर सवाल बन सकता है।
+
+725
+00:51:46,697 --> 00:51:52,094
+Answer में सेना और civilian agencies के बीच coordination की ज़रूरत पर ज़ोर दीजिए।
+
+726
+00:51:52,094 --> 00:51:57,247
+अब इसी विषय के PYQ और FQ। Previous year and possible questions.
+
+727
+00:51:57,247 --> 00:52:02,651
+PYQ, Prelims, in English: No direct PYQ. Nearest:
+
+728
+00:52:02,651 --> 00:52:05,264
+UPSC CSE Mains twenty fifteen, GS three:
+
+729
+00:52:05,264 --> 00:52:09,125
+Considering the threats cyberspace poses for the country,
+
+730
+00:52:09,125 --> 00:52:12,271
+India needs a Digital Armed Force to prevent crimes.
+
+731
+00:52:12,271 --> 00:52:14,829
+Critically evaluate the National Cyber Security Policy,
+
+732
+00:52:14,829 --> 00:52:19,758
+twenty thirteen outlining the challenges perceived in its effective implementation.
+
+733
+00:52:19,758 --> 00:52:24,239
+PYQ, Mains, in English: UPSC CSE Mains twenty fifteen, GS three:
+
+734
+00:52:24,239 --> 00:52:27,843
+Considering the threats cyberspace poses for the country,
+
+735
+00:52:27,843 --> 00:52:30,622
+India needs a Digital Armed Force to prevent crimes.
+
+736
+00:52:30,622 --> 00:52:33,093
+Critically evaluate the National Cyber Security Policy,
+
+737
+00:52:33,093 --> 00:52:37,707
+twenty thirteen outlining the challenges perceived in its effective implementation.
+
+738
+00:52:37,707 --> 00:52:42,649
+FQ, Prelims, in English: CyberEx twenty twenty six,
+
+739
+00:52:42,649 --> 00:52:45,869
+a joint cyber exercise recently held in New दिल्ली,
+
+740
+00:52:45,869 --> 00:52:50,082
+was organised under the aegis of: option a, CERT In option b,
+
+741
+00:52:50,082 --> 00:52:52,998
+National Security Council Secretariat option c,
+
+742
+00:52:52,998 --> 00:52:55,760
+Headquarters Integrated Defence Staff option d,
+
+743
+00:52:55,760 --> 00:53:00,425
+Defence Research and Development Organisation Answer: option c FQ, Mains,
+
+744
+00:53:00,425 --> 00:53:03,048
+in English: Cyberspace is now a domain of warfare.
+
+745
+00:53:03,048 --> 00:53:06,960
+Discuss how joint exercises can strengthen India cyber preparedness.
+
+746
+00:53:06,960 --> 00:53:12,698
+Answer in one hundred fifty words, ten marks. पंद्रहवाँ topic, Indian economy,
+
+747
+00:53:12,698 --> 00:53:16,494
+growth and economic data: Index of Services Production,
+
+748
+00:53:16,494 --> 00:53:18,818
+services sector की monthly नब्ज़।
+
+749
+00:53:18,818 --> 00:53:24,220
+MoSPI ने September दो हज़ार छब्बीस के लिए trial basis पर India का पहला Overall Index
+
+750
+00:53:24,220 --> 00:53:27,456
+of Services Production, यानी ISP जारी किया,
+
+751
+00:53:27,456 --> 00:53:30,548
+जिसमें year on year आठ point छह percent growth दिखी,
+
+752
+00:53:30,548 --> 00:53:36,072
+और base year दो हज़ार चौबीस से पच्चीस है। Figures देखिए। आठ point छह percent,
+
+753
+00:53:36,072 --> 00:53:41,126
+यानी growth, September दो हज़ार छब्बीस। एक सौ सत्ताईस point सात,
+
+754
+00:53:41,126 --> 00:53:46,689
+यानी overall ISP। बाईस, यानी sub sectors। और अठहत्तर point चार percent,
+
+755
+00:53:46,689 --> 00:53:48,581
+यानी share of services GVA।
+
+756
+00:53:48,581 --> 00:53:53,013
+Illustration में बीच में overall ISP एक सौ सत्ताईस point सात, और चारों तरफ़:
+
+757
+00:53:53,013 --> 00:53:55,534
+growth आठ point छह percent; बाईस sub sectors;
+
+758
+00:53:55,534 --> 00:53:59,561
+अठहत्तर point चार percent of services GVA;
+
+759
+00:53:59,561 --> 00:54:03,110
+और base year दो हज़ार चौबीस से पच्चीस। नीचे top segment,
+
+760
+00:54:03,110 --> 00:54:07,364
+Administrative and Support Services grew छब्बीस point दो percent। Key terms: ISP,
+
+761
+00:54:07,364 --> 00:54:11,719
+यानी services output index। GVA, यानी Gross Value Added। और base year,
+
+762
+00:54:11,719 --> 00:54:15,779
+यानी reference year equal to hundred। अब चार cards। पहला card, index: monthly,
+
+763
+00:54:15,779 --> 00:54:20,339
+services IIP, और MoSPI, NSO। दूसरा card, coverage: बाईस sub sectors,
+
+764
+00:54:20,339 --> 00:54:25,219
+अठहत्तर point चार percent of GVA, और base दो हज़ार चौबीस से पच्चीस। तीसरा card,
+
+765
+00:54:25,219 --> 00:54:29,841
+September: एक सौ सत्ताईस point सात, plus आठ point छह percent,
+
+766
+00:54:29,841 --> 00:54:34,649
+बाईस में से बीस बढ़े, और Administrative and Support छब्बीस point दो percent।
+
+767
+00:54:34,649 --> 00:54:39,711
+चौथा card, limits: trial basis, provisional data, और some services left out।
+
+768
+00:54:39,711 --> 00:54:44,815
+Prelims hook, in English: ISP: MoSPI trial; base twenty twenty four to twenty five;
+
+769
+00:54:44,815 --> 00:54:49,679
+twenty two sub sectors, seventy eight point four percent of GVA;
+
+770
+00:54:49,679 --> 00:54:53,384
+Sept twenty twenty six at one hundred twenty seven point seven,
+
+771
+00:54:53,384 --> 00:54:57,886
+plus eight point six percent. यानी ISP MoSPI और NSO का trial index है,
+
+772
+00:54:57,886 --> 00:55:00,171
+base year दो हज़ार चौबीस से पच्चीस है,
+
+773
+00:55:00,171 --> 00:55:03,331
+July दो हज़ार छब्बीस में उन्नीस sub sectors से शुरू हुआ,
+
+774
+00:55:03,331 --> 00:55:07,906
+अब बाईस sub sectors और services GVA का अठहत्तर point चार percent cover करता है,
+
+775
+00:55:07,906 --> 00:55:11,727
+और September दो हज़ार छब्बीस में ये एक सौ सत्ताईस point सात रहा,
+
+776
+00:55:11,727 --> 00:55:16,013
+आठ point छह percent growth के साथ। Mains angle, in English: Better,
+
+777
+00:55:16,013 --> 00:55:17,894
+timelier data for a services led economy.
+
+778
+00:55:17,894 --> 00:55:23,661
+यानी Mains में services led economy के लिए बेहतर और समय पर data पर सवाल बन सकता है।
+
+779
+00:55:23,661 --> 00:55:27,641
+Answer में बेहतर data से बेहतर policy की बात उदाहरण के साथ लिखिए।
+
+780
+00:55:27,641 --> 00:55:33,342
+अब इसी विषय के PYQ और FQ। Previous year and possible questions.
+
+781
+00:55:33,342 --> 00:55:38,760
+PYQ, Prelims, in English: No direct PYQ. Nearest:
+
+782
+00:55:38,760 --> 00:55:43,635
+UPSC CSE Prelims twenty fifteen: In the Index of Eight Core Industries,
+
+783
+00:55:43,635 --> 00:55:46,852
+which one of the following is given the highest weight? option a,
+
+784
+00:55:46,852 --> 00:55:50,591
+Coal production option b, Electricity generation option c,
+
+785
+00:55:50,591 --> 00:55:54,952
+Fertilizer production option d, Steel production PYQ, Mains, in English:
+
+786
+00:55:54,952 --> 00:56:00,033
+No direct PYQ. Nearest: UPSC CSE Prelims twenty fifteen:
+
+787
+00:56:00,033 --> 00:56:02,062
+In the Index of Eight Core Industries,
+
+788
+00:56:02,062 --> 00:56:05,338
+which one of the following is given the highest weight? option a,
+
+789
+00:56:05,338 --> 00:56:08,962
+Coal production option b, Electricity generation option c,
+
+790
+00:56:08,962 --> 00:56:13,682
+Fertilizer production option d, Steel production FQ, Prelims, in English:
+
+791
+00:56:13,682 --> 00:56:18,250
+The trial Overall Index of Services Production ISP released by MoSPI uses which base
+
+792
+00:56:18,250 --> 00:56:22,037
+year? option a, twenty eleven to twelve option b,
+
+793
+00:56:22,037 --> 00:56:27,042
+twenty seventeen to eighteen option c, twenty twenty two to twenty three option d,
+
+794
+00:56:27,042 --> 00:56:32,387
+twenty twenty four to twenty five Answer: option d FQ, Mains, in English:
+
+795
+00:56:32,387 --> 00:56:37,729
+India services sector is its largest, yet it lacked a monthly output index.
+
+796
+00:56:37,729 --> 00:56:43,124
+Discuss the significance of the Index of Services Production for policymaking.
+
+797
+00:56:43,124 --> 00:56:48,493
+Answer in one hundred fifty words, ten marks. और अब GS Paper चार,
+
+798
+00:56:48,493 --> 00:56:54,434
+यानी ethics, integrity और aptitude। आज की news से चार values।
+
+799
+00:56:54,434 --> 00:56:59,198
+सोलहवाँ topic, ethics, values in public life: आज की news में ethics, fairness,
+
+800
+00:56:59,198 --> 00:57:03,494
+compassion और inclusion। आज की news, यानी gerrymandering का डर,
+
+801
+00:57:03,494 --> 00:57:07,143
+HIV का वो stigma जो कभी मरीज़ों को hospitals से दूर रखता था,
+
+802
+00:57:07,143 --> 00:57:09,871
+अपने घर लौटते evicted जेनु कुरुबा families,
+
+803
+00:57:09,871 --> 00:57:13,199
+और legislatures में women की कम हिस्सेदारी, ये सब fairness,
+
+804
+00:57:13,199 --> 00:57:18,485
+compassion और inclusion के सवाल उठाते हैं। Figures देखिए। चार, यानी news items। चार,
+
+805
+00:57:18,485 --> 00:57:22,509
+यानी values tested। उनचास percent versus चौदह percent, यानी women,
+
+806
+00:57:22,509 --> 00:57:27,198
+people versus MPs। और चालीस years, यानी since first HIV cases।
+
+807
+00:57:27,198 --> 00:57:32,011
+Illustration में चार boxes हैं: gerrymandering, fairness; HIV stigma, compassion;
+
+808
+00:57:32,011 --> 00:57:36,289
+जेनु कुरुबा, justice; और women in Parliament, inclusion। नीचे lesson,
+
+809
+00:57:36,289 --> 00:57:41,127
+fair rules must bind even those who make them। Key terms: fairness,
+
+810
+00:57:41,127 --> 00:57:46,792
+यानी impartial treatment। Compassion, यानी acting on others suffering। और inclusion,
+
+811
+00:57:46,792 --> 00:57:52,669
+यानी space for the left out। अब चार cards। पहला card, fairness: neutral boundaries,
+
+812
+00:57:52,669 --> 00:57:58,010
+rules bind rule makers, और transparency। दूसरा card, compassion: treat the shunned,
+
+813
+00:57:58,010 --> 00:58:02,393
+act when risky, और fight stigma। तीसरा card, justice: rights of the evicted,
+
+814
+00:58:02,393 --> 00:58:07,333
+consent, और dialogue। चौथा card, inclusion: voice for women, representation,
+
+815
+00:58:07,333 --> 00:58:11,853
+और attitude change। Prelims hook, in English: Ethics: fairness in boundaries,
+
+816
+00:58:11,853 --> 00:58:16,178
+compassion against stigma, justice for the displaced, inclusion of women.
+
+817
+00:58:16,178 --> 00:58:20,433
+यानी आज की news से चार values निकलती हैं, boundaries बनाने में fairness,
+
+818
+00:58:20,433 --> 00:58:25,073
+stigma के ख़िलाफ़ compassion, displaced लोगों के लिए justice, और women का inclusion।
+
+819
+00:58:25,073 --> 00:58:28,587
+Mains angle, in English: Values that make democracy,
+
+820
+00:58:28,587 --> 00:58:34,140
+health care and conservation just and humane. यानी Mains में democracy,
+
+821
+00:58:34,140 --> 00:58:39,095
+health care और conservation को न्यायपूर्ण और मानवीय बनाने वाली values पर सवाल बन
+
+822
+00:58:39,095 --> 00:58:44,144
+सकता है। Answer में आज की news से एक उदाहरण लेकर अपनी बात साबित कीजिए।
+
+823
+00:58:44,144 --> 00:58:49,309
+अब इसी विषय के PYQ और FQ। Previous year and possible questions.
+
+824
+00:58:49,309 --> 00:58:53,882
+PYQ, Prelims, in English: No direct PYQ. Nearest:
+
+825
+00:58:53,882 --> 00:58:59,769
+UPSC CSE Mains twenty thirteen, GS four: What is meant by crisis of conscience?
+
+826
+00:58:59,769 --> 00:59:04,222
+Narrate one incident in your life when you were faced with such a crisis and how you
+
+827
+00:59:04,222 --> 00:59:09,701
+resolved the same. PYQ, Mains, in English: UPSC CSE Mains twenty thirteen,
+
+828
+00:59:09,701 --> 00:59:13,013
+GS four: What is meant by crisis of conscience?
+
+829
+00:59:13,013 --> 00:59:17,207
+Narrate one incident in your life when you were faced with such a crisis and how you
+
+830
+00:59:17,207 --> 00:59:20,378
+resolved the same. FQ, Prelims, in English:
+
+831
+00:59:20,378 --> 00:59:24,260
+A doctor treats patients whom other hospitals refuse because of social stigma.
+
+832
+00:59:24,260 --> 00:59:28,852
+Which value does this most directly show? option a,
+
+833
+00:59:28,852 --> 00:59:34,248
+Neutrality option b, Compassion option c, Efficiency option d, Objectivity Answer:
+
+834
+00:59:34,248 --> 00:59:40,045
+option b FQ, Mains, in English: Fair rules must bind even those who make them.
+
+835
+00:59:40,045 --> 00:59:43,893
+Discuss this statement with reference to the redrawing of electoral boundaries.
+
+836
+00:59:43,893 --> 00:59:49,004
+Answer in one hundred fifty words, ten marks. अब revision checklist,
+
+837
+00:59:49,004 --> 00:59:52,349
+part एक। एल नीनो, trade winds कमज़ोर,
+
+838
+00:59:52,349 --> 00:59:57,811
+ONI plus शून्य point पाँच degree Celsius, very strong plus दो degree Celsius से ऊपर,
+
+839
+00:59:57,811 --> 01:00:02,459
+May दो हज़ार सत्ताईस तक। जेनु कुरुबा, honey gatherers, PVTG,
+
+840
+01:00:02,459 --> 01:00:06,932
+नागरहोले Tiger Reserve दो हज़ार सात, FRA दो हज़ार छह। Women,
+
+841
+01:00:06,932 --> 01:00:10,288
+आबादी में उनचास percent, Parliament में चौदह percent,
+
+842
+01:00:10,288 --> 01:00:15,196
+दो हज़ार चौबीस में पचहत्तर MPs, IPU rank एक सौ बावन। Philippines,
+
+843
+01:00:15,196 --> 01:00:20,955
+सात हज़ार छह सौ इकतालीस islands, मनीला, माउंट आपो दो हज़ार नौ सौ चौवन metre,
+
+844
+01:00:20,955 --> 01:00:26,109
+ASEAN Chair दो हज़ार छब्बीस। Revision checklist, part दो।
+
+845
+01:00:26,109 --> 01:00:31,836
+Gerrymandering, अठारह सौ बारह, एल्ब्रिज गेरी, packing, cracking, hijacking,
+
+846
+01:00:31,836 --> 01:00:36,726
+kidnapping। Delimitation Bill, लोकसभा आठ सौ पचास,
+
+847
+01:00:36,726 --> 01:00:42,341
+State shares दो हज़ार इक्यावन तक freeze, women को पंद्रह साल के लिए तैंतीस percent।
+
+848
+01:00:42,341 --> 01:00:47,152
+HIV, चेन्नई उन्नीस सौ छियासी, prevalence शून्य point दो शून्य percent,
+
+849
+01:00:47,152 --> 01:00:52,823
+चौरानवे point तीन, बानवे point दो, छियानवे point आठ। DSRB, नौ founders,
+
+850
+01:00:52,823 --> 01:00:58,558
+HQ Canada, एक सौ billion euro। GTS, दसवाँ edition, theme प्रवाह।
+
+851
+01:00:58,558 --> 01:01:04,368
+Revision checklist, part तीन। Feed crisis, maize छब्बीस point एक million tonnes,
+
+852
+01:01:04,368 --> 01:01:09,280
+soyabean दस point दो million tonnes, toned milk चौवन से बासठ रुपये,
+
+853
+01:01:09,280 --> 01:01:14,313
+sorghum duty पचास percent। ElectrolyteGPT, ग्यारह million molecules,
+
+854
+01:01:14,313 --> 01:01:18,017
+ACC PLI पचास में से एक point चार gigawatt hour,
+
+855
+01:01:18,017 --> 01:01:22,981
+दो हज़ार आठ सौ चौदह करोड़ रुपये की scheme। HIV two, lower viral load,
+
+856
+01:01:22,981 --> 01:01:28,320
+ICMR नितवार का PCR test। Revision checklist, part चार।
+
+857
+01:01:28,320 --> 01:01:31,418
+PCD, cilia, पचास से ज़्यादा genes,
+
+858
+01:01:31,418 --> 01:01:36,391
+E C T two L और D Z A N K one, nasal nitric oxide test।
+
+859
+01:01:36,391 --> 01:01:41,379
+CyberEx दो हज़ार छब्बीस, HQ IDS, तीस November से ग्यारह December,
+
+860
+01:01:41,379 --> 01:01:44,158
+एक सौ बीस से ज़्यादा participants। ISP, base दो हज़ार चौबीस से पच्चीस,
+
+861
+01:01:44,158 --> 01:01:47,731
+बाईस sub sectors,
+
+862
+01:01:47,731 --> 01:01:52,641
+अठहत्तर point चार percent GVA, September एक सौ सत्ताईस point सात,
+
+863
+01:01:52,641 --> 01:01:58,056
+plus आठ point छह percent। और ethics, fairness, compassion, justice और inclusion।
+
+864
+01:01:58,056 --> 01:01:59,692
+तो आज के लिए इतना ही। आज रात prelims hooks revise कीजिए,
+
+865
+01:01:59,692 --> 01:02:04,926
+और किसी एक Mains angle पर डेढ़ सौ words में answer लिखने की कोशिश कीजिए।
+
+866
+01:02:04,926 --> 01:02:09,446
+प्रेप राशन के Daily Current Affairs राशन के साथ बने रहिए।
+
+867
+01:02:09,446 --> 01:02:13,004
+आज की PDF टेलीग्राम पर free मिलेगी, link description में। Thank you,
+
+868
+01:02:13,004 --> 01:02:14,022
+और कल फिर मिलते हैं।
+

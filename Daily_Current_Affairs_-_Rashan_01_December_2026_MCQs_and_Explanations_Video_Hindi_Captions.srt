@@ -1,0 +1,2828 @@
+1
+00:00:00,000 --> 00:00:05,323
+नमस्ते students. प्रेप राशन के Daily Current Affairs राशन में आपका स्वागत है।
+
+2
+00:00:05,323 --> 00:00:09,808
+ये एक December दो हज़ार छब्बीस के अड़तालीस MCQs के explanations हैं,
+
+3
+00:00:09,808 --> 00:00:14,033
+हर topic पर तीन level. हर सवाल पहले वैसे ही पढ़ेंगे जैसा लिखा है,
+
+4
+00:00:14,033 --> 00:00:17,817
+फिर उसका मतलब समझेंगे, और फिर सही जवाब और उसकी key reason.
+
+5
+00:00:17,817 --> 00:00:22,674
+तो अपनी answer sheet निकालिए, और शुरू करते हैं। Question number one. The Concept.
+
+6
+00:00:22,674 --> 00:00:24,031
+You ought to answer.
+
+7
+00:00:24,031 --> 00:00:29,084
+Which one of the following best explains why the upwelling of cold water off the
+
+8
+00:00:29,084 --> 00:00:33,336
+coast of पेरू is suppressed during an El Niño event? Option A,
+
+9
+00:00:33,336 --> 00:00:38,249
+The easterly trade winds strengthen and pull deep water to the surface. Option B,
+
+10
+00:00:38,249 --> 00:00:43,111
+A positive Indian Ocean Dipole cools the eastern Pacific Ocean. Option C,
+
+11
+00:00:43,111 --> 00:00:45,066
+The trade winds weaken or reverse,
+
+12
+00:00:45,066 --> 00:00:49,549
+so warm surface water spreads east and caps the coast. Option D,
+
+13
+00:00:49,549 --> 00:00:53,196
+The southwest monsoon pushes cold water away from South America.
+
+14
+00:00:53,196 --> 00:00:55,903
+यानी सवाल एल नीनो के पीछे के concept पर है,
+
+15
+00:00:55,903 --> 00:00:59,419
+और चारों options में से सबसे सही explanation चुनना है।
+
+16
+00:00:59,419 --> 00:01:02,103
+सही जवाब है ऑप्शन सी।
+
+17
+00:01:02,103 --> 00:01:06,576
+एल नीनो में easterly trade winds कमज़ोर हो जाती हैं या उलटी चलती हैं,
+
+18
+00:01:06,576 --> 00:01:12,410
+तो गरम पानी पूरब की ओर फैल जाता है और पेरू के तट पर ठंडे पानी का upwelling रुक जाता
+
+19
+00:01:12,410 --> 00:01:17,888
+है। Stronger trade winds से upwelling बढ़ता है, घटता नहीं। Question number two.
+
+20
+00:01:17,888 --> 00:01:22,414
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+21
+00:01:22,414 --> 00:01:25,395
+With reference to the El Niño Southern Oscillation ENSO,
+
+22
+00:01:25,395 --> 00:01:28,184
+consider the following statements: Statement one:
+
+23
+00:01:28,184 --> 00:01:32,870
+El Niño events recur every two to seven years and usually peak between November and
+
+24
+00:01:32,870 --> 00:01:34,287
+January. Statement two:
+
+25
+00:01:34,287 --> 00:01:38,477
+The Oceanic Niño Index is based on sea surface temperature anomalies in the Niño
+
+26
+00:01:38,477 --> 00:01:40,767
+three point four region. Statement three:
+
+27
+00:01:40,767 --> 00:01:44,898
+An event with a temperature anomaly above plus one point five degrees Celsius is
+
+28
+00:01:44,898 --> 00:01:48,814
+called a strong El Niño. Which of the statements given above is or are correct?
+
+29
+00:01:48,814 --> 00:01:54,124
+Option A, one only. Option B, one and three only. Option C, two and three only.
+
+30
+00:01:54,124 --> 00:01:56,042
+Option D, one. two and three.
+
+31
+00:01:56,042 --> 00:02:02,111
+यानी एल नीनो पर तीन statements हैं,
+
+32
+00:02:02,111 --> 00:02:04,126
+और सही statements का code चुनना है। सही जवाब है ऑप्शन डी,
+
+33
+00:02:04,176 --> 00:02:07,863
+एल नीनो हर दो से सात साल में आता है और November से January में peak करता है,
+
+34
+00:02:07,863 --> 00:02:08,886
+ONI नीनो तीन point चार region पर based है,
+
+35
+00:02:08,886 --> 00:02:12,472
+और plus एक point पाँच degree Celsius से ऊपर strong एल नीनो कहलाता है।
+
+36
+00:02:12,472 --> 00:02:14,900
+Question number three. The UPSC Expert. Got it right?
+
+37
+00:02:14,900 --> 00:02:16,288
+Challenge three friends to beat you.
+
+38
+00:02:16,288 --> 00:02:29,400
+Consider the following statements about the effects of a strong El Niño:
+
+39
+00:02:29,400 --> 00:02:30,466
+Statement one:
+
+40
+00:02:30,466 --> 00:02:35,108
+Warm water and rain clouds shift eastward across the equatorial Pacific.
+
+41
+00:02:35,108 --> 00:02:36,187
+Statement two:
+
+42
+00:02:36,187 --> 00:02:40,838
+Australia and Southeast Asia face a higher risk of drought and wildfires.
+
+43
+00:02:40,838 --> 00:02:41,940
+Statement three:
+
+44
+00:02:41,940 --> 00:02:45,977
+Ocean heat released into the air raises global temperatures for a while.
+
+45
+00:02:45,977 --> 00:02:50,942
+Statement four: A strong El Niño by itself decides whether India monsoon fails.
+
+46
+00:02:50,942 --> 00:02:56,112
+How many of the statements given above are correct? Option A, only one. Option B,
+
+47
+00:02:56,112 --> 00:03:01,012
+only two. Option C, only three. Option D, all four.
+
+48
+00:03:01,012 --> 00:03:06,202
+यानी एल नीनो पर चार statements हैं, और गिनना है कि कितने सही हैं।
+
+49
+00:03:06,202 --> 00:03:11,800
+सही जवाब है ऑप्शन सी, यानी तीन statements सही हैं। गरम पानी पूरब जाता है,
+
+50
+00:03:11,800 --> 00:03:14,318
+Australia में drought का ख़तरा बढ़ता है,
+
+51
+00:03:14,318 --> 00:03:18,480
+और global temperature कुछ समय के लिए बढ़ता है। पर चौथा गलत है,
+
+52
+00:03:18,480 --> 00:03:21,808
+India का monsoon अकेले एल नीनो से तय नहीं होता,
+
+53
+00:03:21,808 --> 00:03:27,466
+Indian Ocean Dipole भी असर डालता है। Question number four. The Concept.
+
+54
+00:03:27,466 --> 00:03:28,938
+You ought to answer.
+
+55
+00:03:28,938 --> 00:03:33,577
+Identify the community on the basis of the following information: Clue one:
+
+56
+00:03:33,577 --> 00:03:36,159
+Its name means honey gatherers. Clue two:
+
+57
+00:03:36,159 --> 00:03:40,309
+It is one of the two Particularly Vulnerable Tribal Groups of कर्नाटक,
+
+58
+00:03:40,309 --> 00:03:42,839
+the other being the कोरगा. Clue three:
+
+59
+00:03:42,839 --> 00:03:47,867
+Its people live in forest hamlets called हाडी, each led by a यजमान. Option A,
+
+60
+00:03:47,867 --> 00:03:53,850
+सोलिगा. Option B, जेनु कुरुबा. Option C, कोरगा. Option D, बेट्टा कुरुबा.
+
+61
+00:03:53,850 --> 00:03:59,457
+यानी clues से पहचानना है कि ये कौन सा community है, और सही नाम चुनना है।
+
+62
+00:03:59,457 --> 00:04:05,130
+सही जवाब है ऑप्शन बी, जेनु कुरुबा। जेनु का मतलब honey है,
+
+63
+00:04:05,130 --> 00:04:09,024
+ये कोरगा के साथ कर्नाटक के दो PVTGs में से एक हैं,
+
+64
+00:04:09,024 --> 00:04:13,317
+और हाडी नाम की hamlets में रहते हैं, जिनका मुखिया यजमान होता है।
+
+65
+00:04:13,317 --> 00:04:19,297
+Clue में कोरगा को दूसरा बताया है, इसलिए वो जवाब नहीं हो सकता। Question number five.
+
+66
+00:04:19,297 --> 00:04:24,050
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+67
+00:04:24,050 --> 00:04:28,889
+Consider the following pairs, Term and Meaning in the context of the जेनु कुरुबा:
+
+68
+00:04:28,889 --> 00:04:34,170
+Pair one: हाडी, Forest hamlet. Pair two: यजमान, Head of the hamlet. Pair three:
+
+69
+00:04:34,170 --> 00:04:36,946
+कुमरी, Honey harvesting festival.
+
+70
+00:04:36,946 --> 00:04:41,148
+How many of the pairs given above are correctly matched? Option A, only one.
+
+71
+00:04:41,148 --> 00:04:45,061
+Option B, only two. Option C, all three. Option D, none.
+
+72
+00:04:45,061 --> 00:04:50,511
+यानी जेनु कुरुबा पर तीन pairs हैं, और गिनना है कि कितने सही match हुए हैं।
+
+73
+00:04:50,511 --> 00:04:55,829
+सही जवाब है ऑप्शन बी, यानी दो pairs सही हैं। हाडी यानी forest hamlet,
+
+74
+00:04:55,829 --> 00:05:00,388
+और यजमान यानी hamlet का मुखिया, ये दोनों सही हैं। पर कुमरी कोई festival नहीं,
+
+75
+00:05:00,388 --> 00:05:05,101
+बल्कि shifting cultivation है। Question number six.
+
+76
+00:05:05,101 --> 00:05:10,451
+The UPSC Expert. Got it right? Challenge three friends to beat you.
+
+77
+00:05:10,451 --> 00:05:14,577
+Consider the following information, Item and Category : Detail: Row one:
+
+78
+00:05:14,577 --> 00:05:20,258
+जेनु कुरुबा, Particularly Vulnerable Tribal Group, कर्नाटक. Row two: नागरहोले,
+
+79
+00:05:20,258 --> 00:05:24,586
+Tiger Reserve, Declared in nineteen eighty three. Row three: Forest Rights Act,
+
+80
+00:05:24,586 --> 00:05:29,658
+ग्राम सभा consent, twenty sixteen. Row four: जेनु नुडी, Indo Aryan dialect,
+
+81
+00:05:29,658 --> 00:05:34,239
+Close to मराठी. In how many of the above rows is the information correctly matched?
+
+82
+00:05:34,239 --> 00:05:39,814
+Option A, only one. Option B, only two. Option C, only three. Option D, all four.
+
+83
+00:05:39,814 --> 00:05:43,293
+यानी जेनु कुरुबा पर चार rows हैं, हर row में तीन बातें,
+
+84
+00:05:43,293 --> 00:05:48,463
+और गिनना है कि कितनी rows पूरी तरह सही हैं। सही जवाब है ऑप्शन ए,
+
+85
+00:05:48,463 --> 00:05:54,417
+यानी सिर्फ़ एक row सही है, पहली। नागरहोले उन्नीस सौ तिरासी में National Park बना,
+
+86
+00:05:54,417 --> 00:05:59,060
+Tiger Reserve दो हज़ार सात में। Forest Rights Act दो हज़ार छह का है,
+
+87
+00:05:59,060 --> 00:06:03,104
+दो हज़ार सोलह का नहीं। और जेनु नुडी Southern Dravidian dialect है,
+
+88
+00:06:03,104 --> 00:06:08,054
+जो कन्नड़ के क़रीब है। Question number seven. The Concept.
+
+89
+00:06:08,054 --> 00:06:12,876
+You ought to answer. In the twenty twenty four लोक सभा elections,
+
+90
+00:06:12,876 --> 00:06:16,989
+none of the two hundred seventy nine independent women candidates won.
+
+91
+00:06:16,989 --> 00:06:21,188
+Which one of the following does this most likely reflect? Option A,
+
+92
+00:06:21,188 --> 00:06:24,834
+The weight of money power and party support. Option B,
+
+93
+00:06:24,834 --> 00:06:29,453
+A legal bar on women contesting general unreserved seats. Option C,
+
+94
+00:06:29,453 --> 00:06:33,699
+A rule of the Inter Parliamentary Union against quotas. Option D,
+
+95
+00:06:33,699 --> 00:06:37,302
+A fall in the number of women candidates since nineteen fifty seven.
+
+96
+00:06:37,302 --> 00:06:40,941
+यानी सवाल legislatures में women के पीछे के concept पर है,
+
+97
+00:06:40,941 --> 00:06:45,221
+और चारों options में से सबसे सही explanation चुनना है।
+
+98
+00:06:45,221 --> 00:06:46,993
+सही जवाब है ऑप्शन ए।
+
+99
+00:06:46,993 --> 00:06:52,820
+Women candidates उन्नीस सौ सत्तावन में पैंतालीस से बढ़कर दो हज़ार चौबीस में आठ सौ हो
+
+100
+00:06:52,820 --> 00:06:56,949
+गईं, फिर भी दो सौ उन्यासी independent women में से कोई नहीं जीती।
+
+101
+00:06:56,949 --> 00:07:01,010
+इसका मतलब है कि money power और party support सबसे बड़ी रुकावट हैं,
+
+102
+00:07:01,010 --> 00:07:06,444
+कोई legal bar नहीं। Question number eight. The UPSC Prep Check.
+
+103
+00:07:06,444 --> 00:07:09,561
+Solve this and see where your preparation stands.
+
+104
+00:07:09,561 --> 00:07:13,440
+With reference to women representation in India legislatures,
+
+105
+00:07:13,440 --> 00:07:15,515
+consider the following statements: Statement one:
+
+106
+00:07:15,515 --> 00:07:19,362
+The one hundred and sixth Constitutional Amendment Act,
+
+107
+00:07:19,362 --> 00:07:23,345
+twenty twenty three provides one third reservation for women in the लोक सभा,
+
+108
+00:07:23,345 --> 00:07:26,625
+State Assemblies and the दिल्ली Assembly. Statement two:
+
+109
+00:07:26,625 --> 00:07:29,940
+Reservation under the one hundred and sixth Amendment took effect on its
+
+110
+00:07:29,940 --> 00:07:33,391
+commencement, without waiting for delimitation. Statement three:
+
+111
+00:07:33,391 --> 00:07:37,914
+Women make up about twenty seven percent of all MPs and MLAs taken together.
+
+112
+00:07:37,914 --> 00:07:41,717
+Which of the statements given above is or are correct? Option A, one and three only.
+
+113
+00:07:41,717 --> 00:07:46,933
+Option B, one only. Option C, two only. Option D, one.
+
+114
+00:07:46,933 --> 00:07:50,468
+two and three. यानी legislatures में women पर तीन statements हैं,
+
+115
+00:07:50,468 --> 00:07:55,201
+और सही statements का code चुनना है। सही जवाब है ऑप्शन बी,
+
+116
+00:07:55,201 --> 00:08:00,772
+यानी सिर्फ़ statement one। एक सौ छठा Amendment एक तिहाई reservation देता है,
+
+117
+00:08:00,772 --> 00:08:03,050
+पर ये delimitation के बाद लागू होगा।
+
+118
+00:08:03,050 --> 00:08:09,133
+और चार हज़ार छह सौ छियासठ MPs और MLAs में सिर्फ़ चार सौ चौंसठ women हैं,
+
+119
+00:08:09,133 --> 00:08:14,435
+यानी लगभग दस percent, सत्ताईस percent तो दुनिया का average है।
+
+120
+00:08:14,435 --> 00:08:18,569
+Question number nine. The UPSC Expert. Got it right?
+
+121
+00:08:18,569 --> 00:08:22,758
+Challenge three friends to beat you. Arrange the following in chronological order:
+
+122
+00:08:22,808 --> 00:08:27,434
+The one hundred and sixth Constitutional Amendment Act on reservation for women.
+
+123
+00:08:27,434 --> 00:08:32,016
+Item two: The लोक सभा with twenty two women MPs. Item three:
+
+124
+00:08:32,016 --> 00:08:35,452
+The लोक सभा with seventy eight women MPs. Item four:
+
+125
+00:08:35,452 --> 00:08:38,092
+The लोक सभा with seventy five women MPs.
+
+126
+00:08:38,092 --> 00:08:43,584
+Select the correct answer using the code given below: Option A, two. one. three.
+
+127
+00:08:43,584 --> 00:08:49,033
+four. Option B, two. three. one. four. Option C, two. three.
+
+128
+00:08:49,033 --> 00:08:53,150
+four. one. Option D, three. two. one. four.
+
+129
+00:08:53,150 --> 00:08:58,049
+यानी legislatures में women से जुड़ी चार बातों को समय के क्रम में लगाना है।
+
+130
+00:08:58,049 --> 00:09:03,461
+सही जवाब है ऑप्शन बी, यानी two. three. one. four.
+
+131
+00:09:03,461 --> 00:09:08,979
+पहली लोकसभा में बाईस women MPs थीं, दो हज़ार उन्नीस में अठहत्तर,
+
+132
+00:09:08,979 --> 00:09:12,082
+फिर दो हज़ार तेईस में एक सौ छठा Amendment आया,
+
+133
+00:09:12,082 --> 00:09:17,314
+और दो हज़ार चौबीस में पचहत्तर women MPs चुनी गईं। Question number ten.
+
+134
+00:09:17,314 --> 00:09:19,848
+The Concept. You ought to answer.
+
+135
+00:09:19,848 --> 00:09:24,774
+The Philippines faces frequent earthquakes and has active volcanoes such as मायोन.
+
+136
+00:09:24,774 --> 00:09:27,916
+Consider the following statements: Statement one:
+
+137
+00:09:27,916 --> 00:09:31,935
+The Philippines lies on the Pacific Ring of Fire. Statement two:
+
+138
+00:09:31,935 --> 00:09:34,141
+The Philippines lies within the Coral Triangle.
+
+139
+00:09:34,141 --> 00:09:39,369
+Which of the statements given above best explain or explains this? Option A,
+
+140
+00:09:39,369 --> 00:09:44,342
+one only. Option B, two only. Option C, Both one and two.
+
+141
+00:09:44,342 --> 00:09:48,468
+Option D, Neither one nor two. यानी Philippines पर दो statements हैं,
+
+142
+00:09:48,468 --> 00:09:53,347
+और सही statements का code चुनना है। सही जवाब है ऑप्शन ए,
+
+143
+00:09:53,347 --> 00:09:58,852
+यानी सिर्फ़ statement one explain करता है। Philippines Pacific Ring of Fire पर है,
+
+144
+00:09:58,852 --> 00:10:04,417
+इसलिए वहाँ भूकंप और मायोन जैसे volcanoes हैं। Coral Triangle वाली बात सही है,
+
+145
+00:10:04,417 --> 00:10:09,003
+पर वो volcanoes को explain नहीं करती। Question number eleven.
+
+146
+00:10:09,003 --> 00:10:14,580
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+147
+00:10:14,580 --> 00:10:20,408
+Match List one with List two, where List one is Feature and List two is Description:
+
+148
+00:10:20,408 --> 00:10:25,802
+A, लूज़ोन Strait. one, Capital on मनीला Bay. B, Mount आपो. two,
+
+149
+00:10:25,802 --> 00:10:31,685
+Sea passage between लूज़ोन and Taiwan. C, विसायस. three, The central island group.
+
+150
+00:10:31,685 --> 00:10:36,779
+D, मनीला. four, Highest peak, at two thousand nine hundred fifty four metres.
+
+151
+00:10:36,779 --> 00:10:42,385
+Select the correct answer using the code given below: Option A, A, two. B, three. C,
+
+152
+00:10:42,385 --> 00:10:48,023
+four. D, one. Option B, A, one. B, four. C, three. D,
+
+153
+00:10:48,023 --> 00:10:53,854
+two. Option C, A, two. B, four. C, three. D, one.
+
+154
+00:10:53,854 --> 00:10:59,033
+Option D, A, four. B, two. C, three. D, one.
+
+155
+00:10:59,033 --> 00:11:02,634
+यानी Philippines पर List one को List two से match करना है,
+
+156
+00:11:02,634 --> 00:11:06,953
+और सही code चुनना है। सही जवाब है ऑप्शन सी।
+
+157
+00:11:06,953 --> 00:11:10,468
+लूज़ोन Strait लूज़ोन और Taiwan के बीच का sea passage है,
+
+158
+00:11:10,468 --> 00:11:14,847
+माउंट आपो दो हज़ार नौ सौ चौवन metre के साथ सबसे ऊँची चोटी है,
+
+159
+00:11:14,847 --> 00:11:20,726
+विसायस बीच वाला island group है, और मनीला capital है। Question number twelve.
+
+160
+00:11:20,726 --> 00:11:26,251
+The UPSC Expert. Got it right? Challenge three friends to beat you.
+
+161
+00:11:26,251 --> 00:11:30,035
+Consider the following statements about the Philippines: Statement one:
+
+162
+00:11:30,035 --> 00:11:33,480
+It shares maritime boundaries with पलाऊ. Statement two:
+
+163
+00:11:33,480 --> 00:11:36,770
+It has no land border with any country. Statement three:
+
+164
+00:11:36,770 --> 00:11:40,469
+Filipino and English are its official languages. Statement four:
+
+165
+00:11:40,469 --> 00:11:42,642
+It is a founding member of ASEAN.
+
+166
+00:11:42,642 --> 00:11:47,472
+How many of the statements given above are correct? Option A, only one. Option B,
+
+167
+00:11:47,472 --> 00:11:50,929
+only two. Option C, only three. Option D, all four.
+
+168
+00:11:50,929 --> 00:11:55,661
+यानी Philippines पर चार statements हैं, और गिनना है कि कितने सही हैं।
+
+169
+00:11:55,661 --> 00:11:59,618
+सही जवाब है ऑप्शन डी, यानी चारों statements सही हैं।
+
+170
+00:11:59,618 --> 00:12:04,419
+Philippines की maritime boundary पलाऊ से मिलती है, इसकी कोई land border नहीं है,
+
+171
+00:12:04,419 --> 00:12:09,768
+Filipino और English official languages हैं, और ये ASEAN का founding member है।
+
+172
+00:12:09,768 --> 00:12:13,583
+Question number thirteen. The Concept. You ought to answer.
+
+173
+00:12:13,583 --> 00:12:18,059
+Which one of the following best explains why packing can reduce an opposing party
+
+174
+00:12:18,059 --> 00:12:20,482
+share of seats? Option A,
+
+175
+00:12:20,482 --> 00:12:25,334
+It spreads the opponent voters thinly across many seats so that they win nowhere.
+
+176
+00:12:25,334 --> 00:12:30,553
+Option B, It crowds the opponent voters into a few seats, wasting their extra votes.
+
+177
+00:12:30,553 --> 00:12:36,227
+Option C, It places two of the opponent sitting legislators in one seat. Option D,
+
+178
+00:12:36,227 --> 00:12:39,471
+It draws the opponent home out of his own constituency.
+
+179
+00:12:39,471 --> 00:12:42,305
+यानी सवाल gerrymandering के पीछे के concept पर है,
+
+180
+00:12:42,305 --> 00:12:48,168
+और चारों options में से सबसे सही explanation चुनना है। सही जवाब है ऑप्शन बी।
+
+181
+00:12:48,168 --> 00:12:51,953
+Packing में opposition के voters को कुछ ही seats में भर दिया जाता है,
+
+182
+00:12:51,953 --> 00:12:56,341
+वो seats तो बड़े margin से जीतते हैं, पर बाक़ी votes बर्बाद हो जाते हैं।
+
+183
+00:12:56,341 --> 00:13:02,285
+Voters को बिखेर देना cracking है। Question number fourteen. The UPSC Prep Check.
+
+184
+00:13:02,285 --> 00:13:07,202
+Solve this and see where your preparation stands. Consider the following pairs,
+
+185
+00:13:07,202 --> 00:13:11,742
+Provision or Case and Subject: Pair one: Article three hundred twenty nine a,
+
+186
+00:13:11,742 --> 00:13:15,879
+Bars courts from questioning delimitation laws. Pair two:
+
+187
+00:13:15,879 --> 00:13:20,896
+इंदिरा नेहरू गांधी v. राज नारायण nineteen seventy five,
+
+188
+00:13:20,896 --> 00:13:25,322
+Free and fair elections as part of the basic structure. Pair three:
+
+189
+00:13:25,322 --> 00:13:29,368
+किशोरचंद्र छगनलाल राठौड़ v. Union of India twenty twenty four,
+
+190
+00:13:29,368 --> 00:13:33,459
+Review of manifestly arbitrary delimitation orders. Pair four:
+
+191
+00:13:33,459 --> 00:13:37,892
+Articles eighty onetwo and one hundred seventytwo, Equal population per seat,
+
+192
+00:13:37,892 --> 00:13:42,559
+as far as practicable. How many of the pairs given above are correctly matched?
+
+193
+00:13:42,559 --> 00:13:47,262
+Option A, only one. Option B, only two. Option C, only three. Option D,
+
+194
+00:13:47,262 --> 00:13:50,889
+all four. यानी gerrymandering पर चार pairs हैं,
+
+195
+00:13:50,889 --> 00:13:55,546
+और गिनना है कि कितने सही match हुए हैं। सही जवाब है ऑप्शन डी,
+
+196
+00:13:55,546 --> 00:13:57,459
+यानी चारों pairs सही हैं।
+
+197
+00:13:57,459 --> 00:14:02,451
+Article तीन सौ उनतीस a courts को delimitation laws पर सवाल उठाने से रोकता है,
+
+198
+00:14:02,451 --> 00:14:06,266
+राज नारायण case में free and fair elections basic structure बने,
+
+199
+00:14:06,266 --> 00:14:09,171
+राठौड़ case में arbitrary orders का review होता है,
+
+200
+00:14:09,171 --> 00:14:15,436
+और Articles इक्यासी two और एक सौ सत्तर two हर seat में बराबर population की बात करते
+
+201
+00:14:15,436 --> 00:14:19,631
+हैं। Question number fifteen. The UPSC Expert. Got it right?
+
+202
+00:14:19,631 --> 00:14:23,918
+Challenge three friends to beat you. Consider the following statements:
+
+203
+00:14:23,918 --> 00:14:25,016
+Statement one:
+
+204
+00:14:25,016 --> 00:14:29,639
+Gerrymandering can let a party win a share of seats larger than its share of votes.
+
+205
+00:14:29,639 --> 00:14:33,040
+Statement two: In the twenty twelve US House elections,
+
+206
+00:14:33,040 --> 00:14:37,400
+the party with about one point four million fewer votes won two hundred thirty four
+
+207
+00:14:37,400 --> 00:14:40,383
+of the four hundred thirty five seats. Statement three:
+
+208
+00:14:40,383 --> 00:14:43,766
+Cracking concentrates rival voters in a few constituencies.
+
+209
+00:14:43,766 --> 00:14:47,959
+Which one of the following is correct in respect of the above statements? Option A,
+
+210
+00:14:47,959 --> 00:14:50,310
+both Statement two and Statement three are correct,
+
+211
+00:14:50,310 --> 00:14:52,491
+and both of them explain Statement one. Option B,
+
+212
+00:14:52,491 --> 00:14:55,361
+both Statement two and Statement three are correct,
+
+213
+00:14:55,361 --> 00:14:58,336
+but only one of them explains Statement one. Option C,
+
+214
+00:14:58,336 --> 00:15:03,279
+only one of Statements two and three is correct, and that explains Statement one.
+
+215
+00:15:03,279 --> 00:15:07,456
+Option D, neither Statement two nor Statement three is correct.
+
+216
+00:15:07,456 --> 00:15:11,119
+यानी gerrymandering पर तीन statements हैं,
+
+217
+00:15:11,119 --> 00:15:17,415
+और देखना है कि Statement two और three में से कौन सही है और Statement one को explain
+
+218
+00:15:17,415 --> 00:15:22,185
+करता है। सही जवाब है ऑप्शन सी। Statement one और two सही हैं, और two,
+
+219
+00:15:22,185 --> 00:15:24,228
+one को explain करता है,
+
+220
+00:15:24,228 --> 00:15:29,767
+क्योंकि दो हज़ार बारह में कम votes वाली party ने चार सौ पैंतीस में से दो सौ चौंतीस
+
+221
+00:15:29,767 --> 00:15:34,713
+seats जीतीं। Statement three गलत है, rivals को कुछ seats में भरना packing है,
+
+222
+00:15:34,713 --> 00:15:40,310
+cracking नहीं। Question number sixteen. The Concept. You ought to answer.
+
+223
+00:15:40,310 --> 00:15:43,984
+Which one of the following best explains why the Delimitation Second Bill,
+
+224
+00:15:43,984 --> 00:15:49,560
+twenty twenty six proposes the same fifty percent increase in seats for every State?
+
+225
+00:15:49,560 --> 00:15:50,605
+Option A,
+
+226
+00:15:50,605 --> 00:15:54,911
+To give more seats to the States whose population has grown faster since nineteen
+
+227
+00:15:54,911 --> 00:15:56,664
+seventy one. Option B,
+
+228
+00:15:56,664 --> 00:16:00,976
+To replace the twenty eleven Census with the twenty twenty seven Census. Option C,
+
+229
+00:16:00,976 --> 00:16:05,060
+To add seats while keeping each State share unchanged. Option D,
+
+230
+00:16:05,060 --> 00:16:08,038
+To end the reservation of seats for SCs and STs.
+
+231
+00:16:08,038 --> 00:16:12,468
+यानी सवाल Delimitation Second Bill के पीछे के concept पर है,
+
+232
+00:16:12,468 --> 00:16:16,777
+और चारों options में से सबसे सही explanation चुनना है।
+
+233
+00:16:16,777 --> 00:16:18,509
+सही जवाब है ऑप्शन सी।
+
+234
+00:16:18,509 --> 00:16:23,683
+हर State की seats में एक जैसी पचास percent बढ़ोतरी से कुल seats बढ़ती हैं,
+
+235
+00:16:23,683 --> 00:16:28,816
+पर हर State का हिस्सा वही रहता है, इसलिए federal balance बना रहता है।
+
+236
+00:16:28,816 --> 00:16:32,298
+Question number seventeen. The UPSC Prep Check.
+
+237
+00:16:32,298 --> 00:16:35,328
+Solve this and see where your preparation stands.
+
+238
+00:16:35,328 --> 00:16:38,871
+Consider the following statements about the Delimitation Second Bill,
+
+239
+00:16:38,871 --> 00:16:41,397
+twenty twenty six package: Statement one:
+
+240
+00:16:41,397 --> 00:16:45,888
+The ceiling on लोक सभा seats is to rise from five hundred fifty to eight hundred
+
+241
+00:16:45,888 --> 00:16:47,201
+fifty. Statement two:
+
+242
+00:16:47,201 --> 00:16:51,763
+The ceiling on seats in a State Legislative Assembly is to rise from five hundred to
+
+243
+00:16:51,763 --> 00:16:53,890
+six hundred fifty. Statement three:
+
+244
+00:16:53,890 --> 00:16:58,053
+Constituencies are to be redrawn on the basis of the two thousand one Census.
+
+245
+00:16:58,053 --> 00:16:59,097
+Statement four:
+
+246
+00:16:59,097 --> 00:17:02,913
+Seats are to stay reserved for women for twenty five years after the first
+
+247
+00:17:02,913 --> 00:17:08,262
+delimitation. How many of the statements given above are correct? Option A,
+
+248
+00:17:08,262 --> 00:17:13,993
+only one. Option B, only two. Option C, only three. Option D,
+
+249
+00:17:13,993 --> 00:17:17,017
+all four. यानी Delimitation Second Bill पर चार statements हैं,
+
+250
+00:17:17,017 --> 00:17:20,764
+और गिनना है कि कितने सही हैं। सही जवाब है ऑप्शन बी,
+
+251
+00:17:20,764 --> 00:17:24,225
+यानी दो statements सही हैं।
+
+252
+00:17:24,225 --> 00:17:30,049
+लोकसभा ceiling पाँच सौ पचास से आठ सौ पचास और Assembly ceiling पाँच सौ से छह सौ पचास
+
+253
+00:17:30,049 --> 00:17:34,631
+होगी। पर redrawing दो हज़ार ग्यारह की Census पर होगी, दो हज़ार एक पर नहीं,
+
+254
+00:17:34,631 --> 00:17:38,956
+और women का reservation पंद्रह साल के लिए है, पच्चीस के लिए नहीं।
+
+255
+00:17:38,956 --> 00:17:42,303
+Question number eighteen. The UPSC Expert. Got it right?
+
+256
+00:17:42,303 --> 00:17:44,372
+Challenge three friends to beat you.
+
+257
+00:17:44,372 --> 00:17:48,404
+With reference to the Delimitation Commission proposed under the Delimitation Second
+
+258
+00:17:48,404 --> 00:17:52,521
+Bill, twenty twenty six, consider the following statements: Statement one:
+
+259
+00:17:52,521 --> 00:17:56,048
+It is to be headed by a sitting or retired judge of the Supreme Court.
+
+260
+00:17:56,048 --> 00:17:56,986
+Statement two:
+
+261
+00:17:56,986 --> 00:18:01,894
+Five MPs and five MLAs of a State are to sit in it as associate members with voting
+
+262
+00:18:01,894 --> 00:18:04,135
+rights. Statement three:
+
+263
+00:18:04,135 --> 00:18:09,011
+Each Assembly constituency is to lie wholly within one लोक सभा constituency.
+
+264
+00:18:09,011 --> 00:18:13,338
+Statement four: It is to decide the rotation of seats reserved for women.
+
+265
+00:18:13,338 --> 00:18:18,266
+Which of the statements given above is or are NOT correct? Option A, two only.
+
+266
+00:18:18,266 --> 00:18:23,339
+Option B, one and two only. Option C, three and four only. Option D, two.
+
+267
+00:18:23,339 --> 00:18:27,194
+three and four only. यानी Delimitation Second Bill पर चार statements हैं,
+
+268
+00:18:27,194 --> 00:18:31,685
+और इस बार हमें वो चुनने हैं जो सही नहीं हैं। सही जवाब है ऑप्शन ए,
+
+269
+00:18:31,685 --> 00:18:34,919
+यानी सिर्फ़ statement two सही नहीं है।
+
+270
+00:18:34,919 --> 00:18:40,278
+पाँच MPs और पाँच MLAs associate members होंगे, पर उन्हें vote का अधिकार नहीं होगा।
+
+271
+00:18:40,278 --> 00:18:45,725
+बाक़ी तीनों statements सही हैं। Question number nineteen. The Concept.
+
+272
+00:18:45,725 --> 00:18:50,680
+You ought to answer. With reference to the global ninety five, ninety five,
+
+273
+00:18:50,680 --> 00:18:55,803
+ninety five targets for HIV, consider the following statements: Statement one:
+
+274
+00:18:55,803 --> 00:19:00,871
+The second ninety five is the share of people who know their HIV status and are on
+
+275
+00:19:00,871 --> 00:19:04,069
+antiretroviral therapy. Statement two:
+
+276
+00:19:04,069 --> 00:19:08,729
+The third ninety five is the share of people on antiretroviral therapy whose virus
+
+277
+00:19:08,729 --> 00:19:12,826
+is suppressed. Which of the statements given above is or are correct? Option A,
+
+278
+00:19:12,826 --> 00:19:17,824
+one only. Option B, two only. Option C, Both one and two. Option D,
+
+279
+00:19:17,824 --> 00:19:22,960
+Neither one nor two. यानी India का HIV response पर दो statements हैं,
+
+280
+00:19:22,960 --> 00:19:27,632
+और सही statements का code चुनना है। सही जवाब है ऑप्शन सी,
+
+281
+00:19:27,632 --> 00:19:32,013
+यानी दोनों सही हैं। पचानवे पचानवे पचानवे एक cascade है,
+
+282
+00:19:32,013 --> 00:19:37,734
+पहले status पता होना, फिर ART पर होना, और फिर ART वालों में virus suppressed होना।
+
+283
+00:19:37,734 --> 00:19:42,196
+हर पचानवे पिछले group का हिस्सा है। Question number twenty.
+
+284
+00:19:42,196 --> 00:19:46,984
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+285
+00:19:46,984 --> 00:19:51,541
+With reference to India response to HIV, consider the following statements:
+
+286
+00:19:51,541 --> 00:19:57,019
+Statement one: India first HIV cases were found in चेन्नई in nineteen eighty six.
+
+287
+00:19:57,019 --> 00:19:58,143
+Statement two:
+
+288
+00:19:58,143 --> 00:20:02,630
+The National AIDS Control Organisation works under the Ministry of Social Justice
+
+289
+00:20:02,630 --> 00:20:04,196
+and Empowerment. Statement three:
+
+290
+00:20:04,196 --> 00:20:10,072
+India adult HIV prevalence has fallen to about zero point two zero percent.
+
+291
+00:20:10,072 --> 00:20:15,341
+Which of the statements given above is or are correct? Option A, one only.
+
+292
+00:20:15,341 --> 00:20:20,001
+Option B, one and three only. Option C, two and three only. Option D, one.
+
+293
+00:20:20,001 --> 00:20:23,916
+two and three. यानी India का HIV response पर तीन statements हैं,
+
+294
+00:20:23,916 --> 00:20:28,516
+और सही statements का code चुनना है। सही जवाब है ऑप्शन बी,
+
+295
+00:20:28,516 --> 00:20:33,794
+यानी statement one और three। पहले HIV cases उन्नीस सौ छियासी में चेन्नई में मिले,
+
+296
+00:20:33,794 --> 00:20:37,256
+और adult prevalence अब शून्य point दो शून्य percent है।
+
+297
+00:20:37,256 --> 00:20:42,904
+पर NACO Union Health Ministry के तहत काम करता है, Social Justice Ministry के नहीं।
+
+298
+00:20:42,904 --> 00:20:46,934
+Question number twenty one. The UPSC Expert. Got it right?
+
+299
+00:20:46,934 --> 00:20:51,072
+Challenge three friends to beat you. Consider the following statements:
+
+300
+00:20:51,072 --> 00:20:56,513
+Statement one: Antiretroviral therapy cures HIV if taken throughout life.
+
+301
+00:20:56,513 --> 00:21:00,586
+Statement two: HIV can hide in long lived memory T cells,
+
+302
+00:21:00,586 --> 00:21:04,969
+out of reach of the immune system. Statement three:
+
+303
+00:21:04,969 --> 00:21:09,960
+Tuberculosis is the commonest opportunistic infection among people with HIV.
+
+304
+00:21:09,960 --> 00:21:11,250
+Statement four:
+
+305
+00:21:11,250 --> 00:21:14,782
+Twenty States and five hundred districts of India have met the ninety five,
+
+306
+00:21:14,782 --> 00:21:18,241
+ninety five, ninety five targets. Statement five:
+
+307
+00:21:18,241 --> 00:21:22,677
+तमिल नाडु set up a registered State AIDS Control Society in two thousand four.
+
+308
+00:21:22,677 --> 00:21:26,696
+How many of the statements given above are correct? Option A, only two. Option B,
+
+309
+00:21:26,696 --> 00:21:31,129
+only three. Option C, only four. Option D, all five.
+
+310
+00:21:31,129 --> 00:21:36,719
+यानी India का HIV response पर पाँच statements हैं, और गिनना है कि कितने सही हैं।
+
+311
+00:21:36,719 --> 00:21:41,458
+सही जवाब है ऑप्शन ए, यानी सिर्फ़ दो statements सही हैं, two और three।
+
+312
+00:21:41,458 --> 00:21:47,292
+ART HIV को control करती है, cure नहीं, क्योंकि HIV memory T cells में छिप जाता है।
+
+313
+00:21:47,292 --> 00:21:51,205
+दस States और दो सौ पचास districts ने ही targets पूरे किए हैं,
+
+314
+00:21:51,205 --> 00:21:56,670
+और तमिल नाडु की society उन्नीस सौ चौरानवे की है। Question number twenty two.
+
+315
+00:21:56,670 --> 00:21:59,184
+The Concept. You ought to answer.
+
+316
+00:21:59,184 --> 00:22:04,483
+A small firm making defence parts cannot get a bank loan because lenders see it as
+
+317
+00:22:04,483 --> 00:22:07,045
+risky. Which tool of the Defence,
+
+318
+00:22:07,045 --> 00:22:11,526
+Security and Resilience Bank would most directly help it? Option A,
+
+319
+00:22:11,526 --> 00:22:17,240
+A financing guarantee. Option B, The Bank AAA credit rating. Option C,
+
+320
+00:22:17,240 --> 00:22:20,326
+The Bank authorised capital limit. Option D,
+
+321
+00:22:20,326 --> 00:22:24,778
+The founders window till January twenty twenty seven. यानी सवाल Defence,
+
+322
+00:22:24,778 --> 00:22:28,091
+Security and Resilience Bank के पीछे के concept पर है,
+
+323
+00:22:28,091 --> 00:22:33,351
+और चारों options में से सबसे सही explanation चुनना है। सही जवाब है ऑप्शन ए,
+
+324
+00:22:33,351 --> 00:22:39,034
+financing guarantee। Guarantee का मतलब है कि borrower न चुका पाए तो DSRB चुकाएगा,
+
+325
+00:22:39,034 --> 00:22:42,289
+इसलिए banks छोटे और risky firms को भी loan देंगे।
+
+326
+00:22:42,289 --> 00:22:46,863
+AAA rating और capital से DSRB ख़ुद सस्ता borrow करता है।
+
+327
+00:22:46,863 --> 00:22:50,455
+Question number twenty three. The UPSC Prep Check.
+
+328
+00:22:50,455 --> 00:22:53,518
+Solve this and see where your preparation stands.
+
+329
+00:22:53,518 --> 00:22:55,925
+Consider the following statements about the Defence,
+
+330
+00:22:55,925 --> 00:22:59,728
+Security and Resilience Bank DSRB: Statement one:
+
+331
+00:22:59,728 --> 00:23:04,256
+Its founding charter was signed in Luxembourg by nine countries. Statement two:
+
+332
+00:23:04,256 --> 00:23:08,517
+Its global headquarters is to be in Canada. Statement three:
+
+333
+00:23:08,517 --> 00:23:11,945
+Its authorised capital is one hundred billion euros.
+
+334
+00:23:11,945 --> 00:23:16,038
+How many of the statements given above are correct? Option A, only one. Option B,
+
+335
+00:23:16,038 --> 00:23:21,074
+only two. Option C, all three. Option D, none. यानी Defence,
+
+336
+00:23:21,074 --> 00:23:26,875
+Security and Resilience Bank पर तीन statements हैं, और गिनना है कि कितने सही हैं।
+
+337
+00:23:26,875 --> 00:23:31,620
+सही जवाब है ऑप्शन सी, यानी तीनों statements सही हैं।
+
+338
+00:23:31,620 --> 00:23:36,176
+नौ देशों ने लक्ज़मबर्ग में charter sign किया, global headquarters Canada में होगा,
+
+339
+00:23:36,176 --> 00:23:41,574
+और authorised capital एक सौ billion euro है। Question number twenty four.
+
+340
+00:23:41,574 --> 00:23:46,264
+The UPSC Expert. Got it right? Challenge three friends to beat you.
+
+341
+00:23:46,264 --> 00:23:48,296
+Consider the following assertion:
+
+342
+00:23:48,296 --> 00:23:52,356
+A AAA credit rating is central to what the DSRB wants to do.
+
+343
+00:23:52,356 --> 00:23:55,344
+Consider the following statements: Statement one:
+
+344
+00:23:55,344 --> 00:23:59,134
+A AAA rating lets a lender borrow money cheaply. Statement two:
+
+345
+00:23:59,134 --> 00:24:03,951
+The DSRB aims to give low cost, long term loans to governments and defence firms.
+
+346
+00:24:03,951 --> 00:24:07,564
+Statement three: Lithuania intends to join the DSRB.
+
+347
+00:24:07,564 --> 00:24:12,213
+Which of the statements given above support or supports the above assertion?
+
+348
+00:24:12,213 --> 00:24:17,907
+Option A, one only. Option B, one and two only. Option C, two and three only.
+
+349
+00:24:17,907 --> 00:24:21,028
+Option D, one. two and three. यानी Defence,
+
+350
+00:24:21,028 --> 00:24:23,304
+Security and Resilience Bank पर एक assertion है,
+
+351
+00:24:23,304 --> 00:24:27,454
+और देखना है कि कौन से statements उसे support करते हैं या उसका basis हैं।
+
+352
+00:24:28,624 --> 00:24:33,484
+सही जवाब है ऑप्शन बी, यानी statement one और two।
+
+353
+00:24:33,484 --> 00:24:37,784
+AAA rating से सस्ता borrowing होता है, और उसी से DSRB सस्ते,
+
+354
+00:24:37,784 --> 00:24:42,176
+लंबे loans दे सकता है। लिथुआनिया के join करने की बात सही है,
+
+355
+00:24:42,176 --> 00:24:47,623
+पर assertion को support नहीं करती। Question number twenty five. The Concept.
+
+356
+00:24:47,623 --> 00:24:49,106
+You ought to answer.
+
+357
+00:24:49,106 --> 00:24:53,669
+The Global Technology Summit is described as a forum on geo technology.
+
+358
+00:24:53,669 --> 00:24:57,586
+Which one of the following best describes this term? Option A,
+
+359
+00:24:57,586 --> 00:25:02,163
+The use of satellites and drones to map the geological and mineral resources of a
+
+360
+00:25:02,163 --> 00:25:06,906
+country. Option B, Technology used to predict earthquakes. Option C, Who builds,
+
+361
+00:25:06,906 --> 00:25:12,071
+owns and controls technology, and the power it brings. Option D,
+
+362
+00:25:12,071 --> 00:25:15,114
+Digital land records built on geographic data.
+
+363
+00:25:15,114 --> 00:25:18,936
+यानी सवाल Global Technology Summit के पीछे के concept पर है,
+
+364
+00:25:18,936 --> 00:25:23,042
+और चारों options में से सबसे सही explanation चुनना है।
+
+365
+00:25:23,042 --> 00:25:25,022
+सही जवाब है ऑप्शन सी।
+
+366
+00:25:25,022 --> 00:25:29,179
+Geo technology का मतलब है technology और geopolitics का मेल,
+
+367
+00:25:29,179 --> 00:25:34,229
+यानी technology कौन बनाता है, किसके पास है और कौन उसे control करता है।
+
+368
+00:25:34,229 --> 00:25:39,099
+यहाँ geo का मतलब geology नहीं है। Question number twenty six.
+
+369
+00:25:39,099 --> 00:25:44,239
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+370
+00:25:44,239 --> 00:25:47,133
+With reference to the Global Technology Summit GTS,
+
+371
+00:25:47,133 --> 00:25:50,534
+consider the following statements: Statement one:
+
+372
+00:25:50,534 --> 00:25:54,066
+It was first held in twenty sixteen. Statement two:
+
+373
+00:25:54,066 --> 00:25:58,660
+It is jointly organised by Carnegie India and the Ministry of External Affairs.
+
+374
+00:25:58,660 --> 00:26:03,774
+Statement three: The theme of its twenty twenty six edition, प्रवाह, means flow.
+
+375
+00:26:03,774 --> 00:26:09,447
+Which of the statements given above is or are correct? Option A, one only. Option B,
+
+376
+00:26:09,447 --> 00:26:13,926
+one and two only. Option C, two and three only. Option D, one. two and three.
+
+377
+00:26:13,926 --> 00:26:18,082
+यानी Global Technology Summit पर तीन statements हैं,
+
+378
+00:26:18,082 --> 00:26:23,060
+और सही statements का code चुनना है। सही जवाब है ऑप्शन डी,
+
+379
+00:26:23,060 --> 00:26:27,949
+यानी तीनों statements सही हैं। GTS पहली बार दो हज़ार सोलह में हुआ,
+
+380
+00:26:27,949 --> 00:26:30,859
+इसे Carnegie India और MEA मिलकर करते हैं,
+
+381
+00:26:30,859 --> 00:26:36,094
+और दो हज़ार छब्बीस की theme प्रवाह का मतलब है flow। Question number twenty seven.
+
+382
+00:26:36,094 --> 00:26:40,237
+The UPSC Expert. Got it right? Challenge three friends to beat you.
+
+383
+00:26:40,237 --> 00:26:44,465
+Consider the following statements about the Global Technology Summit twenty twenty
+
+384
+00:26:44,465 --> 00:26:45,446
+six: Statement one:
+
+385
+00:26:45,446 --> 00:26:49,746
+It brings together more than three hundred fifty speakers and participants from over
+
+386
+00:26:49,746 --> 00:26:51,479
+twenty countries. Statement two:
+
+387
+00:26:51,479 --> 00:26:55,248
+It has ten closed door sessions and more than twenty five public sessions.
+
+388
+00:26:55,248 --> 00:26:58,780
+Statement three: Its discussions are organised in six tracks.
+
+389
+00:26:58,780 --> 00:27:02,729
+Which one of the following conclusions based on the above statements is correct?
+
+390
+00:27:02,729 --> 00:27:05,586
+Option A, There is only one correct statement. Option B,
+
+391
+00:27:05,586 --> 00:27:10,643
+All three statements are correct. Option C, There are two correct statements,
+
+392
+00:27:10,643 --> 00:27:15,354
+that are statements one and two. Option D, There is no correct statement.
+
+393
+00:27:15,354 --> 00:27:23,816
+यानी Global Technology Summit पर तीन statements हैं,
+
+394
+00:27:23,816 --> 00:27:24,502
+और सही conclusion चुनना है कि कितने और कौन से statements सही हैं।
+
+395
+00:27:24,502 --> 00:27:28,742
+सही जवाब है ऑप्शन सी, यानी दो statements सही हैं, one और two।
+
+396
+00:27:28,742 --> 00:27:31,861
+तीन सौ पचास से ज़्यादा participants, बीस से ज़्यादा देश,
+
+397
+00:27:31,861 --> 00:27:36,799
+और दस closed door sessions हैं। पर tracks चार हैं, छह नहीं।
+
+398
+00:27:36,799 --> 00:27:41,062
+Question number twenty eight. The Concept. You ought to answer.
+
+399
+00:27:41,062 --> 00:27:45,673
+Why can cutting the import duty on sorghum ease the shortage of poultry and
+
+400
+00:27:45,673 --> 00:27:48,120
+livestock feed in India? Option A,
+
+401
+00:27:48,120 --> 00:27:53,438
+Sorghum is the protein rich by product left over by ethanol distilleries. Option B,
+
+402
+00:27:53,438 --> 00:27:57,673
+Sorghum can replace most of the maize in the feed mix. Option C,
+
+403
+00:27:57,673 --> 00:28:01,193
+Sorghum supplies the limestone needed in layer feed. Option D,
+
+404
+00:28:01,193 --> 00:28:04,347
+Sorghum is a processed GM product that cannot grow.
+
+405
+00:28:04,347 --> 00:28:08,626
+यानी सवाल livestock feed crisis के पीछे के concept पर है,
+
+406
+00:28:08,626 --> 00:28:14,573
+और चारों options में से सबसे सही explanation चुनना है। सही जवाब है ऑप्शन बी।
+
+407
+00:28:14,573 --> 00:28:16,812
+Feed में सबसे बड़ा हिस्सा maize का है,
+
+408
+00:28:16,812 --> 00:28:20,451
+और sorghum maize की नब्बे से एक सौ percent जगह ले सकता है।
+
+409
+00:28:20,451 --> 00:28:25,212
+इसलिए sorghum पर duty घटाने से feed का सबसे महँगा हिस्सा सस्ता होता है।
+
+410
+00:28:25,212 --> 00:28:30,326
+Ethanol वाला by product DDGS है। Question number twenty nine.
+
+411
+00:28:30,326 --> 00:28:35,384
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+412
+00:28:35,384 --> 00:28:37,316
+Match List one with List two,
+
+413
+00:28:37,316 --> 00:28:42,806
+where List one is Feed or ingredient and List two is Main content or source: A,
+
+414
+00:28:42,806 --> 00:28:44,511
+Broiler feed. one,
+
+415
+00:28:44,511 --> 00:28:49,776
+fifty to sixty percent oilseed cakes and de oiled rice bran. B,
+
+416
+00:28:49,776 --> 00:28:50,956
+Layer feed. two,
+
+417
+00:28:50,956 --> 00:28:55,802
+fifty five to sixty five percent maize with twenty five to thirty percent soyabean
+
+418
+00:28:55,802 --> 00:29:01,193
+meal. C, Cattle feed. three, Protein rich by product of ethanol distilleries. D,
+
+419
+00:29:01,193 --> 00:29:06,258
+DDGS. four, fifty to sixty percent maize with limestone added.
+
+420
+00:29:06,258 --> 00:29:12,225
+Select the correct answer using the code given below: Option A, A, four. B,
+
+421
+00:29:12,225 --> 00:29:17,233
+two. C, one. D, three. Option B, A, two. B, four. C, three. D, one. Option C, A,
+
+422
+00:29:17,233 --> 00:29:21,890
+one. B, four. C, two. D, three. Option D, A, two. B, four. C, one. D, three.
+
+423
+00:29:21,890 --> 00:29:26,848
+यानी livestock feed crisis पर List one को List two से match करना है,
+
+424
+00:29:26,848 --> 00:29:30,914
+और सही code चुनना है। सही जवाब है ऑप्शन डी।
+
+425
+00:29:30,914 --> 00:29:37,013
+Broiler feed में पचपन से पैंसठ percent maize और soyabean meal,
+
+426
+00:29:37,013 --> 00:29:39,859
+layer feed में maize और limestone,
+
+427
+00:29:39,859 --> 00:29:43,315
+cattle feed में oilseed cakes और DORB,
+
+428
+00:29:43,315 --> 00:29:47,095
+और DDGS ethanol distilleries का by product है।
+
+429
+00:29:47,095 --> 00:29:51,447
+Question number thirty. The UPSC Expert.
+
+430
+00:29:51,447 --> 00:29:55,944
+Got it right? Challenge three friends to beat you.
+
+431
+00:29:55,944 --> 00:29:58,653
+Consider the following statements:
+
+432
+00:29:58,653 --> 00:30:03,732
+one India maize output fell from thirty one point one million tonnes to twenty six
+
+433
+00:30:03,732 --> 00:30:07,881
+point one million tonnes in the kharif season of twenty twenty six.
+
+434
+00:30:07,881 --> 00:30:11,520
+two Maize makes up fifty five to sixty five percent of broiler feed.
+
+435
+00:30:11,520 --> 00:30:14,109
+Consider the following inferences: Statement one:
+
+436
+00:30:14,109 --> 00:30:18,514
+The cost of broiler feed is likely to rise. Statement two:
+
+437
+00:30:18,514 --> 00:30:22,977
+Broiler farmers are selling birds below their cost of production. Statement three:
+
+438
+00:30:22,977 --> 00:30:26,439
+The fall in maize output was caused by a weak monsoon.
+
+439
+00:30:26,439 --> 00:30:30,174
+Which of the inferences given above can be drawn from the above statements?
+
+440
+00:30:30,174 --> 00:30:35,819
+Option A, one and two only. Option B, two and three only. Option C, one only.
+
+441
+00:30:35,819 --> 00:30:41,298
+Option D, one. two and three. यानी livestock feed crisis पर दो statements दिए हैं,
+
+442
+00:30:41,298 --> 00:30:46,315
+और देखना है कि दिए गए तीन inferences में से कौन से सिर्फ़ इन्हीं statements से
+
+443
+00:30:46,315 --> 00:30:50,579
+निकलते हैं। सही जवाब है ऑप्शन सी, यानी सिर्फ़ inference one।
+
+444
+00:30:50,579 --> 00:30:55,769
+Maize कम है और broiler feed का ज़्यादातर हिस्सा maize है, तो feed महँगा होगा।
+
+445
+00:30:55,769 --> 00:31:01,015
+पर below cost बेचना और monsoon वाली वजह इन दो statements से नहीं निकलती।
+
+446
+00:31:01,015 --> 00:31:05,860
+Question number thirty one. The Concept. You ought to answer.
+
+447
+00:31:05,860 --> 00:31:08,911
+Consider the following statements: Statement one:
+
+448
+00:31:08,911 --> 00:31:13,167
+Artificial Intelligence models can speed up the search for better battery
+
+449
+00:31:13,167 --> 00:31:15,270
+electrolytes. Statement two:
+
+450
+00:31:15,270 --> 00:31:19,786
+The number of possible electrolyte molecules is too large to test one by one by
+
+451
+00:31:19,786 --> 00:31:20,700
+trial and error.
+
+452
+00:31:20,700 --> 00:31:25,316
+Which one of the following is correct in respect of the above statements? Option A,
+
+453
+00:31:25,316 --> 00:31:28,172
+both Statement one and Statement two are correct,
+
+454
+00:31:28,172 --> 00:31:31,283
+and Statement two explains Statement one. Option B,
+
+455
+00:31:31,283 --> 00:31:33,900
+both Statement one and Statement two are correct,
+
+456
+00:31:33,900 --> 00:31:37,345
+but Statement two does not explain Statement one. Option C,
+
+457
+00:31:37,345 --> 00:31:41,580
+Statement one is correct but Statement two is incorrect. Option D,
+
+458
+00:31:41,580 --> 00:31:44,409
+Statement one is incorrect but Statement two is correct.
+
+459
+00:31:44,409 --> 00:31:47,740
+यानी battery electrolytes के लिए AI पर दो statements हैं,
+
+460
+00:31:47,740 --> 00:31:52,378
+देखना है कि दोनों सही हैं या नहीं, और क्या दूसरा पहले को explain करता है।
+
+461
+00:31:52,378 --> 00:31:57,518
+सही जवाब है ऑप्शन ए। दोनों statements सही हैं, और two, one को explain करता है।
+
+462
+00:31:57,518 --> 00:32:02,848
+Electrolyte molecules की संख्या इतनी बड़ी है कि trial and error से सबको test नहीं
+
+463
+00:32:02,848 --> 00:32:08,051
+किया जा सकता, इसीलिए AI search को तेज़ करता है। Question number thirty two.
+
+464
+00:32:08,051 --> 00:32:13,414
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+465
+00:32:13,414 --> 00:32:18,429
+With reference to ElectrolyteGPT, consider the following statements: Statement one:
+
+466
+00:32:18,429 --> 00:32:22,147
+It was trained on all of the about eleven million candidate molecules.
+
+467
+00:32:22,147 --> 00:32:26,233
+Statement two: It is a transformer based Artificial Intelligence model.
+
+468
+00:32:26,233 --> 00:32:29,974
+Statement three: It reads molecules through SMILES notation.
+
+469
+00:32:29,974 --> 00:32:34,926
+Which of the statements given above is or are correct? Option A, one and two only.
+
+470
+00:32:34,926 --> 00:32:39,803
+Option B, two and three only. Option C, one and three only. Option D, one.
+
+471
+00:32:39,803 --> 00:32:44,272
+two and three. यानी battery electrolytes के लिए AI पर तीन statements हैं,
+
+472
+00:32:44,272 --> 00:32:49,773
+और सही statements का code चुनना है। सही जवाब है ऑप्शन बी,
+
+473
+00:32:49,773 --> 00:32:51,987
+यानी statement two और three।
+
+474
+00:32:51,987 --> 00:32:57,359
+ElectrolyteGPT transformer based है और SMILES notation से molecules पढ़ता है।
+
+475
+00:32:57,359 --> 00:33:01,461
+पर इसे ग्यारह million में से लगभग एक million molecules पर train किया गया,
+
+476
+00:33:01,461 --> 00:33:07,342
+सब पर नहीं। Question number thirty three. The UPSC Expert. Got it right?
+
+477
+00:33:07,342 --> 00:33:11,874
+Challenge three friends to beat you. Consider the following statements:
+
+478
+00:33:11,874 --> 00:33:13,001
+Statement one:
+
+479
+00:33:13,001 --> 00:33:17,839
+Coulombic efficiency is the share of charge recovered when a battery discharges.
+
+480
+00:33:17,839 --> 00:33:18,913
+Statement two:
+
+481
+00:33:18,913 --> 00:33:23,693
+Oxidative stability is a measure of how easily ions move through the electrolyte.
+
+482
+00:33:23,693 --> 00:33:24,679
+Statement three:
+
+483
+00:33:24,679 --> 00:33:29,387
+The Advanced Chemistry Cell PLI scheme had reached one point four gigawatt hours of
+
+484
+00:33:29,387 --> 00:33:33,759
+its fifty gigawatt hours target by March twenty twenty six. Statement four:
+
+485
+00:33:33,759 --> 00:33:37,311
+Sodium ion batteries can reduce India dependence on lithium.
+
+486
+00:33:37,311 --> 00:33:42,142
+How many of the statements given above are correct? Option A, only one. Option B,
+
+487
+00:33:42,142 --> 00:33:46,036
+only two. Option C, only three. Option D, all four.
+
+488
+00:33:46,036 --> 00:33:52,418
+यानी battery electrolytes के लिए AI पर चार statements हैं,
+
+489
+00:33:52,418 --> 00:33:57,189
+और गिनना है कि कितने सही हैं। सही जवाब है ऑप्शन सी, यानी तीन statements सही हैं।
+
+490
+00:33:57,189 --> 00:34:01,596
+Statement two गलत है, ions कितनी आसानी से चलते हैं, वो ionic conductivity है,
+
+491
+00:34:01,596 --> 00:34:04,496
+oxidative stability नहीं। बाक़ी Coulombic efficiency,
+
+492
+00:34:04,496 --> 00:34:07,366
+ACC PLI और sodium ion वाले statements सही हैं।
+
+493
+00:34:07,366 --> 00:34:12,112
+Question number thirty four. The Concept.
+
+494
+00:34:12,112 --> 00:34:13,383
+You ought to answer.
+
+495
+00:34:13,383 --> 00:34:18,187
+Which one of the following best explains why HIV two infections may be missed by
+
+496
+00:34:18,187 --> 00:34:22,857
+tests designed for HIV one? Option A, HIV two does not spread through blood.
+
+497
+00:34:22,907 --> 00:34:27,913
+HIV two is cleared from the body by antiretroviral therapy within a few weeks.
+
+498
+00:34:27,913 --> 00:34:30,912
+Option C, HIV two is found only in Europe. Option D,
+
+499
+00:34:30,912 --> 00:34:35,195
+HIV two differs from HIV one and has a lower viral load.
+
+500
+00:34:35,195 --> 00:34:38,709
+यानी सवाल HIV one और HIV two के पीछे के concept पर है,
+
+501
+00:34:38,709 --> 00:34:42,770
+और चारों options में से सबसे सही explanation चुनना है।
+
+502
+00:34:42,770 --> 00:34:45,835
+सही जवाब है ऑप्शन डी। HIV two,
+
+503
+00:34:45,835 --> 00:34:50,378
+HIV one से अलग है और इसका viral load आम तौर पर कम होता है,
+
+504
+00:34:50,378 --> 00:34:55,559
+इसलिए HIV one के लिए बने tests इसे miss कर सकते हैं। ये भी blood से फैलता है,
+
+505
+00:34:55,559 --> 00:35:01,489
+और इसका कोई cure नहीं है। Question number thirty five. The UPSC Prep Check.
+
+506
+00:35:01,489 --> 00:35:06,528
+Solve this and see where your preparation stands. Consider the following statements:
+
+507
+00:35:06,528 --> 00:35:07,583
+Statement one:
+
+508
+00:35:07,583 --> 00:35:13,022
+The new आई सी एम आर नितवार test can help diagnose HIV two infections in India.
+
+509
+00:35:13,022 --> 00:35:14,902
+Statement two:
+
+510
+00:35:14,902 --> 00:35:20,355
+The new test works by detecting the p twenty four antigen of HIV two in saliva.
+
+511
+00:35:20,355 --> 00:35:25,042
+Which one of the following is correct in respect of the above statements? Option A,
+
+512
+00:35:25,042 --> 00:35:27,669
+both Statement one and Statement two are correct,
+
+513
+00:35:27,669 --> 00:35:31,062
+and Statement two explains Statement one. Option B,
+
+514
+00:35:31,062 --> 00:35:33,569
+both Statement one and Statement two are correct,
+
+515
+00:35:33,569 --> 00:35:37,162
+but Statement two does not explain Statement one. Option C,
+
+516
+00:35:37,162 --> 00:35:40,862
+Statement one is correct but Statement two is incorrect. Option D,
+
+517
+00:35:40,862 --> 00:35:43,520
+Statement one is incorrect but Statement two is correct.
+
+518
+00:35:43,520 --> 00:35:48,696
+यानी HIV one और HIV two पर दो statements हैं, देखना है कि दोनों सही हैं या नहीं,
+
+519
+00:35:48,696 --> 00:35:54,163
+और क्या दूसरा पहले को explain करता है। सही जवाब है ऑप्शन सी।
+
+520
+00:35:54,163 --> 00:35:57,527
+Statement one सही है, पर two गलत है।
+
+521
+00:35:57,527 --> 00:36:02,339
+ICMR नितवार का test whole blood पर DNA based PCR test है,
+
+522
+00:36:02,339 --> 00:36:07,898
+p twenty four antigen तो HIV one को जल्दी पकड़ने के लिए combination tests में
+
+523
+00:36:07,898 --> 00:36:13,754
+इस्तेमाल होता है। Question number thirty six. The UPSC Expert. Got it right?
+
+524
+00:36:13,754 --> 00:36:19,545
+Challenge three friends to beat you. Consider the following pairs, Term and Meaning:
+
+525
+00:36:19,545 --> 00:36:24,627
+Pair one: PCR, Detects the p twenty four antigen in blood. Pair two:
+
+526
+00:36:24,627 --> 00:36:30,034
+p twenty four antigen, Marker used for early detection of HIV one. Pair three: PrEP,
+
+527
+00:36:30,034 --> 00:36:34,886
+Medicine taken after exposure to clear the virus. Pair four: ART,
+
+528
+00:36:34,886 --> 00:36:37,360
+Drugs that cure HIV within a year.
+
+529
+00:36:37,360 --> 00:36:42,010
+How many of the pairs given above are correctly matched? Option A, only one.
+
+530
+00:36:42,010 --> 00:36:46,640
+Option B, only two. Option C, only three. Option D, none.
+
+531
+00:36:46,640 --> 00:36:50,235
+यानी HIV one और HIV two पर चार pairs हैं,
+
+532
+00:36:50,235 --> 00:36:55,379
+और गिनना है कि कितने सही match हुए हैं। सही जवाब है ऑप्शन ए,
+
+533
+00:36:55,379 --> 00:37:00,870
+यानी सिर्फ़ एक pair सही है, p twenty four वाला। PCR genetic material पकड़ता है,
+
+534
+00:37:00,870 --> 00:37:04,908
+antigen नहीं। PrEP exposure से पहले ली जाती है, बाद में नहीं।
+
+535
+00:37:04,908 --> 00:37:10,554
+और ART HIV को cure नहीं करती। Question number thirty seven. The Concept.
+
+536
+00:37:10,554 --> 00:37:11,962
+You ought to answer.
+
+537
+00:37:11,962 --> 00:37:17,173
+Which one of the following best explains why people with Primary Ciliary Dyskinesia
+
+538
+00:37:17,173 --> 00:37:22,918
+suffer from repeated chest infections? Option A, Cilia do not beat properly,
+
+539
+00:37:22,918 --> 00:37:26,156
+so mucus and germs stay in the airways. Option B,
+
+540
+00:37:26,156 --> 00:37:30,276
+The bone marrow stops making the white blood cells that fight infections in the
+
+541
+00:37:30,276 --> 00:37:34,467
+lungs. Option C, The disease spreads from person to person through the air.
+
+542
+00:37:34,467 --> 00:37:37,341
+Option D, The lungs make no mucus at all.
+
+543
+00:37:37,341 --> 00:37:40,775
+यानी सवाल Primary Ciliary Dyskinesia के पीछे के concept पर है,
+
+544
+00:37:40,775 --> 00:37:45,289
+और चारों options में से सबसे सही explanation चुनना है।
+
+545
+00:37:45,289 --> 00:37:48,491
+सही जवाब है ऑप्शन ए। Cilia ठीक से नहीं चलते,
+
+546
+00:37:48,491 --> 00:37:53,409
+तो mucus और germs airways में ही रह जाते हैं, और बार बार infection होता है।
+
+547
+00:37:53,409 --> 00:37:58,099
+PCD genetic है, संक्रामक नहीं। Question number thirty eight.
+
+548
+00:37:58,099 --> 00:38:03,036
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+549
+00:38:03,036 --> 00:38:08,248
+With reference to Primary Ciliary Dyskinesia PCD, consider the following statements:
+
+550
+00:38:08,248 --> 00:38:13,445
+Statement one: It is caused by a virus that damages the cilia. Statement two:
+
+551
+00:38:13,445 --> 00:38:18,770
+It is usually inherited in an autosomal recessive manner. Statement three:
+
+552
+00:38:18,770 --> 00:38:23,162
+In about half of the cases, body organs develop in abnormal positions.
+
+553
+00:38:23,162 --> 00:38:28,411
+Which of the statements given above is or are NOT correct? Option A, one only.
+
+554
+00:38:28,411 --> 00:38:33,868
+Option B, two only. Option C, one and three only. Option D, two and three only.
+
+555
+00:38:33,868 --> 00:38:37,041
+यानी Primary Ciliary Dyskinesia पर तीन statements हैं,
+
+556
+00:38:37,041 --> 00:38:41,152
+और इस बार हमें वो चुनने हैं जो सही नहीं हैं। सही जवाब है ऑप्शन ए,
+
+557
+00:38:41,152 --> 00:38:47,001
+यानी सिर्फ़ statement one सही नहीं है। PCD virus से नहीं होता,
+
+558
+00:38:47,001 --> 00:38:50,785
+ये genetic disorder है, आम तौर पर autosomal recessive।
+
+559
+00:38:50,785 --> 00:38:56,597
+और लगभग आधे cases में organs की position बदली होती है। Question number thirty nine.
+
+560
+00:38:56,597 --> 00:39:01,251
+The UPSC Expert. Got it right? Challenge three friends to beat you.
+
+561
+00:39:01,251 --> 00:39:05,823
+Consider the following statements about Primary Ciliary Dyskinesia: Statement one:
+
+562
+00:39:05,823 --> 00:39:11,094
+The nasal nitric oxide test is a non invasive screening test for it. Statement two:
+
+563
+00:39:11,094 --> 00:39:15,434
+PICADAR is a gene editing treatment for it. Statement three:
+
+564
+00:39:15,434 --> 00:39:21,036
+The genes E C T two L and D Z A N K one disrupt links in the transition zone at the
+
+565
+00:39:21,036 --> 00:39:23,078
+base of cilia. Statement four:
+
+566
+00:39:23,078 --> 00:39:26,351
+It can be cured with a lifelong course of antibiotics.
+
+567
+00:39:26,351 --> 00:39:31,236
+How many of the statements given above are correct? Option A, only one. Option B,
+
+568
+00:39:31,236 --> 00:39:34,634
+only two. Option C, only three. Option D, none.
+
+569
+00:39:34,634 --> 00:39:40,418
+यानी Primary Ciliary Dyskinesia पर चार statements हैं, और गिनना है कि कितने सही हैं।
+
+570
+00:39:40,418 --> 00:39:44,366
+सही जवाब है ऑप्शन बी, यानी दो statements सही हैं।
+
+571
+00:39:44,366 --> 00:39:47,763
+Nasal nitric oxide test non invasive screening है,
+
+572
+00:39:47,763 --> 00:39:52,705
+और E C T two L और D Z A N K one transition zone के links बिगाड़ते हैं।
+
+573
+00:39:52,705 --> 00:39:55,987
+PICADAR एक scoring tool है, treatment नहीं,
+
+574
+00:39:55,987 --> 00:40:01,116
+और PCD का कोई cure नहीं है। Question number forty. The Concept.
+
+575
+00:40:01,116 --> 00:40:02,410
+You ought to answer.
+
+576
+00:40:02,410 --> 00:40:07,114
+Why would the armed forces hold a joint cyber exercise with civilian agencies in a
+
+577
+00:40:07,114 --> 00:40:09,787
+simulated environment? Option A,
+
+578
+00:40:09,787 --> 00:40:13,969
+To replace civilian cyber agencies with military units in every ministry and
+
+579
+00:40:13,969 --> 00:40:19,727
+department. Option B, To test new weapons on live public networks.
+
+580
+00:40:19,727 --> 00:40:24,556
+Option C, To keep threat information within each agency. Option D,
+
+581
+00:40:24,556 --> 00:40:27,199
+To practise a common response before a real attack.
+
+582
+00:40:27,199 --> 00:40:30,124
+यानी सवाल CyberEx दो हज़ार छब्बीस के पीछे के concept पर है,
+
+583
+00:40:30,124 --> 00:40:35,540
+और चारों options में से सबसे सही explanation चुनना है।
+
+584
+00:40:35,540 --> 00:40:37,652
+सही जवाब है ऑप्शन डी।
+
+585
+00:40:37,652 --> 00:40:43,122
+Joint drill में agencies असली attack से पहले मिलकर response की practice करती हैं,
+
+586
+00:40:43,122 --> 00:40:47,431
+SOPs एक जैसे करती हैं और threat information share करती हैं।
+
+587
+00:40:47,431 --> 00:40:51,793
+Simulated environment में असली networks को ख़तरा नहीं होता।
+
+588
+00:40:51,793 --> 00:40:54,920
+Question number forty one. The UPSC Prep Check.
+
+589
+00:40:54,920 --> 00:40:57,816
+Solve this and see where your preparation stands.
+
+590
+00:40:57,816 --> 00:41:02,830
+Consider the following statements about CyberEx twenty twenty six: Statement one:
+
+591
+00:41:02,830 --> 00:41:07,066
+It is conducted under the aegis of Headquarters Integrated Defence Staff.
+
+592
+00:41:07,066 --> 00:41:11,523
+Statement two: It runs for twelve days from thirty November twenty twenty six.
+
+593
+00:41:11,523 --> 00:41:13,235
+Statement three:
+
+594
+00:41:13,235 --> 00:41:17,705
+It involves more than one hundred twenty participants from national agencies and the
+
+595
+00:41:17,705 --> 00:41:22,157
+defence domain. How many of the statements given above are correct? Option A,
+
+596
+00:41:22,157 --> 00:41:27,146
+only one. Option B, only two. Option C, all three. Option D, none.
+
+597
+00:41:27,146 --> 00:41:30,466
+यानी CyberEx दो हज़ार छब्बीस पर तीन statements हैं,
+
+598
+00:41:30,466 --> 00:41:34,965
+और गिनना है कि कितने सही हैं। सही जवाब है ऑप्शन सी,
+
+599
+00:41:34,965 --> 00:41:38,916
+यानी तीनों statements सही हैं। CyberEx दो हज़ार छब्बीस HQ IDS के तहत है,
+
+600
+00:41:38,916 --> 00:41:44,344
+तीस November से बारह दिन चलेगा, और इसमें एक सौ बीस से ज़्यादा participants हैं।
+
+601
+00:41:46,514 --> 00:41:48,368
+Question number forty two. The UPSC Expert. Got it right?
+
+602
+00:41:48,368 --> 00:41:52,888
+Challenge three friends to beat you. Consider the following assertion:
+
+603
+00:41:52,888 --> 00:41:59,606
+CyberEx twenty twenty six strengthens India preparedness against hybrid cyber
+
+604
+00:41:59,606 --> 00:42:03,227
+threats. Consider the following statements: Statement one:
+
+605
+00:42:03,227 --> 00:42:07,866
+It harmonises standard operating procedures and threat intelligence sharing among
+
+606
+00:42:07,866 --> 00:42:09,438
+agencies. Statement two:
+
+607
+00:42:09,438 --> 00:42:13,484
+It trains participants in simulated real world cyber threat environments.
+
+608
+00:42:13,484 --> 00:42:19,201
+Statement three: It builds a resilient cyber workforce through recurring training.
+
+609
+00:42:19,201 --> 00:42:23,855
+Which of the statements given above is or are the basis of the above assertion?
+
+610
+00:42:23,855 --> 00:42:28,397
+Option A, one only. Option B, one and two only. Option C,
+
+611
+00:42:28,397 --> 00:42:31,965
+two and three only. Option D, one. two and three.
+
+612
+00:42:31,965 --> 00:42:34,529
+यानी CyberEx दो हज़ार छब्बीस पर एक assertion है,
+
+613
+00:42:34,529 --> 00:42:38,124
+और देखना है कि कौन से statements उसे support करते हैं या उसका basis हैं।
+
+614
+00:42:38,124 --> 00:42:41,360
+सही जवाब है ऑप्शन डी,
+
+615
+00:42:41,360 --> 00:42:46,381
+यानी तीनों statements assertion का basis हैं। SOPs और intelligence sharing,
+
+616
+00:42:46,381 --> 00:42:49,948
+simulated threats में training, और trained cyber workforce,
+
+617
+00:42:49,948 --> 00:42:53,987
+तीनों से hybrid threats के ख़िलाफ़ तैयारी मज़बूत होती है।
+
+618
+00:42:53,987 --> 00:42:57,804
+Question number forty three. The Concept. You ought to answer.
+
+619
+00:42:57,804 --> 00:43:02,180
+Which one of the following best explains why India needed an Index of Services
+
+620
+00:43:02,180 --> 00:43:06,648
+Production in addition to the Index of Industrial Production? Option A,
+
+621
+00:43:06,648 --> 00:43:12,284
+The IIP covers industry, while services had no monthly output index. Option B,
+
+622
+00:43:12,284 --> 00:43:16,652
+The IIP was discontinued in twenty twenty four. Option C,
+
+623
+00:43:16,652 --> 00:43:21,475
+The services sector is too small and scattered to be measured even once a year.
+
+624
+00:43:21,475 --> 00:43:25,065
+Option D, The IIP covers only exports of goods.
+
+625
+00:43:25,065 --> 00:43:29,055
+यानी सवाल Index of Services Production के पीछे के concept पर है,
+
+626
+00:43:29,055 --> 00:43:33,341
+और चारों options में से सबसे सही explanation चुनना है।
+
+627
+00:43:33,341 --> 00:43:36,461
+सही जवाब है ऑप्शन ए। IIP factory,
+
+628
+00:43:36,461 --> 00:43:42,091
+mining और electricity का output मापता है,
+
+629
+00:43:42,091 --> 00:43:45,000
+पर services, जो economy का सबसे बड़ा हिस्सा हैं, उनका कोई monthly index नहीं था।
+
+630
+00:43:45,000 --> 00:43:49,501
+ISP यही कमी पूरी करता है। Question number forty four.
+
+631
+00:43:49,501 --> 00:43:54,156
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+632
+00:43:54,156 --> 00:43:58,253
+With reference to the trial Overall Index of Services Production ISP,
+
+633
+00:43:58,253 --> 00:44:01,334
+consider the following statements: Statement one:
+
+634
+00:44:01,334 --> 00:44:05,511
+Its base year is twenty twenty four to twenty five. Statement two:
+
+635
+00:44:05,511 --> 00:44:09,131
+It is compiled by the Reserve Bank of India. Statement three:
+
+636
+00:44:09,131 --> 00:44:13,468
+It now covers twenty two sub sectors that make up about seventy eight point four
+
+637
+00:44:13,468 --> 00:44:15,745
+percent of the services Gross Value Added.
+
+638
+00:44:15,745 --> 00:44:20,929
+Which of the statements given above is or are correct? Option A, one and three only.
+
+639
+00:44:20,929 --> 00:44:26,383
+Option B, one only. Option C, two and three only. Option D, one.
+
+640
+00:44:26,383 --> 00:44:27,859
+two and three.
+
+641
+00:44:27,859 --> 00:44:33,411
+यानी Index of Services Production पर तीन statements हैं,
+
+642
+00:44:33,611 --> 00:44:40,274
+सही जवाब है ऑप्शन ए,
+
+643
+00:44:40,274 --> 00:44:42,039
+यानी statement one और three। ISP का base year दो हज़ार चौबीस से पच्चीस है,
+
+644
+00:44:42,039 --> 00:44:43,646
+और ये बाईस sub sectors,
+
+645
+00:44:43,646 --> 00:44:49,352
+यानी services GVA का अठहत्तर point चार percent cover करता है। पर इसे RBI नहीं,
+
+646
+00:44:49,352 --> 00:44:53,780
+MoSPI का NSO बनाता है। Question number forty five.
+
+647
+00:44:53,780 --> 00:44:58,733
+The UPSC Expert. Got it right? Challenge three friends to beat you.
+
+648
+00:44:58,733 --> 00:45:02,967
+With reference to the trial Overall Index of Services Production for September
+
+649
+00:45:02,967 --> 00:45:06,906
+twenty twenty six, consider the following statements: Statement one:
+
+650
+00:45:06,906 --> 00:45:11,549
+The overall index stood at one hundred twenty seven point seven. Statement two:
+
+651
+00:45:11,549 --> 00:45:15,581
+Services growth in September was higher than in August twenty twenty six.
+
+652
+00:45:15,581 --> 00:45:20,544
+Statement three: Administrative and Support Services grew the fastest,
+
+653
+00:45:20,544 --> 00:45:23,824
+at twenty six point two percent. Statement four:
+
+654
+00:45:23,824 --> 00:45:27,092
+Wholesale Trade grew by two point five percent.
+
+655
+00:45:27,092 --> 00:45:32,051
+Which of the statements given above is or are correct? Option A, one.
+
+656
+00:45:32,051 --> 00:45:37,164
+three and four only. Option B, two. three and four only. Option C,
+
+657
+00:45:37,164 --> 00:45:41,321
+one and three only. Option D, one. two. three and four.
+
+658
+00:45:41,321 --> 00:45:44,721
+यानी Index of Services Production पर चार statements हैं,
+
+659
+00:45:44,721 --> 00:45:49,847
+और सही statements का code चुनना है। सही जवाब है ऑप्शन सी,
+
+660
+00:45:49,847 --> 00:45:54,621
+यानी statement one और three। September में ISP एक सौ सत्ताईस point सात था,
+
+661
+00:45:54,621 --> 00:46:00,094
+और Administrative and Support Services सबसे तेज़, छब्बीस point दो percent बढ़ीं।
+
+662
+00:46:00,094 --> 00:46:05,201
+पर growth आठ point छह percent थी, जो August के ग्यारह point आठ percent से कम है,
+
+663
+00:46:05,201 --> 00:46:10,238
+और Wholesale Trade दो point पाँच percent घटा। Question number forty six.
+
+664
+00:46:10,238 --> 00:46:13,415
+The Concept. You ought to answer. Years ago,
+
+665
+00:46:13,415 --> 00:46:17,311
+when other hospitals turned away HIV patients out of fear and stigma,
+
+666
+00:46:17,311 --> 00:46:22,857
+a doctor kept treating them. Which value does her conduct most directly show?
+
+667
+00:46:22,857 --> 00:46:28,595
+Option A, Neutrality. Option B, Efficiency. Option C, Objectivity.
+
+668
+00:46:28,595 --> 00:46:31,888
+Option D, Compassion. यानी एक situation दी है,
+
+669
+00:46:31,888 --> 00:46:37,789
+और चारों options में से सबसे सही ethical रास्ता चुनना है। सही जवाब है ऑप्शन डी,
+
+670
+00:46:37,789 --> 00:46:43,184
+compassion। जब दूसरे hospitals stigma की वजह से HIV मरीज़ों को लौटा रहे थे,
+
+671
+00:46:43,184 --> 00:46:47,984
+तब इलाज करना दूसरों के दुख को महसूस करके उसे कम करने के लिए काम करना है,
+
+672
+00:46:47,984 --> 00:46:52,746
+चाहे वो मुश्किल हो। Question number forty seven. The UPSC Prep Check.
+
+673
+00:46:52,746 --> 00:46:57,896
+Solve this and see where your preparation stands. Ms. X, a forest officer,
+
+674
+00:46:57,896 --> 00:47:02,857
+finds that families evicted from a tiger reserve decades ago have returned to their
+
+675
+00:47:02,857 --> 00:47:06,301
+ancestral hamlet. What should she do first? Option A,
+
+676
+00:47:06,301 --> 00:47:10,986
+Order the families to leave the reserve at once to protect the tigers. Option B,
+
+677
+00:47:10,986 --> 00:47:16,049
+Hear the families and the ग्राम सभा and follow the forest rights process. Option C,
+
+678
+00:47:16,049 --> 00:47:21,479
+Wait for orders from above before taking any step on the matter. Option D,
+
+679
+00:47:21,479 --> 00:47:25,178
+Let the families stay, setting aside the rules on the reserve.
+
+680
+00:47:25,178 --> 00:47:26,897
+यानी एक situation दी है,
+
+681
+00:47:26,897 --> 00:47:32,134
+और चारों options में से सबसे सही ethical रास्ता चुनना है।
+
+682
+00:47:32,134 --> 00:47:33,487
+सही जवाब है ऑप्शन बी।
+
+683
+00:47:33,487 --> 00:47:39,525
+Families और ग्राम सभा की बात सुनना और forest rights की process follow करना,
+
+684
+00:47:39,525 --> 00:47:41,325
+law और लोगों, दोनों का सम्मान करता है।
+
+685
+00:47:41,325 --> 00:47:46,807
+बिना process के हटाना या rules को नज़रअंदाज़ करना, दोनों ही unjust हैं।
+
+686
+00:47:46,807 --> 00:47:50,462
+Question number forty eight. The UPSC Expert. Got it right?
+
+687
+00:47:50,462 --> 00:47:52,347
+Challenge three friends to beat you. Mr.
+
+688
+00:47:52,347 --> 00:47:56,336
+X heads a team that redraws constituency boundaries.
+
+689
+00:47:56,336 --> 00:48:00,060
+A senior leader asks him to adjust one seat to help his party.
+
+690
+00:48:00,060 --> 00:48:04,334
+Which one among the following principles is most strongly at stake? Option A,
+
+691
+00:48:04,334 --> 00:48:07,598
+Loyalty to seniors in the official hierarchy. Option B,
+
+692
+00:48:07,598 --> 00:48:10,721
+Speed in completing the assigned task. Option C,
+
+693
+00:48:10,721 --> 00:48:14,114
+Impartiality in the discharge of public duty. Option D,
+
+694
+00:48:14,114 --> 00:48:17,364
+Confidentiality of internal discussions. यानी एक situation दी है,
+
+695
+00:48:17,364 --> 00:48:23,225
+और चारों options में से सबसे सही ethical रास्ता चुनना है। सही जवाब है ऑप्शन सी,
+
+696
+00:48:23,225 --> 00:48:27,280
+impartiality। किसी party के लिए seat बदलना gerrymandering है।
+
+697
+00:48:27,280 --> 00:48:31,705
+Public duty में impartiality का मतलब है merit पर काम करना, और loyalty,
+
+698
+00:48:31,705 --> 00:48:36,943
+speed या confidentiality इसे justify नहीं कर सकते। ये रही answer key. एक सी; दो डी;
+
+699
+00:48:36,943 --> 00:48:42,572
+तीन सी; चार बी; पाँच बी; छह ए; सात ए; आठ बी; नौ बी; दस ए। ग्यारह सी; बारह डी;
+
+700
+00:48:42,572 --> 00:48:47,248
+तेरह बी; चौदह डी; पंद्रह सी; सोलह सी; सत्रह बी; अठारह ए; उन्नीस सी; बीस बी।
+
+701
+00:48:47,248 --> 00:48:51,491
+इक्कीस ए; बाईस ए; तेईस सी; चौबीस बी; पच्चीस सी; छब्बीस डी; सत्ताईस सी; अट्ठाईस बी;
+
+702
+00:48:51,491 --> 00:48:55,656
+उनतीस डी; तीस सी। इकतीस ए; बत्तीस बी; तैंतीस सी; चौंतीस डी; पैंतीस सी; छत्तीस ए;
+
+703
+00:48:55,656 --> 00:48:59,702
+सैंतीस ए; अड़तीस ए; उनतालीस बी; चालीस डी। इकतालीस सी; बयालीस डी; तैंतालीस ए;
+
+704
+00:48:59,702 --> 00:49:04,017
+चवालीस ए; पैंतालीस सी; छियालीस डी; सैंतालीस बी; अड़तालीस सी। अपना score गिनिए,
+
+705
+00:49:04,017 --> 00:49:07,928
+और जो सवाल गलत हुए, उनके elimination tricks PDF में दोबारा पढ़िए।
+
+706
+00:49:07,928 --> 00:49:12,009
+प्रेप राशन के साथ बने रहिए। आज की PDF टेलीग्राम पर free मिलेगी,
+
+707
+00:49:12,009 --> 00:49:14,341
+link description में। Thank you.
+
