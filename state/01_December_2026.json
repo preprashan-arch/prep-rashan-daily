@@ -472,7 +472,9 @@
    "id": "17937323277422831",
    "url": "https://www.instagram.com/reel/Dgb0ZlsCGCN/",
    "time": "2026-12-02T11:06+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0212-fa-3a": {
    "status": "done",
