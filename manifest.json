@@ -2781,13 +2781,10 @@
    "v51": true,
    "v51_publish": "20:55",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "481013abd64a77b46a81b9df9caf709a",
-    "why": [
-     "T0 MISSING voice 968.0s: \"यानी सवाल Delimitation Second Bill के पीछे के concept पर है,\" (heard 42%)",
-     "T0 MISSING voice 2760.1s: \"पर growth आठ point छह percent थी, जो August के ग्यारह point आठ percent\" (heard 42%)"
-    ],
-    "checked": "2026-12-02T08:51+05:30"
+    "why": [],
+    "checked": "2026-12-02T08:56+05:30"
    }
   },
   {
