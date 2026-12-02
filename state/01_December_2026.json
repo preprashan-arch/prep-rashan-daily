@@ -918,5 +918,15 @@
   "YT_PPT": "https://youtu.be/qA1eOeUvfIk",
   "YT_MCQ": "https://youtu.be/Al0oZm122ro",
   "YT_EXP": "https://youtu.be/PPZMxc2PGS0"
+ },
+ "swaps": {
+  "d1-yo-062": {
+   "md5": "b4103a723d04e53e08119380f8002e42",
+   "live": "qA1eOeUvfIk",
+   "live_url": "https://youtu.be/qA1eOeUvfIk",
+   "why": "PPT Complete video rebuilt 11:05-12:02 after the Clip & Sync check (slide timings re-made for GS-1/GS-2/GS-3, re-voiced FQ piece); the 08:22 upload is the older build – restaged md5 b4103a72 with PASS stamp",
+   "marked": "2026-12-02T13:15+05:30",
+   "status": "waiting"
+  }
  }
 }
