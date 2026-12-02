@@ -1860,14 +1860,10 @@
    "v51": true,
    "v51_publish": "05:30",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "b4103a723d04e53e08119380f8002e42",
-    "why": [
-     "T0 MISSING voice 2016.5s: \"और AI और critical technologies के rules बनाने में India के role पर सवा\" (heard 39%)",
-     "T0 MISSING voice 2416.0s: \"ACC PLI at एक point चार of पचास gigawatt hour by March दो हज़ार छब्बीस\" (heard 46%)",
-     "T0 MISSING voice 3674.3s: \"ACC PLI पचास में से एक point चार gigawatt hour,\" (heard 42%)"
-    ],
-    "checked": "2026-12-02T12:46+05:30"
+    "why": [],
+    "checked": "2026-12-02T12:47+05:30"
    }
   },
   {
