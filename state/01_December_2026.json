@@ -188,6 +188,14 @@
    "url": "https://t.me/Prep_Rashan/1493",
    "time": "2026-12-02T08:03+05:30",
    "tries": 0
+  },
+  "pa0212-te-2q1": {
+   "status": "done",
+   "id": 1494,
+   "url": "https://t.me/Prep_Rashan/1494",
+   "poll": 1495,
+   "time": "2026-12-02T08:04+05:30",
+   "tries": 0
   }
  },
  "links": {}
