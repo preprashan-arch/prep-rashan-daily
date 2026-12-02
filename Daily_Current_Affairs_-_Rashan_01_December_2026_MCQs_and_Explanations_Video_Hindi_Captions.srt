@@ -123,31 +123,31 @@ Option D, one. two and three.
 यानी एल नीनो पर तीन statements हैं,
 
 32
-00:02:02,111 --> 00:02:04,126
+00:02:02,111 --> 00:02:05,230
 और सही statements का code चुनना है। सही जवाब है ऑप्शन डी,
 
 33
-00:02:04,176 --> 00:02:07,863
+00:02:05,310 --> 00:02:11,283
 एल नीनो हर दो से सात साल में आता है और November से January में peak करता है,
 
 34
-00:02:07,863 --> 00:02:08,886
+00:02:11,283 --> 00:02:12,940
 ONI नीनो तीन point चार region पर based है,
 
 35
-00:02:08,886 --> 00:02:12,472
+00:02:12,940 --> 00:02:18,750
 और plus एक point पाँच degree Celsius से ऊपर strong एल नीनो कहलाता है।
 
 36
-00:02:12,472 --> 00:02:14,900
+00:02:18,750 --> 00:02:20,278
 Question number three. The UPSC Expert. Got it right?
 
 37
-00:02:14,900 --> 00:02:16,288
+00:02:20,278 --> 00:02:21,151
 Challenge three friends to beat you.
 
 38
-00:02:16,288 --> 00:02:29,400
+00:02:21,151 --> 00:02:29,400
 Consider the following statements about the effects of a strong El Niño:
 
 39
@@ -1635,1194 +1635,1198 @@ Feed में सबसे बड़ा हिस्सा maize का है,
 इसलिए sorghum पर duty घटाने से feed का सबसे महँगा हिस्सा सस्ता होता है।
 
 410
-00:28:25,212 --> 00:28:30,326
+00:28:25,212 --> 00:28:30,690
 Ethanol वाला by product DDGS है। Question number twenty nine.
 
 411
-00:28:30,326 --> 00:28:35,384
-The UPSC Prep Check. Solve this and see where your preparation stands.
+00:28:30,690 --> 00:28:32,894
+The UPSC Prep Check.
 
 412
-00:28:35,384 --> 00:28:37,316
-Match List one with List two,
+00:28:32,894 --> 00:28:36,746
+Solve this and see where your preparation stands.
 
 413
-00:28:37,316 --> 00:28:42,806
-where List one is Feed or ingredient and List two is Main content or source: A,
+00:28:36,746 --> 00:28:39,059
+Match List one with List two,
 
 414
-00:28:42,806 --> 00:28:44,511
-Broiler feed. one,
+00:28:39,059 --> 00:28:45,572
+where List one is Feed or ingredient and List two is Main content or source:
 
 415
-00:28:44,511 --> 00:28:49,776
-fifty to sixty percent oilseed cakes and de oiled rice bran. B,
+00:28:45,572 --> 00:28:47,674
+A, Broiler feed. one,
 
 416
-00:28:49,776 --> 00:28:50,956
-Layer feed. two,
+00:28:47,674 --> 00:28:53,153
+fifty to sixty percent oilseed cakes and de oiled rice bran.
 
 417
-00:28:50,956 --> 00:28:55,802
-fifty five to sixty five percent maize with twenty five to thirty percent soyabean
+00:28:53,153 --> 00:28:55,390
+B, Layer feed. two,
 
 418
-00:28:55,802 --> 00:29:01,193
-meal. C, Cattle feed. three, Protein rich by product of ethanol distilleries. D,
+00:28:55,390 --> 00:29:01,192
+fifty five to sixty five percent maize with twenty five to thirty percent soyabean
 
 419
-00:29:01,193 --> 00:29:06,258
-DDGS. four, fifty to sixty percent maize with limestone added.
+00:29:01,192 --> 00:29:04,461
+meal. C, Cattle feed. three,
 
 420
-00:29:06,258 --> 00:29:12,225
-Select the correct answer using the code given below: Option A, A, four. B,
+00:29:04,461 --> 00:29:09,673
+Protein rich by product of ethanol distilleries. D, DDGS. four,
 
 421
-00:29:12,225 --> 00:29:17,233
-two. C, one. D, three. Option B, A, two. B, four. C, three. D, one. Option C, A,
+00:29:09,673 --> 00:29:13,710
+fifty to sixty percent maize with limestone added.
 
 422
-00:29:17,233 --> 00:29:21,890
-one. B, four. C, two. D, three. Option D, A, two. B, four. C, one. D, three.
+00:29:13,710 --> 00:29:19,218
+Select the correct answer using the code given below: Option A, A, four.
 
 423
-00:29:21,890 --> 00:29:26,848
-यानी livestock feed crisis पर List one को List two से match करना है,
+00:29:19,218 --> 00:29:25,074
+B, two. C, one. D, three. Option B, A, two. B, four. C, three. D,
 
 424
-00:29:26,848 --> 00:29:30,914
-और सही code चुनना है। सही जवाब है ऑप्शन डी।
+00:29:25,074 --> 00:29:30,544
+one. Option C, A, one. B, four. C, two. D, three. Option D, A, two. B,
 
 425
-00:29:30,914 --> 00:29:37,013
-Broiler feed में पचपन से पैंसठ percent maize और soyabean meal,
+00:29:30,544 --> 00:29:32,426
+four. C, one. D, three.
 
 426
-00:29:37,013 --> 00:29:39,859
-layer feed में maize और limestone,
+00:29:32,426 --> 00:29:38,361
+यानी livestock feed crisis पर List one को List two से match करना है,
 
 427
-00:29:39,859 --> 00:29:43,315
-cattle feed में oilseed cakes और DORB,
+00:29:38,361 --> 00:29:41,339
+और सही code चुनना है। सही जवाब है ऑप्शन डी।
 
 428
-00:29:43,315 --> 00:29:47,095
-और DDGS ethanol distilleries का by product है।
+00:29:41,339 --> 00:29:45,659
+Broiler feed में पचपन से पैंसठ percent maize और soyabean meal,
 
 429
-00:29:47,095 --> 00:29:51,447
-Question number thirty. The UPSC Expert.
+00:29:45,659 --> 00:29:50,123
+layer feed में maize और limestone, cattle feed में oilseed cakes और DORB,
 
 430
-00:29:51,447 --> 00:29:55,944
-Got it right? Challenge three friends to beat you.
+00:29:50,123 --> 00:29:54,036
+और DDGS ethanol distilleries का by product है। Question number thirty.
 
 431
-00:29:55,944 --> 00:29:58,653
-Consider the following statements:
+00:29:54,036 --> 00:29:57,281
+The UPSC Expert. Got it right? Challenge three friends to beat you.
 
 432
+00:29:57,281 --> 00:29:58,653
+Consider the following statements:
+
+433
 00:29:58,653 --> 00:30:03,732
 one India maize output fell from thirty one point one million tonnes to twenty six
 
-433
+434
 00:30:03,732 --> 00:30:07,881
 point one million tonnes in the kharif season of twenty twenty six.
 
-434
+435
 00:30:07,881 --> 00:30:11,520
 two Maize makes up fifty five to sixty five percent of broiler feed.
 
-435
+436
 00:30:11,520 --> 00:30:14,109
 Consider the following inferences: Statement one:
 
-436
+437
 00:30:14,109 --> 00:30:18,514
 The cost of broiler feed is likely to rise. Statement two:
 
-437
+438
 00:30:18,514 --> 00:30:22,977
 Broiler farmers are selling birds below their cost of production. Statement three:
 
-438
+439
 00:30:22,977 --> 00:30:26,439
 The fall in maize output was caused by a weak monsoon.
 
-439
+440
 00:30:26,439 --> 00:30:30,174
 Which of the inferences given above can be drawn from the above statements?
 
-440
+441
 00:30:30,174 --> 00:30:35,819
 Option A, one and two only. Option B, two and three only. Option C, one only.
 
-441
+442
 00:30:35,819 --> 00:30:41,298
 Option D, one. two and three. यानी livestock feed crisis पर दो statements दिए हैं,
 
-442
+443
 00:30:41,298 --> 00:30:46,315
 और देखना है कि दिए गए तीन inferences में से कौन से सिर्फ़ इन्हीं statements से
 
-443
+444
 00:30:46,315 --> 00:30:50,579
 निकलते हैं। सही जवाब है ऑप्शन सी, यानी सिर्फ़ inference one।
 
-444
+445
 00:30:50,579 --> 00:30:55,769
 Maize कम है और broiler feed का ज़्यादातर हिस्सा maize है, तो feed महँगा होगा।
 
-445
+446
 00:30:55,769 --> 00:31:01,015
 पर below cost बेचना और monsoon वाली वजह इन दो statements से नहीं निकलती।
 
-446
+447
 00:31:01,015 --> 00:31:05,860
 Question number thirty one. The Concept. You ought to answer.
 
-447
+448
 00:31:05,860 --> 00:31:08,911
 Consider the following statements: Statement one:
 
-448
+449
 00:31:08,911 --> 00:31:13,167
 Artificial Intelligence models can speed up the search for better battery
 
-449
+450
 00:31:13,167 --> 00:31:15,270
 electrolytes. Statement two:
 
-450
+451
 00:31:15,270 --> 00:31:19,786
 The number of possible electrolyte molecules is too large to test one by one by
 
-451
+452
 00:31:19,786 --> 00:31:20,700
 trial and error.
 
-452
+453
 00:31:20,700 --> 00:31:25,316
 Which one of the following is correct in respect of the above statements? Option A,
 
-453
+454
 00:31:25,316 --> 00:31:28,172
 both Statement one and Statement two are correct,
 
-454
+455
 00:31:28,172 --> 00:31:31,283
 and Statement two explains Statement one. Option B,
 
-455
+456
 00:31:31,283 --> 00:31:33,900
 both Statement one and Statement two are correct,
 
-456
+457
 00:31:33,900 --> 00:31:37,345
 but Statement two does not explain Statement one. Option C,
 
-457
+458
 00:31:37,345 --> 00:31:41,580
 Statement one is correct but Statement two is incorrect. Option D,
 
-458
+459
 00:31:41,580 --> 00:31:44,409
 Statement one is incorrect but Statement two is correct.
 
-459
+460
 00:31:44,409 --> 00:31:47,740
 यानी battery electrolytes के लिए AI पर दो statements हैं,
 
-460
+461
 00:31:47,740 --> 00:31:52,378
 देखना है कि दोनों सही हैं या नहीं, और क्या दूसरा पहले को explain करता है।
 
-461
+462
 00:31:52,378 --> 00:31:57,518
 सही जवाब है ऑप्शन ए। दोनों statements सही हैं, और two, one को explain करता है।
 
-462
+463
 00:31:57,518 --> 00:32:02,848
 Electrolyte molecules की संख्या इतनी बड़ी है कि trial and error से सबको test नहीं
 
-463
+464
 00:32:02,848 --> 00:32:08,051
 किया जा सकता, इसीलिए AI search को तेज़ करता है। Question number thirty two.
 
-464
+465
 00:32:08,051 --> 00:32:13,414
 The UPSC Prep Check. Solve this and see where your preparation stands.
 
-465
+466
 00:32:13,414 --> 00:32:18,429
 With reference to ElectrolyteGPT, consider the following statements: Statement one:
 
-466
+467
 00:32:18,429 --> 00:32:22,147
 It was trained on all of the about eleven million candidate molecules.
 
-467
+468
 00:32:22,147 --> 00:32:26,233
 Statement two: It is a transformer based Artificial Intelligence model.
 
-468
+469
 00:32:26,233 --> 00:32:29,974
 Statement three: It reads molecules through SMILES notation.
 
-469
+470
 00:32:29,974 --> 00:32:34,926
 Which of the statements given above is or are correct? Option A, one and two only.
 
-470
+471
 00:32:34,926 --> 00:32:39,803
 Option B, two and three only. Option C, one and three only. Option D, one.
 
-471
+472
 00:32:39,803 --> 00:32:44,272
 two and three. यानी battery electrolytes के लिए AI पर तीन statements हैं,
 
-472
+473
 00:32:44,272 --> 00:32:49,773
 और सही statements का code चुनना है। सही जवाब है ऑप्शन बी,
 
-473
+474
 00:32:49,773 --> 00:32:51,987
 यानी statement two और three।
 
-474
+475
 00:32:51,987 --> 00:32:57,359
 ElectrolyteGPT transformer based है और SMILES notation से molecules पढ़ता है।
 
-475
+476
 00:32:57,359 --> 00:33:01,461
 पर इसे ग्यारह million में से लगभग एक million molecules पर train किया गया,
 
-476
+477
 00:33:01,461 --> 00:33:07,342
 सब पर नहीं। Question number thirty three. The UPSC Expert. Got it right?
 
-477
+478
 00:33:07,342 --> 00:33:11,874
 Challenge three friends to beat you. Consider the following statements:
 
-478
+479
 00:33:11,874 --> 00:33:13,001
 Statement one:
 
-479
+480
 00:33:13,001 --> 00:33:17,839
 Coulombic efficiency is the share of charge recovered when a battery discharges.
 
-480
+481
 00:33:17,839 --> 00:33:18,913
 Statement two:
 
-481
+482
 00:33:18,913 --> 00:33:23,693
 Oxidative stability is a measure of how easily ions move through the electrolyte.
 
-482
+483
 00:33:23,693 --> 00:33:24,679
 Statement three:
 
-483
+484
 00:33:24,679 --> 00:33:29,387
 The Advanced Chemistry Cell PLI scheme had reached one point four gigawatt hours of
 
-484
+485
 00:33:29,387 --> 00:33:33,759
 its fifty gigawatt hours target by March twenty twenty six. Statement four:
 
-485
+486
 00:33:33,759 --> 00:33:37,311
 Sodium ion batteries can reduce India dependence on lithium.
 
-486
+487
 00:33:37,311 --> 00:33:42,142
 How many of the statements given above are correct? Option A, only one. Option B,
 
-487
+488
 00:33:42,142 --> 00:33:46,036
 only two. Option C, only three. Option D, all four.
 
-488
+489
 00:33:46,036 --> 00:33:52,418
 यानी battery electrolytes के लिए AI पर चार statements हैं,
 
-489
+490
 00:33:52,418 --> 00:33:57,189
 और गिनना है कि कितने सही हैं। सही जवाब है ऑप्शन सी, यानी तीन statements सही हैं।
 
-490
+491
 00:33:57,189 --> 00:34:01,596
 Statement two गलत है, ions कितनी आसानी से चलते हैं, वो ionic conductivity है,
 
-491
+492
 00:34:01,596 --> 00:34:04,496
 oxidative stability नहीं। बाक़ी Coulombic efficiency,
 
-492
+493
 00:34:04,496 --> 00:34:07,366
 ACC PLI और sodium ion वाले statements सही हैं।
 
-493
+494
 00:34:07,366 --> 00:34:12,112
 Question number thirty four. The Concept.
 
-494
+495
 00:34:12,112 --> 00:34:13,383
 You ought to answer.
 
-495
+496
 00:34:13,383 --> 00:34:18,187
 Which one of the following best explains why HIV two infections may be missed by
 
-496
+497
 00:34:18,187 --> 00:34:22,857
 tests designed for HIV one? Option A, HIV two does not spread through blood.
 
-497
+498
 00:34:22,907 --> 00:34:27,913
 HIV two is cleared from the body by antiretroviral therapy within a few weeks.
 
-498
+499
 00:34:27,913 --> 00:34:30,912
 Option C, HIV two is found only in Europe. Option D,
 
-499
+500
 00:34:30,912 --> 00:34:35,195
 HIV two differs from HIV one and has a lower viral load.
 
-500
+501
 00:34:35,195 --> 00:34:38,709
 यानी सवाल HIV one और HIV two के पीछे के concept पर है,
 
-501
+502
 00:34:38,709 --> 00:34:42,770
 और चारों options में से सबसे सही explanation चुनना है।
 
-502
+503
 00:34:42,770 --> 00:34:45,835
 सही जवाब है ऑप्शन डी। HIV two,
 
-503
+504
 00:34:45,835 --> 00:34:50,378
 HIV one से अलग है और इसका viral load आम तौर पर कम होता है,
 
-504
+505
 00:34:50,378 --> 00:34:55,559
 इसलिए HIV one के लिए बने tests इसे miss कर सकते हैं। ये भी blood से फैलता है,
 
-505
+506
 00:34:55,559 --> 00:35:01,489
 और इसका कोई cure नहीं है। Question number thirty five. The UPSC Prep Check.
 
-506
+507
 00:35:01,489 --> 00:35:06,528
 Solve this and see where your preparation stands. Consider the following statements:
 
-507
+508
 00:35:06,528 --> 00:35:07,583
 Statement one:
 
-508
+509
 00:35:07,583 --> 00:35:13,022
 The new आई सी एम आर नितवार test can help diagnose HIV two infections in India.
 
-509
+510
 00:35:13,022 --> 00:35:14,902
 Statement two:
 
-510
+511
 00:35:14,902 --> 00:35:20,355
 The new test works by detecting the p twenty four antigen of HIV two in saliva.
 
-511
+512
 00:35:20,355 --> 00:35:25,042
 Which one of the following is correct in respect of the above statements? Option A,
 
-512
+513
 00:35:25,042 --> 00:35:27,669
 both Statement one and Statement two are correct,
 
-513
+514
 00:35:27,669 --> 00:35:31,062
 and Statement two explains Statement one. Option B,
 
-514
+515
 00:35:31,062 --> 00:35:33,569
 both Statement one and Statement two are correct,
 
-515
+516
 00:35:33,569 --> 00:35:37,162
 but Statement two does not explain Statement one. Option C,
 
-516
+517
 00:35:37,162 --> 00:35:40,862
 Statement one is correct but Statement two is incorrect. Option D,
 
-517
+518
 00:35:40,862 --> 00:35:43,520
 Statement one is incorrect but Statement two is correct.
 
-518
+519
 00:35:43,520 --> 00:35:48,696
 यानी HIV one और HIV two पर दो statements हैं, देखना है कि दोनों सही हैं या नहीं,
 
-519
+520
 00:35:48,696 --> 00:35:54,163
 और क्या दूसरा पहले को explain करता है। सही जवाब है ऑप्शन सी।
 
-520
+521
 00:35:54,163 --> 00:35:57,527
 Statement one सही है, पर two गलत है।
 
-521
+522
 00:35:57,527 --> 00:36:02,339
 ICMR नितवार का test whole blood पर DNA based PCR test है,
 
-522
+523
 00:36:02,339 --> 00:36:07,898
 p twenty four antigen तो HIV one को जल्दी पकड़ने के लिए combination tests में
 
-523
+524
 00:36:07,898 --> 00:36:13,754
 इस्तेमाल होता है। Question number thirty six. The UPSC Expert. Got it right?
 
-524
+525
 00:36:13,754 --> 00:36:19,545
 Challenge three friends to beat you. Consider the following pairs, Term and Meaning:
 
-525
+526
 00:36:19,545 --> 00:36:24,627
 Pair one: PCR, Detects the p twenty four antigen in blood. Pair two:
 
-526
+527
 00:36:24,627 --> 00:36:30,034
 p twenty four antigen, Marker used for early detection of HIV one. Pair three: PrEP,
 
-527
+528
 00:36:30,034 --> 00:36:34,886
 Medicine taken after exposure to clear the virus. Pair four: ART,
 
-528
+529
 00:36:34,886 --> 00:36:37,360
 Drugs that cure HIV within a year.
 
-529
+530
 00:36:37,360 --> 00:36:42,010
 How many of the pairs given above are correctly matched? Option A, only one.
 
-530
+531
 00:36:42,010 --> 00:36:46,640
 Option B, only two. Option C, only three. Option D, none.
 
-531
+532
 00:36:46,640 --> 00:36:50,235
 यानी HIV one और HIV two पर चार pairs हैं,
 
-532
+533
 00:36:50,235 --> 00:36:55,379
 और गिनना है कि कितने सही match हुए हैं। सही जवाब है ऑप्शन ए,
 
-533
+534
 00:36:55,379 --> 00:37:00,870
 यानी सिर्फ़ एक pair सही है, p twenty four वाला। PCR genetic material पकड़ता है,
 
-534
+535
 00:37:00,870 --> 00:37:04,908
 antigen नहीं। PrEP exposure से पहले ली जाती है, बाद में नहीं।
 
-535
+536
 00:37:04,908 --> 00:37:10,554
 और ART HIV को cure नहीं करती। Question number thirty seven. The Concept.
 
-536
+537
 00:37:10,554 --> 00:37:11,962
 You ought to answer.
 
-537
+538
 00:37:11,962 --> 00:37:17,173
 Which one of the following best explains why people with Primary Ciliary Dyskinesia
 
-538
+539
 00:37:17,173 --> 00:37:22,918
 suffer from repeated chest infections? Option A, Cilia do not beat properly,
 
-539
+540
 00:37:22,918 --> 00:37:26,156
 so mucus and germs stay in the airways. Option B,
 
-540
+541
 00:37:26,156 --> 00:37:30,276
 The bone marrow stops making the white blood cells that fight infections in the
 
-541
+542
 00:37:30,276 --> 00:37:34,467
 lungs. Option C, The disease spreads from person to person through the air.
 
-542
+543
 00:37:34,467 --> 00:37:37,341
 Option D, The lungs make no mucus at all.
 
-543
+544
 00:37:37,341 --> 00:37:40,775
 यानी सवाल Primary Ciliary Dyskinesia के पीछे के concept पर है,
 
-544
+545
 00:37:40,775 --> 00:37:45,289
 और चारों options में से सबसे सही explanation चुनना है।
 
-545
+546
 00:37:45,289 --> 00:37:48,491
 सही जवाब है ऑप्शन ए। Cilia ठीक से नहीं चलते,
 
-546
+547
 00:37:48,491 --> 00:37:53,409
 तो mucus और germs airways में ही रह जाते हैं, और बार बार infection होता है।
 
-547
+548
 00:37:53,409 --> 00:37:58,099
 PCD genetic है, संक्रामक नहीं। Question number thirty eight.
 
-548
+549
 00:37:58,099 --> 00:38:03,036
 The UPSC Prep Check. Solve this and see where your preparation stands.
 
-549
+550
 00:38:03,036 --> 00:38:08,248
 With reference to Primary Ciliary Dyskinesia PCD, consider the following statements:
 
-550
+551
 00:38:08,248 --> 00:38:13,445
 Statement one: It is caused by a virus that damages the cilia. Statement two:
 
-551
+552
 00:38:13,445 --> 00:38:18,770
 It is usually inherited in an autosomal recessive manner. Statement three:
 
-552
+553
 00:38:18,770 --> 00:38:23,162
 In about half of the cases, body organs develop in abnormal positions.
 
-553
+554
 00:38:23,162 --> 00:38:28,411
 Which of the statements given above is or are NOT correct? Option A, one only.
 
-554
+555
 00:38:28,411 --> 00:38:33,868
 Option B, two only. Option C, one and three only. Option D, two and three only.
 
-555
+556
 00:38:33,868 --> 00:38:37,041
 यानी Primary Ciliary Dyskinesia पर तीन statements हैं,
 
-556
+557
 00:38:37,041 --> 00:38:41,152
 और इस बार हमें वो चुनने हैं जो सही नहीं हैं। सही जवाब है ऑप्शन ए,
 
-557
+558
 00:38:41,152 --> 00:38:47,001
 यानी सिर्फ़ statement one सही नहीं है। PCD virus से नहीं होता,
 
-558
+559
 00:38:47,001 --> 00:38:50,785
 ये genetic disorder है, आम तौर पर autosomal recessive।
 
-559
+560
 00:38:50,785 --> 00:38:56,597
 और लगभग आधे cases में organs की position बदली होती है। Question number thirty nine.
 
-560
+561
 00:38:56,597 --> 00:39:01,251
 The UPSC Expert. Got it right? Challenge three friends to beat you.
 
-561
+562
 00:39:01,251 --> 00:39:05,823
 Consider the following statements about Primary Ciliary Dyskinesia: Statement one:
 
-562
+563
 00:39:05,823 --> 00:39:11,094
 The nasal nitric oxide test is a non invasive screening test for it. Statement two:
 
-563
+564
 00:39:11,094 --> 00:39:15,434
 PICADAR is a gene editing treatment for it. Statement three:
 
-564
+565
 00:39:15,434 --> 00:39:21,036
 The genes E C T two L and D Z A N K one disrupt links in the transition zone at the
 
-565
+566
 00:39:21,036 --> 00:39:23,078
 base of cilia. Statement four:
 
-566
+567
 00:39:23,078 --> 00:39:26,351
 It can be cured with a lifelong course of antibiotics.
 
-567
+568
 00:39:26,351 --> 00:39:31,236
 How many of the statements given above are correct? Option A, only one. Option B,
 
-568
+569
 00:39:31,236 --> 00:39:34,634
 only two. Option C, only three. Option D, none.
 
-569
+570
 00:39:34,634 --> 00:39:40,418
 यानी Primary Ciliary Dyskinesia पर चार statements हैं, और गिनना है कि कितने सही हैं।
 
-570
+571
 00:39:40,418 --> 00:39:44,366
 सही जवाब है ऑप्शन बी, यानी दो statements सही हैं।
 
-571
+572
 00:39:44,366 --> 00:39:47,763
 Nasal nitric oxide test non invasive screening है,
 
-572
+573
 00:39:47,763 --> 00:39:52,705
 और E C T two L और D Z A N K one transition zone के links बिगाड़ते हैं।
 
-573
+574
 00:39:52,705 --> 00:39:55,987
 PICADAR एक scoring tool है, treatment नहीं,
 
-574
+575
 00:39:55,987 --> 00:40:01,116
 और PCD का कोई cure नहीं है। Question number forty. The Concept.
 
-575
+576
 00:40:01,116 --> 00:40:02,410
 You ought to answer.
 
-576
+577
 00:40:02,410 --> 00:40:07,114
 Why would the armed forces hold a joint cyber exercise with civilian agencies in a
 
-577
+578
 00:40:07,114 --> 00:40:09,787
 simulated environment? Option A,
 
-578
+579
 00:40:09,787 --> 00:40:13,969
 To replace civilian cyber agencies with military units in every ministry and
 
-579
+580
 00:40:13,969 --> 00:40:19,727
 department. Option B, To test new weapons on live public networks.
 
-580
+581
 00:40:19,727 --> 00:40:24,556
 Option C, To keep threat information within each agency. Option D,
 
-581
+582
 00:40:24,556 --> 00:40:27,199
 To practise a common response before a real attack.
 
-582
+583
 00:40:27,199 --> 00:40:30,124
 यानी सवाल CyberEx दो हज़ार छब्बीस के पीछे के concept पर है,
 
-583
+584
 00:40:30,124 --> 00:40:35,540
 और चारों options में से सबसे सही explanation चुनना है।
 
-584
+585
 00:40:35,540 --> 00:40:37,652
 सही जवाब है ऑप्शन डी।
 
-585
+586
 00:40:37,652 --> 00:40:43,122
 Joint drill में agencies असली attack से पहले मिलकर response की practice करती हैं,
 
-586
+587
 00:40:43,122 --> 00:40:47,431
 SOPs एक जैसे करती हैं और threat information share करती हैं।
 
-587
+588
 00:40:47,431 --> 00:40:51,793
 Simulated environment में असली networks को ख़तरा नहीं होता।
 
-588
+589
 00:40:51,793 --> 00:40:54,920
 Question number forty one. The UPSC Prep Check.
 
-589
+590
 00:40:54,920 --> 00:40:57,816
 Solve this and see where your preparation stands.
 
-590
+591
 00:40:57,816 --> 00:41:02,830
 Consider the following statements about CyberEx twenty twenty six: Statement one:
 
-591
+592
 00:41:02,830 --> 00:41:07,066
 It is conducted under the aegis of Headquarters Integrated Defence Staff.
 
-592
+593
 00:41:07,066 --> 00:41:11,523
 Statement two: It runs for twelve days from thirty November twenty twenty six.
 
-593
+594
 00:41:11,523 --> 00:41:13,235
 Statement three:
 
-594
+595
 00:41:13,235 --> 00:41:17,705
 It involves more than one hundred twenty participants from national agencies and the
 
-595
+596
 00:41:17,705 --> 00:41:22,157
 defence domain. How many of the statements given above are correct? Option A,
 
-596
+597
 00:41:22,157 --> 00:41:27,146
 only one. Option B, only two. Option C, all three. Option D, none.
 
-597
+598
 00:41:27,146 --> 00:41:30,466
 यानी CyberEx दो हज़ार छब्बीस पर तीन statements हैं,
 
-598
+599
 00:41:30,466 --> 00:41:34,965
 और गिनना है कि कितने सही हैं। सही जवाब है ऑप्शन सी,
 
-599
+600
 00:41:34,965 --> 00:41:38,916
 यानी तीनों statements सही हैं। CyberEx दो हज़ार छब्बीस HQ IDS के तहत है,
 
-600
+601
 00:41:38,916 --> 00:41:44,344
 तीस November से बारह दिन चलेगा, और इसमें एक सौ बीस से ज़्यादा participants हैं।
 
-601
+602
 00:41:46,514 --> 00:41:48,368
 Question number forty two. The UPSC Expert. Got it right?
 
-602
+603
 00:41:48,368 --> 00:41:52,888
 Challenge three friends to beat you. Consider the following assertion:
 
-603
+604
 00:41:52,888 --> 00:41:59,606
 CyberEx twenty twenty six strengthens India preparedness against hybrid cyber
 
-604
+605
 00:41:59,606 --> 00:42:03,227
 threats. Consider the following statements: Statement one:
 
-605
+606
 00:42:03,227 --> 00:42:07,866
 It harmonises standard operating procedures and threat intelligence sharing among
 
-606
+607
 00:42:07,866 --> 00:42:09,438
 agencies. Statement two:
 
-607
+608
 00:42:09,438 --> 00:42:13,484
 It trains participants in simulated real world cyber threat environments.
 
-608
+609
 00:42:13,484 --> 00:42:19,201
 Statement three: It builds a resilient cyber workforce through recurring training.
 
-609
+610
 00:42:19,201 --> 00:42:23,855
 Which of the statements given above is or are the basis of the above assertion?
 
-610
+611
 00:42:23,855 --> 00:42:28,397
 Option A, one only. Option B, one and two only. Option C,
 
-611
+612
 00:42:28,397 --> 00:42:31,965
 two and three only. Option D, one. two and three.
 
-612
+613
 00:42:31,965 --> 00:42:34,529
 यानी CyberEx दो हज़ार छब्बीस पर एक assertion है,
 
-613
+614
 00:42:34,529 --> 00:42:38,124
 और देखना है कि कौन से statements उसे support करते हैं या उसका basis हैं।
 
-614
+615
 00:42:38,124 --> 00:42:41,360
 सही जवाब है ऑप्शन डी,
 
-615
+616
 00:42:41,360 --> 00:42:46,381
 यानी तीनों statements assertion का basis हैं। SOPs और intelligence sharing,
 
-616
+617
 00:42:46,381 --> 00:42:49,948
 simulated threats में training, और trained cyber workforce,
 
-617
+618
 00:42:49,948 --> 00:42:53,987
 तीनों से hybrid threats के ख़िलाफ़ तैयारी मज़बूत होती है।
 
-618
+619
 00:42:53,987 --> 00:42:57,804
 Question number forty three. The Concept. You ought to answer.
 
-619
+620
 00:42:57,804 --> 00:43:02,180
 Which one of the following best explains why India needed an Index of Services
 
-620
+621
 00:43:02,180 --> 00:43:06,648
 Production in addition to the Index of Industrial Production? Option A,
 
-621
+622
 00:43:06,648 --> 00:43:12,284
 The IIP covers industry, while services had no monthly output index. Option B,
 
-622
+623
 00:43:12,284 --> 00:43:16,652
 The IIP was discontinued in twenty twenty four. Option C,
 
-623
+624
 00:43:16,652 --> 00:43:21,475
 The services sector is too small and scattered to be measured even once a year.
 
-624
+625
 00:43:21,475 --> 00:43:25,065
 Option D, The IIP covers only exports of goods.
 
-625
+626
 00:43:25,065 --> 00:43:29,055
 यानी सवाल Index of Services Production के पीछे के concept पर है,
 
-626
+627
 00:43:29,055 --> 00:43:33,341
 और चारों options में से सबसे सही explanation चुनना है।
 
-627
+628
 00:43:33,341 --> 00:43:36,461
 सही जवाब है ऑप्शन ए। IIP factory,
 
-628
+629
 00:43:36,461 --> 00:43:42,091
 mining और electricity का output मापता है,
 
-629
+630
 00:43:42,091 --> 00:43:45,000
 पर services, जो economy का सबसे बड़ा हिस्सा हैं, उनका कोई monthly index नहीं था।
 
-630
+631
 00:43:45,000 --> 00:43:49,501
 ISP यही कमी पूरी करता है। Question number forty four.
 
-631
+632
 00:43:49,501 --> 00:43:54,156
 The UPSC Prep Check. Solve this and see where your preparation stands.
 
-632
+633
 00:43:54,156 --> 00:43:58,253
 With reference to the trial Overall Index of Services Production ISP,
 
-633
+634
 00:43:58,253 --> 00:44:01,334
 consider the following statements: Statement one:
 
-634
+635
 00:44:01,334 --> 00:44:05,511
 Its base year is twenty twenty four to twenty five. Statement two:
 
-635
+636
 00:44:05,511 --> 00:44:09,131
 It is compiled by the Reserve Bank of India. Statement three:
 
-636
+637
 00:44:09,131 --> 00:44:13,468
 It now covers twenty two sub sectors that make up about seventy eight point four
 
-637
+638
 00:44:13,468 --> 00:44:15,745
 percent of the services Gross Value Added.
 
-638
+639
 00:44:15,745 --> 00:44:20,929
 Which of the statements given above is or are correct? Option A, one and three only.
 
-639
+640
 00:44:20,929 --> 00:44:26,383
 Option B, one only. Option C, two and three only. Option D, one.
 
-640
+641
 00:44:26,383 --> 00:44:27,859
 two and three.
 
-641
+642
 00:44:27,859 --> 00:44:33,411
 यानी Index of Services Production पर तीन statements हैं,
 
-642
+643
 00:44:33,611 --> 00:44:40,274
 सही जवाब है ऑप्शन ए,
 
-643
+644
 00:44:40,274 --> 00:44:42,039
 यानी statement one और three। ISP का base year दो हज़ार चौबीस से पच्चीस है,
 
-644
+645
 00:44:42,039 --> 00:44:43,646
 और ये बाईस sub sectors,
 
-645
+646
 00:44:43,646 --> 00:44:49,352
 यानी services GVA का अठहत्तर point चार percent cover करता है। पर इसे RBI नहीं,
 
-646
+647
 00:44:49,352 --> 00:44:53,780
 MoSPI का NSO बनाता है। Question number forty five.
 
-647
+648
 00:44:53,780 --> 00:44:58,733
 The UPSC Expert. Got it right? Challenge three friends to beat you.
 
-648
+649
 00:44:58,733 --> 00:45:02,967
 With reference to the trial Overall Index of Services Production for September
 
-649
+650
 00:45:02,967 --> 00:45:06,906
 twenty twenty six, consider the following statements: Statement one:
 
-650
+651
 00:45:06,906 --> 00:45:11,549
 The overall index stood at one hundred twenty seven point seven. Statement two:
 
-651
+652
 00:45:11,549 --> 00:45:15,581
 Services growth in September was higher than in August twenty twenty six.
 
-652
+653
 00:45:15,581 --> 00:45:20,544
 Statement three: Administrative and Support Services grew the fastest,
 
-653
+654
 00:45:20,544 --> 00:45:23,824
 at twenty six point two percent. Statement four:
 
-654
+655
 00:45:23,824 --> 00:45:27,092
 Wholesale Trade grew by two point five percent.
 
-655
+656
 00:45:27,092 --> 00:45:32,051
 Which of the statements given above is or are correct? Option A, one.
 
-656
+657
 00:45:32,051 --> 00:45:37,164
 three and four only. Option B, two. three and four only. Option C,
 
-657
+658
 00:45:37,164 --> 00:45:41,321
 one and three only. Option D, one. two. three and four.
 
-658
+659
 00:45:41,321 --> 00:45:44,721
 यानी Index of Services Production पर चार statements हैं,
 
-659
+660
 00:45:44,721 --> 00:45:49,847
 और सही statements का code चुनना है। सही जवाब है ऑप्शन सी,
 
-660
+661
 00:45:49,847 --> 00:45:54,621
 यानी statement one और three। September में ISP एक सौ सत्ताईस point सात था,
 
-661
+662
 00:45:54,621 --> 00:46:00,094
 और Administrative and Support Services सबसे तेज़, छब्बीस point दो percent बढ़ीं।
 
-662
+663
 00:46:00,094 --> 00:46:05,201
 पर growth आठ point छह percent थी, जो August के ग्यारह point आठ percent से कम है,
 
-663
+664
 00:46:05,201 --> 00:46:10,238
 और Wholesale Trade दो point पाँच percent घटा। Question number forty six.
 
-664
+665
 00:46:10,238 --> 00:46:13,415
 The Concept. You ought to answer. Years ago,
 
-665
+666
 00:46:13,415 --> 00:46:17,311
 when other hospitals turned away HIV patients out of fear and stigma,
 
-666
+667
 00:46:17,311 --> 00:46:22,857
 a doctor kept treating them. Which value does her conduct most directly show?
 
-667
+668
 00:46:22,857 --> 00:46:28,595
 Option A, Neutrality. Option B, Efficiency. Option C, Objectivity.
 
-668
+669
 00:46:28,595 --> 00:46:31,888
 Option D, Compassion. यानी एक situation दी है,
 
-669
+670
 00:46:31,888 --> 00:46:37,789
 और चारों options में से सबसे सही ethical रास्ता चुनना है। सही जवाब है ऑप्शन डी,
 
-670
+671
 00:46:37,789 --> 00:46:43,184
 compassion। जब दूसरे hospitals stigma की वजह से HIV मरीज़ों को लौटा रहे थे,
 
-671
+672
 00:46:43,184 --> 00:46:47,984
 तब इलाज करना दूसरों के दुख को महसूस करके उसे कम करने के लिए काम करना है,
 
-672
+673
 00:46:47,984 --> 00:46:52,746
 चाहे वो मुश्किल हो। Question number forty seven. The UPSC Prep Check.
 
-673
+674
 00:46:52,746 --> 00:46:57,896
 Solve this and see where your preparation stands. Ms. X, a forest officer,
 
-674
+675
 00:46:57,896 --> 00:47:02,857
 finds that families evicted from a tiger reserve decades ago have returned to their
 
-675
+676
 00:47:02,857 --> 00:47:06,301
 ancestral hamlet. What should she do first? Option A,
 
-676
+677
 00:47:06,301 --> 00:47:10,986
 Order the families to leave the reserve at once to protect the tigers. Option B,
 
-677
+678
 00:47:10,986 --> 00:47:16,049
 Hear the families and the ग्राम सभा and follow the forest rights process. Option C,
 
-678
+679
 00:47:16,049 --> 00:47:21,479
 Wait for orders from above before taking any step on the matter. Option D,
 
-679
+680
 00:47:21,479 --> 00:47:25,178
 Let the families stay, setting aside the rules on the reserve.
 
-680
+681
 00:47:25,178 --> 00:47:26,897
 यानी एक situation दी है,
 
-681
+682
 00:47:26,897 --> 00:47:32,134
 और चारों options में से सबसे सही ethical रास्ता चुनना है।
 
-682
+683
 00:47:32,134 --> 00:47:33,487
 सही जवाब है ऑप्शन बी।
 
-683
+684
 00:47:33,487 --> 00:47:39,525
 Families और ग्राम सभा की बात सुनना और forest rights की process follow करना,
 
-684
+685
 00:47:39,525 --> 00:47:41,325
 law और लोगों, दोनों का सम्मान करता है।
 
-685
+686
 00:47:41,325 --> 00:47:46,807
 बिना process के हटाना या rules को नज़रअंदाज़ करना, दोनों ही unjust हैं।
 
-686
+687
 00:47:46,807 --> 00:47:50,462
 Question number forty eight. The UPSC Expert. Got it right?
 
-687
+688
 00:47:50,462 --> 00:47:52,347
 Challenge three friends to beat you. Mr.
 
-688
+689
 00:47:52,347 --> 00:47:56,336
 X heads a team that redraws constituency boundaries.
 
-689
+690
 00:47:56,336 --> 00:48:00,060
 A senior leader asks him to adjust one seat to help his party.
 
-690
+691
 00:48:00,060 --> 00:48:04,334
 Which one among the following principles is most strongly at stake? Option A,
 
-691
+692
 00:48:04,334 --> 00:48:07,598
 Loyalty to seniors in the official hierarchy. Option B,
 
-692
+693
 00:48:07,598 --> 00:48:10,721
 Speed in completing the assigned task. Option C,
 
-693
+694
 00:48:10,721 --> 00:48:14,114
 Impartiality in the discharge of public duty. Option D,
 
-694
+695
 00:48:14,114 --> 00:48:17,364
 Confidentiality of internal discussions. यानी एक situation दी है,
 
-695
+696
 00:48:17,364 --> 00:48:23,225
 और चारों options में से सबसे सही ethical रास्ता चुनना है। सही जवाब है ऑप्शन सी,
 
-696
+697
 00:48:23,225 --> 00:48:27,280
 impartiality। किसी party के लिए seat बदलना gerrymandering है।
 
-697
+698
 00:48:27,280 --> 00:48:31,705
 Public duty में impartiality का मतलब है merit पर काम करना, और loyalty,
 
-698
+699
 00:48:31,705 --> 00:48:36,943
 speed या confidentiality इसे justify नहीं कर सकते। ये रही answer key. एक सी; दो डी;
 
-699
+700
 00:48:36,943 --> 00:48:42,572
 तीन सी; चार बी; पाँच बी; छह ए; सात ए; आठ बी; नौ बी; दस ए। ग्यारह सी; बारह डी;
 
-700
+701
 00:48:42,572 --> 00:48:47,248
 तेरह बी; चौदह डी; पंद्रह सी; सोलह सी; सत्रह बी; अठारह ए; उन्नीस सी; बीस बी।
 
-701
+702
 00:48:47,248 --> 00:48:51,491
 इक्कीस ए; बाईस ए; तेईस सी; चौबीस बी; पच्चीस सी; छब्बीस डी; सत्ताईस सी; अट्ठाईस बी;
 
-702
+703
 00:48:51,491 --> 00:48:55,656
 उनतीस डी; तीस सी। इकतीस ए; बत्तीस बी; तैंतीस सी; चौंतीस डी; पैंतीस सी; छत्तीस ए;
 
-703
+704
 00:48:55,656 --> 00:48:59,702
 सैंतीस ए; अड़तीस ए; उनतालीस बी; चालीस डी। इकतालीस सी; बयालीस डी; तैंतालीस ए;
 
-704
+705
 00:48:59,702 --> 00:49:04,017
 चवालीस ए; पैंतालीस सी; छियालीस डी; सैंतालीस बी; अड़तालीस सी। अपना score गिनिए,
 
-705
+706
 00:49:04,017 --> 00:49:07,928
 और जो सवाल गलत हुए, उनके elimination tricks PDF में दोबारा पढ़िए।
 
-706
+707
 00:49:07,928 --> 00:49:12,009
 प्रेप राशन के साथ बने रहिए। आज की PDF टेलीग्राम पर free मिलेगी,
 
-707
+708
 00:49:12,009 --> 00:49:14,341
 link description में। Thank you.
 
