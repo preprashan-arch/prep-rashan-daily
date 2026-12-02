@@ -695,12 +695,12 @@
    "pair_role": "q",
    "deck": "d1",
    "media": [
-    "set_0212_4q_Q46-Q48_in_S_V_B1.mp4"
+    "set_0212_4q_in_B2.mp4"
    ],
-   "length": 94.1,
+   "length": 109.5,
    "clip_at": [
     1764.48,
-    1854.99
+    1855.4
    ],
    "kind": "clip",
    "tag": "pair",
@@ -732,7 +732,7 @@
     ],
     [
      58.21,
-     90.5
+     90.92
     ]
    ],
    "day": 1,
@@ -742,24 +742,16 @@
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/set_0212_4q_Q46-Q48_in_S_V_B1.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/set_0212_4q_in_B2.mp4"
      ],
-     "md5": "4858e2da0f1f326e9406f1d173493109",
-     "size": 3700223,
-     "name": "set_0212_4q_Q46-Q48_in_S_V_B1.mp4"
+     "md5": "ebac75ea69deea26e5a28dfcab507bbe",
+     "size": 3577772,
+     "name": "set_0212_4q_in_B2.mp4"
     }
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/pa0212-in-4q_cover_B1.jpg",
-   "preban": true,
-   "sync": {
-    "result": "FAIL",
-    "md5": "4858e2da0f1f326e9406f1d173493109",
-    "why": [
-     "T2 Q48: the clip ends 0.3s before the voice finishes \"nternal discussions. तो ये थे आज के अड़तालीस सवाल।\""
-    ],
-    "checked": "2026-12-02T09:15+05:30"
-   }
+   "preban": true
   },
   {
    "platform": "facebook",
@@ -767,12 +759,12 @@
    "pair_role": "q",
    "deck": "d1",
    "media": [
-    "set_0212_4q_Q46-Q48_in_S_V_B1.mp4"
+    "set_0212_4q_in_B2.mp4"
    ],
-   "length": 94.1,
+   "length": 109.5,
    "clip_at": [
     1764.48,
-    1854.99
+    1855.4
    ],
    "kind": "clip",
    "tag": "pair",
@@ -804,7 +796,7 @@
     ],
     [
      58.21,
-     90.5
+     90.92
     ]
    ],
    "day": 1,
@@ -814,23 +806,15 @@
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/set_0212_4q_Q46-Q48_in_S_V_B1.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/set_0212_4q_in_B2.mp4"
      ],
-     "md5": "4858e2da0f1f326e9406f1d173493109",
-     "size": 3700223,
-     "name": "set_0212_4q_Q46-Q48_in_S_V_B1.mp4"
+     "md5": "ebac75ea69deea26e5a28dfcab507bbe",
+     "size": 3577772,
+     "name": "set_0212_4q_in_B2.mp4"
     }
    ],
    "v51": true,
-   "preban": true,
-   "sync": {
-    "result": "FAIL",
-    "md5": "4858e2da0f1f326e9406f1d173493109",
-    "why": [
-     "T2 Q48: the clip ends 0.3s before the voice finishes \"nternal discussions. तो ये थे आज के अड़तालीस सवाल।\""
-    ],
-    "checked": "2026-12-02T09:15+05:30"
-   }
+   "preban": true
   },
   {
    "day": 1,
@@ -3747,12 +3731,12 @@
    "pair_role": "q",
    "deck": "d1",
    "media": [
-    "pa0212-in-4q_yt_B1.mp4"
+    "set_0212_4q_yt_B2.mp4"
    ],
-   "length": 94.1,
+   "length": 109.5,
    "clip_at": [
     1764.48,
-    1854.99
+    1855.4
    ],
    "kind": "clip",
    "tag": "pair",
@@ -3784,7 +3768,7 @@
     ],
     [
      58.21,
-     90.5
+     90.92
     ]
    ],
    "day": 1,
@@ -3793,11 +3777,11 @@
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/pa0212-in-4q_yt_B1.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/set_0212_4q_yt_B2.mp4"
      ],
-     "md5": "47e225127534f8a3185b19f212bc3f8d",
-     "size": 3707090,
-     "name": "pa0212-in-4q_yt_B1.mp4"
+     "md5": "04dae090a14e76bc52b7b12fe3324776",
+     "size": 3580235,
+     "name": "set_0212_4q_yt_B2.mp4"
     }
    ],
    "v51": true,
@@ -3816,15 +3800,7 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true,
-   "sync": {
-    "result": "FAIL",
-    "md5": "47e225127534f8a3185b19f212bc3f8d",
-    "why": [
-     "T2 Q48: the clip ends 0.3s before the voice finishes \"nternal discussions. तो ये थे आज के अड़तालीस सवाल।\""
-    ],
-    "checked": "2026-12-02T09:15+05:30"
-   }
+   "preban": true
   },
   {
    "platform": "youtube",
