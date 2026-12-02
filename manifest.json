@@ -751,7 +751,13 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/pa0212-in-4q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "ebac75ea69deea26e5a28dfcab507bbe",
+    "why": [],
+    "checked": "2026-12-02T09:30+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -814,7 +820,13 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "ebac75ea69deea26e5a28dfcab507bbe",
+    "why": [],
+    "checked": "2026-12-02T09:30+05:30"
+   }
   },
   {
    "day": 1,
@@ -3800,7 +3812,13 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "04dae090a14e76bc52b7b12fe3324776",
+    "why": [],
+    "checked": "2026-12-02T09:30+05:30"
+   }
   },
   {
    "platform": "youtube",
