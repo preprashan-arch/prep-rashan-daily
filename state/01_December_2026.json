@@ -119,6 +119,13 @@
    "poll": 1488,
    "time": "2026-12-02T06:44+05:30",
    "tries": 0
+  },
+  "v51-06-ti": {
+   "status": "done",
+   "id": 1489,
+   "url": "https://t.me/Prep_Rashan/1489",
+   "time": "2026-12-02T06:44+05:30",
+   "tries": 0
   }
  },
  "links": {}
