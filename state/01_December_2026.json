@@ -1574,6 +1574,15 @@
    "time": "2026-12-02T21:40+05:30",
    "tries": 0,
    "boost": "done"
+  },
+  "day-zip-2026-12-02": {
+   "status": "done",
+   "time": "2026-12-02T22:24+05:30",
+   "parts": [
+    "Prep-Rashan_Posting_Pack_02_December_2026_Part-1.zip",
+    "Prep-Rashan_Posting_Pack_02_December_2026_Part-2.zip"
+   ],
+   "tries": 0
   }
  },
  "links": {
