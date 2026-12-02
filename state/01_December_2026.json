@@ -354,7 +354,9 @@
    "id": "29176858322009945",
    "url": "https://www.facebook.com/reel/29176858322009945/",
    "time": "2026-12-02T09:35+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0212-fa-2p": {
    "status": "done",
