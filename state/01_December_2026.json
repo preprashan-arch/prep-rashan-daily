@@ -1176,7 +1176,9 @@
    "id": "18125133824057269",
    "url": "https://www.instagram.com/reel/DgcdfsTA59E/",
    "time": "2026-12-02T17:05+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0212-fa-6a": {
    "status": "done",
