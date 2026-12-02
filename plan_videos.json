@@ -1,0 +1,37 @@
+{
+ "id": "Test_VS_push",
+ "papers": {
+  "1": {
+   "video": [
+    {
+     "file": "/home/claude/scratch/vpt/Test_VS_push/GS-1/a.mp4",
+     "thumb": "/home/claude/scratch/vpt/Test_VS_push/GS-1/a.jpg",
+     "key": "YT_PPT",
+     "urls": [
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/v/Test_VS_push/a.mp4.part01",
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/v/Test_VS_push/a.mp4.part02",
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/v/Test_VS_push/a.mp4.part03"
+     ],
+     "md5": "f084cf3a7e415369b7371e454f5f49ad",
+     "size": 300000,
+     "name": "a.mp4",
+     "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/v/Test_VS_push/a.jpg"
+    },
+    {
+     "file": "/home/claude/scratch/vpt/Test_VS_push/GS-1/b.mp4",
+     "thumb": "/home/claude/scratch/vpt/Test_VS_push/GS-1/b.jpg",
+     "key": "YT_MCQ",
+     "urls": [
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/v/Test_VS_push/b.mp4.part01",
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/v/Test_VS_push/b.mp4.part02",
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/v/Test_VS_push/b.mp4.part03"
+     ],
+     "md5": "f920aa454e5dc674c56b147e61d61bcb",
+     "size": 250000,
+     "name": "b.mp4",
+     "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/v/Test_VS_push/b.jpg"
+    }
+   ]
+  }
+ }
+}
