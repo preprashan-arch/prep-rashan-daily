@@ -150,6 +150,11 @@ def ig_reel(x, links, resume=None, dry=False):
     body = {"media_type": "REELS", "video_url": x["urls"][0]["urls"][0], "caption": fill_links(x["caption"], links, x), "share_to_feed": True}
     # hook cover (P2, Option A 14 Nov 2026) – the question → answer pairs; the Concept Reels too (owner 16 Nov 2026 14:18)
     if (x.get("tag") in ("pair", "concept") or x.get("ig_cover")) and x.get("thumb_url"): body["cover_url"] = x["thumb_url"]   # ig_cover: weekly revision Reels (owner 23 Nov 2026 12:49)
+    # never a Reel without its cover (owner, 2 Dec 2026 13:17 – "Should never happen again"; prompt v122): a staged cover whose
+    # link does not open (e.g. media cleared before a re-post) stops the post – rebuild it with step5_publish/cover_fix.py
+    if not resume and (x.get("cover") or body.get("cover_url")) and not _cover_ok(x.get("thumb_url")):
+        return {"status": "error", "error": f"COVER_MISSING: the cover of {x.get('id')} does not open ({x.get('thumb_url')}) – not posted; "
+                                            f"run: python3 step5_publish/cover_fix.py {x.get('_file')} {x.get('id')}, then post again"}
     cid = resume or _ig("POST", "/me/media", body)["id"]
     if not _ig_wait(cid, 140): return {"status": "pending", "resume": cid}
     if dry: return {"status": "dry", "container": cid, "finished": True}
@@ -360,6 +365,16 @@ def yt_processing(vids):
 def _head(u):
     r = urllib.request.urlopen(urllib.request.Request(u, method="HEAD"), timeout=60)
     return r.status, r.headers.get("Content-Type"), r.headers.get("Content-Length")
+
+def _cover_ok(u):
+    """the cover link opens an image (owner, 2 Dec 2026 – never a Reel without its cover)"""
+    if not u: return False
+    for _ in range(2):
+        try:
+            s, ct, _len = _head(u)
+            if s == 200 and (ct or "").startswith("image"): return True
+        except Exception: time.sleep(3)
+    return False
 
 def post(file, pid, links=None, resume=None, dry=False):
     """dry=True: everything except making it public (Instagram containers are created but not published;
