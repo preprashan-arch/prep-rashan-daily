@@ -2342,23 +2342,17 @@
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/Daily_Current_Affairs_-_Rashan_01_December_2026_MCQs_Video_Complete.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/Daily_Current_Affairs_-_Rashan_01_December_2026_MCQs_Video_Complete.mp4.part00"
      ],
-     "md5": "d2e9b648056a0fd6d7cf99d0e2443107",
-     "size": 61746567,
+     "md5": "0c03abcbee697c4b8fd447d32edbd7bf",
+     "size": 61822312,
      "name": "Daily_Current_Affairs_-_Rashan_01_December_2026_MCQs_Video_Complete.mp4"
     }
    ],
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/Daily_Current_Affairs_-_Rashan_01_December_2026_MCQs_Video_Hindi_Captions.srt",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/thumb_d1.jpg",
    "v51": true,
-   "v51_publish": "10:00",
-   "sync": {
-    "result": "PASS",
-    "md5": "d2e9b648056a0fd6d7cf99d0e2443107",
-    "why": [],
-    "checked": "2026-12-02T10:56+05:30"
-   }
+   "v51_publish": "10:00"
   },
   {
    "platform": "youtube",
