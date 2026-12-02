@@ -70,7 +70,16 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/pa0212-in-1q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "ccc5a999eb6f7746ddedeb009f927731",
+    "why": [],
+    "checked": "2026-12-02T09:00+05:30",
+    "names": [
+     "Dipole"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -133,7 +142,16 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "ccc5a999eb6f7746ddedeb009f927731",
+    "why": [],
+    "checked": "2026-12-02T09:00+05:30",
+    "names": [
+     "Dipole"
+    ]
+   }
   },
   {
    "day": 1,
@@ -3371,7 +3389,16 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "f8d4c99cec1f8caa8b2639a56d34261e",
+    "why": [],
+    "checked": "2026-12-02T09:00+05:30",
+    "names": [
+     "Dipole"
+    ]
+   }
   },
   {
    "platform": "youtube",
@@ -5355,7 +5382,15 @@
    "cover": "pa0212-in-1a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/pa0212-in-1a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: El Niño and a warmer winter\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – El Niño and a warmer winter | 1 December 2026\nThe questions went live at 6 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 7:30 AM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #MCQ #GS1",
-   "answer": "✅ The Concept: (c) The trade winds weaken or reverse, so warm surface water spreads east and caps the coast\n🎯 The UPSC Prep-Check: (d) I, II and III\n🏆 The UPSC Expert: (c) Only three"
+   "answer": "✅ The Concept: (c) The trade winds weaken or reverse, so warm surface water spreads east and caps the coast\n🎯 The UPSC Prep-Check: (d) I, II and III\n🏆 The UPSC Expert: (c) Only three",
+   "sync": {
+    "result": "FAIL",
+    "md5": "b32288059b3a56e0bac34a622e59fe88",
+    "why": [
+     "T2 the clip's audio matches only 72% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-02T09:00+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -5407,7 +5442,15 @@
    "cover": "pa0212-in-1c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/pa0212-in-1c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: A Very Strong El Niño\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – A Very Strong El Niño | 1 December 2026\nThe concept behind the 6 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 3.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS1",
-   "next_tag": "Next Question Tests your Knowledge on Gerrymandering at 8 AM"
+   "next_tag": "Next Question Tests your Knowledge on Gerrymandering at 8 AM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "1ea7f5c1fdf93f61d405f7798c275a21",
+    "why": [
+     "T3 highlights vs voice off by up to 2.2s inside the clip"
+    ],
+    "checked": "2026-12-02T09:00+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -5531,7 +5574,15 @@
    ],
    "caption": "✅ GS-I MCQ answers explained – all 3 levels: El Niño and a warmer winter\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – El Niño and a warmer winter | 1 December 2026\nThe questions went live at 6 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 7:30 AM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "answer": "✅ The Concept: (c) The trade winds weaken or reverse, so warm surface water spreads east and caps the coast\n🎯 The UPSC Prep-Check: (d) I, II and III\n🏆 The UPSC Expert: (c) Only three",
-   "title": "GS-I | MCQs Explained (3 levels) – El Niño and a warmer winter | 1 December 2026"
+   "title": "GS-I | MCQs Explained (3 levels) – El Niño and a warmer winter | 1 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "b32288059b3a56e0bac34a622e59fe88",
+    "why": [
+     "T2 the clip's audio matches only 72% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-02T09:00+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -5582,7 +5633,15 @@
    ],
    "caption": "💡 The concept behind the GS-I MCQ: A Very Strong El Niño\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – A Very Strong El Niño | 1 December 2026\nThe concept behind the 6 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 3.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Gerrymandering at 8 AM",
-   "title": "GS-I | Concept – A Very Strong El Niño | 1 December 2026"
+   "title": "GS-I | Concept – A Very Strong El Niño | 1 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "1ea7f5c1fdf93f61d405f7798c275a21",
+    "why": [
+     "T3 highlights vs voice off by up to 2.2s inside the clip"
+    ],
+    "checked": "2026-12-02T09:00+05:30"
+   }
   },
   {
    "kind": "photo",
@@ -5747,7 +5806,15 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "bd12dc009f0849eeaa4614459ae3b33b",
+    "why": [
+     "T2 the clip's audio matches only 72% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-02T09:00+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -5816,7 +5883,15 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "0909566b162fbcc95aa712ad7271401d",
+    "why": [
+     "T3 highlights vs voice off by up to 2.2s inside the clip"
+    ],
+    "checked": "2026-12-02T09:00+05:30"
+   }
   },
   {
    "platform": "instagram",
