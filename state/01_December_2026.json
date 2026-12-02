@@ -240,7 +240,8 @@
    "error": null,
    "replaced": "qA1eOeUvfIk",
    "swap": "uploaded 2026-12-02T13:52+05:30",
-   "tries": 0
+   "tries": 0,
+   "old_unlisted": "qA1eOeUvfIk unlisted 2026-12-02T20:24+05:30 (owner's D, 2 Dec 2026 20:08)"
   },
   "d1-yo-063": {
    "status": "done",
@@ -256,7 +257,8 @@
    "error": null,
    "replaced": "Al0oZm122ro",
    "swap": "uploaded 2026-12-02T13:52+05:30",
-   "tries": 0
+   "tries": 0,
+   "old_unlisted": "Al0oZm122ro unlisted 2026-12-02T20:24+05:30 (owner's D, 2 Dec 2026 20:08)"
   },
   "pa0212-yo-1q": {
    "status": "done",
@@ -1474,9 +1476,11 @@
    "live_url": "https://youtu.be/qA1eOeUvfIk",
    "why": "PPT Complete video rebuilt 11:05-12:02 after the Clip & Sync check (slide timings re-made for GS-1/GS-2/GS-3, re-voiced FQ piece); the 08:22 upload is the older build – restaged md5 b4103a72 with PASS stamp",
    "marked": "2026-12-02T13:15+05:30",
-   "status": "uploaded",
+   "status": "done",
    "new": "EVWcmEKTHwk",
-   "uploaded": "2026-12-02T13:52+05:30"
+   "uploaded": "2026-12-02T13:52+05:30",
+   "kept_unlisted": "2026-12-02T20:24+05:30",
+   "note": "owner 2 Dec 2026 20:08 'D': links repointed (32 Shorts' descriptions, Telegram link replies 1511/1512, 3 Facebook comments + 2 Facebook captions); old video set UNLISTED, not deleted"
   },
   "d1-yo-063": {
    "md5": "0c03abcbee697c4b8fd447d32edbd7bf",
@@ -1484,9 +1488,11 @@
    "live_url": "https://youtu.be/Al0oZm122ro",
    "why": "MCQs Complete video rebuilt ~10:40 (Q-set 8 and slide timings fixed after the sync check); the 08:22 upload is the older build – restaged with PASS stamp",
    "marked": "2026-12-02T13:15+05:30",
-   "status": "uploaded",
+   "status": "done",
    "new": "zUO7U-KrT8U",
-   "uploaded": "2026-12-02T13:52+05:30"
+   "uploaded": "2026-12-02T13:52+05:30",
+   "kept_unlisted": "2026-12-02T20:24+05:30",
+   "note": "owner 2 Dec 2026 20:08 'D': links repointed (32 Shorts' descriptions, Telegram link replies 1511/1512, 3 Facebook comments + 2 Facebook captions); old video set UNLISTED, not deleted"
   }
  }
 }
