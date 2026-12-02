@@ -238,7 +238,7 @@
    "lang": "hi"
   },
   "d1-yo-063": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-02T08:22+05:30",
    "id": "Al0oZm122ro",
@@ -246,7 +246,9 @@
    "uploaded": "2026-12-02T08:22+05:30",
    "thumb": "set",
    "scheduled": "2026-12-02T10:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   }
  },
  "links": {
