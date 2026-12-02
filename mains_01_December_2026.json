@@ -1,0 +1,674 @@
+{
+ "edition": "1 December 2026",
+ "file": "01_December_2026",
+ "date": "2 December 2026",
+ "items": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "topic": "elnino",
+   "case": false,
+   "q": "Explain how a weakening of the trade winds over the equatorial Pacific Ocean can alter India's winter weather and rabi farming.",
+   "decode": {
+    "directive": "Explain – make clear the cause-and-effect chain",
+    "demands": [
+     "1. How weaker trade winds change the Pacific (the El Niño mechanism)",
+     "2. How that alters India's winter weather and rabi farming"
+    ],
+    "limiters": "Equatorial Pacific; India; winter season and the rabi crop – not the monsoon alone",
+    "skeleton": "Intro: ENSO → Body: (a) the Pacific mechanism (b) effects on India's winter and rabi → Conclusion: adaptation"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The El Niño–Southern Oscillation (ENSO) is a linked swing of ocean temperature and air pressure across the tropical Pacific. Its warm phase, El Niño, begins when the easterly trade winds weaken."
+    ],
+    [
+     "The Pacific mechanism",
+     "• Normally the trade winds pile warm water near Indonesia and let cold water rise off Peru.\n• When they weaken or reverse, warm water and rain clouds shift east and the upwelling is suppressed.\n• An anomaly of +0.5°C in the Niño 3.4 region marks El Niño; above +2°C it is very strong."
+    ],
+    [
+     "Effects on India's winter and rabi",
+     "• The circulation change brings warmer nights and fewer cold-wave days, as forecast for December 2026 to February 2027.\n• Heat stress can hasten the maturity of wheat, mustard and pulses and cut yields.\n• Low soil moisture after a weak monsoon adds to the risk."
+    ],
+    [
+     "Conclusion",
+     "El Niño reaches beyond the monsoon; heat-tolerant seed and timely sowing can protect rabi output."
+    ]
+   ],
+   "check": [
+    "Both demands – the Pacific mechanism and the effects on India – answered",
+    "Evidence: ONI thresholds, the 2026–27 winter forecast, named rabi crops",
+    "Cause and effect shown step by step",
+    "Conclusion gives practical adaptation"
+   ],
+   "narr": {
+    "q": "पहला question, GS paper एक से, दस marks का, एक सौ पचास words. Explain how a weakening of the trade winds over the equatorial Pacific Ocean can alter India winter weather and rabi farming.",
+    "decode": "इस question को decode करते हैं। Directive word है explain, यानी cause और effect की chain साफ़ करनी है। दो demands हैं। पहली, trade winds कमज़ोर होने से Pacific में क्या बदलता है। दूसरी, उससे India की सर्दी और rabi खेती पर क्या असर होता है। ध्यान रहे, सवाल monsoon का नहीं, winter और rabi का है।",
+    "a": [
+     "Introduction में ENSO को define करते हैं, यानी Pacific में समुद्र के तापमान और हवा के दबाव का जुड़ा हुआ झूला, और बताते हैं कि एल नीनो तब शुरू होता है जब easterly trade winds कमज़ोर होती हैं।",
+     "पहली sub heading में mechanism है। आम तौर पर trade winds गरम पानी को इंडोनेशिया की तरफ़ धकेलती हैं और पेरू के पास ठंडा पानी ऊपर आता है। हवा कमज़ोर हो तो गरम पानी पूरब चला जाता है और upwelling रुक जाता है। नीनो तीन point चार में plus शून्य point पाँच degree Celsius पर एल नीनो, और plus दो से ऊपर very strong।",
+     "दूसरी sub heading में India पर असर है। गरम रातें और कम cold wave days, जैसा इस December से February का forecast है। Heat stress से wheat, mustard और pulses जल्दी पकते हैं और पैदावार घटती है, और कमज़ोर monsoon के बाद soil moisture भी कम है।",
+     "Conclusion में adaptation है, यानी heat tolerant बीज और समय पर बुवाई।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, Pacific का mechanism और India पर असर, answer हुईं या नहीं। Evidence में ONI thresholds, winter forecast और rabi की फ़सलें हैं या नहीं। Cause और effect step by step दिखे, और conclusion में practical उपाय हों।"
+   },
+   "word_count": 140
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "topic": "womenrep",
+   "case": false,
+   "q": "Reservation can change who sits in a legislature, but not always who gets to contest. Examine this statement in the context of women's political participation in India.",
+   "decode": {
+    "directive": "Examine – test the statement with evidence and come to a reasoned view",
+    "demands": [
+     "1. What reservation can change – women's presence in legislatures",
+     "2. Why it may not change who contests – the deeper barriers"
+    ],
+    "limiters": "India; women's political participation; legislatures (Parliament and Assemblies)",
+    "skeleton": "Intro: the representation gap → Body: (a) what reservation changes (b) what it leaves untouched → way forward → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Women make up about 49% of India's people but only about 14% of Parliament; of 4,666 MPs and MLAs, only 464 are women. The 106th Constitutional Amendment Act, 2023 promises one-third of the seats once delimitation is done."
+    ],
+    [
+     "What reservation can change",
+     "• It guarantees a floor of presence – one-third of the seats in the Lok Sabha and the Assemblies.\n• Local bodies show the effect: reservation there created a large pool of women leaders.\n• More women in the House can bring policy attention to safety, health, education and women's work."
+    ],
+    [
+     "What it may leave untouched",
+     "• Party tickets: women candidates rose from 45 in 1957 to 800 in 2024, yet parties still field few women in winnable seats.\n• Money power: elections need large funds that women often do not control – none of the 279 independent women candidates won in 2024.\n• Rotation of reserved seats may discourage long-term constituency building.\n• Proxy representation, where male relatives exercise real power, remains a risk."
+    ],
+    [
+     "Way forward",
+     "• Voluntary or legal party quotas for tickets, as used in over 130 countries.\n• State funding or spending support for candidates.\n• Leadership training and safety from online and offline abuse."
+    ],
+    [
+     "Conclusion",
+     "Reservation changes the face of the legislature; party, funding and social reforms are needed to change who gets to contest. Together they can turn presence into real voice."
+    ]
+   ],
+   "check": [
+    "Both sides of the statement examined – what changes, what does not",
+    "Evidence: 49% vs 14%, 464 of 4,666, 45 to 800 candidates, 0 of 279 independents",
+    "Balanced view, not a one-sided answer",
+    "Way forward is specific to the barriers named"
+   ],
+   "narr": {
+    "q": "दूसरा question, GS paper एक से, पंद्रह marks का, दो सौ पचास words. Reservation can change who sits in a legislature, but not always who gets to contest. Examine this statement in the context of women political participation in India.",
+    "decode": "इस question को decode करते हैं। ये statement वाला question है, directive word है examine, यानी statement को evidence से परखना और reasoned view देना। दो demands हैं। पहली, reservation क्या बदल सकता है। दूसरी, वो कौन सी गहरी रुकावटें हैं जिन्हें reservation नहीं बदलता।",
+    "a": [
+     "Introduction में gap दिखाते हैं, women आबादी में लगभग उनचास percent पर Parliament में लगभग चौदह percent, और चार हज़ार छह सौ छियासठ MPs और MLAs में सिर्फ़ चार सौ चौंसठ women। एक सौ छठा Amendment delimitation के बाद एक तिहाई seats का वादा करता है।",
+     "पहली sub heading में reservation की ताक़त है। Lok Sabha और Assemblies में एक तिहाई presence पक्की होती है, local bodies में इससे women leaders का बड़ा pool बना, और policy में safety, health और education पर ध्यान बढ़ता है।",
+     "दूसरी sub heading में वो barriers हैं जो बने रहते हैं। Women candidates उन्नीस सौ सत्तावन में पैंतालीस से दो हज़ार चौबीस में आठ सौ हुईं, फिर भी जीतने वाली seats पर tickets कम मिलते हैं। Money power बड़ी रुकावट है, दो सौ उन्यासी independent women में से कोई नहीं जीती। Seats की rotation और proxy representation भी ख़तरे हैं।",
+     "Way forward में party tickets में quota, जो एक सौ तीस से ज़्यादा देशों में है, candidates को funding support, और leadership training के साथ abuse से सुरक्षा।",
+     "Conclusion में बात पूरी होती है। Reservation legislature का चेहरा बदलता है, पर किसे contest करने का मौक़ा मिले, ये party, funding और social reforms से बदलेगा।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Statement के दोनों पहलू, क्या बदलता है और क्या नहीं, examine हुए या नहीं। Evidence में उनचास और चौदह percent, चार सौ चौंसठ of चार हज़ार छह सौ छियासठ, पैंतालीस से आठ सौ candidates और दो सौ उन्यासी independents हैं या नहीं। View balanced हो, और way forward उन्हीं barriers से जुड़ा हो।"
+   },
+   "word_count": 208
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "delimbill",
+   "case": false,
+   "q": "The Delimitation (Second) Bill, 2026 proposes a uniform increase in seats while freezing the share of each State. Examine how far this approach reconciles the principle of equal value of votes with federal balance.",
+   "decode": {
+    "directive": "Examine – how far: weigh the extent to which the two principles are reconciled",
+    "demands": [
+     "1. How a uniform rise with a freeze protects federal balance",
+     "2. How far it meets the principle of equal value of votes"
+    ],
+    "limiters": "India; delimitation; the 2026 proposal used as the way into the principle",
+    "skeleton": "Intro: the tension → Body: (a) federal balance protected (b) equal vote value – where it falls short (c) safeguards → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Delimitation balances two principles: each vote should carry equal value, and States that controlled population should not lose voice. Since the 42nd Amendment (1976), inter-State shares have been frozen on the 1971 Census."
+    ],
+    [
+     "How federal balance is protected",
+     "• A uniform 50% rise – Lok Sabha ceiling 550 to 850, Assembly ceiling 500 to 650 – keeps every State's share unchanged.\n• Freezing shares until 2051 assures southern and smaller States that population control will not cost them seats.\n• The larger House also makes room for one-third reservation for women."
+    ],
+    [
+     "Where equal vote value falls short",
+     "• Between States, an MP from a fast-growing State will still represent far more people than one from a slow-growing State.\n• The freeze stretches the gap for another generation, weakening Articles 81(2) and 170(2) on equal population per seat.\n• Within States, redrawing on the 2011 Census corrects only part of the imbalance."
+    ],
+    [
+     "Safeguards for credibility",
+     "• A Commission chaired by a Supreme Court judge, with MPs and MLAs as non-voting associates.\n• Draft maps, objections and public hearings; GIS audits against skewed boundaries.\n• Judicial review of manifestly arbitrary orders, as in the 2024 Rathod case."
+    ],
+    [
+     "Conclusion",
+     "The approach reconciles the two principles only partly: it buys federal peace at the cost of delayed vote equality. A transparent process and a time-bound review can narrow that gap."
+    ]
+   ],
+   "check": [
+    "Both principles weighed; 'how far' answered with a clear judgement",
+    "Evidence: 42nd Amendment, 550 to 850, freeze to 2051, Articles 81(2)/170(2), Rathod (2024)",
+    "Inter-State and intra-State effects separated",
+    "Safeguards specific to delimitation"
+   ],
+   "narr": {
+    "q": "तीसरा question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. The Delimitation Second Bill, twenty twenty six proposes a uniform increase in seats while freezing the share of each State. Examine how far this approach reconciles the principle of equal value of votes with federal balance.",
+    "decode": "इस question को decode करते हैं। Directive है examine how far, यानी तौलना है कि दो principles में कितना तालमेल बैठता है। दो demands हैं। पहली, uniform बढ़ोतरी और freeze से federal balance कैसे बचता है। दूसरी, equal value of votes का principle कहाँ तक पूरा होता है। Bill सिर्फ़ principle तक पहुँचने का रास्ता है।",
+    "a": [
+     "Introduction में tension बताते हैं, हर vote की बराबर value और population control करने वाले States की आवाज़। बयालीसवें Amendment, उन्नीस सौ छिहत्तर से State shares उन्नीस सौ इकहत्तर की Census पर freeze हैं।",
+     "पहली sub heading में federal balance है। Uniform पचास percent बढ़ोतरी, Lok Sabha ceiling पाँच सौ पचास से आठ सौ पचास और Assembly ceiling पाँच सौ से छह सौ पचास, से हर State का हिस्सा वही रहता है। दो हज़ार इक्यावन तक freeze से southern और छोटे States को भरोसा मिलता है, और बड़े सदन में women reservation के लिए जगह बनती है।",
+     "दूसरी sub heading में कमी है। तेज़ आबादी वाले State का MP अब भी कहीं ज़्यादा लोगों का प्रतिनिधि रहेगा, freeze ये फ़र्क़ एक और पीढ़ी तक खींचता है, और Articles इक्यासी two और एक सौ सत्तर two की बराबर population वाली बात कमज़ोर होती है।",
+     "Safeguards में Supreme Court judge की अध्यक्षता वाला Commission, non voting MPs और MLAs, draft maps और public hearings, GIS audits, और राठौड़ case दो हज़ार चौबीस जैसा judicial review।",
+     "Conclusion में judgement है। ये तरीका दोनों principles को आंशिक रूप से ही जोड़ता है, federal शांति के बदले vote equality देर से आती है, और transparent process इस फ़र्क़ को कम कर सकता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों principles तौले गए और how far का साफ़ जवाब मिला या नहीं। Evidence में बयालीसवाँ Amendment, पाँच सौ पचास से आठ सौ पचास, दो हज़ार इक्यावन का freeze, Articles इक्यासी और एक सौ सत्तर, और राठौड़ case हैं या नहीं। States के बीच और State के अंदर का असर अलग दिखा या नहीं।"
+   },
+   "word_count": 202
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "hivindia",
+   "case": false,
+   "q": "What gaps remain in India's response to HIV/AIDS despite its progress towards the 95-95-95 targets? Suggest measures to close them.",
+   "decode": {
+    "directive": "Direct question + suggest – identify the gaps, then give measures",
+    "demands": [
+     "1. Gaps that remain despite progress",
+     "2. Measures to close them"
+    ],
+    "limiters": "India; HIV/AIDS response; the 95-95-95 benchmark as the yardstick",
+    "skeleton": "Intro: progress in numbers → Body: (a) gaps (b) measures → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Forty years after its first cases in Chennai (1986), India has cut adult HIV prevalence from 0.55% in 2000 to 0.20%, and its 95-95-95 figures stand at 94.3-92.2-96.8."
+    ],
+    [
+     "Gaps that remain",
+     "• Only 10 States and 250 districts have met all three targets.\n• Prevalence of 1–2% persists in some north-eastern States.\n• Stigma and unequal access keep people from testing and treatment.\n• No vaccine or cure; lifelong ART depends on a steady drug supply."
+    ],
+    [
+     "Measures",
+     "• Keep prevention campaigns going among young adults to avoid complacency.\n• Joint HIV–TB care, as TB is the commonest opportunistic infection.\n• Enforce the HIV and AIDS (Prevention and Control) Act, 2017 against discrimination.\n• Expand long-acting drugs and build on the NACP-VI roadmap."
+    ],
+    [
+     "Conclusion",
+     "Ending AIDS by 2030 needs access for every person, not only medicines – the spirit of this year's theme."
+    ]
+   ],
+   "check": [
+    "Both demands – gaps and measures – answered",
+    "Evidence: 0.55% to 0.20%, 94.3-92.2-96.8, 10 States and 250 districts, 2017 Act",
+    "Measures matched to each gap",
+    "Conclusion links to access"
+   ],
+   "narr": {
+    "q": "चौथा question, GS paper दो से, दस marks का, एक सौ पचास words. What gaps remain in India response to HIV or AIDS despite its progress towards the ninety five, ninety five, ninety five targets? Suggest measures to close them.",
+    "decode": "इस question को decode करते हैं। ये direct question है, साथ में suggest भी। दो demands हैं। पहली, progress के बावजूद कौन सी कमियाँ बची हैं। दूसरी, उन्हें दूर करने के उपाय। Yardstick है पचानवे पचानवे पचानवे।",
+    "a": [
+     "Introduction में progress के numbers हैं, चेन्नई उन्नीस सौ छियासी से चालीस साल, adult prevalence शून्य point पाँच पाँच percent से शून्य point दो शून्य percent, और पचानवे पचानवे पचानवे पर India चौरानवे point तीन, बानवे point दो और छियानवे point आठ पर है।",
+     "पहली sub heading में gaps हैं। सिर्फ़ दस States और दो सौ पचास districts ने तीनों targets पूरे किए, कुछ north eastern States में एक से दो percent prevalence है, stigma और access की असमानता है, और vaccine या cure नहीं है।",
+     "दूसरी sub heading में उपाय हैं। Young adults में prevention campaigns, HIV और TB का साथ में इलाज, दो हज़ार सत्रह के Act को लागू करना, और long acting दवाएँ, NACP six के roadmap पर।",
+     "Conclusion में बात पूरी होती है, दो हज़ार तीस तक AIDS ख़त्म करने के लिए हर इंसान तक access चाहिए।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Gaps और measures, दोनों demands answer हुईं या नहीं। Evidence में prevalence, चौरानवे point तीन, बानवे point दो, छियानवे point आठ, दस States और दो सौ पचास districts, और दो हज़ार सत्रह का Act है या नहीं। हर gap का अपना उपाय दिखे।"
+   },
+   "word_count": 129
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "dsrb",
+   "case": false,
+   "q": "New multilateral lenders are being set up to finance defence and security. Examine what this trend means for global security and for India's goal of self-reliance in defence.",
+   "decode": {
+    "directive": "Examine – look at the trend and its implications with reasons",
+    "demands": [
+     "1. What dedicated defence lenders mean for global security",
+     "2. What this means for India's defence self-reliance"
+    ],
+    "limiters": "Multilateral defence financing; the global level and India",
+    "skeleton": "Intro: the trend → Body: (a) global implications (b) implications for India → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Nine countries have founded the Canada-led Defence, Security and Resilience Bank (DSRB), with €100 billion authorised capital and a target AAA rating, to mobilise cheap, long-term money for defence."
+    ],
+    [
+     "Global implications",
+     "• Low-cost loans and guarantees can expand defence production and secure supply chains.\n• Pooled finance eases the burden on national budgets but adds to public debt.\n• It may speed up rearmament and the arms race, raising tensions.\n• Defence becomes a field of development finance, as infrastructure once did."
+    ],
+    [
+     "Implications for India",
+     "• Partners may build stronger supply chains, offering co-production openings.\n• India must compete with financed rivals in the global arms market.\n• A domestic model – long-term credit and guarantees for defence MSMEs – could support self-reliance."
+    ],
+    [
+     "Conclusion",
+     "India should watch such lenders closely and borrow their tools – cheap credit and guarantees – for its own defence industry."
+    ]
+   ],
+   "check": [
+    "Both demands – global and Indian implications – answered",
+    "Evidence: 9 founders, €100 billion, AAA aim, guarantees",
+    "Balanced: opportunities and risks",
+    "Conclusion gives a usable lesson for India"
+   ],
+   "narr": {
+    "q": "पाँचवाँ question, GS paper दो से, दस marks का, एक सौ पचास words. New multilateral lenders are being set up to finance defence and security. Examine what this trend means for global security and for India goal of self reliance in defence.",
+    "decode": "इस question को decode करते हैं। Directive word है examine, यानी trend और उसके असर को reasons के साथ देखना। दो demands हैं। पहली, global security के लिए इसका मतलब। दूसरी, India की defence आत्मनिर्भरता के लिए इसका मतलब।",
+    "a": [
+     "Introduction में trend है, नौ देशों ने Canada led DSRB बनाया, एक सौ billion euro capital और AAA rating के लक्ष्य के साथ, ताकि defence के लिए सस्ता और लंबा पैसा जुटाया जा सके।",
+     "पहली sub heading में global असर है। सस्ते loans और guarantees से defence production और supply chains बढ़ेंगी, national budgets पर बोझ कम होगा पर कर्ज़ बढ़ेगा, और arms race तेज़ होकर तनाव बढ़ सकता है।",
+     "दूसरी sub heading में India पर असर है। Partners की मज़बूत supply chains में co production के मौक़े हैं, global arms market में मुक़ाबला कड़ा होगा, और defence MSMEs के लिए long term credit और guarantees वाला अपना model मदद कर सकता है।",
+     "Conclusion में सीख है, India को ऐसे lenders पर नज़र रखनी चाहिए और उनके tools अपनी defence industry के लिए अपनाने चाहिए।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Global और India, दोनों पहलू answer हुए या नहीं। Evidence में नौ founders, एक सौ billion euro, AAA और guarantees हैं या नहीं। मौक़े और ख़तरे, दोनों दिखें।"
+   },
+   "word_count": 132
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "feed",
+   "case": false,
+   "q": "India's poultry and dairy sectors depend heavily on maize and soyabean meal for feed. Examine the causes of the present feed shortage and suggest measures to build a resilient feed supply.",
+   "decode": {
+    "directive": "Examine + suggest – find the causes with evidence, then give measures",
+    "demands": [
+     "1. Causes of the feed shortage",
+     "2. Measures for a resilient feed supply"
+    ],
+    "limiters": "India; poultry and dairy feed; maize and soyabean meal",
+    "skeleton": "Intro: feed and food prices → Body: (a) causes (b) effects in brief (c) measures → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Feed is the largest cost in animal farming: broiler feed is 55–65% maize and 25–30% soyabean meal, and cattle feed 50–60% oilseed cakes and de-oiled rice bran. A sharp shortage in 2026 has pushed up the prices of milk, eggs and chicken."
+    ],
+    [
+     "Causes",
+     "• A very strong El Niño weakened the southwest monsoon; kharif maize fell to 26.1 million tonnes from 31.1.\n• Soyabean output dropped to 10.2 million tonnes from 12.6 and 15.3 in the two earlier years.\n• Low soil moisture threatens rabi maize and mustard too.\n• Demand for maize from ethanol distilleries competes with feed."
+    ],
+    [
+     "Effects",
+     "• Layer feed rose from ₹24–26 to ₹38–40 a kg, a loss of about ₹1.2–1.5 per egg.\n• Toned milk in Delhi-NCR rose from ₹54 to ₹62 a litre since January 2024.\n• Broiler farmers get ₹90–95 a kg against a cost of about ₹110."
+    ],
+    [
+     "Measures",
+     "• Allow imports of maize, soyabean meal, sorghum and DDGS; treat processed GM meal as a non-living modified organism.\n• Cut the 50% duty on sorghum, which can replace 90–100% of maize.\n• Let FCI release surplus rice to the feed industry, as it does for ethanol.\n• Promote fodder crops, feed banks and drought-tolerant maize."
+    ],
+    [
+     "Conclusion",
+     "A climate shock in crop farming quickly becomes a livestock crisis. Diversified feed sources and a standing feed policy can protect farmers and consumers."
+    ]
+   ],
+   "check": [
+    "Both demands – causes and measures – answered",
+    "Evidence: 26.1 vs 31.1 mt maize, 10.2 mt soyabean, feed and milk prices",
+    "Causes linked to climate and competing demand",
+    "Measures are specific – imports, sorghum duty, FCI rice, fodder"
+   ],
+   "narr": {
+    "q": "छठा question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. India poultry and dairy sectors depend heavily on maize and soyabean meal for feed. Examine the causes of the present feed shortage and suggest measures to build a resilient feed supply.",
+    "decode": "इस question को decode करते हैं। Directive है examine और suggest, यानी evidence के साथ कारण ढूँढने हैं और फिर उपाय देने हैं। दो demands हैं, feed shortage के कारण, और एक resilient feed supply के उपाय।",
+    "a": [
+     "Introduction में बताते हैं कि feed animal farming का सबसे बड़ा ख़र्च है, broiler feed में पचपन से पैंसठ percent maize और पच्चीस से तीस percent soyabean meal, और cattle feed में पचास से साठ percent oilseed cakes और DORB।",
+     "पहली sub heading में कारण हैं। Strong एल नीनो से monsoon कमज़ोर, kharif maize इकतीस point एक से घटकर छब्बीस point एक million tonnes, soyabean दस point दो million tonnes, soil moisture कम, और ethanol के लिए maize की माँग भी।",
+     "दूसरी sub heading में असर है। Layer feed चौबीस से छब्बीस रुपये से बढ़कर अड़तीस से चालीस रुपये kilo, अंडे पर एक point दो से एक point पाँच रुपये घाटा, toned milk चौवन से बासठ रुपये, और broiler farmers को लागत से कम दाम।",
+     "तीसरी sub heading में उपाय हैं। Maize, soyabean meal, sorghum और DDGS का import, sorghum पर पचास percent duty घटाना, FCI का surplus चावल feed industry को देना, और fodder crops और feed banks।",
+     "Conclusion में बात पूरी होती है। फ़सल पर climate shock जल्दी livestock crisis बन जाता है, इसलिए feed के कई sources और एक पक्की feed policy चाहिए।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। कारण और उपाय, दोनों demands answer हुईं या नहीं। Evidence में maize और soyabean के figures और दाम हैं या नहीं। उपाय specific हों, सिर्फ़ general बातें नहीं।"
+   },
+   "word_count": 212
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "aibattery",
+   "case": false,
+   "q": "Discuss the role of Artificial Intelligence in battery materials research. How can it help India overcome the gaps seen under the Advanced Chemistry Cell PLI scheme?",
+   "decode": {
+    "directive": "Discuss + how – explain AI's role, then show how it addresses India's gaps",
+    "demands": [
+     "1. Role of AI in battery materials research",
+     "2. How it can help India's battery gaps under the ACC PLI"
+    ],
+    "limiters": "Battery materials; India; the Advanced Chemistry Cell PLI scheme",
+    "skeleton": "Intro: the problem of search → Body: (a) AI's role (b) India's gaps and how AI helps → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Finding a better battery electrolyte means searching a vast chemical space that trial and error cannot cover. AI models such as ElectrolyteGPT, a transformer-based model, now make this search faster."
+    ],
+    [
+     "Role of AI",
+     "• Trained on about one million of some 11 million candidate molecules, read through SMILES notation.\n• Predicts ionic conductivity, oxidative stability and Coulombic efficiency before lab tests.\n• Some AI-proposed electrolytes matched leading lithium-metal electrolytes."
+    ],
+    [
+     "India's gaps and how AI helps",
+     "• The ACC PLI had reached only 1.4 GWh of its 50 GWh target by March 2026.\n• AI can design electrolytes for India's hotter operating conditions.\n• It can speed up sodium-ion chemistry, cutting lithium dependence.\n• Linked to the ₹2,814-crore mineral processing scheme, it can shorten the lab-to-factory path."
+    ],
+    [
+     "Conclusion",
+     "AI is no substitute for factories, but it can make India's battery research faster, cheaper and better suited to local needs."
+    ]
+   ],
+   "check": [
+    "Both demands – AI's role and India's gaps – answered",
+    "Evidence: 1 of 11 million molecules, three properties, 1.4 of 50 GWh, ₹2,814 crore",
+    "AI linked to specific Indian needs (heat, sodium-ion)",
+    "Balanced conclusion"
+   ],
+   "narr": {
+    "q": "सातवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. Discuss the role of Artificial Intelligence in battery materials research. How can it help India overcome the gaps seen under the Advanced Chemistry Cell PLI scheme?",
+    "decode": "इस question को decode करते हैं। Directive है discuss, और फिर how, यानी पहले AI का role समझाना है, फिर दिखाना है कि ये India की कमियों में कैसे मदद करता है। दो demands हैं।",
+    "a": [
+     "Introduction में problem है, बेहतर electrolyte ढूँढने के लिए बहुत बड़ा chemical space खोजना पड़ता है, और ElectrolyteGPT जैसा transformer based AI model ये search तेज़ करता है।",
+     "पहली sub heading में AI का role है। ये ग्यारह million में से लगभग एक million molecules पर train हुआ, SMILES notation से पढ़ता है, lab test से पहले ionic conductivity, oxidative stability और Coulombic efficiency बताता है।",
+     "दूसरी sub heading में India है। ACC PLI पचास में से सिर्फ़ एक point चार gigawatt hour तक पहुँची। AI गरम मौसम के लिए electrolytes बना सकता है, sodium ion को तेज़ कर सकता है, और दो हज़ार आठ सौ चौदह करोड़ रुपये की scheme के साथ lab से factory का रास्ता छोटा कर सकता है।",
+     "Conclusion में बात पूरी होती है, AI factories की जगह नहीं लेता, पर research को तेज़, सस्ता और local ज़रूरतों के हिसाब से बनाता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। AI का role और India की कमियाँ, दोनों answer हुईं या नहीं। Evidence में molecules, तीन properties, एक point चार of पचास gigawatt hour और scheme का amount है या नहीं।"
+   },
+   "word_count": 131
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "isp",
+   "case": false,
+   "q": "What is the Index of Services Production? Evaluate its significance for economic policymaking in India.",
+   "decode": {
+    "directive": "What is + Evaluate – define it, then judge its value and limits",
+    "demands": [
+     "1. What the Index of Services Production is",
+     "2. Its significance (and limits) for policymaking"
+    ],
+    "limiters": "India; services sector; economic policymaking",
+    "skeleton": "Intro: definition → Body: (a) features (b) significance (c) limits → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The Index of Services Production (ISP) is a monthly index of the output of India's formal services, compiled by MoSPI's National Statistical Office as the services counterpart of the Index of Industrial Production."
+    ],
+    [
+     "Features",
+     "• Base year 2024–25; launched in July 2026 with 19 sub-sectors.\n• Now covers 22 sub-sectors, about 78.4% of services GVA.\n• The first overall reading, for September 2026, stood at 127.7 – a growth of 8.6%."
+    ],
+    [
+     "Significance",
+     "• Services are the largest part of the economy; monthly data fill a long gap.\n• Helps the RBI and the government read the business cycle early.\n• Shows sector-wise trends – Administrative and Support Services grew 26.2% while Wholesale Trade fell 2.5%."
+    ],
+    [
+     "Limits",
+     "• Trial and provisional, subject to revision.\n• Leaves out dwelling ownership and personal services."
+    ],
+    [
+     "Conclusion",
+     "Once stable, the ISP can make policy more timely and evidence-based for a services-led economy."
+    ]
+   ],
+   "check": [
+    "Both demands – definition and evaluation – answered",
+    "Evidence: base 2024–25, 22 sub-sectors, 78.4%, 127.7 and 8.6%",
+    "Evaluation includes limits, not only praise",
+    "Conclusion links to policy"
+   ],
+   "narr": {
+    "q": "आठवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. What is the Index of Services Production? Evaluate its significance for economic policymaking in India.",
+    "decode": "इस question को decode करते हैं। पहला हिस्सा what is है, यानी definition। दूसरा evaluate, यानी इसकी value और limits दोनों तौलनी हैं। दो demands हैं।",
+    "a": [
+     "Introduction में definition है, ISP India की formal services के output का monthly index है, जिसे MoSPI का NSO बनाता है, IIP का services वाला साथी।",
+     "पहली sub heading में features हैं, base year दो हज़ार चौबीस से पच्चीस, July दो हज़ार छब्बीस में उन्नीस sub sectors से शुरुआत, अब बाईस sub sectors और services GVA का अठहत्तर point चार percent, और September दो हज़ार छब्बीस में एक सौ सत्ताईस point सात, यानी आठ point छह percent growth।",
+     "दूसरी sub heading में significance है। Services economy का सबसे बड़ा हिस्सा हैं, monthly data से RBI और सरकार business cycle को जल्दी समझ सकते हैं, और sector wise trends दिखते हैं।",
+     "तीसरी sub heading में limits हैं, ये trial और provisional है, और dwelling ownership और personal services इसमें नहीं हैं।",
+     "Conclusion में बात पूरी होती है, stable होने पर ISP policy को समय पर और evidence based बना सकता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Definition और evaluation, दोनों answer हुए या नहीं। Evidence में base year, बाईस sub sectors, अठहत्तर point चार percent और September के numbers हैं या नहीं। Evaluation में limits भी हों।"
+   },
+   "word_count": 135
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "topic": "ethics",
+   "case": false,
+   "q": "'Fair rules must bind even those who make them.' Illustrate the meaning of this statement with examples from public administration.",
+   "decode": {
+    "directive": "Illustrate – explain the meaning and show it through examples",
+    "demands": [
+     "1. Meaning of the statement",
+     "2. Examples from public administration"
+    ],
+    "limiters": "Public administration; rule-makers also bound by rules",
+    "skeleton": "Intro: meaning → Body: (a) values involved (b) examples → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The statement means that those who frame or apply rules are not above them. Impartiality and the rule of law require the same standard for the rule-maker as for the citizen."
+    ],
+    [
+     "Values involved",
+     "• Impartiality – decisions on merit, not on personal or party interest.\n• Accountability – rule-makers answer for how they use power.\n• Integrity – no bending of rules for oneself or one's group."
+    ],
+    [
+     "Examples",
+     "• Delimitation: those who draw boundaries must not shape them for a party; an independent Commission and public hearings guard against gerrymandering.\n• An officer who frames a transfer policy must follow it for his own staff and relatives.\n• Conflict-of-interest rules require a member to step aside when a decision affects him."
+    ],
+    [
+     "Conclusion",
+     "When rule-makers obey their own rules, citizens trust institutions; when they do not, every rule loses force."
+    ]
+   ],
+   "check": [
+    "Both demands – meaning and examples – answered",
+    "Values named: impartiality, accountability, integrity",
+    "Examples from administration, not only abstract statements",
+    "Concise conclusion on trust"
+   ],
+   "narr": {
+    "q": "नौवाँ question, GS paper चार से, दस marks का, एक सौ पचास words. Fair rules must bind even those who make them. Illustrate the meaning of this statement with examples from public administration.",
+    "decode": "इस question को decode करते हैं। Directive है illustrate, यानी statement का मतलब समझाकर examples से दिखाना। दो demands हैं, meaning और public administration से examples।",
+    "a": [
+     "Introduction में meaning है, जो rules बनाते या लागू करते हैं वो rules से ऊपर नहीं हैं, impartiality और rule of law का मतलब है rule बनाने वाले पर भी वही standard।",
+     "पहली sub heading में values हैं, impartiality, यानी merit पर फ़ैसले, accountability, यानी power के इस्तेमाल का जवाब देना, और integrity, यानी अपने लिए rules न मोड़ना।",
+     "दूसरी sub heading में examples हैं। Delimitation में boundaries किसी party के लिए नहीं बननी चाहिए, independent Commission और public hearings gerrymandering से बचाते हैं। Transfer policy बनाने वाला officer अपने लोगों पर भी उसे लागू करे। और conflict of interest में member फ़ैसले से अलग हो जाए।",
+     "Conclusion में बात पूरी होती है, rule बनाने वाले जब ख़ुद rules मानते हैं तो लोगों का भरोसा बढ़ता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Meaning और examples, दोनों answer हुए या नहीं। Values साफ़ नाम से आईं या नहीं, और examples administration से हों, सिर्फ़ abstract बातें नहीं।"
+   },
+   "word_count": 129
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "topic": "ethics_case",
+   "case": true,
+   "q": "Ms. Meera is a forest officer in charge of a tiger reserve. She learns that about 50 tribal families, evicted from the reserve four decades ago, have returned to their ancestral hamlet inside it. They say the forest is their home and that their rights under the forest-rights law were never settled. Wildlife staff warn that the area is a key tiger corridor. Her senior asks her to remove the families within a week, before the matter reaches the media. Local activists threaten protests if any force is used, and the families' children have already stopped going to school.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) What options does Ms. Meera have? Evaluate them, and state the course of action she should take, with reasons.",
+   "decode": {
+    "directive": "Case study – identify the ethical issues, weigh the options, then give a reasoned course of action",
+    "demands": [
+     "(a) Ethical issues and stakeholders",
+     "(b) Options with merits and demerits",
+     "(b) Chosen course of action and why"
+    ],
+    "limiters": "Ms. Meera's role; the forest-rights process; pressure from her senior; tiger conservation; the children",
+    "skeleton": "Intro: the dilemma → Body: issues and stakeholders, options, course of action → Conclusion: values shown"
+   },
+   "answer": [
+    [
+     "The dilemma",
+     "Ms. Meera must balance the rights and dignity of tribal families against tiger conservation, under pressure to act fast and quietly."
+    ],
+    [
+     "(a) Ethical issues and stakeholders",
+     "• Justice and due process: unsettled forest rights versus eviction.\n• Conservation duty: protecting a tiger corridor.\n• Compassion: children out of school, families without security.\n• Integrity: an order to act before the media notices.\nStakeholders: the families and their children, the Gram Sabha, wildlife and tigers, Ms. Meera and her senior, activists, the public."
+    ],
+    [
+     "(b) Options",
+     "• Remove the families within a week: obeys the senior, but violates due process and risks force and unrest.\n• Let them stay without any process: avoids conflict, but ignores law and conservation.\n• Start dialogue and the forest-rights process: slower, but lawful, fair and lasting."
+    ],
+    [
+     "(b) Course of action",
+     "• Hold talks with the families and the Gram Sabha; record their claims under the forest-rights law.\n• Explain to her senior in writing that eviction without due process is unlawful.\n• Arrange schooling and basic needs for the children meanwhile.\n• If relocation is needed for the corridor, offer voluntary, well-compensated options with consent."
+    ],
+    [
+     "Safeguards",
+     "• A joint committee of forest officials, the Gram Sabha and tribal welfare officers to settle claims within a fixed time.\n• Regular public updates, so that rumours and pressure do not decide the outcome."
+    ],
+    [
+     "Conclusion",
+     "By choosing dialogue and due process, Ms. Meera upholds justice, compassion and the rule of law while protecting the reserve."
+    ]
+   ],
+   "check": [
+    "Both parts answered – (a) issues and stakeholders, (b) options and course",
+    "Values named: justice, due process, compassion, integrity",
+    "Options weighed with merits and demerits",
+    "Practical, lawful course that also protects tigers"
+   ],
+   "narr": {
+    "q": "दसवाँ question, GS paper चार से, case study, बीस marks का, दो सौ पचास words. Ms. Meera is a forest officer in charge of a tiger reserve. She learns that about fifty tribal families, evicted from the reserve four decades ago, have returned to their ancestral hamlet inside it. They say the forest is their home and that their rights under the forest rights law were never settled. Wildlife staff warn that the area is a key tiger corridor. Her senior asks her to remove the families within a week, before the matter reaches the media. Local activists threaten protests if any force is used, and the families children have already stopped going to school. option a, What are the ethical issues involved, and who are the stakeholders? option b, What options does Ms. Meera have? Evaluate them, and state the course of action she should take, with reasons.",
+    "decode": "इस case को decode करते हैं। ये case study है, यानी ethical issues पहचानने हैं, options तौलने हैं, और reasons के साथ course of action देना है। Part a में ethical issues और stakeholders, part b में options और सही course।",
+    "a": [
+     "सबसे पहले dilemma है। मीरा को tribal families के rights और dignity, और tiger conservation के बीच balance करना है, जल्दी और चुपचाप action के दबाव में।",
+     "Part a में ethical issues हैं, justice और due process, conservation की duty, बच्चों और families के लिए compassion, और media से पहले action वाले order में integrity। Stakeholders हैं families और बच्चे, ग्राम सभा, wildlife, मीरा और उनके senior, activists और public।",
+     "Part b में options हैं। एक हफ़्ते में हटाना, जो order तो मानता है पर due process तोड़ता है। बिना process रहने देना, जो law और conservation दोनों को नज़रअंदाज़ करता है। और dialogue के साथ forest rights की process, जो धीमी है पर lawful और fair है।",
+     "Part b का course of action ये है। Families और ग्राम सभा से बात, claims record करना, senior को लिखित में बताना कि बिना process eviction गैर क़ानूनी है, बच्चों की पढ़ाई का इंतज़ाम, और ज़रूरत हो तो consent के साथ voluntary relocation।",
+     "Safeguards में forest officials, ग्राम सभा और tribal welfare officers की joint committee, जो तय समय में claims निपटाए, और लोगों को regular updates, ताकि अफ़वाहें और दबाव फ़ैसला न करें।",
+     "Conclusion में बात पूरी होती है। Dialogue और due process चुनकर मीरा justice, compassion और rule of law को बनाए रखती हैं, और reserve की रक्षा भी करती हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों parts answer हुए या नहीं, part a में issues और stakeholders, part b में options और course। Values साफ़ नाम से आईं या नहीं, options merits और demerits के साथ तौले गए या नहीं, और course lawful और practical है या नहीं।"
+   },
+   "word_count": 220
+  }
+ ],
+ "vote": {
+  "am": "Which question should we decode on YouTube tonight? Comment 1, 2, 3, 4 or 5 👇",
+  "pm": "Which one should we decode tonight at 8:15 PM? Vote 6, 7, 8, 9 or 10 in the comments 👇"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "q": "Explain how a weakening of the trade winds over the equatorial Pacific Ocean can alter India's winter weather and rabi farming.",
+   "case": false,
+   "topic": "elnino"
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "q": "Reservation can change who sits in a legislature, but not always who gets to contest. Examine this statement in the context of women's political participation in India.",
+   "case": false,
+   "topic": "womenrep"
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "The Delimitation (Second) Bill, 2026 proposes a uniform increase in seats while freezing the share of each State. Examine how far this approach reconciles the principle of equal value of votes with federal balance.",
+   "case": false,
+   "topic": "delimbill"
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "What gaps remain in India's response to HIV/AIDS despite its progress towards the 95-95-95 targets? Suggest measures to close them.",
+   "case": false,
+   "topic": "hivindia"
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "New multilateral lenders are being set up to finance defence and security. Examine what this trend means for global security and for India's goal of self-reliance in defence.",
+   "case": false,
+   "topic": "dsrb"
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "India's poultry and dairy sectors depend heavily on maize and soyabean meal for feed. Examine the causes of the present feed shortage and suggest measures to build a resilient feed supply.",
+   "case": false,
+   "topic": "feed"
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "Discuss the role of Artificial Intelligence in battery materials research. How can it help India overcome the gaps seen under the Advanced Chemistry Cell PLI scheme?",
+   "case": false,
+   "topic": "aibattery"
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "What is the Index of Services Production? Evaluate its significance for economic policymaking in India.",
+   "case": false,
+   "topic": "isp"
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "q": "'Fair rules must bind even those who make them.' Illustrate the meaning of this statement with examples from public administration.",
+   "case": false,
+   "topic": "ethics"
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "q": "Ms. Meera is a forest officer in charge of a tiger reserve. She learns that about 50 tribal families, evicted from the reserve four decades ago, have returned to their ancestral hamlet inside it. They say the forest is their home and that their rights under the forest-rights law were never settled. Wildlife staff warn that the area is a key tiger corridor. Her senior asks her to remove the families within a week, before the matter reaches the media. Local activists threaten protests if any force is used, and the families' children have already stopped going to school.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) What options does Ms. Meera have? Evaluate them, and state the course of action she should take, with reasons.",
+   "case": true,
+   "topic": "ethics_case"
+  }
+ ]
+}
