@@ -3,31 +3,15 @@
  "links": {},
  "run": {
   "date": "2026-12-02",
-  "started": "2026-12-02T09:01+05:30",
-  "phase": "finished",
-  "items": 1,
-  "done": [
-   {
-    "file": "01_December_2026",
-    "id": "pa0212-yo-1q",
-    "title": "El Niño and a warmer winter – 3-level UPSC Prelims MCQs | GS-I | 1 December 2026 #Shorts",
-    "status": "done",
-    "video": "QLMlwY2d3wA",
-    "url": "https://youtu.be/QLMlwY2d3wA",
-    "via": "own",
-    "uploaded": "2026-12-02T09:01+05:30",
-    "thumb": "set",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-02T09:01+05:30"
-   }
-  ],
+  "started": "2026-12-02T12:51+05:30",
+  "phase": "staging",
+  "items": 24,
+  "done": [],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
-  "mode": "morning",
-  "finished": "2026-12-02T09:02+05:30",
-  "updated": "2026-12-02T09:02+05:30"
+  "mode": "midday",
+  "updated": "2026-12-02T12:51+05:30"
  }
 }
