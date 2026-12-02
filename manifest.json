@@ -1858,7 +1858,17 @@
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/Daily_Current_Affairs_-_Rashan_01_December_2026_PPT_Video_Hindi_Captions.srt",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/thumb_ppt.jpg",
    "v51": true,
-   "v51_publish": "05:30"
+   "v51_publish": "05:30",
+   "sync": {
+    "result": "FAIL",
+    "md5": "b4103a723d04e53e08119380f8002e42",
+    "why": [
+     "T0 MISSING voice 2016.5s: \"और AI और critical technologies के rules बनाने में India के role पर सवा\" (heard 39%)",
+     "T0 MISSING voice 2416.0s: \"ACC PLI at एक point चार of पचास gigawatt hour by March दो हज़ार छब्बीस\" (heard 46%)",
+     "T0 MISSING voice 3674.3s: \"ACC PLI पचास में से एक point चार gigawatt hour,\" (heard 42%)"
+    ],
+    "checked": "2026-12-02T12:46+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -5570,7 +5580,15 @@
    "cover": "pa0212-in-1c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/pa0212-in-1c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: A Very Strong El Niño\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – A Very Strong El Niño | 1 December 2026\nThe concept behind the 6 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 3.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS1",
-   "next_tag": "Next Question Tests your Knowledge on Gerrymandering at 8 AM"
+   "next_tag": "Next Question Tests your Knowledge on Gerrymandering at 8 AM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "b8c6f6f27b6d37f4b6dea733e6abb18c",
+    "why": [
+     "T2 the clip's audio matches only 80% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-02T12:46+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -5751,7 +5769,13 @@
    ],
    "caption": "💡 The concept behind the GS-I MCQ: A Very Strong El Niño\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – A Very Strong El Niño | 1 December 2026\nThe concept behind the 6 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 3.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Gerrymandering at 8 AM",
-   "title": "GS-I | Concept – A Very Strong El Niño | 1 December 2026"
+   "title": "GS-I | Concept – A Very Strong El Niño | 1 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "b8c6f6f27b6d37f4b6dea733e6abb18c",
+    "why": [],
+    "checked": "2026-12-02T12:46+05:30"
+   }
   },
   {
    "kind": "photo",
@@ -5991,7 +6015,13 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "478195efe2ce79c2fea9f85cd0b16f91",
+    "why": [],
+    "checked": "2026-12-02T12:46+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -6668,7 +6698,13 @@
    "cover": "pa0212-in-3c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/pa0212-in-3c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-III MCQ: India's Livestock Feed Crisis\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – India's Livestock Feed Crisis | 1 December 2026\nThe concept behind the 10 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 22.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS3",
-   "next_tag": "Next Question Tests your Knowledge on Ethics: fairness and compassion at 12 PM"
+   "next_tag": "Next Question Tests your Knowledge on Ethics: fairness and compassion at 12 PM",
+   "sync": {
+    "result": "PASS",
+    "md5": "d4e7bb37927934b796b59b016ac2a714",
+    "why": [],
+    "checked": "2026-12-02T12:46+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -6849,7 +6885,13 @@
    ],
    "caption": "💡 The concept behind the GS-III MCQ: India's Livestock Feed Crisis\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – India's Livestock Feed Crisis | 1 December 2026\nThe concept behind the 10 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 22.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Ethics: fairness and compassion at 12 PM",
-   "title": "GS-III | Concept – India's Livestock Feed Crisis | 1 December 2026"
+   "title": "GS-III | Concept – India's Livestock Feed Crisis | 1 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "d4e7bb37927934b796b59b016ac2a714",
+    "why": [],
+    "checked": "2026-12-02T12:46+05:30"
+   }
   },
   {
    "kind": "photo",
@@ -7089,7 +7131,13 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "6f8481b95b765e4c29c2efe8333c46e8",
+    "why": [],
+    "checked": "2026-12-02T12:46+05:30"
+   }
   },
   {
    "platform": "instagram",
