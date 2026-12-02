@@ -1595,9 +1595,9 @@
    "pair_role": "q",
    "deck": "d1",
    "media": [
-    "set_0212_8q_Q7-Q9_in_S_V_B1.mp4"
+    "set_0212_8q_in_B2.mp4"
    ],
-   "length": 124.4,
+   "length": 139.4,
    "clip_at": [
     238.51,
     359.32
@@ -1642,24 +1642,16 @@
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/set_0212_8q_Q7-Q9_in_S_V_B1.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/set_0212_8q_in_B2.mp4"
      ],
-     "md5": "e79b880941f48332ad8932ab298abb3b",
-     "size": 5053130,
-     "name": "set_0212_8q_Q7-Q9_in_S_V_B1.mp4"
+     "md5": "65ace90d7c70d750adb4a53a62ef5e90",
+     "size": 4889164,
+     "name": "set_0212_8q_in_B2.mp4"
     }
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/pa0212-in-8q_cover_B1.jpg",
-   "preban": true,
-   "sync": {
-    "result": "FAIL",
-    "md5": "e79b880941f48332ad8932ab298abb3b",
-    "why": [
-     "T3 highlights vs voice off by up to 1.3s inside the clip"
-    ],
-    "checked": "2026-12-02T10:56+05:30"
-   }
+   "preban": true
   },
   {
    "platform": "facebook",
@@ -1667,9 +1659,9 @@
    "pair_role": "q",
    "deck": "d1",
    "media": [
-    "set_0212_8q_Q7-Q9_in_S_V_B1.mp4"
+    "set_0212_8q_in_B2.mp4"
    ],
-   "length": 124.4,
+   "length": 139.4,
    "clip_at": [
     238.51,
     359.32
@@ -1714,23 +1706,15 @@
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/set_0212_8q_Q7-Q9_in_S_V_B1.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/set_0212_8q_in_B2.mp4"
      ],
-     "md5": "e79b880941f48332ad8932ab298abb3b",
-     "size": 5053130,
-     "name": "set_0212_8q_Q7-Q9_in_S_V_B1.mp4"
+     "md5": "65ace90d7c70d750adb4a53a62ef5e90",
+     "size": 4889164,
+     "name": "set_0212_8q_in_B2.mp4"
     }
    ],
    "v51": true,
-   "preban": true,
-   "sync": {
-    "result": "FAIL",
-    "md5": "e79b880941f48332ad8932ab298abb3b",
-    "why": [
-     "T3 highlights vs voice off by up to 1.3s inside the clip"
-    ],
-    "checked": "2026-12-02T10:56+05:30"
-   }
+   "preban": true
   },
   {
    "day": 1,
@@ -4286,9 +4270,9 @@
    "pair_role": "q",
    "deck": "d1",
    "media": [
-    "pa0212-in-8q_yt_B1.mp4"
+    "set_0212_8q_yt_B2.mp4"
    ],
-   "length": 124.4,
+   "length": 139.4,
    "clip_at": [
     238.51,
     359.32
@@ -4332,11 +4316,11 @@
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/pa0212-in-8q_yt_B1.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/01_December_2026/set_0212_8q_yt_B2.mp4"
      ],
-     "md5": "5b8f6f2dcd81f6042f872ff8c6280a28",
-     "size": 5062128,
-     "name": "pa0212-in-8q_yt_B1.mp4"
+     "md5": "f8ac7c5405c682c5da90531ca88bf2ba",
+     "size": 4896184,
+     "name": "set_0212_8q_yt_B2.mp4"
     }
    ],
    "v51": true,
@@ -4355,15 +4339,7 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true,
-   "sync": {
-    "result": "FAIL",
-    "md5": "5b8f6f2dcd81f6042f872ff8c6280a28",
-    "why": [
-     "T3 highlights vs voice off by up to 1.3s inside the clip"
-    ],
-    "checked": "2026-12-02T10:56+05:30"
-   }
+   "preban": true
   },
   {
    "platform": "youtube",
