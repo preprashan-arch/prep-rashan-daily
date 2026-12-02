@@ -6299,12 +6299,10 @@
    "next_tag": "Next Question Tests your Knowledge on Livestock feed crisis at 10 AM",
    "title": "GS-II | Concept – Gerrymandering | 1 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "22daad16d288b72a5a2d621f26642936",
-    "why": [
-     "T2 the clip's audio matches only 69% of its source span (wrong cut/offset?)"
-    ],
-    "checked": "2026-12-02T12:00+05:30"
+    "why": [],
+    "checked": "2026-12-02T12:08+05:30"
    }
   },
   {
