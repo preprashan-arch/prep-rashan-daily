@@ -294,25 +294,14 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/02_December_2026/set_0312_2q_Q16-Q18_in_S_V_B1.mp4"
      ],
-     "md5": "a092f77a39b6b8830de8655b79b9569a",
-     "size": 5171546,
+     "md5": "39a8aeeebd2ee7b03dd6cf1ac47c0e34",
+     "size": 4173788,
      "name": "set_0312_2q_Q16-Q18_in_S_V_B1.mp4"
     }
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/02_December_2026/pa0312-in-2q_cover_B1.jpg",
-   "preban": true,
-   "sync": {
-    "result": "FAIL",
-    "md5": "a092f77a39b6b8830de8655b79b9569a",
-    "why": [
-     "T2 a spoken word is cut at the clip end (710.9s): \"Question\""
-    ],
-    "checked": "2026-12-03T12:05+05:30",
-    "names": [
-     "Start"
-    ]
-   }
+   "preban": true
   },
   {
    "platform": "facebook",
@@ -369,24 +358,13 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/02_December_2026/set_0312_2q_Q16-Q18_in_S_V_B1.mp4"
      ],
-     "md5": "a092f77a39b6b8830de8655b79b9569a",
-     "size": 5171546,
+     "md5": "39a8aeeebd2ee7b03dd6cf1ac47c0e34",
+     "size": 4173788,
      "name": "set_0312_2q_Q16-Q18_in_S_V_B1.mp4"
     }
    ],
    "v51": true,
-   "preban": true,
-   "sync": {
-    "result": "FAIL",
-    "md5": "a092f77a39b6b8830de8655b79b9569a",
-    "why": [
-     "T2 a spoken word is cut at the clip end (710.9s): \"Question\""
-    ],
-    "checked": "2026-12-03T12:05+05:30",
-    "names": [
-     "Start"
-    ]
-   }
+   "preban": true
   },
   {
    "day": 1,
@@ -3568,8 +3546,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/02_December_2026/pa0312-in-2q_yt_B1.mp4"
      ],
-     "md5": "24e12340f1289a54faa1db8f270e7cfb",
-     "size": 5182886,
+     "md5": "7e558dbd3bcc00bbe0e8f71e536fd0f2",
+     "size": 4185128,
      "name": "pa0312-in-2q_yt_B1.mp4"
     }
    ],
@@ -3589,18 +3567,7 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true,
-   "sync": {
-    "result": "FAIL",
-    "md5": "24e12340f1289a54faa1db8f270e7cfb",
-    "why": [
-     "T2 a spoken word is cut at the clip end (710.9s): \"Question\""
-    ],
-    "checked": "2026-12-03T12:05+05:30",
-    "names": [
-     "Start"
-    ]
-   }
+   "preban": true
   },
   {
    "platform": "youtube",
