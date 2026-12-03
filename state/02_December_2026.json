@@ -899,10 +899,14 @@
    "processing": "succeeded"
   },
   "pa0312-yo-2q": {
-   "status": "error",
+   "status": "processing",
    "error": "download checksum mismatch",
    "tries": 2,
-   "time": "2026-12-03T13:42:00+05:30"
+   "time": "2026-12-03T14:07:30+05:30",
+   "id": "LETNbIYBY2M",
+   "url": "https://youtu.be/LETNbIYBY2M",
+   "uploaded": "2026-12-03T14:07+05:30",
+   "via": "old"
   },
   "tg-links-ppt": {
    "status": "done",
