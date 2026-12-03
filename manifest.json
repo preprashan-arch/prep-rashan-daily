@@ -9325,14 +9325,10 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "7a89e96215a245d2245bc96c397df593",
-    "why": [
-     "T3 line missing in the voice: \"सत्तावन point सात percent at चार point दो शून्य dollar a day\"",
-     "T3 line missing in the voice: \"सोलह point एक percent at चार point दो शून्य dollar a day, Gi\"",
-     "T2 the clip's audio matches only 76% of its source span (wrong cut/offset?)"
-    ],
-    "checked": "2026-12-03T12:35+05:30"
+    "why": [],
+    "checked": "2026-12-03T12:41+05:30"
    }
   },
   {
