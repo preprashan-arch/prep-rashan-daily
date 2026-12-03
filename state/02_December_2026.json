@@ -308,7 +308,9 @@
    "id": "18199107952400111",
    "url": "https://www.instagram.com/reel/DgegMsNigFu/",
    "time": "2026-12-03T12:09:30+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0312-in-1c": {
    "status": "done",
