@@ -4307,12 +4307,10 @@
    ],
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "7dbc2b1b455c57a59cf06a9251567c72",
-    "why": [
-     "T3 highlights vs voice off by up to 1.1s inside the clip"
-    ],
-    "checked": "2026-12-03T13:28+05:30"
+    "why": [],
+    "checked": "2026-12-03T13:29+05:30"
    }
   },
   {
