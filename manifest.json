@@ -1414,12 +1414,10 @@
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/02_December_2026/pa0312-in-7q_cover_B1.jpg",
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "622de9e882c43159875ba5cd09b8e698",
-    "why": [
-     "T3 highlights vs voice off by up to 1.1s inside the clip"
-    ],
-    "checked": "2026-12-03T12:35+05:30"
+    "why": [],
+    "checked": "2026-12-03T12:41+05:30"
    }
   },
   {
