@@ -121,7 +121,9 @@
    "photo_id": "122115076269531280",
    "url": "https://www.facebook.com/122107782309531280/posts/122115076287531280",
    "time": "2026-12-03T10:31+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0312-fa-2q": {
    "status": "done",
