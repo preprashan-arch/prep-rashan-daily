@@ -1,14 +1,16 @@
 {
  "posts": {
   "ci0412-yo-06": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-04T05:17+05:30",
    "id": "akyPhQHHa80",
    "url": "https://youtu.be/akyPhQHHa80",
    "uploaded": "2026-12-04T05:17+05:30",
    "scheduled": "2026-12-04T14:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "ci0412-yo-08": {
    "status": "processing",
@@ -21,24 +23,28 @@
    "lang": "hi"
   },
   "ci0412-yo-10": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-04T05:17+05:30",
    "id": "MWwk8jFsLC4",
    "url": "https://youtu.be/MWwk8jFsLC4",
    "uploaded": "2026-12-04T05:17+05:30",
    "scheduled": "2026-12-04T15:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "ci0412-yo-12": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-04T05:17+05:30",
    "id": "wQ_T86QV-70",
    "url": "https://youtu.be/wQ_T86QV-70",
    "uploaded": "2026-12-04T05:17+05:30",
    "scheduled": "2026-12-04T16:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "ci0412-yo-14": {
    "status": "done",
@@ -54,34 +60,40 @@
    "error": null
   },
   "ci0412-yo-16": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-04T05:17+05:30",
    "id": "UP_5TYN2pw0",
    "url": "https://youtu.be/UP_5TYN2pw0",
    "uploaded": "2026-12-04T05:17+05:30",
    "scheduled": "2026-12-04T18:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "ci0412-yo-18": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-04T05:17+05:30",
    "id": "Sfa38YIfgmY",
    "url": "https://youtu.be/Sfa38YIfgmY",
    "uploaded": "2026-12-04T05:17+05:30",
    "scheduled": "2026-12-04T19:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "ci0412-yo-20": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-04T05:17+05:30",
    "id": "kigMM_Gv2as",
    "url": "https://youtu.be/kigMM_Gv2as",
    "uploaded": "2026-12-04T05:17+05:30",
    "scheduled": "2026-12-04T20:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   }
  },
  "links": {}
