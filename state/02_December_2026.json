@@ -1091,6 +1091,14 @@
    "time": "2026-12-03T15:42:00+05:30",
    "tries": 0,
    "boost": "done"
+  },
+  "pa0312-te-6q1": {
+   "status": "done",
+   "id": 1623,
+   "url": "https://t.me/Prep_Rashan/1623",
+   "poll": 1624,
+   "time": "2026-12-03T16:02:30+05:30",
+   "tries": 0
   }
  },
  "links": {
