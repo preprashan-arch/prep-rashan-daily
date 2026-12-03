@@ -1270,6 +1270,25 @@
    "tries": 0,
    "boost": "done",
    "yt_in_comment": false
+  },
+  "mains-premiere-3 December 2026": {
+   "platform": "youtube",
+   "status": "done",
+   "id": "MPuIZd81vI0",
+   "url": "https://youtu.be/MPuIZd81vI0",
+   "time": "2026-12-03T18:15+05:30",
+   "publish_at": "2026-12-03T20:15:00+05:30",
+   "av_check": "PASS",
+   "av_md5": "ba7e9b7b107c6e3b00b84fcc2cd01f05",
+   "questions": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    9
+   ],
+   "tries": 0
   }
  },
  "links": {
