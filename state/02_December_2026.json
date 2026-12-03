@@ -1509,7 +1509,9 @@
    "id": "18003131256012337",
    "url": "https://www.instagram.com/reel/Dgfdjeihcak/",
    "time": "2026-12-03T21:05:45+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0312-fa-8a": {
    "status": "done",
