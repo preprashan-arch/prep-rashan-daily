@@ -72,12 +72,10 @@
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/02_December_2026/pa0312-in-1q_cover_B1.jpg",
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "fa663658243a32fa500d91b41152c10c",
-    "why": [
-     "T3 highlights vs voice off by up to 7.2s inside the clip"
-    ],
-    "checked": "2026-12-03T10:57+05:30",
+    "why": [],
+    "checked": "2026-12-03T11:59+05:30",
     "names": [
      "Fifth"
     ]
@@ -146,12 +144,10 @@
    "v51": true,
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "fa663658243a32fa500d91b41152c10c",
-    "why": [
-     "T3 highlights vs voice off by up to 7.2s inside the clip"
-    ],
-    "checked": "2026-12-03T10:57+05:30",
+    "why": [],
+    "checked": "2026-12-03T11:59+05:30",
     "names": [
      "Fifth"
     ]
@@ -3454,12 +3450,10 @@
    ],
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "1da78d4810d2960b5053942c045b1a85",
-    "why": [
-     "T3 highlights vs voice off by up to 7.2s inside the clip"
-    ],
-    "checked": "2026-12-03T10:57+05:30",
+    "why": [],
+    "checked": "2026-12-03T11:59+05:30",
     "names": [
      "Fifth"
     ]
@@ -5454,7 +5448,7 @@
     "why": [
      "T2 the clip's audio matches only 72% of its source span (wrong cut/offset?)"
     ],
-    "checked": "2026-12-03T10:57+05:30"
+    "checked": "2026-12-03T11:59+05:30"
    }
   },
   {
@@ -5509,12 +5503,10 @@
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: Gaden Phodrang\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Gaden Phodrang | 2 December 2026\nThe concept behind the 6 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 3.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS1",
    "next_tag": "Next Question Tests your Knowledge on India–UAE relations at 8 AM",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "92ad4eeb08a7ca447b86c89781e96735",
-    "why": [
-     "T3 highlights vs voice off by up to 1.4s inside the clip"
-    ],
-    "checked": "2026-12-03T10:57+05:30"
+    "why": [],
+    "checked": "2026-12-03T11:59+05:30"
    }
   },
   {
@@ -5646,7 +5638,7 @@
     "why": [
      "T2 the clip's audio matches only 72% of its source span (wrong cut/offset?)"
     ],
-    "checked": "2026-12-03T10:57+05:30"
+    "checked": "2026-12-03T11:59+05:30"
    }
   },
   {
@@ -5700,12 +5692,10 @@
    "next_tag": "Next Question Tests your Knowledge on India–UAE relations at 8 AM",
    "title": "GS-I | Concept – Gaden Phodrang | 2 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "92ad4eeb08a7ca447b86c89781e96735",
-    "why": [
-     "T3 highlights vs voice off by up to 1.4s inside the clip"
-    ],
-    "checked": "2026-12-03T10:57+05:30"
+    "why": [],
+    "checked": "2026-12-03T11:59+05:30"
    }
   },
   {
@@ -5878,7 +5868,7 @@
     "why": [
      "T2 the clip's audio matches only 72% of its source span (wrong cut/offset?)"
     ],
-    "checked": "2026-12-03T10:57+05:30"
+    "checked": "2026-12-03T11:59+05:30"
    }
   },
   {
@@ -5950,12 +5940,10 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "573e5ca2a9ac008c0e056dd351f3808a",
-    "why": [
-     "T3 highlights vs voice off by up to 1.4s inside the clip"
-    ],
-    "checked": "2026-12-03T10:57+05:30"
+    "why": [],
+    "checked": "2026-12-03T11:59+05:30"
    }
   },
   {
