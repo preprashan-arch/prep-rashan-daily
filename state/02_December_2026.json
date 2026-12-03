@@ -370,7 +370,9 @@
    "id": "17933718771428060",
    "url": "https://www.instagram.com/reel/DgekQzJRa0K/",
    "time": "2026-12-03T12:45:30+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0312-in-2c": {
    "status": "done",
