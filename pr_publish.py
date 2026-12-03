@@ -278,6 +278,7 @@ def tg_photo(x, caption):
 def tg_pair(x, links):
     """owner, 14 Nov 2026 07:43: the hourly MCQ → answer pairs on Telegram – the slide as a photo with its caption (links line
     + the post's own Video | PDF links, added by fill_links/direct); under the question an anonymous regular poll a/b/c/d"""
+    if poll_first(x): return tg_poll_first(x, links)
     res, note = tg_photo(x, tg_html(fill_links(x["caption"], links, x)))
     m = re.search(r'"message_id"\s*:\s*(\d+)', json.dumps(res)); mid = int(m.group(1)) if m else None
     out = {"status": "done", "id": mid, "url": f"{TG_LINK}/{mid}" if mid else None, **({"note": note} if note else {})}
@@ -292,6 +293,22 @@ def tg_pair(x, links):
             pm = re.search(r'"message_id"\s*:\s*(\d+)', json.dumps(pr)); out["poll"] = int(pm.group(1)) if pm else "sent"
         except Exception as e: out["poll"] = f"error: {str(e)[:200]}"      # the photo is out – the poll is noted, not retried twice
     return out
+
+def poll_first(x):
+    """owner, 3 Dec 2026 22:27 – "All Yes" (growth fix 1, zero Mains votes): the 3 PM Telegram Mains poll goes out FIRST, above the
+    question picture (the 4:30 PM '30 minutes left' reminder is mains_remind.py)"""
+    return x.get("platform") == "telegram" and x.get("tag") == "mains" and x.get("kind_mains") == "pm" and bool(x.get("poll"))
+
+def tg_poll_first(x, links):
+    P = x["poll"]
+    pr = _ok(*run_composio_tool("TELEGRAM_SEND_POLL", {"chat_id": TG_CHAT, "question": P["question"], "options": P["options"],
+                                                     "type": "regular", "is_anonymous": True}))
+    pm = re.search(r'"message_id"\s*:\s*(\d+)', json.dumps(pr)); pid = int(pm.group(1)) if pm else None
+    cap = re.sub(r"or vote in the poll below\.", "or vote in the poll just above.", x["caption"])
+    res, note = tg_photo(x, tg_html(fill_links(cap, links, x)))
+    m = re.search(r'"message_id"\s*:\s*(\d+)', json.dumps(res)); mid = int(m.group(1)) if m else None
+    return {"status": "done", "id": mid, "url": f"{TG_LINK}/{mid}" if mid else None, "poll": pid or "sent", "poll_first": True,
+            **({"note": note} if note else {})}
 
 def tg_links(reply_to, text):
     res = _ok(*run_composio_tool("TELEGRAM_SEND_MESSAGE", {"chat_id": TG_CHAT, "text": text, "reply_to_message_id": reply_to,
