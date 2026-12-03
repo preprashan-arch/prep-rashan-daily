@@ -844,7 +844,9 @@
    "id": "2192846887935729",
    "url": "https://www.facebook.com/reel/2192846887935729/",
    "time": "2026-12-03T13:41:30+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0312-fa-3c": {
    "status": "done",
