@@ -445,5 +445,11 @@
   "mode": "midday",
   "finished": "2026-12-03T13:08+05:30",
   "updated": "2026-12-03T13:08+05:30"
+ },
+ "check": {
+  "date": "2026-12-03",
+  "ok": true,
+  "time": "2026-12-03T21:52+05:30",
+  "info": "Prep-Rashan | UPSC Current Affairs (UCSIYewCD5ru2dFNBJ373IPQ)"
  }
 }
