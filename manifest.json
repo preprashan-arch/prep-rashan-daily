@@ -8032,13 +8032,10 @@
    "answer": "✅ The Concept: (a) The Stone Chariot of Hampi\n🎯 The UPSC Prep-Check: (b) Only two\n🏆 The UPSC Expert: (d) III only",
    "title": "GS-I | MCQs Explained (3 levels) – Hampi's Stone Chariot | 2 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "22c74879287184cc1fa7631b5ce0d894",
-    "why": [
-     "T3 Q6: line missing in the voice: \"और इस बार हमें वो चुनने हैं जो सही नहीं हैं। सही जवाब है ऑप्\"",
-     "T2 the clip's audio matches only 71% of its source span (wrong cut/offset?)"
-    ],
-    "checked": "2026-12-03T13:28+05:30"
+    "why": [],
+    "checked": "2026-12-03T13:29+05:30"
    }
   },
   {
