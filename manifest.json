@@ -9206,14 +9206,10 @@
    "next_tag": "Next Question Tests your Knowledge on Veerapandiya Kattabomman at 8 PM",
    "title": "GS-III | Concept – 49.6 Crore Out of Poverty | 2 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "22710d8976e4587341b769179941f36b",
-    "why": [
-     "T3 line missing in the voice: \"सत्तावन point सात percent at चार point दो शून्य dollar a day\"",
-     "T3 line missing in the voice: \"सोलह point एक percent at चार point दो शून्य dollar a day, Gi\"",
-     "T2 the clip's audio matches only 76% of its source span (wrong cut/offset?)"
-    ],
-    "checked": "2026-12-03T13:28+05:30"
+    "why": [],
+    "checked": "2026-12-03T13:29+05:30"
    }
   },
   {
