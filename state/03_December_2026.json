@@ -13,14 +13,16 @@
    "error": null
   },
   "ci0412-yo-08": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-04T05:17+05:30",
    "id": "wb7r1D1Uhqw",
    "url": "https://youtu.be/wb7r1D1Uhqw",
    "uploaded": "2026-12-04T05:17+05:30",
    "scheduled": "2026-12-04T14:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "ci0412-yo-10": {
    "status": "done",
