@@ -956,7 +956,13 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/02_December_2026/pa0312-in-5q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "4df8de25370bc77793bdd3268d70b2f7",
+    "why": [],
+    "checked": "2026-12-03T12:22+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -1019,7 +1025,13 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "4df8de25370bc77793bdd3268d70b2f7",
+    "why": [],
+    "checked": "2026-12-03T12:22+05:30"
+   }
   },
   {
    "day": 1,
@@ -3945,7 +3957,13 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "faac97354afe967fbab7401861d41627",
+    "why": [],
+    "checked": "2026-12-03T12:22+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -7653,7 +7671,16 @@
    "cover": "pa0312-in-5a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/02_December_2026/pa0312-in-5a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: Hampi's Stone Chariot\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Hampi's Stone Chariot | 2 December 2026\nThe questions went live at 2 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 3:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #MCQ #GS1",
-   "answer": "✅ The Concept: (a) The Stone Chariot of Hampi\n🎯 The UPSC Prep-Check: (b) Only two\n🏆 The UPSC Expert: (d) III only"
+   "answer": "✅ The Concept: (a) The Stone Chariot of Hampi\n🎯 The UPSC Prep-Check: (b) Only two\n🏆 The UPSC Expert: (d) III only",
+   "sync": {
+    "result": "FAIL",
+    "md5": "22c74879287184cc1fa7631b5ce0d894",
+    "why": [
+     "T3 Q6: line missing in the voice: \"और इस बार हमें वो चुनने हैं जो सही नहीं हैं। सही जवाब है ऑप्\"",
+     "T2 the clip's audio matches only 71% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-03T12:22+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -7705,7 +7732,13 @@
    "cover": "pa0312-in-5c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/02_December_2026/pa0312-in-5c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: Hampi's Stone Chariot\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Hampi's Stone Chariot | 2 December 2026\nThe concept behind the 2 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 5.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS1",
-   "next_tag": "Next Question Tests your Knowledge on Patent evaluation at 4 PM"
+   "next_tag": "Next Question Tests your Knowledge on Patent evaluation at 4 PM",
+   "sync": {
+    "result": "PASS",
+    "md5": "12330da24afbf4d0e608aeb4f22ac813",
+    "why": [],
+    "checked": "2026-12-03T12:22+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -7829,7 +7862,16 @@
    ],
    "caption": "✅ GS-I MCQ answers explained – all 3 levels: Hampi's Stone Chariot\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Hampi's Stone Chariot | 2 December 2026\nThe questions went live at 2 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 3:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "answer": "✅ The Concept: (a) The Stone Chariot of Hampi\n🎯 The UPSC Prep-Check: (b) Only two\n🏆 The UPSC Expert: (d) III only",
-   "title": "GS-I | MCQs Explained (3 levels) – Hampi's Stone Chariot | 2 December 2026"
+   "title": "GS-I | MCQs Explained (3 levels) – Hampi's Stone Chariot | 2 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "22c74879287184cc1fa7631b5ce0d894",
+    "why": [
+     "T3 Q6: line missing in the voice: \"और इस बार हमें वो चुनने हैं जो सही नहीं हैं। सही जवाब है ऑप्\"",
+     "T2 the clip's audio matches only 71% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-03T12:22+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -7880,7 +7922,13 @@
    ],
    "caption": "💡 The concept behind the GS-I MCQ: Hampi's Stone Chariot\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Hampi's Stone Chariot | 2 December 2026\nThe concept behind the 2 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 5.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Patent evaluation at 4 PM",
-   "title": "GS-I | Concept – Hampi's Stone Chariot | 2 December 2026"
+   "title": "GS-I | Concept – Hampi's Stone Chariot | 2 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "12330da24afbf4d0e608aeb4f22ac813",
+    "why": [],
+    "checked": "2026-12-03T12:22+05:30"
+   }
   },
   {
    "kind": "photo",
@@ -8045,7 +8093,16 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "23384a326095196a4a55a6206d8174d9",
+    "why": [
+     "T3 Q6: line missing in the voice: \"और इस बार हमें वो चुनने हैं जो सही नहीं हैं। सही जवाब है ऑप्\"",
+     "T2 the clip's audio matches only 71% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-03T12:22+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -8114,7 +8171,13 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "725b1ff17da3656b7a34fbdbb39c99f4",
+    "why": [],
+    "checked": "2026-12-03T12:22+05:30"
+   }
   },
   {
    "platform": "instagram",
