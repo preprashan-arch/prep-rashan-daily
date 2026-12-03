@@ -882,6 +882,12 @@
    "via": "old",
    "time": "2026-12-03T13:42:00+05:30",
    "tries": 0
+  },
+  "pa0312-yo-2q": {
+   "status": "error",
+   "error": "download checksum mismatch",
+   "tries": 2,
+   "time": "2026-12-03T13:42:00+05:30"
   }
  },
  "links": {
