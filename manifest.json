@@ -759,12 +759,10 @@
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/02_December_2026/pa0312-in-4q_cover_B1.jpg",
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "ab50c1eebdcc9e48dc07ccd89e588af6",
-    "why": [
-     "T2 Q51: the clip ends 0.4s before the voice finishes \"the chain of command. तो ये थे आज के इक्यावन सवाल।\""
-    ],
-    "checked": "2026-12-03T13:28+05:30"
+    "why": [],
+    "checked": "2026-12-03T13:29+05:30"
    }
   },
   {
