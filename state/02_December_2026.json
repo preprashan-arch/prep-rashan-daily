@@ -899,6 +899,13 @@
    "error": "download checksum mismatch",
    "tries": 2,
    "time": "2026-12-03T13:42:00+05:30"
+  },
+  "tg-links-ppt": {
+   "status": "done",
+   "id": 1610,
+   "url": "https://t.me/Prep_Rashan/1610",
+   "time": "2026-12-03T13:46+05:30",
+   "tries": 0
   }
  },
  "links": {
