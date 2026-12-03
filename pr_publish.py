@@ -11,11 +11,15 @@ RAWBASE = "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/"
 PAGE_ID = "1465479556641770"; TG_CHAT = "@Prep_Rashan"; TG_LINK = "https://t.me/Prep_Rashan"
 YT_CHANNEL = "https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ"
 _MAN = {}
+MAN_TTL = 60          # owner's yes, 3 Dec 2026 15:01: the manifest is re-read for every post (a copy older than 60 s is
+                      # never used) – on 3 Dec a 10:27 copy kept in the workbench made a re-cut clip fail "download checksum mismatch"
 
 def manifest(file):
-    if file not in _MAN:
-        _MAN[file] = json.loads(urllib.request.urlopen(RAWBASE + f"d/{file}/manifest.json?t={int(time.time())}", timeout=60).read())
-    return _MAN[file]
+    t, m = _MAN.get(file, (0, None))
+    if m is None or time.time() - t > MAN_TTL:
+        m = json.loads(urllib.request.urlopen(RAWBASE + f"d/{file}/manifest.json?t={int(time.time())}", timeout=60).read())
+        _MAN[file] = (time.time(), m)
+    return m
 
 def item(file, pid):
     x = next(x for x in manifest(file)["posts"] if x["id"] == pid)
