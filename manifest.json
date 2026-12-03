@@ -70,7 +70,18 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/02_December_2026/pa0312-in-1q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "fa663658243a32fa500d91b41152c10c",
+    "why": [
+     "T3 highlights vs voice off by up to 7.2s inside the clip"
+    ],
+    "checked": "2026-12-03T10:57+05:30",
+    "names": [
+     "Fifth"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -133,7 +144,18 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "fa663658243a32fa500d91b41152c10c",
+    "why": [
+     "T3 highlights vs voice off by up to 7.2s inside the clip"
+    ],
+    "checked": "2026-12-03T10:57+05:30",
+    "names": [
+     "Fifth"
+    ]
+   }
   },
   {
    "day": 1,
@@ -3432,7 +3454,18 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "1da78d4810d2960b5053942c045b1a85",
+    "why": [
+     "T3 highlights vs voice off by up to 7.2s inside the clip"
+    ],
+    "checked": "2026-12-03T10:57+05:30",
+    "names": [
+     "Fifth"
+    ]
+   }
   },
   {
    "platform": "youtube",
@@ -5416,7 +5449,15 @@
    "cover": "pa0312-in-1a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/02_December_2026/pa0312-in-1a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: Gaden Phodrang and India's Tibet connect\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Gaden Phodrang and India's Tibet connect | 2 December 2026\nThe questions went live at 6 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 7:30 AM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #MCQ #GS1",
-   "answer": "✅ The Concept: (c) Since 2011 it is a private trust for the Dalai Lama's spiritual work, apart from the elected body\n🎯 The UPSC Prep-Check: (b) II only\n🏆 The UPSC Expert: (c) Only three"
+   "answer": "✅ The Concept: (c) Since 2011 it is a private trust for the Dalai Lama's spiritual work, apart from the elected body\n🎯 The UPSC Prep-Check: (b) II only\n🏆 The UPSC Expert: (c) Only three",
+   "sync": {
+    "result": "FAIL",
+    "md5": "eb1791f5edf4130127b432035e60a1f4",
+    "why": [
+     "T2 the clip's audio matches only 72% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-03T10:57+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -5468,7 +5509,15 @@
    "cover": "pa0312-in-1c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/02_December_2026/pa0312-in-1c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: Gaden Phodrang\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Gaden Phodrang | 2 December 2026\nThe concept behind the 6 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 3.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS1",
-   "next_tag": "Next Question Tests your Knowledge on India–UAE relations at 8 AM"
+   "next_tag": "Next Question Tests your Knowledge on India–UAE relations at 8 AM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "92ad4eeb08a7ca447b86c89781e96735",
+    "why": [
+     "T3 highlights vs voice off by up to 1.4s inside the clip"
+    ],
+    "checked": "2026-12-03T10:57+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -5592,7 +5641,15 @@
    ],
    "caption": "✅ GS-I MCQ answers explained – all 3 levels: Gaden Phodrang and India's Tibet connect\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Gaden Phodrang and India's Tibet connect | 2 December 2026\nThe questions went live at 6 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 7:30 AM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "answer": "✅ The Concept: (c) Since 2011 it is a private trust for the Dalai Lama's spiritual work, apart from the elected body\n🎯 The UPSC Prep-Check: (b) II only\n🏆 The UPSC Expert: (c) Only three",
-   "title": "GS-I | MCQs Explained (3 levels) – Gaden Phodrang and India's Tibet connect | 2 December 2026"
+   "title": "GS-I | MCQs Explained (3 levels) – Gaden Phodrang and India's Tibet connect | 2 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "eb1791f5edf4130127b432035e60a1f4",
+    "why": [
+     "T2 the clip's audio matches only 72% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-03T10:57+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -5643,7 +5700,15 @@
    ],
    "caption": "💡 The concept behind the GS-I MCQ: Gaden Phodrang\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Gaden Phodrang | 2 December 2026\nThe concept behind the 6 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 3.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on India–UAE relations at 8 AM",
-   "title": "GS-I | Concept – Gaden Phodrang | 2 December 2026"
+   "title": "GS-I | Concept – Gaden Phodrang | 2 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "92ad4eeb08a7ca447b86c89781e96735",
+    "why": [
+     "T3 highlights vs voice off by up to 1.4s inside the clip"
+    ],
+    "checked": "2026-12-03T10:57+05:30"
+   }
   },
   {
    "kind": "photo",
@@ -5808,7 +5873,15 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "4430560216a3610292bc5e0faf35b4cc",
+    "why": [
+     "T2 the clip's audio matches only 72% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-03T10:57+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -5877,7 +5950,15 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "573e5ca2a9ac008c0e056dd351f3808a",
+    "why": [
+     "T3 highlights vs voice off by up to 1.4s inside the clip"
+    ],
+    "checked": "2026-12-03T10:57+05:30"
+   }
   },
   {
    "platform": "instagram",
