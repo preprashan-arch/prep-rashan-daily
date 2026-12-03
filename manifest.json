@@ -1781,13 +1781,13 @@
    "v51_publish": "05:30",
    "sync": {
     "result": "FAIL",
-    "md5": "6ef972048937fe9e2093728ee82a9432",
+    "md5": "ebc64b4b3a121cdedd0fe13add3ae21f",
     "why": [
-     "T0 MISSING voice 2406.4s: \"सत्तावन point सात percent at चार point दो शून्य dollar a day, Gini अट्\" (heard 43%)",
-     "T0 MISSING voice 2414.7s: \"सोलह point एक percent at चार point दो शून्य dollar a day, Gini तेईस po\" (heard 45%)",
-     "T1 voice vs slide 390.1s off by +226.1s: \"Prelims, in English: No direct PYQ, nearest:\""
+     "T0 MISSING voice 498.6s: \"और East India Company के ख़िलाफ़ उनका resistance फिर चर्चा में आया। Fi\" (heard 12%)",
+     "T0 MISSING voice 503.5s: \"सत्रह सौ इकसठ, यानी born। सत्रह सौ अट्ठानवे, यानी tribute clash। सत्रह\" (heard 0%)",
+     "T0 MISSING voice 2406.4s: \"सत्तावन point सात percent at चार point दो शून्य dollar a day, Gini अट्\" (heard 34%)"
     ],
-    "checked": "2026-12-03T10:50+05:30"
+    "checked": "2026-12-03T11:53+05:30"
    }
   },
   {
@@ -2298,12 +2298,10 @@
    "v51": true,
    "v51_publish": "10:00",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "2262c4c851a0c3b388201b59b7794e92",
-    "why": [
-     "T1 voice vs slide 22.9s off by +6.3s: \"The allotment of a bungalow in New दिल्ली to the ग\""
-    ],
-    "checked": "2026-12-03T10:50+05:30"
+    "why": [],
+    "checked": "2026-12-03T11:53+05:30"
    }
   },
   {
@@ -2873,7 +2871,7 @@
      "T0 MISSING voice 966.5s: \"UAE में लगभग चार point तीन million Indians रहते हैं, सबसे बड़ा expatri\" (heard 43%)",
      "T0 MISSING voice 1667.6s: \"और गिनना है कि कितनी rows पूरी तरह सही हैं। सही जवाब है ऑप्शन बी,\" (heard 12%)"
     ],
-    "checked": "2026-12-03T10:50+05:30"
+    "checked": "2026-12-03T11:53+05:30"
    }
   },
   {
