@@ -901,14 +901,15 @@
    "processing": "succeeded"
   },
   "pa0312-yo-2q": {
-   "status": "processing",
+   "status": "done",
    "error": "download checksum mismatch",
    "tries": 2,
-   "time": "2026-12-03T14:07:30+05:30",
+   "time": "2026-12-03T14:42:00+05:30",
    "id": "LETNbIYBY2M",
    "url": "https://youtu.be/LETNbIYBY2M",
    "uploaded": "2026-12-03T14:07+05:30",
-   "via": "old"
+   "via": "old",
+   "processing": "succeeded"
   },
   "tg-links-ppt": {
    "status": "done",
