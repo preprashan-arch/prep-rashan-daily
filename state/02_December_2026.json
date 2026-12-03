@@ -1349,7 +1349,9 @@
    "id": "17984505711133669",
    "url": "https://www.instagram.com/reel/DgfQWXtBE8T/",
    "time": "2026-12-03T19:08:45+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0312-te-7c": {
    "status": "done",
