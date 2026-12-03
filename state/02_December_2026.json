@@ -457,7 +457,7 @@
    "lang": "hi"
   },
   "d2-yo-066": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-03T12:52+05:30",
    "id": "1I5JRClIkFQ",
@@ -465,7 +465,9 @@
    "uploaded": "2026-12-03T12:52+05:30",
    "thumb": "set",
    "scheduled": "2026-12-03T20:55+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "ci0312-yo-16": {
    "status": "done",
