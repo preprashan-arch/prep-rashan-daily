@@ -9361,12 +9361,10 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "24f25d1ef2e96ab085b21340a22fc6e0",
-    "why": [
-     "T2 the clip's audio matches only 77% of its source span (wrong cut/offset?)"
-    ],
-    "checked": "2026-12-03T13:28+05:30"
+    "why": [],
+    "checked": "2026-12-03T13:29+05:30"
    }
   },
   {
