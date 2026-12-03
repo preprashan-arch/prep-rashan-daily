@@ -9901,13 +9901,10 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "ed944e7668808a61ce3e320388152a0a",
-    "why": [
-     "T3 highlights vs voice off by up to 228.3s inside the clip",
-     "T2 the clip's audio matches only 79% of its source span (wrong cut/offset?)"
-    ],
-    "checked": "2026-12-03T12:43+05:30"
+    "why": [],
+    "checked": "2026-12-03T12:44+05:30"
    }
   }
  ],
