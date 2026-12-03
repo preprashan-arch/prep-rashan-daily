@@ -1,0 +1,677 @@
+{
+ "edition": "2 December 2026",
+ "file": "02_December_2026",
+ "date": "3 December 2026",
+ "items": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "topic": "hampi",
+   "case": false,
+   "q": "Discuss the distinctive features of Vijayanagara temple architecture with suitable examples from Hampi.",
+   "decode": {
+    "directive": "Discuss – bring out the features with reasons and examples",
+    "demands": [
+     "1. The distinctive features of Vijayanagara temple architecture",
+     "2. Suitable examples from Hampi"
+    ],
+    "limiters": "Vijayanagara period; temple architecture; examples from Hampi",
+    "skeleton": "Intro: the Vijayanagara style → Body: (a) plan and form (b) carving and sculpture, with Hampi examples → Conclusion: legacy"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "From the 14th to the 16th century, the Vijayanagara empire carried the Dravidian temple tradition to a grand, ornate climax. Its capital, Hampi in Karnataka, is a UNESCO World Heritage Site, inscribed in 1986."
+    ],
+    [
+     "Plan and form",
+     "• Large walled complexes with towering gateway towers (gopurams) on the main axes.\n• Many halls inside one courtyard – a kalyana mandapa for the divine marriage and separate shrines for the goddess.\n• Hard local granite used on a vast scale."
+    ],
+    [
+     "Carving and sculpture",
+     "• Composite pillars with rearing horses and mythical yalis.\n• The Vijaya Vittala Temple's Stone Chariot, a Garuda shrine of Krishnadevaraya's reign, has interlocking granite blocks and four carved wheels.\n• Friezes of battles, dancers and epics, as on the Hazara Rama Temple.\n• The Vittala Temple's slender pillars are famed as 'musical pillars'."
+    ],
+    [
+     "Conclusion",
+     "Vijayanagara temples joined scale, ritual and narrative art, and shaped the later Nayaka temples of the south."
+    ]
+   ],
+   "check": [
+    "Both demands – features and Hampi examples – answered",
+    "Evidence: gopurams, kalyana mandapa, composite pillars, the Stone Chariot",
+    "Plan and carving kept apart under sub-headings",
+    "Conclusion shows the legacy"
+   ],
+   "narr": {
+    "q": "पहला question, GS paper एक से, दस marks का, एक सौ पचास words. Discuss the distinctive features of Vijayanagara temple architecture with suitable examples from Hampi.",
+    "decode": "इस question को decode करते हैं। Directive word है discuss, यानी features को reasons और examples के साथ सामने रखना है। दो demands हैं। पहली, विजयनगर temple architecture की ख़ास बातें। दूसरी, हम्पी से suitable examples। Limiter है विजयनगर काल और temple architecture।",
+    "a": [
+     "Introduction में बताते हैं कि विजयनगर empire ने चौदहवीं से सोलहवीं सदी में द्रविड़ temple tradition को भव्य और सजावटी चरम तक पहुँचाया, और उसकी राजधानी हम्पी उन्नीस सौ छियासी से UNESCO World Heritage Site है।",
+     "पहली sub heading में plan और form है। बड़े दीवारों वाले complexes, मुख्य दिशाओं पर ऊँचे गोपुरम, एक ही आँगन में कई mandapa, जैसे divine marriage के लिए कल्याण मंडप और देवी के अलग shrine, और बड़े पैमाने पर granite का इस्तेमाल।",
+     "दूसरी sub heading में नक्काशी है। Composite pillars पर उछलते घोड़े और याली हैं। विजय विट्ठल temple का Stone Chariot कृष्णदेवराय के समय का गरुड़ shrine है, जिसमें granite के जुड़े blocks और चार नक्काशीदार पहिए हैं। हज़ारा राम temple पर युद्ध और महाकाव्यों के friezes हैं, और विट्ठल temple के pillars musical pillars कहलाते हैं।",
+     "Conclusion में legacy है। विजयनगर temples ने scale, ritual और narrative art को जोड़ा, और दक्षिण के बाद के नायक temples को आकार दिया।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Features और हम्पी के examples, दोनों demands पूरी हुईं या नहीं। Evidence में गोपुरम, कल्याण मंडप, composite pillars और Stone Chariot हैं या नहीं। Plan और नक्काशी अलग sub headings में हैं या नहीं।"
+   },
+   "word_count": 140
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "topic": "kattabomman",
+   "case": false,
+   "q": "The Polygar uprisings in south India were as much a defence of local privilege as a resistance to colonial rule. Critically examine.",
+   "decode": {
+    "directive": "Critically examine – test both sides of the statement and give a balanced judgement",
+    "demands": [
+     "1. The uprisings as a defence of local privilege",
+     "2. The uprisings as resistance to colonial rule",
+     "3. A balanced verdict"
+    ],
+    "limiters": "South India; the Polygar uprisings of the late 18th and early 19th centuries",
+    "skeleton": "Intro: the Poligar system → Body: (a) local privilege (b) anti-colonial resistance (c) assessment → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Poligars (Palaiyakkarars) were military chiefs who held palaiyams, a system that began under Vijayanagara and was given a formal shape by the Madurai Nayakas. They kept armies, collected revenue and gave justice."
+    ],
+    [
+     "A defence of local privilege",
+     "• The East India Company's demand for tribute struck at the Poligars' revenue and authority.\n• Veerapandiya Kattabomman of Panchalankurichi refused to pay during a drought; his clash with Collector Jackson in 1798 was over tribute and status.\n• The chiefs fought to keep forts, armies and the right to rule their own territories."
+    ],
+    [
+     "Resistance to colonial rule",
+     "• The revolts openly challenged the Company's claim to sovereign power.\n• Kattabomman allied with other Poligars and the Marudhu Pandiyar of Sivaganga; the First Polygar War broke out in 1799.\n• After his hanging at Kayathar on 16 October 1799, the Second Polygar War of 1800–1801 spread wider and appealed to people beyond one chiefdom."
+    ],
+    [
+     "Assessment",
+     "• The motive began with privilege: tribute, forts and local power.\n• The scale, alliances and harsh suppression gave the revolts an anti-colonial meaning.\n• They lacked a common programme, a modern idea of the nation, and support across all regions."
+    ],
+    [
+     "Conclusion",
+     "The Polygar uprisings were a defence of local power that grew into one of the earliest armed challenges to Company rule. Both readings hold, and their memory later fed regional pride in the freedom struggle."
+    ]
+   ],
+   "check": [
+    "All three demands – privilege, resistance and a verdict – answered",
+    "Evidence: palaiyams, the 1798 clash, the wars of 1799 and 1800–1801, the Marudhu alliance",
+    "Balanced judgement, not a one-sided answer",
+    "Conclusion links to the later freedom struggle"
+   ],
+   "narr": {
+    "q": "दूसरा question, GS paper एक से, पंद्रह marks का, दो सौ पचास words. The Polygar uprisings in south India were as much a defence of local privilege as a resistance to colonial rule. Critically examine.",
+    "decode": "इस question को decode करते हैं। ये statement वाला question है, directive word है critically examine, यानी statement के दोनों पहलू परखने हैं और balanced judgement देना है। तीन demands हैं। पहली, uprisings local privilege की रक्षा कैसे थीं। दूसरी, colonial rule के ख़िलाफ़ resistance कैसे थीं। तीसरी, balanced verdict।",
+    "a": [
+     "Introduction में बताते हैं कि पोलिगार, यानी पलैयक्कारर, पलैयम रखने वाले military chiefs थे। ये व्यवस्था विजयनगर में शुरू हुई और मदुरै के नायकों ने इसे formal रूप दिया। वो army रखते थे, revenue लेते थे और न्याय करते थे।",
+     "पहली sub heading में privilege वाला पहलू है। Company की tribute की माँग पोलिगारों की आमदनी और authority पर चोट थी। पांचालंकुरिची के वीरपांडिया कट्टबोम्मन ने सूखे में tribute देने से मना किया, और सत्रह सौ अट्ठानवे में Collector Jackson से उनका टकराव tribute और status को लेकर था। Chiefs अपने किले, army और इलाक़े पर राज बचाने के लिए लड़े।",
+     "दूसरी sub heading में resistance वाला पहलू है। Revolts ने Company के sovereign power के दावे को खुली चुनौती दी। कट्टबोम्मन ने दूसरे पोलिगारों और शिवगंगा के मरुदु पांडियार से alliance की, और सत्रह सौ निन्यानवे में पहला Polygar War हुआ। सोलह October सत्रह सौ निन्यानवे को कयातार में उनकी फाँसी के बाद अठारह सौ से अठारह सौ एक का दूसरा Polygar War और फैला, और एक chiefdom से आगे लोगों तक पहुँचा।",
+     "Assessment में दोनों को तौलते हैं। शुरुआत privilege से थी, यानी tribute, किले और local power। पर scale, alliances और कड़े दमन ने इन्हें anti colonial अर्थ दिया। कमी ये थी कि कोई common programme, nation का modern idea, और सभी regions का support नहीं था।",
+     "Conclusion में बात पूरी होती है। Polygar uprisings local power की रक्षा से शुरू होकर Company rule को सबसे पहली armed चुनौतियों में से एक बनीं। दोनों readings सही हैं, और इनकी याद ने बाद में freedom struggle में regional pride को बल दिया।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands, privilege, resistance और verdict, answer हुईं या नहीं। Evidence में पलैयम, सत्रह सौ अट्ठानवे का टकराव, सत्रह सौ निन्यानवे और अठारह सौ से अठारह सौ एक के wars, और मरुदु alliance हैं या नहीं। Judgement balanced है या नहीं।"
+   },
+   "word_count": 209
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "amendbill",
+   "case": false,
+   "q": "What role do the States play in amending the Constitution of India? Examine whether the present procedure adequately protects the federal character of the Constitution.",
+   "decode": {
+    "directive": "Examine – look into the procedure with evidence and reach a reasoned view",
+    "demands": [
+     "1. The role of the States in amending the Constitution",
+     "2. Whether the procedure adequately protects federalism"
+    ],
+    "limiters": "Article 368; the federal provisions; India",
+    "skeleton": "Intro: Article 368 → Body: (a) the States' role (b) strengths of the procedure (c) its gaps → way forward → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Article 368 lets Parliament amend the Constitution by a special majority in each House. When an amendment touches the federal structure, it must also be ratified by the legislatures of at least half the States."
+    ],
+    [
+     "The role of the States",
+     "• Ratification by simple majority for federal provisions – such as the election of the President, the distribution of legislative powers, the Seventh Schedule, the High Courts and the representation of States in Parliament.\n• States cannot start an amendment of the Constitution.\n• Most other amendments need only Parliament, with no role for the States."
+    ],
+    [
+     "How far federalism is protected",
+     "• Strength: core federal features cannot change without the States' consent.\n• Strength: the basic structure doctrine (Kesavananda Bharati, 1973) and federalism as a basic feature (S.R. Bommai, 1994) set outer limits through the Supreme Court.\n• Gap: ratification by half the States lets the other half be overruled.\n• Gap: there is no time limit for ratification and no formal consultation of the States before a Bill is introduced.\n• Gap: the boundaries and names of States can be changed by an ordinary law under Articles 3 and 4."
+    ],
+    [
+     "Way forward",
+     "• Consult the States through the Inter-State Council before federal amendments are introduced.\n• Fix a time frame for ratification and publish the States' views."
+    ],
+    [
+     "Conclusion",
+     "The procedure gives the States a real but limited voice. Wider consultation would strengthen cooperative federalism without making the Constitution rigid."
+    ]
+   ],
+   "check": [
+    "Both demands – the States' role and its adequacy – answered",
+    "Evidence: Article 368, the federal list, Kesavananda Bharati, S.R. Bommai",
+    "Strengths and gaps both shown",
+    "Way forward is specific: Inter-State Council, time frame"
+   ],
+   "narr": {
+    "q": "तीसरा question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. What role do the States play in amending the Constitution of India? Examine whether the present procedure adequately protects the federal character of the Constitution.",
+    "decode": "इस question को decode करते हैं। ये direct question है, directive word है examine। दो demands हैं। पहली, Constitution amend करने में States का role क्या है। दूसरी, क्या मौजूदा procedure federal character की पर्याप्त रक्षा करता है। Limiter है article तीन सौ अड़सठ और federal provisions।",
+    "a": [
+     "Introduction में article तीन सौ अड़सठ से शुरू करते हैं। Parliament हर House में special majority से Constitution amend करती है, और जब amendment federal structure को छूता है, तो कम से कम आधे States की legislatures का ratification भी चाहिए।",
+     "पहली sub heading में States का role है। Federal provisions पर simple majority से ratification, जैसे President का election, legislative powers का बँटवारा, Seventh Schedule, High Courts और Parliament में States का representation। States amendment शुरू नहीं कर सकते, और बाक़ी ज़्यादातर amendments सिर्फ़ Parliament से होते हैं।",
+     "दूसरी sub heading में दोनों पहलू हैं। ताक़त ये कि core federal features States की सहमति के बिना नहीं बदलते, और केशवानंद भारती उन्नीस सौ तिहत्तर का basic structure doctrine, और एस आर बोम्मई उन्नीस सौ चौरानवे में federalism को basic feature मानना, Supreme Court के ज़रिए सीमा तय करते हैं। कमी ये कि आधे States का ratification बाक़ी आधे को overrule कर सकता है, ratification की कोई time limit नहीं, और Bill से पहले States से formal सलाह नहीं होती। साथ ही article तीन और चार के तहत States की सीमा और नाम एक ordinary law से बदले जा सकते हैं।",
+     "Way forward में federal amendments से पहले Inter State Council के ज़रिए States से सलाह, और ratification के लिए time frame के साथ States के views सार्वजनिक करना।",
+     "Conclusion में बात पूरी होती है। Procedure States को असली पर सीमित आवाज़ देता है, और ज़्यादा consultation Constitution को rigid बनाए बिना cooperative federalism को मज़बूत करेगा।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। States का role और उसकी adequacy, दोनों demands answer हुईं या नहीं। Evidence में article तीन सौ अड़सठ, federal list, केशवानंद भारती और बोम्मई हैं या नहीं। ताक़त और कमी दोनों दिखीं या नहीं, और way forward specific है या नहीं।"
+   },
+   "word_count": 217
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "uae",
+   "case": false,
+   "q": "How have trade, remittances and energy security shaped India's partnership with the UAE? Discuss the challenges in meeting the bilateral trade target set for 2032.",
+   "decode": {
+    "directive": "Discuss – show how each pillar shaped the ties, then the challenges",
+    "demands": [
+     "1. How trade, remittances and energy shaped the partnership",
+     "2. Challenges in reaching the 2032 trade target"
+    ],
+    "limiters": "India–UAE; trade, remittances and energy only; the 2032 target",
+    "skeleton": "Intro: the scale of ties → Body: (a) the three pillars (b) challenges → Conclusion: way ahead"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "India–UAE trade reached $101.25 billion in FY 2025–26, and both sides aim at $200 billion by 2032."
+    ],
+    [
+     "Three pillars",
+     "• Trade: the UAE ranks third among India's trading partners and second among its export markets; the CEPA and the BIT support it.\n• Remittances: about 4.3 million Indians live there, sending 19.2% of India's remittances.\n• Energy: steady crude oil and LNG, and up to 30 million barrels of UAE crude in India's strategic reserves."
+    ],
+    [
+     "Challenges",
+     "• Trade rests on a few items such as petroleum products and gems.\n• Non-tariff barriers and standards can slow new exports.\n• Oil-price swings change trade values.\n• Settling more trade through local currencies (LCSS) and linked payment systems needs wider use."
+    ],
+    [
+     "Conclusion",
+     "Diversifying into clean energy, food, start-ups and supply chains can turn a strong partnership into the $200-billion goal."
+    ]
+   ],
+   "check": [
+    "Both demands – the three pillars and the challenges – answered",
+    "Evidence: $101.25 billion, $200 billion by 2032, 4.3 million, 19.2%, 30 million barrels",
+    "Each pillar linked to the partnership",
+    "Conclusion gives the way ahead"
+   ],
+   "narr": {
+    "q": "चौथा question, GS paper दो से, दस marks का, एक सौ पचास words. How have trade, remittances and energy security shaped India partnership with the UAE? Discuss the challenges in meeting the bilateral trade target set for twenty thirty two.",
+    "decode": "इस question को decode करते हैं। Directive word है discuss। दो demands हैं। पहली, trade, remittances और energy ने India UAE partnership को कैसे आकार दिया। दूसरी, दो हज़ार बत्तीस के trade target तक पहुँचने की challenges। Limiter है सिर्फ़ ये तीन pillars और दो हज़ार बत्तीस का target।",
+    "a": [
+     "Introduction में scale बताते हैं। FY दो हज़ार पच्चीस छब्बीस में India UAE trade एक सौ एक point दो पाँच billion dollar पहुँचा, और दोनों का लक्ष्य दो हज़ार बत्तीस तक दो सौ billion dollar है।",
+     "पहली sub heading में तीन pillars हैं। Trade में UAE, India के trading partners में तीसरे और export markets में दूसरे नंबर पर है, और CEPA और BIT इसे सहारा देते हैं। Remittances में वहाँ लगभग चार point तीन million Indians हैं, जो India के उन्नीस point दो percent remittances भेजते हैं। Energy में crude oil और LNG की steady supply, और India के strategic reserves में तीस million barrels तक UAE का crude।",
+     "दूसरी sub heading में challenges हैं। Trade कुछ items पर टिका है, जैसे petroleum products और gems। Non tariff barriers और standards नए exports को धीमा कर सकते हैं। Oil prices के उतार चढ़ाव trade values बदल देते हैं। Local currency settlement, यानी LCSS, और linked payment systems का इस्तेमाल और बढ़ना चाहिए।",
+     "Conclusion में way ahead है। Clean energy, food, start ups और supply chains में diversification इस मज़बूत partnership को दो सौ billion dollar के लक्ष्य तक ले जा सकता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों pillars और challenges, दोनों demands answer हुईं या नहीं। Evidence में एक सौ एक point दो पाँच और दो सौ billion, चार point तीन million, उन्नीस point दो percent और तीस million barrels हैं या नहीं। हर pillar partnership से जुड़ा या नहीं।"
+   },
+   "word_count": 127
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "hdr",
+   "case": false,
+   "q": "Entry into the 'high human development' category does not by itself mean equitable development. Comment with reference to India's Inequality-adjusted HDI.",
+   "decode": {
+    "directive": "Comment – give a reasoned opinion on the statement with evidence",
+    "demands": [
+     "1. What India's entry into the 'high' category shows",
+     "2. What the Inequality-adjusted HDI reveals about equity"
+    ],
+    "limiters": "India; HDR 2026; HDI and IHDI",
+    "skeleton": "Intro: India's HDI 0.700 → Body: (a) the gain (b) the inequality gap → Conclusion: policy focus"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The UNDP's Human Development Report 2026 places India in the 'high' human development category for the first time, with an HDI of 0.700 and a rank of 127 of 193."
+    ],
+    [
+     "What the gain shows",
+     "• HDI rose from 0.632 in 2015 to 0.700.\n• Life expectancy is 72.5 years; expected schooling is 13 years.\n• Gross national income per head is $10,332 (PPP)."
+    ],
+    [
+     "What the IHDI reveals",
+     "• India's IHDI is 0.490 – about 30% of the HDI value is lost to inequality.\n• Mean years of schooling are only 7.3, and the Gender Inequality Index rank is 106.\n• Gaps between regions, castes, genders and rural and urban areas pull the average down.\n• India's HDI is still well below the world average of 0.764."
+    ],
+    [
+     "Conclusion",
+     "The 'high' tag measures the average; equity needs better learning, health access and women's work, so that the IHDI rises with the HDI."
+    ]
+   ],
+   "check": [
+    "Both demands – the gain and the inequality gap – answered",
+    "Evidence: 0.700, 127 of 193, 0.632 in 2015, IHDI 0.490, GII rank 106",
+    "A reasoned opinion, not only figures",
+    "Conclusion names the policy focus"
+   ],
+   "narr": {
+    "q": "पाँचवाँ question, GS paper दो से, दस marks का, एक सौ पचास words. Entry into the high human development category does not by itself mean equitable development. Comment with reference to India Inequality adjusted HDI.",
+    "decode": "इस question को decode करते हैं। ये statement वाला question है, directive word है comment, यानी evidence के साथ reasoned opinion देनी है। दो demands हैं। पहली, high category में आना क्या दिखाता है। दूसरी, Inequality adjusted HDI equity के बारे में क्या बताता है।",
+    "a": [
+     "Introduction में बताते हैं कि UNDP की Human Development Report दो हज़ार छब्बीस ने India को पहली बार high human development category में रखा, HDI शून्य point सात शून्य शून्य और एक सौ तिरानवे में एक सौ सत्ताईस rank के साथ।",
+     "पहली sub heading में progress है। HDI दो हज़ार पंद्रह के शून्य point छह तीन दो से बढ़कर शून्य point सात शून्य शून्य हुआ। Life expectancy बहत्तर point पाँच years और expected schooling तेरह years है, और per head income दस हज़ार तीन सौ बत्तीस dollar PPP है।",
+     "दूसरी sub heading में IHDI की तस्वीर है। India का IHDI शून्य point चार नौ शून्य है, यानी HDI की लगभग तीस percent value inequality में चली जाती है। Mean schooling सिर्फ़ सात point तीन years है और Gender Inequality Index में rank एक सौ छह है। Regions, castes, genders और गाँव शहर के gaps average को नीचे खींचते हैं, और India का HDI अब भी world average शून्य point सात छह चार से काफ़ी नीचे है।",
+     "Conclusion में policy focus है। High का tag average को नापता है, equity के लिए बेहतर learning, health access और women के काम पर ध्यान चाहिए, ताकि IHDI भी HDI के साथ बढ़े।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Progress और inequality gap, दोनों demands answer हुईं या नहीं। Evidence में शून्य point सात शून्य शून्य, एक सौ तिरानवे में एक सौ सत्ताईस, दो हज़ार पंद्रह का शून्य point छह तीन दो, IHDI शून्य point चार नौ शून्य और GII rank एक सौ छह हैं या नहीं। Opinion reasoned है या सिर्फ़ figures।"
+   },
+   "word_count": 134
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "pmdhara",
+   "case": false,
+   "q": "Why are intra-State transmission and grid-scale battery storage critical for India's renewable energy goals? Examine the design of the PM-DHARA Scheme and the challenges in its implementation.",
+   "decode": {
+    "directive": "Examine – explain the need, set out the scheme's design and test it against the challenges",
+    "demands": [
+     "1. Why transmission and storage are critical",
+     "2. The design of the PM-DHARA Scheme",
+     "3. Challenges in implementation"
+    ],
+    "limiters": "India; renewable energy goals; PM-DHARA",
+    "skeleton": "Intro: the evacuation gap → Body: (a) the need (b) the design (c) the challenges → way forward → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "India aims at 500 GW of non-fossil capacity by 2030, but power from solar and wind is wasted when lines are congested or the sun sets. With ₹1,86,405 crore set aside, the PM-DHARA Scheme targets this gap."
+    ],
+    [
+     "Why they are critical",
+     "• Intra-State lines carry renewable power from remote sites to the grid and cut curtailment.\n• Batteries store daytime solar power for the evening peak.\n• Both keep the grid stable as the renewable share rises."
+    ],
+    [
+     "Design of the scheme",
+     "• Led by MNRE with the Ministry of Power; State Transmission Utilities implement it.\n• Of the money, ₹1,36,378 crore goes to intra-State lines under Green Energy Corridor Phase-III, and ₹50,000 crore to grid-scale batteries.\n• Targets: evacuate 135 GW and add 50 GWh of storage by FY 2032–33.\n• New lines through tariff-based competitive bidding (TBCB) on a BOOM basis; ₹54,082 crore of central support keeps tariffs low."
+    ],
+    [
+     "Challenges",
+     "• Right of way and land for new lines.\n• Weak finances of State utilities and distribution companies.\n• Import dependence for battery cells and minerals.\n• Uneven capacity of States to plan and execute.\n• Battery costs, and rules for safety and recycling."
+    ],
+    [
+     "Way forward and conclusion",
+     "• Fast-track right-of-way rules, domestic cell manufacturing and timely payments to utilities.\nWires and batteries are the missing link; delivered well, PM-DHARA can turn clean capacity into clean supply."
+    ]
+   ],
+   "check": [
+    "All three demands – need, design and challenges – answered",
+    "Evidence: 500 GW by 2030, ₹1,86,405 crore, ₹1,36,378 crore, ₹50,000 crore, 135 GW, 50 GWh",
+    "The scheme's design tested against real challenges",
+    "Way forward is specific"
+   ],
+   "narr": {
+    "q": "छठा question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. Why are intra State transmission and grid scale battery storage critical for India renewable energy goals? Examine the design of the PM DHARA Scheme and the challenges in its implementation.",
+    "decode": "इस question को decode करते हैं। Directive word है examine। तीन demands हैं। पहली, intra State transmission और battery storage क्यों ज़रूरी हैं। दूसरी, PM DHARA Scheme का design। तीसरी, implementation की challenges।",
+    "a": [
+     "Introduction में gap दिखाते हैं। India का लक्ष्य दो हज़ार तीस तक पाँच सौ gigawatt non fossil capacity है, पर lines भरी हों या सूरज ढल जाए तो solar और wind की बिजली बर्बाद होती है। एक लाख छियासी हज़ार चार सौ पाँच करोड़ रुपये की PM DHARA Scheme इसी gap पर है।",
+     "पहली sub heading में ज़रूरत है। Intra State lines दूर की sites से बिजली grid तक ले जाती हैं और curtailment घटाती हैं। Batteries दिन की solar बिजली को शाम के peak के लिए रखती हैं। दोनों renewable share बढ़ने पर grid को stable रखते हैं।",
+     "दूसरी sub heading में design है। MNRE, Ministry of Power के साथ lead करता है और State Transmission Utilities इसे लागू करती हैं। एक लाख छत्तीस हज़ार तीन सौ अठहत्तर करोड़ रुपये Green Energy Corridor Phase three की transmission के लिए और पचास हज़ार करोड़ रुपये battery storage के लिए। लक्ष्य है FY दो हज़ार बत्तीस तैंतीस तक एक सौ पैंतीस gigawatt बिजली ले जाना और पचास gigawatt hour storage। नई lines TBCB से BOOM basis पर, और चौवन हज़ार बयासी करोड़ रुपये का central support tariffs कम रखता है।",
+     "तीसरी sub heading में challenges हैं। नई lines के लिए right of way और ज़मीन, State utilities और distribution companies की कमज़ोर finances, battery cells और minerals के लिए imports पर निर्भरता, States की planning की अलग अलग क्षमता, और battery की लागत के साथ safety और recycling के नियम।",
+     "Way forward में right of way rules तेज़ करना, देश में cell manufacturing और utilities को समय पर payment। Conclusion में बात पूरी होती है, wires और batteries missing link हैं, और ठीक से लागू हो तो PM DHARA clean capacity को clean supply में बदल सकती है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands, ज़रूरत, design और challenges, answer हुईं या नहीं। Evidence में पाँच सौ gigawatt, outlay की रक़में, एक सौ पैंतीस gigawatt और पचास gigawatt hour हैं या नहीं। Way forward specific है या नहीं।"
+   },
+   "word_count": 202
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "patents",
+   "case": false,
+   "q": "What is meant by the 'inventive step' in patent law? Explain how weak patent examination can hamper innovation in India, and suggest measures.",
+   "decode": {
+    "directive": "Explain – define the concept, show the cause-and-effect, then suggest measures",
+    "demands": [
+     "1. The meaning of 'inventive step'",
+     "2. How weak examination hampers innovation",
+     "3. Measures"
+    ],
+    "limiters": "India's patent system; examination quality",
+    "skeleton": "Intro: the patent test → Body: (a) inventive step (b) harm from weak grants (c) measures → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "A patent gives an exclusive right over an invention that shows novelty, an inventive step and industrial applicability, in return for disclosing it."
+    ],
+    [
+     "Inventive step",
+     "• Under the Patents Act, 1970, it means a technical advance or economic significance that is not obvious to a person skilled in the art.\n• It stops patents on routine or minor changes."
+    ],
+    [
+     "How weak examination hurts",
+     "• India granted about 80% of applications in 2023–24, against 55% at the European Patent Office.\n• About two-thirds of oppositions in one study succeeded – a sign of weak first grants.\n• Start-ups lose years and money in litigation, and patents over public digital tools like UPI can block legitimate use."
+    ],
+    [
+     "Measures",
+     "• Recruit technically qualified examiners, as the EAC-PM advised in 2022.\n• Quality audits and targets based on quality, not only disposal.\n• Better search tools and a stronger pre-grant opposition process."
+    ],
+    [
+     "Conclusion",
+     "Fewer but stronger patents build trust and reward real innovation."
+    ]
+   ],
+   "check": [
+    "All three demands – meaning, harm and measures – answered",
+    "Evidence: the Patents Act, 1970; 80% vs 55%; two-thirds of oppositions; EAC-PM 2022",
+    "Cause and effect shown",
+    "Measures are specific"
+   ],
+   "narr": {
+    "q": "सातवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. What is meant by the inventive step in patent law? Explain how weak patent examination can hamper innovation in India, and suggest measures.",
+    "decode": "इस question को decode करते हैं। Directive word है explain। तीन demands हैं। पहली, inventive step का अर्थ। दूसरी, कमज़ोर examination innovation को कैसे रोकता है। तीसरी, measures।",
+    "a": [
+     "Introduction में बताते हैं कि patent उस invention पर exclusive right देता है जिसमें novelty, inventive step और industrial applicability हो, और बदले में invention को disclose करना होता है।",
+     "पहली sub heading में अर्थ है। Patents Act उन्नीस सौ सत्तर के तहत inventive step यानी ऐसा technical advance या economic significance जो उस field के जानकार के लिए obvious न हो। ये routine या छोटे बदलावों पर patent रोकता है।",
+     "दूसरी sub heading में नुक़सान है। India ने दो हज़ार तेईस चौबीस में लगभग अस्सी percent applications grant कीं, जबकि European Patent Office ने पचपन percent। एक study में लगभग दो तिहाई oppositions सफल रहीं, जो कमज़ोर grants का संकेत है। Start ups सालों litigation में फँसते हैं, और UPI जैसे public digital tools पर patents सही इस्तेमाल रोक सकते हैं।",
+     "तीसरी sub heading में measures हैं। Technical qualification वाले examiners की भर्ती, जैसा EAC PM ने दो हज़ार बाईस में कहा, quality audits और सिर्फ़ disposal नहीं बल्कि quality पर targets, और बेहतर search tools के साथ मज़बूत pre grant opposition।",
+     "Conclusion में बात पूरी होती है। कम पर मज़बूत patents भरोसा बनाते हैं और असली innovation को इनाम देते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands, अर्थ, नुक़सान और measures, answer हुईं या नहीं। Evidence में Patents Act उन्नीस सौ सत्तर, अस्सी और पचपन percent, दो तिहाई oppositions और EAC PM दो हज़ार बाईस हैं या नहीं।"
+   },
+   "word_count": 143
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "poverty",
+   "case": false,
+   "q": "Examine the factors behind the decline in poverty in India between 2011 and 2023. What challenges remain in sustaining this decline?",
+   "decode": {
+    "directive": "Examine – identify the factors with evidence, then the challenges",
+    "demands": [
+     "1. Factors behind the decline in poverty",
+     "2. Challenges in sustaining it"
+    ],
+    "limiters": "India; 2011 to 2023; World Bank estimates",
+    "skeleton": "Intro: the scale of decline → Body: (a) factors (b) challenges → Conclusion: way ahead"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "World Bank estimates show extreme poverty ($3.00 a day) falling from 27.1% in 2011 to 2.6% in 2023; at $4.20 a day, about 49.6 crore people were lifted out."
+    ],
+    [
+     "Factors",
+     "• Rising spending: real rural MPCE rose 45.4% and urban MPCE 38.1% (2011–12 to 2023–24).\n• More work: the labour force participation rate rose from 55.9% to 60.1%, with more rural women at work.\n• Safety nets: free grain under PMGKAY for up to 81.35 crore people cushioned shocks.\n• Inequality in consumption fell – the Gini moved from 28.8 to 23.0."
+    ],
+    [
+     "Challenges",
+     "• Many people live just above the line and can slip back after illness, price rises or bad weather.\n• Much new work is self-employment with low and uncertain income.\n• Consumption data may understate income and wealth inequality."
+    ],
+    [
+     "Conclusion",
+     "Quality jobs, skills and climate-proof livelihoods can keep poverty falling – projected from 14.2% in 2026 to 12.1% by 2028 at the $4.20 line."
+    ]
+   ],
+   "check": [
+    "Both demands – factors and challenges – answered",
+    "Evidence: 27.1% to 2.6%, 49.6 crore, MPCE rises, LFPR 55.9% to 60.1%, PMGKAY, Gini 28.8 to 23.0",
+    "Each factor backed by data",
+    "Conclusion gives the way ahead"
+   ],
+   "narr": {
+    "q": "आठवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. Examine the factors behind the decline in poverty in India between twenty eleven and twenty twenty three. What challenges remain in sustaining this decline?",
+    "decode": "इस question को decode करते हैं। Directive word है examine। दो demands हैं। पहली, दो हज़ार ग्यारह से दो हज़ार तेईस तक poverty घटने के factors। दूसरी, इस गिरावट को बनाए रखने की challenges। Limiter है India और World Bank के estimates।",
+    "a": [
+     "Introduction में scale बताते हैं। World Bank के अनुसार extreme poverty, यानी तीन dollar रोज़, दो हज़ार ग्यारह के सत्ताईस point एक percent से घटकर दो हज़ार तेईस में दो point छह percent रह गई, और चार point दो dollar की line पर लगभग उनचास point छह करोड़ लोग ग़रीबी से बाहर आए।",
+     "पहली sub heading में factors हैं। Spending बढ़ा, real rural MPCE पैंतालीस point चार percent और urban MPCE अड़तीस point एक percent। काम बढ़ा, labour force participation rate पचपन point नौ से साठ point एक percent हुआ और ज़्यादा rural women काम में आईं। PMGKAY में इक्यासी point तीन पाँच करोड़ लोगों तक मुफ़्त अनाज ने झटकों से बचाया। Consumption inequality भी घटी, Gini अट्ठाईस point आठ से तेईस point शून्य हुआ।",
+     "दूसरी sub heading में challenges हैं। बहुत लोग line से ठीक ऊपर हैं और बीमारी, महँगाई या ख़राब मौसम से वापस गिर सकते हैं। नया काम ज़्यादातर self employment है, जिसकी income कम और अनिश्चित है। Consumption data income और wealth inequality को कम दिखा सकता है।",
+     "Conclusion में way ahead है। अच्छी jobs, skills और climate proof livelihoods poverty को घटाते रह सकते हैं, जिसके चार point दो dollar की line पर दो हज़ार छब्बीस के चौदह point दो percent से दो हज़ार अट्ठाईस तक बारह point एक percent होने का अनुमान है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Factors और challenges, दोनों demands answer हुईं या नहीं। Evidence में सत्ताईस point एक से दो point छह percent, उनचास point छह करोड़, MPCE, LFPR, PMGKAY और Gini हैं या नहीं। हर factor data से जुड़ा या नहीं।"
+   },
+   "word_count": 147
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "topic": "ethics",
+   "case": false,
+   "q": "Public servants are often judged by the numbers they achieve rather than the quality of their decisions. How can integrity be preserved under target-driven pressure? Illustrate with an example from public administration.",
+   "decode": {
+    "directive": "Illustrate – answer the 'how' and show it through a real administrative example",
+    "demands": [
+     "1. How integrity can be preserved under target pressure",
+     "2. An example from public administration"
+    ],
+    "limiters": "Public servants; target-driven pressure; administration",
+    "skeleton": "Intro: define integrity → Body: (a) the risk of targets (b) how to preserve integrity (c) example → Conclusion: value"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Integrity means doing the right thing consistently, even when no one is watching or when pressure pushes the other way."
+    ],
+    [
+     "The risk of targets",
+     "• Targets bring speed and accountability, but they can reward quantity over quality.\n• Officials may cut corners to show numbers – hasty approvals, incomplete checks or inflated reports."
+    ],
+    [
+     "How integrity can be preserved",
+     "• Personal: a clear sense of duty and the courage to record reasons in writing.\n• Institutional: targets that measure quality, regular audits and protection for honest dissent.\n• Leadership: seniors who value reasoned decisions over figures alone."
+    ],
+    [
+     "Example",
+     "A patent examiner pressed to meet disposal targets grants applications with vague claims. Each weak grant later costs start-ups years in court. An examiner who insists on a proper inventive-step check serves the public, even if the count falls."
+    ],
+    [
+     "Conclusion",
+     "Numbers matter, but integrity gives them meaning; public trust rests on decisions that are both quick and right."
+    ]
+   ],
+   "check": [
+    "Both demands – the 'how' and an example – answered",
+    "Integrity defined simply; personal, institutional and leadership levels",
+    "Example from administration, linked to the day's news",
+    "Balanced view of targets"
+   ],
+   "narr": {
+    "q": "नौवाँ question, GS paper चार से, दस marks का, एक सौ पचास words. Public servants are often judged by the numbers they achieve rather than the quality of their decisions. How can integrity be preserved under target driven pressure? Illustrate with an example from public administration.",
+    "decode": "इस question को decode करते हैं। ये statement से शुरू होता है, और directive word है illustrate, यानी how का जवाब देना है और उसे administration के example से दिखाना है। दो demands हैं। पहली, target के दबाव में integrity कैसे बचे। दूसरी, public administration से एक example।",
+    "a": [
+     "Introduction में integrity को define करते हैं, यानी लगातार सही काम करना, तब भी जब कोई देख न रहा हो या दबाव उल्टी दिशा में हो।",
+     "पहली sub heading में targets का risk है। Targets speed और accountability लाते हैं, पर quality से ज़्यादा quantity को इनाम दे सकते हैं, और officials numbers दिखाने के लिए जल्दबाज़ी में approval, अधूरी जाँच या बढ़ा चढ़ा कर reports दे सकते हैं।",
+     "दूसरी sub heading में तीन levels हैं। Personal level पर duty का साफ़ भाव और reasons लिख कर रखने का साहस। Institutional level पर quality नापने वाले targets, regular audits और ईमानदार असहमति की सुरक्षा। Leadership level पर ऐसे seniors जो सिर्फ़ figures नहीं, reasoned decisions को महत्व दें।",
+     "Example में एक patent examiner है, जो disposal targets के दबाव में vague claims वाली applications grant करता है, और हर कमज़ोर grant बाद में start ups को सालों court में उलझाता है। जो examiner सही inventive step check पर अड़ा रहता है, वो public की सेवा करता है, भले count कम हो।",
+     "Conclusion में बात पूरी होती है। Numbers ज़रूरी हैं, पर integrity उन्हें अर्थ देती है, और public का भरोसा ऐसे decisions पर टिका है जो तेज़ भी हों और सही भी।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। How और example, दोनों demands answer हुईं या नहीं। Integrity सरल शब्दों में define हुई या नहीं, तीनों levels आए या नहीं, और example administration से है या नहीं।"
+   },
+   "word_count": 139
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "topic": "ethics_case",
+   "case": true,
+   "q": "Mr. Arjun is a senior examiner in a patent office. His unit has a disposal target to meet by the end of the month. A large firm's application on a digital payment feature is pending with him; its claims are broad and appear to cover features already in common public use. His superior tells him to clear it quickly, since the firm is an important investor. A start-up association has written to the office, warning that such a patent would block small firms. Mr. Arjun also learns that two colleagues cleared similar files without a detailed search to meet their targets.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) What options does Mr. Arjun have? Evaluate them, and state the course of action he should take, with reasons.",
+   "decode": {
+    "directive": "Case study – identify the ethical issues, weigh the options, then give a reasoned course of action",
+    "demands": [
+     "(a) Ethical issues and stakeholders",
+     "(b) Options with merits and demerits",
+     "(b) Chosen course of action and why"
+    ],
+    "limiters": "Mr. Arjun's role; the disposal target; pressure from his superior; the public interest",
+    "skeleton": "Intro: the dilemma → Body: issues and stakeholders, options, course of action → Conclusion: values shown"
+   },
+   "answer": [
+    [
+     "The dilemma",
+     "Mr. Arjun must choose between meeting a target and pleasing his superior, and examining a doubtful application on its merits."
+    ],
+    [
+     "(a) Ethical issues and stakeholders",
+     "• Integrity and objectivity: a decision on merit, not on the applicant's influence.\n• Public interest: broad claims over features in common use can block small firms.\n• Accountability: colleagues skipping searches to meet targets.\nStakeholders: the firm, start-ups and the public, the patent office, Mr. Arjun, his superior and his colleagues."
+    ],
+    [
+     "(b) Options",
+     "• Grant the patent quickly: meets the target, but rewards a weak claim and harms the public.\n• Reject it at once: firm, but unfair without a full search and reasons.\n• Examine it fully and record reasons: slower, but lawful, fair and defensible."
+    ],
+    [
+     "(b) Course of action",
+     "• Run a full search and raise objections on the broad claims, giving the firm a fair hearing.\n• Tell his superior in writing that the decision will follow the law; ask for more time if needed.\n• Place the start-up association's letter on record for the opposition process.\n• Report the skipped searches through proper channels, so that the process is corrected.\n• Suggest that the unit's targets count reasoned orders and quality, not only files cleared."
+    ],
+    [
+     "Conclusion",
+     "By choosing a reasoned, lawful decision, Mr. Arjun shows integrity, objectivity and courage, and protects public trust in the patent system."
+    ]
+   ],
+   "check": [
+    "Both parts answered – (a) issues and stakeholders, (b) options and course",
+    "Values named: integrity, objectivity, public interest, accountability",
+    "Options weighed with merits and demerits",
+    "Practical, lawful course that is fair to the firm too"
+   ],
+   "narr": {
+    "q": "दसवाँ question, GS paper चार से, case study, बीस marks का, दो सौ पचास words. Mr. Arjun is a senior examiner in a patent office. His unit has a disposal target to meet by the end of the month. A large firm application on a digital payment feature is pending with him; its claims are broad and appear to cover features already in common public use. His superior tells him to clear it quickly, since the firm is an important investor. A start up association has written to the office, warning that such a patent would block small firms. Mr. Arjun also learns that two colleagues cleared similar files without a detailed search to meet their targets. option a, What are the ethical issues involved, and who are the stakeholders? option b, What options does Mr. Arjun have? Evaluate them, and state the course of action he should take, with reasons.",
+    "decode": "इस case को decode करते हैं। ये case study है, यानी ethical issues पहचानने हैं, options तौलने हैं, और reasons के साथ course of action देना है। Part a में ethical issues और stakeholders, part b में options और सही course।",
+    "a": [
+     "सबसे पहले dilemma है। अर्जुन को target पूरा करने और senior को ख़ुश रखने, और एक संदिग्ध application को merit पर जाँचने के बीच चुनना है।",
+     "Part a में ethical issues हैं। Integrity और objectivity, यानी decision merit पर हो, applicant के असर पर नहीं। Public interest, क्योंकि आम इस्तेमाल वाले features पर broad claims छोटी firms को रोक सकते हैं। Accountability, क्योंकि colleagues targets के लिए search छोड़ रहे हैं। Stakeholders हैं firm, start ups और public, patent office, अर्जुन, उनके senior और colleagues।",
+     "Part b में options हैं। जल्दी grant करना, जिससे target पूरा होता है पर कमज़ोर claim को इनाम मिलता है और public का नुक़सान होता है। तुरंत reject करना, जो सख़्त है पर पूरी search और reasons के बिना unfair है। पूरी जाँच करके reasons लिखना, जो धीमा है पर lawful, fair और defensible है।",
+     "Course of action में अर्जुन पूरी search करें और broad claims पर objections उठाएँ, firm को fair hearing दें। Senior को लिख कर बताएँ कि decision क़ानून के हिसाब से होगा, और ज़रूरत हो तो और समय माँगें। Start up association की चिट्ठी opposition process के लिए record पर रखें, और छोड़ी गई searches की बात सही channel से report करें, ताकि process सुधरे। साथ ही सुझाव दें कि unit के targets सिर्फ़ files नहीं, reasoned orders और quality भी गिनें।",
+     "Conclusion में बात पूरी होती है। Reasoned और lawful decision चुनकर अर्जुन integrity, objectivity और साहस दिखाते हैं, और patent system में public का भरोसा बचाते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों parts answer हुए या नहीं, part a में issues और stakeholders, part b में options और course। Values साफ़ नाम से आईं या नहीं, options merits और demerits के साथ तौले गए या नहीं, और course lawful और firm के लिए भी fair है या नहीं।"
+   },
+   "word_count": 204
+  }
+ ],
+ "vote": {
+  "am": "Which question should we decode on YouTube tonight? Comment 1, 2, 3, 4 or 5 👇",
+  "pm": "Which one should we decode tonight at 8:15 PM? Vote 6, 7, 8, 9 or 10 in the comments 👇"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "q": "Discuss the distinctive features of Vijayanagara temple architecture with suitable examples from Hampi.",
+   "case": false,
+   "topic": "hampi"
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "q": "The Polygar uprisings in south India were as much a defence of local privilege as a resistance to colonial rule. Critically examine.",
+   "case": false,
+   "topic": "kattabomman"
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "What role do the States play in amending the Constitution of India? Examine whether the present procedure adequately protects the federal character of the Constitution.",
+   "case": false,
+   "topic": "amendbill"
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "How have trade, remittances and energy security shaped India's partnership with the UAE? Discuss the challenges in meeting the bilateral trade target set for 2032.",
+   "case": false,
+   "topic": "uae"
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "Entry into the 'high human development' category does not by itself mean equitable development. Comment with reference to India's Inequality-adjusted HDI.",
+   "case": false,
+   "topic": "hdr"
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "Why are intra-State transmission and grid-scale battery storage critical for India's renewable energy goals? Examine the design of the PM-DHARA Scheme and the challenges in its implementation.",
+   "case": false,
+   "topic": "pmdhara"
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "What is meant by the 'inventive step' in patent law? Explain how weak patent examination can hamper innovation in India, and suggest measures.",
+   "case": false,
+   "topic": "patents"
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "Examine the factors behind the decline in poverty in India between 2011 and 2023. What challenges remain in sustaining this decline?",
+   "case": false,
+   "topic": "poverty"
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "q": "Public servants are often judged by the numbers they achieve rather than the quality of their decisions. How can integrity be preserved under target-driven pressure? Illustrate with an example from public administration.",
+   "case": false,
+   "topic": "ethics"
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "q": "Mr. Arjun is a senior examiner in a patent office. His unit has a disposal target to meet by the end of the month. A large firm's application on a digital payment feature is pending with him; its claims are broad and appear to cover features already in common public use. His superior tells him to clear it quickly, since the firm is an important investor. A start-up association has written to the office, warning that such a patent would block small firms. Mr. Arjun also learns that two colleagues cleared similar files without a detailed search to meet their targets.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) What options does Mr. Arjun have? Evaluate them, and state the course of action he should take, with reasons.",
+   "case": true,
+   "topic": "ethics_case"
+  }
+ ]
+}
