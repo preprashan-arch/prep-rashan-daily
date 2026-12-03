@@ -1,0 +1,675 @@
+{
+ "edition": "3 December 2026",
+ "file": "03_December_2026",
+ "date": "4 December 2026",
+ "items": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "topic": "demog",
+   "case": false,
+   "q": "South Asia may grow old before it grows rich. In this context, examine the challenges India faces in reaping its demographic dividend before the window closes.",
+   "decode": {
+    "directive": "Examine – probe the issue with evidence and reach a reasoned view",
+    "demands": [
+     "1. Why the window is closing (growing old before rich)",
+     "2. The challenges India faces in reaping the dividend"
+    ],
+    "limiters": "South Asia and India; the demographic dividend; the time left before the window closes",
+    "skeleton": "Intro: the dividend and its peak → Body: (a) a closing window (b) challenges → Way forward → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "A demographic dividend comes when working-age adults grow faster than dependants. The World Bank expects South Asia's working-age share to peak in 2034."
+    ],
+    [
+     "A closing window",
+     "• Working-age growth falls from 2.2% a year (1960–2023) to 0.6% (2024–2050).\n• People aged 65 and above may form 14% of the region by 2049.\n• The move from ageing to aged may take 25 years, against 32 for an average developing economy."
+    ],
+    [
+     "Challenges for India",
+     "• Jobs: only about 60% of South Asia's working-age people are employed.\n• Informality: irregular pay leaves little saving or pension.\n• Care: the ILO sees care-worker needs rising from 13 million to 31 million by 2050, much of the burden falling on women.\n• Uneven ageing: Kerala needs eldercare now; Bihar needs jobs for new entrants."
+    ],
+    [
+     "Way forward",
+     "• Link apprenticeships to real vacancies; back labour-intensive sectors.\n• Childcare, safe transport and eldercare to bring women into paid work.\n• A basic social pension with portable benefits; geriatric care through primary health care."
+    ],
+    [
+     "Conclusion",
+     "India must turn today's workers into productive, protected workers – before 2034, not after."
+    ]
+   ],
+   "check": [
+    "Both demands – the closing window and the challenges – answered",
+    "Evidence: 2034 peak, 0.6% growth, 14% aged by 2049, 60% employed, 13 to 31 million care workers",
+    "Kerala–Bihar contrast shown",
+    "Practical way forward"
+   ],
+   "narr": {
+    "q": "पहला question, GS paper एक से, पंद्रह marks का, दो सौ पचास words. South Asia may grow old before it grows rich. In this context, examine the challenges India faces in reaping its demographic dividend before the window closes.",
+    "decode": "इस question को decode करते हैं। Directive word है examine, यानी evidence के साथ गहराई से परखना है। दो demands हैं। पहली, window क्यों बंद हो रही है, यानी अमीर होने से पहले बूढ़ा होना। दूसरी, demographic dividend का फ़ायदा उठाने में India की challenges।",
+    "a": [
+     "Introduction में बताते हैं कि demographic dividend तब मिलता है जब काम करने वाली उम्र के लोग dependants से तेज़ बढ़ें, और World Bank के अनुसार South Asia में ये share दो हज़ार चौंतीस में peak पर होगा।",
+     "पहली sub heading में बंद होती window है। Working age growth दो point दो percent से गिरकर शून्य point छह percent रह जाएगी, दो हज़ार उनचास तक पैंसठ plus लोग चौदह percent होंगे, और ageing से aged बनने में सिर्फ़ पच्चीस साल लगेंगे, average developing देशों के बत्तीस साल के मुक़ाबले।",
+     "दूसरी sub heading में challenges हैं। सिर्फ़ लगभग साठ percent लोगों के पास job है, ज़्यादातर काम informal है जिससे बचत और pension कम है, care workers की ज़रूरत तेरह से इकतीस million होगी और बोझ ज़्यादातर women पर है, और Kerala और Bihar की ज़रूरतें अलग हैं।",
+     "Way forward में apprenticeships को असली jobs से जोड़ना, women के लिए childcare और safe transport, और basic social pension के साथ portable benefits और primary health care में geriatric care।",
+     "Conclusion में बात पूरी होती है। India को आज के workers को productive और protected workers बनाना होगा, और ये दो हज़ार चौंतीस से पहले करना होगा।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands answer हुईं या नहीं। Evidence में दो हज़ार चौंतीस, शून्य point छह percent, चौदह percent, साठ percent और care workers के figures हैं या नहीं। Kerala और Bihar का contrast आया या नहीं।"
+   },
+   "word_count": 163
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "topic": "crane",
+   "case": false,
+   "q": "How do traditional water bodies and community-protected lands sustain biodiversity in the Thar Desert? Illustrate with examples.",
+   "decode": {
+    "directive": "How … illustrate – explain the working and give examples",
+    "demands": [
+     "1. How traditional water bodies and community lands sustain biodiversity",
+     "2. Examples from the Thar"
+    ],
+    "limiters": "The Thar Desert; traditional systems; biodiversity",
+    "skeleton": "Intro: a dry land with little rain → Body: (a) water bodies (b) community lands, with examples → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "In the Thar, rain is scarce and uncertain, so small human-made and community-kept habitats decide where wildlife can survive."
+    ],
+    [
+     "Traditional water bodies",
+     "• Nadis, or village ponds, and khadins, or fields that harvest runoff, store rainwater for people, cattle and birds.\n• Pond-side plants give food to wintering Demoiselle cranes.\n• In a dry year they fail too: Jaisalmer got 77 mm of rain against 168 mm, and within days the flocks flew away."
+    ],
+    [
+     "Community-protected lands",
+     "• Orans (sacred groves) such as Degrai oran and shallow lakes like the Pokhran rann support migratory birds.\n• Khichan, a Ramsar site in Phalodi district, hosts thousands of cranes."
+    ],
+    [
+     "Conclusion",
+     "Reviving nadis, khadins and orans with local communities is the Thar's cheapest climate shield for its birds and its people."
+    ]
+   ],
+   "check": [
+    "Both demands – how, and examples – answered",
+    "Examples: nadi, khadin, oran, Degrai, Pokhran rann, Khichan",
+    "Drought evidence used",
+    "Conclusion links people and biodiversity"
+   ],
+   "narr": {
+    "q": "दूसरा question, GS paper एक से, दस marks का, एक सौ पचास words. How do traditional water bodies and community protected lands sustain biodiversity in the Thar Desert? Illustrate with examples.",
+    "decode": "इस question को decode करते हैं। Directive है how और illustrate, यानी working समझानी है और examples देने हैं। दो demands हैं। पहली, पारंपरिक water bodies और community lands biodiversity को कैसे बचाते हैं। दूसरी, थार से examples।",
+    "a": [
+     "Introduction में बताते हैं कि थार में बारिश कम और अनिश्चित है, इसलिए छोटे पारंपरिक और community के रखे habitats तय करते हैं कि wildlife कहाँ बचेगी।",
+     "पहली sub heading में water bodies हैं। नाडी, यानी गाँव के तालाब, और खडीन, यानी बारिश का पानी रोकने वाले खेत, लोगों, पशुओं और पक्षियों के लिए पानी रखते हैं। तालाब किनारे के पौधे Demoiselle cranes का भोजन हैं। पर सूखे साल में ये भी fail होते हैं, जैसलमेर में एक सौ अड़सठ की जगह सतहत्तर millimetre बारिश हुई और झुंड कुछ दिनों में चले गए।",
+     "दूसरी sub heading में community lands हैं। देगराय ओरण जैसे sacred groves और पोकरण के रन जैसी उथली झीलें migratory birds को सहारा देती हैं, और फलोदी की Ramsar site खीचन हज़ारों cranes का घर है।",
+     "Conclusion में बात पूरी होती है। Communities के साथ नाडी, खडीन और ओरण को फिर से ज़िंदा करना थार के पक्षियों और लोगों के लिए सबसे सस्ती climate ढाल है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। How और examples, दोनों demands पूरी हुईं या नहीं। नाडी, खडीन, ओरण और खीचन के examples आए या नहीं, और सूखे का evidence use हुआ या नहीं।"
+   },
+   "word_count": 116
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "ganga",
+   "case": false,
+   "q": "The renewal of the Ganga Water Treaty is less about sharing water than about sharing risk. Discuss, and suggest the features of a fair renewed agreement.",
+   "decode": {
+    "directive": "Discuss … suggest – explain the statement with arguments, then give concrete features",
+    "demands": [
+     "1. Why renewal is about sharing risk",
+     "2. Features of a fair renewed agreement"
+    ],
+    "limiters": "India–Bangladesh; the 1996 treaty at Farakka; renewal before the dry season",
+    "skeleton": "Intro: the treaty and its expiry → Body: (a) the risk question (b) other strains → Features of a fair deal → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Signed in 1996 for 30 years, the Ganga Water Treaty shares the river at Farakka from 1 January to 31 May. It ends on 12 December 2026, and renewal needs both sides' consent."
+    ],
+    [
+     "Sharing risk",
+     "• Bangladesh seeks a fixed minimum release, like the 80% assurance of 1977, so farmers can plan.\n• India prefers sharing what is available; a fixed release would push more of any shortfall upstream.\n• Below 50,000 cusecs, Article II(iii) only requires talks – no agreed drought rule."
+    ],
+    [
+     "Other strains",
+     "• Flow data from 1949–1988 no longer reflects today's river.\n• Bihar blames silt behind Farakka for floods; West Bengal needs water for navigation.\n• Political ties are strained, though technical talks continue."
+    ],
+    [
+     "Features of a fair agreement",
+     "• A time-bound extension so January has no gap.\n• Drought rules agreed in advance, on jointly verified data.\n• Published ten-day figures at Farakka and downstream.\n• Voice for Bihar, West Bengal, farmers and fishers; ecological flows for the delta.\n• Long-term certainty with scheduled reviews."
+    ],
+    [
+     "Conclusion",
+     "A treaty that tells both sides who gives up how much in a dry year will last longer than one that only divides a good year's water."
+    ]
+   ],
+   "check": [
+    "Both demands – risk and features – answered",
+    "Evidence: 1996, Farakka, 1977 assurance, 50,000 cusecs, 1949–1988 data",
+    "Domestic and political strains noted",
+    "Concrete, balanced features suggested"
+   ],
+   "narr": {
+    "q": "तीसरा question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. The renewal of the Ganga Water Treaty is less about sharing water than about sharing risk. Discuss, and suggest the features of a fair renewed agreement.",
+    "decode": "इस question को decode करते हैं। ये statement वाला question है, directive है discuss और suggest। दो demands हैं। पहली, renewal पानी से ज़्यादा risk बाँटने का मामला क्यों है। दूसरी, एक fair नए agreement की features।",
+    "a": [
+     "Introduction में बताते हैं कि उन्नीस सौ छियानवे में तीस साल के लिए हुई Ganga Water Treaty फरक्का पर एक January से इकतीस May तक पानी बाँटती है, ये बारह December दो हज़ार छब्बीस को ख़त्म हो रही है, और renewal के लिए दोनों की सहमति चाहिए।",
+     "पहली sub heading में risk है। Bangladesh उन्नीस सौ सतहत्तर की अस्सी percent वाली guarantee जैसी fixed minimum release चाहता है, ताकि किसान planning कर सकें। India उपलब्ध पानी बाँटना चाहता है, क्योंकि fixed release से हर कमी का ज़्यादा बोझ upstream पर आएगा। और पचास हज़ार cusecs से नीचे Article two के clause three में सिर्फ़ बातचीत ज़रूरी है, कोई drought rule नहीं।",
+     "दूसरी sub heading में दूसरे तनाव हैं। उन्नीस सौ उनचास से उन्नीस सौ अट्ठासी का flow data अब नदी को नहीं दिखाता। बिहार फरक्का के पीछे silt को बाढ़ की वजह मानता है, और West बंगाल को navigation के लिए पानी चाहिए। राजनीतिक रिश्ते तनाव में हैं, पर technical बातचीत चल रही है।",
+     "Fair agreement की features हैं, January में gap न हो इसके लिए time bound extension, verified data पर पहले से तय drought rules, फरक्का पर दस दिन के figures publish करना, बिहार, West बंगाल, किसानों और मछुआरों की आवाज़, delta के लिए ecological flow, और long term certainty के साथ तय reviews।",
+     "Conclusion में बात पूरी होती है। जो treaty बताए कि सूखे साल में कौन कितना छोड़ेगा, वो सिर्फ़ अच्छे साल का पानी बाँटने वाली treaty से ज़्यादा टिकेगी।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Risk और features, दोनों demands answer हुईं या नहीं। उन्नीस सौ छियानवे, फरक्का, उन्नीस सौ सतहत्तर, पचास हज़ार cusecs और पुराने data का evidence है या नहीं। Features concrete और balanced हैं या नहीं।"
+   },
+   "word_count": 177
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "delim",
+   "case": false,
+   "q": "Examine the constitutional safeguards against the misuse of delimitation powers. To what extent can courts review the process without delaying elections?",
+   "decode": {
+    "directive": "Examine … to what extent – probe the safeguards and judge the limits of review",
+    "demands": [
+     "1. Constitutional safeguards against misuse of delimitation",
+     "2. The extent of judicial review",
+     "3. Not delaying elections"
+    ],
+    "limiters": "Delimitation of constituencies; Article 329(a); judicial review",
+    "skeleton": "Intro: why fair boundaries matter → Body: (a) the shield (b) rulings that limit it (c) how far courts can go → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "With each State's share of seats settled, the real risk is unfair boundaries within States – gerrymandering that changes results without changing seat numbers."
+    ],
+    [
+     "The shield",
+     "• Article 329(a) bars courts from questioning laws on delimitation and seat allotment under Articles 327 and 328.\n• Clause 11(2) of the Delimitation (Second) Bill, 2026 repeats it.\n• The aim: repeated cases must not stall elections."
+    ],
+    [
+     "Rulings that limit immunity",
+     "• Indira Gandhi v. Raj Narain (1975) struck down clause (4) of Article 329A.\n• Kihoto Hollohan (1992) kept limited review of the Speaker's decisions.\n• L. Chandra Kumar (1997) made judicial review part of the basic structure.\n• Kishorchandra Rathod (2024): manifestly arbitrary Commission orders can be reviewed."
+    ],
+    [
+     "How far courts can go",
+     "• Only to ask whether power was used for its proper purpose, under Article 14.\n• Step in for clear partisan manipulation or discrimination.\n• Act at the right stage, keeping the Commission's independence and the poll calendar intact."
+    ],
+    [
+     "Conclusion",
+     "A narrow, timely review protects both the fairness of boundaries and the timeliness of elections."
+    ]
+   ],
+   "check": [
+    "All demands – safeguards, extent of review, timing – answered",
+    "Evidence: Article 329(a), Clause 11(2), four rulings",
+    "Limits of review stated clearly",
+    "Balance between fairness and timely polls"
+   ],
+   "narr": {
+    "q": "चौथा question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. Examine the constitutional safeguards against the misuse of delimitation powers. To what extent can courts review the process without delaying elections?",
+    "decode": "इस question को decode करते हैं। Directive है examine और to what extent, यानी safeguards परखने हैं और review की सीमा पर judgement देना है। तीन demands हैं, safeguards, judicial review की सीमा, और elections में देरी न हो।",
+    "a": [
+     "Introduction में बताते हैं कि States के seats का हिस्सा तय होने के बाद असली ख़तरा States के अंदर unfair boundaries का है, यानी gerrymandering, जो seats की गिनती बदले बिना नतीजे बदल सकती है।",
+     "पहली sub heading में ढाल है। Article तीन सौ उनतीस, clause A courts को Articles तीन सौ सत्ताईस और तीन सौ अट्ठाईस के तहत बने delimitation laws पर सवाल उठाने से रोकता है, Delimitation Second Bill दो हज़ार छब्बीस का clause ग्यारह, sub clause दो इसे दोहराता है, और मकसद है कि बार बार के cases elections को न रोकें।",
+     "दूसरी sub heading में judgments हैं। राज नारायण case उन्नीस सौ पचहत्तर में Article तीन सौ उनतीस A का clause four हटाया गया, किहोतो होलोहन उन्नीस सौ बानवे में Speaker के फ़ैसलों पर सीमित review बचा, चंद्र कुमार उन्नीस सौ सत्तानवे में judicial review basic structure माना गया, और राठौड़ दो हज़ार चौबीस में Commission के manifestly arbitrary orders की review मानी गई।",
+     "तीसरी sub heading में courts की सीमा है। Courts सिर्फ़ ये देखें कि power सही मकसद के लिए use हुई या नहीं, Article चौदह के तहत, साफ़ partisan manipulation या भेदभाव पर ही दख़ल दें, और सही stage पर दें, ताकि Commission की independence और election का calendar बना रहे।",
+     "Conclusion में बात पूरी होती है। एक सीमित और समय पर review boundaries की fairness और elections की समयबद्धता, दोनों बचाता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands answer हुईं या नहीं। Article तीन सौ उनतीस, clause A, clause ग्यारह, sub clause दो और चारों judgments का evidence है या नहीं। Review की सीमा साफ़ है या नहीं।"
+   },
+   "word_count": 155
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "pai",
+   "case": false,
+   "q": "How can the Panchayat Advancement Index make Gram Panchayat Development Plans more evidence-based? Discuss its limitations.",
+   "decode": {
+    "directive": "How … discuss – explain the use, then bring out the limits",
+    "demands": [
+     "1. How the PAI makes GPDPs evidence-based",
+     "2. Its limitations"
+    ],
+    "limiters": "Gram Panchayats; the PAI; local planning",
+    "skeleton": "Intro: what the PAI is → Body: (a) uses for planning (b) limitations → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The Panchayat Advancement Index grades Gram Panchayats on the 17 SDGs through nine local themes, with data validated by the Gram Sabha. PAI 3.0 covers FY 2025–26."
+    ],
+    [
+     "Uses for planning",
+     "• Theme scores show gaps – a low water score can make water works a GPDP priority.\n• A handbook helps Panchayats read their scores.\n• Data from drinking water, education and other departments points to joint action."
+    ],
+    [
+     "Limitations",
+     "• Data quality depends on field staff and Gram Sabha capacity.\n• Grades may push Panchayats to chase scores, not outcomes.\n• Weak own funds limit what a Panchayat can do about a low score."
+    ],
+    [
+     "Conclusion",
+     "The PAI is most useful as a mirror for local planning, backed by funds, training and honest data."
+    ]
+   ],
+   "check": [
+    "Both demands – uses and limits – answered",
+    "Evidence: 17 SDGs, nine themes, Gram Sabha, PAI 3.0",
+    "Example of a theme score guiding the GPDP",
+    "Balanced conclusion"
+   ],
+   "narr": {
+    "q": "पाँचवाँ question, GS paper दो से, दस marks का, एक सौ पचास words. How can the Panchayat Advancement Index make Gram Panchayat Development Plans more evidence based? Discuss its limitations.",
+    "decode": "इस question को decode करते हैं। Directive है how और discuss। दो demands हैं। पहली, PAI GPDP को evidence based कैसे बनाता है। दूसरी, इसकी limitations।",
+    "a": [
+     "Introduction में बताते हैं कि Panchayat Advancement Index ग्राम पंचायतों को सत्रह SDGs पर, नौ local themes के ज़रिए grade देता है, data ग्राम सभा validate करती है, और PAI तीन point शून्य FY दो हज़ार पच्चीस छब्बीस के लिए है।",
+     "पहली sub heading में planning में उपयोग है। Theme scores कमियाँ दिखाते हैं, जैसे water में कम score हो तो GPDP में पानी के कामों को priority। एक handbook scores समझने में मदद करती है, और अलग departments का data मिलकर joint action की ज़रूरत दिखाता है।",
+     "दूसरी sub heading में limitations हैं। Data की quality field staff और ग्राम सभा की capacity पर टिकी है, grades पंचायतों को outcomes की जगह score के पीछे भगा सकते हैं, और कम own funds की वजह से पंचायत कम score पर ज़्यादा कुछ नहीं कर पाती।",
+     "Conclusion में बात पूरी होती है। PAI local planning का आईना है, जो funds, training और ईमानदार data के साथ सबसे ज़्यादा काम आता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Uses और limits, दोनों demands answer हुईं या नहीं। सत्रह SDGs, नौ themes और ग्राम सभा का ज़िक्र है या नहीं, और GPDP का example है या नहीं।"
+   },
+   "word_count": 112
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "spacedc",
+   "case": false,
+   "q": "Discuss the promise and the problems of shifting data centres to space to meet the energy needs of artificial intelligence.",
+   "decode": {
+    "directive": "Discuss – bring out both sides with evidence",
+    "demands": [
+     "1. The promise of space-based data centres",
+     "2. The problems they face"
+    ],
+    "limiters": "Artificial intelligence; energy needs; data centres in orbit",
+    "skeleton": "Intro: AI's energy hunger → Body: (a) how it would work (b) promise (c) problems → Way forward → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "AI needs vast computing power. The IEA projects that data-centre electricity use could more than double to about 945 TWh by 2030, so firms are looking to orbit."
+    ],
+    [
+     "How it would work",
+     "• Satellites in Low Earth Orbit (about 500–2,000 km) would carry GPUs and CPUs.\n• Solar panels give power; radiators shed heat as infrared."
+    ],
+    [
+     "The promise",
+     "• Near-constant sunlight in some orbits.\n• No land or fresh water needed for cooling.\n• Satellite data processed in space for disaster and climate work.\n• Moves: Nvidia's Kyber Galaxy, SpaceX's Starmind, Google's Project Suncatcher."
+    ],
+    [
+     "The problems",
+     "• No air means no convection – large radiators raise weight and launch cost.\n• Radiation damages chips; repairs in orbit are hard.\n• Laser links to the ground are not yet good enough.\n• Huge constellations raise debris risk and brighten the night sky."
+    ],
+    [
+     "Way forward and conclusion",
+     "Reusable rockets, lighter radiators, better laser links and firm rules on debris must come first. Space may add computing, but only if it does not trade a land problem for an orbit problem."
+    ]
+   ],
+   "check": [
+    "Both demands – promise and problems – answered",
+    "Evidence: 945 TWh, LEO, Kyber Galaxy, Starmind, Suncatcher",
+    "Physics of cooling explained",
+    "Way forward with sustainability"
+   ],
+   "narr": {
+    "q": "छठा question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. Discuss the promise and the problems of shifting data centres to space to meet the energy needs of artificial intelligence.",
+    "decode": "इस question को decode करते हैं। Directive है discuss, यानी दोनों पक्ष evidence के साथ। दो demands हैं, space data centres के फ़ायदे, और उनकी problems।",
+    "a": [
+     "Introduction में बताते हैं कि AI को बहुत computing power चाहिए, IEA के अनुसार दो हज़ार तीस तक data centres की बिजली की consumption दोगुनी से ज़्यादा होकर लगभग नौ सौ पैंतालीस terawatt hours हो सकती है, इसलिए companies orbit की ओर देख रही हैं।",
+     "पहली sub heading में working है। Low Earth Orbit, यानी लगभग पाँच सौ से दो हज़ार kilometre पर satellites GPUs और CPUs ले जाएँगे, solar panels बिजली देंगे और radiators heat को infrared के रूप में बाहर फेंकेंगे।",
+     "दूसरी sub heading में फ़ायदे हैं। कुछ orbits में लगभग लगातार धूप, cooling के लिए ज़मीन या मीठे पानी की ज़रूरत नहीं, और disaster और climate काम के लिए satellite data space में ही process होगा। Nvidia का Kyber Galaxy, SpaceX का Starmind और Google का Project Suncatcher इसी दिशा में हैं।",
+     "तीसरी sub heading में problems हैं। हवा नहीं तो convection नहीं, इसलिए बड़े radiators से वज़न और launch cost बढ़ती है। Radiation chips को नुक़सान पहुँचाता है और orbit में repair मुश्किल है। Ground तक laser links अभी पूरे नहीं, और बड़े constellations से debris का ख़तरा और रात का आसमान ज़्यादा चमकीला होता है।",
+     "Way forward और conclusion में reusable rockets, हल्के radiators, बेहतर laser links और debris पर सख़्त नियम पहले चाहिए। Space computing जोड़ सकता है, पर तभी जब ज़मीन की problem को orbit की problem से न बदले।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Promise और problems, दोनों demands answer हुईं या नहीं। नौ सौ पैंतालीस terawatt hours, LEO और companies के examples हैं या नहीं, और cooling की physics समझाई गई या नहीं।"
+   },
+   "word_count": 156
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "catch",
+   "case": false,
+   "q": "AI tools in health care need clinical evidence before wide use. Discuss with reference to the CATCH 2.0 programme for cancer care.",
+   "decode": {
+    "directive": "Discuss – explain the need with the given example",
+    "demands": [
+     "1. Why AI tools need clinical evidence before scale",
+     "2. How CATCH 2.0 builds that evidence"
+    ],
+    "limiters": "AI in health care; cancer care; the CATCH 2.0 programme",
+    "skeleton": "Intro: AI's promise in cancer care → Body: (a) why evidence first (b) the CATCH 2.0 design → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "AI can help in cancer screening, diagnosis and treatment planning, but a tool that works in a lab may fail with real patients and busy hospitals."
+    ],
+    [
+     "Why evidence first",
+     "• Safety and accuracy must be shown on varied, real data.\n• Tools must fit hospital systems and support, not replace, clinicians.\n• Errors in cancer care are costly and hard to reverse."
+    ],
+    [
+     "How CATCH 2.0 does it",
+     "• A joint grant of the IndiaAI Mission and the National Cancer Grid, launched on 1 December 2026.\n• Only tools at Technology Readiness Level 5 or above; pilots of up to ₹50 lakh in two milestone-based instalments.\n• Validation in NCG hospitals; up to seven scale-up grants of up to ₹1 crore.\n• Track B targets ten under-served cancers."
+    ],
+    [
+     "Conclusion",
+     "Evidence before scale, as CATCH 2.0 tries, can make AI in cancer care safe, fair and trusted."
+    ]
+   ],
+   "check": [
+    "Both demands – why evidence, and how CATCH 2.0 – answered",
+    "Evidence: IndiaAI + NCG, TRL 5, ₹50 lakh pilots, ₹1 crore scale-up",
+    "Patient-safety logic clear",
+    "Conclusion on trust"
+   ],
+   "narr": {
+    "q": "सातवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. AI tools in health care need clinical evidence before wide use. Discuss with reference to the CATCH two point zero programme for cancer care.",
+    "decode": "इस question को decode करते हैं। ये statement वाला question है, directive है discuss। दो demands हैं, AI tools को बड़े स्तर से पहले clinical evidence क्यों चाहिए, और CATCH दो point शून्य ये evidence कैसे बनाता है।",
+    "a": [
+     "Introduction में बताते हैं कि AI cancer की screening, diagnosis और treatment planning में मदद कर सकता है, पर lab में चलने वाला tool असली patients और व्यस्त hospitals में fail हो सकता है।",
+     "पहली sub heading में evidence की ज़रूरत है। Safety और accuracy असली और अलग अलग data पर साबित होनी चाहिए, tools hospital systems में फिट हों और doctors की मदद करें, उनकी जगह न लें, और cancer care में ग़लती महँगी पड़ती है।",
+     "दूसरी sub heading में CATCH दो point शून्य का design है। ये IndiaAI Mission और National Cancer Grid का joint grant है, एक December दो हज़ार छब्बीस को launch हुआ। सिर्फ़ TRL पाँच या ऊपर के tools, पचास लाख रुपये तक के pilots दो milestone instalments में, NCG hospitals में validation, सात तक scale up grants एक करोड़ रुपये तक, और Track B में दस पिछड़े cancers।",
+     "Conclusion में बात पूरी होती है। पहले evidence, फिर scale, यही AI को cancer care में safe, fair और भरोसेमंद बना सकता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands answer हुईं या नहीं। IndiaAI और NCG, TRL पाँच, pilots और scale up के figures हैं या नहीं, और patient safety का तर्क साफ़ है या नहीं।"
+   },
+   "word_count": 129
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "wildlife",
+   "case": false,
+   "q": "Wildlife conservation in India must move beyond protected areas to landscapes and people. Examine with suitable examples.",
+   "decode": {
+    "directive": "Examine – test the statement with evidence and examples",
+    "demands": [
+     "1. Limits of a protected-area-only approach",
+     "2. Landscape and people-based measures with examples"
+    ],
+    "limiters": "India; wildlife conservation; landscapes and communities",
+    "skeleton": "Intro: India's approach → Body: (a) lessons from fences (b) landscape tools (c) people → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "India protects habitats under the Wild Life (Protection) Act, 1972 and runs species programmes such as Project Tiger (1973) and Project Cheetah. Four cheetah cubs born at Kuno show progress."
+    ],
+    [
+     "Why fences are not enough",
+     "• Sariska lost its tigers in 2005 despite an official count of 19.\n• Animals need to move to find mates and keep genes diverse.\n• A single population can be wiped out by one disease outbreak."
+    ],
+    [
+     "Landscape tools",
+     "• Wildlife corridors and highway crossings link reserves.\n• A second wild home for Asiatic lions spreads risk.\n• For the Great Indian Bustard, fewer power-line collisions matter even if breeding succeeds.\n• Monitoring based on field evidence, after the 'Joining the Dots' report."
+    ],
+    [
+     "People in conservation",
+     "• Homestays in Ladakh's snow-leopard country share tourism income and add to livestock compensation.\n• Protecting tiger forests and cheetah grasslands also helps caracals and Indian wolves."
+    ],
+    [
+     "Conclusion",
+     "Parks are the core, but connected landscapes and local stakes decide whether wildlife survives in a crowded country."
+    ]
+   ],
+   "check": [
+    "Both demands – limits and landscape/people measures – answered",
+    "Examples: Sariska, Kuno, lions, bustard, Ladakh homestays",
+    "Legal base mentioned",
+    "Conclusion links core and landscape"
+   ],
+   "narr": {
+    "q": "आठवाँ question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. Wildlife conservation in India must move beyond protected areas to landscapes and people. Examine with suitable examples.",
+    "decode": "इस question को decode करते हैं। ये statement वाला question है, directive है examine। दो demands हैं, सिर्फ़ protected areas वाले तरीके की सीमाएँ, और landscape और लोगों पर based उपाय examples के साथ।",
+    "a": [
+     "Introduction में बताते हैं कि India Wild Life Protection Act उन्नीस सौ बहत्तर के तहत habitats बचाता है और Project Tiger उन्नीस सौ तिहत्तर और Project Cheetah जैसे programmes चलाता है, और कूनो में चार cheetah cubs का जन्म प्रगति दिखाता है।",
+     "पहली sub heading में बाड़ की सीमा है। सरिस्का ने दो हज़ार पाँच में official गिनती उन्नीस होने के बावजूद tigers खो दिए, जानवरों को साथी और genetic diversity के लिए घूमना पड़ता है, और एक ही population एक बीमारी से ख़त्म हो सकती है।",
+     "दूसरी sub heading में landscape tools हैं। Wildlife corridors और highway crossings reserves को जोड़ते हैं, Asiatic lions का दूसरा wild घर risk बाँटता है, Great Indian Bustard के लिए power lines से टक्कर कम करना ज़रूरी है, और Joining the Dots report के बाद field evidence पर monitoring होती है।",
+     "तीसरी sub heading में लोग हैं। लद्दाख के snow leopard इलाकों में homestays tourism की आमदनी बाँटते हैं और पशुओं के नुक़सान के compensation में जुड़ते हैं, और tiger forests और cheetah grasslands बचाने से caracals और Indian wolves भी बचते हैं।",
+     "Conclusion में बात पूरी होती है। Parks core हैं, पर जुड़े हुए landscapes और local लोगों की हिस्सेदारी ही तय करती है कि भीड़ भरे देश में wildlife बचेगा या नहीं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands answer हुईं या नहीं। सरिस्का, कूनो, lions, bustard और लद्दाख के examples आए या नहीं, और legal base का ज़िक्र है या नहीं।"
+   },
+   "word_count": 147
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "topic": "ethics",
+   "case": false,
+   "q": "'Power that cannot easily be questioned demands greater integrity from those who hold it.' Discuss with an example from public administration.",
+   "decode": {
+    "directive": "Discuss – explain the idea and support it with an example",
+    "demands": [
+     "1. Why shielded power needs greater integrity",
+     "2. An example from public administration"
+    ],
+    "limiters": "Public administration; integrity; weak external checks",
+    "skeleton": "Intro: integrity and checks → Body: (a) why (b) example → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Integrity means using power honestly and only for the purpose it was given, even when no one is watching."
+    ],
+    [
+     "Why shielded power needs more",
+     "• Where courts or superiors cannot easily step in, inner conscience is the main check.\n• Misuse in such posts is hard to detect and harder to undo.\n• Public trust rests on the belief that power is used fairly."
+    ],
+    [
+     "An example",
+     "• Article 329(a) keeps delimitation laws out of court so elections are not delayed.\n• An officer drawing boundaries could bend them to help a party, unseen.\n• Integrity – and a narrow review for manifest arbitrariness – keep the process fair."
+    ],
+    [
+     "Conclusion",
+     "The less power is checked from outside, the more it must be guided from within."
+    ]
+   ],
+   "check": [
+    "Both demands answered – the reason and an example",
+    "Integrity defined simply",
+    "Example from administration with a real safeguard",
+    "Crisp conclusion"
+   ],
+   "narr": {
+    "q": "नौवाँ question, GS paper चार से, दस marks का, एक सौ पचास words. Power that cannot easily be questioned demands greater integrity from those who hold it. Discuss with an example from public administration.",
+    "decode": "इस question को decode करते हैं। ये quotation वाला question है, directive है discuss। दो demands हैं, shielded power को ज़्यादा integrity क्यों चाहिए, और public administration से एक example।",
+    "a": [
+     "Introduction में integrity को define करते हैं, यानी power को ईमानदारी से और सिर्फ़ उसी मकसद के लिए use करना जिसके लिए मिली है, तब भी जब कोई देख न रहा हो।",
+     "पहली sub heading में कारण है। जहाँ courts या seniors आसानी से दख़ल न दे सकें, वहाँ अंदर का विवेक ही मुख्य check है, ऐसे posts में गड़बड़ी पकड़ना और सुधारना मुश्किल है, और public का भरोसा इसी पर टिका है कि power fair तरीके से use होगी।",
+     "दूसरी sub heading में example है। Article तीन सौ उनतीस, clause A delimitation laws को court से बाहर रखता है ताकि elections न रुकें। Boundaries बनाने वाला officer चुपचाप किसी party की मदद के लिए उन्हें मोड़ सकता है। Integrity, और manifest arbitrariness के लिए सीमित review, process को fair रखते हैं।",
+     "Conclusion में बात पूरी होती है। बाहर से power पर जितना कम check हो, उसे अंदर से उतना ही ज़्यादा guide होना चाहिए।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Reason और example, दोनों demands पूरी हुईं या नहीं। Integrity सरल शब्दों में define हुई या नहीं, और example में असली safeguard है या नहीं।"
+   },
+   "word_count": 110
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "topic": "ethics_case",
+   "case": true,
+   "q": "Ms. Kavita is the district collector of a drought-hit district. Canal water has fallen to half the usual level, and the sowing season begins in two weeks. Several villages also depend on the same canal for drinking water. A powerful legislator wants full supply for villages in his area, and her superior hints that his support matters for a new irrigation project. Farmers' groups in the tail-end villages, which usually get water last, fear they will get none. Some officials suggest keeping the cut secret to avoid protests. The irrigation data she has is old, and a recent survey shows that many village ponds have dried up.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) What options does Ms. Kavita have? Evaluate them, and state the course of action she should take, with reasons.",
+   "decode": {
+    "directive": "Case study – identify the ethical issues, weigh the options, then give a reasoned course of action",
+    "demands": [
+     "(a) Ethical issues and stakeholders",
+     "(b) Options with merits and demerits",
+     "(b) Chosen course of action and why"
+    ],
+    "limiters": "Ms. Kavita's role as collector; scarce canal water; political pressure; tail-end farmers",
+    "skeleton": "Intro: the dilemma → Body: issues and stakeholders, options, course of action → Conclusion: values shown"
+   },
+   "answer": [
+    [
+     "The dilemma",
+     "Ms. Kavita must share half the usual water among all villages while facing pressure from a legislator and fear of protests."
+    ],
+    [
+     "(a) Ethical issues and stakeholders",
+     "• Fairness and equity: tail-end farmers must not bear the whole shortage.\n• Impartiality: water cannot follow political influence.\n• Transparency: hiding the cut denies farmers time to plan.\nStakeholders: farmers and residents of all villages, the legislator, her superior, officials, the district administration and the public."
+    ],
+    [
+     "(b) Options",
+     "• Give full supply to the legislator's area: avoids pressure, but is unjust.\n• Keep the cut secret: avoids protests for now, but erodes trust and planning.\n• Publish a fair, data-based sharing rule: harder, but just and lasting."
+    ],
+    [
+     "(b) Course of action",
+     "• Update the data quickly with a joint field check.\n• Fix a sharing rule that cuts every village by a known share, with drinking water first.\n• Announce it before sowing, through Gram Sabhas and farmers' groups.\n• Explain the rule in writing to the legislator and her superior, and invite their support.\n• Set up a grievance cell and review the rule weekly."
+    ],
+    [
+     "Conclusion",
+     "By sharing the shortage openly and fairly, Ms. Kavita shows impartiality, transparency and compassion, and keeps public trust in a hard season."
+    ]
+   ],
+   "check": [
+    "Both parts answered – (a) issues and stakeholders, (b) options and course",
+    "Values named: fairness, impartiality, transparency, compassion",
+    "Options weighed with merits and demerits",
+    "Practical, lawful course with grievance redress"
+   ],
+   "narr": {
+    "q": "दसवाँ question, GS paper चार से, case study, बीस marks का, दो सौ पचास words. Ms. Kavita is the district collector of a drought hit district. Canal water has fallen to half the usual level, and the sowing season begins in two weeks. Several villages also depend on the same canal for drinking water. A powerful legislator wants full supply for villages in his area, and her superior hints that his support matters for a new irrigation project. Farmers groups in the tail end villages, which usually get water last, fear they will get none. Some officials suggest keeping the cut secret to avoid protests. The irrigation data she has is old, and a recent survey shows that many village ponds have dried up. option a, What are the ethical issues involved, and who are the stakeholders? option b, What options does Ms. Kavita have? Evaluate them, and state the course of action she should take, with reasons.",
+    "decode": "इस case को decode करते हैं। ये case study है, यानी ethical issues पहचानने हैं, options तौलने हैं, और reasons के साथ course of action देना है। Part a में ethical issues और stakeholders, part b में options और सही course।",
+    "a": [
+     "सबसे पहले dilemma है। कविता को आधे पानी को सभी गाँवों में बाँटना है, जबकि एक legislator का दबाव है और protests का डर भी।",
+     "Part a में ethical issues हैं। Fairness और equity, यानी पूरी कमी आख़िरी गाँवों के किसानों पर न पड़े। Impartiality, यानी पानी political असर के पीछे न जाए। Transparency, क्योंकि कटौती छुपाने से किसान planning नहीं कर पाएँगे। Stakeholders हैं सभी गाँवों के किसान और लोग, legislator, उनके superior, officials, district administration और public।",
+     "Part b में options हैं। Legislator के इलाक़े को पूरा पानी देना, जिससे दबाव तो टलता है पर अन्याय होता है। कटौती छुपाना, जिससे अभी protest टलता है पर भरोसा और planning दोनों टूटते हैं। Fair और data based sharing rule publish करना, जो मुश्किल है पर न्यायपूर्ण और टिकाऊ है।",
+     "Course of action में कविता joint field check से data जल्दी update करें, ऐसा rule बनाएँ जिसमें हर गाँव का हिस्सा तय अनुपात में कटे और पीने का पानी पहले हो, बुआई से पहले ग्राम सभा और किसान groups के ज़रिए इसका announcement करें, legislator और अपने superior को लिख कर rule समझाएँ और उनका साथ माँगें, और grievance cell बनाकर हर हफ़्ते rule की review करें।",
+     "Conclusion में बात पूरी होती है। कमी को खुले और fair तरीके से बाँटकर कविता impartiality, transparency और compassion दिखाती हैं, और मुश्किल मौसम में public का भरोसा बनाए रखती हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों parts answer हुए या नहीं। Values साफ़ नाम से आईं या नहीं, options merits और demerits के साथ तौले गए या नहीं, और course practical और fair है या नहीं।"
+   },
+   "word_count": 183
+  }
+ ],
+ "vote": {
+  "am": "Which question should we decode on YouTube tonight? Comment 1, 2, 3, 4 or 5 👇",
+  "pm": "Which one should we decode tonight at 8:15 PM? Vote 6, 7, 8, 9 or 10 in the comments 👇"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "q": "South Asia may grow old before it grows rich. In this context, examine the challenges India faces in reaping its demographic dividend before the window closes.",
+   "case": false,
+   "topic": "demog"
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "q": "How do traditional water bodies and community-protected lands sustain biodiversity in the Thar Desert? Illustrate with examples.",
+   "case": false,
+   "topic": "crane"
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "The renewal of the Ganga Water Treaty is less about sharing water than about sharing risk. Discuss, and suggest the features of a fair renewed agreement.",
+   "case": false,
+   "topic": "ganga"
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "Examine the constitutional safeguards against the misuse of delimitation powers. To what extent can courts review the process without delaying elections?",
+   "case": false,
+   "topic": "delim"
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "How can the Panchayat Advancement Index make Gram Panchayat Development Plans more evidence-based? Discuss its limitations.",
+   "case": false,
+   "topic": "pai"
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "Discuss the promise and the problems of shifting data centres to space to meet the energy needs of artificial intelligence.",
+   "case": false,
+   "topic": "spacedc"
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "AI tools in health care need clinical evidence before wide use. Discuss with reference to the CATCH 2.0 programme for cancer care.",
+   "case": false,
+   "topic": "catch"
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "Wildlife conservation in India must move beyond protected areas to landscapes and people. Examine with suitable examples.",
+   "case": false,
+   "topic": "wildlife"
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "q": "'Power that cannot easily be questioned demands greater integrity from those who hold it.' Discuss with an example from public administration.",
+   "case": false,
+   "topic": "ethics"
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "q": "Ms. Kavita is the district collector of a drought-hit district. Canal water has fallen to half the usual level, and the sowing season begins in two weeks. Several villages also depend on the same canal for drinking water. A powerful legislator wants full supply for villages in his area, and her superior hints that his support matters for a new irrigation project. Farmers' groups in the tail-end villages, which usually get water last, fear they will get none. Some officials suggest keeping the cut secret to avoid protests. The irrigation data she has is old, and a recent survey shows that many village ponds have dried up.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) What options does Ms. Kavita have? Evaluate them, and state the course of action she should take, with reasons.",
+   "case": true,
+   "topic": "ethics_case"
+  }
+ ]
+}
