@@ -4,15 +4,142 @@
  "run": {
   "date": "2026-12-04",
   "started": "2026-12-04T05:17+05:30",
-  "phase": "processing",
+  "phase": "finished",
   "items": 8,
-  "done": [],
+  "done": [
+   {
+    "file": "03_December_2026",
+    "id": "ci0412-yo-06",
+    "title": "South Asia's Demographic Window – the whole concept in one picture | UPSC GS-I #Shorts",
+    "status": "done",
+    "video": "akyPhQHHa80",
+    "url": "https://youtu.be/akyPhQHHa80",
+    "via": "own",
+    "uploaded": "2026-12-04T05:17+05:30",
+    "scheduled": "2026-12-04T14:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-04T05:17+05:30"
+   },
+   {
+    "file": "03_December_2026",
+    "id": "ci0412-yo-08",
+    "title": "Ganga Water Treaty – the whole concept in one picture | UPSC GS-II #Shorts",
+    "status": "done",
+    "video": "wb7r1D1Uhqw",
+    "url": "https://youtu.be/wb7r1D1Uhqw",
+    "via": "own",
+    "uploaded": "2026-12-04T05:17+05:30",
+    "scheduled": "2026-12-04T14:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-04T05:17+05:30"
+   },
+   {
+    "file": "03_December_2026",
+    "id": "ci0412-yo-10",
+    "title": "Data Centres in Orbit – the whole concept in one picture | UPSC GS-III #Shorts",
+    "status": "done",
+    "video": "MWwk8jFsLC4",
+    "url": "https://youtu.be/MWwk8jFsLC4",
+    "via": "own",
+    "uploaded": "2026-12-04T05:17+05:30",
+    "scheduled": "2026-12-04T15:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-04T05:17+05:30"
+   },
+   {
+    "file": "03_December_2026",
+    "id": "ci0412-yo-12",
+    "title": "Ethics in Today's News – the whole concept in one picture | UPSC GS-IV #Shorts",
+    "status": "done",
+    "video": "wQ_T86QV-70",
+    "url": "https://youtu.be/wQ_T86QV-70",
+    "via": "own",
+    "uploaded": "2026-12-04T05:17+05:30",
+    "scheduled": "2026-12-04T16:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-04T05:17+05:30"
+   },
+   {
+    "file": "03_December_2026",
+    "id": "ci0412-yo-14",
+    "title": "Veerapandiya Kattabomman – the whole concept in one picture | UPSC GS-I #Shorts",
+    "status": "done",
+    "video": "5AUBpEokts0",
+    "url": "https://youtu.be/5AUBpEokts0",
+    "via": "own",
+    "note": "already on channel",
+    "uploaded": "2026-12-04T05:17+05:30",
+    "schedule_error": "set publishAt: YouTube HTTP 400: {\"error\": {\"code\": 400, \"message\": \"The request metadata specifies an invalid scheduled publishing time.\", \"errors\": [{\"message\": \"The request metadata specifies an invalid scheduled publishing time.\", \"domain\": \"youtube.video\", \"reason\": \"invalidPublishAt\", \"locatio",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-04T05:17+05:30"
+   },
+   {
+    "file": "03_December_2026",
+    "id": "ci0412-yo-16",
+    "title": "Delimitation and the Courts – the whole concept in one picture | UPSC GS-II #Shorts",
+    "status": "done",
+    "video": "UP_5TYN2pw0",
+    "url": "https://youtu.be/UP_5TYN2pw0",
+    "via": "own",
+    "uploaded": "2026-12-04T05:17+05:30",
+    "scheduled": "2026-12-04T18:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-04T05:17+05:30"
+   },
+   {
+    "file": "03_December_2026",
+    "id": "ci0412-yo-18",
+    "title": "CATCH 2.0 – the whole concept in one picture | UPSC GS-III #Shorts",
+    "status": "done",
+    "video": "Sfa38YIfgmY",
+    "url": "https://youtu.be/Sfa38YIfgmY",
+    "via": "own",
+    "uploaded": "2026-12-04T05:17+05:30",
+    "scheduled": "2026-12-04T19:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-04T05:17+05:30"
+   },
+   {
+    "file": "03_December_2026",
+    "id": "ci0412-yo-20",
+    "title": "Sweden on the Map – the whole concept in one picture | UPSC GS-I #Shorts",
+    "status": "done",
+    "video": "kigMM_Gv2as",
+    "url": "https://youtu.be/kigMM_Gv2as",
+    "via": "own",
+    "uploaded": "2026-12-04T05:17+05:30",
+    "scheduled": "2026-12-04T20:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-04T05:17+05:30"
+   }
+  ],
   "processing": [],
   "fallback": [],
-  "alerts": [],
-  "todo_old": [],
+  "alerts": [
+   "Prep-Rashan ALERT: YouTube image_short GS-I 5AUBpEokts0 uploaded private but publishAt failed – posting chat sets it"
+  ],
+  "todo_old": [
+   {
+    "file": "03_December_2026",
+    "id": "ci0412-yo-14",
+    "video": "5AUBpEokts0",
+    "do": "yt_schedule",
+    "publish_at": "2026-12-04T17:00+05:30",
+    "thumb_url": null,
+    "error": "set publishAt: YouTube HTTP 400: {\"error\": {\"code\": 400, \"message\": \"The request metadata specifies an invalid scheduled publishing time.\", \"errors\": "
+   }
+  ],
   "mode": "morning",
-  "updated": "2026-12-04T05:18+05:30"
+  "finished": "2026-12-04T05:19+05:30",
+  "updated": "2026-12-04T05:19+05:30"
  },
  "check": {
   "date": "2026-12-04",
