@@ -727,7 +727,15 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/02_December_2026/pa0312-in-4q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "ab50c1eebdcc9e48dc07ccd89e588af6",
+    "why": [
+     "T2 Q51: the clip ends 0.4s before the voice finishes \"the chain of command. तो ये थे आज के इक्यावन सवाल।\""
+    ],
+    "checked": "2026-12-03T12:17+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -790,7 +798,15 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "ab50c1eebdcc9e48dc07ccd89e588af6",
+    "why": [
+     "T2 Q51: the clip ends 0.4s before the voice finishes \"the chain of command. तो ये थे आज के इक्यावन सवाल।\""
+    ],
+    "checked": "2026-12-03T12:17+05:30"
+   }
   },
   {
    "day": 1,
@@ -3803,7 +3819,15 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "b922f0bd90c401651263519be7bc21d2",
+    "why": [
+     "T2 Q51: the clip ends 0.4s before the voice finishes \"the chain of command. तो ये थे आज के इक्यावन सवाल।\""
+    ],
+    "checked": "2026-12-03T12:17+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -7071,7 +7095,15 @@
    "cover": "pa0312-in-4a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/02_December_2026/pa0312-in-4a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-IV MCQ answers explained – all 3 levels: Ethics: hospitality, integrity, equity\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV MCQs Explained – Ethics: hospitality, integrity, equity | 2 December 2026\nThe questions went live at 12 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 1:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #MCQ #GS4",
-   "answer": "✅ The Concept: (b) Generous hospitality\n🎯 The UPSC Prep-Check: (d) Examine it fully, search the prior art and record her reasons\n🏆 The UPSC Expert: (a) Due process under the rule of law"
+   "answer": "✅ The Concept: (b) Generous hospitality\n🎯 The UPSC Prep-Check: (d) Examine it fully, search the prior art and record her reasons\n🏆 The UPSC Expert: (a) Due process under the rule of law",
+   "sync": {
+    "result": "FAIL",
+    "md5": "93a9cd3c4506acfa374d389559a71b4b",
+    "why": [
+     "T2 the clip's audio matches only 64% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-03T12:17+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -7123,7 +7155,13 @@
    "cover": "pa0312-in-4c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/02_December_2026/pa0312-in-4c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-IV MCQ: Ethics in Today's News\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV Concept – Ethics in Today's News | 2 December 2026\nThe concept behind the 12 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 38.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS4",
-   "next_tag": "Next Question Tests your Knowledge on Hampi's Stone Chariot at 2 PM"
+   "next_tag": "Next Question Tests your Knowledge on Hampi's Stone Chariot at 2 PM",
+   "sync": {
+    "result": "PASS",
+    "md5": "b2e381d5d1445d5907cb7fe3da4a5c44",
+    "why": [],
+    "checked": "2026-12-03T12:17+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -7247,7 +7285,15 @@
    ],
    "caption": "✅ GS-IV MCQ answers explained – all 3 levels: Ethics: hospitality, integrity, equity\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV MCQs Explained – Ethics: hospitality, integrity, equity | 2 December 2026\nThe questions went live at 12 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 1:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "answer": "✅ The Concept: (b) Generous hospitality\n🎯 The UPSC Prep-Check: (d) Examine it fully, search the prior art and record her reasons\n🏆 The UPSC Expert: (a) Due process under the rule of law",
-   "title": "GS-IV | MCQs Explained (3 levels) – Ethics: hospitality, integrity, equity | 2 December 2026"
+   "title": "GS-IV | MCQs Explained (3 levels) – Ethics: hospitality, integrity, equity | 2 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "93a9cd3c4506acfa374d389559a71b4b",
+    "why": [
+     "T2 the clip's audio matches only 64% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-03T12:17+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -7298,7 +7344,13 @@
    ],
    "caption": "💡 The concept behind the GS-IV MCQ: Ethics in Today's News\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV Concept – Ethics in Today's News | 2 December 2026\nThe concept behind the 12 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 38.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Hampi's Stone Chariot at 2 PM",
-   "title": "GS-IV | Concept – Ethics in Today's News | 2 December 2026"
+   "title": "GS-IV | Concept – Ethics in Today's News | 2 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "b2e381d5d1445d5907cb7fe3da4a5c44",
+    "why": [],
+    "checked": "2026-12-03T12:17+05:30"
+   }
   },
   {
    "kind": "photo",
@@ -7463,7 +7515,15 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "87a93220b70e4f0a68597726458f21d8",
+    "why": [
+     "T2 the clip's audio matches only 64% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-03T12:17+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -7532,7 +7592,13 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "28c85c6cf81ed26ce887d5ccbbb1cba3",
+    "why": [],
+    "checked": "2026-12-03T12:17+05:30"
+   }
   },
   {
    "platform": "instagram",
