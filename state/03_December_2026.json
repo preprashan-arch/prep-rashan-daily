@@ -440,9 +440,14 @@
    "yt_in_comment": false
   },
   "d1-yo-066": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-04T10:23+05:30"
+   "time": "2026-12-04T10:23+05:30",
+   "id": "-H_iZnjaY_c",
+   "url": "https://youtu.be/-H_iZnjaY_c",
+   "uploaded": "2026-12-04T10:23+05:30",
+   "thumb": "set",
+   "lang": "hi"
   },
   "pa0412-yo-3q": {
    "status": "uploading",
@@ -475,5 +480,7 @@
    "time": "2026-12-04T10:23+05:30"
   }
  },
- "links": {}
+ "links": {
+  "YT_MCQ": "https://youtu.be/-H_iZnjaY_c"
+ }
 }
