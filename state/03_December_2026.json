@@ -452,7 +452,9 @@
    "error": null,
    "replaced": "-H_iZnjaY_c",
    "swap": "uploaded 2026-12-04T15:07+05:30",
-   "tries": 0
+   "tries": 0,
+   "playlist": "added",
+   "captions": "added"
   },
   "pa0412-yo-3q": {
    "status": "done",
