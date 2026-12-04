@@ -4010,12 +4010,10 @@
    ],
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "b12a1644aad8dbfc753c9b9f9f5cecc4",
-    "why": [
-     "T2 Q57: the clip ends 0.4s before the voice finishes \"ds of the boundaries. तो ये थे आज के सत्तावन सवाल।\""
-    ],
-    "checked": "2026-12-04T10:49+05:30"
+    "why": [],
+    "checked": "2026-12-04T13:02+05:30"
    }
   },
   {
