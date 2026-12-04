@@ -1208,6 +1208,14 @@
    "new": "oTH2aQ7NQS0",
    "uploaded": "2026-12-04T15:07+05:30",
    "deleted": "2026-12-04T15:07+05:30"
+  },
+  "pa0412-yo-8q": {
+   "md5": "8c08d9b76ed40e7fffccd48ef8c535f6",
+   "live": "eMtPuL0Japk",
+   "live_url": "https://youtu.be/eMtPuL0Japk",
+   "why": "re-cut: opens on 'Question number seven' (anomaly #14); uploaded file had 0.5 s of Q6 at the start",
+   "marked": "2026-12-04T16:25+05:30",
+   "status": "waiting"
   }
  }
 }
