@@ -70,7 +70,13 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/pa0412-in-1q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "e5d58d8fd174db98cef5ee8c25b20a91",
+    "why": [],
+    "checked": "2026-12-04T14:06+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -133,7 +139,13 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "e5d58d8fd174db98cef5ee8c25b20a91",
+    "why": [],
+    "checked": "2026-12-04T14:06+05:30"
+   }
   },
   {
    "day": 1,
@@ -9634,7 +9646,13 @@
    "cover": "pa0412-in-8c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/pa0412-in-8c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: Sweden on the Map\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Sweden on the Map | 3 December 2026\nThe concept behind the 8 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 8.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS1",
-   "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan"
+   "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
+   "sync": {
+    "result": "PASS",
+    "md5": "ffc422ed30d3a0a7d6c7bce1538de6a2",
+    "why": [],
+    "checked": "2026-12-04T14:06+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -9815,7 +9833,13 @@
    ],
    "caption": "💡 The concept behind the GS-I MCQ: Sweden on the Map\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Sweden on the Map | 3 December 2026\nThe concept behind the 8 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 8.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
-   "title": "GS-I | Concept – Sweden on the Map | 3 December 2026"
+   "title": "GS-I | Concept – Sweden on the Map | 3 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "ffc422ed30d3a0a7d6c7bce1538de6a2",
+    "why": [],
+    "checked": "2026-12-04T14:06+05:30"
+   }
   },
   {
    "kind": "photo",
@@ -10055,7 +10079,13 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "37b49c7e6ce5e1e3309211358f9fe96c",
+    "why": [],
+    "checked": "2026-12-04T14:06+05:30"
+   }
   }
  ],
  "extras": [
