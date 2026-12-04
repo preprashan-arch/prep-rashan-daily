@@ -1589,11 +1589,11 @@
    "pair_role": "q",
    "deck": "d1",
    "media": [
-    "set_0412_8q_Q7-Q9_in_S_V_B1.mp4"
+    "set_0412_8q_Q7-Q9_in_S_V_B2.mp4"
    ],
-   "length": 108.5,
+   "length": 107.3,
    "clip_at": [
-    278.42,
+    279.62,
     383.36
    ],
    "kind": "clip",
@@ -1617,16 +1617,16 @@
    "morning": "2026-12-04",
    "q_spans": [
     [
-     0.05,
-     27.16
+     0,
+     25.96
     ],
     [
-     27.16,
-     75.83
+     25.96,
+     74.63
     ],
     [
-     75.83,
-     104.94
+     74.63,
+     103.74
     ]
    ],
    "day": 1,
@@ -1636,27 +1636,17 @@
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/set_0412_8q_Q7-Q9_in_S_V_B1.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/set_0412_8q_Q7-Q9_in_S_V_B2.mp4"
      ],
-     "md5": "6d0fd88d48416133d199954753dc0d51",
-     "size": 4251952,
-     "name": "set_0412_8q_Q7-Q9_in_S_V_B1.mp4"
+     "md5": "1ce20fa1132e53571d13cffb9c01ec3b",
+     "size": 3839776,
+     "name": "set_0412_8q_Q7-Q9_in_S_V_B2.mp4"
     }
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/pa0412-in-8q_cover_B1.jpg",
    "preban": true,
-   "sync": {
-    "result": "PASS",
-    "md5": "6d0fd88d48416133d199954753dc0d51",
-    "why": [],
-    "checked": "2026-12-04T10:19+05:30",
-    "names": [
-     "Riga",
-     "Strait",
-     "Zealand"
-    ]
-   }
+   "recut": "2026-12-04 trimmed 1.2 s – opens on 'Question number seven' (anomaly #14)"
   },
   {
    "platform": "facebook",
@@ -1664,11 +1654,11 @@
    "pair_role": "q",
    "deck": "d1",
    "media": [
-    "set_0412_8q_Q7-Q9_in_S_V_B1.mp4"
+    "set_0412_8q_Q7-Q9_in_S_V_B2.mp4"
    ],
-   "length": 108.5,
+   "length": 107.3,
    "clip_at": [
-    278.42,
+    279.62,
     383.36
    ],
    "kind": "clip",
@@ -1692,16 +1682,16 @@
    "morning": "2026-12-04",
    "q_spans": [
     [
-     0.05,
-     27.16
+     0,
+     25.96
     ],
     [
-     27.16,
-     75.83
+     25.96,
+     74.63
     ],
     [
-     75.83,
-     104.94
+     74.63,
+     103.74
     ]
    ],
    "day": 1,
@@ -1711,26 +1701,16 @@
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/set_0412_8q_Q7-Q9_in_S_V_B1.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/set_0412_8q_Q7-Q9_in_S_V_B2.mp4"
      ],
-     "md5": "6d0fd88d48416133d199954753dc0d51",
-     "size": 4251952,
-     "name": "set_0412_8q_Q7-Q9_in_S_V_B1.mp4"
+     "md5": "1ce20fa1132e53571d13cffb9c01ec3b",
+     "size": 3839776,
+     "name": "set_0412_8q_Q7-Q9_in_S_V_B2.mp4"
     }
    ],
    "v51": true,
    "preban": true,
-   "sync": {
-    "result": "PASS",
-    "md5": "6d0fd88d48416133d199954753dc0d51",
-    "why": [],
-    "checked": "2026-12-04T10:19+05:30",
-    "names": [
-     "Riga",
-     "Strait",
-     "Zealand"
-    ]
-   }
+   "recut": "2026-12-04 trimmed 1.2 s – opens on 'Question number seven' (anomaly #14)"
   },
   {
    "day": 1,
@@ -4453,11 +4433,11 @@
    "pair_role": "q",
    "deck": "d1",
    "media": [
-    "pa0412-in-8q_yt_B1.mp4"
+    "pa0412-in-8q_yt_B2.mp4"
    ],
-   "length": 108.5,
+   "length": 107.3,
    "clip_at": [
-    278.42,
+    279.62,
     383.36
    ],
    "kind": "clip",
@@ -4481,16 +4461,16 @@
    "morning": "2026-12-04",
    "q_spans": [
     [
-     0.05,
-     27.16
+     0,
+     25.96
     ],
     [
-     27.16,
-     75.83
+     25.96,
+     74.63
     ],
     [
-     75.83,
-     104.94
+     74.63,
+     103.74
     ]
    ],
    "day": 1,
@@ -4499,11 +4479,11 @@
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/pa0412-in-8q_yt_B1.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/pa0412-in-8q_yt_B2.mp4"
      ],
-     "md5": "8b90aba5d31f0f6e95a428ba09ce48ad",
-     "size": 4261157,
-     "name": "pa0412-in-8q_yt_B1.mp4"
+     "md5": "8c08d9b76ed40e7fffccd48ef8c535f6",
+     "size": 3850535,
+     "name": "pa0412-in-8q_yt_B2.mp4"
     }
    ],
    "v51": true,
@@ -4523,17 +4503,7 @@
     "Shorts"
    ],
    "preban": true,
-   "sync": {
-    "result": "PASS",
-    "md5": "8b90aba5d31f0f6e95a428ba09ce48ad",
-    "why": [],
-    "checked": "2026-12-04T10:49+05:30",
-    "names": [
-     "Riga",
-     "Strait",
-     "Zealand"
-    ]
-   }
+   "recut": "2026-12-04 trimmed 1.2 s – opens on 'Question number seven' (anomaly #14)"
   },
   {
    "platform": "youtube",
