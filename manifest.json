@@ -1852,14 +1852,10 @@
    "v51": true,
    "v51_publish": "05:30",
    "sync": {
-    "result": "FAIL",
-    "md5": "a0ae480b273b55e42bd234f2032a5c5d",
-    "why": [
-     "T0 MISSING voice 151.7s: \"Working age growth दो point दो percent a year; दो हज़ार चौबीस से दो हज\" (heard 47%)",
-     "T0 MISSING voice 561.1s: \"क्योंकि revenue पर British Parliament का control इस Act से नहीं आया; इ\" (heard 40%)",
-     "T0 MISSING voice 2408.5s: \"यानी Mains में welfare से rights की ओर बदलाव,\" (heard 38%)"
-    ],
-    "checked": "2026-12-04T11:04+05:30"
+    "result": "PASS",
+    "md5": "693b6af722301e6aab2b97e689708713",
+    "why": [],
+    "checked": "2026-12-04T12:46+05:30"
    }
   },
   {
