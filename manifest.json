@@ -735,12 +735,10 @@
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/pa0412-in-4q_cover_B1.jpg",
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "900929fd14927e487d4c5a3a0cd42cc0",
-    "why": [
-     "T2 Q57: the clip ends 0.4s before the voice finishes \"ds of the boundaries. तो ये थे आज के सत्तावन सवाल।\""
-    ],
-    "checked": "2026-12-04T09:20+05:30"
+    "why": [],
+    "checked": "2026-12-04T09:59+05:30"
    }
   },
   {
