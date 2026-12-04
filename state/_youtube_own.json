@@ -3,45 +3,16 @@
  "links": {},
  "run": {
   "date": "2026-12-04",
-  "started": "2026-12-04T11:08+05:30",
-  "phase": "finished",
-  "items": 2,
-  "done": [
-   {
-    "file": "03_December_2026",
-    "id": "pa0412-yo-2c",
-    "title": "GS-II Concept: Ganga Water Treaty at 30 | UPSC Prelims | 3 December 2026 #Shorts",
-    "status": "done",
-    "video": "km-WcTMeYqI",
-    "url": "https://youtu.be/km-WcTMeYqI",
-    "via": "own",
-    "uploaded": "2026-12-04T11:08+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-04T11:08+05:30"
-   },
-   {
-    "file": "03_December_2026",
-    "id": "pa0412-yo-3c",
-    "title": "GS-III Concept: Data Centres in Orbit | UPSC Prelims | 3 December 2026 #Shorts",
-    "status": "done",
-    "video": "8_wPFkTWtCU",
-    "url": "https://youtu.be/8_wPFkTWtCU",
-    "via": "own",
-    "uploaded": "2026-12-04T11:08+05:30",
-    "scheduled": "2026-12-04T11:32:00+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-04T11:08+05:30"
-   }
-  ],
+  "started": "2026-12-04T12:20+05:30",
+  "phase": "staging",
+  "items": 1,
+  "done": [],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
-  "finished": "2026-12-04T11:09+05:30",
-  "updated": "2026-12-04T11:09+05:30"
+  "updated": "2026-12-04T12:20+05:30"
  },
  "check": {
   "date": "2026-12-04",
