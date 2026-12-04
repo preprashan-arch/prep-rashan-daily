@@ -1852,13 +1852,10 @@
    "v51": true,
    "v51_publish": "05:30",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "693b6af722301e6aab2b97e689708713",
-    "why": [
-     "T0 MISSING voice 561.1s: \"क्योंकि revenue पर British Parliament का control इस Act से नहीं आया; इ\" (heard 40%)",
-     "T0 MISSING voice 3837.0s: \"खोनाजान outflow, और चार point एक square kilometre। तीसरा card, life:\" (heard 42%)"
-    ],
-    "checked": "2026-12-04T12:58+05:30"
+    "why": [],
+    "checked": "2026-12-04T13:01+05:30"
    }
   },
   {
