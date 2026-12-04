@@ -3040,14 +3040,10 @@
    "v51": true,
    "v51_publish": "20:55",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "625864618b5c77c3f0ffef27d9f5e69e",
-    "why": [
-     "T0 MISSING voice 144.0s: \"पर ageing से aged बनना पच्चीस साल में होगा, बत्तीस में नहीं, यानी ज़्य\" (heard 14%)",
-     "T0 MISSING voice 1215.2s: \"Three line whip में attend भी करना है और party के हिसाब से vote भी,\" (heard 46%)",
-     "T0 MISSING voice 1532.2s: \"जिसे Ministry recognise करती है। Recognition से ये सरकारी body नहीं बन\" (heard 48%)"
-    ],
-    "checked": "2026-12-04T13:54+05:30"
+    "why": [],
+    "checked": "2026-12-04T13:57+05:30"
    }
   },
   {
