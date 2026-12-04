@@ -566,7 +566,8 @@
    "error": null,
    "replaced": "km-WcTMeYqI",
    "swap": "uploaded 2026-12-04T13:43+05:30",
-   "tries": 0
+   "tries": 0,
+   "old_deleted": "km-WcTMeYqI deleted 2026-12-04T13:43+05:30 (swap.py – owner 1 Dec 2026 23:22)"
   },
   "pa0412-yo-3c": {
    "status": "done",
@@ -911,9 +912,10 @@
    "live_url": "https://youtu.be/km-WcTMeYqI",
    "why": "DAC7 re-cut 11:31 (old cut: audio only 70-77% of its source span, anomaly #13); live km-WcTMeYqI is the 05:19 file",
    "marked": "2026-12-04T13:19+05:30",
-   "status": "uploaded",
+   "status": "done",
    "new": "QB43VXMr4Lc",
-   "uploaded": "2026-12-04T13:43+05:30"
+   "uploaded": "2026-12-04T13:43+05:30",
+   "deleted": "2026-12-04T13:43+05:30"
   },
   "d1-yo-066": {
    "md5": "8dcf6cdfa810be3132b38b386b71dae7",
