@@ -1646,7 +1646,17 @@
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/pa0412-in-8q_cover_B1.jpg",
    "preban": true,
-   "recut": "2026-12-04 trimmed 1.2 s – opens on 'Question number seven' (anomaly #14)"
+   "recut": "2026-12-04 trimmed 1.2 s – opens on 'Question number seven' (anomaly #14)",
+   "sync": {
+    "result": "PASS",
+    "md5": "1ce20fa1132e53571d13cffb9c01ec3b",
+    "why": [],
+    "checked": "2026-12-04T16:24+05:30",
+    "names": [
+     "Riga",
+     "Strait"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -1710,7 +1720,17 @@
    ],
    "v51": true,
    "preban": true,
-   "recut": "2026-12-04 trimmed 1.2 s – opens on 'Question number seven' (anomaly #14)"
+   "recut": "2026-12-04 trimmed 1.2 s – opens on 'Question number seven' (anomaly #14)",
+   "sync": {
+    "result": "PASS",
+    "md5": "1ce20fa1132e53571d13cffb9c01ec3b",
+    "why": [],
+    "checked": "2026-12-04T16:24+05:30",
+    "names": [
+     "Riga",
+     "Strait"
+    ]
+   }
   },
   {
    "day": 1,
@@ -4503,7 +4523,17 @@
     "Shorts"
    ],
    "preban": true,
-   "recut": "2026-12-04 trimmed 1.2 s – opens on 'Question number seven' (anomaly #14)"
+   "recut": "2026-12-04 trimmed 1.2 s – opens on 'Question number seven' (anomaly #14)",
+   "sync": {
+    "result": "PASS",
+    "md5": "8c08d9b76ed40e7fffccd48ef8c535f6",
+    "why": [],
+    "checked": "2026-12-04T16:24+05:30",
+    "names": [
+     "Riga",
+     "Strait"
+    ]
+   }
   },
   {
    "platform": "youtube",
