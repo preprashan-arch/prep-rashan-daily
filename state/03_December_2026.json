@@ -1312,6 +1312,25 @@
    "tries": 0,
    "boost": "done",
    "yt_in_comment": false
+  },
+  "mains-premiere-4 December 2026": {
+   "platform": "youtube",
+   "status": "done",
+   "id": "6Z0vr8_9ddQ",
+   "url": "https://youtu.be/6Z0vr8_9ddQ",
+   "time": "2026-12-04T18:19+05:30",
+   "publish_at": "2026-12-04T20:15:00+05:30",
+   "av_check": "PASS",
+   "av_md5": "8d4ca87d6d0d3d04793be0935290d482",
+   "questions": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    9
+   ],
+   "tries": 0
   }
  },
  "links": {
