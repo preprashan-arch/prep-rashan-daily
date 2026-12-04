@@ -716,14 +716,16 @@
    "error": null
   },
   "d1-yo-065": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-04T12:48+05:30",
    "id": "CjwSQIxOtpI",
    "url": "https://youtu.be/CjwSQIxOtpI",
    "uploaded": "2026-12-04T12:48+05:30",
    "thumb": "set",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "pa0412-fa-2a": {
    "status": "done",
