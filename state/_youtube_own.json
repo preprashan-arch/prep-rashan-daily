@@ -3,73 +3,16 @@
  "links": {},
  "run": {
   "date": "2026-12-04",
-  "started": "2026-12-04T12:26+05:30",
-  "phase": "finished",
-  "items": 4,
-  "done": [
-   {
-    "file": "03_December_2026",
-    "id": "pa0412-yo-2a",
-    "title": "GS-II MCQ Answers Explained (3 levels): Ganga Water Treaty | UPSC Prelims | 3 December 202",
-    "status": "done",
-    "video": "og5buCk04rk",
-    "url": "https://youtu.be/og5buCk04rk",
-    "via": "own",
-    "uploaded": "2026-12-04T12:26+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-04T12:26+05:30"
-   },
-   {
-    "file": "03_December_2026",
-    "id": "pa0412-yo-4a",
-    "title": "GS-IV MCQ Answers (3 levels): Ethics: values in today's news | 3 December 2026 #Shorts",
-    "status": "done",
-    "video": "P-08ZavsLjE",
-    "url": "https://youtu.be/P-08ZavsLjE",
-    "via": "own",
-    "uploaded": "2026-12-04T12:26+05:30",
-    "scheduled": "2026-12-04T13:04:00+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-04T12:26+05:30"
-   },
-   {
-    "file": "03_December_2026",
-    "id": "pa0412-yo-5a",
-    "title": "GS-I MCQ Answers (3 levels): Veerapandiya Kattabomman | 3 December 2026 #Shorts",
-    "status": "done",
-    "video": "w1mlPfolNzM",
-    "url": "https://youtu.be/w1mlPfolNzM",
-    "via": "own",
-    "uploaded": "2026-12-04T12:26+05:30",
-    "scheduled": "2026-12-04T15:06:00+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-04T12:26+05:30"
-   },
-   {
-    "file": "03_December_2026",
-    "id": "pa0412-yo-7a",
-    "title": "GS-III MCQ Answers (3 levels): CATCH 2.0 – AI in cancer care | 3 December 2026 #Shorts",
-    "status": "done",
-    "video": "5qV4mcq6h-E",
-    "url": "https://youtu.be/5qV4mcq6h-E",
-    "via": "own",
-    "uploaded": "2026-12-04T12:26+05:30",
-    "scheduled": "2026-12-04T19:09:00+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-04T12:26+05:30"
-   }
-  ],
+  "started": "2026-12-04T12:47+05:30",
+  "phase": "staging",
+  "items": 1,
+  "done": [],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
-  "finished": "2026-12-04T12:27+05:30",
-  "updated": "2026-12-04T12:27+05:30"
+  "updated": "2026-12-04T12:47+05:30"
  },
  "check": {
   "date": "2026-12-04",
