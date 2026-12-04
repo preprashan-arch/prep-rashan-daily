@@ -454,7 +454,8 @@
    "swap": "uploaded 2026-12-04T15:07+05:30",
    "tries": 0,
    "playlist": "added",
-   "captions": "added"
+   "captions": "added",
+   "old_deleted": "-H_iZnjaY_c deleted 2026-12-04T15:07+05:30 (swap.py – owner 1 Dec 2026 23:22)"
   },
   "pa0412-yo-3q": {
    "status": "done",
@@ -1104,9 +1105,10 @@
    "live_url": "https://youtu.be/-H_iZnjaY_c",
    "why": "DAC7 rebuilt the Complete videos 11:15/12:30 (corrected timings, chapter lines, question marks); live -H_iZnjaY_c is the 05:19 file",
    "marked": "2026-12-04T13:19+05:30",
-   "status": "uploaded",
+   "status": "done",
    "new": "oTH2aQ7NQS0",
-   "uploaded": "2026-12-04T15:07+05:30"
+   "uploaded": "2026-12-04T15:07+05:30",
+   "deleted": "2026-12-04T15:07+05:30"
   }
  }
 }
