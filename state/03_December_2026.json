@@ -1243,7 +1243,9 @@
    "photo_id": "122115349671531280",
    "url": "https://www.facebook.com/122107782309531280/posts/122115349689531280",
    "time": "2026-12-04T17:40+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0412-in-6c": {
    "status": "done",
