@@ -2243,1098 +2243,1102 @@ two and three. यानी space data centres पर तीन statements ह�
 और सही statements का code चुनना है। सही जवाब है ऑप्शन सी,
 
 562
-00:38:15,405 --> 00:38:19,959
-statements one और two। ये centres Low Earth Orbit में होंगे,
+00:38:15,405 --> 00:38:17,326
+statements one और two।
 
 563
-00:38:19,959 --> 00:38:25,627
-और दो हज़ार तीस तक data centres की बिजली की माँग लगभग नौ सौ पैंतालीस terawatt hours
+00:38:17,326 --> 00:38:21,500
+ये centres Low Earth Orbit में होंगे,
 
 564
-00:38:25,627 --> 00:38:30,262
-हो सकती है। पर ground stations से laser links अभी perfect नहीं हैं।
+00:38:21,500 --> 00:38:25,807
+और दो हज़ार तीस तक data centres की बिजली की माँग लगभग नौ सौ पैंतालीस terawatt hours
 
 565
+00:38:25,807 --> 00:38:30,262
+हो सकती है। पर ground stations से laser links अभी perfect नहीं हैं।
+
+566
 00:38:30,262 --> 00:38:34,379
 Question number thirty nine. The UPSC Expert. Got it right?
 
-566
+567
 00:38:34,379 --> 00:38:36,353
 Challenge three friends to beat you.
 
-567
+568
 00:38:36,353 --> 00:38:40,334
 Consider the following statements about recent moves in space based computing:
 
-568
+569
 00:38:40,334 --> 00:38:46,326
 Statement one: Nvidia Kyber Galaxy system has seventy two GPUs and thirty six CPUs.
 
-569
+570
 00:38:46,326 --> 00:38:47,421
 Statement two:
 
-570
+571
 00:38:47,421 --> 00:38:51,692
 The US Federal Communications Commission authorised SpaceX to deploy up to one
 
-571
+572
 00:38:51,692 --> 00:38:55,241
 million satellites for space based computing. Statement three:
 
-572
+573
 00:38:55,241 --> 00:38:59,785
 Google Project Suncatcher tested a prototype satellite carrying four AI chips.
 
-573
+574
 00:38:59,785 --> 00:39:00,844
 Statement four:
 
-574
+575
 00:39:00,844 --> 00:39:05,065
 Starcloud has proposed a constellation of up to eighty eight thousand satellites.
 
-575
+576
 00:39:05,065 --> 00:39:10,545
 How many of the statements given above are correct? Option A, only one. Option B,
 
-576
+577
 00:39:10,545 --> 00:39:13,779
 only two. Option C, only three. Option D, all four.
 
-577
+578
 00:39:13,779 --> 00:39:19,483
 यानी space data centres पर चार statements हैं, और गिनना है कि कितने सही हैं।
 
-578
+579
 00:39:19,483 --> 00:39:22,207
 सही जवाब है ऑप्शन डी, चारों सही।
 
-579
+580
 00:39:22,207 --> 00:39:25,941
 Kyber Galaxy में बहत्तर GPUs और छत्तीस CPUs हैं,
 
-580
-00:39:25,941 --> 00:39:28,268
+581
+00:39:25,941 --> 00:39:29,800
 FCC ने SpaceX को दस लाख satellites तक का approval दिया,
 
-581
-00:39:28,268 --> 00:39:30,064
+582
+00:39:29,800 --> 00:39:32,400
 Suncatcher ने चार chips वाला prototype test किया,
 
-582
-00:39:30,064 --> 00:39:32,736
+583
+00:39:32,400 --> 00:39:32,736
 और Starcloud ने अट्ठासी हज़ार satellites तक का plan रखा।
 
-583
+584
 00:39:36,426 --> 00:39:41,057
 Question number forty. The Concept.
 
-584
+585
 00:39:41,057 --> 00:39:42,835
 You ought to answer.
 
-585
+586
 00:39:42,835 --> 00:39:46,739
 CATCH two point zero funds the clinical validation of AI tools in National Cancer
 
-586
+587
 00:39:46,739 --> 00:39:51,100
 Grid hospitals before their wider use. Why is such validation most important?
 
-587
+588
 00:39:51,100 --> 00:39:52,226
 Option A,
 
-588
+589
 00:39:52,226 --> 00:39:56,492
 It allows the tool to skip all regulatory review before reaching patients in
 
-589
+590
 00:39:56,492 --> 00:40:01,364
 hospitals. Option B, It shows the tool is safe and accurate in real clinics.
 
-590
+591
 00:40:01,364 --> 00:40:06,038
 Option C, It ensures that only government bodies can build such tools.
 
-591
+592
 00:40:06,038 --> 00:40:11,623
 Option D, It allows hospitals to replace cancer doctors with AI systems.
 
-592
+593
 00:40:11,623 --> 00:40:14,762
 यानी सवाल CATCH two के पीछे के concept पर है,
 
-593
+594
 00:40:14,762 --> 00:40:18,812
 और चारों options में से सबसे सही explanation चुनना है।
 
-594
+595
 00:40:18,812 --> 00:40:20,848
 सही जवाब है ऑप्शन बी।
 
-595
+596
 00:40:20,848 --> 00:40:26,398
 Lab में अच्छा चलने वाला AI tool असली patients और hospital systems में fail हो सकता
 
-596
+597
 00:40:26,398 --> 00:40:31,900
 है। Clinical validation दिखाता है कि tool असली clinics में safe और accurate है।
 
-597
+598
 00:40:31,900 --> 00:40:35,231
 Question number forty one. The UPSC Prep Check.
 
-598
+599
 00:40:35,231 --> 00:40:38,426
 Solve this and see where your preparation stands.
 
-599
+600
 00:40:38,426 --> 00:40:42,589
 With reference to CATCH two point zero, consider the following statements:
 
-600
+601
 00:40:42,589 --> 00:40:43,670
 Statement one:
 
-601
+602
 00:40:43,670 --> 00:40:47,845
 It is a joint programme of the IndiaAI Mission and the National Cancer Grid.
 
-602
+603
 00:40:47,845 --> 00:40:48,838
 Statement two:
 
-603
+604
 00:40:48,838 --> 00:40:53,142
 Applicants must have a solution at Technology Readiness Level five or above.
 
-604
+605
 00:40:53,142 --> 00:40:54,246
 Statement three:
 
-605
+606
 00:40:54,246 --> 00:40:58,256
 Individuals and unregistered teams are eligible for its pilot grants.
 
-606
+607
 00:40:58,256 --> 00:41:03,182
 Which of the statements given above is or are correct? Option A, one only.
 
-607
+608
 00:41:03,182 --> 00:41:09,065
 Option B, one and two only. Option C, two and three only. Option D, one.
 
-608
+609
 00:41:09,065 --> 00:41:12,971
 two and three. यानी CATCH two पर तीन statements हैं,
 
-609
+610
 00:41:12,971 --> 00:41:17,985
 और सही statements का code चुनना है। सही जवाब है ऑप्शन बी,
 
-610
+611
 00:41:17,985 --> 00:41:20,756
 statements one और two। CATCH two,
 
-611
+612
 00:41:20,756 --> 00:41:24,763
 India AI Mission और National Cancer Grid का joint programme है,
 
-612
+613
 00:41:24,763 --> 00:41:28,196
 और tool का TRL five या ऊपर होना चाहिए।
 
-613
+614
 00:41:28,196 --> 00:41:33,962
 पर individuals और unregistered teams eligible नहीं हैं। Question number forty two.
 
-614
+615
 00:41:33,962 --> 00:41:38,332
 The UPSC Expert. Got it right? Challenge three friends to beat you.
 
-615
+616
 00:41:38,332 --> 00:41:43,163
 Consider the following pairs, Item and Detail under CATCH: Pair one: Pilot grant,
 
-616
+617
 00:41:43,163 --> 00:41:47,625
 Up to one करोड़ rupees each for up to ten teams. Pair two: Scale up grant,
 
-617
+618
 00:41:47,625 --> 00:41:51,706
 Up to fifty लाख rupees each for up to seven teams. Pair three: Track B,
 
-618
+619
 00:41:51,706 --> 00:41:56,213
 Four uses such as decision support and trial matching. Pair four:
 
-619
+620
 00:41:56,213 --> 00:41:57,576
 CATCH one point zero,
 
-620
+621
 00:41:57,576 --> 00:42:01,845
 Launched in August twenty twenty five with two hundred ninety nine applications.
 
-621
+622
 00:42:01,845 --> 00:42:05,942
 How many of the pairs given above are correctly matched? Option A, only one.
 
-622
+623
 00:42:05,942 --> 00:42:10,617
 Option B, only two. Option C, only three. Option D, all four.
 
-623
+624
 00:42:10,617 --> 00:42:13,659
 यानी CATCH two पर चार pairs हैं,
 
-624
+625
 00:42:13,659 --> 00:42:18,629
 और गिनना है कि कितने सही match हुए हैं। सही जवाब है ऑप्शन ए,
 
-625
+626
 00:42:18,629 --> 00:42:24,214
 सिर्फ़ एक pair सही। Pilot grant पचास लाख रुपये का है, scale up एक करोड़ रुपये का,
 
-626
+627
 00:42:24,214 --> 00:42:28,275
 यानी पहले दोनों pairs उल्टे हैं। Four uses Track A में हैं।
 
-627
+628
 00:42:28,275 --> 00:42:33,685
 सिर्फ़ CATCH one वाला pair सही है। Question number forty three. The Concept.
 
-628
+629
 00:42:33,685 --> 00:42:38,134
 You ought to answer. Consider the following statements: Statement one:
 
-629
+630
 00:42:38,134 --> 00:42:42,759
 Establishing a second wild population of Asiatic lions outside गुजरात is a
 
-630
+631
 00:42:42,759 --> 00:42:44,897
 conservation goal. Statement two:
 
-631
+632
 00:42:44,897 --> 00:42:49,387
 A single population faces the risk of being wiped out by one disease outbreak.
 
-632
+633
 00:42:49,387 --> 00:42:53,613
 Which one of the following is correct in respect of the above statements? Option A,
 
-633
+634
 00:42:53,613 --> 00:42:56,056
 both Statement one and Statement two are correct,
 
-634
+635
 00:42:56,056 --> 00:42:59,170
 and Statement two explains Statement one. Option B,
 
-635
+636
 00:42:59,170 --> 00:43:01,319
 both Statement one and Statement two are correct,
 
-636
+637
 00:43:01,319 --> 00:43:04,317
 but Statement two does not explain Statement one. Option C,
 
-637
+638
 00:43:04,317 --> 00:43:08,362
 Statement one is correct but Statement two is incorrect. Option D,
 
-638
+639
 00:43:08,362 --> 00:43:11,906
 Statement one is incorrect but Statement two is correct.
 
-639
+640
 00:43:11,906 --> 00:43:17,411
 यानी wildlife conservation पर दो statements हैं, देखना है कि दोनों सही हैं या नहीं,
 
-640
+641
 00:43:17,411 --> 00:43:22,272
 और क्या दूसरा पहले को explain करता है। सही जवाब है ऑप्शन ए।
 
-641
+642
 00:43:22,272 --> 00:43:25,688
 सभी wild Asiatic lions गुजरात के एक इलाके में हैं,
 
-642
+643
 00:43:25,688 --> 00:43:30,178
 और एक बीमारी सबको ख़त्म कर सकती है। इसलिए दूसरी population का goal है,
 
-643
+644
 00:43:30,178 --> 00:43:35,154
 यानी statement two, one को explain करता है। Question number forty four.
 
-644
+645
 00:43:35,154 --> 00:43:40,006
 The UPSC Prep Check. Solve this and see where your preparation stands.
 
-645
+646
 00:43:40,006 --> 00:43:44,512
 With reference to wildlife conservation in India, consider the following statements:
 
-646
+647
 00:43:44,512 --> 00:43:49,578
 Statement one: Project Tiger was launched in nineteen seventy three. Statement two:
 
-647
+648
 00:43:49,578 --> 00:43:54,253
 The National Tiger Conservation Authority is the body that fights organised wildlife
 
-648
+649
 00:43:54,253 --> 00:43:56,306
 crime across India. Statement three:
 
-649
+650
 00:43:56,306 --> 00:44:00,305
 The Wildlife Crime Control Bureau was set up under the Biological Diversity Act,
 
-650
+651
 00:44:00,305 --> 00:44:04,287
 two thousand two. Which of the statements given above is or are correct? Option A,
 
-651
+652
 00:44:04,287 --> 00:44:08,965
 one only. Option B, two and three only.
 
-652
+653
 00:44:08,965 --> 00:44:13,617
 Option C, one and two only. Option D, one. two and three.
 
-653
+654
 00:44:13,617 --> 00:44:16,695
 यानी wildlife conservation पर तीन statements हैं,
 
-654
+655
 00:44:16,695 --> 00:44:21,179
 और सही statements का code चुनना है। सही जवाब है ऑप्शन ए,
 
-655
+656
 00:44:21,179 --> 00:44:26,390
 सिर्फ़ statement one। Project Tiger उन्नीस सौ तिहत्तर में शुरू हुआ।
 
-656
+657
 00:44:26,390 --> 00:44:31,219
 पर organised wildlife crime से WCCB लड़ता है, NTCA नहीं,
 
-657
+658
 00:44:31,219 --> 00:44:35,698
 और WCCB Biological Diversity Act के तहत नहीं बना।
 
-658
+659
 00:44:35,698 --> 00:44:40,119
 Question number forty five. The UPSC Expert. Got it right?
 
-659
+660
 00:44:40,119 --> 00:44:42,245
 Challenge three friends to beat you.
 
-660
+661
 00:44:42,245 --> 00:44:45,656
 Consider the following statements about India conservation lessons: Statement one:
 
-661
+662
 00:44:45,656 --> 00:44:51,598
 सरिस्का lost its tigers in two thousand five despite an official estimate of
 
-662
+663
 00:44:51,598 --> 00:44:53,413
 nineteen. Statement two:
 
-663
+664
 00:44:53,413 --> 00:44:57,863
 The Joining the Dots report moved monitoring towards field evidence on predators,
 
-664
+665
 00:44:57,863 --> 00:45:01,946
 prey and habitats. Statement three: For the Great Indian Bustard,
 
-665
+666
 00:45:01,946 --> 00:45:06,306
 reducing collisions with power lines matters even if captive breeding succeeds.
 
-666
+667
 00:45:06,306 --> 00:45:08,160
 Statement four:
 
-667
+668
 00:45:08,160 --> 00:45:13,642
 Homestays in लद्दाख snow leopard landscapes can add to compensation for livestock
 
-668
+669
 00:45:13,642 --> 00:45:18,439
 losses. How many of the statements given above are correct? Option A, only one.
 
-669
+670
 00:45:18,439 --> 00:45:23,168
 Option B, only two. Option C, only three. Option D, all four.
 
-670
+671
 00:45:23,168 --> 00:45:29,114
 यानी wildlife conservation पर चार statements हैं, और गिनना है कि कितने सही हैं।
 
-671
+672
 00:45:29,114 --> 00:45:34,277
 सही जवाब है ऑप्शन डी, चारों सही। सरिस्का ने दो हज़ार पाँच में tigers खोए,
 
-672
+673
 00:45:34,277 --> 00:45:37,393
 Joining the Dots report ने field evidence पर ज़ोर दिया,
 
-673
+674
 00:45:37,393 --> 00:45:40,461
 Great Indian Bustard के लिए power lines बड़ा ख़तरा हैं,
 
-674
+675
 00:45:40,461 --> 00:45:45,037
 और लद्दाख में homestays से compensation के अलावा आमदनी होती है।
 
-675
+676
 00:45:45,037 --> 00:45:49,505
 Question number forty six. The Concept. You ought to answer.
 
-676
+677
 00:45:49,505 --> 00:45:54,802
 This year many Demoiselle cranes left जैसलमेर within days instead of staying for
 
-677
+678
 00:45:54,802 --> 00:45:59,145
 months. Which one of the following best explains this? Option A,
 
-678
+679
 00:45:59,145 --> 00:46:04,558
 The species IUCN Red List status was changed to Endangered this year. Option B,
 
-679
+680
 00:46:04,558 --> 00:46:08,663
 Their breeding grounds have now shifted from Eurasia to the थार Desert itself.
 
-680
+681
 00:46:08,663 --> 00:46:14,485
 Option C, Low rain dried ponds and wetlands, cutting food and water.
 
-681
+682
 00:46:14,485 --> 00:46:19,369
 Option D, Birdwatching tourism was banned across जैसलमेर district this winter.
 
-682
+683
 00:46:19,369 --> 00:46:22,928
 यानी सवाल Demoiselle crane के पीछे के concept पर है,
 
-683
+684
 00:46:22,928 --> 00:46:27,370
 और चारों options में से सबसे सही explanation चुनना है।
 
-684
+685
 00:46:27,370 --> 00:46:29,395
 सही जवाब है ऑप्शन सी।
 
-685
+686
 00:46:29,395 --> 00:46:34,224
 जैसलमेर में एक सौ अड़सठ की जगह सिर्फ़ सतहत्तर millimetre बारिश हुई।
 
-686
+687
 00:46:34,224 --> 00:46:37,853
 नाडियाँ और wetlands सूख गए, खाना और पानी कम पड़ा,
 
-687
+688
 00:46:37,853 --> 00:46:43,829
 इसलिए cranes जल्दी चली गईं। Question number forty seven. The UPSC Prep Check.
 
-688
+689
 00:46:43,829 --> 00:46:47,053
 Solve this and see where your preparation stands.
 
-689
+690
 00:46:47,053 --> 00:46:51,046
 With reference to the Demoiselle crane, consider the following statements:
 
-690
+691
 00:46:51,046 --> 00:46:55,666
 Statement one: It is the world smallest crane species. Statement two:
 
-691
+692
 00:46:55,666 --> 00:47:00,193
 It breeds in the grasslands and steppes of Eurasia and winters in the Indian
 
-692
+693
 00:47:00,193 --> 00:47:05,255
 subcontinent. Statement three: It feeds mainly on seeds and other plant material.
 
-693
+694
 00:47:05,255 --> 00:47:10,543
 Which of the statements given above is or are correct? Option A, one and two only.
 
-694
+695
 00:47:10,543 --> 00:47:14,987
 Option B, two and three only. Option C,
 
-695
+696
 00:47:14,987 --> 00:47:18,615
 one and three only. Option D, one. two and three.
 
-696
+697
 00:47:18,615 --> 00:47:21,638
 यानी Demoiselle crane पर तीन statements हैं,
 
-697
+698
 00:47:21,638 --> 00:47:27,395
 और सही statements का code चुनना है। सही जवाब है ऑप्शन डी, तीनों सही।
 
-698
+699
 00:47:27,395 --> 00:47:30,394
 Demoiselle crane दुनिया की सबसे छोटी crane है,
 
-699
+700
 00:47:30,394 --> 00:47:34,567
 Eurasia में breed करती है और Indian subcontinent में सर्दी बिताती है,
 
-700
+701
 00:47:34,567 --> 00:47:39,872
 और ज़्यादातर seeds और पौधे खाती है। Question number forty eight.
 
-701
+702
 00:47:39,872 --> 00:47:44,396
 The UPSC Expert. Got it right? Challenge three friends to beat you.
 
-702
+703
 00:47:44,396 --> 00:47:48,388
 Match List one with List two, where List one is Term and List two is Meaning: A,
 
-703
+704
 00:47:48,388 --> 00:47:53,275
 नाडी. one, A sacred grove protected by the community. B, खडीन. two,
 
-704
+705
 00:47:53,275 --> 00:47:58,830
 A village pond or reservoir. C, ओरण. three, A Ramsar site in फलोदी district.
 
-705
+706
 00:47:58,830 --> 00:48:02,227
 D, खीचन. four, A traditional runoff harvesting system.
 
-706
+707
 00:48:02,227 --> 00:48:07,825
 Select the correct answer using the code given below: Option A, A, two. B,
 
-707
+708
 00:48:07,825 --> 00:48:13,628
 one. C, four. D, three. Option B, A, four.
 
-708
+709
 00:48:13,628 --> 00:48:17,565
 B, two. C, one. D, three. Option C, A, two. B, four. C, one. D, three. Option D, A,
 
-709
+710
 00:48:17,565 --> 00:48:18,652
 two. B, four. C, three. D, one.
 
-710
+711
 00:48:18,652 --> 00:48:23,539
 यानी Demoiselle crane पर List one को List two से match करना है,
 
-711
+712
 00:48:23,539 --> 00:48:27,915
 और सही code चुनना है। सही जवाब है ऑप्शन सी।
 
-712
+713
 00:48:27,915 --> 00:48:33,905
 नाडी यानी गाँव का तालाब, खडीन यानी बारिश का पानी रोकने का पुराना तरीका,
 
-713
+714
 00:48:33,905 --> 00:48:39,516
 ओरण यानी community का sacred grove, और खीचन, फलोदी की Ramsar site।
 
-714
+715
 00:48:39,516 --> 00:48:43,441
 Question number forty nine. The Concept. You ought to answer.
 
-715
+716
 00:48:43,441 --> 00:48:47,263
 An Eco Sensitive Zone has been notified around दीपोर बील.
 
-716
+717
 00:48:47,263 --> 00:48:51,626
 Which one of the following best describes the purpose of such a zone? Option A,
 
-717
+718
 00:48:51,626 --> 00:48:55,920
 To act as a buffer that regulates harmful activities. Option B,
 
-718
+719
 00:48:55,920 --> 00:49:00,386
 To move every family and village out of the area around the wetland. Option C,
 
-719
+720
 00:49:00,386 --> 00:49:04,714
 To upgrade the wetland from a sanctuary to a national park. Option D,
 
-720
+721
 00:49:04,714 --> 00:49:08,449
 To allow unrestricted tourism around the lake so as to raise funds.
 
-721
+722
 00:49:08,449 --> 00:49:11,532
 यानी सवाल दीपोर बील के पीछे के concept पर है,
 
-722
+723
 00:49:11,532 --> 00:49:17,356
 और चारों options में से सबसे सही explanation चुनना है। सही जवाब है ऑप्शन ए।
 
-723
+724
 00:49:17,356 --> 00:49:20,465
 Eco Sensitive Zone एक buffer है,
 
-724
+725
 00:49:20,465 --> 00:49:24,941
 जो protected area के आसपास नुकसान वाले कामों को regulate करता है,
 
-725
+726
 00:49:24,941 --> 00:49:29,848
 जैसे mining और polluting industries पर रोक। Question number fifty.
 
-726
+727
 00:49:29,848 --> 00:49:34,343
 The UPSC Prep Check. Solve this and see where your preparation stands.
 
-727
+728
 00:49:34,343 --> 00:49:38,971
 With reference to दीपोर बील, consider the following statements: Statement one:
 
-728
+729
 00:49:38,971 --> 00:49:43,663
 The बशिष्ठ and कलमनी rivers drain water out of the lake. Statement two:
 
-729
+730
 00:49:43,663 --> 00:49:47,294
 It is the only Ramsar site in असम. Statement three:
 
-730
+731
 00:49:47,294 --> 00:49:50,683
 It was formed in a former channel of the ब्रह्मपुत्र River.
 
-731
+732
 00:49:50,683 --> 00:49:56,376
 Which of the statements given above is or are correct? Option A, two only. Option B,
 
-732
+733
 00:49:56,376 --> 00:50:00,891
 one and three only. Option C, one and two only. Option D, two and three only.
 
-733
+734
 00:50:00,891 --> 00:50:06,093
 यानी दीपोर बील पर तीन statements हैं, और सही statements का code चुनना है।
 
-734
+735
 00:50:06,093 --> 00:50:10,987
 सही जवाब है ऑप्शन डी, statements two और three। दीपोर बील,
 
-735
+736
 00:50:10,987 --> 00:50:15,646
 असम की अकेली Ramsar site है, और ब्रह्मपुत्र के पुराने channel में बना है।
 
-736
+737
 00:50:15,646 --> 00:50:20,338
 पर बशिष्ठ और कलमनी इसमें पानी लाती हैं, बाहर खोनाजान channel ले जाता है।
 
-737
+738
 00:50:20,338 --> 00:50:25,378
 Question number fifty one. The UPSC Expert. Got it right?
 
-738
+739
 00:50:25,378 --> 00:50:27,319
 Challenge three friends to beat you.
 
-739
+740
 00:50:27,319 --> 00:50:31,650
 Consider the following statements about दीपोर बील and its new Eco Sensitive Zone:
 
-740
+741
 00:50:31,650 --> 00:50:32,925
 Statement one:
 
-741
+742
 00:50:32,925 --> 00:50:37,077
 The zone covers about thirty eight point nine square kilometres around the wetland.
 
-742
+743
 00:50:37,077 --> 00:50:41,270
 Statement two: Commercial mining and stone quarrying are prohibited in the zone.
 
-743
+744
 00:50:41,270 --> 00:50:45,218
 Statement three: The रानी and गर्भंगा hills lie to the north of the lake.
 
-744
+745
 00:50:45,218 --> 00:50:46,236
 Statement four:
 
-745
+746
 00:50:46,236 --> 00:50:49,868
 The Spot billed Pelican and Baer Pochard are among the birds it supports.
 
-746
+747
 00:50:49,868 --> 00:50:54,105
 How many of the statements given above are correct? Option A, only one. Option B,
 
-747
+748
 00:50:54,105 --> 00:50:58,533
 only two. Option C, only three. Option D, all four.
 
-748
+749
 00:50:58,533 --> 00:51:03,636
 यानी दीपोर बील पर चार statements हैं, और गिनना है कि कितने सही हैं।
 
-749
+750
 00:51:03,636 --> 00:51:09,218
 सही जवाब है ऑप्शन सी, तीन सही। ESZ अड़तीस point नौ square kilometre का है,
 
-750
+751
 00:51:09,218 --> 00:51:14,985
 mining और quarrying बंद है, और Spot billed Pelican और Baer Pochard यहाँ मिलते हैं।
 
-751
+752
 00:51:14,985 --> 00:51:18,791
 पर रानी और गर्भंगा hills lake के दक्षिण में हैं, उत्तर में नहीं।
 
-752
+753
 00:51:18,791 --> 00:51:23,285
 Question number fifty two. The Concept. You ought to answer.
 
-753
+754
 00:51:23,285 --> 00:51:28,509
 The Milky Way is visible to the naked eye at अनिनी but not in most Indian cities.
 
-754
+755
 00:51:28,509 --> 00:51:31,670
 Which one of the following best explains this? Option A,
 
-755
+756
 00:51:31,670 --> 00:51:36,631
 अनिनी lies much closer than Indian cities to the centre of our galaxy. Option B,
 
-756
+757
 00:51:36,631 --> 00:51:39,856
 Low artificial light leaves the sky dark. Option C,
 
-757
+758
 00:51:39,856 --> 00:51:44,571
 Telescopes at अनिनी project an image of the Milky Way into the sky. Option D,
 
-758
+759
 00:51:44,571 --> 00:51:47,558
 Most Indian cities lie south of the Tropic of Cancer.
 
-759
+760
 00:51:47,558 --> 00:51:50,591
 यानी सवाल अनिनी observatory के पीछे के concept पर है,
 
-760
+761
 00:51:50,591 --> 00:51:56,555
 और चारों options में से सबसे सही explanation चुनना है। सही जवाब है ऑप्शन बी।
 
-761
+762
 00:51:56,555 --> 00:52:01,288
 शहरों की artificial light आसमान को रोशन कर देती है, यानी light pollution।
 
-762
+763
 00:52:01,288 --> 00:52:06,048
 अनिनी में ये light बहुत कम है, इसलिए Milky Way आँख से दिख जाती है।
 
-763
+764
 00:52:06,048 --> 00:52:09,421
 Question number fifty three. The UPSC Prep Check.
 
-764
+765
 00:52:09,421 --> 00:52:12,593
 Solve this and see where your preparation stands.
 
-765
+766
 00:52:12,593 --> 00:52:16,916
 With reference to the astro tourism observatory at अनिनी,
 
-766
+767
 00:52:16,916 --> 00:52:19,917
 consider the following statements: Statement one:
 
-767
+768
 00:52:19,917 --> 00:52:24,863
 It was developed by ISRO in association with अरुणाचल प्रदेश Department of Tourism.
 
-768
+769
 00:52:24,863 --> 00:52:29,205
 Statement two: It is located in the तवांग district of अरुणाचल प्रदेश.
 
-769
+770
 00:52:29,205 --> 00:52:30,302
 Statement three:
 
-770
+771
 00:52:30,302 --> 00:52:35,558
 Its S fifty smart telescope captures live colour images of galaxies and nebulae.
 
-771
+772
 00:52:35,558 --> 00:52:41,413
 Which of the statements given above is or are correct? Option A, one only. Option B,
 
-772
+773
 00:52:41,413 --> 00:52:46,428
 one and three only. Option C, two and three only. Option D, three only.
 
-773
+774
 00:52:46,428 --> 00:52:52,353
 यानी अनिनी observatory पर तीन statements हैं, और सही statements का code चुनना है।
 
-774
+775
 00:52:52,353 --> 00:52:57,113
 सही जवाब है ऑप्शन डी, सिर्फ़ statement three। Observatory स्टारस्केप्स ने बनाया,
 
-775
+776
 00:52:57,113 --> 00:53:01,084
 ISRO ने नहीं, और ये दिबांग Valley में है, तवांग में नहीं।
 
-776
+777
 00:53:01,084 --> 00:53:06,220
 S fifty smart telescope galaxies और nebulae की live colour images लेता है।
 
-777
+778
 00:53:06,220 --> 00:53:10,801
 Question number fifty four. The UPSC Expert. Got it right?
 
-778
+779
 00:53:10,801 --> 00:53:16,257
 Challenge three friends to beat you. Consider the following pairs, Site and Feature:
 
-779
+780
 00:53:16,257 --> 00:53:21,384
 Pair one: हानले, India first designated dark sky reserve. Pair two:
 
-780
+781
 00:53:21,384 --> 00:53:26,422
 चांगथांग, Wildlife sanctuary in which the हानले reserve lies. Pair three:
 
-781
+782
 00:53:26,422 --> 00:53:32,144
 नक्षत्र सभा, Astro tourism initiative of उत्तराखंड. Pair four: मातु Waterfall,
 
-782
+783
 00:53:32,144 --> 00:53:36,797
 Near the अनिनी observatory. How many of the pairs given above are correctly matched?
 
-783
+784
 00:53:36,797 --> 00:53:42,173
 Option A, only one. Option B, only two. Option C, only three. Option D,
 
-784
+785
 00:53:42,173 --> 00:53:45,383
 all four. यानी अनिनी observatory पर चार pairs हैं,
 
-785
+786
 00:53:45,383 --> 00:53:50,558
 और गिनना है कि कितने सही match हुए हैं। सही जवाब है ऑप्शन डी,
 
-786
+787
 00:53:50,558 --> 00:53:54,774
 चारों pairs सही। हानले India का पहला dark sky reserve है,
 
-787
+788
 00:53:54,774 --> 00:53:59,929
 जो चांगथांग Wildlife Sanctuary में है, नक्षत्र सभा उत्तराखंड का initiative है,
 
-788
+789
 00:53:59,929 --> 00:54:04,288
 और मातु Waterfall, अनिनी observatory के पास है।
 
-789
+790
 00:54:04,288 --> 00:54:09,210
 Question number fifty five. The Concept. You ought to answer. Ms. X,
 
-790
+791
 00:54:09,210 --> 00:54:14,049
 a district officer, must cut canal water to villages in a drought year.
 
-791
+792
 00:54:14,049 --> 00:54:18,158
 Which one of the following is the fairest approach? Option A,
 
-792
+793
 00:54:18,158 --> 00:54:22,835
 Cut supply first to the villages that have complained the least. Option B,
 
-793
+794
 00:54:22,835 --> 00:54:27,620
 Keep the decision secret until the canal flow has been reduced. Option C,
 
-794
+795
 00:54:27,620 --> 00:54:32,141
 Give full supply to her own village and cut the others equally. Option D,
 
-795
+796
 00:54:32,141 --> 00:54:36,608
 Publish clear sharing rules early, based on verified data. यानी एक situation दी है,
 
-796
+797
 00:54:36,608 --> 00:54:41,290
 और चारों options में से सबसे सही ethical रास्ता चुनना है।
 
-797
+798
 00:54:41,290 --> 00:54:46,908
 सही जवाब है ऑप्शन डी। सूखे में fairness का मतलब है कि नियम पहले से बताए जाएँ,
 
-798
+799
 00:54:46,908 --> 00:54:50,478
 verified data पर हों, और सब पर बराबर लागू हों,
 
-799
+800
 00:54:50,478 --> 00:54:55,690
 ताकि किसान बुआई से पहले planning कर सकें। Question number fifty six.
 
-800
+801
 00:54:55,690 --> 00:55:00,889
 The UPSC Prep Check. Solve this and see where your preparation stands.
 
-801
+802
 00:55:00,889 --> 00:55:02,778
 Mr. Y, a health officer,
 
-802
+803
 00:55:02,778 --> 00:55:08,013
 finds that elderly patients in his district depend wholly on unpaid care by women in
 
-803
+804
 00:55:08,013 --> 00:55:08,948
 their families.
 
-804
+805
 00:55:08,948 --> 00:55:13,426
 Which one of the following steps best reflects an ethic of care with justice?
 
-805
+806
 00:55:13,426 --> 00:55:17,897
 Option A, Train and pay community care workers linked to primary care.
 
-806
+807
 00:55:17,897 --> 00:55:23,574
 Option B, Advise families that the care of their elders is a private matter.
 
-807
+808
 00:55:23,574 --> 00:55:29,514
 Option C, Shift elderly patients to distant city hospitals for long stays. Option D,
 
-808
+809
 00:55:29,514 --> 00:55:32,974
 Ask women to leave paid work so that they can care full time.
 
-809
+810
 00:55:32,974 --> 00:55:38,617
 यानी एक situation दी है, और चारों options में से सबसे सही ethical रास्ता चुनना है।
 
-810
+811
 00:55:38,617 --> 00:55:43,976
 सही जवाब है ऑप्शन ए। Ethic of care बुज़ुर्गों की देखभाल को महत्व देता है,
 
-811
+812
 00:55:43,976 --> 00:55:47,649
 और justice कहता है कि ये बोझ सिर्फ़ women पर न पड़े।
 
-812
+813
 00:55:47,649 --> 00:55:51,900
 Trained और paid care workers दोनों बातें पूरी करते हैं।
 
-813
+814
 00:55:51,900 --> 00:55:56,454
 Question number fifty seven. The UPSC Expert. Got it right?
 
-814
+815
 00:55:56,454 --> 00:55:58,494
 Challenge three friends to beat you.
 
-815
+816
 00:55:58,494 --> 00:56:03,271
 A body is shielded from routine court challenges so that elections are not delayed.
 
-816
+817
 00:56:03,271 --> 00:56:06,981
 Its officers are tempted to redraw a boundary to help a party.
 
-817
+818
 00:56:06,981 --> 00:56:09,574
 Which value is most at stake? Option A,
 
-818
+819
 00:56:09,574 --> 00:56:13,070
 Efficiency in finishing the boundary work quickly. Option B,
 
-819
+820
 00:56:13,070 --> 00:56:16,780
 Integrity in using power for its proper purpose. Option C,
 
-820
+821
 00:56:16,780 --> 00:56:21,296
 Loyalty to senior officers who supervise the work. Option D,
 
-821
+822
 00:56:21,296 --> 00:56:25,260
 Secrecy of the official records of the boundaries. यानी एक situation दी है,
 
-822
+823
 00:56:25,260 --> 00:56:30,252
 और चारों options में से सबसे सही ethical रास्ता चुनना है।
 
-823
+824
 00:56:30,252 --> 00:56:34,577
 सही जवाब है ऑप्शन बी, integrity। जब courts की रोक कम हो,
 
-824
+825
 00:56:34,577 --> 00:56:37,471
 तब अंदर की integrity और ज़रूरी हो जाती है।
 
-825
+826
 00:56:37,471 --> 00:56:42,142
 Power सिर्फ़ उसी मकसद के लिए use हो जिसके लिए वो मिली है।
 
-826
+827
 00:56:42,142 --> 00:56:47,614
 ये रही answer key. एक डी; दो बी; तीन बी; चार बी; पाँच सी; छह बी; सात सी; आठ डी;
 
-827
+828
 00:56:47,614 --> 00:56:52,466
 नौ सी; दस बी। ग्यारह बी; बारह ए; तेरह डी; चौदह सी; पंद्रह डी; सोलह ए; सत्रह सी;
 
-828
+829
 00:56:52,466 --> 00:56:56,846
 अठारह सी; उन्नीस सी; बीस बी। इक्कीस बी; बाईस ए; तेईस बी; चौबीस ए; पच्चीस डी;
 
-829
+830
 00:56:56,846 --> 00:57:01,406
 छब्बीस ए; सत्ताईस सी; अट्ठाईस सी; उनतीस डी; तीस बी। इकतीस सी; बत्तीस सी; तैंतीस बी;
 
-830
+831
 00:57:01,406 --> 00:57:05,411
 चौंतीस ए; पैंतीस बी; छत्तीस सी; सैंतीस डी; अड़तीस सी; उनतालीस डी; चालीस बी।
 
-831
+832
 00:57:05,411 --> 00:57:09,345
 इकतालीस बी; बयालीस ए; तैंतालीस ए; चवालीस ए; पैंतालीस डी; छियालीस सी; सैंतालीस डी;
 
-832
+833
 00:57:09,345 --> 00:57:13,646
 अड़तालीस सी; उनचास ए; पचास डी। इक्यावन सी; बावन बी; तिरपन डी; चौवन डी; पचपन डी;
 
-833
+834
 00:57:13,646 --> 00:57:18,624
 छप्पन ए; सत्तावन बी। अपना score गिनिए, और जो सवाल गलत हुए,
 
-834
+835
 00:57:18,624 --> 00:57:23,888
 उनके elimination tricks PDF में दोबारा पढ़िए। प्रेप राशन के साथ बने रहिए।
 
-835
+836
 00:57:23,888 --> 00:57:28,198
 आज की PDF टेलीग्राम पर free मिलेगी, link description में। Thank you.
 
