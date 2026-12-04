@@ -3038,7 +3038,17 @@
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/Daily_Current_Affairs_-_Rashan_03_December_2026_MCQs_and_Explanations_Video_Hindi_Captions.srt",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/thumb_d2.jpg",
    "v51": true,
-   "v51_publish": "20:55"
+   "v51_publish": "20:55",
+   "sync": {
+    "result": "FAIL",
+    "md5": "625864618b5c77c3f0ffef27d9f5e69e",
+    "why": [
+     "T0 MISSING voice 144.0s: \"पर ageing से aged बनना पच्चीस साल में होगा, बत्तीस में नहीं, यानी ज़्य\" (heard 14%)",
+     "T0 MISSING voice 1215.2s: \"Three line whip में attend भी करना है और party के हिसाब से vote भी,\" (heard 46%)",
+     "T0 MISSING voice 1532.2s: \"जिसे Ministry recognise करती है। Recognition से ये सरकारी body नहीं बन\" (heard 48%)"
+    ],
+    "checked": "2026-12-04T13:54+05:30"
+   }
   },
   {
    "platform": "telegram",
@@ -6792,7 +6802,15 @@
    "cover": "pa0412-in-3a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/pa0412-in-3a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-III MCQ answers explained – all 3 levels: Space-based data centres\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – Space-based data centres | 3 December 2026\nThe questions went live at 10 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 11:30 AM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #MCQ #GS3",
-   "answer": "✅ The Concept: (d) With no air, heat leaves only by radiation, needing large radiators\n🎯 The UPSC Prep-Check: (c) I and II only\n🏆 The UPSC Expert: (d) All four"
+   "answer": "✅ The Concept: (d) With no air, heat leaves only by radiation, needing large radiators\n🎯 The UPSC Prep-Check: (c) I and II only\n🏆 The UPSC Expert: (d) All four",
+   "sync": {
+    "result": "FAIL",
+    "md5": "7282955207e37849c2b8f68583fd3063",
+    "why": [
+     "T2 the clip's audio matches only 76% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-04T13:54+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -6974,7 +6992,15 @@
    ],
    "caption": "✅ GS-III MCQ answers explained – all 3 levels: Space-based data centres\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – Space-based data centres | 3 December 2026\nThe questions went live at 10 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 11:30 AM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "answer": "✅ The Concept: (d) With no air, heat leaves only by radiation, needing large radiators\n🎯 The UPSC Prep-Check: (c) I and II only\n🏆 The UPSC Expert: (d) All four",
-   "title": "GS-III | MCQs Explained (3 levels) – Space-based data centres | 3 December 2026"
+   "title": "GS-III | MCQs Explained (3 levels) – Space-based data centres | 3 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "7282955207e37849c2b8f68583fd3063",
+    "why": [
+     "T2 the clip's audio matches only 76% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-04T13:54+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -7196,7 +7222,15 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "f35b82bb087c3d754ff7420f568d4252",
+    "why": [
+     "T2 the clip's audio matches only 76% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-04T13:54+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -8448,7 +8482,16 @@
    "cover": "pa0412-in-6a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/pa0412-in-6a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-II MCQ answers explained – all 3 levels: Delimitation and judicial review\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II MCQs Explained – Delimitation and judicial review | 3 December 2026\nThe questions went live at 4 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 5:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #MCQ #GS2",
-   "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (c) II and III only\n🏆 The UPSC Expert: (c) I only"
+   "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (c) II and III only\n🏆 The UPSC Expert: (c) I only",
+   "sync": {
+    "result": "FAIL",
+    "md5": "18cb3b9812b02c4a44caffbdd050c52f",
+    "why": [
+     "T2 Q17: the clip ends 0.2s before the voice finishes \"ं Speaker के फ़ैसलों पर सीमित review बचाया गया था।\"",
+     "T2 the clip's audio matches only 74% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-04T13:54+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -8630,7 +8673,16 @@
    ],
    "caption": "✅ GS-II MCQ answers explained – all 3 levels: Delimitation and judicial review\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II MCQs Explained – Delimitation and judicial review | 3 December 2026\nThe questions went live at 4 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 5:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (c) II and III only\n🏆 The UPSC Expert: (c) I only",
-   "title": "GS-II | MCQs Explained (3 levels) – Delimitation and judicial review | 3 December 2026"
+   "title": "GS-II | MCQs Explained (3 levels) – Delimitation and judicial review | 3 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "18cb3b9812b02c4a44caffbdd050c52f",
+    "why": [
+     "T2 Q17: the clip ends 0.2s before the voice finishes \"ं Speaker के फ़ैसलों पर सीमित review बचाया गया था।\"",
+     "T2 the clip's audio matches only 74% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-04T13:54+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -8852,7 +8904,16 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "182a67377f29c3cef2d990c842eac73d",
+    "why": [
+     "T2 Q17: the clip ends 0.2s before the voice finishes \"ं Speaker के फ़ैसलों पर सीमित review बचाया गया था।\"",
+     "T2 the clip's audio matches only 74% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-04T13:54+05:30"
+   }
   },
   {
    "platform": "youtube",
