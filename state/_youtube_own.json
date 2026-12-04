@@ -4,15 +4,31 @@
  "run": {
   "date": "2026-12-04",
   "started": "2026-12-04T10:52+05:30",
-  "phase": "processing",
+  "phase": "finished",
   "items": 1,
-  "done": [],
+  "done": [
+   {
+    "file": "03_December_2026",
+    "id": "pa0412-yo-2q",
+    "title": "Can you crack this UPSC GS-II MCQ? Ganga Water Treaty | 3 December 2026 #Shorts",
+    "status": "done",
+    "video": "g2JDbIcdX1E",
+    "url": "https://youtu.be/g2JDbIcdX1E",
+    "via": "own",
+    "uploaded": "2026-12-04T10:52+05:30",
+    "thumb": "set",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-04T10:52+05:30"
+   }
+  ],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
-  "updated": "2026-12-04T10:52+05:30"
+  "finished": "2026-12-04T10:53+05:30",
+  "updated": "2026-12-04T10:53+05:30"
  },
  "check": {
   "date": "2026-12-04",
