@@ -3,33 +3,16 @@
  "links": {},
  "run": {
   "date": "2026-12-04",
-  "started": "2026-12-04T05:29+05:30",
-  "phase": "finished",
+  "started": "2026-12-04T07:01+05:30",
+  "phase": "staging",
   "items": 1,
-  "done": [
-   {
-    "file": "03_December_2026",
-    "id": "pa0412-yo-1q",
-    "title": "Can you crack this UPSC GS-I MCQ? South Asia's demographic dividend | 3 December 2026 #Sho",
-    "status": "done",
-    "video": "bOB7PpNA59s",
-    "url": "https://youtu.be/bOB7PpNA59s",
-    "via": "own",
-    "uploaded": "2026-12-04T05:29+05:30",
-    "thumb": "set",
-    "scheduled": "2026-12-04T14:00+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-04T05:29+05:30"
-   }
-  ],
+  "done": [],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
-  "finished": "2026-12-04T05:31+05:30",
-  "updated": "2026-12-04T05:31+05:30"
+  "updated": "2026-12-04T07:01+05:30"
  },
  "check": {
   "date": "2026-12-04",
