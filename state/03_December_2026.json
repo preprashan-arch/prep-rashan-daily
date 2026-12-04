@@ -929,7 +929,9 @@
    "id": "1123049027230558",
    "url": "https://www.facebook.com/reel/1123049027230558/",
    "time": "2026-12-04T14:04+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0412-in-5q": {
    "status": "done",
