@@ -716,12 +716,18 @@
    "error": null
   },
   "d1-yo-065": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-04T12:47+05:30"
+   "time": "2026-12-04T12:48+05:30",
+   "id": "CjwSQIxOtpI",
+   "url": "https://youtu.be/CjwSQIxOtpI",
+   "uploaded": "2026-12-04T12:48+05:30",
+   "thumb": "set",
+   "lang": "hi"
   }
  },
  "links": {
-  "YT_MCQ": "https://youtu.be/-H_iZnjaY_c"
+  "YT_MCQ": "https://youtu.be/-H_iZnjaY_c",
+  "YT_PPT": "https://youtu.be/CjwSQIxOtpI"
  }
 }
