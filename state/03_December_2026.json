@@ -535,7 +535,8 @@
    "error": null,
    "replaced": "eMtPuL0Japk",
    "swap": "uploaded 2026-12-04T16:42+05:30",
-   "tries": 0
+   "tries": 0,
+   "old_deleted": "eMtPuL0Japk deleted 2026-12-04T16:42+05:30 (swap.py – owner 1 Dec 2026 23:22)"
   },
   "tg-links-d1": {
    "status": "done",
@@ -1225,9 +1226,10 @@
    "live_url": "https://youtu.be/eMtPuL0Japk",
    "why": "re-cut: opens on 'Question number seven' (anomaly #14); uploaded file had 0.5 s of Q6 at the start",
    "marked": "2026-12-04T16:25+05:30",
-   "status": "uploaded",
+   "status": "done",
    "new": "TYMeX894RYk",
-   "uploaded": "2026-12-04T16:42+05:30"
+   "uploaded": "2026-12-04T16:42+05:30",
+   "deleted": "2026-12-04T16:42+05:30"
   }
  }
 }
