@@ -283,7 +283,13 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/pa0412-in-2q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "3ed04e17b683f7948ab9166551de0311",
+    "why": [],
+    "checked": "2026-12-04T08:29+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -346,7 +352,13 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "3ed04e17b683f7948ab9166551de0311",
+    "why": [],
+    "checked": "2026-12-04T08:29+05:30"
+   }
   },
   {
    "day": 1,
@@ -5560,7 +5572,13 @@
    "cover": "pa0412-in-1c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/pa0412-in-1c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: South Asia's Demographic Dividend\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – South Asia's Demographic Dividend | 3 December 2026\nThe concept behind the 6 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 3.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS1",
-   "next_tag": "Next Question Tests your Knowledge on Ganga Water Treaty at 8 AM"
+   "next_tag": "Next Question Tests your Knowledge on Ganga Water Treaty at 8 AM",
+   "sync": {
+    "result": "PASS",
+    "md5": "ed69bcc8e71536d7a6f8b094b902d88d",
+    "why": [],
+    "checked": "2026-12-04T08:29+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -5741,7 +5759,13 @@
    ],
    "caption": "💡 The concept behind the GS-I MCQ: South Asia's Demographic Dividend\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – South Asia's Demographic Dividend | 3 December 2026\nThe concept behind the 6 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 3.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Ganga Water Treaty at 8 AM",
-   "title": "GS-I | Concept – South Asia's Demographic Dividend | 3 December 2026"
+   "title": "GS-I | Concept – South Asia's Demographic Dividend | 3 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "ed69bcc8e71536d7a6f8b094b902d88d",
+    "why": [],
+    "checked": "2026-12-04T08:29+05:30"
+   }
   },
   {
    "kind": "photo",
