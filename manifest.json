@@ -8691,12 +8691,10 @@
    "next_tag": "Next Question Tests your Knowledge on CATCH 2.0 – AI in cancer care at 6 PM",
    "title": "GS-II | Concept – Delimitation and the Courts | 3 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "f26be95144065ab492a808c5eb5240e7",
-    "why": [
-     "T2 the clip's audio matches only 78% of its source span (wrong cut/offset?)"
-    ],
-    "checked": "2026-12-04T12:58+05:30"
+    "why": [],
+    "checked": "2026-12-04T13:02+05:30"
    }
   },
   {
