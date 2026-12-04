@@ -7585,12 +7585,10 @@
    "next_tag": "Next Question Tests your Knowledge on Veerapandiya Kattabomman at 2 PM",
    "title": "GS-IV | Concept – Ethics in Today's News | 3 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "679e9e9cc88b1e05e7b6199ceee59309",
-    "why": [
-     "T2 the clip's audio matches only 76% of its source span (wrong cut/offset?)"
-    ],
-    "checked": "2026-12-04T12:58+05:30"
+    "why": [],
+    "checked": "2026-12-04T13:02+05:30"
    }
   },
   {
