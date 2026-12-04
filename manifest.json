@@ -2418,7 +2418,13 @@
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/Daily_Current_Affairs_-_Rashan_03_December_2026_MCQs_Video_Hindi_Captions.srt",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/thumb_d1.jpg",
    "v51": true,
-   "v51_publish": "10:00"
+   "v51_publish": "10:00",
+   "sync": {
+    "result": "PASS",
+    "md5": "8dcf6cdfa810be3132b38b386b71dae7",
+    "why": [],
+    "checked": "2026-12-04T14:02+05:30"
+   }
   },
   {
    "platform": "youtube",
