@@ -844,5 +844,15 @@
  "links": {
   "YT_MCQ": "https://youtu.be/-H_iZnjaY_c",
   "YT_PPT": "https://youtu.be/CjwSQIxOtpI"
+ },
+ "swaps": {
+  "pa0412-yo-2c": {
+   "md5": "496b64bcafc16545b6ee0896d7f3d0ec",
+   "live": "km-WcTMeYqI",
+   "live_url": "https://youtu.be/km-WcTMeYqI",
+   "why": "DAC7 re-cut 11:31 (old cut: audio only 70-77% of its source span, anomaly #13); live km-WcTMeYqI is the 05:19 file",
+   "marked": "2026-12-04T13:19+05:30",
+   "status": "waiting"
+  }
  }
 }
