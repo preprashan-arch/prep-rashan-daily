@@ -508,7 +508,13 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/pa0412-in-3q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "09cfd6ae1e6c4a814e392a771aaa0eb2",
+    "why": [],
+    "checked": "2026-12-04T09:20+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -571,7 +577,13 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "09cfd6ae1e6c4a814e392a771aaa0eb2",
+    "why": [],
+    "checked": "2026-12-04T09:20+05:30"
+   }
   },
   {
    "day": 1,
@@ -721,7 +733,15 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/pa0412-in-4q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "900929fd14927e487d4c5a3a0cd42cc0",
+    "why": [
+     "T2 Q57: the clip ends 0.4s before the voice finishes \"ds of the boundaries. तो ये थे आज के सत्तावन सवाल।\""
+    ],
+    "checked": "2026-12-04T09:20+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -784,7 +804,15 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "900929fd14927e487d4c5a3a0cd42cc0",
+    "why": [
+     "T2 Q57: the clip ends 0.4s before the voice finishes \"ds of the boundaries. तो ये थे आज के सत्तावन सवाल।\""
+    ],
+    "checked": "2026-12-04T09:20+05:30"
+   }
   },
   {
    "day": 1,
@@ -6078,7 +6106,17 @@
    "cover": "pa0412-in-2a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/pa0412-in-2a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-II MCQ answers explained – all 3 levels: Ganga Water Treaty\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II MCQs Explained – Ganga Water Treaty | 3 December 2026\nThe questions went live at 8 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 9:30 AM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #MCQ #GS2",
-   "answer": "✅ The Concept: (d) A fixed release would make upstream users bear more of any fall in flow\n🎯 The UPSC Prep-Check: (c) I and III only\n🏆 The UPSC Expert: (d) There are two correct statements, that are statements I and III."
+   "answer": "✅ The Concept: (d) A fixed release would make upstream users bear more of any fall in flow\n🎯 The UPSC Prep-Check: (c) I and III only\n🏆 The UPSC Expert: (d) There are two correct statements, that are statements I and III.",
+   "sync": {
+    "result": "FAIL",
+    "md5": "4b4d507d39f95d88d244268401e4c04b",
+    "why": [
+     "T2 Q15: the clip ends 0.3s before the voice finishes \"ौ पचासी के arrangements ने वो guarantee हटा दी थी।\"",
+     "T3 highlights vs voice off by up to 2.6s inside the clip",
+     "T2 the clip's audio matches only 59% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-04T09:20+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -6130,7 +6168,15 @@
    "cover": "pa0412-in-2c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/pa0412-in-2c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-II MCQ: Ganga Water Treaty at 30\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – Ganga Water Treaty at 30 | 3 December 2026\nThe concept behind the 8 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 12.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS2",
-   "next_tag": "Next Question Tests your Knowledge on Space-based data centres at 10 AM"
+   "next_tag": "Next Question Tests your Knowledge on Space-based data centres at 10 AM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "d7b77296dc2f5fe10881a16c245eec7a",
+    "why": [
+     "T2 the clip's audio matches only 70% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-04T09:20+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -6254,7 +6300,17 @@
    ],
    "caption": "✅ GS-II MCQ answers explained – all 3 levels: Ganga Water Treaty\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II MCQs Explained – Ganga Water Treaty | 3 December 2026\nThe questions went live at 8 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 9:30 AM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "answer": "✅ The Concept: (d) A fixed release would make upstream users bear more of any fall in flow\n🎯 The UPSC Prep-Check: (c) I and III only\n🏆 The UPSC Expert: (d) There are two correct statements, that are statements I and III.",
-   "title": "GS-II | MCQs Explained (3 levels) – Ganga Water Treaty | 3 December 2026"
+   "title": "GS-II | MCQs Explained (3 levels) – Ganga Water Treaty | 3 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "4b4d507d39f95d88d244268401e4c04b",
+    "why": [
+     "T2 Q15: the clip ends 0.3s before the voice finishes \"ौ पचासी के arrangements ने वो guarantee हटा दी थी।\"",
+     "T3 highlights vs voice off by up to 2.6s inside the clip",
+     "T2 the clip's audio matches only 59% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-04T09:20+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -6305,7 +6361,15 @@
    ],
    "caption": "💡 The concept behind the GS-II MCQ: Ganga Water Treaty at 30\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – Ganga Water Treaty at 30 | 3 December 2026\nThe concept behind the 8 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 12.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Space-based data centres at 10 AM",
-   "title": "GS-II | Concept – Ganga Water Treaty at 30 | 3 December 2026"
+   "title": "GS-II | Concept – Ganga Water Treaty at 30 | 3 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "d7b77296dc2f5fe10881a16c245eec7a",
+    "why": [
+     "T2 the clip's audio matches only 77% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-04T09:20+05:30"
+   }
   },
   {
    "kind": "photo",
@@ -6600,7 +6664,16 @@
    "cover": "pa0412-in-3a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/pa0412-in-3a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-III MCQ answers explained – all 3 levels: Space-based data centres\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – Space-based data centres | 3 December 2026\nThe questions went live at 10 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 11:30 AM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #MCQ #GS3",
-   "answer": "✅ The Concept: (d) With no air, heat leaves only by radiation, needing large radiators\n🎯 The UPSC Prep-Check: (c) I and II only\n🏆 The UPSC Expert: (d) All four"
+   "answer": "✅ The Concept: (d) With no air, heat leaves only by radiation, needing large radiators\n🎯 The UPSC Prep-Check: (c) I and II only\n🏆 The UPSC Expert: (d) All four",
+   "sync": {
+    "result": "FAIL",
+    "md5": "b63b68fbaa1a7ca58b42ebd45c1adeb1",
+    "why": [
+     "T3 highlights vs voice off by up to 2.9s inside the clip",
+     "T2 the clip's audio matches only 71% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-04T09:20+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -6652,7 +6725,15 @@
    "cover": "pa0412-in-3c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/pa0412-in-3c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-III MCQ: Data Centres in Orbit\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – Data Centres in Orbit | 3 December 2026\nThe concept behind the 10 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 31.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS3",
-   "next_tag": "Next Question Tests your Knowledge on Ethics: values in today's news at 12 PM"
+   "next_tag": "Next Question Tests your Knowledge on Ethics: values in today's news at 12 PM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "aefc8f999dc5b48e0db14d3941549e08",
+    "why": [
+     "T3 highlights vs voice off by up to 2.9s inside the clip"
+    ],
+    "checked": "2026-12-04T09:20+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -6776,7 +6857,16 @@
    ],
    "caption": "✅ GS-III MCQ answers explained – all 3 levels: Space-based data centres\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – Space-based data centres | 3 December 2026\nThe questions went live at 10 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 11:30 AM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "answer": "✅ The Concept: (d) With no air, heat leaves only by radiation, needing large radiators\n🎯 The UPSC Prep-Check: (c) I and II only\n🏆 The UPSC Expert: (d) All four",
-   "title": "GS-III | MCQs Explained (3 levels) – Space-based data centres | 3 December 2026"
+   "title": "GS-III | MCQs Explained (3 levels) – Space-based data centres | 3 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "b63b68fbaa1a7ca58b42ebd45c1adeb1",
+    "why": [
+     "T3 highlights vs voice off by up to 2.9s inside the clip",
+     "T2 the clip's audio matches only 72% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-04T09:20+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -6827,7 +6917,15 @@
    ],
    "caption": "💡 The concept behind the GS-III MCQ: Data Centres in Orbit\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – Data Centres in Orbit | 3 December 2026\nThe concept behind the 10 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 31.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Ethics: values in today's news at 12 PM",
-   "title": "GS-III | Concept – Data Centres in Orbit | 3 December 2026"
+   "title": "GS-III | Concept – Data Centres in Orbit | 3 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "aefc8f999dc5b48e0db14d3941549e08",
+    "why": [
+     "T3 highlights vs voice off by up to 2.9s inside the clip"
+    ],
+    "checked": "2026-12-04T09:20+05:30"
+   }
   },
   {
    "kind": "photo",
