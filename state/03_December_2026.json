@@ -536,14 +536,16 @@
    "tries": 0
   },
   "pa0412-yo-2q": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-04T10:52+05:30",
    "id": "g2JDbIcdX1E",
    "url": "https://youtu.be/g2JDbIcdX1E",
    "uploaded": "2026-12-04T10:52+05:30",
    "thumb": "set",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   }
  },
  "links": {
