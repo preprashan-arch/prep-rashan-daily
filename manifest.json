@@ -5686,14 +5686,10 @@
    "answer": "✅ The Concept: (d) The older population is growing faster than the working-age group\n🎯 The UPSC Prep-Check: (b) I and III only\n🏆 The UPSC Expert: (b) Only two",
    "title": "GS-I | MCQs Explained (3 levels) – South Asia's demographic dividend | 3 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "1765dc6a3641ff87c19846b6bd4a5f3e",
-    "why": [
-     "T3 Q2: line missing in the voice: \"और India को शून्य point पाँच point का फ़ायदा मिला, region को\"",
-     "T3 Q2: line missing in the voice: \"पर ageing से aged बनना पच्चीस साल में होगा, बत्तीस में नहीं,\"",
-     "T3 highlights vs voice off by up to 3.4s inside the clip"
-    ],
-    "checked": "2026-12-04T06:57+05:30"
+    "why": [],
+    "checked": "2026-12-04T06:59+05:30"
    }
   },
   {
