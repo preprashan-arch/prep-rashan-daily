@@ -555,23 +555,27 @@
    "tries": 0
   },
   "pa0412-yo-2c": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-04T11:08+05:30",
    "id": "km-WcTMeYqI",
    "url": "https://youtu.be/km-WcTMeYqI",
    "uploaded": "2026-12-04T11:08+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "pa0412-yo-3c": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-04T11:08+05:30",
    "id": "8_wPFkTWtCU",
    "url": "https://youtu.be/8_wPFkTWtCU",
    "uploaded": "2026-12-04T11:08+05:30",
    "scheduled": "2026-12-04T11:32:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   }
  },
  "links": {
