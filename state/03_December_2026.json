@@ -853,6 +853,14 @@
    "why": "DAC7 re-cut 11:31 (old cut: audio only 70-77% of its source span, anomaly #13); live km-WcTMeYqI is the 05:19 file",
    "marked": "2026-12-04T13:19+05:30",
    "status": "waiting"
+  },
+  "d1-yo-066": {
+   "md5": "8dcf6cdfa810be3132b38b386b71dae7",
+   "live": "-H_iZnjaY_c",
+   "live_url": "https://youtu.be/-H_iZnjaY_c",
+   "why": "DAC7 rebuilt the Complete videos 11:15/12:30 (corrected timings, chapter lines, question marks); live -H_iZnjaY_c is the 05:19 file",
+   "marked": "2026-12-04T13:19+05:30",
+   "status": "waiting"
   }
  }
 }
