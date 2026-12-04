@@ -1,0 +1,20 @@
+{
+ "file": "03_December_2026",
+ "tar_md5": "5cc7a0fea257755acada278ba62174e8",
+ "tar_size": 121958400,
+ "video": "Mains_Answer_Writing_Rashan_10_Questions_4_December_2026.mp4",
+ "video_md5": "5d0f409dd7af320cdd62dbdf28bf3c40",
+ "pdf": "Mains_Answer_Writing_Rashan_4_December_2026.pdf",
+ "parts": [
+  {
+   "name": "mains_pack_03_December_2026.tar.part00",
+   "md5": "25d6bca0c1db4cf275c36537d7d3c2a7",
+   "size": 99614720
+  },
+  {
+   "name": "mains_pack_03_December_2026.tar.part01",
+   "md5": "aa7e4d56b122c6eb5eebedbaa7a566b3",
+   "size": 22343680
+  }
+ ]
+}
