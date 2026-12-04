@@ -1574,6 +1574,12 @@
    "note": "day ZIP (2 parts, 308+294 MiB, final record + growth Word inside) on the hand-over branch – handover 2026-12-03",
    "time": "2026-12-03T22:20+05:30",
    "tries": 0
+  },
+  "shoutout-2026-12-04": {
+   "status": "skipped",
+   "reason": "no correct letter (1 viewer comment, set 4 – B,d,c; Expert letter not correct / no username)",
+   "time": "2026-12-04T06:05+05:30",
+   "tries": 0
   }
  },
  "links": {
