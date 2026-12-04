@@ -1,486 +1,486 @@
 1
-00:00:00,000 --> 00:00:04,415
-नमस्ते students. प्रेप राशन, यानी प्रेप राशन ट्यूटोरियल की एक unit,
+00:00:00,000 --> 00:00:02,844
+नमस्ते students. प्रेप राशन,
 
 2
-00:00:04,415 --> 00:00:07,094
-के Daily Current Affairs राशन में आपका स्वागत है।
+00:00:02,844 --> 00:00:07,094
+यानी प्रेप राशन ट्यूटोरियल की एक unit,
 
 3
-00:00:07,094 --> 00:00:12,643
-आज की date है तीन December दो हज़ार छब्बीस। आज हम उन्नीस topics cover करेंगे,
+00:00:07,094 --> 00:00:11,229
+के Daily Current Affairs राशन में आपका स्वागत है।
 
 4
-00:00:12,643 --> 00:00:17,410
-चारों GS papers से। हर topic के बाद उसी विषय के PYQ और FQ आएँगे,
+00:00:11,229 --> 00:00:15,731
+आज की date है तीन December दो हज़ार छब्बीस।
 
 5
-00:00:17,410 --> 00:00:22,945
-और हर topic के साथ Prelims hook और Mains angle भी।
+00:00:15,731 --> 00:00:20,430
+आज हम उन्नीस topics cover करेंगे, चारों GS papers से।
 
 6
-00:00:22,945 --> 00:00:30,709
-आज South Asia की बूढ़ी होती आबादी से लेकर space में data centres तक,
+00:00:20,430 --> 00:00:26,044
+हर topic के बाद उसी विषय के PYQ और FQ आएँगे,
 
 7
-00:00:30,709 --> 00:00:36,607
-और गंगा के पानी से लेकर Demoiselle cranes तक,
+00:00:26,044 --> 00:00:30,709
+और हर topic के साथ Prelims hook और Mains angle भी।
 
 8
-00:00:36,607 --> 00:00:42,372
-बहुत कुछ है, तो ध्यान से सुनिए और साथ में notes बनाते चलिए।
+00:00:30,709 --> 00:00:36,607
+आज South Asia की बूढ़ी होती आबादी से लेकर space में data centres तक,
 
 9
-00:00:42,372 --> 00:00:44,977
-तो चलिए शुरू करते हैं।
+00:00:36,607 --> 00:00:42,372
+और गंगा के पानी से लेकर Demoiselle cranes तक, बहुत कुछ है,
 
 10
-00:00:48,307 --> 00:00:52,398
-पहले आज का plan देख लेते हैं। GS Paper एक में चार topics हैं:
+00:00:42,372 --> 00:00:46,889
+तो ध्यान से सुनिए और साथ में notes बनाते चलिए।
 
 11
-00:00:52,398 --> 00:00:56,453
-South Asia का demographic dividend,
+00:00:46,889 --> 00:00:52,398
+तो चलिए शुरू करते हैं। पहले आज का plan देख लेते हैं।
 
 12
-00:00:56,453 --> 00:00:59,200
-वीरपांडिय कट्टबोम्मन,
+00:00:52,398 --> 00:00:55,586
+GS Paper एक में चार topics हैं:
 
 13
-00:00:59,200 --> 00:01:04,140
-और mapping में Sweden और Mauritania।
+00:00:55,586 --> 00:01:00,311
+South Asia का demographic dividend, वीरपांडिय कट्टबोम्मन,
 
 14
+00:01:00,311 --> 00:01:04,140
+और mapping में Sweden और Mauritania।
+
+15
 00:01:04,140 --> 00:01:08,681
 GS Paper दो में आठ topics हैं: गंगा Water Treaty,
 
-15
+16
 00:01:08,681 --> 00:01:14,423
 delimitation और courts, party whips, Constitution एक सौ बत्तीसवाँ Amendment Bill,
 
-16
+17
 00:01:14,423 --> 00:01:18,459
 Indian Olympic Association, International Day of Persons with Disabilities,
 
-17
+18
 00:01:18,459 --> 00:01:22,848
 पंचायत Advancement Index, और business schools की Triple Crown accreditation।
 
-18
+19
 00:01:22,848 --> 00:01:27,511
 GS Paper तीन में छह topics हैं: space में data centres, CATCH two point zero,
 
-19
+20
 00:01:27,511 --> 00:01:31,545
 कूनो के cheetah cubs और wildlife conservation, Demoiselle crane, दीपोर बील,
 
-20
+21
 00:01:31,545 --> 00:01:36,380
 और अनिनी observatory। और GS Paper चार में आज की news से fairness, care,
 
-21
+22
 00:01:36,380 --> 00:01:42,280
 stewardship और accountability। चलिए शुरू करते हैं GS Paper एक से, यानी history,
 
-22
+23
 00:01:42,280 --> 00:01:47,594
 Indian society और mapping। इस section में चार topics हैं। पहला topic,
 
-23
+24
 00:01:47,594 --> 00:01:52,445
 Indian Society, population and ageing: South Asia Demographic Dividend:
 
-24
+25
 00:01:52,445 --> 00:01:55,561
 A दो हज़ार चौंतीस Peak and Less Time to Prepare।
 
-25
+26
 00:01:55,561 --> 00:02:00,852
 World Bank का अनुमान है कि South Asia में working age लोगों का share दो हज़ार चौंतीस
 
-26
+27
 00:02:00,852 --> 00:02:06,415
 में peak पर होगा। उसके बाद भी working age लोगों की गिनती कुछ समय बढ़ सकती है,
 
-27
+28
 00:02:06,415 --> 00:02:12,036
 क्योंकि बुज़ुर्गों की आबादी और तेज़ी से बढ़ रही है। Figures देखिए। दो हज़ार चौंतीस,
 
-28
+29
 00:02:12,036 --> 00:02:17,486
 यानी working age share peaks। बाईस percent, यानी of world working age people।
 
-29
+30
 00:02:17,486 --> 00:02:22,182
 शून्य point छह percent, यानी yearly growth, दो हज़ार चौबीस से दो हज़ार पचास।
 
-30
+31
 00:02:22,182 --> 00:02:27,562
 इकतीस mn, यानी care workers needed by दो हज़ार पचास। Illustration में:
 
-31
+32
 00:02:27,562 --> 00:02:31,702
 South Asia demographic window। इसमें हैं: उन्नीस सौ साठ से दो हज़ार तेईस;
 
-32
+33
 00:02:31,702 --> 00:02:37,668
 Working age growth दो point दो percent a year; दो हज़ार चौबीस से दो हज़ार पचास;
 
-33
+34
 00:02:37,668 --> 00:02:41,302
 Growth slows to शून्य point छह percent a year; दो हज़ार चौंतीस;
 
-34
+35
 00:02:41,302 --> 00:02:46,670
 Working age share peaks; दो हज़ार उनचास; पैंसठ plus reach चौदह percent, aged।
 
-35
+36
 00:02:46,670 --> 00:02:50,276
 नीचे Less time to prepare: Ageing to aged in पच्चीस years,
 
-36
+37
 00:02:50,276 --> 00:02:54,349
 not बत्तीस से सात fewer years। Key terms: Demographic dividend,
 
-37
+38
 00:02:54,349 --> 00:02:58,100
 यानी growth from a larger workforce। Aged society,
 
-38
+39
 00:02:58,100 --> 00:03:02,242
 यानी पैंसठ plus at चौदह percent or more। Care economy,
 
-39
+40
 00:03:02,242 --> 00:03:07,469
 यानी work of caring for others। अब चार cards। पहला card, window:
 
-40
+41
 00:03:07,469 --> 00:03:10,062
 बाईस percent of world workforce,
 
-41
+42
 00:03:10,062 --> 00:03:15,557
 दो point दो percent falls to शून्य point छह percent, और Peak in दो हज़ार चौंतीस।
 
-42
+43
 00:03:15,557 --> 00:03:21,479
 दूसरा card, ageing: चौदह percent aged पैंसठ plus by दो हज़ार उनचास, पच्चीस years,
 
-43
+44
 00:03:21,479 --> 00:03:26,606
 not बत्तीस, और सात fewer years। तीसरा card, gaps: Only साठ percent employed,
 
-44
+45
 00:03:26,606 --> 00:03:31,384
 Mostly informal, और Care need तेरह to इकतीस mn। चौथा card, way ahead:
 
-45
+46
 00:03:31,384 --> 00:03:35,362
 Jobs and apprenticeships, Women in paid work, और Pension and eldercare।
 
-46
+47
 00:03:35,362 --> 00:03:39,443
 Prelims hook, in English: South Asia: working age share peaks twenty thirty four;
 
-47
+48
 00:03:39,443 --> 00:03:42,116
 sixty five plus fourteen percent by twenty forty nine;
 
-48
+49
 00:03:42,116 --> 00:03:45,458
 ageing to aged in twenty five years; only sixty percent employed.
 
-49
+50
 00:03:45,458 --> 00:03:49,624
 यानी South Asia का demographic window दो हज़ार चौंतीस में peak करेगा,
 
-50
+51
 00:03:49,624 --> 00:03:53,368
 दो हज़ार उनचास तक पैंसठ plus लोग चौदह percent होंगे,
 
-51
+52
 00:03:53,368 --> 00:03:58,591
 और ageing से aged बनने में सिर्फ़ पच्चीस साल लगेंगे, यानी तैयारी के लिए सात साल कम।
 
-52
+53
 00:03:58,591 --> 00:04:03,737
 Mains angle, in English: Population, employment and social security,
 
-53
+54
 00:04:03,737 --> 00:04:06,475
 using the dividend before the window closes.
 
-54
+55
 00:04:06,475 --> 00:04:11,177
 यानी Mains में सवाल बन सकता है कि demographic dividend को jobs, skills,
 
-55
+56
 00:04:11,177 --> 00:04:15,347
 women की participation और pension से कैसे सच्चा फ़ायदा बनाया जाए।
 
-56
+57
 00:04:15,347 --> 00:04:19,290
 Answer में केरल और बिहार के फ़र्क का उदाहरण दीजिए।
 
-57
+58
 00:04:19,290 --> 00:04:24,503
 अब इसी विषय के PYQ और FQ। Previous year and possible questions.
 
-58
+59
 00:04:24,503 --> 00:04:29,736
 PYQ, Prelims, in English: UPSC CSE Prelims twenty eleven:
 
-59
+60
 00:04:29,736 --> 00:04:32,946
 India is regarded as a country with Demographic Dividend.
 
-60
+61
 00:04:32,946 --> 00:04:38,359
 This is due to a Its high population in the age group below fifteen years b Its high
 
-61
+62
 00:04:38,359 --> 00:04:43,708
 population in the age group of fifteen to sixty four years c Its high population in
 
-62
+63
 00:04:43,708 --> 00:04:48,205
 the age group above sixty five years d Its high total population PYQ, Mains,
 
-63
+64
 00:04:48,205 --> 00:04:52,211
 in English: UPSC CSE Mains twenty sixteen, GS II:
 
-64
+65
 00:04:52,211 --> 00:04:56,829
 Demographic Dividend in India will remain only theoretical unless our manpower
 
-65
+66
 00:04:56,829 --> 00:04:59,793
 becomes more educated, aware, skilled and creative.
 
-66
+67
 00:04:59,793 --> 00:05:04,307
 What measures have been taken by the government to enhance the capacity of our
 
-67
+68
 00:05:04,307 --> 00:05:08,748
 population to be more productive and employable? FQ, Prelims, in English:
 
-68
+69
 00:05:08,748 --> 00:05:12,217
 With reference to the demographic transition in South Asia,
 
-69
+70
 00:05:12,217 --> 00:05:14,618
 consider the following statements: one.
 
-70
+71
 00:05:14,618 --> 00:05:18,828
 The region working age share is projected to peak in twenty thirty four. two.
 
-71
+72
 00:05:18,828 --> 00:05:22,729
 The number of working age people must start falling as soon as their share peaks.
 
-72
+73
 00:05:22,729 --> 00:05:23,299
 three.
 
-73
+74
 00:05:23,299 --> 00:05:27,787
 South Asia move from an ageing to an aged society is expected to be faster than that
 
-74
+75
 00:05:27,787 --> 00:05:31,585
 of an average developing economy. Which of the statements given above are correct?
 
-75
+76
 00:05:31,585 --> 00:05:35,120
 a one and two only b two and three only c one and three only d one,
 
-76
+77
 00:05:35,120 --> 00:05:38,288
 two and three Ans: c FQ, Mains, in English:
 
-77
+78
 00:05:38,288 --> 00:05:40,773
 South Asia may grow old before it grows rich.
 
-78
+79
 00:05:40,773 --> 00:05:45,072
 Examine the steps India should take before twenty thirty four to turn its
 
-79
+80
 00:05:45,072 --> 00:05:50,166
 demographic dividend into lasting gains. Answer in one hundred fifty words ten
 
-80
-00:05:50,216 --> 00:05:54,694
+81
+00:05:50,166 --> 00:05:54,694
 दूसरा topic, Modern History, early resistance to the Company:
 
-81
+82
 00:05:54,694 --> 00:05:58,828
 वीरपांडिय कट्टबोम्मन: The पोलिगार Story Returns to Politics।
 
-82
+83
 00:05:58,828 --> 00:06:03,563
 तमिल नाडु की politics में वीरपांडिय कट्टबोम्मन को फिर से resistance के symbol के रूप
 
-83
+84
 00:06:03,563 --> 00:06:04,521
 में याद किया गया,
 
-84
+85
 00:06:04,521 --> 00:06:08,972
 और उस धोखे की बात हुई जिसके बाद सत्रह सौ निन्यानवे में वो पकड़े गए थे।
 
-85
+86
 00:06:08,972 --> 00:06:13,225
 यह topic पहले भी आया है, इसलिए पहले पुरानी बातें, फिर नया fact।
 
-86
+87
 00:06:13,225 --> 00:06:14,326
 What we know till now:
 
-87
+88
 00:06:14,326 --> 00:06:18,920
 वीरपांडिय कट्टबोम्मन born सत्रह सौ इकसठ was the पोलिगार of पांचालंकुरिचि,
 
-88
+89
 00:06:18,920 --> 00:06:22,996
 in today थूथुकुडी district. He refused East India Company tribute;
 
-89
+90
 00:06:22,996 --> 00:06:27,054
 his resistance started the First पोलिगार War सत्रह सौ निन्यानवे.
 
-90
+91
 00:06:27,054 --> 00:06:31,743
 He was hanged at कयातार on सोलह October सत्रह सौ निन्यानवे after the fort fell on
 
-91
+92
 00:06:31,743 --> 00:06:35,456
 पाँच September सत्रह सौ निन्यानवे. The new fact or update:
 
-92
+93
 00:06:35,456 --> 00:06:39,994
 A former तमिल नाडु Chief Minister held him up as a symbol of resistance,
 
-93
+94
 00:06:39,994 --> 00:06:44,935
 while speaking of a betrayal in history. He came from a family of तेलुगु descent;
 
-94
+95
 00:06:44,935 --> 00:06:48,636
 his parents were जगवीर पांडिय कट्टबोम्मु and अरुमुगथम्मल.
 
-95
+96
 00:06:48,636 --> 00:06:53,021
 He was caught in the forests of कालापुर with local help,
 
-96
+97
 00:06:53,021 --> 00:06:57,960
 after the betrayal attributed to एट्टप्पन. Figures देखिए। सत्रह सौ इकसठ,
 
-97
+98
 00:06:57,960 --> 00:07:03,856
 यानी born। तीस, यानी age on becoming पोलिगार। पाँच Sep सत्रह सौ निन्यानवे,
 
-98
+99
 00:07:03,856 --> 00:07:08,967
 यानी fort attacked। सोलह Oct सत्रह सौ निन्यानवे, यानी hanged at कयातार।
 
-99
+100
 00:07:08,967 --> 00:07:14,233
 Illustration में: कट्टबोम्मन: from पोलिगार to symbol। इसमें हैं: सत्रह सौ इकसठ;
 
-100
+101
 00:07:14,233 --> 00:07:18,540
 Born, तेलुगु descent; About तीस; पोलिगार of पांचालंकुरिचि;
 
-101
+102
 00:07:18,540 --> 00:07:24,076
 पाँच Sep सत्रह सौ निन्यानवे; Fort attacked by बैनरमैन; सोलह Oct सत्रह सौ निन्यानवे;
 
-102
+103
 00:07:24,076 --> 00:07:26,316
 Hanged at कयातार। नीचे Capture:
 
-103
+104
 00:07:26,316 --> 00:07:30,976
 Caught in the कालापुर forests after एट्टप्पन alleged betrayal। Key terms: पोलिगार,
 
-104
+105
 00:07:30,976 --> 00:07:35,656
 यानी local military chief। पालयम, यानी A पोलिगार territory। कालापुर,
 
-105
+106
 00:07:35,656 --> 00:07:41,316
 यानी forests of his capture। अब चार cards। पहला card, system: विजयनगर origin,
 
-106
+107
 00:07:41,316 --> 00:07:46,187
 मदुरै नायक, और Tribute to the Company। दूसरा card, the man: तेलुगु descent,
 
-107
+108
 00:07:46,187 --> 00:07:51,783
 पोलिगार at तीस, और Refused tribute। तीसरा card, revolt: मरुदु पांडियर,
 
-108
-00:07:51,783 --> 00:07:57,427
+109
+00:07:51,783 --> 00:07:57,167
 First पोलिगार War, और Others rebel। चौथा card, legacy: कालापुर capture,
 
-109
-00:07:57,427 --> 00:08:02,947
-Hanged at कयातार, और Folk songs, उन्नीस सौ उनसठ film। Prelims hook,
-
 110
-00:08:02,947 --> 00:08:05,827
-in English: कट्टबोम्मन: पोलिगार of पांचालंकुरिची;
+00:07:57,167 --> 00:08:02,038
+Hanged at कयातार, और Folk songs, उन्नीस सौ उनसठ film। Prelims hook, in English:
 
 111
-00:08:05,827 --> 00:08:10,827
-First पोलिगार War seventeen ninety nine; captured at कालापुर; hanged at कयातार.
+00:08:02,038 --> 00:08:07,555
+कट्टबोम्मन: पोलिगार of पांचालंकुरिची; First पोलिगार War seventeen ninety nine;
 
 112
-00:08:10,827 --> 00:08:13,607
-यानी कट्टबोम्मन पांचालंकुरिचि के पोलिगर थे,
+00:08:07,555 --> 00:08:12,609
+captured at कालापुर; hanged at कयातार. यानी कट्टबोम्मन पांचालंकुरिचि के पोलिगर थे,
 
 113
-00:08:13,607 --> 00:08:18,215
+00:08:12,609 --> 00:08:16,296
 उनके resistance से सत्रह सौ निन्यानवे में First पोलिगार War शुरू हुआ,
 
 114
-00:08:18,215 --> 00:08:23,167
+00:08:16,296 --> 00:08:20,727
 वो कालापुर के जंगलों में पकड़े गए, और कयातार में उन्हें फाँसी दी गई। Mains angle,
 
 115
-00:08:23,167 --> 00:08:25,877
+00:08:20,727 --> 00:08:23,647
 in English: Early resistance to the Company, revenue,
 
 116
-00:08:25,877 --> 00:08:28,487
+00:08:23,647 --> 00:08:25,877
 local power and memory in regional politics.
 
 117
-00:08:28,487 --> 00:08:33,167
+00:08:25,877 --> 00:08:29,828
 यानी Mains में Company rule के ख़िलाफ़ early resistance पर सवाल बन सकता है,
 
 118
-00:08:33,167 --> 00:08:35,627
+00:08:29,828 --> 00:08:33,167
 और यह भी कि regional politics में ऐसी यादें कैसे ज़िंदा रहती हैं।
 
 119
-00:08:35,827 --> 00:08:41,026
-अब इसी विषय के PYQ और FQ। Previous year and possible questions.
+00:08:33,167 --> 00:08:38,287
+Answer में पोलिगर system और revenue के मुद्दे को जोड़िए। अब इसी विषय के PYQ और FQ।
 
 120
-00:08:41,026 --> 00:08:45,387
-PYQ, Prelims, in English: No direct PYQ, nearest:
+00:08:38,287 --> 00:08:43,659
+Previous year and possible questions. PYQ, Prelims, in English:
 
 121
-00:08:45,387 --> 00:08:49,002
-UPSC CSE Prelims twenty nineteen:
+00:08:43,659 --> 00:08:49,002
+No direct PYQ, nearest: UPSC CSE Prelims twenty nineteen:
 
 122
 00:08:49,002 --> 00:08:53,422
@@ -808,63 +808,63 @@ Key terms: Guelb er Richat, यानी eye of the Sahara। Kediet Ijill,
 
 203
 00:14:46,623 --> 00:14:52,073
-और Eye of the Sahara। तीसरा card, resources: Iron ore, gold,
+और Eye of the Sahara। तीसरा card, resources: Iron ore, gold, Copper,
 
 204
 00:14:52,073 --> 00:14:57,593
-Copper, gypsum, phosphate, और Rich fishing। चौथा card, news: Migrant boat adrift,
+gypsum, phosphate, और Rich fishing। चौथा card, news: Migrant boat adrift,
 
 205
-00:14:57,593 --> 00:15:02,270
+00:14:57,593 --> 00:15:01,622
 Food and water ran out, और एक सौ plus feared dead। Prelims hook, in English:
 
 206
-00:15:02,270 --> 00:15:07,530
+00:15:01,622 --> 00:15:06,617
 Mauritania: capital Nouakchott; ninety percent in the Sahara; Eye of the Sahara;
 
 207
-00:15:07,530 --> 00:15:10,850
+00:15:06,617 --> 00:15:10,176
 Kediet Ijill nine hundred fifteen metres; Senegal River border.
 
 208
-00:15:10,850 --> 00:15:14,450
+00:15:10,176 --> 00:15:13,510
 यानी Mauritania West Africa में है, capital Nouakchott है,
 
 209
-00:15:14,450 --> 00:15:18,603
+00:15:13,510 --> 00:15:18,150
 लगभग नब्बे percent ज़मीन Sahara में है, Eye of the Sahara यहीं है,
 
 210
-00:15:18,603 --> 00:15:23,690
+00:15:18,150 --> 00:15:22,030
 और सबसे ऊँची चोटी Kediet Ijill hematite से बनी है। Mains angle, in English:
 
 211
-00:15:23,690 --> 00:15:28,235
+00:15:22,030 --> 00:15:26,070
 Desert geography, mineral wealth and the human cost of irregular sea migration.
 
 212
-00:15:28,235 --> 00:15:30,330
+00:15:26,070 --> 00:15:28,235
 यानी Mains में desert geography,
 
 213
-00:15:30,330 --> 00:15:34,010
+00:15:28,235 --> 00:15:33,474
 mineral resources और समुद्र के रास्ते irregular migration की मानवीय क़ीमत पर सवाल बन
 
 214
-00:15:34,010 --> 00:15:39,851
-सकता है। अब इसी विषय के PYQ और FQ। Previous year and possible questions.
+00:15:33,474 --> 00:15:36,671
+सकता है। अब इसी विषय के PYQ और FQ।
 
 215
-00:15:39,851 --> 00:15:43,710
-PYQ, Prelims, in English: No direct PYQ, nearest:
+00:15:36,671 --> 00:15:42,137
+Previous year and possible questions. PYQ, Prelims, in English:
 
 216
-00:15:43,710 --> 00:15:49,032
-UPSC CSE Prelims twenty twenty four: Consider the following statements:
+00:15:42,137 --> 00:15:47,014
+No direct PYQ, nearest: UPSC CSE Prelims twenty twenty four:
 
 217
-00:15:49,032 --> 00:15:50,091
-Statement I:
+00:15:47,014 --> 00:15:50,091
+Consider the following statements: Statement I:
 
 218
 00:15:50,091 --> 00:15:54,182
@@ -1259,23 +1259,23 @@ Each State share of लोक सभा seats stays frozen, easing north, south 
 Gerrymandering, bending boundaries for a party, is the fear now.
 
 316
-00:22:32,332 --> 00:22:36,127
+00:22:32,332 --> 00:22:35,482
 The new fact or update: Article तीन सौ उनतीस,
 
 317
-00:22:36,127 --> 00:22:41,482
+00:22:35,482 --> 00:22:41,224
 clause A bars courts from questioning laws on delimitation and allotment of seats
 
 318
-00:22:41,482 --> 00:22:45,732
+00:22:41,224 --> 00:22:45,102
 made under Articles तीन सौ सत्ताईस and तीन सौ अट्ठाईस. Clause ग्यारह,
 
 319
-00:22:45,732 --> 00:22:48,469
+00:22:45,102 --> 00:22:47,825
 sub clause दो of the Delimitation Second Bill,
 
 320
-00:22:48,469 --> 00:22:53,360
+00:22:47,825 --> 00:22:53,360
 दो हज़ार छब्बीस repeats this protection. In किशोरचंद्र राठौड़ दो हज़ार चौबीस,
 
 321
@@ -1291,2335 +1291,2335 @@ review, manifestly arbitrary orders can be checked. Figures देखिए। �
 clause A, यानी article that shields। उन्नीस सौ पचहत्तर, यानी राज नारायण ruling।
 
 324
-00:23:08,037 --> 00:23:11,950
+00:23:08,037 --> 00:23:13,116
 सात judges, यानी L. चंद्र कुमार, उन्नीस सौ सत्तानवे। दो हज़ार चौबीस,
 
 325
-00:23:11,950 --> 00:23:15,888
-यानी राठौड़ ruling। Illustration में: Delimitation:
+00:23:13,116 --> 00:23:17,312
+यानी राठौड़ ruling। Illustration में: Delimitation: the shield and its limits।
 
 326
-00:23:15,888 --> 00:23:20,541
-the shield and its limits। इसमें हैं: Article तीन सौ उनतीस, clause A;
+00:23:17,312 --> 00:23:22,731
+इसमें हैं: Article तीन सौ उनतीस, clause A; Bars courts on delimitation laws;
 
 327
-00:23:20,541 --> 00:23:26,314
-Bars courts on delimitation laws; राज नारायण, उन्नीस सौ पचहत्तर; Clause चार,
+00:23:22,731 --> 00:23:28,607
+राज नारायण, उन्नीस सौ पचहत्तर; Clause चार, Article तीन सौ उनतीस A struck;
 
 328
-00:23:26,314 --> 00:23:30,981
-Article तीन सौ उनतीस A struck; चंद्र कुमार, उन्नीस सौ सत्तानवे;
+00:23:28,607 --> 00:23:34,558
+चंद्र कुमार, उन्नीस सौ सत्तानवे; Review is basic structure; राठौड़, दो हज़ार चौबीस;
 
 329
-00:23:30,981 --> 00:23:36,733
-Review is basic structure; राठौड़, दो हज़ार चौबीस; Arbitrary orders reviewable।
+00:23:34,558 --> 00:23:39,913
+Arbitrary orders reviewable। नीचे Balance: Proper purpose, Article चौदह,
 
 330
-00:23:36,733 --> 00:23:42,220
-नीचे Balance: Proper purpose, Article चौदह, and the right timing। Key terms:
+00:23:39,913 --> 00:23:44,493
+and the right timing। Key terms: Article तीन सौ उनतीस, clause A,
 
 331
-00:23:42,220 --> 00:23:47,113
-Article तीन सौ उनतीस, clause A, यानी bar on courts। Judicial review,
+00:23:44,493 --> 00:23:48,916
+यानी bar on courts। Judicial review, यानी basic structure। Arbitrariness,
 
 332
-00:23:47,113 --> 00:23:52,857
-यानी basic structure। Arbitrariness, यानी breaks Article चौदह। अब चार cards।
+00:23:48,916 --> 00:23:53,775
+यानी breaks Article चौदह। अब चार cards। पहला card, shield:
 
 333
-00:23:52,857 --> 00:23:58,093
-पहला card, shield: Article तीन सौ उनतीस, clause A, Clause ग्यारह, sub clause दो,
+00:23:53,775 --> 00:23:59,393
+Article तीन सौ उनतीस, clause A, Clause ग्यारह, sub clause दो, दो हज़ार छब्बीस Bill,
 
 334
-00:23:58,093 --> 00:24:03,529
-दो हज़ार छब्बीस Bill, और Avoid poll delays। दूसरा card, rulings: राज नारायण,
+00:23:59,393 --> 00:24:05,233
+और Avoid poll delays। दूसरा card, rulings: राज नारायण, उन्नीस सौ पचहत्तर, Kihoto,
 
 335
-00:24:03,529 --> 00:24:08,813
-उन्नीस सौ पचहत्तर, Kihoto, उन्नीस सौ बानवे, और चंद्र कुमार, उन्नीस सौ सत्तानवे।
+00:24:05,233 --> 00:24:09,513
+उन्नीस सौ बानवे, और चंद्र कुमार, उन्नीस सौ सत्तानवे। तीसरा card,
 
 336
-00:24:08,813 --> 00:24:12,784
-तीसरा card, दो हज़ार चौबीस test: राठौड़ case, Arbitrary orders checked,
+00:24:09,513 --> 00:24:14,347
+दो हज़ार चौबीस test: राठौड़ case, Arbitrary orders checked, और Article चौदह।
 
 337
-00:24:12,784 --> 00:24:17,513
-और Article चौदह। चौथा card, balance: Proper purpose, Partisan misuse,
+00:24:14,347 --> 00:24:19,553
+चौथा card, balance: Proper purpose, Partisan misuse, और Right timing। Prelims hook,
 
 338
-00:24:17,513 --> 00:24:21,941
-और Right timing। Prelims hook, in English: Article three hundred twenty nine,
+00:24:19,553 --> 00:24:23,446
+in English: Article three hundred twenty nine, clause A shields delimitation laws;
 
 339
-00:24:21,941 --> 00:24:25,573
-clause A shields delimitation laws; राठौड़ twenty twenty four:
+00:24:23,446 --> 00:24:28,288
+राठौड़ twenty twenty four: arbitrary Commission orders can still be reviewed.
 
 340
-00:24:25,573 --> 00:24:28,288
-arbitrary Commission orders can still be reviewed.
-
-341
 00:24:28,288 --> 00:24:34,078
 यानी Article तीन सौ उनतीस a courts को delimitation laws पर सवाल उठाने से रोकता है,
 
-342
+341
 00:24:34,078 --> 00:24:38,463
 लेकिन दो हज़ार चौबीस के राठौड़ case में Supreme Court ने कहा कि Commission के
 
-343
+342
 00:24:38,463 --> 00:24:42,904
 manifestly arbitrary orders की judicial review हो सकती है। Mains angle, in English:
 
-344
+343
 00:24:42,904 --> 00:24:46,014
 Free and fair elections need fair boundaries,
 
-345
+344
 00:24:46,014 --> 00:24:48,418
 and a court that can step in at the right time.
 
-346
+345
 00:24:48,418 --> 00:24:51,527
 यानी Mains में free and fair elections के लिए fair boundaries,
 
-347
+346
 00:24:51,527 --> 00:24:54,957
 और सही समय पर courts की भूमिका पर सवाल बन सकता है।
 
-348
+347
 00:24:54,957 --> 00:24:58,380
 Answer में चारों judgments के नाम ज़रूर लिखिए।
 
-349
+348
 00:24:58,380 --> 00:25:03,770
 अब इसी विषय के PYQ और FQ। Previous year and possible questions.
 
-350
+349
 00:25:03,770 --> 00:25:08,804
 PYQ, Prelims, in English: UPSC CSE Prelims twenty twelve:
 
-351
+350
 00:25:08,804 --> 00:25:13,139
 With reference to the Delimitation Commission, consider the following statements:
 
-352
+351
 00:25:13,139 --> 00:25:13,885
 one.
 
-353
+352
 00:25:13,885 --> 00:25:18,006
 The orders of the Delimitation Commission cannot be challenged in a Court of Law.
 
-354
+353
 00:25:18,006 --> 00:25:18,613
 two.
 
-355
+354
 00:25:18,613 --> 00:25:23,139
 When the orders of the Delimitation Commission are laid before the लोकसभा or State
 
-356
+355
 00:25:23,139 --> 00:25:27,481
 Legislative Assembly, they cannot effect any modifications in the orders.
 
-357
+356
 00:25:27,481 --> 00:25:30,510
 Which of the statements given above is or are correct?
 
-358
+357
 00:25:30,510 --> 00:25:36,220
 a one only b two only c Both one and two d Neither one nor two PYQ, Mains,
 
-359
+358
 00:25:36,220 --> 00:25:41,753
 in English: No direct PYQ, nearest: UPSC CSE Mains twenty thirteen,
 
-360
+359
 00:25:41,753 --> 00:25:42,633
 GS II:
 
-361
+360
 00:25:42,633 --> 00:25:46,212
 The Supreme Court of India keeps a check on arbitrary power of the Parliament in
 
-362
+361
 00:25:46,212 --> 00:25:50,574
 amending the Constitution. Discuss critically. FQ, Prelims, in English:
 
-363
+362
 00:25:50,574 --> 00:25:54,919
 With reference to delimitation in India, consider the following statements: one.
 
-364
+363
 00:25:54,919 --> 00:25:56,675
 Article three hundred twenty nine,
 
-365
+364
 00:25:56,675 --> 00:26:00,861
 clause A bars courts from questioning laws on delimitation made under Articles three
 
-366
+365
 00:26:00,861 --> 00:26:03,502
 hundred twenty seven and three hundred twenty eight. two.
 
-367
+366
 00:26:03,502 --> 00:26:08,198
 The Supreme Court has held that every action of the Delimitation Commission is
 
-368
+367
 00:26:08,198 --> 00:26:11,212
 wholly immune from judicial review. three.
 
-369
+368
 00:26:11,212 --> 00:26:16,585
 Judicial review has been held to be part of the basic structure of the Constitution.
 
-370
+369
 00:26:16,585 --> 00:26:19,464
 Which of the statements given above are correct?
 
-371
+370
 00:26:19,464 --> 00:26:23,212
 a one and two only b two and three only c one and three only d one,
 
-372
+371
 00:26:23,212 --> 00:26:25,552
 two and three Ans: c FQ, Mains, in English:
 
-373
+372
 00:26:25,552 --> 00:26:29,813
 Examine the constitutional safeguards against the misuse of delimitation powers,
 
-374
+373
 00:26:29,813 --> 00:26:33,108
 and the limits within which courts may review the process.
 
-375
+374
 00:26:33,108 --> 00:26:37,370
 Answer in one hundred fifty words ten सातवाँ topic, Polity,
 
-376
+375
 00:26:37,370 --> 00:26:42,557
 Parliament and party discipline: Party Whips: One Line, Two Lines, Three Lines,
 
-377
+376
 00:26:42,557 --> 00:26:43,954
 and the Tenth Schedule।
 
-378
+377
 00:26:43,954 --> 00:26:48,696
 लोक सभा में delimitation package पर vote के दौरान cross voting के आरोपों से party
 
-379
+378
 00:26:48,696 --> 00:26:53,036
 whips फिर चर्चा में हैं, और यह भी कि whip तोड़ने पर seat कब जा सकती है।
 
-380
+379
 00:26:53,036 --> 00:26:58,631
 Figures देखिए। तीन, यानी kinds of whip। उन्नीस सौ पचासी, यानी बावन Amendment।
 
-381
+380
 00:26:58,631 --> 00:27:03,645
 पंद्रह days, यानी to condone a vote। दो या तीन, यानी only for a merger।
 
-382
+381
 00:27:03,645 --> 00:27:08,875
 Illustration में: Party whips and the Tenth Schedule। इसमें हैं: One line whip;
 
-383
+382
 00:27:08,875 --> 00:27:13,782
 Informs; may abstain; Two line whip; Must attend; Three line whip;
 
-384
+383
 00:27:13,782 --> 00:27:19,405
 Attend and vote as told; Defy it; Seat lost unless condoned। नीचे Remember:
 
-385
+384
 00:27:19,405 --> 00:27:24,639
 Two thirds test only for a merger; Speaker or Chairman decides। Key terms:
 
-386
+385
 00:27:24,639 --> 00:27:28,794
 Three line whip, यानी attend and vote with party। Tenth Schedule,
 
-387
+386
 00:27:28,794 --> 00:27:33,397
 यानी anti defection law। Condonation, यानी party excuses the vote।
 
-388
+387
 00:27:33,397 --> 00:27:39,226
 अब चार cards। पहला card, meaning: Party official, Written notice, और Whipping in।
 
-389
+388
 00:27:39,226 --> 00:27:44,423
 दूसरा card, kinds: One line, Two line, और Three line। तीसरा card,
 
-390
+389
 00:27:44,423 --> 00:27:49,671
 tenth schedule: Para दो, एक, B, Condone in पंद्रह days, और Speaker decides।
 
-391
+390
 00:27:49,671 --> 00:27:55,591
 चौथा card, limits: दो या तीन only for merger, No cover for cross voting, और UK:
 
-392
+391
 00:27:55,591 --> 00:28:01,081
 seat kept। Prelims hook, in English: Whips: one line, two line, three line;
 
-393
+392
 00:28:01,081 --> 00:28:05,554
 Tenth Schedule para two, one, B; condone within fifteen days;
 
-394
+393
 00:28:05,554 --> 00:28:11,013
 two thirds only for mergers. यानी whip तीन तरह के होते हैं, one line,
 
-395
+394
 00:28:11,013 --> 00:28:12,586
 two line और three line,
 
-396
+395
 00:28:12,586 --> 00:28:17,231
 Tenth Schedule के paragraph दो one b में party direction के ख़िलाफ़ vote पर
 
-397
+396
 00:28:17,231 --> 00:28:21,216
 disqualification हो सकती है, पंद्रह दिन में party माफ़ कर सकती है,
 
-398
+397
 00:28:21,216 --> 00:28:25,393
 और two thirds का test सिर्फ़ merger के लिए है। Mains angle, in English:
 
-399
+398
 00:28:25,393 --> 00:28:29,765
 Party discipline versus a legislator conscience in a parliamentary democracy.
 
-400
+399
 00:28:29,765 --> 00:28:34,539
 यानी Mains में party discipline और legislator की conscience के बीच balance पर सवाल
 
-401
+400
 00:28:34,539 --> 00:28:37,032
 बन सकता है। Answer में reform के सुझाव,
 
-402
+401
 00:28:37,032 --> 00:28:41,280
 जैसे whip को सिर्फ़ ज़रूरी votes तक सीमित करना, ज़रूर दीजिए।
 
-403
+402
 00:28:41,280 --> 00:28:46,321
 अब इसी विषय के PYQ और FQ। Previous year and possible questions. PYQ,
 
-404
+403
 00:28:46,321 --> 00:28:49,641
 Prelims, in English: No direct PYQ, nearest:
 
-405
+404
 00:28:49,641 --> 00:28:53,040
 UPSC CSE Prelims twenty fourteen:
 
-406
+405
 00:28:53,040 --> 00:28:56,854
 Which one of the following Schedules of the Constitution of India contains
 
-407
+406
 00:28:56,854 --> 00:29:01,872
 provisions regarding anti defection? option A, Second Schedule, option B,
 
-408
+407
 00:29:01,872 --> 00:29:07,548
 Fifth Schedule, option C, Eighth Schedule, option D, Tenth Schedule. PYQ,
 
-409
+408
 00:29:07,548 --> 00:29:11,669
 Mains, in English: No direct PYQ, nearest:
 
-410
+409
 00:29:11,669 --> 00:29:15,744
 UPSC CSE Mains twenty thirteen, GS II:
 
-411
+410
 00:29:15,744 --> 00:29:19,953
 The Supreme Court of India keeps a check on arbitrary power of the Parliament in
 
-412
+411
 00:29:19,953 --> 00:29:24,449
 amending the Constitution. Discuss critically. FQ, Prelims, in English:
 
-413
+412
 00:29:24,449 --> 00:29:26,894
 With reference to party whips and the Tenth Schedule,
 
-414
+413
 00:29:26,894 --> 00:29:29,271
 consider the following statements: one.
 
-415
+414
 00:29:29,271 --> 00:29:33,195
 A member who votes against the party direction is not disqualified if the party
 
-416
+415
 00:29:33,195 --> 00:29:35,448
 condones it within fifteen days. two.
 
-417
+416
 00:29:35,448 --> 00:29:38,589
 Cross voting by two thirds of a legislature party, by itself,
 
-418
+417
 00:29:38,589 --> 00:29:40,939
 protects the members from disqualification. three.
 
-419
+418
 00:29:40,939 --> 00:29:44,952
 The question of disqualification is decided by the Speaker or the Chairman of the
 
-420
+419
 00:29:44,952 --> 00:29:48,107
 House. Which of the statements given above are correct?
 
-421
+420
 00:29:48,107 --> 00:29:53,062
 a one and two only b two and three only c one and three only d one,
 
-422
+421
 00:29:53,062 --> 00:29:56,539
 two and three Ans: c FQ, Mains, in English:
 
-423
+422
 00:29:56,539 --> 00:30:00,778
 Does the whip system under the anti defection law weaken a legislator freedom of
 
-424
+423
 00:30:00,778 --> 00:30:03,363
 conscience? Discuss with suggestions for reform.
 
-425
+424
 00:30:03,363 --> 00:30:08,188
 Answer in one hundred fifty words ten आठवाँ topic, Polity,
 
-426
+425
 00:30:08,188 --> 00:30:09,899
 amendment of the Constitution:
 
-427
+426
 00:30:09,899 --> 00:30:14,194
 The एक सौ बत्तीस Amendment Bill and the Three Ways to Amend the Constitution।
 
-428
+427
 00:30:14,194 --> 00:30:19,482
 Constitution एक सौ बत्तीस Amendment Bill, दो हज़ार छब्बीस,
 
-429
+428
 00:30:19,482 --> 00:30:24,498
 जो Parliament और State Assemblies में women के लिए तैंतीस percent reservation की राह
 
-430
+429
 00:30:24,498 --> 00:30:26,806
 खोलता है, अब आधे States की ratification माँगता है। यह topic पहले भी आया है,
 
-431
+430
 00:30:26,806 --> 00:30:30,207
 इसलिए पहले पुरानी बातें, फिर नया update। What we know till now:
 
-432
+431
 00:30:30,207 --> 00:30:33,633
 The लोक सभा passed the Constitution एक सौ बत्तीस Amendment Bill,
 
-433
+432
 00:30:33,633 --> 00:30:37,410
 दो हज़ार छब्बीस by तीन सौ तिरसठ votes to एक सौ छियासठ.
 
-434
+433
 00:30:37,410 --> 00:30:41,767
 It aims at तैंतीस percent reservation for women in Parliament and State Assemblies.
 
-435
+434
 00:30:41,767 --> 00:30:46,803
 A Constitution Amendment Bill needs a special majority in each House;
 
-436
+435
 00:30:46,803 --> 00:30:50,174
 there is no joint sitting. The new fact or update:
 
-437
+436
 00:30:50,174 --> 00:30:54,572
 The Bill needs ratification by at least half the State Legislatures before the
 
-438
+437
 00:30:54,572 --> 00:30:57,601
 President assent, as it touches federal provisions.
 
-439
+438
 00:30:57,601 --> 00:31:00,051
 The Constitution has three amendment routes:
 
-440
+439
 00:31:00,051 --> 00:31:04,067
 simple majority outside Article तीन सौ अड़सठ, special majority,
 
-441
+440
 00:31:04,067 --> 00:31:07,095
 and special majority plus State ratification.
 
-442
+441
 00:31:07,095 --> 00:31:11,035
 Parliament can amend the Constitution but cannot destroy its Basic Structure.
 
-443
+442
 00:31:11,035 --> 00:31:16,348
 Figures देखिए। तीन, यानी amendment routes। एक या दो, यानी states to ratify।
 
-444
+443
 00:31:16,348 --> 00:31:21,287
 दो या तीन, यानी of present and voting। तैंतीस percent, यानी women reservation aim।
 
-445
+444
 00:31:21,287 --> 00:31:26,120
 Illustration में: Three ways to amend the Constitution। इसमें हैं: Simple majority;
 
-446
+445
 00:31:26,120 --> 00:31:30,958
 Outside Article तीन सौ अड़सठ; Special majority; Total और two thirds;
 
-447
+446
 00:31:30,958 --> 00:31:34,811
 Plus half the States; Federal provisions; Assent; Cannot be withheld।
 
-448
+447
 00:31:34,811 --> 00:31:40,405
 नीचे एक सौ बत्तीस amendment bill: Needs ratification by half the State Legislatures।
 
-449
+448
 00:31:40,405 --> 00:31:45,420
 Key terms: Article तीन सौ अड़सठ, यानी amending power। Special majority,
 
-450
+449
 00:31:45,420 --> 00:31:50,806
 यानी total और two thirds। Ratification, यानी half the States। अब चार cards।
 
-451
+450
 00:31:50,806 --> 00:31:54,903
 पहला card, simple: Outside Article तीन सौ अड़सठ, New States,
 
-452
-00:31:54,903 --> 00:31:59,531
+451
+00:31:54,903 --> 00:31:59,591
 और Legislative Councils। दूसरा card, special: Total membership, Two thirds present,
 
-453
-00:31:59,531 --> 00:32:04,678
+452
+00:31:59,591 --> 00:32:04,988
 और Rights, DPSP। तीसरा card, ratified: Article तीन सौ अड़सठ, clause दो,
 
-454
-00:32:04,678 --> 00:32:09,691
+453
+00:32:04,988 --> 00:32:09,691
 Half the States, और एक सौ बत्तीस Bill। चौथा card, procedure: Either House,
 
-455
+454
 00:32:09,691 --> 00:32:14,111
 No joint sitting, और Assent must follow। Prelims hook, in English: Three routes:
 
-456
-00:32:14,111 --> 00:32:18,311
+455
+00:32:14,111 --> 00:32:18,231
 simple majority; special majority; special majority plus half the States.
 
-457
-00:32:18,311 --> 00:32:23,667
+456
+00:32:18,231 --> 00:32:23,667
 No joint sitting. यानी Constitution बदलने के तीन रास्ते हैं, simple majority,
 
-458
+457
 00:32:23,667 --> 00:32:28,362
 special majority, और special majority के साथ आधे States की ratification,
 
-459
+458
 00:32:28,362 --> 00:32:33,736
 joint sitting नहीं होती, और President assent नहीं रोक सकते। Mains angle, in English:
 
-460
+459
 00:32:33,736 --> 00:32:35,894
 Flexibility with safeguards,
 
-461
+460
 00:32:35,894 --> 00:32:38,906
 the role of States in changing the federal Constitution.
 
-462
+461
 00:32:38,906 --> 00:32:43,643
 यानी Mains में पूछा जा सकता है कि amendment procedure कैसे partly rigid और partly
 
-463
+462
 00:32:43,643 --> 00:32:47,958
 flexible है, और federal बदलावों में States की क्या भूमिका है।
 
-464
+463
 00:32:47,958 --> 00:32:53,810
 अब इसी विषय के PYQ और FQ। Previous year and possible questions. PYQ, Prelims,
 
-465
+464
 00:32:53,810 --> 00:32:56,935
 in English: UPSC CSE Prelims twenty twenty five:
 
-466
+465
 00:32:56,935 --> 00:33:00,114
 Consider the following subjects under the Constitution of India: I.
 
-467
+466
 00:33:00,114 --> 00:33:03,699
 List I Union List, in the Seventh Schedule II.
 
-468
+467
 00:33:03,699 --> 00:33:08,530
 Extent of the executive power of a State III. Conditions of the Governor office.
 
-469
+468
 00:33:08,530 --> 00:33:11,899
 For a constitutional amendment with respect to which of the above,
 
-470
+469
 00:33:11,899 --> 00:33:16,193
 ratification by the Legislatures of not less than one half of the States is required
 
-471
+470
 00:33:16,193 --> 00:33:19,466
 before presenting the bill to the President of India for assent?
 
-472
+471
 00:33:19,466 --> 00:33:25,232
 a I and II only b II and III only c I and III only d I,
 
-473
+472
 00:33:25,232 --> 00:33:31,226
 II and III PYQ, Mains, in English: No direct PYQ,
 
-474
+473
 00:33:31,226 --> 00:33:35,743
 nearest: UPSC CSE Mains twenty seventeen, GS II:
 
-475
+474
 00:33:35,743 --> 00:33:40,587
 Explain the salient features of the constitution One Hundred and First Amendment
 
-476
+475
 00:33:40,587 --> 00:33:42,382
 Act, twenty sixteen.
 
-477
+476
 00:33:42,382 --> 00:33:46,308
 Do you think it is efficacious enough to remove cascading effect of taxes and
 
-478
+477
 00:33:46,308 --> 00:33:52,028
 provide for common national market for goods and services? FQ, Prelims, in English:
 
-479
+478
 00:33:52,028 --> 00:33:55,166
 Which of the following can be changed by a simple majority of Parliament,
 
-480
+479
 00:33:55,166 --> 00:33:59,446
 outside the procedure of Article three hundred sixty eight? one.
 
-481
+480
 00:33:59,446 --> 00:34:04,426
 Formation of a new State two. Creation of a Legislative Council in a State three.
 
-482
+481
 00:34:04,426 --> 00:34:08,544
 A Fundamental Right. Select the correct answer using the code given below:
 
-483
+482
 00:34:08,544 --> 00:34:13,806
 a one only b one and two only c two and three only d one, two and three Ans: b FQ,
 
-484
+483
 00:34:13,806 --> 00:34:15,146
 Mains, in English:
 
-485
+484
 00:34:15,146 --> 00:34:19,478
 The amending procedure of the Indian Constitution is partly rigid and partly
 
-486
+485
 00:34:19,478 --> 00:34:24,437
 flexible. Explain with examples, including the role of the States.
 
-487
+486
 00:34:24,437 --> 00:34:30,007
 Answer in one hundred fifty words ten नौवाँ topic, Governance,
 
-488
+487
 00:34:30,007 --> 00:34:35,164
 sports bodies: Indian Olympic Association: Who Runs India Olympic Movement।
 
-489
+488
 00:34:35,164 --> 00:34:40,518
 London दो हज़ार बारह Olympics में men दस metre air rifle में bronze जीतने वाले गगन
 
-490
+489
 00:34:40,518 --> 00:34:44,930
 नारंग, Indian Olympic Association के President बिना मुक़ाबले चुने जाने वाले हैं,
 
-491
+490
 00:34:44,930 --> 00:34:49,717
 क्योंकि दोनों rivals ने नाम वापस ले लिए। Figures देखिए। उन्नीस सौ सत्ताईस,
 
-492
+491
 00:34:49,717 --> 00:34:55,191
 यानी IOA formed। अठारह सौ साठ, यानी societies Registration Act। उन्नीस सौ चौबीस,
 
-493
+492
 00:34:55,191 --> 00:35:00,171
 यानी indian Olympic Games, लाहौर। दो हज़ार बारह, यानी narang London bronze।
 
-494
+493
 00:35:00,171 --> 00:35:04,291
 Illustration में: Indian Olympic Association at a glance। इसमें हैं:
 
-495
+494
 00:35:04,291 --> 00:35:07,771
 Formed in उन्नीस सौ सत्ताईस; First President: दोराबजी टाटा;
 
-496
+495
 00:35:07,771 --> 00:35:12,351
 Society under the अठारह सौ साठ Act; Olympic, Asian, CWG teams। नीचे Also:
 
-497
+496
 00:35:12,351 --> 00:35:17,380
 Runs the National Games; affiliated to the Olympic Council of Asia। Key terms: NOC,
 
-498
+497
 00:35:17,380 --> 00:35:22,803
 यानी national Olympic Committee। Olympic भवन, यानी IOA headquarters।
 
-499
+498
 00:35:22,803 --> 00:35:28,800
 अठारह सौ साठ Act, यानी societies Registration। अब चार cards।
 
-500
+499
 00:35:28,800 --> 00:35:32,775
 पहला card, origin: उन्नीस सौ बीस and उन्नीस सौ चौबीस Games,
 
-501
+500
 00:35:32,775 --> 00:35:38,323
 Formed उन्नीस सौ सत्ताईस, और दोराबजी टाटा। दूसरा card, status: India NOC,
 
-502
+501
 00:35:38,323 --> 00:35:43,963
 Registered society, और Ministry recognises। तीसरा card, jobs: Olympic, Asian, CWG,
 
-503
+502
 00:35:43,963 --> 00:35:48,563
 National Games, और Athletes welfare। चौथा card, links: लाहौर, उन्नीस सौ चौबीस,
 
-504
+503
 00:35:48,563 --> 00:35:53,961
 Olympic Council of Asia, और ANOC। Prelims hook, in English: IOA: India NOC;
 
-505
+504
 00:35:53,961 --> 00:35:57,550
 formed nineteen twenty seven; दोराबजी टाटा first President;
 
-506
+505
 00:35:57,550 --> 00:36:01,603
 a society under the eighteen sixty Act; runs National Games.
 
-507
+506
 00:36:01,603 --> 00:36:05,023
 यानी IOA India की National Olympic Committee है, उन्नीस सौ सत्ताईस में बनी,
 
-508
+507
 00:36:05,023 --> 00:36:07,197
 Sir दोराबजी टाटा पहले President थे,
 
-509
+508
 00:36:07,197 --> 00:36:10,918
 यह अठारह सौ साठ के Societies Registration Act के तहत एक society है,
 
-510
+509
 00:36:10,918 --> 00:36:14,803
 और National Games यही चलाती है। Mains angle, in English:
 
-511
+510
 00:36:14,803 --> 00:36:17,651
 Autonomy and accountability of sports bodies.
 
-512
+511
 00:36:17,651 --> 00:36:23,123
 यानी Mains में sports bodies की autonomy और accountability, यानी good governance,
 
-513
+512
 00:36:23,123 --> 00:36:27,892
 पर सवाल बन सकता है। अब इसी विषय के PYQ और FQ।
 
-514
+513
 00:36:27,892 --> 00:36:33,810
 Previous year and possible questions. PYQ, Prelims, in English: No direct PYQ,
 
-515
+514
 00:36:33,810 --> 00:36:37,491
 nearest: UPSC CSE Prelims twenty twenty one:
 
-516
+515
 00:36:37,491 --> 00:36:41,560
 Consider the following statements in respect of the thirty second Summer Olympics:
 
-517
+516
 00:36:41,560 --> 00:36:47,218
 one. The official motto for this Olympics is A New World. two. Sport Climbing,
 
-518
+517
 00:36:47,218 --> 00:36:51,273
 Surfing, Skateboarding, Karate and Baseball are included in this Olympics.
 
-519
+518
 00:36:51,273 --> 00:36:54,294
 Which of the above statements is or are correct?
 
-520
+519
 00:36:54,294 --> 00:36:59,615
 a one only b two only c Both one and two d Neither one nor two PYQ,
 
-521
+520
 00:36:59,615 --> 00:37:03,318
 Mains, in English: No direct PYQ, nearest:
 
-522
+521
 00:37:03,318 --> 00:37:05,974
 UPSC CSE Mains twenty sixteen, GS II:
 
-523
+522
 00:37:05,974 --> 00:37:11,236
 Demographic Dividend in India will remain only theoretical unless our manpower
 
-524
+523
 00:37:11,236 --> 00:37:14,058
 becomes more educated, aware, skilled and creative.
 
-525
+524
 00:37:14,058 --> 00:37:18,875
 What measures have been taken by the government to enhance the capacity of our
 
-526
+525
 00:37:18,875 --> 00:37:24,555
 population to be more productive and employable? FQ, Prelims, in English:
 
-527
+526
 00:37:24,555 --> 00:37:29,415
 With reference to the Indian Olympic Association, consider the following statements:
 
-528
+527
 00:37:29,415 --> 00:37:34,164
 one. It is a statutory body created by an Act of Parliament. two.
 
-529
+528
 00:37:34,164 --> 00:37:36,143
 It was set up in nineteen twenty seven,
 
-530
+529
 00:37:36,143 --> 00:37:39,559
 and Sir दोराबजी टाटा was its first President. three.
 
-531
+530
 00:37:39,559 --> 00:37:42,701
 It decides the duration and regulations of the National Games.
 
-532
+531
 00:37:42,701 --> 00:37:44,943
 Which of the statements given above are correct?
 
-533
+532
 00:37:44,943 --> 00:37:48,893
 a one and two only b two and three only c one and three only d one,
 
-534
+533
 00:37:48,893 --> 00:37:51,384
 two and three Ans: b FQ, Mains, in English:
 
-535
+534
 00:37:51,384 --> 00:37:55,314
 Good governance of sports bodies is key to India Olympic ambitions.
 
-536
+535
 00:37:55,314 --> 00:38:00,702
 Discuss the challenges and suggest reforms. Answer in one hundred fifty words ten
 
-537
+536
 00:38:00,702 --> 00:38:04,910
 दसवाँ topic, Social Justice, persons with disabilities:
 
-538
+537
 00:38:04,910 --> 00:38:09,754
 International Day of Persons with Disabilities: The CRPD Turns बीस।
 
-539
+538
 00:38:09,754 --> 00:38:14,264
 तीन December को International Day of Persons with Disabilities मनाया जाता है।
 
-540
+539
 00:38:14,264 --> 00:38:19,020
 दो हज़ार छब्बीस में Convention on the Rights of Persons with Disabilities,
 
-541
+540
 00:38:19,020 --> 00:38:24,142
 यानी CRPD, के बीस साल पूरे हो रहे हैं, और progress की review की बात है।
 
-542
+541
 00:38:24,142 --> 00:38:29,837
 Figures देखिए। तीन Dec, यानी the Day। दो हज़ार छह, यानी CRPD adopted।
 
-543
+542
 00:38:29,837 --> 00:38:34,943
 एक point तीन billion, यानी people with disability। एक in छह, यानी of the world।
 
-544
+543
 00:38:34,943 --> 00:38:38,617
 Illustration में: Disability: impairment meets barrier। इसमें हैं:
 
-545
+544
 00:38:38,617 --> 00:38:42,925
 Barriers that disable; Inaccessible transport; Inaccessible information;
 
-546
+545
 00:38:42,925 --> 00:38:48,175
 Stigma and poverty; What removes them; Accessible design; Rights under the CRPD;
 
-547
+546
 00:38:48,175 --> 00:38:52,324
 Inclusive health care। नीचे Crpd at बीस: Adopted दो हज़ार छह;
 
-548
+547
 00:38:52,324 --> 00:38:57,804
 about एक point तीन billion, one in six, affected। Key terms: CRPD,
 
-549
+548
 00:38:57,804 --> 00:39:03,684
 यानी UN rights treaty, दो हज़ार छह। Social model, यानी barriers disable। RPwD Act,
 
-550
+549
 00:39:03,684 --> 00:39:08,151
 यानी india दो हज़ार सोलह law। अब चार cards। पहला card, the day:
 
-551
+550
 00:39:08,151 --> 00:39:12,404
 Resolution सैंतालीस या तीन, उन्नीस सौ बानवे, तीन December,
 
-552
+551
 00:39:12,404 --> 00:39:16,817
 और Dignity and rights। दूसरा card, crpd:
 
-553
+552
 00:39:16,817 --> 00:39:21,966
 Adopted दो हज़ार छह, Impairment plus barriers, और दो हज़ार तीस Agenda,
 
-554
+553
 00:39:21,966 --> 00:39:26,827
 Sendai। तीसरा card, scale: एक point तीन billion, One in six,
 
-555
+554
 00:39:26,827 --> 00:39:32,354
 और Up to बीस years earlier। चौथा card, india: DEPwD, MoSJE,
 
-556
+555
 00:39:32,354 --> 00:39:37,464
 National Awards, और RPwD Act, दो हज़ार सोलह। Prelims hook, in English:
 
-557
+556
 00:39:37,464 --> 00:39:40,394
 three December: UNGA Res forty seven or three nineteen ninety two;
 
-558
+557
 00:39:40,394 --> 00:39:46,318
 CRPD two thousand six to twenty years on; one point three billion, one in six;
 
-559
+558
 00:39:46,318 --> 00:39:47,634
 National Awards in India.
 
-560
+559
 00:39:47,634 --> 00:39:52,454
 यानी तीन December को UN General Assembly ने उन्नीस सौ बानवे में Resolution सैंतालीस
 
-561
+560
 00:39:52,454 --> 00:39:56,414
 या तीन से घोषित किया, CRPD दो हज़ार छह में adopt हुआ,
 
-562
+561
 00:39:56,414 --> 00:40:00,174
 दुनिया में लगभग एक point तीन billion, यानी हर छह में एक व्यक्ति,
 
-563
+562
 00:40:00,174 --> 00:40:04,914
 disability के साथ जी रहा है। Mains angle, in English: From welfare to rights,
 
-564
+563
 00:40:04,914 --> 00:40:08,465
 accessibility and inclusion of persons with disabilities.
 
-565
+564
 00:40:08,465 --> 00:40:11,665
 यानी Mains में welfare से rights की ओर बदलाव,
 
-566
+565
 00:40:11,665 --> 00:40:14,489
 और accessibility की कमी पर सवाल बन सकता है।
 
-567
+566
 00:40:14,489 --> 00:40:18,860
 Answer में RPwD Act दो हज़ार सोलह का ज़िक्र कीजिए।
 
-568
+567
 00:40:18,860 --> 00:40:22,587
 अब इसी विषय के PYQ और FQ।
 
-569
+568
 00:40:22,587 --> 00:40:27,526
 Previous year and possible questions. PYQ, Prelims, in English:
 
-570
+569
 00:40:27,526 --> 00:40:30,454
 UPSC CSE Prelims twenty eleven:
 
-571
+570
 00:40:30,454 --> 00:40:33,682
 India is home to lakhs of persons with disabilities.
 
-572
+571
 00:40:33,682 --> 00:40:37,472
 What are the benefits available to them under the law? one.
 
-573
+572
 00:40:37,472 --> 00:40:41,886
 Free schooling till the age of eighteen years in government run schools. two.
 
-574
+573
 00:40:41,886 --> 00:40:45,739
 Preferential allotment of land for setting up business. three.
 
-575
+574
 00:40:45,739 --> 00:40:50,525
 Ramps in public buildings. Select the correct answer using the codes given below:
 
-576
+575
 00:40:50,525 --> 00:40:55,583
 a one only b two and three only c one and three only d one, two and three PYQ,
 
-577
+576
 00:40:55,583 --> 00:41:00,877
 Mains, in English: UPSC CSE Mains twenty seventeen, GS II:
 
-578
+577
 00:41:00,877 --> 00:41:03,419
 Does the Rights of Persons with Disabilities Act,
 
-579
+578
 00:41:03,419 --> 00:41:07,505
 twenty sixteen ensure effective mechanism for empowerment and inclusion of the
 
-580
+579
 00:41:07,505 --> 00:41:13,001
 intended beneficiaries in the society? Discuss. FQ, Prelims, in English:
 
-581
+580
 00:41:13,001 --> 00:41:17,629
 With reference to the Convention on the Rights of Persons with Disabilities CRPD,
 
-582
+581
 00:41:17,629 --> 00:41:20,153
 consider the following statements: one.
 
-583
+582
 00:41:20,153 --> 00:41:25,309
 It was adopted by the UN General Assembly in two thousand six. two.
 
-584
+583
 00:41:25,309 --> 00:41:29,770
 It treats disability purely as a medical condition of the individual. three.
 
-585
+584
 00:41:29,770 --> 00:41:34,054
 The International Day of Persons with Disabilities is observed on three December.
 
-586
+585
 00:41:34,054 --> 00:41:36,464
 Which of the statements given above are correct?
 
-587
+586
 00:41:36,464 --> 00:41:39,903
 a one and two only b two and three only c one and three only d one,
 
-588
+587
 00:41:39,903 --> 00:41:43,639
 two and three Ans: c FQ, Mains, in English: Twenty years after the CRPD,
 
-589
+588
 00:41:43,639 --> 00:41:48,290
 accessibility remains the weakest link in disability inclusion in India. Examine.
 
-590
+589
 00:41:48,290 --> 00:41:53,799
 Answer in one hundred fifty words ten ग्यारहवाँ topic, Governance,
 
-591
+590
 00:41:53,799 --> 00:41:57,967
 पंचायती राज: पंचायत Advancement Index तीन point शून्य:
 
-592
+591
 00:41:57,967 --> 00:42:02,033
 Grading Villages on the SDGs। Ministry of पंचायती राज,
 
-593
+592
 00:42:02,033 --> 00:42:06,237
 FY दो हज़ार पच्चीस छब्बीस के लिए PAI तीन point शून्य,
 
-594
+593
 00:42:06,237 --> 00:42:10,153
 चार December दो हज़ार छब्बीस को नई दिल्ली में launch करेगी,
 
-595
+594
 00:42:10,153 --> 00:42:15,286
 States और UTs के national workshop के दूसरे दिन। Figures देखिए। सत्रह,
 
-596
+595
 00:42:15,286 --> 00:42:20,953
 यानी SDGs tracked। नौ, यानी local themes। पाँच, यानी grades,
 
-597
+596
 00:42:20,953 --> 00:42:24,906
 A और to D। चार Dec दो हज़ार छब्बीस,
 
-598
+597
 00:42:24,906 --> 00:42:30,797
 यानी PAI तीन point शून्य launch। Illustration में: पंचायत Advancement Index:
 
-599
+598
 00:42:30,797 --> 00:42:35,973
 data to grade। इसमें हैं: Field data; Indicators on सत्रह SDGs;
 
-600
+599
 00:42:35,973 --> 00:42:40,664
 ग्राम सभा; Validates the data; Nine themes; Scored on the portal; Grade;
 
-601
+600
 00:42:40,664 --> 00:42:46,587
 A और Achiever to D। नीचे Pai तीन point शून्य: FY दो हज़ार पच्चीस से छब्बीस;
 
-602
+601
 00:42:46,587 --> 00:42:50,959
 scores guide the ग्राम पंचायत Development Plan। Key terms: PAI,
 
-603
+602
 00:42:50,959 --> 00:42:56,519
 यानी पंचायत Advancement Index। LSDG, यानी localised SDG themes। GPDP,
 
-604
+603
 00:42:56,519 --> 00:43:02,001
 यानी village development plan। अब चार cards। पहला card, measures: सत्रह SDGs,
 
-605
+604
 00:43:02,001 --> 00:43:06,779
 नौ themes, और Local indicators। दूसरा card, grades: A और Achiever, A, B, C,
 
-606
+605
 00:43:06,779 --> 00:43:12,750
 और D Beginner। तीसरा card, process: Field data, ग्राम सभा check, और Portal audits।
 
-607
+606
 00:43:12,750 --> 00:43:18,204
 चौथा card, use: GPDP priorities, Joint action, और e Gov Gold Award। Prelims hook,
 
-608
+607
 00:43:18,204 --> 00:43:22,899
 in English: PAI: seventeen SDGs in nine themes; ग्राम सभा validates;
 
-609
+608
 00:43:22,899 --> 00:43:24,626
 grades A and to D;
 
-610
+609
 00:43:24,626 --> 00:43:29,133
 PAI three point zero for FY twenty twenty five to twenty six.
 
-611
+610
 00:43:29,133 --> 00:43:34,337
 यानी पंचायत Advancement Index Gram Panchayats को सत्रह SDGs पर,
 
-612
+611
 00:43:34,337 --> 00:43:38,547
 नौ themes में, grade देता है, data ग्राम सभा validate करती है,
 
-613
+612
 00:43:38,547 --> 00:43:43,571
 और grades A plus Achiever से D Beginner तक हैं। Mains angle, in English:
 
-614
+613
 00:43:43,571 --> 00:43:47,488
 Data driven local planning and accountability in पंचायती राज.
 
-615
+614
 00:43:47,488 --> 00:43:52,424
 यानी Mains में data based local planning और पंचायती राज में accountability पर सवाल
 
-616
+615
 00:43:52,424 --> 00:43:56,602
 बन सकता है। Answer में GPDP के साथ इसका link दिखाइए।
 
-617
+616
 00:43:56,602 --> 00:44:02,573
 अब इसी विषय के PYQ और FQ। Previous year and possible questions. PYQ, Prelims,
 
-618
+617
 00:44:02,573 --> 00:44:07,716
 in English: No direct PYQ, nearest: UPSC CSE Prelims twenty sixteen:
 
-619
+618
 00:44:07,716 --> 00:44:10,255
 Consider the following statements: one.
 
-620
+619
 00:44:10,255 --> 00:44:14,775
 The minimum age prescribed for any person to be a member of पंचायत is twenty five
 
-621
+620
 00:44:14,775 --> 00:44:15,758
 years. two.
 
-622
+621
 00:44:15,758 --> 00:44:20,414
 A पंचायत reconstituted after premature dissolution continues only for the remainder
 
-623
+622
 00:44:20,414 --> 00:44:23,693
 period. Which of the statements given above is or are correct?
 
-624
+623
 00:44:23,693 --> 00:44:29,428
 a one only b two only c Both one and two d Neither one nor two PYQ, Mains,
 
-625
+624
 00:44:29,428 --> 00:44:35,134
 in English: No direct PYQ, nearest: UPSC CSE Mains twenty eighteen, GS II:
 
-626
+625
 00:44:35,134 --> 00:44:40,201
 Assess the importance of the पंचायत system in India as a part of local government.
 
-627
+626
 00:44:40,201 --> 00:44:41,891
 Apart from government grants,
 
-628
+627
 00:44:41,891 --> 00:44:46,631
 what sources the Panchayats can look out for financing developmental projects? FQ,
 
-629
+628
 00:44:46,631 --> 00:44:50,785
 Prelims, in English: With reference to the पंचायत Advancement Index PAI,
 
-630
+629
 00:44:50,785 --> 00:44:53,392
 consider the following statements: one.
 
-631
+630
 00:44:53,392 --> 00:44:57,627
 It measures Gram Panchayats progress on the seventeen SDGs through nine localised
 
-632
+631
 00:44:57,627 --> 00:45:02,473
 themes. two. Its data is validated locally by the ग्राम सभा. three.
 
-633
+632
 00:45:02,473 --> 00:45:05,125
 A पंचायत graded Achiever gets the grade A.
 
-634
+633
 00:45:05,125 --> 00:45:07,493
 Which of the statements given above are correct?
 
-635
+634
 00:45:07,493 --> 00:45:10,724
 a one and two only b two and three only c one and three only d one,
 
-636
+635
 00:45:10,724 --> 00:45:13,219
 two and three Ans: a FQ, Mains, in English:
 
-637
+636
 00:45:13,219 --> 00:45:17,912
 How can the पंचायत Advancement Index make ग्राम पंचायत Development Plans more
 
-638
+637
 00:45:17,912 --> 00:45:20,871
 evidence based? Discuss its limitations too.
 
-639
+638
 00:45:20,871 --> 00:45:26,257
 Answer in one hundred fifty words ten बारहवाँ topic,
 
-640
+639
 00:45:26,257 --> 00:45:29,151
 Governance, higher education: The Triple Crown Chase:
 
-641
+640
 00:45:29,151 --> 00:45:32,005
 Are Foreign Labels Worth It for B Schools?।
 
-642
+641
 00:45:32,005 --> 00:45:36,031
 India के ज़्यादा business schools अब Triple Crown, यानी AACSB,
 
-643
+642
 00:45:36,031 --> 00:45:37,951
 AMBA और EQUIS की accreditation के पीछे हैं,
 
-644
+643
 00:45:37,951 --> 00:45:43,122
 और इसकी cost और असली value पर सवाल उठ रहे हैं। Figures देखिए।
 
-645
+644
 00:45:43,122 --> 00:45:48,154
 एक सौ चौंसठ, यानी triple Crown schools। सात, यानी of them in India।
 
-646
+645
 00:45:48,154 --> 00:45:52,171
 एक point सात पाँच से दो point पाँच करोड़ रुपये, यानी cost per cycle।
 
-647
+646
 00:45:52,171 --> 00:45:56,291
 तीन हज़ार छह सौ plus, यानी management institutes। Illustration में:
 
-648
+647
 00:45:56,291 --> 00:46:01,251
 The Triple Crown: cost and value। इसमें हैं: The three labels; AACSB, whole school;
 
-649
+648
 00:46:01,251 --> 00:46:03,999
 AMBA, programmes; EQUIS, whole school; The trade off;
 
-650
+649
 00:46:03,999 --> 00:46:08,071
 एक point सात पाँच से दो point पाँच करोड़ रुपये a cycle; Heavy paperwork;
 
-651
+650
 00:46:08,071 --> 00:46:11,811
 Little job gain। नीचे Way ahead: Publish an accreditation balance sheet;
 
-652
+651
 00:46:11,811 --> 00:46:14,919
 value peer review। Key terms: Triple Crown,
 
-653
+652
 00:46:14,919 --> 00:46:20,231
 यानी AACSB और AMBA और EQUIS। Accreditation,
 
-654
+653
 00:46:20,231 --> 00:46:25,493
 यानी external quality check। Peer review, यानी assessment by experts।
 
-655
+654
 00:46:25,493 --> 00:46:31,246
 अब चार cards। पहला card, labels: AACSB: whole school, AMBA: programmes, और EQUIS:
 
-656
+655
 00:46:31,246 --> 00:46:36,442
 whole school। दूसरा card, gains: Visibility, Benchmarking, और Credibility।
 
-657
+656
 00:46:36,442 --> 00:46:40,699
 तीसरा card, costs: एक point सात पाँच से दो point पाँच करोड़ रुपये, Paperwork,
 
-658
+657
 00:46:40,699 --> 00:46:46,490
 और Little job gain। चौथा card, way ahead: Balance sheet, Student, recruiter view,
 
-659
+658
 00:46:46,490 --> 00:46:51,419
 और Peer review। Prelims hook, in English: Triple Crown: AACSB, AMBA, EQUIS;
 
-660
+659
 00:46:51,419 --> 00:46:54,043
 one hundred sixty four schools, seven in India;
 
-661
+660
 00:46:54,043 --> 00:46:57,669
 one point seven five to two point five करोड़ rupees a cycle.
 
-662
+661
 00:46:57,669 --> 00:47:01,132
 यानी Triple Crown में AACSB और EQUIS पूरे school को,
 
-663
+662
 00:47:01,132 --> 00:47:04,126
 और AMBA postgraduate programmes को accredit करते हैं,
 
-664
+663
 00:47:04,126 --> 00:47:08,404
 दुनिया में सिर्फ़ एक सौ चौंसठ schools के पास तीनों हैं, जिनमें सात India में हैं।
 
-665
+664
 00:47:08,404 --> 00:47:11,866
 Mains angle, in English: Quality in higher education,
 
-666
+665
 00:47:11,866 --> 00:47:14,768
 real improvement versus imported prestige.
 
-667
+666
 00:47:14,768 --> 00:47:19,718
 यानी Mains में higher education में असली quality और imported prestige के बीच फ़र्क
 
-668
+667
 00:47:19,718 --> 00:47:24,281
 पर सवाल बन सकता है। अब इसी विषय के PYQ और FQ।
 
-669
+668
 00:47:24,281 --> 00:47:28,121
 Previous year and possible questions. PYQ, Prelims, in English:
 
-670
+669
 00:47:28,121 --> 00:47:34,019
 No direct PYQ, nearest: UPSC CSE Prelims twenty seventeen:
 
-671
+670
 00:47:34,019 --> 00:47:36,987
 What is the aim of the programme Unnat भारत अभियान?
 
-672
+671
 00:47:36,987 --> 00:47:41,089
 a Achieving one hundred percent literacy by promoting collaboration between
 
-673
+672
 00:47:41,089 --> 00:47:45,630
 voluntary organisations and the government education system and local communities b
 
-674
+673
 00:47:45,630 --> 00:47:49,842
 Connecting institutions of higher education with local communities to address
 
-675
+674
 00:47:49,842 --> 00:47:54,054
 development challenges through appropriate technologies c Strengthening India
 
-676
+675
 00:47:54,054 --> 00:47:57,993
 scientific research institutions in order to make India a scientific and
 
-677
+676
 00:47:57,993 --> 00:48:02,534
 technological power d Developing human capital to allocate special funds for health
 
-678
+677
 00:48:02,534 --> 00:48:04,886
 care and education of rural and urban poor,
 
-679
+678
 00:48:04,886 --> 00:48:09,479
 and organising skill development programmes and vocational training for them PYQ,
 
-680
+679
 00:48:09,479 --> 00:48:15,207
 Mains, in English: No direct PYQ, nearest: UPSC CSE Mains twenty twenty, GS II:
 
-681
+680
 00:48:15,207 --> 00:48:19,806
 National Education Policy twenty twenty is in conformity with the Sustainable
 
-682
+681
 00:48:19,806 --> 00:48:21,956
 Development Goal four twenty thirty.
 
-683
+682
 00:48:21,956 --> 00:48:26,002
 It intends to restructure and reorient education system in India.
 
-684
+683
 00:48:26,002 --> 00:48:30,064
 Critically examine the statement. FQ, Prelims, in English:
 
-685
+684
 00:48:30,064 --> 00:48:34,046
 With reference to the Triple Crown accreditation of business schools,
 
-686
+685
 00:48:34,046 --> 00:48:39,720
 consider the following statements: one. It means accreditation by AACSB,
 
-687
+686
 00:48:39,720 --> 00:48:44,330
 AMBA and EQUIS. two. AMBA accredits whole business schools,
 
-688
+687
 00:48:44,330 --> 00:48:48,864
 while AACSB accredits only postgraduate programmes. three.
 
-689
+688
 00:48:48,864 --> 00:48:52,871
 Fewer than ten Indian business schools hold all three accreditations.
 
-690
+689
 00:48:52,871 --> 00:48:55,275
 Which of the statements given above are correct?
 
-691
+690
 00:48:55,275 --> 00:48:58,576
 a one and two only b two and three only c one and three only d one,
 
-692
+691
 00:48:58,576 --> 00:49:01,139
 two and three Ans: c FQ, Mains, in English:
 
-693
+692
 00:49:01,139 --> 00:49:03,720
 International accreditation can raise standards,
 
-694
+693
 00:49:03,720 --> 00:49:07,020
 but it can also become a costly prestige race.
 
-695
+694
 00:49:07,020 --> 00:49:10,240
 Critically examine with reference to Indian business schools.
 
-696
+695
 00:49:10,240 --> 00:49:14,746
 Answer in one hundred fifty words ten अब GS Paper तीन,
 
-697
+696
 00:49:14,746 --> 00:49:20,119
 यानी science and technology और environment। इस section में छह topics हैं।
 
-698
+697
 00:49:20,119 --> 00:49:26,089
 तेरहवाँ topic, Science and Technology, AI and space: Data Centres in Orbit:
 
-699
+698
 00:49:26,089 --> 00:49:30,972
 Can Space Power the AI Boom?। AI को बहुत ज़्यादा बिजली,
 
-700
+699
 00:49:30,972 --> 00:49:32,314
 पानी और ज़मीन चाहिए,
 
-701
+700
 00:49:32,314 --> 00:49:36,042
 इसलिए tech companies satellites पर data centres बनाने की सोच रही हैं,
 
-702
+701
 00:49:36,042 --> 00:49:40,436
 जो solar power से चलें। लेकिन cost, cooling और debris बड़ी मुश्किलें हैं।
 
-703
+702
 00:49:40,436 --> 00:49:45,452
 Figures देखिए। नौ सौ पैंतालीस TWh, यानी data centre power by दो हज़ार तीस।
 
-704
+703
 00:49:45,452 --> 00:49:50,914
 पाँच सौ से दो हज़ार kilometre, यानी LEO height। बहत्तर और छत्तीस, यानी GPUs और CPUs,
 
-705
+704
 00:49:50,914 --> 00:49:55,334
 Kyber Galaxy। एक million, यानी satellites cleared by FCC। Illustration में:
 
-706
+705
 00:49:55,334 --> 00:49:59,674
 A data centre in orbit। इसमें हैं: Power in; Solar panels, steady sun; Compute;
 
-707
+706
 00:49:59,674 --> 00:50:04,981
 GPUs and CPUs in LEO; Heat out; Radiators, no air; Data down; Via satellite links।
 
-708
+707
 00:50:04,981 --> 00:50:09,357
 नीचे Hurdles: Launch cost, radiation, repairs, debris and bright skies। Key terms:
 
-709
+708
 00:50:09,357 --> 00:50:12,874
 LEO, यानी पाँच सौ से दो हज़ार kilometre orbits। Radiative cooling,
 
-710
+709
 00:50:12,874 --> 00:50:17,664
 यानी heat out as infrared। Kessler effect, यानी debris chain reaction।
 
-711
+710
 00:50:17,664 --> 00:50:23,504
 अब चार cards। पहला card, working: GPUs on satellites, Solar power,
 
-712
+711
 00:50:23,504 --> 00:50:27,027
 और Infrared radiators। दूसरा card, why:
 
-713
+712
 00:50:27,027 --> 00:50:31,870
 नौ सौ पैंतालीस TWh by दो हज़ार तीस, No land or water,
 
-714
+713
 00:50:31,870 --> 00:50:37,261
 और Process data in orbit। तीसरा card, players: Nvidia, SpaceX, Google Suncatcher,
 
-715
+714
 00:50:37,261 --> 00:50:42,681
 और Starcloud H एक सौ। चौथा card, hurdles: Heat and cost, Radiation, repairs,
 
-716
+715
 00:50:42,681 --> 00:50:47,124
 और Debris, astronomy। Prelims hook, in English: Orbital data centres: LEO;
 
-717
+716
 00:50:47,124 --> 00:50:49,663
 solar power; radiators, no convection;
 
-718
+717
 00:50:49,663 --> 00:50:53,733
 nine hundred forty five TWh demand by twenty thirty; debris risk.
 
-719
+718
 00:50:53,733 --> 00:50:57,841
 यानी orbital data centres Low Earth Orbit में होंगे, solar power से चलेंगे,
 
-720
+719
 00:50:57,841 --> 00:51:00,081
 space में हवा नहीं है इसलिए heat सिर्फ़ radiation से बाहर जाती है,
 
-721
+720
 00:51:00,081 --> 00:51:06,358
 और दो हज़ार तीस तक data centres की बिजली की माँग लगभग नौ सौ पैंतालीस terawatt hours
 
-722
+721
 00:51:06,358 --> 00:51:09,081
 हो सकती है। Mains angle, in English: Energy,
 
-723
+722
 00:51:09,081 --> 00:51:13,653
 technology and the sustainability of outer space. यानी Mains में energy,
 
-724
+723
 00:51:13,653 --> 00:51:18,005
 technology और outer space की sustainability पर सवाल बन सकता है।
 
-725
+724
 00:51:18,005 --> 00:51:22,225
 Answer में फ़ायदे और ख़तरे दोनों balance के साथ लिखिए।
 
-726
+725
 00:51:22,225 --> 00:51:28,139
 अब इसी विषय के PYQ और FQ। Previous year and possible questions.
 
-727
+726
 00:51:28,139 --> 00:51:33,728
 PYQ, Prelims, in English: No direct PYQ, nearest:
 
-728
+727
 00:51:33,728 --> 00:51:38,753
 UPSC CSE Prelims twenty twenty: With the present state of development,
 
-729
+728
 00:51:38,753 --> 00:51:42,381
 Artificial Intelligence can effectively do which of the following? one.
 
-730
+729
 00:51:42,381 --> 00:51:45,753
 Bring down electricity consumption in industrial units two.
 
-731
+730
 00:51:45,753 --> 00:51:50,598
 Create meaningful short stories and songs three. Disease diagnosis four.
 
-732
+731
 00:51:50,598 --> 00:51:54,835
 Text to Speech Conversion five. Wireless transmission of electrical energy.
 
-733
+732
 00:51:54,835 --> 00:51:58,499
 Select the correct answer using the code given below: a one, two,
 
-734
+733
 00:51:58,499 --> 00:52:03,319
 three and five only b one, three and four only c two, four and five only d one, two,
 
-735
+734
 00:52:03,319 --> 00:52:07,665
 three, four and five PYQ, Mains, in English: No direct PYQ, nearest:
 
-736
+735
 00:52:07,665 --> 00:52:10,839
 UPSC CSE Mains twenty nineteen, GS III:
 
-737
+736
 00:52:10,839 --> 00:52:14,725
 What is India plan to have its own space station and how will it benefit our space
 
-738
+737
 00:52:14,725 --> 00:52:20,061
 programme? FQ, Prelims, in English: With reference to space based data centres,
 
-739
+738
 00:52:20,061 --> 00:52:25,063
 consider the following statements: one. In the vacuum of space,
 
-740
+739
 00:52:25,063 --> 00:52:29,368
 chips can be cooled mainly by convection to the surrounding cold. two.
 
-741
+740
 00:52:29,368 --> 00:52:32,954
 They are proposed mostly for Low Earth Orbit. three.
 
-742
+741
 00:52:32,954 --> 00:52:37,495
 Large constellations for them could add to space debris and affect astronomy.
 
-743
+742
 00:52:37,495 --> 00:52:40,268
 Which of the statements given above are correct?
 
-744
+743
 00:52:40,268 --> 00:52:44,733
 a one and two only b two and three only c one and three only d one,
 
-745
+744
 00:52:44,733 --> 00:52:47,612
 two and three Ans: b FQ, Mains, in English:
 
-746
+745
 00:52:47,612 --> 00:52:52,149
 Discuss the promise and the problems of shifting data centres to space to meet the
 
-747
+746
 00:52:52,149 --> 00:52:57,510
 energy needs of artificial intelligence. Answer in one hundred fifty words ten
 
-748
+747
 00:52:57,510 --> 00:53:03,341
 चौदहवाँ topic, Science and Technology, AI in health care: CATCH दो point शून्य:
 
-749
+748
 00:53:03,341 --> 00:53:06,538
 Testing AI Tools Where Cancer Is Treated।
 
-750
+749
 00:53:06,538 --> 00:53:11,828
 India AI Mission और National Cancer Grid ने एक December दो हज़ार छब्बीस को मुंबई के
 
-751
+750
 00:53:11,828 --> 00:53:15,653
 टाटा Memorial Hospital में CATCH दो point शून्य launch किया,
 
-752
+751
 00:53:15,653 --> 00:53:20,895
 ताकि cancer care में AI tools की clinical testing और इस्तेमाल को fund किया जा सके।
 
-753
+752
 00:53:20,895 --> 00:53:26,572
 Figures देखिए। पचास लाख रुपये, यानी pilot grant each। दस,
 
-754
+753
 00:53:26,572 --> 00:53:32,071
 यानी pilot teams। एक करोड़ रुपये, यानी scale up grant। TRL पाँच plus,
 
-755
+754
 00:53:32,071 --> 00:53:35,955
 यानी entry level। Illustration में: CATCH दो point शून्य:
 
-756
+755
 00:53:35,955 --> 00:53:41,886
 from ready tool to hospital use। इसमें हैं: AI tool; TRL पाँच or above; Pilot;
 
-757
+756
 00:53:41,886 --> 00:53:46,895
 पचास लाख रुपये into दस teams; Validation; In NCG hospitals; Scale up;
 
-758
+757
 00:53:46,895 --> 00:53:49,995
 एक करोड़ रुपये into सात। नीचे Partners:
 
-759
+758
 00:53:49,995 --> 00:53:54,495
 India AI Mission and the National Cancer Grid। Key terms: NCG,
 
-760
+759
 00:53:54,495 --> 00:53:59,401
 यानी national Cancer Grid। TRL, यानी technology Readiness Level। Validation,
 
-761
+760
 00:53:59,401 --> 00:54:04,954
 यानी proof in real clinics। अब चार cards। पहला card, what: India AI और NCG,
 
-762
+761
 00:54:04,954 --> 00:54:09,967
 Test in clinics, और Spread across NCG। दूसरा card, tracks: A: four uses, B:
 
-763
+762
 00:54:09,967 --> 00:54:15,094
 ten cancers, और Name the use point। तीसरा card, eligibility: Indian registered,
 
-764
+763
 00:54:15,094 --> 00:54:18,560
 TRL पाँच or above, और No individuals। चौथा card, grants:
 
-765
+764
 00:54:18,560 --> 00:54:22,745
 पचास लाख रुपये into दस, Two instalments,
 
-766
+765
 00:54:22,745 --> 00:54:28,205
 और एक करोड़ रुपये scale up। Prelims hook, in English: CATCH two point zero:
 
-767
+766
 00:54:28,205 --> 00:54:33,880
 IndiaAI and NCG; TRL five plus; fifty लाख rupees pilots for up to ten;
 
-768
+767
 00:54:33,880 --> 00:54:38,163
 one करोड़ rupees scale up for up to seven. यानी CATCH दो point शून्य,
 
-769
+768
 00:54:38,163 --> 00:54:42,970
 India AI और NCG का programme है, TRL पाँच या उससे ऊपर के tools के लिए,
 
-770
+769
 00:54:42,970 --> 00:54:46,008
 दस teams तक को पचास लाख रुपये के pilot grants,
 
-771
+770
 00:54:46,008 --> 00:54:50,484
 और सात तक को एक करोड़ रुपये तक के scale up grants। Mains angle, in English:
 
-772
+771
 00:54:50,484 --> 00:54:54,226
 Responsible AI in public health, evidence before scale.
 
-773
+772
 00:54:54,226 --> 00:54:57,593
 यानी Mains में health care में responsible AI पर सवाल बन सकता है,
 
-774
+773
 00:54:57,593 --> 00:55:02,003
 कि बड़े स्तर पर लाने से पहले evidence क्यों ज़रूरी है।
 
-775
+774
 00:55:02,003 --> 00:55:07,392
 अब इसी विषय के PYQ और FQ। Previous year and possible questions.
 
-776
+775
 00:55:07,392 --> 00:55:10,876
 PYQ, Prelims, in English: No direct PYQ, nearest:
 
-777
+776
 00:55:10,876 --> 00:55:15,973
 UPSC CSE Prelims twenty twenty: With the present state of development,
 
-778
+777
 00:55:15,973 --> 00:55:19,882
 Artificial Intelligence can effectively do which of the following? one.
 
-779
+778
 00:55:19,882 --> 00:55:22,970
 Bring down electricity consumption in industrial units two.
 
-780
+779
 00:55:22,970 --> 00:55:27,714
 Create meaningful short stories and songs three. Disease diagnosis four.
 
-781
+780
 00:55:27,714 --> 00:55:33,485
 Text to Speech Conversion five. Wireless transmission of electrical energy.
 
-782
+781
 00:55:33,485 --> 00:55:37,816
 Select the correct answer using the code given below: a one, two,
 
-783
+782
 00:55:37,816 --> 00:55:41,738
 three and five only b one, three and four only c two,
 
-784
+783
 00:55:41,738 --> 00:55:47,354
 four and five only d one, two, three, four and five PYQ, Mains,
 
-785
+784
 00:55:47,354 --> 00:55:52,814
 in English: No direct PYQ, nearest: UPSC CSE Mains twenty fifteen,
 
-786
+785
 00:55:52,814 --> 00:55:53,734
 GS II:
 
-787
+786
 00:55:53,734 --> 00:55:57,694
 The Public health system has limitations in providing universal health coverage.
 
-788
+787
 00:55:57,694 --> 00:56:01,354
 Do you think that the private sector can help in bridging the gap?
 
-789
+788
 00:56:01,354 --> 00:56:05,354
 What other viable alternatives do you suggest? FQ, Prelims, in English:
 
-790
+789
 00:56:05,354 --> 00:56:10,294
 With reference to CATCH two point zero, consider the following statements: one.
 
-791
+790
 00:56:10,294 --> 00:56:14,894
 It is a joint initiative of the IndiaAI Mission and the National Cancer Grid. two.
 
-792
+791
 00:56:14,894 --> 00:56:19,358
 Individuals and unregistered teams can apply for its pilot grants. three.
 
-793
+792
 00:56:19,358 --> 00:56:22,995
 Its pilot grants are released in two milestone based instalments.
 
-794
+793
 00:56:22,995 --> 00:56:25,458
 Which of the statements given above are correct?
 
-795
+794
 00:56:25,458 --> 00:56:30,604
 a one and two only b two and three only c one and three only d one,
 
-796
+795
 00:56:30,604 --> 00:56:33,765
 two and three Ans: c FQ, Mains, in English:
 
-797
+796
 00:56:33,765 --> 00:56:37,490
 AI tools in health care need clinical proof before wide use.
 
-798
+797
 00:56:37,490 --> 00:56:42,226
 Discuss how programmes like CATCH two point zero can make AI in cancer care safe,
 
-799
+798
 00:56:42,226 --> 00:56:47,721
 fair and affordable. Answer in one hundred fifty words ten पंद्रहवाँ topic,
 
-800
+799
 00:56:47,721 --> 00:56:52,212
 Environment, biodiversity conservation: Cheetah Cubs at कूनो:
 
-801
+800
 00:56:52,212 --> 00:56:54,632
 Conservation Beyond Protected Areas।
 
-802
+801
 00:56:54,632 --> 00:56:59,501
 बोत्स्वाना से लाई गई एक cheetah ने मध्य प्रदेश के कूनो National Park में चार cubs को
 
-803
+802
 00:56:59,501 --> 00:57:04,418
 जन्म दिया है, जो Project Cheetah के लिए एक milestone है। Figures देखिए। चार,
 
-804
+803
 00:57:04,418 --> 00:57:09,187
 यानी cubs born at कूनो। उन्नीस सौ बहत्तर, यानी wild Life Protection Act।
 
-805
+804
 00:57:09,187 --> 00:57:14,986
 उन्नीस सौ तिहत्तर, यानी project Tiger। दो हज़ार पाँच, यानी सरिस्का lost tigers।
 
-806
+805
 00:57:14,986 --> 00:57:18,795
 Illustration में: Conservation beyond protected areas। इसमें हैं: Law:
 
-807
+806
 00:57:18,795 --> 00:57:23,081
 Wild Life Act, उन्नीस सौ बहत्तर; Recovery: Project Tiger, Cheetah;
 
-808
+807
 00:57:23,081 --> 00:57:27,205
 Corridors and highway crossings; People: homestays, compensation।
 
-809
+808
 00:57:27,205 --> 00:57:32,948
 नीचे कूनो milestone: A cheetah from बोत्स्वाना has given birth to four cubs।
 
-810
+809
 00:57:32,948 --> 00:57:37,705
 Key terms: Corridor, यानी link between reserves। NTCA,
 
-811
+810
 00:57:37,705 --> 00:57:43,313
 यानी tiger authority। Umbrella species, यानी saves many others। अब चार cards।
 
-812
+811
 00:57:43,313 --> 00:57:48,102
 पहला card, laws: WPA, उन्नीस सौ बहत्तर, Project Tiger,
 
-813
+812
 00:57:48,102 --> 00:57:52,732
 उन्नीस सौ तिहत्तर, और Project Cheetah। दूसरा card, monitoring: सरिस्का,
 
-814
+813
 00:57:52,732 --> 00:57:57,479
 दो हज़ार पाँच, Joining the Dots, और Field evidence। तीसरा card, recovery:
 
-815
+814
 00:57:57,479 --> 00:58:02,719
 Cheetahs breed, Second lion home, और Bustard power lines। चौथा card, people:
 
-816
+815
 00:58:02,719 --> 00:58:07,528
 Homestays, लद्दाख, Livestock compensation, और Wolves, caracals। Prelims hook,
 
-817
+816
 00:58:07,528 --> 00:58:13,505
 in English: कूनो: cheetah from Botswana has four cubs; WPA nineteen seventy two;
 
-818
+817
 00:58:13,505 --> 00:58:21,720
 Project Tiger nineteen seventy three;
 
-819
+818
 00:58:21,720 --> 00:58:22,656
 corridors; second lion home.
 
-820
+819
 00:58:22,656 --> 00:58:25,249
 यानी India का conservation Wild Life Protection Act उन्नीस सौ बहत्तर और Project
 
-821
+820
 00:58:25,249 --> 00:58:27,271
 Tiger उन्नीस सौ तिहत्तर पर टिका है, कूनो में cheetah के चार cubs हुए, और corridors,
 
-822
+821
 00:58:27,271 --> 00:58:32,748
 second lion home और local लोगों की भागीदारी आगे की राह है। Mains angle, in English:
 
-823
+822
 00:58:32,748 --> 00:58:37,010
 Landscape level conservation that brings local people in.
 
-824
+823
 00:58:37,010 --> 00:58:40,063
 यानी Mains में protected areas से आगे,
 
-825
+824
 00:58:40,063 --> 00:58:44,822
 पूरे landscape और लोगों को साथ लेकर conservation पर सवाल बन सकता है।
 
-826
+825
 00:58:44,822 --> 00:58:50,289
 अब इसी विषय के PYQ और FQ। Previous year and possible questions.
 
-827
+826
 00:58:50,289 --> 00:58:53,783
 PYQ, Prelims, in English: No direct PYQ, nearest:
 
-828
+827
 00:58:53,783 --> 00:58:56,916
 UPSC CSE Prelims twenty twelve:
 
-829
+828
 00:58:56,916 --> 00:59:01,063
 Which one of the following groups of animals belongs to the category of endangered
 
-830
+829
 00:59:01,063 --> 00:59:03,876
 species? a Great Indian Bustard, Musk Deer,
 
-831
+830
 00:59:03,876 --> 00:59:07,707
 Red Panda and Asiatic Wild Ass b कश्मीर Stag, Cheetah,
 
-832
+831
 00:59:07,707 --> 00:59:11,367
 Blue Bull and Great Indian Bustard c Snow Leopard, Swamp Deer,
 
-833
+832
 00:59:11,367 --> 00:59:14,507
 Rhesus Monkey and Saras Crane d Lion tailed Macaque, Blue Bull,
 
-834
+833
 00:59:14,507 --> 00:59:19,167
 Hanuman Langur and Cheetah PYQ, Mains, in English: No direct PYQ, nearest:
 
-835
+834
 00:59:19,167 --> 00:59:24,187
 UPSC CSE Mains twenty eighteen, GS III: How does biodiversity vary in India?
 
-836
+835
 00:59:24,187 --> 00:59:25,695
 How is the Biological Diversity Act,
 
-837
+836
 00:59:25,695 --> 00:59:31,048
 two thousand two helpful in conservation of flora and fauna? FQ, Prelims,
 
-838
+837
 00:59:31,048 --> 00:59:34,905
 in English: With reference to wildlife conservation in India,
 
-839
+838
 00:59:34,905 --> 00:59:37,585
 consider the following statements: one.
 
-840
+839
 00:59:37,585 --> 00:59:41,359
 Project Tiger was launched in nineteen seventy three. two.
 
-841
+840
 00:59:41,359 --> 00:59:46,116
 The Wildlife Crime Control Bureau oversees tiger reserves across India. three.
 
-842
+841
 00:59:46,116 --> 00:59:50,320
 A second wild population of Asiatic lions would reduce the risk from a single
 
-843
+842
 00:59:50,320 --> 00:59:53,697
 disease outbreak. Which of the statements given above are correct?
 
-844
+843
 00:59:53,697 --> 00:59:57,553
 a one and two only b two and three only c one and three only d one,
 
-845
+844
 00:59:57,553 --> 01:00:01,425
 two and three Ans: c FQ, Mains, in English:
 
-846
+845
 01:00:01,425 --> 01:00:06,146
 Wildlife conservation in India must move beyond fences to landscapes and people.
 
-847
+846
 01:00:06,146 --> 01:00:11,022
 Discuss with examples. Answer in one hundred fifty words ten
 
-848
+847
 01:00:11,022 --> 01:00:14,783
 सोलहवाँ topic, Environment, migratory birds:
 
-849
+848
 01:00:14,783 --> 01:00:18,597
 Demoiselle Cranes Leave जैसलमेर Early as the Desert Dries।
 
-850
+849
 01:00:18,597 --> 01:00:21,875
 सूखे की वजह से Demoiselle crane का जैसलमेर में रहना,
 
-851
+850
 01:00:21,875 --> 01:00:27,376
 जो आमतौर पर छह से सात महीने का होता है, कुछ झुंडों के लिए बस कुछ दिनों का रह गया।
 
-852
+851
 01:00:27,376 --> 01:00:32,911
 Figures देखिए। सतहत्तर mm, यानी rain this year। एक सौ अड़सठ mm,
 
-853
+852
 01:00:32,911 --> 01:00:37,685
 यानी average rain। चौवन percent, यानी shortfall। बीस हज़ार plus,
 
-854
+853
 01:00:37,685 --> 01:00:39,536
 यानी cranes at खीचन।
 
-855
+854
 01:00:39,536 --> 01:00:43,965
 Photo में राजस्थान के ताल छापर Sanctuary में Demoiselle cranes दिख रही हैं।
 
-856
+855
 01:00:43,965 --> 01:00:48,967
 Key terms: Kurjan, यानी demoiselle crane। Flyway, यानी migration route। ओरण,
 
-857
+856
 01:00:48,967 --> 01:00:54,745
 यानी sacred grove। अब चार cards। पहला card, bird: Smallest crane, Grus virgo,
 
-858
+857
 01:00:54,745 --> 01:01:00,305
 और Least Concern। दूसरा card, migration: Eurasian steppes, Central Asian Flyway,
 
-859
+858
 01:01:00,305 --> 01:01:05,316
 और Aug to March। तीसरा card, drought: सतहत्तर vs एक सौ अड़सठ mm, नाडियाँ dried,
 
-860
+859
 01:01:05,316 --> 01:01:11,257
 और Moved to खीचन। चौथा card, value: ओरण, खडीन, Tourism, और Folk songs। Prelims hook,
 
-861
+860
 01:01:11,257 --> 01:01:15,785
 in English: Demoiselle crane: smallest crane; Central Asian Flyway;
 
-862
+861
 01:01:15,785 --> 01:01:20,625
 जैसलमेर rain seventy seven vs one hundred sixty eight mm; flocks moved to खीचन.
 
-863
+862
 01:01:20,625 --> 01:01:25,277
 यानी Demoiselle crane, यानी कुरजां, दुनिया की सबसे छोटी crane है,
 
-864
+863
 01:01:25,277 --> 01:01:27,432
 Central Asian Flyway से आती है,
 
-865
+864
 01:01:27,432 --> 01:01:32,710
 और इस साल जैसलमेर में एक सौ अड़सठ की जगह सिर्फ़ सतहत्तर millimetre बारिश हुई,
 
-866
+865
 01:01:32,710 --> 01:01:38,107
 इसलिए झुंड खीचन चले गए। Mains angle, in English: Climate stress,
 
-867
+866
 01:01:38,107 --> 01:01:42,125
 traditional water systems and migratory birds in the थार.
 
-868
+867
 01:01:42,125 --> 01:01:44,148
 यानी Mains में climate stress,
 
-869
+868
 01:01:44,148 --> 01:01:49,372
 traditional water systems और थार के migratory birds पर सवाल बन सकता है।
 
-870
+869
 01:01:49,372 --> 01:01:54,818
 अब इसी विषय के PYQ और FQ। Previous year and possible questions. PYQ,
 
-871
+870
 01:01:54,818 --> 01:01:58,863
 Prelims, in English: No direct PYQ, nearest:
 
-872
+871
 01:01:58,863 --> 01:02:04,489
 UPSC CSE Prelims twenty twelve: Consider the following: one. Black necked crane two.
 
-873
+872
 01:02:04,489 --> 01:02:07,528
 Cheetah three. Flying squirrel four. Snow leopard.
 
-874
+873
 01:02:07,528 --> 01:02:11,910
 Which of the above are naturally found in India? a one, two and three only b one,
 
-875
+874
 01:02:11,910 --> 01:02:16,045
 three and four only c two and four only d one, two, three and four PYQ, Mains,
 
-876
+875
 01:02:16,045 --> 01:02:21,739
 in English: No direct PYQ, nearest: UPSC CSE Mains twenty eighteen,
 
-877
+876
 01:02:21,739 --> 01:02:26,109
 GS III: How does biodiversity vary in India? How is the Biological Diversity Act,
 
-878
+877
 01:02:26,109 --> 01:02:30,525
 two thousand two helpful in conservation of flora and fauna? FQ, Prelims,
 
-879
+878
 01:02:30,525 --> 01:02:33,105
 in English: With reference to the Demoiselle crane,
 
-880
+879
 01:02:33,105 --> 01:02:35,606
 consider the following statements: one.
 
-881
+880
 01:02:35,606 --> 01:02:39,700
 It is the world smallest crane species. two.
 
-882
+881
 01:02:39,700 --> 01:02:44,189
 It breeds in the थार Desert and winters in Central Asia. three.
 
-883
+882
 01:02:44,189 --> 01:02:47,696
 Its IUCN Red List status is Least Concern.
 
-884
+883
 01:02:47,696 --> 01:02:50,188
 Which of the statements given above are correct?
 
-885
+884
 01:02:50,188 --> 01:02:54,375
 a one and two only b two and three only c one and three only d one,
 
-886
+885
 01:02:54,375 --> 01:02:58,277
 two and three Ans: c FQ, Mains, in English:
 
-887
+886
 01:02:58,277 --> 01:03:03,098
 How do traditional water bodies sustain migratory birds in the थार Desert? Discuss.
 
-888
+887
 01:03:03,098 --> 01:03:08,586
 Answer in one hundred fifty words ten सत्रहवाँ topic, Environment, wetlands:
 
-889
+888
 01:03:08,586 --> 01:03:11,342
 दीपोर बील Gets an Eco Sensitive Zone।
 
-890
+889
 01:03:11,342 --> 01:03:16,239
 Union Environment Ministry ने असम के दीपोर बील के आसपास अड़तीस point नौ square
 
-891
+890
 01:03:16,239 --> 01:03:20,178
 kilometre को Eco Sensitive Zone घोषित किया है। Figures देखिए।
 
-892
+891
 01:03:20,178 --> 01:03:25,486
 अड़तीस point नौ square kilometre, यानी ESZ area। चार point एक square kilometre,
 
-893
+892
 01:03:25,486 --> 01:03:30,242
 यानी wetland area। उन्नीस सौ नवासी, यानी wildlife Sanctuary। एक,
 
-894
+893
 01:03:30,242 --> 01:03:34,808
 यानी ramsar site in असम। Photo में गुवाहाटी का दीपोर बील दिख रहा है,
 
-895
+894
 01:03:34,808 --> 01:03:40,301
 जो असम की अकेली Ramsar site है। Key terms: ESZ, यानी protective buffer zone।
 
+895
+01:03:40,301 --> 01:03:46,250
+Ramsar site, यानी wetland of world importance। बील, यानी floodplain wetland।
+
 896
-01:03:40,301 --> 01:03:45,516
-Ramsar site, यानी wetland of world importance। बील,
+01:03:46,250 --> 01:03:51,922
+अब चार cards। पहला card, place: South west of गुवाहाटी, Old ब्रह्मपुत्र channel,
 
 897
-01:03:45,516 --> 01:03:51,161
-यानी floodplain wetland। अब चार cards। पहला card, place: South west of गुवाहाटी,
+01:03:51,922 --> 01:03:57,001
+और Only Ramsar site in असम। दूसरा card, water: बशिष्ठ, कलमनी,
 
 898
-01:03:51,161 --> 01:03:56,278
-Old ब्रह्मपुत्र channel, और Only Ramsar site in असम। दूसरा card, water: बशिष्ठ,
+01:03:57,001 --> 01:04:02,061
+खोनाजान outflow, और चार point एक square kilometre। तीसरा card, life:
 
 899
-01:03:56,278 --> 01:04:02,221
-कलमनी, खोनाजान outflow, और चार point एक square kilometre। तीसरा card, life:
-
-900
-01:04:02,221 --> 01:04:06,494
+01:04:02,061 --> 01:04:06,356
 Spot billed Pelican, Baer Pochard, और Elephants। चौथा card, esz:
 
-901
-01:04:06,494 --> 01:04:11,221
+900
+01:04:06,356 --> 01:04:11,681
 अड़तीस point नौ square kilometre, No mining, और Regulated building। Prelims hook,
 
-902
-01:04:11,221 --> 01:04:15,543
+901
+01:04:11,681 --> 01:04:16,172
 in English: दीपोर बील: असम only Ramsar site; sanctuary nineteen eighty nine;
 
+902
+01:04:16,172 --> 01:04:17,761
+four point one square kilometres;
+
 903
-01:04:15,543 --> 01:04:20,146
-four point one square kilometres; ESZ of thirty eight point nine square kilometres.
+01:04:17,761 --> 01:04:22,284
+ESZ of thirty eight point nine square kilometres.
 
 904
-01:04:20,146 --> 01:04:24,656
+01:04:22,284 --> 01:04:26,036
 यानी दीपोर बील ब्रह्मपुत्र के south bank पर है, असम की अकेली Ramsar site है,
 
 905
-01:04:24,656 --> 01:04:27,265
+01:04:26,036 --> 01:04:28,093
 उन्नीस सौ नवासी से Wildlife Sanctuary है,
 
 906
-01:04:27,265 --> 01:04:33,024
+01:04:28,093 --> 01:04:33,024
 और इसके चारों ओर अड़तीस point नौ square kilometre का ESZ बना है। Mains angle,
 
 907
@@ -3919,15 +3919,15 @@ What is India plan to have its own space station and how will it benefit our spa
 programme? FQ, Prelims, in English: Consider the following pairs: Place :
 
 981
-01:09:45,772 --> 01:09:51,682
+01:09:45,772 --> 01:09:50,986
 Known for one. हानले : India first dark sky reserve two. अनिनी :
 
 982
-01:09:51,682 --> 01:09:55,702
+01:09:50,986 --> 01:09:54,772
 Northeast India first astro tourism observatory three. चांगथांग :
 
 983
-01:09:55,702 --> 01:09:58,093
+01:09:54,772 --> 01:09:58,093
 Wildlife sanctuary in अरुणाचल प्रदेश.
 
 984
@@ -3935,306 +3935,294 @@ Wildlife sanctuary in अरुणाचल प्रदेश.
 How many of the pairs given above are correctly matched?
 
 985
-01:10:01,206 --> 01:10:06,502
+01:10:01,206 --> 01:10:05,767
 a Only one b Only two c All three d None Ans: b FQ, Mains, in English:
 
 986
-01:10:06,502 --> 01:10:10,449
+01:10:05,767 --> 01:10:10,379
 Dark sky tourism can join science education with local livelihoods in remote
 
 987
-01:10:10,449 --> 01:10:15,002
+01:10:10,379 --> 01:10:14,970
 regions. Discuss with examples from India. Answer in one hundred fifty words ten
 
 988
-01:10:15,002 --> 01:10:20,842
+01:10:14,970 --> 01:10:20,540
 और अब GS Paper चार, यानी ethics, integrity और aptitude। आज की news से चार values।
 
 989
-01:10:20,842 --> 01:10:25,682
-उन्नीसवाँ topic, Ethics,
+01:10:20,540 --> 01:10:24,506
+उन्नीसवाँ topic, Ethics, values in public life: Ethics in Today News: Fairness,
 
 990
-01:10:25,682 --> 01:10:30,087
-values in public life: Ethics in Today News: Fairness, Care,
+01:10:24,506 --> 01:10:27,646
+Care, Stewardship and Accountability। आज की news,
 
 991
-01:10:30,087 --> 01:10:35,442
-Stewardship and Accountability। आज की news, यानी drought में नदी का पानी बाँटना,
+01:10:27,646 --> 01:10:32,708
+यानी drought में नदी का पानी बाँटना, बूढ़े होते South Asia में care की कमी,
 
 992
-01:10:35,442 --> 01:10:39,625
-बूढ़े होते South Asia में care की कमी, सूखे रेगिस्तान से cranes का जाना,
+01:10:32,708 --> 01:10:38,328
+सूखे रेगिस्तान से cranes का जाना, और delimitation पर courts की नज़र, ये सब fairness,
 
 993
-01:10:39,625 --> 01:10:43,942
-और delimitation पर courts की नज़र, ये सब fairness, care,
+01:10:38,328 --> 01:10:43,320
+care, stewardship और accountability को परखते हैं। Figures देखिए। चार,
 
 994
-01:10:43,942 --> 01:10:48,742
-stewardship और accountability को परखते हैं। Figures देखिए। चार,
-
-995
-01:10:48,742 --> 01:10:52,622
+01:10:43,320 --> 01:10:47,593
 यानी news items। चार, यानी values tested। इकतीस mn,
 
+995
+01:10:47,593 --> 01:10:53,566
+यानी care workers by दो हज़ार पचास। चौवन percent, यानी rain shortfall,
+
 996
-01:10:52,622 --> 01:10:54,833
-यानी care workers by दो हज़ार पचास। चौवन percent, यानी rain shortfall, जैसलमेर।
+01:10:53,566 --> 01:10:59,323
+जैसलमेर। Illustration में: Today news and the values it tests। इसमें हैं:
 
 997
-01:10:54,833 --> 01:10:59,985
-Illustration में: Today news and the values it tests। इसमें हैं: Fairness:
+01:10:59,323 --> 01:11:03,662
+Fairness: water in a drought; Care: an ageing society; Stewardship:
 
 998
-01:10:59,985 --> 01:11:04,738
-water in a drought; Care: an ageing society; Stewardship: cranes and ponds;
+01:11:03,662 --> 01:11:09,082
+cranes and ponds; Accountability: delimitation। नीचे The test: Rules in advance,
 
 999
-01:11:04,738 --> 01:11:09,974
-Accountability: delimitation। नीचे The test: Rules in advance, care for the weak,
+01:11:09,082 --> 01:11:13,673
+care for the weak, nature in trust, power with checks। Key terms: Fairness,
 
 1000
-01:11:09,974 --> 01:11:13,673
-nature in trust, power with checks। Key terms: Fairness,
-
-1001
 01:11:13,673 --> 01:11:17,847
 यानी agreed rules for burdens। Stewardship, यानी nature held in trust।
 
-1002
+1001
 01:11:17,847 --> 01:11:22,503
 Accountability, यानी power with checks। अब चार cards। पहला card, fairness:
 
-1003
+1002
 01:11:22,503 --> 01:11:26,283
 Water in drought, Rules in advance, और Shared data। दूसरा card, care:
 
-1004
+1003
 01:11:26,283 --> 01:11:31,283
 Ageing society, Women unpaid care, और Paid care work। तीसरा card, stewardship:
 
-1005
+1004
 01:11:31,283 --> 01:11:35,883
 Dried ponds, ओरण, नाडियाँ, और Nature in trust। चौथा card, accountability:
 
-1006
+1005
 01:11:35,883 --> 01:11:40,578
 Proper purpose, Article चौदह, और Fair vote। Prelims hook, in English: Ethics:
 
-1007
+1006
 01:11:40,578 --> 01:11:44,435
 fairness in water sharing, care for the old, stewardship of wetlands,
 
-1008
+1007
 01:11:44,435 --> 01:11:49,789
 accountability of power. यानी आज की news से चार values निकलती हैं,
 
-1009
+1008
 01:11:49,789 --> 01:11:54,186
 पानी बाँटने में fairness, बुज़ुर्गों के लिए care, wetlands की stewardship,
 
-1010
+1009
 01:11:54,186 --> 01:11:59,005
 और power की accountability। Mains angle, in English: Values that make sharing,
 
-1011
+1010
 01:11:59,005 --> 01:12:04,245
 caring and governing just. यानी Mains में उन values पर सवाल बन सकता है जो sharing,
 
-1012
+1011
 01:12:04,245 --> 01:12:06,612
 caring और governing को न्यायपूर्ण बनाती हैं।
 
-1013
+1012
 01:12:06,612 --> 01:12:10,714
 Answer में आज की news से एक उदाहरण ज़रूर दीजिए।
 
-1014
+1013
 01:12:10,714 --> 01:12:15,764
 अब इसी विषय के PYQ और FQ। Previous year and possible questions. PYQ,
 
-1015
+1014
 01:12:15,764 --> 01:12:19,225
 Prelims, in English: No direct PYQ, nearest:
 
-1016
+1015
 01:12:19,225 --> 01:12:23,405
 UPSC CSE Mains twenty thirteen, GS IV:
 
-1017
+1016
 01:12:23,405 --> 01:12:25,800
 What is meant by crisis of conscience?
 
-1018
+1017
 01:12:25,800 --> 01:12:30,334
 Narrate one incident in your life when you were faced with such a crisis and how you
 
-1019
+1018
 01:12:30,334 --> 01:12:35,608
 resolved the same. PYQ, Mains, in English: UPSC CSE Mains twenty thirteen,
 
-1020
+1019
 01:12:35,608 --> 01:12:38,792
 GS IV: What is meant by crisis of conscience?
 
-1021
+1020
 01:12:38,792 --> 01:12:43,039
 Narrate one incident in your life when you were faced with such a crisis and how you
 
-1022
-01:12:43,039 --> 01:12:47,930
+1021
+01:12:43,039 --> 01:12:46,927
 resolved the same. FQ, Prelims, in English:
 
-1023
-01:12:47,930 --> 01:12:52,850
+1022
+01:12:46,927 --> 01:12:51,780
 A district officer plans ahead how scarce canal water will be cut for each village
 
-1024
-01:12:52,850 --> 01:12:55,850
+1023
+01:12:51,780 --> 01:12:54,739
 in a drought and publishes the rule before sowing.
 
-1025
-01:12:55,850 --> 01:12:58,410
+1024
+01:12:54,739 --> 01:12:57,324
 Which value does this most directly show?
 
-1026
-01:12:58,410 --> 01:13:03,472
+1025
+01:12:57,324 --> 01:13:02,666
 a Fairness b Empathy c Neutrality d Tolerance Ans: a FQ, Mains,
 
-1027
-01:13:03,472 --> 01:13:08,650
+1026
+01:13:02,666 --> 01:13:07,447
 in English: Power that cannot be questioned soon stops serving the people.
 
-1028
-01:13:08,650 --> 01:13:11,139
+1027
+01:13:07,447 --> 01:13:10,934
 Discuss with reference to accountability in public institutions.
 
+1028
+01:13:10,934 --> 01:13:16,570
+Answer in one hundred fifty words ten अब revision checklist, part एक। South Asia,
+
 1029
-01:13:11,139 --> 01:13:16,570
-Answer in one hundred fifty words ten अब revision checklist,
+01:13:16,570 --> 01:13:19,165
+working age share दो हज़ार चौंतीस में peak,
 
 1030
-01:13:16,570 --> 01:13:21,502
-part एक। South Asia, working age share दो हज़ार चौंतीस में peak,
-
-1031
-01:13:21,502 --> 01:13:26,543
+01:13:19,165 --> 01:13:24,259
 दो हज़ार उनचास तक पैंसठ plus चौदह percent, ageing से aged पच्चीस साल में,
 
-1032
-01:13:26,543 --> 01:13:31,021
+1031
+01:13:24,259 --> 01:13:28,274
 care workers तेरह से इकतीस million। कट्टबोम्मन, पांचालंकुरिचि,
 
-1033
-01:13:31,021 --> 01:13:35,636
+1032
+01:13:28,274 --> 01:13:32,406
 First पोलिगार War सत्रह सौ निन्यानवे, कालापुर में पकड़े गए,
 
-1034
-01:13:35,636 --> 01:13:40,867
+1033
+01:13:32,406 --> 01:13:38,143
 कयातार में सोलह October सत्रह सौ निन्यानवे। Sweden, neighbours Norway और Finland,
 
-1035
-01:13:40,867 --> 01:13:46,130
+1034
+01:13:38,143 --> 01:13:43,845
 Gulf of Bothnia, Öresund, Gotland, Vänern। Mauritania, capital Nouakchott,
 
+1035
+01:13:43,845 --> 01:13:49,170
+नब्बे percent Sahara, Kediet Ijill नौ सौ पंद्रह metre। Revision checklist,
+
 1036
-01:13:46,130 --> 01:13:50,173
-नब्बे percent Sahara, Kediet Ijill नौ सौ पंद्रह metre। Revision checklist, part दो।
+01:13:49,170 --> 01:13:53,630
+part दो। गंगा Water Treaty, उन्नीस सौ छियानवे, तीस साल,
 
 1037
-01:13:50,173 --> 01:13:55,864
-गंगा Water Treaty, उन्नीस सौ छियानवे, तीस साल, एक January से इकतीस May,
+01:13:53,630 --> 01:13:57,814
+एक January से इकतीस May, सत्तर हज़ार और पचहत्तर हज़ार cusecs,
 
 1038
-01:13:55,864 --> 01:13:58,874
-सत्तर हज़ार और पचहत्तर हज़ार cusecs,
+01:13:57,814 --> 01:14:02,859
+बारह December दो हज़ार छब्बीस को ख़त्म। Delimitation, Article तीन सौ उनतीस a,
 
 1039
-01:13:58,874 --> 01:14:02,859
-बारह December दो हज़ार छब्बीस को ख़त्म। Delimitation,
+01:14:02,859 --> 01:14:08,053
+राठौड़ दो हज़ार चौबीस। Whips, one, two, three line, paragraph दो one b, पंद्रह दिन,
 
 1040
-01:14:02,859 --> 01:14:08,211
-Article तीन सौ उनतीस a, राठौड़ दो हज़ार चौबीस। Whips, one, two, three line,
+01:14:08,053 --> 01:14:13,141
+two thirds सिर्फ़ merger। Amendment, तीन रास्ते, आधे States की ratification। IOA,
 
 1041
-01:14:08,211 --> 01:14:13,091
-paragraph दो one b, पंद्रह दिन, two thirds सिर्फ़ merger। Amendment, तीन रास्ते,
+01:14:13,141 --> 01:14:18,732
+उन्नीस सौ सत्ताईस, दोराबजी टाटा, अठारह सौ साठ Act। Revision checklist, part तीन।
 
 1042
-01:14:13,091 --> 01:14:16,512
-आधे States की ratification। IOA, उन्नीस सौ सत्ताईस, दोराबजी टाटा, अठारह सौ साठ Act।
+01:14:18,732 --> 01:14:24,216
+तीन December, CRPD दो हज़ार छह, एक point तीन billion, हर छह में एक। PAI, सत्रह SDGs,
 
 1043
-01:14:16,512 --> 01:14:21,891
-Revision checklist,
+01:14:24,216 --> 01:14:29,127
+नौ themes, A plus से D, PAI तीन point शून्य FY दो हज़ार पच्चीस छब्बीस। Triple Crown,
 
 1044
-01:14:21,891 --> 01:14:26,911
-part तीन। तीन December, CRPD दो हज़ार छह, एक point तीन billion,
+01:14:29,127 --> 01:14:35,031
+AACSB, AMBA, EQUIS, एक सौ चौंसठ schools, सात India में। Space data centres,
 
 1045
-01:14:26,911 --> 01:14:31,851
-हर छह में एक। PAI, सत्रह SDGs, नौ themes, A plus से D,
+01:14:35,031 --> 01:14:40,151
+LEO, radiators, नौ सौ पैंतालीस terawatt hours by दो हज़ार तीस। CATCH दो point शून्य,
 
 1046
-01:14:31,851 --> 01:14:35,447
-PAI तीन point शून्य FY दो हज़ार पच्चीस छब्बीस। Triple Crown, AACSB, AMBA, EQUIS,
+01:14:40,151 --> 01:14:45,454
+TRL पाँच, पचास लाख रुपये के दस pilots, एक करोड़ रुपये के सात scale ups।
 
 1047
-01:14:35,447 --> 01:14:38,966
-एक सौ चौंसठ schools, सात India में। Space data centres, LEO, radiators,
+01:14:45,454 --> 01:14:51,241
+Revision checklist, part चार। कूनो, बोत्स्वाना की cheetah के चार cubs,
 
 1048
-01:14:38,966 --> 01:14:42,531
-नौ सौ पैंतालीस terawatt hours by दो हज़ार तीस। CATCH दो point शून्य, TRL पाँच,
-
-1049
-01:14:42,531 --> 01:14:46,509
-पचास लाख रुपये के दस pilots, एक करोड़ रुपये के सात scale ups। Revision checklist,
-
-1050
-01:14:46,509 --> 01:14:51,241
-part चार। कूनो, बोत्स्वाना की cheetah के चार cubs,
-
-1051
 01:14:51,241 --> 01:14:56,677
 WPA उन्नीस सौ बहत्तर, Project Tiger उन्नीस सौ तिहत्तर। Demoiselle crane,
 
-1052
+1049
 01:14:56,677 --> 01:15:01,541
 कुरजां, सतहत्तर बनाम एक सौ अड़सठ millimetre, खीचन। दीपोर बील,
 
-1053
+1050
 01:15:01,541 --> 01:15:06,273
 असम की अकेली Ramsar site, ESZ अड़तीस point नौ square kilometre। अनिनी,
 
-1054
+1051
 01:15:06,273 --> 01:15:11,535
 स्टारस्केप्स, उनतीस November, हानले पहला dark sky reserve। और ethics,
 
-1055
+1052
 01:15:11,535 --> 01:15:16,933
 fairness, care, stewardship और accountability। तो आज के लिए इतना ही।
 
-1056
+1053
 01:15:16,933 --> 01:15:19,182
 आज रात prelims hooks revise कीजिए,
 
-1057
+1054
 01:15:19,182 --> 01:15:23,011
 और किसी एक Mains angle पर डेढ़ सौ words में answer लिखने की कोशिश कीजिए।
 
-1058
+1055
 01:15:23,011 --> 01:15:27,122
 प्रेप राशन के Daily Current Affairs राशन के साथ बने रहिए।
 
-1059
+1056
 01:15:27,122 --> 01:15:30,598
 आज की PDF टेलीग्राम पर free मिलेगी, link description में। Thank you,
 
-1060
+1057
 01:15:30,598 --> 01:15:32,192
 और कल फिर मिलते हैं।
 
