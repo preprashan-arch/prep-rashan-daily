@@ -524,15 +524,18 @@
   "pa0412-yo-8q": {
    "status": "done",
    "via": "own",
-   "time": "2026-12-04T10:23+05:30",
-   "id": "eMtPuL0Japk",
-   "url": "https://youtu.be/eMtPuL0Japk",
+   "time": "2026-12-04T16:42+05:30",
+   "id": "TYMeX894RYk",
+   "url": "https://youtu.be/TYMeX894RYk",
    "uploaded": "2026-12-04T10:23+05:30",
    "thumb": "set",
    "scheduled": "2026-12-04T20:05:00+05:30",
    "lang": "hi",
    "processing": "succeeded",
-   "error": null
+   "error": null,
+   "replaced": "eMtPuL0Japk",
+   "swap": "uploaded 2026-12-04T16:42+05:30",
+   "tries": 0
   },
   "tg-links-d1": {
    "status": "done",
