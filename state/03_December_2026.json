@@ -939,7 +939,9 @@
    "id": "18122481170050076",
    "url": "https://www.instagram.com/reel/DghSHEMNF3u/",
    "time": "2026-12-04T14:04+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0412-in-3a": {
    "status": "done",
