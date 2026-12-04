@@ -2420,10 +2420,12 @@
    "v51": true,
    "v51_publish": "10:00",
    "sync": {
-    "result": "PASS",
-    "md5": "9262acfae213cbd7bbb5d4d2029a9bba",
-    "why": [],
-    "checked": "2026-12-04T10:18+05:30"
+    "result": "FAIL",
+    "md5": "7994b20fa2f791ebe2d82902dee20fc7",
+    "why": [
+     "T1 voice vs slide 2011.5s off by +4.2s: \"To act as a buffer that regulates harmful activiti\""
+    ],
+    "checked": "2026-12-04T13:05+05:30"
    }
   },
   {
