@@ -513,7 +513,7 @@
     "result": "PASS",
     "md5": "09cfd6ae1e6c4a814e392a771aaa0eb2",
     "why": [],
-    "checked": "2026-12-04T09:20+05:30"
+    "checked": "2026-12-04T10:18+05:30"
    }
   },
   {
@@ -582,7 +582,7 @@
     "result": "PASS",
     "md5": "09cfd6ae1e6c4a814e392a771aaa0eb2",
     "why": [],
-    "checked": "2026-12-04T09:20+05:30"
+    "checked": "2026-12-04T10:18+05:30"
    }
   },
   {
@@ -735,10 +735,12 @@
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/pa0412-in-4q_cover_B1.jpg",
    "preban": true,
    "sync": {
-    "result": "PASS",
+    "result": "FAIL",
     "md5": "900929fd14927e487d4c5a3a0cd42cc0",
-    "why": [],
-    "checked": "2026-12-04T09:59+05:30"
+    "why": [
+     "T2 Q57: the clip ends 0.8s before the voice finishes \"ds of the boundaries. तो ये थे आज के सत्तावन सवाल।\""
+    ],
+    "checked": "2026-12-04T10:18+05:30"
    }
   },
   {
@@ -804,10 +806,12 @@
    "v51": true,
    "preban": true,
    "sync": {
-    "result": "PASS",
+    "result": "FAIL",
     "md5": "900929fd14927e487d4c5a3a0cd42cc0",
-    "why": [],
-    "checked": "2026-12-04T09:59+05:30"
+    "why": [
+     "T2 Q57: the clip ends 0.8s before the voice finishes \"ds of the boundaries. तो ये थे आज के सत्तावन सवाल।\""
+    ],
+    "checked": "2026-12-04T10:18+05:30"
    }
   },
   {
@@ -958,7 +962,13 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/pa0412-in-5q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "23445afbae5fab9d816b5940d30adce3",
+    "why": [],
+    "checked": "2026-12-04T10:18+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -1021,7 +1031,13 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "23445afbae5fab9d816b5940d30adce3",
+    "why": [],
+    "checked": "2026-12-04T10:18+05:30"
+   }
   },
   {
    "day": 1,
@@ -1171,7 +1187,13 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/pa0412-in-6q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "b68279758679e3e46a3da699aaf3d56e",
+    "why": [],
+    "checked": "2026-12-04T10:18+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -1234,7 +1256,13 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "b68279758679e3e46a3da699aaf3d56e",
+    "why": [],
+    "checked": "2026-12-04T10:18+05:30"
+   }
   },
   {
    "day": 1,
@@ -1384,7 +1412,13 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/pa0412-in-7q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "7485779f8e23326295e1020e05b9bc4c",
+    "why": [],
+    "checked": "2026-12-04T10:18+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -1447,7 +1481,13 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "7485779f8e23326295e1020e05b9bc4c",
+    "why": [],
+    "checked": "2026-12-04T10:18+05:30"
+   }
   },
   {
    "day": 1,
@@ -1597,7 +1637,18 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/pa0412-in-8q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "6d0fd88d48416133d199954753dc0d51",
+    "why": [],
+    "checked": "2026-12-04T10:18+05:30",
+    "names": [
+     "Riga",
+     "Strait",
+     "Zealand"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -1660,7 +1711,18 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "6d0fd88d48416133d199954753dc0d51",
+    "why": [],
+    "checked": "2026-12-04T10:18+05:30",
+    "names": [
+     "Riga",
+     "Strait",
+     "Zealand"
+    ]
+   }
   },
   {
    "day": 1,
@@ -2354,7 +2416,13 @@
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/Daily_Current_Affairs_-_Rashan_03_December_2026_MCQs_Video_Hindi_Captions.srt",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/03_December_2026/thumb_d1.jpg",
    "v51": true,
-   "v51_publish": "10:00"
+   "v51_publish": "10:00",
+   "sync": {
+    "result": "PASS",
+    "md5": "9262acfae213cbd7bbb5d4d2029a9bba",
+    "why": [],
+    "checked": "2026-12-04T10:18+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -3812,7 +3880,13 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "ff671dadd8884aa807851485f235a94a",
+    "why": [],
+    "checked": "2026-12-04T10:18+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -3930,7 +4004,15 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "b12a1644aad8dbfc753c9b9f9f5cecc4",
+    "why": [
+     "T2 Q57: the clip ends 0.8s before the voice finishes \"ds of the boundaries. तो ये थे आज के सत्तावन सवाल।\""
+    ],
+    "checked": "2026-12-04T10:18+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -4048,7 +4130,13 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "9417513a0e2d0de31600da22f597d39e",
+    "why": [],
+    "checked": "2026-12-04T10:18+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -4166,7 +4254,13 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "faadb499523cb38b33632d8929970941",
+    "why": [],
+    "checked": "2026-12-04T10:18+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -4284,7 +4378,13 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "734d948473a3ac357a3226f116ade116",
+    "why": [],
+    "checked": "2026-12-04T10:18+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -4402,7 +4502,18 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "8b90aba5d31f0f6e95a428ba09ce48ad",
+    "why": [],
+    "checked": "2026-12-04T10:18+05:30",
+    "names": [
+     "Riga",
+     "Strait",
+     "Zealand"
+    ]
+   }
   },
   {
    "platform": "youtube",
