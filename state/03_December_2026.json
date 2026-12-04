@@ -146,7 +146,9 @@
    "id": "1465479556641770_122115251787531280",
    "url": "https://www.facebook.com/122107782309531280/posts/122115251787531280",
    "time": "2026-12-04T06:08+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "v51-06-is": {
    "status": "done",
