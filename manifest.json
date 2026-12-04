@@ -9383,12 +9383,10 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "3fe8c7fca4958320a6b63066cd14a869",
-    "why": [
-     "T2 Q42: the clip ends 1.9s before the voice finishes \"सिर्फ़ CATCH one वाला pair सही है।\""
-    ],
-    "checked": "2026-12-04T12:18+05:30"
+    "why": [],
+    "checked": "2026-12-04T12:24+05:30"
    }
   },
   {
