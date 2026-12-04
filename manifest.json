@@ -3640,7 +3640,13 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "7782790321873333d09db5d917b0cd5c",
+    "why": [],
+    "checked": "2026-12-04T10:49+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -3758,7 +3764,13 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "7ddbfb15407610b1fa9761a992966b36",
+    "why": [],
+    "checked": "2026-12-04T10:49+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -3881,7 +3893,7 @@
     "result": "PASS",
     "md5": "ff671dadd8884aa807851485f235a94a",
     "why": [],
-    "checked": "2026-12-04T10:18+05:30"
+    "checked": "2026-12-04T10:49+05:30"
    }
   },
   {
@@ -4002,10 +4014,12 @@
    ],
    "preban": true,
    "sync": {
-    "result": "PASS",
+    "result": "FAIL",
     "md5": "b12a1644aad8dbfc753c9b9f9f5cecc4",
-    "why": [],
-    "checked": "2026-12-04T10:20+05:30"
+    "why": [
+     "T2 Q57: the clip ends 0.4s before the voice finishes \"ds of the boundaries. तो ये थे आज के सत्तावन सवाल।\""
+    ],
+    "checked": "2026-12-04T10:49+05:30"
    }
   },
   {
@@ -4129,7 +4143,7 @@
     "result": "PASS",
     "md5": "9417513a0e2d0de31600da22f597d39e",
     "why": [],
-    "checked": "2026-12-04T10:18+05:30"
+    "checked": "2026-12-04T10:49+05:30"
    }
   },
   {
@@ -4253,7 +4267,7 @@
     "result": "PASS",
     "md5": "faadb499523cb38b33632d8929970941",
     "why": [],
-    "checked": "2026-12-04T10:18+05:30"
+    "checked": "2026-12-04T10:49+05:30"
    }
   },
   {
@@ -4377,7 +4391,7 @@
     "result": "PASS",
     "md5": "734d948473a3ac357a3226f116ade116",
     "why": [],
-    "checked": "2026-12-04T10:18+05:30"
+    "checked": "2026-12-04T10:49+05:30"
    }
   },
   {
@@ -4501,7 +4515,7 @@
     "result": "PASS",
     "md5": "8b90aba5d31f0f6e95a428ba09ce48ad",
     "why": [],
-    "checked": "2026-12-04T10:18+05:30",
+    "checked": "2026-12-04T10:49+05:30",
     "names": [
      "Riga",
      "Strait",
