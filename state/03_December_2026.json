@@ -182,6 +182,13 @@
    "uploaded": "2026-12-04T07:01+05:30",
    "scheduled": "2026-12-04T07:10:00+05:30",
    "lang": "hi"
+  },
+  "pa0412-te-1a": {
+   "status": "done",
+   "id": 1664,
+   "url": "https://t.me/Prep_Rashan/1664",
+   "time": "2026-12-04T07:02+05:30",
+   "tries": 0
   }
  },
  "links": {}
