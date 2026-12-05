@@ -4,15 +4,59 @@
  "run": {
   "date": "2026-12-05",
   "started": "2026-12-05T10:05+05:30",
-  "phase": "processing",
+  "phase": "finished",
   "items": 3,
-  "done": [],
+  "done": [
+   {
+    "file": "04_December_2026",
+    "id": "pa0512-yo-3a",
+    "title": "GS-III MCQ Answers (3 levels): Post-quantum cryptography | 4 December 2026 #Shorts",
+    "status": "done",
+    "video": "0j2GXE_AGjE",
+    "url": "https://youtu.be/0j2GXE_AGjE",
+    "via": "own",
+    "uploaded": "2026-12-05T10:05+05:30",
+    "scheduled": "2026-12-05T11:01:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-05T10:05+05:30"
+   },
+   {
+    "file": "04_December_2026",
+    "id": "pa0512-yo-5a",
+    "title": "GS-I MCQ Answers Explained (3 levels): Tholu Bommalata | UPSC Prelims | 4 December 2026 #S",
+    "status": "done",
+    "video": "y3kXGsKyrhA",
+    "url": "https://youtu.be/y3kXGsKyrhA",
+    "via": "own",
+    "uploaded": "2026-12-05T10:05+05:30",
+    "scheduled": "2026-12-05T15:10:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-05T10:05+05:30"
+   },
+   {
+    "file": "04_December_2026",
+    "id": "pa0512-yo-7a",
+    "title": "GS-III MCQ Answers (3 levels): Green hydrogen in refineries | 4 December 2026 #Shorts",
+    "status": "done",
+    "video": "gxW4fu0kn2w",
+    "url": "https://youtu.be/gxW4fu0kn2w",
+    "via": "own",
+    "uploaded": "2026-12-05T10:05+05:30",
+    "scheduled": "2026-12-05T19:10:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-05T10:05+05:30"
+   }
+  ],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
-  "updated": "2026-12-05T10:05+05:30"
+  "finished": "2026-12-05T10:06+05:30",
+  "updated": "2026-12-05T10:06+05:30"
  },
  "check": {
   "date": "2026-12-05",
