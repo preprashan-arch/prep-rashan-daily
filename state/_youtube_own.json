@@ -3,47 +3,18 @@
  "links": {},
  "run": {
   "date": "2026-12-05",
-  "started": "2026-12-05T10:12+05:30",
+  "started": "2026-12-05T12:51+05:30",
   "phase": "finished",
-  "items": 2,
-  "done": [
-   {
-    "file": "04_December_2026",
-    "id": "d1-yo-066",
-    "title": "4 December 2026 Current Affairs in Hindi: Tholu Bommalata, Sirsa River & more | UPSC | Pre",
-    "status": "done",
-    "video": "z2IyxWoNXFA",
-    "url": "https://youtu.be/z2IyxWoNXFA",
-    "via": "own",
-    "uploaded": "2026-12-05T10:13+05:30",
-    "thumb": "set",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-05T10:13+05:30"
-   },
-   {
-    "file": "04_December_2026",
-    "id": "d2-yo-068",
-    "title": "57 MCQs Explained in Hindi: Henna – UNESCO intangible heritage & more | 4 December 2026 | ",
-    "status": "done",
-    "video": "AT50-lEGAMA",
-    "url": "https://youtu.be/AT50-lEGAMA",
-    "via": "own",
-    "uploaded": "2026-12-05T10:13+05:30",
-    "thumb": "set",
-    "scheduled": "2026-12-05T20:55+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-05T10:13+05:30"
-   }
-  ],
+  "items": 0,
+  "done": [],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
-  "mode": "morning",
-  "finished": "2026-12-05T10:25+05:30",
-  "updated": "2026-12-05T10:25+05:30"
+  "mode": "midday",
+  "finished": "2026-12-05T12:51+05:30",
+  "note": "nothing to upload today",
+  "updated": "2026-12-05T12:51+05:30"
  },
  "check": {
   "date": "2026-12-05",
