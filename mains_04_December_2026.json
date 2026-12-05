@@ -1,0 +1,679 @@
+{
+ "edition": "4 December 2026",
+ "file": "04_December_2026",
+ "date": "5 December 2026",
+ "items": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "topic": "henna",
+   "case": false,
+   "q": "Living traditions survive when communities, not museums, carry them forward. Examine the role of UNESCO's intangible cultural heritage list in safeguarding India's living traditions.",
+   "decode": {
+    "directive": "Examine – probe the role with evidence and reach a reasoned view",
+    "demands": [
+     "1. Why living traditions depend on communities",
+     "2. How far the UNESCO list helps safeguard India's living traditions"
+    ],
+    "limiters": "Intangible heritage; India; the role and its limits",
+    "skeleton": "Intro: what intangible heritage is → Body: (a) community as carrier (b) what the list does (c) its limits → Way forward → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Intangible cultural heritage means living practices, knowledge and skills that communities pass on – a festival, a dance, a craft – not monuments or objects. UNESCO's Representative List, set up under the 2003 Convention, gives such traditions visibility."
+    ],
+    [
+     "Why communities are the carriers",
+     "• Skills pass on by watching and doing inside families, as in henna, where making the paste, the designs and the customs are learnt at home.\n• A tradition lives only while people practise it; a museum can keep the object, not the practice."
+    ],
+    [
+     "What the list does for India",
+     "• Visibility and pride: India now has 17 entries, including Deepavali (2025), Kalbelia songs and dances of Rajasthan, and Chhau of Odisha, Jharkhand and West Bengal.\n• Shared inscriptions build cultural diplomacy: henna, first inscribed in 2024 by 16 countries, was extended to India as the 17th.\n• It nudges States to document and support practitioners."
+    ],
+    [
+     "Its limits",
+     "• A listing does not pay artisans or performers.\n• Tourism can turn a living rite into a show.\n• Many forms, such as Tholu Bommalata shadow puppetry, depend on patrons more than labels."
+    ],
+    [
+     "Way forward",
+     "• Support practitioners with fair incomes and Geographical Indication tags.\n• Bring traditions into schools and community festivals.\n• Record them with the community's consent."
+    ],
+    [
+     "Conclusion",
+     "The list is a spotlight, not a lifeline; traditions survive when the people who carry them can make a living and find a new audience."
+    ]
+   ],
+   "check": [
+    "Both demands – the community's role and the list's role with limits – answered",
+    "Evidence: 2003 Convention, 17 entries, Deepavali 2025, henna 2024 to 2026",
+    "Balance: benefits and limits",
+    "Practical way forward"
+   ],
+   "narr": {
+    "q": "पहला question, GS paper एक से, पंद्रह marks का, दो सौ पचास words. Living traditions survive when communities, not museums, carry them forward. Examine the role of UNESCO intangible cultural heritage list in safeguarding India living traditions.",
+    "decode": "इस question को decode करते हैं। Directive word है examine, यानी evidence के साथ परखना है और balanced राय देनी है। दो demands हैं। पहली, living traditions communities पर क्यों टिकी हैं। दूसरी, UNESCO की intangible heritage list India की traditions को बचाने में कितनी मदद करती है।",
+    "a": [
+     "Introduction में intangible heritage को define करते हैं, यानी लोगों के बीच चलती practices, knowledge और skills, कोई इमारत या object नहीं। UNESCO की Representative List, दो हज़ार तीन Convention के तहत, इन्हें पहचान देती है।",
+     "पहली sub heading में बताते हैं कि community ही carrier है। Skills घर में देखकर और करके सीखी जाती हैं, जैसे मेहंदी में paste बनाना, designs और रस्में। Tradition तभी ज़िंदा है जब लोग उसे निभाते हैं, museum object रख सकता है, practice नहीं।",
+     "दूसरी sub heading में list का फ़ायदा है। India की अब सत्रह entries हैं, जैसे दो हज़ार पच्चीस में दीपावली, राजस्थान का कालबेलिया और ओडिशा, झारखंड, West बंगाल का छऊ। Shared inscriptions से cultural diplomacy भी बढ़ती है, henna दो हज़ार चौबीस में सोलह देशों से list हुई और दो हज़ार छब्बीस में India सत्रह बना। List से States documentation और support के लिए आगे आते हैं।",
+     "तीसरी sub heading में limits हैं। List से कलाकारों को पैसा नहीं मिलता, tourism किसी रस्म को सिर्फ़ show बना सकता है, और तोलु बोम्मलाटा जैसी कलाएँ label से ज़्यादा patrons पर निर्भर हैं।",
+     "Way forward में कलाकारों के लिए fair income और GI tags, schools और community festivals में traditions, और community की सहमति से recording।",
+     "Conclusion में बात पूरी होती है। List एक spotlight है, जीवन रेखा नहीं। Traditions तब बचती हैं जब उन्हें निभाने वाले लोग कमा सकें और उन्हें नया audience मिले।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands answer हुईं या नहीं। दो हज़ार तीन Convention, सत्रह entries और दीपावली जैसे evidence आए या नहीं, और फ़ायदे के साथ limits भी लिखी गईं या नहीं।"
+   },
+   "word_count": 211
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "topic": "sirsa",
+   "case": false,
+   "q": "Why do industrial clusters in the Himalayan foothills place a heavy burden on small rivers? Explain with examples.",
+   "decode": {
+    "directive": "Why … explain – give the reasons and support them with examples",
+    "demands": [
+     "1. Why foothill industrial clusters burden small rivers",
+     "2. Examples"
+    ],
+    "limiters": "Himalayan foothills; industrial clusters; small rivers",
+    "skeleton": "Intro: why industries come to the foothills → Body: (a) reasons for the burden (b) example → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Tax benefits, land and nearness to markets have drawn industrial clusters to the Himalayan foothills, often along small rivers."
+    ],
+    [
+     "Why small rivers suffer",
+     "• Low lean-season flow gives little dilution for waste water.\n• Many small units share one common effluent treatment plant (CETP); if it fails, the whole cluster's waste reaches the river.\n• Monitoring by State boards is thin, and units cluster close to the banks.\n• In the monsoon, steep slopes carry runoff from factory yards straight into streams."
+    ],
+    [
+     "An example",
+     "• The Sirsa rises in the Shivalik foothills of Solan and flows through the Baddi–Barotiwala–Nalagarh belt to the Sutlej.\n• Pharmaceutical waste has harmed its biota, and the CPCB flagged violations by the belt's CETP."
+    ],
+    [
+     "Conclusion",
+     "Real-time effluent monitoring, a working CETP and river-specific limits can let foothill industry grow without killing its rivers."
+    ]
+   ],
+   "check": [
+    "Both demands – reasons and examples – answered",
+    "Example: Sirsa, BBN belt, CPCB and CETP",
+    "Geography of low flow explained",
+    "Practical conclusion"
+   ],
+   "narr": {
+    "q": "दूसरा question, GS paper एक से, दस marks का, एक सौ पचास words. Why do industrial clusters in the Himalayan foothills place a heavy burden on small rivers? Explain with examples.",
+    "decode": "इस question को decode करते हैं। Directive है why और explain, यानी कारण बताने हैं और examples देने हैं। दो demands हैं, foothills के industrial clusters छोटी नदियों पर भारी क्यों पड़ते हैं, और examples।",
+    "a": [
+     "Introduction में बताते हैं कि tax benefits, ज़मीन और markets की नज़दीकी से industrial clusters हिमालय की foothills में, अक्सर छोटी नदियों के किनारे, आए हैं।",
+     "पहली sub heading में कारण हैं। सूखे मौसम में कम पानी होने से waste पतला नहीं होता। कई छोटी units एक ही CETP share करती हैं, और अगर वो fail हो तो पूरे cluster का waste नदी में पहुँचता है। State boards की monitoring कमज़ोर है, और units किनारों के बहुत पास हैं। Monsoon में ढलान वाली ज़मीन से factory yards का पानी सीधे नालों में जाता है।",
+     "दूसरी sub heading में example है। सिरसा, सोलन की शिवालिक foothills से निकलकर बद्दी, बरोटीवाला, नालागढ़ belt से होते हुए सतलुज से मिलती है। Pharma waste से इसकी biota को नुकसान हुआ है, और CPCB ने belt के CETP में violations पाए।",
+     "Conclusion में बात पूरी होती है। Real time effluent monitoring, ठीक से चलता CETP और हर नदी के लिए अलग limits से foothills की industry नदियों को मारे बिना बढ़ सकती है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। कारण और example, दोनों demands पूरी हुईं या नहीं। सिरसा और CETP का example आया या नहीं, और कम flow की geography समझाई गई या नहीं।"
+   },
+   "word_count": 125
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "westasia",
+   "case": false,
+   "q": "West Asia is no longer only an economic hinterland for India but a test of its strategic autonomy. Discuss, and suggest how India can protect its interests in the region.",
+   "decode": {
+    "directive": "Discuss … suggest – explain the statement with arguments, then give concrete measures",
+    "demands": [
+     "1. Why West Asia is now a strategic test, not only an economic hinterland",
+     "2. Measures to protect India's interests"
+    ],
+    "limiters": "West Asia; India's interests; strategic autonomy",
+    "skeleton": "Intro: the old view → Body: (a) stakes (b) new strategic tests (c) measures → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "India long saw West Asia as a source of oil, trade, jobs and remittances, and kept balanced ties with rival powers. A war involving Iran, attacks on shipping and new defence pacts now test that approach."
+    ],
+    [
+     "India's stakes",
+     "• Energy: Gulf oil and LNG pass through the Strait of Hormuz; trouble there raises freight and insurance costs.\n• Trade: about $162 billion with the GCC in 2023–24; free trade talks launched in February 2026.\n• People: about 10 million Indians in the GCC sent $52.44 billion in 2024–25, nearly 38% of India's remittances."
+    ],
+    [
+     "Why it is now a strategic test",
+     "• The Mecca Joint Defence Agreement of Saudi Arabia, Türkiye and Pakistan gives Pakistan a formal role in Saudi security.\n• India's ties with Iran (Chabahar), Israel (technology) and the Gulf (energy) can pull in different directions in a crisis.\n• Corridors like IMEC need peace across many jurisdictions."
+    ],
+    [
+     "Measures",
+     "• Expand Operation Sankalp into joint patrols, search and rescue and anti-piracy work.\n• Diversify suppliers and fill strategic petroleum reserves.\n• Write migrant protection – wage recovery, grievance channels, evacuation plans – into agreements.\n• Keep regular talks with the GCC and direct channels to all capitals."
+    ],
+    [
+     "Conclusion",
+     "Strategic autonomy in West Asia will be measured by what India can deliver in a crisis – safe ships, protected workers and dialogue across divides."
+    ]
+   ],
+   "check": [
+    "Both demands – the statement discussed and measures suggested",
+    "Evidence: $162 billion, 10 million, 38%, Mecca pact, IMEC, Chabahar",
+    "Balance across Iran, Israel and the Gulf",
+    "Specific way forward"
+   ],
+   "narr": {
+    "q": "तीसरा question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. West Asia is no longer only an economic hinterland for India but a test of its strategic autonomy. Discuss, and suggest how India can protect its interests in the region.",
+    "decode": "इस question को decode करते हैं। Directive है discuss और suggest, यानी statement को arguments के साथ समझाना है और फिर ठोस उपाय देने हैं। दो demands हैं। पहली, West Asia अब सिर्फ़ economic hinterland नहीं, strategic test क्यों है। दूसरी, India अपने हितों की रक्षा कैसे करे।",
+    "a": [
+     "Introduction में बताते हैं कि India लंबे समय तक West Asia को oil, trade, jobs और remittances का ज़रिया मानता रहा, और rival powers के साथ balance रखा। अब Iran से जुड़ी जंग, shipping पर हमले और नए defence pacts इस approach को परख रहे हैं।",
+     "पहली sub heading में India के stakes हैं। Gulf का oil और LNG होर्मुज़ से आता है, और वहाँ गड़बड़ी से freight और insurance बढ़ते हैं। GCC के साथ trade दो हज़ार तेईस चौबीस में लगभग एक सौ बासठ billion dollar रहा, और February दो हज़ार छब्बीस में FTA talks शुरू हुईं। लगभग दस million Indians ने दो हज़ार चौबीस पच्चीस में बावन point चार चार billion dollar भेजे, जो remittances का लगभग अड़तीस percent है।",
+     "दूसरी sub heading में नया strategic test है। Saudi Arabia, Türkiye और Pakistan का Mecca Joint Defence Agreement Pakistan को Saudi security में formal role देता है। Iran में चाबहार, Israel से technology और Gulf से energy, crisis में ये रिश्ते अलग दिशाओं में खींच सकते हैं। IMEC जैसे corridors को कई देशों में शांति चाहिए।",
+     "तीसरी sub heading में उपाय हैं। Operation संकल्प को joint patrols, search and rescue और anti piracy तक बढ़ाना, suppliers diversify करना और strategic petroleum reserves भरना, agreements में migrant protection जोड़ना, और GCC के साथ नियमित बातचीत और हर capital से सीधा channel।",
+     "Conclusion में बात पूरी होती है। West Asia में strategic autonomy इससे नापी जाएगी कि crisis में India क्या दे पाता है, सुरक्षित जहाज़, सुरक्षित workers और बँटे हुए देशों के बीच बातचीत।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Statement discuss हुआ और उपाय दिए गए या नहीं। एक सौ बासठ billion dollar, अड़तीस percent, Mecca pact और IMEC जैसे evidence आए या नहीं, और Iran, Israel और Gulf के बीच balance दिखा या नहीं।"
+   },
+   "word_count": 203
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "judrev",
+   "case": false,
+   "q": "'Judicial review is a check on power, not a substitute for governance.' Comment.",
+   "decode": {
+    "directive": "Comment – give a reasoned opinion on the statement",
+    "demands": [
+     "1. Judicial review as a check on power",
+     "2. Why it must not replace governance"
+    ],
+    "limiters": "Indian judiciary; separation of powers",
+    "skeleton": "Intro: what judicial review is → Body: (a) a check (b) not a substitute → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Judicial review lets courts test laws and executive acts against the Constitution and strike down what violates it."
+    ],
+    [
+     "A check on power",
+     "• It guards against arbitrary use of State power; an electoral majority is not an unlimited mandate.\n• Justice H. R. Khanna's dissent in ADM Jabalpur during the Emergency, vindicated when the ruling was overruled after 41 years, shows its value."
+    ],
+    [
+     "Not a substitute for governance",
+     "• Policy choices belong to the elected legislature and executive.\n• Overreach strains the separation of powers; passivity lets violations go unchecked – both are dangers.\n• Courts cannot run schemes or frame budgets; they can only test them against the Constitution.\n• Courts keep trust through reasoned, timely judgments."
+    ],
+    [
+     "Conclusion",
+     "Restraint must not become silence, and intervention must not become a takeover – that balance keeps all three organs accountable."
+    ]
+   ],
+   "check": [
+    "Both sides of the statement covered",
+    "Evidence: ADM Jabalpur, 41 years",
+    "Overreach and passivity balanced",
+    "Crisp conclusion"
+   ],
+   "narr": {
+    "q": "चौथा question, GS paper दो से, दस marks का, एक सौ पचास words. Judicial review is a check on power, not a substitute for governance. Comment.",
+    "decode": "इस question को decode करते हैं। Directive है comment, यानी statement पर reasons के साथ अपनी राय देनी है। दो demands हैं, judicial review power पर check कैसे है, और ये governance की जगह क्यों नहीं ले सकता।",
+    "a": [
+     "Introduction में बताते हैं कि judicial review से courts laws और executive acts को Constitution पर परखती हैं और जो उसका उल्लंघन करें उन्हें रद्द करती हैं।",
+     "पहली sub heading में check है। ये State power के मनमाने use से बचाता है, और electoral majority असीमित mandate नहीं है। Emergency के दौरान ADM जबलपुर में Justice एच आर खन्ना का dissent, जो इकतालीस साल बाद फ़ैसला overrule होने पर सही साबित हुआ, इसकी अहमियत दिखाता है।",
+     "दूसरी sub heading में बताते हैं कि ये governance की जगह क्यों नहीं ले सकता। Policy के फ़ैसले elected legislature और executive के हैं। Overreach separation of powers को कमज़ोर करता है, और passivity violations को अनदेखा छोड़ देती है, दोनों ख़तरे हैं। Courts schemes नहीं चला सकतीं या budget नहीं बना सकतीं, सिर्फ़ उन्हें Constitution पर परख सकती हैं। Courts reasoned और समय पर दिए फ़ैसलों से भरोसा बनाए रखती हैं।",
+     "Conclusion में बात पूरी होती है। Restraint चुप्पी न बने, और intervention takeover न बने, यही balance तीनों organs को accountable रखता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Statement के दोनों हिस्से cover हुए या नहीं। ADM जबलपुर का evidence आया या नहीं, और overreach और passivity का balance दिखा या नहीं।"
+   },
+   "word_count": 123
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "bigtech",
+   "case": false,
+   "q": "Examine how the safe-harbour protection to intermediaries under the Information Technology Act, 2000 balances free speech with the removal of unlawful content. Suggest safeguards for content moderation.",
+   "decode": {
+    "directive": "Examine … suggest – probe how the balance works, then give safeguards",
+    "demands": [
+     "1. How safe harbour balances free speech and removal of unlawful content",
+     "2. Safeguards for content moderation"
+    ],
+    "limiters": "Section 79 of the IT Act, 2000; India; free speech",
+    "skeleton": "Intro: what safe harbour is → Body: (a) how the balance works (b) where it strains (c) safeguards → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Section 79 of the Information Technology Act, 2000 protects intermediaries – social media, search and messaging platforms – from liability for users' content, if they meet set conditions."
+    ],
+    [
+     "How the balance works",
+     "• Platforms need not pre-screen every post, which protects free speech and innovation.\n• Once a court or the government brings unlawful content to their actual knowledge under Section 79(3)(b), they must act.\n• In Shreya Singhal (2015) the Supreme Court held that a government message is not by itself a takedown order."
+    ],
+    [
+     "Where it strains",
+     "• A 2026 amendment to the IT Rules set a three-hour limit for some removals, leaving little time to check legality.\n• Platforms often remove content without examining the complaint; about 50 lakh blocking instances were cited, with few matching cases against users.\n• The removal of a train-vandalism report and of content on Opposition leaders raised fears of political censorship.\n• A few large firms and their algorithms shape what people see."
+    ],
+    [
+     "Safeguards",
+     "• Reasons for every removal and public reports of government requests.\n• Quick appeals and human review of flagged content.\n• The right to refuse requests without legal basis.\n• Interoperability and competition rules to reduce lock-in."
+    ],
+    [
+     "Conclusion",
+     "Safe harbour works only if both platforms and the State act transparently; speed must not come at the cost of the citizen's right to be heard."
+    ]
+   ],
+   "check": [
+    "Both demands – the balance examined and safeguards suggested",
+    "Evidence: Section 79, Section 79(3)(b), Shreya Singhal 2015, three-hour rule, 50 lakh",
+    "Balance between harm and speech",
+    "Specific safeguards"
+   ],
+   "narr": {
+    "q": "पाँचवाँ question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. Examine how the safe harbour protection to intermediaries under the Information Technology Act, two thousand balances free speech with the removal of unlawful content. Suggest safeguards for content moderation.",
+    "decode": "इस question को decode करते हैं। Directive है examine और suggest, यानी balance कैसे काम करता है ये परखना है, और फिर safeguards देने हैं। दो demands हैं, safe harbour free speech और unlawful content हटाने में balance कैसे बनाता है, और content moderation के safeguards।",
+    "a": [
+     "Introduction में बताते हैं कि IT Act दो हज़ार का Section उन्यासी intermediaries, यानी social media, search और messaging platforms, को users के content की liability से बचाता है, अगर वो तय शर्तें पूरी करें।",
+     "पहली sub heading में balance है। Platforms को हर post पहले से जाँचनी नहीं पड़ती, जिससे free speech और innovation बचती है। जब court या सरकार Section उन्यासी, sub section तीन, clause B के तहत unlawful content की actual knowledge देती है, तब action लेना होता है। श्रेया सिंघल case दो हज़ार पंद्रह में Supreme Court ने कहा कि सरकार का message अपने आप takedown order नहीं है।",
+     "दूसरी sub heading में दबाव है। दो हज़ार छब्बीस के amendment ने कुछ removals के लिए तीन घंटे की सीमा रखी, जिससे legality जाँचने का समय कम है। Platforms अक्सर complaint जाँचे बिना content हटा देते हैं, और लगभग पचास लाख blocking instances बताए गए जिनके मुक़ाबले users पर cases बहुत कम हैं। एक train vandalism report और Opposition leaders से जुड़ा content हटाए जाने से political censorship का डर उठा। कुछ बड़ी firms और उनके algorithms तय करते हैं कि लोग क्या देखें।",
+     "तीसरी sub heading में safeguards हैं। हर removal का कारण और सरकार की requests की public report, जल्दी appeal और human review, बिना legal आधार वाली request ठुकराने का हक़, और interoperability और competition rules।",
+     "Conclusion में बात पूरी होती है। Safe harbour तभी काम करता है जब platforms और State दोनों transparent हों। Speed की कीमत citizen के सुने जाने का हक़ नहीं हो सकता।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Balance परखा गया और safeguards दिए गए या नहीं। Section उन्यासी, श्रेया सिंघल और तीन घंटे के rule जैसे evidence आए या नहीं।"
+   },
+   "word_count": 206
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "h2",
+   "case": false,
+   "q": "The National Green Hydrogen Mission targets an annual production capacity of at least 5 million tonnes by 2030. Explain how green hydrogen is produced, and examine whether a mandated share for refineries can create domestic demand.",
+   "decode": {
+    "directive": "Explain … examine – describe the working, then judge the policy with evidence",
+    "demands": [
+     "1. How green hydrogen is produced",
+     "2. Whether a refinery mandate can create domestic demand"
+    ],
+    "limiters": "National Green Hydrogen Mission; refineries; India",
+    "skeleton": "Intro: the Mission → Body: (a) production (b) the case for a mandate (c) concerns → Way forward → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Approved in January 2023 with ₹19,744 crore, the National Green Hydrogen Mission aims at 5 million tonnes a year by 2030, with about 125 GW more renewable capacity. A proposal asks state-run refiners to meet at least 10% of their hydrogen needs with green hydrogen."
+    ],
+    [
+     "How it is produced",
+     "• Electrolysis uses electricity to split water into hydrogen and oxygen; biomass conversion is another route.\n• India's standard caps emissions at 2 kg CO2-equivalent per kg of hydrogen, averaged over 12 months – so the power must be renewable.\n• The SIGHT programme (₹17,490 crore) supports electrolysers and production."
+    ],
+    [
+     "Why a mandate can help",
+     "• Refineries already use nearly 2 million tonnes of grey hydrogen a year – a large, steady market.\n• Over 70% of the 5.5 lakh tonnes of offtake deals are for export; a home quota builds domestic demand.\n• Long contracts give producers predictable revenue."
+    ],
+    [
+     "Concerns",
+     "• Cost: one estimate puts it at 24 paise a litre of fuel.\n• Round-the-clock renewable power and water supply are needed.\n• Without certification, grey hydrogen could be passed off as green."
+    ],
+    [
+     "Way forward",
+     "• Phase the share upward; link it to verified emission data.\n• Extend demand to ammonia and steel, where green hydrogen can replace coking coal."
+    ],
+    [
+     "Conclusion",
+     "A refinery mandate can be the anchor buyer that turns the Mission's capacity target into real production."
+    ]
+   ],
+   "check": [
+    "Both demands – production explained and the mandate examined",
+    "Evidence: ₹19,744 crore, 5 MMT, 2 kg CO2e, 2 million tonnes, 70% export",
+    "Merits and concerns",
+    "Practical way forward"
+   ],
+   "narr": {
+    "q": "छठा question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. The National Green Hydrogen Mission targets an annual production capacity of at least five million tonnes by twenty thirty. Explain how green hydrogen is produced, and examine whether a mandated share for refineries can create domestic demand.",
+    "decode": "इस question को decode करते हैं। Directive है explain और examine, यानी पहले working समझानी है, फिर policy को evidence के साथ परखना है। दो demands हैं, green hydrogen कैसे बनता है, और क्या refineries पर mandate से देश में माँग बन सकती है।",
+    "a": [
+     "Introduction में Mission की बात करते हैं। January दो हज़ार तेईस में उन्नीस हज़ार सात सौ चवालीस करोड़ रुपये के साथ approve हुआ, और दो हज़ार तीस तक पाँच million tonnes सालाना का target है, लगभग एक सौ पच्चीस gigawatt extra renewable के साथ। एक proposal है कि सरकारी refiners अपनी hydrogen ज़रूरत का कम से कम दस percent green hydrogen से लें।",
+     "पहली sub heading में production है। Electrolysis में बिजली से पानी hydrogen और oxygen में टूटता है, और biomass एक और रास्ता है। India का standard एक kg hydrogen पर दो kilo CO2 equivalent की सीमा रखता है, बारह महीने के average पर, इसलिए बिजली renewable होनी चाहिए। SIGHT programme, सत्रह हज़ार चार सौ नब्बे करोड़ रुपये, electrolysers और production को support करता है।",
+     "दूसरी sub heading में mandate के फ़ायदे हैं। Refineries पहले से लगभग दो million tonnes grey hydrogen लेती हैं, यानी बड़ा और स्थिर market। पाँच point पाँच लाख tonnes के offtake deals में से सत्तर percent से ज़्यादा export के लिए हैं, इसलिए home quota देश में माँग बनाता है। लंबे contracts से producers को पक्की कमाई मिलती है।",
+     "तीसरी sub heading में चिंताएँ हैं। एक अनुमान के अनुसार fuel पर चौबीस paise per litre का खर्च, चौबीसों घंटे renewable बिजली और पानी की ज़रूरत, और certification के बिना grey hydrogen को green बताने का ख़तरा।",
+     "Way forward में share धीरे धीरे बढ़ाना, उसे verified emission data से जोड़ना, और माँग को ammonia और steel तक ले जाना, जहाँ green hydrogen coking coal की जगह ले सकता है।",
+     "Conclusion में बात पूरी होती है। Refinery mandate वो पक्का ख़रीदार बन सकता है जो Mission के capacity target को असली production में बदल दे।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Production समझाया गया और mandate परखा गया या नहीं। उन्नीस हज़ार सात सौ चवालीस करोड़ रुपये, पाँच million tonnes, दो kilo और सत्तर percent export जैसे evidence आए या नहीं, और फ़ायदों के साथ चिंताएँ भी लिखी गईं या नहीं।"
+   },
+   "word_count": 204
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "pqc",
+   "case": false,
+   "q": "What is meant by 'harvest now, decrypt later'? Discuss why India's transition to post-quantum cryptography must begin now.",
+   "decode": {
+    "directive": "What is meant … discuss – define the term, then argue the case with evidence",
+    "demands": [
+     "1. Meaning of 'harvest now, decrypt later'",
+     "2. Why India's transition must begin now"
+    ],
+    "limiters": "Post-quantum cryptography; India; timing",
+    "skeleton": "Intro: definition → Body: (a) the risk (b) why now for India → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "'Harvest now, decrypt later' means an adversary copies encrypted data today and stores it, hoping to break it once more powerful computers – such as quantum computers – arrive."
+    ],
+    [
+     "Why it matters",
+     "• Public-key systems like RSA rest on hard maths that a strong quantum computer could break.\n• Post-quantum cryptography uses new algorithms – NIST finalised ML-KEM, ML-DSA and SLH-DSA in 2024 – that run on today's computers."
+    ],
+    [
+     "Why India must begin now",
+     "• Diplomatic, defence and health records stay sensitive for decades.\n• Banks, payments and digital identity need every link upgraded together; the RBI set up the Q-SAFE committee in May 2026.\n• India's roadmap targets critical infrastructure by 2029 and all enterprises by 2033 – long replacement cycles leave little time."
+    ],
+    [
+     "Conclusion",
+     "An inventory of cryptography, crypto-agile procurement and domestic testing labs should start today, because the secrets at risk are being copied today."
+    ]
+   ],
+   "check": [
+    "Both demands – meaning and the case for now – answered",
+    "Evidence: NIST 2024 standards, Q-SAFE, 2029 and 2033",
+    "Clear link from long-lived data to urgency",
+    "Practical conclusion"
+   ],
+   "narr": {
+    "q": "सातवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. What is meant by harvest now, decrypt later? Discuss why India transition to post quantum cryptography must begin now.",
+    "decode": "इस question को decode करते हैं। Directive है what is meant और discuss, यानी पहले term का मतलब बताना है, फिर evidence के साथ तर्क देना है। दो demands हैं, harvest now decrypt later का मतलब, और India का post quantum cryptography की ओर बदलाव अभी से क्यों शुरू होना चाहिए।",
+    "a": [
+     "Introduction में मतलब बताते हैं। Harvest now, decrypt later का मतलब है कि दुश्मन आज encrypted data copy करके रख ले, इस उम्मीद में कि ज़्यादा ताक़तवर computers, जैसे quantum computers, आने पर उसे तोड़ सके।",
+     "पहली sub heading में ख़तरा है। RSA जैसे public key systems कठिन maths पर टिके हैं जिन्हें ताक़तवर quantum computer तोड़ सकता है। Post quantum cryptography नए algorithms use करती है, NIST ने दो हज़ार चौबीस में ML KEM, ML DSA और SLH DSA final किए, जो आज के computers पर चलते हैं।",
+     "दूसरी sub heading में बताते हैं कि India को अभी क्यों शुरू करना चाहिए। Diplomatic, defence और health records दशकों तक sensitive रहते हैं। Banks, payments और digital identity में हर कड़ी एक साथ upgrade होनी है, और RBI ने May दो हज़ार छब्बीस में Q SAFE committee बनाई। India का roadmap दो हज़ार उनतीस तक critical infrastructure और दो हज़ार तैंतीस तक हर enterprise का target रखता है, और लंबे replacement cycles में समय कम है।",
+     "Conclusion में बात पूरी होती है। Cryptography की inventory, crypto agile ख़रीद और देश में testing labs आज से शुरू होने चाहिए, क्योंकि जिन secrets पर ख़तरा है, वो आज copy हो रहे हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। मतलब और अभी शुरू करने का कारण, दोनों demands पूरी हुईं या नहीं। NIST दो हज़ार चौबीस, Q SAFE, दो हज़ार उनतीस और दो हज़ार तैंतीस जैसे evidence आए या नहीं।"
+   },
+   "word_count": 134
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "sfb",
+   "case": false,
+   "q": "Discuss the role of Small Finance Banks in financial inclusion. Should they be encouraged to become universal banks?",
+   "decode": {
+    "directive": "Discuss … should – explain the role, then give a reasoned view",
+    "demands": [
+     "1. Role of Small Finance Banks in financial inclusion",
+     "2. Whether their conversion to universal banks should be encouraged"
+    ],
+    "limiters": "Small Finance Banks; financial inclusion; India",
+    "skeleton": "Intro: what SFBs are → Body: (a) role (b) the conversion question → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Small Finance Banks are differentiated banks licensed by the RBI since 2014 to take deposits and lend to the underserved."
+    ],
+    [
+     "Role in inclusion",
+     "• They serve small businesses, small and marginal farmers, micro and small industries and the unorganised sector.\n• At least half their loan book must be loans of up to ₹25 lakh each.\n• Their priority sector target, now 60% of adjusted net bank credit, keeps credit flowing to farms and MSMEs."
+    ],
+    [
+     "The conversion question",
+     "• For: strong SFBs can raise capital and offer more services; the RBI's bar – ₹50,000 crore average assets, ₹1,000 crore net worth, two years' profit, gross NPA ≤ 3% and net NPA ≤ 1% – admits only sound banks.\n• Against: converted banks may drift away from small borrowers.\n• Conversion is voluntary and needs RBI approval."
+    ],
+    [
+     "Conclusion",
+     "Conversion should reward proven, prudent SFBs, provided their small-borrower focus is kept through clear lending commitments."
+    ]
+   ],
+   "check": [
+    "Both demands – role and a reasoned view – answered",
+    "Evidence: 2014 licences, ₹25 lakh rule, 60% PSL, ₹50,000 crore bar",
+    "For and against weighed",
+    "Balanced conclusion"
+   ],
+   "narr": {
+    "q": "आठवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. Discuss the role of Small Finance Banks in financial inclusion. Should they be encouraged to become universal banks?",
+    "decode": "इस question को decode करते हैं। Directive है discuss और should, यानी पहले role समझाना है, फिर reasons के साथ राय देनी है। दो demands हैं, financial inclusion में Small Finance Banks का role, और क्या उन्हें universal bank बनने के लिए बढ़ावा देना चाहिए।",
+    "a": [
+     "Introduction में बताते हैं कि Small Finance Banks differentiated banks हैं, जिन्हें RBI ने दो हज़ार चौदह से licence दिया, ताकि वो deposits लें और underserved लोगों को loan दें।",
+     "पहली sub heading में role है। ये छोटे businesses, छोटे और सीमांत किसानों, micro और small industries और unorganised sector को serve करते हैं। इनके कम से कम आधे loans पच्चीस लाख रुपये तक के होने चाहिए, और priority sector target, अब ANBC का साठ percent, खेती और MSMEs तक credit पहुँचाता है।",
+     "दूसरी sub heading में conversion का सवाल है। पक्ष में, मज़बूत SFBs ज़्यादा capital और services ला सकते हैं, और RBI की शर्तें, यानी पचास हज़ार करोड़ रुपये average assets, एक हज़ार करोड़ रुपये net worth, दो साल profit, gross NPA तीन percent और net NPA एक percent तक, सिर्फ़ मज़बूत banks को आने देती हैं। विपक्ष में, convert होकर banks छोटे borrowers से दूर जा सकते हैं। Conversion voluntary है और RBI approval ज़रूरी है।",
+     "Conclusion में बात पूरी होती है। Conversion सिर्फ़ साबित और सावधान SFBs को मिले, बशर्ते छोटे borrowers पर उनका focus साफ़ lending commitments से बना रहे।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Role और राय, दोनों demands पूरी हुईं या नहीं। पच्चीस लाख रुपये, साठ percent और पचास हज़ार करोड़ रुपये जैसे evidence आए या नहीं, और पक्ष और विपक्ष दोनों तौले गए या नहीं।"
+   },
+   "word_count": 140
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "topic": "ethics",
+   "case": false,
+   "q": "'Restraint must not become silence.' What does courage of conviction mean for a public servant? Explain with an example.",
+   "decode": {
+    "directive": "What does … mean … explain – define the value and illustrate it",
+    "demands": [
+     "1. Meaning of courage of conviction for a public servant",
+     "2. An example"
+    ],
+    "limiters": "Public servant; the line between restraint and silence",
+    "skeleton": "Intro: define → Body: (a) what it demands (b) example → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Courage of conviction means standing by what one believes is right – openly and with reasons – even when it costs one's comfort or career."
+    ],
+    [
+     "What it demands of a public servant",
+     "• Recording a reasoned dissent instead of signing what one believes is unlawful.\n• Speaking up within the system first, through proper channels.\n• Putting the public interest above personal loyalty or fear, and accepting the consequences calmly.\n• Restraint in manner, but not silence on substance."
+    ],
+    [
+     "An example",
+     "• During the Emergency, Justice H. R. Khanna dissented in ADM Jabalpur, knowing it could cost him the Chief Justiceship.\n• The Supreme Court overruled that ruling after 41 years, and his dissent is remembered as a defence of liberty."
+    ],
+    [
+     "Conclusion",
+     "Institutions stay honest when the people inside them are willing to say no for the right reasons."
+    ]
+   ],
+   "check": [
+    "Both demands – meaning and example – answered",
+    "Value defined simply",
+    "Real example with outcome",
+    "Restraint and silence distinguished"
+   ],
+   "narr": {
+    "q": "नौवाँ question, GS paper चार से, दस marks का, एक सौ पचास words. Restraint must not become silence. What does courage of conviction mean for a public servant? Explain with an example.",
+    "decode": "इस question को decode करते हैं। ये quotation वाला question है, directive है what does it mean और explain, यानी value को define करना है और example देना है। दो demands हैं, public servant के लिए courage of conviction का मतलब, और एक example।",
+    "a": [
+     "Introduction में define करते हैं। Courage of conviction का मतलब है सही बात पर खुलकर और कारण के साथ टिके रहना, भले उससे आराम या career पर असर पड़े।",
+     "पहली sub heading में बताते हैं कि ये public servant से क्या माँगता है। जो ग़लत लगे उस पर sign करने की जगह reasoned dissent लिखना, पहले system के अंदर proper channel से आवाज़ उठाना, public interest को निजी वफ़ादारी या डर से ऊपर रखना और नतीजों को शांति से स्वीकार करना, और तरीके में restraint रखना, पर बात पर चुप्पी नहीं।",
+     "दूसरी sub heading में example है। Emergency के दौरान Justice एच आर खन्ना ने ADM जबलपुर में dissent किया, ये जानते हुए कि इससे Chief Justice बनने का मौका जा सकता है। Supreme Court ने इकतालीस साल बाद वो फ़ैसला overrule किया, और उनका dissent liberty की रक्षा के रूप में याद किया जाता है।",
+     "Conclusion में बात पूरी होती है। Institutions तब ईमानदार रहते हैं जब उनके अंदर के लोग सही कारण से ना कहने को तैयार हों।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। मतलब और example, दोनों demands पूरी हुईं या नहीं। Value सरल शब्दों में define हुई या नहीं, और restraint और silence का फ़र्क दिखा या नहीं।"
+   },
+   "word_count": 123
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "topic": "ethics_case",
+   "case": true,
+   "q": "Mr. Arjun is a first secretary at the Indian mission in a Gulf country. A regional war has closed the main shipping route and suspended flights. About 3,000 Indian construction workers are stranded; their employer has stopped paying wages and has kept their passports. Families in India are calling the mission every hour. His superior asks him to wait for written orders before acting, to avoid upsetting the host government, which is an important energy partner. A local labour group offers buses to move the workers to a safer city, but wants the mission to share their personal details.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) What options does Mr. Arjun have? Evaluate them, and state the course of action he should take, with reasons.",
+   "decode": {
+    "directive": "Case study – identify the ethical issues, weigh the options, then give a reasoned course of action",
+    "demands": [
+     "(a) Ethical issues and stakeholders",
+     "(b) Options with merits and demerits",
+     "(b) Chosen course of action and why"
+    ],
+    "limiters": "Mr. Arjun's role at the mission; stranded workers; diplomatic pressure",
+    "skeleton": "Intro: the dilemma → Body: issues and stakeholders, options, course of action → Conclusion: values shown"
+   },
+   "answer": [
+    [
+     "The dilemma",
+     "Mr. Arjun must protect 3,000 stranded workers while his superior urges caution with an important partner government."
+    ],
+    [
+     "(a) Ethical issues and stakeholders",
+     "• Duty of care: the State must protect citizens who depend on it in a crisis.\n• Justice: wages withheld and passports kept are wrongs to be set right.\n• Privacy: workers' personal data cannot be shared carelessly.\n• Prudence: good relations with the host government still matter for the next crisis.\nStakeholders: the workers and their families, the employer, the host government, the labour group, the mission and India's wider relations."
+    ],
+    [
+     "(b) Options",
+     "• Wait for written orders: safe for his career, but workers may suffer.\n• Accept the labour group's offer at once: fast, but risks the workers' data and safety.\n• Act within his powers now while keeping his superior informed: harder, but protective and accountable."
+    ],
+    [
+     "(b) Course of action",
+     "• Register the workers, open a helpline and arrange food and shelter at once.\n• Brief his superior in writing and seek quick approval for evacuation.\n• Take up wages and passports with the host labour authorities through official channels.\n• Use the buses only after verifying the group, sharing the minimum data with consent.\n• Keep families informed every day through a helpline and the State governments."
+    ],
+    [
+     "Conclusion",
+     "Mr. Arjun shows duty of care, integrity and prudence – protecting people first while respecting due process and diplomacy."
+    ]
+   ],
+   "check": [
+    "Both parts answered – (a) issues and stakeholders, (b) options and course",
+    "Values named: duty of care, justice, privacy, integrity, prudence",
+    "Options weighed",
+    "Practical, lawful course"
+   ],
+   "narr": {
+    "q": "दसवाँ question, GS paper चार से, case study, बीस marks का, दो सौ पचास words. Mr. Arjun is a first secretary at the Indian mission in a Gulf country. A regional war has closed the main shipping route and suspended flights. About three thousand Indian construction workers are stranded; their employer has stopped paying wages and has kept their passports. Families in India are calling the mission every hour. His superior asks him to wait for written orders before acting, to avoid upsetting the host government, which is an important energy partner. A local labour group offers buses to move the workers to a safer city, but wants the mission to share their personal details. option a, What are the ethical issues involved, and who are the stakeholders? option b, What options does Mr. Arjun have? Evaluate them, and state the course of action he should take, with reasons.",
+    "decode": "इस case को decode करते हैं। ये case study है, यानी ethical issues पहचानने हैं, options तौलने हैं, और reasons के साथ course of action देना है। Part a में ethical issues और stakeholders, part b में options और सही course।",
+    "a": [
+     "सबसे पहले dilemma है। अर्जुन को फँसे हुए तीन हज़ार workers की रक्षा करनी है, जबकि उनके superior एक अहम partner सरकार के साथ सावधानी चाहते हैं।",
+     "Part a में ethical issues हैं। Duty of care, यानी crisis में जो citizens State पर निर्भर हैं उनकी रक्षा। Justice, क्योंकि रोकी गई wages और रखे गए passports ग़लत हैं। Privacy, क्योंकि workers का personal data लापरवाही से share नहीं हो सकता। Prudence, क्योंकि host सरकार से अच्छे रिश्ते अगले crisis में भी काम आएँगे। Stakeholders हैं workers और उनके परिवार, employer, host सरकार, labour group, mission और India के बड़े रिश्ते।",
+     "Part b में options हैं। Written orders का इंतज़ार, जो career के लिए safe है पर workers को नुकसान हो सकता है। Labour group का offer तुरंत मानना, जो तेज़ है पर data और safety का ख़तरा है। अपनी powers में अभी action लेना और superior को informed रखना, जो मुश्किल है पर सुरक्षा देता है और accountable है।",
+     "Course of action में अर्जुन workers को register करें, helpline खोलें और तुरंत खाना और रहने की जगह दें। Superior को लिखकर brief करें और evacuation के लिए जल्दी approval माँगें। Wages और passports का मामला host labour authorities के साथ official channels से उठाएँ। Buses का use group की जाँच के बाद ही करें, और सहमति से कम से कम data share करें। परिवारों को helpline और State सरकारों के ज़रिए हर दिन जानकारी दें।",
+     "Conclusion में बात पूरी होती है। अर्जुन duty of care, integrity और prudence दिखाते हैं, पहले लोगों की रक्षा, और साथ में due process और diplomacy का सम्मान।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों parts answer हुए या नहीं। Duty of care, justice और privacy जैसी values नाम से आईं या नहीं, options तौले गए या नहीं, और course practical और lawful है या नहीं।"
+   },
+   "word_count": 209
+  }
+ ],
+ "vote": {
+  "am": "Which question should we decode on YouTube tonight? Comment 1, 2, 3, 4 or 5 👇",
+  "pm": "Which one should we decode tonight at 8:15 PM? Vote 6, 7, 8, 9 or 10 in the comments 👇"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "q": "Living traditions survive when communities, not museums, carry them forward. Examine the role of UNESCO's intangible cultural heritage list in safeguarding India's living traditions.",
+   "case": false,
+   "topic": "henna"
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "q": "Why do industrial clusters in the Himalayan foothills place a heavy burden on small rivers? Explain with examples.",
+   "case": false,
+   "topic": "sirsa"
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "West Asia is no longer only an economic hinterland for India but a test of its strategic autonomy. Discuss, and suggest how India can protect its interests in the region.",
+   "case": false,
+   "topic": "westasia"
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "'Judicial review is a check on power, not a substitute for governance.' Comment.",
+   "case": false,
+   "topic": "judrev"
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "Examine how the safe-harbour protection to intermediaries under the Information Technology Act, 2000 balances free speech with the removal of unlawful content. Suggest safeguards for content moderation.",
+   "case": false,
+   "topic": "bigtech"
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "The National Green Hydrogen Mission targets an annual production capacity of at least 5 million tonnes by 2030. Explain how green hydrogen is produced, and examine whether a mandated share for refineries can create domestic demand.",
+   "case": false,
+   "topic": "h2"
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "What is meant by 'harvest now, decrypt later'? Discuss why India's transition to post-quantum cryptography must begin now.",
+   "case": false,
+   "topic": "pqc"
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "Discuss the role of Small Finance Banks in financial inclusion. Should they be encouraged to become universal banks?",
+   "case": false,
+   "topic": "sfb"
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "q": "'Restraint must not become silence.' What does courage of conviction mean for a public servant? Explain with an example.",
+   "case": false,
+   "topic": "ethics"
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "q": "Mr. Arjun is a first secretary at the Indian mission in a Gulf country. A regional war has closed the main shipping route and suspended flights. About 3,000 Indian construction workers are stranded; their employer has stopped paying wages and has kept their passports. Families in India are calling the mission every hour. His superior asks him to wait for written orders before acting, to avoid upsetting the host government, which is an important energy partner. A local labour group offers buses to move the workers to a safer city, but wants the mission to share their personal details.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) What options does Mr. Arjun have? Evaluate them, and state the course of action he should take, with reasons.",
+   "case": true,
+   "topic": "ethics_case"
+  }
+ ]
+}
