@@ -822,12 +822,10 @@
    "v51": true,
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "269a8313a561128ac9d9cceb7e3a93e9",
-    "why": [
-     "T2 Q57: the clip ends 0.8s before the voice finishes \"rs from headquarters. तो ये थे आज के सत्तावन सवाल।\""
-    ],
-    "checked": "2026-12-05T09:58+05:30"
+    "why": [],
+    "checked": "2026-12-05T10:10+05:30"
    }
   },
   {
