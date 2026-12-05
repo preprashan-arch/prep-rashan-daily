@@ -7820,13 +7820,10 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "0bdb822e59d5341479cee2bc0b57cbf2",
-    "why": [
-     "T2 Q57: the clip ends 4.8s before the voice finishes \"ं हो सकते। ये रही answer key. एक ए; दो डी; तीन बी;\"",
-     "T2 the clip's audio matches only 55% of its source span (wrong cut/offset?)"
-    ],
-    "checked": "2026-12-05T09:58+05:30"
+    "why": [],
+    "checked": "2026-12-05T10:05+05:30"
    }
   },
   {
