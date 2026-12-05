@@ -9020,12 +9020,10 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "08c7937de13846c9d2039600d3996891",
-    "why": [
-     "T2 the clip's audio matches only 66% of its source span (wrong cut/offset?)"
-    ],
-    "checked": "2026-12-05T09:58+05:30"
+    "why": [],
+    "checked": "2026-12-05T09:59+05:30"
    }
   },
   {
