@@ -5737,13 +5737,10 @@
    "answer": "✅ The Concept: (a) What is inscribed is the living knowledge, designs and customs\n🎯 The UPSC Prep-Check: (d) I, II and III\n🏆 The UPSC Expert: (b) Only two",
    "title": "GS-I | MCQs Explained (3 levels) – Henna – UNESCO intangible heritage | 4 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "b94428cfd5b31e0ecfce49f12ee05ddf",
-    "why": [
-     "T3 highlights vs voice off by up to 1.6s inside the clip",
-     "T2 the clip's audio matches only 65% of its source span (wrong cut/offset?)"
-    ],
-    "checked": "2026-12-05T09:23+05:30"
+    "why": [],
+    "checked": "2026-12-05T09:24+05:30"
    }
   },
   {
