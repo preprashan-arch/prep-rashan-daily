@@ -3929,7 +3929,13 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "278eb77e68fa854ff8144c9ebbdd7b6e",
+    "why": [],
+    "checked": "2026-12-05T09:39+05:30"
+   }
   },
   {
    "platform": "youtube",
