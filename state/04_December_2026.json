@@ -756,7 +756,7 @@
    "lang": "hi"
   },
   "d2-yo-068": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-05T10:13+05:30",
    "id": "AT50-lEGAMA",
@@ -764,7 +764,9 @@
    "uploaded": "2026-12-05T10:13+05:30",
    "thumb": "set",
    "scheduled": "2026-12-05T20:55+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   }
  },
  "links": {
