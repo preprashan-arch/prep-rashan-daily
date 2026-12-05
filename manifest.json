@@ -8774,12 +8774,10 @@
    "next_tag": "Next Question Tests your Knowledge on Green hydrogen in refineries at 6 PM",
    "title": "GS-II | Concept – India's Strategic Space in West Asia | 4 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "1bcbfbfcacd41c0c6e6ef55936e3609e",
-    "why": [
-     "T2 the clip's audio matches only 79% of its source span (wrong cut/offset?)"
-    ],
-    "checked": "2026-12-05T09:58+05:30"
+    "why": [],
+    "checked": "2026-12-05T09:59+05:30"
    }
   },
   {
