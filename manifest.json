@@ -1870,14 +1870,10 @@
    "v51": true,
    "v51_publish": "05:30",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "dc60ad308e6c655fc7117751875770e5",
-    "why": [
-     "T0 MISSING voice 2725.5s: \"उन्नीस हज़ार सात सौ चवालीस करोड़ रुपये outlay;\" (heard 0%)",
-     "T0 MISSING voice 3019.8s: \"gross NPA तीन percent और net NPA एक percent तक होना चाहिए,\" (heard 44%)",
-     "T0 MISSING voice 3288.9s: \"यानी Mains में compute को नए infrastructure की तरह देखने,\" (heard 48%)"
-    ],
-    "checked": "2026-12-05T10:06+05:30"
+    "why": [],
+    "checked": "2026-12-05T10:09+05:30"
    }
   },
   {
