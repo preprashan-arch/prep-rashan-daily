@@ -1864,7 +1864,13 @@
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/04_December_2026/Daily_Current_Affairs_-_Rashan_04_December_2026_PPT_Video_Hindi_Captions.srt",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/04_December_2026/thumb_ppt.jpg",
    "v51": true,
-   "v51_publish": "05:30"
+   "v51_publish": "05:30",
+   "sync": {
+    "result": "PASS",
+    "md5": "35fbb26f526f49bc9b82af913cc43008",
+    "why": [],
+    "checked": "2026-12-05T13:13+05:30"
+   }
   },
   {
    "platform": "youtube",
