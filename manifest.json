@@ -7034,12 +7034,10 @@
    "answer": "✅ The Concept: (b) Data copied today could be broken later by stronger computers\n🎯 The UPSC Prep-Check: (a) I, II and III\n🏆 The UPSC Expert: (d) A-2, B-3, C-4, D-1",
    "title": "GS-III | MCQs Explained (3 levels) – Post-quantum cryptography | 4 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "9662ee92d986d8bc4381c5b8c2f59d8f",
-    "why": [
-     "T2 the clip's audio matches only 69% of its source span (wrong cut/offset?)"
-    ],
-    "checked": "2026-12-05T09:58+05:30"
+    "why": [],
+    "checked": "2026-12-05T09:59+05:30"
    }
   },
   {
