@@ -1172,7 +1172,9 @@
    "id": "1335147828803795",
    "url": "https://www.facebook.com/reel/1335147828803795/",
    "time": "2026-12-05T16:02+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0512-in-6q": {
    "status": "done",
