@@ -1508,6 +1508,14 @@
    "time": "2026-12-05T20:12+05:30",
    "boost": "done",
    "yt_in_comment": false
+  },
+  "mains-pdf-5 December 2026": {
+   "platform": "telegram",
+   "status": "done",
+   "id": 1826,
+   "url": "https://t.me/Prep_Rashan/1826",
+   "time": "2026-12-05T20:16+05:30",
+   "tries": 0
   }
  },
  "links": {
