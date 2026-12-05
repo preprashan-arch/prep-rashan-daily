@@ -69,7 +69,16 @@
     }
    ],
    "v51": true,
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/04_December_2026/set_0512_1q_cover.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/04_December_2026/set_0512_1q_cover.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "90fd7ca4c0058bd4885cb305a16b0e2b",
+    "why": [],
+    "checked": "2026-12-05T07:55+05:30",
+    "names": [
+     "Xiamen"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -3501,7 +3510,16 @@
     "current affairs in Hindi",
     "Prep-Rashan",
     "Shorts"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "90fd7ca4c0058bd4885cb305a16b0e2b",
+    "why": [],
+    "checked": "2026-12-05T07:55+05:30",
+    "names": [
+     "Xiamen"
+    ]
+   }
   },
   {
    "platform": "youtube",
