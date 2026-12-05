@@ -4,15 +4,74 @@
  "run": {
   "date": "2026-12-05",
   "started": "2026-12-05T09:58+05:30",
-  "phase": "processing",
+  "phase": "finished",
   "items": 4,
-  "done": [],
+  "done": [
+   {
+    "file": "04_December_2026",
+    "id": "d1-yo-067",
+    "title": "57 UPSC Prelims MCQs in Hindi: Tholu Bommalata, Sirsa River & more | 4 December 2026 | Pre",
+    "status": "done",
+    "video": "plHy3S9brpA",
+    "url": "https://youtu.be/plHy3S9brpA",
+    "via": "own",
+    "uploaded": "2026-12-05T09:59+05:30",
+    "thumb": "set",
+    "scheduled": "2026-12-05T10:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-05T09:59+05:30"
+   },
+   {
+    "file": "04_December_2026",
+    "id": "pa0512-yo-3c",
+    "title": "GS-III Concept: AI and the Future of Encryption | UPSC Prelims | 4 December 2026 #Shorts",
+    "status": "done",
+    "video": "ZafsOFlcPAc",
+    "url": "https://youtu.be/ZafsOFlcPAc",
+    "via": "own",
+    "uploaded": "2026-12-05T09:59+05:30",
+    "scheduled": "2026-12-05T11:34:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-05T09:59+05:30"
+   },
+   {
+    "file": "04_December_2026",
+    "id": "pa0512-yo-6a",
+    "title": "GS-II MCQ Answers (3 levels): India's strategic space in West Asia | 4 December 2026 #Shor",
+    "status": "done",
+    "video": "ns5-UkcqG3g",
+    "url": "https://youtu.be/ns5-UkcqG3g",
+    "via": "own",
+    "uploaded": "2026-12-05T09:59+05:30",
+    "scheduled": "2026-12-05T17:01:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-05T09:59+05:30"
+   },
+   {
+    "file": "04_December_2026",
+    "id": "pa0512-yo-8c",
+    "title": "GS-I Concept: Purana Qila Hosts the India Biennale | UPSC Prelims | 4 December 2026 #Short",
+    "status": "done",
+    "video": "Yd1bJ9Lbjtc",
+    "url": "https://youtu.be/Yd1bJ9Lbjtc",
+    "via": "own",
+    "uploaded": "2026-12-05T09:59+05:30",
+    "scheduled": "2026-12-05T21:37:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-05T09:59+05:30"
+   }
+  ],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
-  "updated": "2026-12-05T10:04+05:30"
+  "finished": "2026-12-05T10:05+05:30",
+  "updated": "2026-12-05T10:05+05:30"
  },
  "check": {
   "date": "2026-12-05",
