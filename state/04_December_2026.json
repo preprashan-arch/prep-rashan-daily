@@ -658,34 +658,40 @@
    "tries": 0
   },
   "pa0512-yo-3a": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-05T10:05+05:30",
    "id": "0j2GXE_AGjE",
    "url": "https://youtu.be/0j2GXE_AGjE",
    "uploaded": "2026-12-05T10:05+05:30",
    "scheduled": "2026-12-05T11:01:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "pa0512-yo-5a": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-05T10:05+05:30",
    "id": "y3kXGsKyrhA",
    "url": "https://youtu.be/y3kXGsKyrhA",
    "uploaded": "2026-12-05T10:05+05:30",
    "scheduled": "2026-12-05T15:10:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "pa0512-yo-7a": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-05T10:05+05:30",
    "id": "gxW4fu0kn2w",
    "url": "https://youtu.be/gxW4fu0kn2w",
    "uploaded": "2026-12-05T10:05+05:30",
    "scheduled": "2026-12-05T19:10:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   }
  },
  "links": {
