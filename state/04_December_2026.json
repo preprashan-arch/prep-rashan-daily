@@ -756,14 +756,17 @@
   "d1-yo-066": {
    "status": "done",
    "via": "own",
-   "time": "2026-12-05T10:13+05:30",
-   "id": "z2IyxWoNXFA",
-   "url": "https://youtu.be/z2IyxWoNXFA",
+   "time": "2026-12-05T13:55+05:30",
+   "id": "A-YdFF_l2tY",
+   "url": "https://youtu.be/A-YdFF_l2tY",
    "uploaded": "2026-12-05T10:13+05:30",
    "thumb": "set",
    "lang": "hi",
    "processing": "succeeded",
-   "error": null
+   "error": null,
+   "replaced": "z2IyxWoNXFA",
+   "swap": "uploaded 2026-12-05T13:55+05:30",
+   "tries": 0
   },
   "d2-yo-068": {
    "status": "done",
@@ -981,7 +984,7 @@
  },
  "links": {
   "YT_MCQ": "https://youtu.be/plHy3S9brpA",
-  "YT_PPT": "https://youtu.be/z2IyxWoNXFA",
+  "YT_PPT": "https://youtu.be/A-YdFF_l2tY",
   "YT_EXP": "https://youtu.be/AT50-lEGAMA"
  },
  "swaps": {
