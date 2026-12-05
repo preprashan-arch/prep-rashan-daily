@@ -9331,12 +9331,10 @@
    "next_tag": "Next Question Tests your Knowledge on Purana Qila and the India Biennale at 8 PM",
    "title": "GS-III | Concept – Green Hydrogen in Refineries | 4 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "4e44d7e1d38b710c9836704d703dbdc7",
-    "why": [
-     "T3 highlights vs voice off by up to 2.5s inside the clip"
-    ],
-    "checked": "2026-12-05T09:58+05:30"
+    "why": [],
+    "checked": "2026-12-05T10:04+05:30"
    }
   },
   {
