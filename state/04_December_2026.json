@@ -432,9 +432,15 @@
    "tries": 0
   },
   "pa0512-yo-4q": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-05T09:41+05:30"
+   "time": "2026-12-05T09:41+05:30",
+   "id": "x9LxHDECNpo",
+   "url": "https://youtu.be/x9LxHDECNpo",
+   "uploaded": "2026-12-05T09:41+05:30",
+   "thumb": "set",
+   "scheduled": "2026-12-05T12:06:00+05:30",
+   "lang": "hi"
   }
  },
  "links": {}
