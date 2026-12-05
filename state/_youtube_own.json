@@ -4,14 +4,58 @@
  "run": {
   "date": "2026-12-05",
   "started": "2026-12-05T10:06+05:30",
-  "phase": "processing",
+  "phase": "finished",
   "items": 3,
-  "done": [],
+  "done": [
+   {
+    "file": "04_December_2026",
+    "id": "pa0512-yo-4a",
+    "title": "GS-IV MCQ Answers (3 levels): Ethics in today's news | 4 December 2026 #Shorts",
+    "status": "done",
+    "video": "fL0EIWLFOsc",
+    "url": "https://youtu.be/fL0EIWLFOsc",
+    "via": "own",
+    "uploaded": "2026-12-05T10:06+05:30",
+    "scheduled": "2026-12-05T13:10:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-05T10:06+05:30"
+   },
+   {
+    "file": "04_December_2026",
+    "id": "pa0512-yo-7c",
+    "title": "GS-III Concept: Green Hydrogen in Refineries | UPSC Prelims | 4 December 2026 #Shorts",
+    "status": "done",
+    "video": "63BYkXI8h4A",
+    "url": "https://youtu.be/63BYkXI8h4A",
+    "via": "own",
+    "uploaded": "2026-12-05T10:06+05:30",
+    "scheduled": "2026-12-05T19:37:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-05T10:06+05:30"
+   },
+   {
+    "file": "04_December_2026",
+    "id": "pa0512-yo-8a",
+    "title": "GS-I MCQ Answers (3 levels): Purana Qila and the India Biennale | 4 December 2026 #Shorts",
+    "status": "done",
+    "video": "MBSKxr4X4xM",
+    "url": "https://youtu.be/MBSKxr4X4xM",
+    "via": "own",
+    "uploaded": "2026-12-05T10:06+05:30",
+    "scheduled": "2026-12-05T21:03:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-05T10:06+05:30"
+   }
+  ],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
+  "finished": "2026-12-05T10:07+05:30",
   "updated": "2026-12-05T10:07+05:30"
  },
  "check": {
