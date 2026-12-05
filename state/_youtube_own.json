@@ -4,14 +4,54 @@
  "run": {
   "date": "2026-12-05",
   "started": "2026-12-05T09:23+05:30",
-  "phase": "processing",
+  "phase": "finished",
   "items": 2,
-  "done": [],
+  "done": [
+   {
+    "file": "04_December_2026",
+    "id": "pa0512-yo-1q",
+    "title": "Can you crack this UPSC GS-I MCQ? Henna – UNESCO intangible heritage | 4 December 2026 #Sh",
+    "status": "done",
+    "video": "tb1Qox25SJE",
+    "url": "https://youtu.be/tb1Qox25SJE",
+    "via": "own",
+    "uploaded": "2026-12-05T09:23+05:30",
+    "thumb": "set",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-05T09:23+05:30"
+   },
+   {
+    "file": "04_December_2026",
+    "id": "pa0512-yo-2q",
+    "title": "Can you crack this UPSC GS-II MCQ? India and global institutions | 4 December 2026 #Shorts",
+    "status": "done",
+    "video": "xPMb7ab7xvQ",
+    "url": "https://youtu.be/xPMb7ab7xvQ",
+    "via": "own",
+    "uploaded": "2026-12-05T09:23+05:30",
+    "thumb_error": "The authenticated user doesn't have permissions to upload custom thumbnails. This typically means the YouTube channel is not verified. Please verify your channel at https://www.youtube.com/verify to enable custom thumbnails.",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-05T09:23+05:30"
+   }
+  ],
   "processing": [],
   "fallback": [],
   "alerts": [],
-  "todo_old": [],
+  "todo_old": [
+   {
+    "file": "04_December_2026",
+    "id": "pa0512-yo-2q",
+    "video": "xPMb7ab7xvQ",
+    "do": "thumbnail",
+    "publish_at": "2026-12-05T08:06:00+05:30",
+    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/04_December_2026/set_0512_2q_cover.jpg",
+    "error": "The authenticated user doesn't have permissions to upload custom thumbnails. This typically means the YouTube channel is not verified. Please verify y"
+   }
+  ],
   "mode": "morning",
+  "finished": "2026-12-05T09:24+05:30",
   "updated": "2026-12-05T09:24+05:30"
  },
  "check": {
