@@ -434,17 +434,17 @@
   "pa0512-yo-4q": {
    "status": "done",
    "via": "own",
-   "time": "2026-12-05T10:04+05:30",
+   "time": "2026-12-05T10:11+05:30",
    "id": "x9LxHDECNpo",
    "url": "https://youtu.be/x9LxHDECNpo",
    "uploaded": "2026-12-05T09:41+05:30",
    "thumb": "set",
-   "scheduled": null,
+   "scheduled": "2026-12-05T12:06:00+05:30",
    "lang": "hi",
    "processing": "succeeded",
    "error": null,
-   "held": "2026-12-05T10:04+05:30",
-   "note_hold": "kept private, publish time cleared – its Clip & Sync stamp turned FAIL at 09:58 (clip ends 0.8 s before the voice) after the 09:41 upload"
+   "held": null,
+   "note_hold": "hold lifted 10:13 – stamp back to PASS (10:10, same file); publish time 12:06 restored"
   },
   "pa0512-fa-2c": {
    "status": "done",
