@@ -6511,7 +6511,13 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "c116bee9add769831b8754e744738f03",
+    "why": [],
+    "checked": "2026-12-05T09:24+05:30"
+   }
   },
   {
    "platform": "youtube",
