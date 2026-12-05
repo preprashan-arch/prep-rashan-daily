@@ -561,7 +561,7 @@
    "error": null
   },
   "d1-yo-067": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-05T09:59+05:30",
    "id": "plHy3S9brpA",
@@ -569,7 +569,9 @@
    "uploaded": "2026-12-05T09:59+05:30",
    "thumb": "set",
    "scheduled": "2026-12-05T10:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "pa0512-yo-3c": {
    "status": "done",
