@@ -75,7 +75,7 @@
     "result": "PASS",
     "md5": "4ab84ed40d6ba826bdac7758cff4c9e5",
     "why": [],
-    "checked": "2026-12-05T09:23+05:30",
+    "checked": "2026-12-05T09:58+05:30",
     "names": [
      "Xiamen"
     ]
@@ -147,7 +147,7 @@
     "result": "PASS",
     "md5": "4ab84ed40d6ba826bdac7758cff4c9e5",
     "why": [],
-    "checked": "2026-12-05T09:23+05:30",
+    "checked": "2026-12-05T09:58+05:30",
     "names": [
      "Xiamen"
     ]
@@ -306,7 +306,7 @@
     "result": "PASS",
     "md5": "48affe19ec1699d86e30eacf5c097628",
     "why": [],
-    "checked": "2026-12-05T09:23+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -375,7 +375,7 @@
     "result": "PASS",
     "md5": "48affe19ec1699d86e30eacf5c097628",
     "why": [],
-    "checked": "2026-12-05T09:23+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -531,7 +531,7 @@
     "result": "PASS",
     "md5": "8bd624835ed8d2cf82c737e69a64a7bc",
     "why": [],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -600,7 +600,7 @@
     "result": "PASS",
     "md5": "8bd624835ed8d2cf82c737e69a64a7bc",
     "why": [],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -756,9 +756,9 @@
     "result": "FAIL",
     "md5": "269a8313a561128ac9d9cceb7e3a93e9",
     "why": [
-     "T2 Q57: the clip ends 0.2s before the voice finishes \"rs from headquarters. तो ये थे आज के सत्तावन सवाल।\""
+     "T2 Q57: the clip ends 0.8s before the voice finishes \"rs from headquarters. तो ये थे आज के सत्तावन सवाल।\""
     ],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -827,9 +827,9 @@
     "result": "FAIL",
     "md5": "269a8313a561128ac9d9cceb7e3a93e9",
     "why": [
-     "T2 Q57: the clip ends 0.2s before the voice finishes \"rs from headquarters. तो ये थे आज के सत्तावन सवाल।\""
+     "T2 Q57: the clip ends 0.8s before the voice finishes \"rs from headquarters. तो ये थे आज के सत्तावन सवाल।\""
     ],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -985,7 +985,7 @@
     "result": "PASS",
     "md5": "fdc243884d8581d08bf345cd950174db",
     "why": [],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -1054,7 +1054,7 @@
     "result": "PASS",
     "md5": "fdc243884d8581d08bf345cd950174db",
     "why": [],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -1210,7 +1210,7 @@
     "result": "PASS",
     "md5": "02add4044cde4a7b06ce41d455e44f3a",
     "why": [],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -1279,7 +1279,7 @@
     "result": "PASS",
     "md5": "02add4044cde4a7b06ce41d455e44f3a",
     "why": [],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -1435,7 +1435,7 @@
     "result": "PASS",
     "md5": "aa475987bafc1903df267013919ab002",
     "why": [],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -1504,7 +1504,7 @@
     "result": "PASS",
     "md5": "aa475987bafc1903df267013919ab002",
     "why": [],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -1660,7 +1660,7 @@
     "result": "PASS",
     "md5": "d234376d45c4c29109310e6f960fa137",
     "why": [],
-    "checked": "2026-12-05T09:50+05:30",
+    "checked": "2026-12-05T09:58+05:30",
     "names": [
      "Qila"
     ]
@@ -1732,7 +1732,7 @@
     "result": "PASS",
     "md5": "d234376d45c4c29109310e6f960fa137",
     "why": [],
-    "checked": "2026-12-05T09:50+05:30",
+    "checked": "2026-12-05T09:58+05:30",
     "names": [
      "Qila"
     ]
@@ -1868,7 +1868,17 @@
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/04_December_2026/Daily_Current_Affairs_-_Rashan_04_December_2026_PPT_Video_Hindi_Captions.srt",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/04_December_2026/thumb_ppt.jpg",
    "v51": true,
-   "v51_publish": "05:30"
+   "v51_publish": "05:30",
+   "sync": {
+    "result": "FAIL",
+    "md5": "dc60ad308e6c655fc7117751875770e5",
+    "why": [
+     "T0 MISSING voice 2255.4s: \"over पाँच point दो शून्य लाख by October दो हज़ार छब्बीस। Key terms: MV\" (heard 45%)",
+     "T1 voice vs slide 3237.6s off by -4.4s: \"पहला card, gpu: Parallel maths, Matrix work, और CP\"",
+     "T1 voice vs slide 3314.6s off by +241.9s: \"Bring down electricity consumption in industrial u\""
+    ],
+    "checked": "2026-12-05T09:58+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -2430,7 +2440,13 @@
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/04_December_2026/Daily_Current_Affairs_-_Rashan_04_December_2026_MCQs_Video_Hindi_Captions.srt",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/04_December_2026/thumb_d1.jpg",
    "v51": true,
-   "v51_publish": "10:00"
+   "v51_publish": "10:00",
+   "sync": {
+    "result": "PASS",
+    "md5": "c42211702057a352cba6a618ea4e50a2",
+    "why": [],
+    "checked": "2026-12-05T09:58+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -3050,7 +3066,16 @@
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/04_December_2026/Daily_Current_Affairs_-_Rashan_04_December_2026_MCQs_and_Explanations_Video_Hindi_Captions.srt",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/04_December_2026/thumb_d2.jpg",
    "v51": true,
-   "v51_publish": "20:55"
+   "v51_publish": "20:55",
+   "sync": {
+    "result": "FAIL",
+    "md5": "2f27f0f8c8279331f081d8e28035f5f0",
+    "why": [
+     "T0 MISSING voice 922.9s: \"यानी सवाल global institutions के पीछे के concept पर है,\" (heard 38%)",
+     "T0 MISSING voice 1514.9s: \"जब तक President session prorogue न करें,\" (heard 37%)"
+    ],
+    "checked": "2026-12-05T09:58+05:30"
+   }
   },
   {
    "platform": "telegram",
@@ -3155,7 +3180,13 @@
    "mains_reel": true,
    "cover": "mains_04_December_2026_am_cover.jpg",
    "ig_cover": true,
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/04_December_2026/mains_04_December_2026_am_cover.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/04_December_2026/mains_04_December_2026_am_cover.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "2718f24cf548aecca488710a99c96603",
+    "why": [],
+    "checked": "2026-12-05T09:58+05:30"
+   }
   },
   {
    "day": 1,
@@ -3266,7 +3297,13 @@
    "mains_reel": true,
    "cover": "mains_04_December_2026_pm_cover.jpg",
    "ig_cover": true,
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/04_December_2026/mains_04_December_2026_pm_cover.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/04_December_2026/mains_04_December_2026_pm_cover.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "7763432e26f3a636ad9a267d7024f86d",
+    "why": [],
+    "checked": "2026-12-05T09:58+05:30"
+   }
   },
   {
    "day": 1,
@@ -3635,7 +3672,7 @@
     "result": "PASS",
     "md5": "c586fb17cde39c54f111bb856ef588ff",
     "why": [],
-    "checked": "2026-12-05T09:23+05:30",
+    "checked": "2026-12-05T09:58+05:30",
     "names": [
      "Xiamen"
     ]
@@ -3762,7 +3799,7 @@
     "result": "PASS",
     "md5": "f659e5ce1fac79ab03282568dd08f310",
     "why": [],
-    "checked": "2026-12-05T09:23+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -3886,7 +3923,7 @@
     "result": "PASS",
     "md5": "39501b413e8fb5006345c3688b5915d0",
     "why": [],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -4010,9 +4047,9 @@
     "result": "FAIL",
     "md5": "278eb77e68fa854ff8144c9ebbdd7b6e",
     "why": [
-     "T2 Q57: the clip ends 0.2s before the voice finishes \"rs from headquarters. तो ये थे आज के सत्तावन सवाल।\""
+     "T2 Q57: the clip ends 0.8s before the voice finishes \"rs from headquarters. तो ये थे आज के सत्तावन सवाल।\""
     ],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -4136,7 +4173,7 @@
     "result": "PASS",
     "md5": "37a7464d76399211765da9731e8a06f1",
     "why": [],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -4260,7 +4297,7 @@
     "result": "PASS",
     "md5": "4cebc383b50a2c60de55fd2ab779ebcc",
     "why": [],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -4384,7 +4421,7 @@
     "result": "PASS",
     "md5": "99a24157d7aaf2367c1fd5111247e2bd",
     "why": [],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -4508,7 +4545,7 @@
     "result": "PASS",
     "md5": "668b2c2d957a74f54f4d8138907e56a5",
     "why": [],
-    "checked": "2026-12-05T09:50+05:30",
+    "checked": "2026-12-05T09:58+05:30",
     "names": [
      "Qila"
     ]
@@ -5672,10 +5709,13 @@
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: Henna – UNESCO intangible heritage\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Henna – UNESCO intangible heritage | 4 December 2026\nThe questions went live at 6 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 7:30 AM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #MCQ #GS1",
    "answer": "✅ The Concept: (a) What is inscribed is the living knowledge, designs and customs\n🎯 The UPSC Prep-Check: (d) I, II and III\n🏆 The UPSC Expert: (b) Only two",
    "sync": {
-    "result": "PASS",
+    "result": "FAIL",
     "md5": "b94428cfd5b31e0ecfce49f12ee05ddf",
-    "why": [],
-    "checked": "2026-12-05T09:24+05:30"
+    "why": [
+     "T3 highlights vs voice off by up to 1.6s inside the clip",
+     "T2 the clip's audio matches only 65% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -5733,7 +5773,7 @@
     "result": "PASS",
     "md5": "82a3b97f159e9a638f0dec73d37f8972",
     "why": [],
-    "checked": "2026-12-05T09:24+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -5860,10 +5900,13 @@
    "answer": "✅ The Concept: (a) What is inscribed is the living knowledge, designs and customs\n🎯 The UPSC Prep-Check: (d) I, II and III\n🏆 The UPSC Expert: (b) Only two",
    "title": "GS-I | MCQs Explained (3 levels) – Henna – UNESCO intangible heritage | 4 December 2026",
    "sync": {
-    "result": "PASS",
+    "result": "FAIL",
     "md5": "b94428cfd5b31e0ecfce49f12ee05ddf",
-    "why": [],
-    "checked": "2026-12-05T09:24+05:30"
+    "why": [
+     "T3 highlights vs voice off by up to 1.6s inside the clip",
+     "T2 the clip's audio matches only 65% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -5920,7 +5963,7 @@
     "result": "PASS",
     "md5": "82a3b97f159e9a638f0dec73d37f8972",
     "why": [],
-    "checked": "2026-12-05T09:24+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -6088,10 +6131,13 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "PASS",
+    "result": "FAIL",
     "md5": "cddfae2a77d9483f5f6b7b4b178f0f6f",
-    "why": [],
-    "checked": "2026-12-05T09:24+05:30"
+    "why": [
+     "T3 highlights vs voice off by up to 1.6s inside the clip",
+     "T2 the clip's audio matches only 65% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -6166,7 +6212,7 @@
     "result": "PASS",
     "md5": "8be9e89b8252774bb3db4aed7675113a",
     "why": [],
-    "checked": "2026-12-05T09:24+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -6230,10 +6276,14 @@
    "caption": "UPSC Current Affairs | ✅ GS-II MCQ answers explained – all 3 levels: India and global institutions\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II MCQs Explained – India and global institutions | 4 December 2026\nThe questions went live at 8 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 9:30 AM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #MCQ #GS2",
    "answer": "✅ The Concept: (c) It gives diplomats time to win votes before others commit\n🎯 The UPSC Prep-Check: (d) I, II and III\n🏆 The UPSC Expert: (d) All four",
    "sync": {
-    "result": "PASS",
+    "result": "FAIL",
     "md5": "25c969a2633148a500ee3787961f2fee",
-    "why": [],
-    "checked": "2026-12-05T09:24+05:30"
+    "why": [
+     "T3 Q16: line missing in the voice: \"यानी सवाल global institutions के पीछे के concept पर है,\"",
+     "T3 highlights vs voice off by up to 2.1s inside the clip",
+     "T2 the clip's audio matches only 67% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -6291,7 +6341,7 @@
     "result": "PASS",
     "md5": "78bbe6cc4fc7e9326c69a27e5c872a9d",
     "why": [],
-    "checked": "2026-12-05T09:24+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -6418,10 +6468,14 @@
    "answer": "✅ The Concept: (c) It gives diplomats time to win votes before others commit\n🎯 The UPSC Prep-Check: (d) I, II and III\n🏆 The UPSC Expert: (d) All four",
    "title": "GS-II | MCQs Explained (3 levels) – India and global institutions | 4 December 2026",
    "sync": {
-    "result": "PASS",
+    "result": "FAIL",
     "md5": "25c969a2633148a500ee3787961f2fee",
-    "why": [],
-    "checked": "2026-12-05T09:24+05:30"
+    "why": [
+     "T3 Q16: line missing in the voice: \"यानी सवाल global institutions के पीछे के concept पर है,\"",
+     "T3 highlights vs voice off by up to 2.1s inside the clip",
+     "T2 the clip's audio matches only 67% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -6478,7 +6532,7 @@
     "result": "PASS",
     "md5": "78bbe6cc4fc7e9326c69a27e5c872a9d",
     "why": [],
-    "checked": "2026-12-05T09:24+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -6646,10 +6700,14 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "PASS",
+    "result": "FAIL",
     "md5": "c116bee9add769831b8754e744738f03",
-    "why": [],
-    "checked": "2026-12-05T09:24+05:30"
+    "why": [
+     "T3 Q16: line missing in the voice: \"यानी सवाल global institutions के पीछे के concept पर है,\"",
+     "T3 highlights vs voice off by up to 2.1s inside the clip",
+     "T2 the clip's audio matches only 67% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -6724,7 +6782,7 @@
     "result": "PASS",
     "md5": "4b80e521fc9757d7c2230a24fcc9270d",
     "why": [],
-    "checked": "2026-12-05T09:24+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -6791,9 +6849,9 @@
     "result": "FAIL",
     "md5": "9662ee92d986d8bc4381c5b8c2f59d8f",
     "why": [
-     "T2 the clip's audio matches only 59% of its source span (wrong cut/offset?)"
+     "T2 the clip's audio matches only 69% of its source span (wrong cut/offset?)"
     ],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -6848,12 +6906,10 @@
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-III MCQ: AI and the Future of Encryption\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – AI and the Future of Encryption | 4 December 2026\nThe concept behind the 10 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 25.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS3",
    "next_tag": "Next Question Tests your Knowledge on Ethics in today's news at 12 PM",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "79baa74a2059cb7f596f2f49fa015536",
-    "why": [
-     "T2 the clip's audio matches only 76% of its source span (wrong cut/offset?)"
-    ],
-    "checked": "2026-12-05T09:50+05:30"
+    "why": [],
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -6983,9 +7039,9 @@
     "result": "FAIL",
     "md5": "9662ee92d986d8bc4381c5b8c2f59d8f",
     "why": [
-     "T2 the clip's audio matches only 59% of its source span (wrong cut/offset?)"
+     "T2 the clip's audio matches only 69% of its source span (wrong cut/offset?)"
     ],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -7039,12 +7095,10 @@
    "next_tag": "Next Question Tests your Knowledge on Ethics in today's news at 12 PM",
    "title": "GS-III | Concept – AI and the Future of Encryption | 4 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "79baa74a2059cb7f596f2f49fa015536",
-    "why": [
-     "T2 the clip's audio matches only 76% of its source span (wrong cut/offset?)"
-    ],
-    "checked": "2026-12-05T09:50+05:30"
+    "why": [],
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -7215,9 +7269,9 @@
     "result": "FAIL",
     "md5": "4b11dba3ac9ea9f00e64c36b70118422",
     "why": [
-     "T2 the clip's audio matches only 59% of its source span (wrong cut/offset?)"
+     "T2 the clip's audio matches only 69% of its source span (wrong cut/offset?)"
     ],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -7289,12 +7343,10 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "58a597c6fa50b272979c3aaff184cb1f",
-    "why": [
-     "T2 the clip's audio matches only 76% of its source span (wrong cut/offset?)"
-    ],
-    "checked": "2026-12-05T09:50+05:30"
+    "why": [],
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -7361,11 +7413,10 @@
     "result": "FAIL",
     "md5": "9a9115eb820e35bab744e8ea0ab9eea2",
     "why": [
-     "T3 Q55: line missing in the voice: \"कारण के साथ टिके रहना, भले उसकी कीमत चुकानी पड़े,\"",
-     "T2 Q57: the clip ends 8.1s before the voice finishes \"ं हो सकते। ये रही answer key. एक ए; दो डी; तीन बी;\"",
-     "T2 the clip's audio matches only 33% of its source span (wrong cut/offset?)"
+     "T2 Q57: the clip ends 4.8s before the voice finishes \"ं हो सकते। ये रही answer key. एक ए; दो डी; तीन बी;\"",
+     "T2 the clip's audio matches only 54% of its source span (wrong cut/offset?)"
     ],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -7423,7 +7474,7 @@
     "result": "PASS",
     "md5": "975752205d7dbf6cc1ab3c376a8b7545",
     "why": [],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -7553,11 +7604,10 @@
     "result": "FAIL",
     "md5": "9a9115eb820e35bab744e8ea0ab9eea2",
     "why": [
-     "T3 Q55: line missing in the voice: \"कारण के साथ टिके रहना, भले उसकी कीमत चुकानी पड़े,\"",
-     "T2 Q57: the clip ends 8.1s before the voice finishes \"ं हो सकते। ये रही answer key. एक ए; दो डी; तीन बी;\"",
-     "T2 the clip's audio matches only 33% of its source span (wrong cut/offset?)"
+     "T2 Q57: the clip ends 4.8s before the voice finishes \"ं हो सकते। ये रही answer key. एक ए; दो डी; तीन बी;\"",
+     "T2 the clip's audio matches only 54% of its source span (wrong cut/offset?)"
     ],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -7614,7 +7664,7 @@
     "result": "PASS",
     "md5": "975752205d7dbf6cc1ab3c376a8b7545",
     "why": [],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -7785,11 +7835,10 @@
     "result": "FAIL",
     "md5": "0bdb822e59d5341479cee2bc0b57cbf2",
     "why": [
-     "T3 Q55: line missing in the voice: \"कारण के साथ टिके रहना, भले उसकी कीमत चुकानी पड़े,\"",
-     "T2 Q57: the clip ends 8.1s before the voice finishes \"ं हो सकते। ये रही answer key. एक ए; दो डी; तीन बी;\"",
-     "T2 the clip's audio matches only 33% of its source span (wrong cut/offset?)"
+     "T2 Q57: the clip ends 4.8s before the voice finishes \"ं हो सकते। ये रही answer key. एक ए; दो डी; तीन बी;\"",
+     "T2 the clip's audio matches only 55% of its source span (wrong cut/offset?)"
     ],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -7864,7 +7913,7 @@
     "result": "PASS",
     "md5": "782b310513ddb7b0b8c604bb289f9d4d",
     "why": [],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -7931,9 +7980,9 @@
     "result": "FAIL",
     "md5": "47031c41634a69bd17fea7165c757f17",
     "why": [
-     "T2 the clip's audio matches only 80% of its source span (wrong cut/offset?)"
+     "T2 the clip's audio matches only 74% of its source span (wrong cut/offset?)"
     ],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -7991,7 +8040,7 @@
     "result": "PASS",
     "md5": "e31dc121d6cca55bb450169aa8d89498",
     "why": [],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -8121,9 +8170,9 @@
     "result": "FAIL",
     "md5": "47031c41634a69bd17fea7165c757f17",
     "why": [
-     "T2 the clip's audio matches only 80% of its source span (wrong cut/offset?)"
+     "T2 the clip's audio matches only 74% of its source span (wrong cut/offset?)"
     ],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -8180,7 +8229,7 @@
     "result": "PASS",
     "md5": "e31dc121d6cca55bb450169aa8d89498",
     "why": [],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -8351,9 +8400,9 @@
     "result": "FAIL",
     "md5": "e529979307836bac6a521156aeb11d79",
     "why": [
-     "T2 the clip's audio matches only 80% of its source span (wrong cut/offset?)"
+     "T2 the clip's audio matches only 74% of its source span (wrong cut/offset?)"
     ],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -8428,7 +8477,7 @@
     "result": "PASS",
     "md5": "35658e1d0a19dca539e86753c991c1ec",
     "why": [],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -8492,12 +8541,10 @@
    "caption": "UPSC Current Affairs | ✅ GS-II MCQ answers explained – all 3 levels: India's strategic space in West Asia\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II MCQs Explained – India's strategic space in West Asia | 4 December 2026\nThe questions went live at 4 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 5:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #MCQ #GS2",
    "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (d) A-3, B-1, C-2, D-4\n🏆 The UPSC Expert: (c) I and II only",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "e2a9204ac6ec27864db99223c8b761db",
-    "why": [
-     "T2 the clip's audio matches only 78% of its source span (wrong cut/offset?)"
-    ],
-    "checked": "2026-12-05T09:50+05:30"
+    "why": [],
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -8552,10 +8599,12 @@
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-II MCQ: India's Strategic Space in West Asia\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – India's Strategic Space in West Asia | 4 December 2026\nThe concept behind the 4 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 15.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS2",
    "next_tag": "Next Question Tests your Knowledge on Green hydrogen in refineries at 6 PM",
    "sync": {
-    "result": "PASS",
+    "result": "FAIL",
     "md5": "1bcbfbfcacd41c0c6e6ef55936e3609e",
-    "why": [],
-    "checked": "2026-12-05T09:50+05:30"
+    "why": [
+     "T2 the clip's audio matches only 79% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -8682,12 +8731,10 @@
    "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (d) A-3, B-1, C-2, D-4\n🏆 The UPSC Expert: (c) I and II only",
    "title": "GS-II | MCQs Explained (3 levels) – India's strategic space in West Asia | 4 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "e2a9204ac6ec27864db99223c8b761db",
-    "why": [
-     "T2 the clip's audio matches only 78% of its source span (wrong cut/offset?)"
-    ],
-    "checked": "2026-12-05T09:50+05:30"
+    "why": [],
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -8741,10 +8788,12 @@
    "next_tag": "Next Question Tests your Knowledge on Green hydrogen in refineries at 6 PM",
    "title": "GS-II | Concept – India's Strategic Space in West Asia | 4 December 2026",
    "sync": {
-    "result": "PASS",
+    "result": "FAIL",
     "md5": "1bcbfbfcacd41c0c6e6ef55936e3609e",
-    "why": [],
-    "checked": "2026-12-05T09:50+05:30"
+    "why": [
+     "T2 the clip's audio matches only 79% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -8912,12 +8961,10 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "14832db88a39dbae6df7ae37b795ae15",
-    "why": [
-     "T2 the clip's audio matches only 78% of its source span (wrong cut/offset?)"
-    ],
-    "checked": "2026-12-05T09:50+05:30"
+    "why": [],
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -8989,10 +9036,12 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "PASS",
+    "result": "FAIL",
     "md5": "08c7937de13846c9d2039600d3996891",
-    "why": [],
-    "checked": "2026-12-05T09:50+05:30"
+    "why": [
+     "T2 the clip's audio matches only 66% of its source span (wrong cut/offset?)"
+    ],
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -9059,9 +9108,9 @@
     "result": "FAIL",
     "md5": "53d104ff93b06ac0a1d3967427937944",
     "why": [
-     "T2 the clip's audio matches only 15% of its source span (wrong cut/offset?)"
+     "T2 the clip's audio matches only 59% of its source span (wrong cut/offset?)"
     ],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -9119,9 +9168,9 @@
     "result": "FAIL",
     "md5": "4e44d7e1d38b710c9836704d703dbdc7",
     "why": [
-     "T3 highlights vs voice off by up to 3.2s inside the clip"
+     "T3 highlights vs voice off by up to 2.5s inside the clip"
     ],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -9251,9 +9300,9 @@
     "result": "FAIL",
     "md5": "53d104ff93b06ac0a1d3967427937944",
     "why": [
-     "T2 the clip's audio matches only 15% of its source span (wrong cut/offset?)"
+     "T2 the clip's audio matches only 59% of its source span (wrong cut/offset?)"
     ],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -9310,9 +9359,9 @@
     "result": "FAIL",
     "md5": "4e44d7e1d38b710c9836704d703dbdc7",
     "why": [
-     "T3 highlights vs voice off by up to 3.2s inside the clip"
+     "T3 highlights vs voice off by up to 2.5s inside the clip"
     ],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -9483,9 +9532,9 @@
     "result": "FAIL",
     "md5": "6e33e73ef1f2e2454066bca1c7e85dc3",
     "why": [
-     "T2 the clip's audio matches only 51% of its source span (wrong cut/offset?)"
+     "T2 the clip's audio matches only 33% of its source span (wrong cut/offset?)"
     ],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -9560,9 +9609,9 @@
     "result": "FAIL",
     "md5": "002f5a33e35bee3931499c8a362f1af8",
     "why": [
-     "T3 highlights vs voice off by up to 3.2s inside the clip"
+     "T3 highlights vs voice off by up to 2.5s inside the clip"
     ],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -9629,10 +9678,9 @@
     "result": "FAIL",
     "md5": "4a002b563486c547ae6e51c0a27989d2",
     "why": [
-     "T3 highlights vs voice off by up to 1.5s inside the clip",
-     "T2 the clip's audio matches only 60% of its source span (wrong cut/offset?)"
+     "T3 highlights vs voice off by up to 1.5s inside the clip"
     ],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -9687,12 +9735,10 @@
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: Purana Qila Hosts the India Biennale\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Purana Qila Hosts the India Biennale | 4 December 2026\nThe concept behind the 8 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 7.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS1",
    "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "22ea7df91c2814bd5623bc028e8dca19",
-    "why": [
-     "T3 highlights vs voice off by up to 1.1s inside the clip"
-    ],
-    "checked": "2026-12-05T09:50+05:30"
+    "why": [],
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -9822,10 +9868,9 @@
     "result": "FAIL",
     "md5": "4a002b563486c547ae6e51c0a27989d2",
     "why": [
-     "T3 highlights vs voice off by up to 1.5s inside the clip",
-     "T2 the clip's audio matches only 60% of its source span (wrong cut/offset?)"
+     "T3 highlights vs voice off by up to 1.5s inside the clip"
     ],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -9879,12 +9924,10 @@
    "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
    "title": "GS-I | Concept – Purana Qila Hosts the India Biennale | 4 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "22ea7df91c2814bd5623bc028e8dca19",
-    "why": [
-     "T3 highlights vs voice off by up to 1.1s inside the clip"
-    ],
-    "checked": "2026-12-05T09:50+05:30"
+    "why": [],
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -10057,7 +10100,7 @@
     "why": [
      "T3 highlights vs voice off by up to 1.5s inside the clip"
     ],
-    "checked": "2026-12-05T09:50+05:30"
+    "checked": "2026-12-05T09:58+05:30"
    }
   },
   {
@@ -10129,12 +10172,10 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "93b4ff8302fd7c738b7b47e3e45ec8cd",
-    "why": [
-     "T3 highlights vs voice off by up to 1.1s inside the clip"
-    ],
-    "checked": "2026-12-05T09:50+05:30"
+    "why": [],
+    "checked": "2026-12-05T09:58+05:30"
    }
   }
  ],
