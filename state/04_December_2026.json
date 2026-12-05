@@ -1325,6 +1325,25 @@
    "time": "2026-12-05T18:05+05:30",
    "boost": "done",
    "yt_in_comment": false
+  },
+  "mains-premiere-5 December 2026": {
+   "platform": "youtube",
+   "status": "done",
+   "id": "d0FLuHiPqrQ",
+   "url": "https://youtu.be/d0FLuHiPqrQ",
+   "time": "2026-12-05T18:20+05:30",
+   "publish_at": "2026-12-05T20:15:00+05:30",
+   "av_check": "PASS",
+   "av_md5": "10d95df2f1cc40141237ef032a39a5fa",
+   "questions": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    9
+   ],
+   "tries": 0
   }
  },
  "links": {
