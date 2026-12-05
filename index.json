@@ -2170,6 +2170,21 @@
    "copied_at": "2026-12-04T22:44+05:30",
    "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-04\\",
    "released_at": "2026-12-05T00:21+00:00"
+  },
+  {
+   "date": "vstore-2026-12-04",
+   "name": "Prep-Rashan_Day_vstore-2026-12-04.zip",
+   "size": 362661749,
+   "md5": "49f07410050048ace73188cf9ad3c40e",
+   "parts": [
+    "vstore-2026-12-04/Prep-Rashan_Day_vstore-2026-12-04.zip.part00",
+    "vstore-2026-12-04/Prep-Rashan_Day_vstore-2026-12-04.zip.part01",
+    "vstore-2026-12-04/Prep-Rashan_Day_vstore-2026-12-04.zip.part02",
+    "vstore-2026-12-04/Prep-Rashan_Day_vstore-2026-12-04.zip.part03"
+   ],
+   "status": "uploaded",
+   "source": "/home/claude/scratch/vstore-2026-12-04",
+   "uploaded_at": "2026-12-05T07:21+05:30"
   }
  ]
 }
