@@ -7595,13 +7595,10 @@
    "answer": "✅ The Concept: (a) Record a reasoned dissent in the report\n🎯 The UPSC Prep-Check: (b) Check legality, give reasons, allow appeal\n🏆 The UPSC Expert: (c) Duty of care – reach, protect and evacuate them",
    "title": "GS-IV | MCQs Explained (3 levels) – Ethics in today's news | 4 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "9a9115eb820e35bab744e8ea0ab9eea2",
-    "why": [
-     "T2 Q57: the clip ends 4.8s before the voice finishes \"ं हो सकते। ये रही answer key. एक ए; दो डी; तीन बी;\"",
-     "T2 the clip's audio matches only 54% of its source span (wrong cut/offset?)"
-    ],
-    "checked": "2026-12-05T09:58+05:30"
+    "why": [],
+    "checked": "2026-12-05T10:04+05:30"
    }
   },
   {
