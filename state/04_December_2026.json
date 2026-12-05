@@ -1322,7 +1322,9 @@
    "url": "https://www.facebook.com/reel/2407224573362597/",
    "at": "2026-12-05T18:06:00+05:30",
    "tries": 0,
-   "time": "2026-12-05T18:05+05:30"
+   "time": "2026-12-05T18:05+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   }
  },
  "links": {
