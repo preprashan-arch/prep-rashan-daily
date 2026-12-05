@@ -274,14 +274,24 @@
    "tries": 0
   },
   "pa0512-yo-1q": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-05T09:23+05:30"
+   "time": "2026-12-05T09:23+05:30",
+   "id": "tb1Qox25SJE",
+   "url": "https://youtu.be/tb1Qox25SJE",
+   "uploaded": "2026-12-05T09:23+05:30",
+   "thumb": "set",
+   "lang": "hi"
   },
   "pa0512-yo-2q": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-05T09:23+05:30"
+   "time": "2026-12-05T09:23+05:30",
+   "id": "xPMb7ab7xvQ",
+   "url": "https://youtu.be/xPMb7ab7xvQ",
+   "uploaded": "2026-12-05T09:23+05:30",
+   "thumb_error": "The authenticated user doesn't have permissions to upload custom thumbnails. This typically means the YouTube channel is not verified. Please verify your channel at https://www.youtube.com/verify to enable custom thumbnails.",
+   "lang": "hi"
   }
  },
  "links": {}
