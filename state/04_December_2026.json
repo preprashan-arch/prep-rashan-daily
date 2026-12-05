@@ -746,17 +746,30 @@
    "yt_in_comment": false
   },
   "d1-yo-066": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-05T10:12+05:30"
+   "time": "2026-12-05T10:13+05:30",
+   "id": "z2IyxWoNXFA",
+   "url": "https://youtu.be/z2IyxWoNXFA",
+   "uploaded": "2026-12-05T10:13+05:30",
+   "thumb": "set",
+   "lang": "hi"
   },
   "d2-yo-068": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-05T10:12+05:30"
+   "time": "2026-12-05T10:13+05:30",
+   "id": "AT50-lEGAMA",
+   "url": "https://youtu.be/AT50-lEGAMA",
+   "uploaded": "2026-12-05T10:13+05:30",
+   "thumb": "set",
+   "scheduled": "2026-12-05T20:55+05:30",
+   "lang": "hi"
   }
  },
  "links": {
-  "YT_MCQ": "https://youtu.be/plHy3S9brpA"
+  "YT_MCQ": "https://youtu.be/plHy3S9brpA",
+  "YT_PPT": "https://youtu.be/z2IyxWoNXFA",
+  "YT_EXP": "https://youtu.be/AT50-lEGAMA"
  }
 }
