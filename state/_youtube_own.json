@@ -4,15 +4,70 @@
  "run": {
   "date": "2026-12-05",
   "started": "2026-12-05T09:24+05:30",
-  "phase": "processing",
+  "phase": "finished",
   "items": 4,
-  "done": [],
+  "done": [
+   {
+    "file": "04_December_2026",
+    "id": "pa0512-yo-1a",
+    "title": "GS-I MCQ Answers (3 levels): Henna – UNESCO intangible heritage | 4 December 2026 #Shorts",
+    "status": "done",
+    "video": "2-x1v7Xn9jU",
+    "url": "https://youtu.be/2-x1v7Xn9jU",
+    "via": "own",
+    "uploaded": "2026-12-05T09:24+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-05T09:24+05:30"
+   },
+   {
+    "file": "04_December_2026",
+    "id": "pa0512-yo-1c",
+    "title": "GS-I Concept: Henna Joins India's UNESCO List | UPSC Prelims | 4 December 2026 #Shorts",
+    "status": "done",
+    "video": "Vc53alTxLJw",
+    "url": "https://youtu.be/Vc53alTxLJw",
+    "via": "own",
+    "uploaded": "2026-12-05T09:24+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-05T09:24+05:30"
+   },
+   {
+    "file": "04_December_2026",
+    "id": "pa0512-yo-2a",
+    "title": "GS-II MCQ Answers (3 levels): India and global institutions | 4 December 2026 #Shorts",
+    "status": "done",
+    "video": "OquPjtCDYO8",
+    "url": "https://youtu.be/OquPjtCDYO8",
+    "via": "own",
+    "uploaded": "2026-12-05T09:24+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-05T09:24+05:30"
+   },
+   {
+    "file": "04_December_2026",
+    "id": "pa0512-yo-2c",
+    "title": "GS-II Concept: India and Global Institutions | UPSC Prelims | 4 December 2026 #Shorts",
+    "status": "done",
+    "video": "hKjW4Dt4P2A",
+    "url": "https://youtu.be/hKjW4Dt4P2A",
+    "via": "own",
+    "uploaded": "2026-12-05T09:24+05:30",
+    "scheduled": "2026-12-05T09:39:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-05T09:24+05:30"
+   }
+  ],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
-  "updated": "2026-12-05T09:25+05:30"
+  "finished": "2026-12-05T09:26+05:30",
+  "updated": "2026-12-05T09:26+05:30"
  },
  "check": {
   "date": "2026-12-05",
