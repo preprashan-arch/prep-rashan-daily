@@ -3,59 +3,15 @@
  "links": {},
  "run": {
   "date": "2026-12-06",
-  "started": "2026-12-06T09:32+05:30",
-  "phase": "finished",
+  "started": "2026-12-06T09:41+05:30",
+  "phase": "staging",
   "items": 3,
-  "done": [
-   {
-    "file": "05_December_2026",
-    "id": "d1-yo-069",
-    "title": "57 UPSC Prelims MCQs in Hindi: Census definition of urban & more | 5 December 2026 | Prep-",
-    "status": "done",
-    "video": "IHDn8GhPqU0",
-    "url": "https://youtu.be/IHDn8GhPqU0",
-    "via": "own",
-    "uploaded": "2026-12-06T09:32+05:30",
-    "thumb": "set",
-    "scheduled": "2026-12-06T10:00+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-06T09:32+05:30"
-   },
-   {
-    "file": "05_December_2026",
-    "id": "pa0612-yo-1q",
-    "title": "IIAS Governance Index – 3-level UPSC Prelims MCQs | GS-II | 5 December 2026 #Shorts",
-    "status": "done",
-    "video": "QMEECEXAXhE",
-    "url": "https://youtu.be/QMEECEXAXhE",
-    "via": "own",
-    "uploaded": "2026-12-06T09:33+05:30",
-    "thumb": "set",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-06T09:33+05:30"
-   },
-   {
-    "file": "05_December_2026",
-    "id": "pa0612-yo-1a",
-    "title": "GS-II MCQ Answers (3 levels): IIAS Governance Index | 5 December 2026 #Shorts",
-    "status": "done",
-    "video": "BXuSPVX7e7o",
-    "url": "https://youtu.be/BXuSPVX7e7o",
-    "via": "own",
-    "uploaded": "2026-12-06T09:33+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-06T09:33+05:30"
-   }
-  ],
+  "done": [],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
-  "finished": "2026-12-06T09:41+05:30",
   "updated": "2026-12-06T09:41+05:30"
  },
  "check": {
