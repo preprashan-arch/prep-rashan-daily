@@ -95,6 +95,14 @@
    "lang": "hi",
    "processing": "succeeded",
    "error": null
+  },
+  "pa0612-te-1q1": {
+   "status": "done",
+   "id": 1835,
+   "url": "https://t.me/Prep_Rashan/1835",
+   "poll": 1836,
+   "time": "2026-12-06T08:02:56+05:30",
+   "tries": 0
   }
  },
  "links": {}
