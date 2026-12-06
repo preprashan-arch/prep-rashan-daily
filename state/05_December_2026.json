@@ -709,14 +709,16 @@
    "error": null
   },
   "d1-yo-068": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-06T12:31+05:30",
    "id": "Kw_6K8-Yw2E",
    "url": "https://youtu.be/Kw_6K8-Yw2E",
    "uploaded": "2026-12-06T12:31+05:30",
    "thumb": "set",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "pa0612-yo-2c": {
    "status": "done",
