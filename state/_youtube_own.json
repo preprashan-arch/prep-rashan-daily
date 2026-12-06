@@ -3,32 +3,16 @@
  "links": {},
  "run": {
   "date": "2026-12-06",
-  "started": "2026-12-06T09:59+05:30",
-  "phase": "finished",
-  "items": 1,
-  "done": [
-   {
-    "file": "05_December_2026",
-    "id": "pa0612-yo-5a",
-    "title": "GS-III MCQ Answers (3 levels): Taxing equity gains | 5 December 2026 #Shorts",
-    "status": "done",
-    "video": "BIu5eV7aAvg",
-    "url": "https://youtu.be/BIu5eV7aAvg",
-    "via": "own",
-    "uploaded": "2026-12-06T09:59+05:30",
-    "scheduled": "2026-12-06T15:02:00+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-06T09:59+05:30"
-   }
-  ],
+  "started": "2026-12-06T10:21+05:30",
+  "phase": "staging",
+  "items": 2,
+  "done": [],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
-  "finished": "2026-12-06T10:00+05:30",
-  "updated": "2026-12-06T10:00+05:30"
+  "updated": "2026-12-06T10:21+05:30"
  },
  "check": {
   "date": "2026-12-06",
