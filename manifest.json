@@ -6246,12 +6246,11 @@
    "answer": "✅ The Concept: (d) For every unit its IT uses, the site draws 1.3 units in all\n🎯 The UPSC Prep-Check: (b) I only\n🏆 The UPSC Expert: (c) I and II only",
    "sync": {
     "result": "FAIL",
-    "md5": "b153b950e7bd0c7bf3648ce691673228",
+    "md5": "e26e77a3dab6e4136497fb8b048efa22",
     "why": [
-     "T2 Q28: the clip ends 2.1s before the voice finishes \"तीन unit और लगती है।\"",
      "T3 highlights vs voice off by up to 2.8s inside the clip"
     ],
-    "checked": "2026-12-06T12:25+05:30"
+    "checked": "2026-12-06T12:34+05:30"
    }
   },
   {
@@ -6437,12 +6436,11 @@
    "title": "GS-III | MCQs Explained (3 levels) – AI investments in India | 5 December 2026",
    "sync": {
     "result": "FAIL",
-    "md5": "b153b950e7bd0c7bf3648ce691673228",
+    "md5": "e26e77a3dab6e4136497fb8b048efa22",
     "why": [
-     "T2 Q28: the clip ends 2.1s before the voice finishes \"तीन unit और लगती है।\"",
      "T3 highlights vs voice off by up to 2.8s inside the clip"
     ],
-    "checked": "2026-12-06T12:25+05:30"
+    "checked": "2026-12-06T12:34+05:30"
    }
   },
   {
@@ -6668,12 +6666,11 @@
    ],
    "sync": {
     "result": "FAIL",
-    "md5": "a0ad7791ee7e2a14bb9e1916ec9d2842",
+    "md5": "8ea49b1ba44c046daf1f58ded07cdf2a",
     "why": [
-     "T2 Q28: the clip ends 2.1s before the voice finishes \"तीन unit और लगती है।\"",
      "T3 highlights vs voice off by up to 2.8s inside the clip"
     ],
-    "checked": "2026-12-06T12:25+05:30"
+    "checked": "2026-12-06T12:34+05:30"
    }
   },
   {
@@ -9100,7 +9097,13 @@
    "cover": "pa0612-in-7c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/pa0612-in-7c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-III MCQ: Four New MACS Wheat Varieties for a Warming Climate\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – Four New MACS Wheat Varieties for a Warming Climate | 5 December 2026\nThe concept behind the 6 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 33.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS3",
-   "next_tag": "Next Question Tests your Knowledge on NVS-03 and NavIC at 8 PM"
+   "next_tag": "Next Question Tests your Knowledge on NVS-03 and NavIC at 8 PM",
+   "sync": {
+    "result": "PASS",
+    "md5": "26b43b006276f9c2370662fa44019186",
+    "why": [],
+    "checked": "2026-12-06T12:34+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -9281,7 +9284,13 @@
    ],
    "caption": "💡 The concept behind the GS-III MCQ: Four New MACS Wheat Varieties for a Warming Climate\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – Four New MACS Wheat Varieties for a Warming Climate | 5 December 2026\nThe concept behind the 6 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 33.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on NVS-03 and NavIC at 8 PM",
-   "title": "GS-III | Concept – Four New MACS Wheat Varieties for a Warming Climate | 5 December 2026"
+   "title": "GS-III | Concept – Four New MACS Wheat Varieties for a Warming Climate | 5 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "26b43b006276f9c2370662fa44019186",
+    "why": [],
+    "checked": "2026-12-06T12:34+05:30"
+   }
   },
   {
    "kind": "photo",
@@ -9521,7 +9530,13 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "80bef0526ed33aa2e1c05895668fda5a",
+    "why": [],
+    "checked": "2026-12-06T12:34+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -9640,7 +9655,13 @@
    "cover": "pa0612-in-8c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/pa0612-in-8c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-III MCQ: NVS-03 Restores NavIC\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – NVS-03 Restores NavIC | 5 December 2026\nThe concept behind the 8 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 35.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS3",
-   "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan"
+   "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
+   "sync": {
+    "result": "PASS",
+    "md5": "ac4925e8a9a2d9d43bcac3bd27c30258",
+    "why": [],
+    "checked": "2026-12-06T12:34+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -9821,7 +9842,13 @@
    ],
    "caption": "💡 The concept behind the GS-III MCQ: NVS-03 Restores NavIC\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – NVS-03 Restores NavIC | 5 December 2026\nThe concept behind the 8 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 35.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
-   "title": "GS-III | Concept – NVS-03 Restores NavIC | 5 December 2026"
+   "title": "GS-III | Concept – NVS-03 Restores NavIC | 5 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "ac4925e8a9a2d9d43bcac3bd27c30258",
+    "why": [],
+    "checked": "2026-12-06T12:34+05:30"
+   }
   },
   {
    "kind": "photo",
@@ -10061,7 +10088,13 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "3b3584348a07fd6898511edc2c85632d",
+    "why": [],
+    "checked": "2026-12-06T12:34+05:30"
+   }
   },
   {
    "platform": "telegram",
