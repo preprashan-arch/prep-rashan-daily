@@ -802,7 +802,9 @@
    "id": "18122101232078301",
    "url": "https://www.instagram.com/reel/DgmRTxOBbmj/",
    "time": "2026-12-06T12:32:15+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0612-in-3a": {
    "status": "done",
