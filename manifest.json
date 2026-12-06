@@ -14483,12 +14483,10 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "129da93e16e6ecbf1aa0535605b2e887",
-    "why": [
-     "T3 line missing in the voice: \"साठ point एक तीन kilometre barrier,\""
-    ],
-    "checked": "2026-12-07T01:36+05:30"
+    "why": [],
+    "checked": "2026-12-07T02:45+05:30"
    }
   },
   {
