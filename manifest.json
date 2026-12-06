@@ -1756,7 +1756,17 @@
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/Daily_Current_Affairs_-_Rashan_05_December_2026_PPT_Video_Hindi_Captions.srt",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/thumb_ppt.jpg",
    "v51": true,
-   "v51_publish": "05:30"
+   "v51_publish": "05:30",
+   "sync": {
+    "result": "FAIL",
+    "md5": "8b5f125f13d7e80a4c335dc464e9beb4",
+    "why": [
+     "T0 MISSING voice 562.3s: \"दो हज़ार पच्चीस छब्बीस में बारह States ने महिलाओं को लगभग बिना शर्त ca\" (heard 11%)",
+     "T0 MISSING voice 3623.3s: \"एक सौ ग्यारह point सात पाँच° E, यानी NVS zero three position।\" (heard 39%)",
+     "T0 MISSING voice 4534.0s: \"बारह point पाँच percent, दस, सात point पाँच, पाँच percent का ladder,\" (heard 41%)"
+    ],
+    "checked": "2026-12-06T09:28+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -2318,7 +2328,13 @@
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/Daily_Current_Affairs_-_Rashan_05_December_2026_MCQs_Video_Hindi_Captions.srt",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/thumb_d1.jpg",
    "v51": true,
-   "v51_publish": "10:00"
+   "v51_publish": "10:00",
+   "sync": {
+    "result": "PASS",
+    "md5": "07b27b75d099834a72ef082289073bf8",
+    "why": [],
+    "checked": "2026-12-06T09:28+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -2940,10 +2956,14 @@
    "v51": true,
    "v51_publish": "20:55",
    "sync": {
-    "result": "PASS",
+    "result": "FAIL",
     "md5": "a8e1543a5e93e4950175231340b10b5c",
-    "why": [],
-    "checked": "2026-12-06T08:35+05:30"
+    "why": [
+     "T0 MISSING voice 515.7s: \"और इस बार हमें वो चुनने हैं जो सही नहीं हैं। सही जवाब है ऑप्शन डी,\" (heard 0%)",
+     "T0 MISSING voice 1399.5s: \"सही जवाब है ऑप्शन बी। Repo बढ़ने से loans महँगे होते हैं,\" (heard 14%)",
+     "T0 MISSING voice 2168.2s: \"यानी सवाल capital gains tax के पीछे के concept पर है,\" (heard 48%)"
+    ],
+    "checked": "2026-12-06T09:28+05:30"
    }
   },
   {
