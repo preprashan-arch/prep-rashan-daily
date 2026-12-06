@@ -14225,12 +14225,10 @@
    "next_tag": "Next Question Tests your Knowledge on World AIDS Day – India's HIV response at 8 AM",
    "title": "GS-I | Concept – Kalpasar | Weekly revision – 30 November 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "b56bd86697dbb3dc16bc277f44dcd549",
-    "why": [
-     "T3 line missing in the voice: \"साठ point एक तीन kilometre barrier,\""
-    ],
-    "checked": "2026-12-07T01:36+05:30"
+    "why": [],
+    "checked": "2026-12-07T02:45+05:30"
    }
   },
   {
