@@ -11694,12 +11694,10 @@
    "preban": true,
    "q_spans": null,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "90cb687aca64feb5d139749d11454bfd",
-    "why": [
-     "T2 Q48: the clip ends 0.3s before the voice finishes \"nternal discussions. तो ये थे आज के अड़तालीस सवाल।\""
-    ],
-    "checked": "2026-12-07T01:13+05:30"
+    "why": [],
+    "checked": "2026-12-07T03:27+05:30"
    }
   },
   {
