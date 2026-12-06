@@ -6745,12 +6745,10 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "909d1d616040a4de337e2e2569af3e03",
-    "why": [
-     "T3 line missing in the voice: \"तीन point दो billion dollar, यानी cost of एक सौ MW centre।\""
-    ],
-    "checked": "2026-12-06T12:25+05:30"
+    "why": [],
+    "checked": "2026-12-06T12:30+05:30"
    }
   },
   {
