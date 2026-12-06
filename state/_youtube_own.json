@@ -4,15 +4,44 @@
  "run": {
   "date": "2026-12-06",
   "started": "2026-12-06T12:30+05:30",
-  "phase": "processing",
+  "phase": "finished",
   "items": 2,
-  "done": [],
+  "done": [
+   {
+    "file": "05_December_2026",
+    "id": "d1-yo-068",
+    "title": "5 December 2026 Current Affairs in Hindi: Indonesia on the Map, Arrow-4 & more | UPSC | Pr",
+    "status": "done",
+    "video": "Kw_6K8-Yw2E",
+    "url": "https://youtu.be/Kw_6K8-Yw2E",
+    "via": "own",
+    "uploaded": "2026-12-06T12:31+05:30",
+    "thumb": "set",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-06T12:31+05:30"
+   },
+   {
+    "file": "05_December_2026",
+    "id": "pa0612-yo-2c",
+    "title": "GS-III Concept: AI Investments in India | UPSC Prelims | 5 December 2026 #Shorts",
+    "status": "done",
+    "video": "o30C-_OJ3Rs",
+    "url": "https://youtu.be/o30C-_OJ3Rs",
+    "via": "own",
+    "uploaded": "2026-12-06T12:31+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-06T12:31+05:30"
+   }
+  ],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
-  "updated": "2026-12-06T12:44+05:30"
+  "finished": "2026-12-06T12:45+05:30",
+  "updated": "2026-12-06T12:45+05:30"
  },
  "check": {
   "date": "2026-12-06",
