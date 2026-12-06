@@ -4,15 +4,46 @@
  "run": {
   "date": "2026-12-06",
   "started": "2026-12-06T09:42+05:30",
-  "phase": "processing",
+  "phase": "finished",
   "items": 2,
-  "done": [],
+  "done": [
+   {
+    "file": "05_December_2026",
+    "id": "pa0612-yo-5q",
+    "title": "Taxing equity gains – 3-level UPSC Prelims MCQs | GS-III | 5 December 2026 #Shorts",
+    "status": "done",
+    "video": "G8-IoHYDYtI",
+    "url": "https://youtu.be/G8-IoHYDYtI",
+    "via": "own",
+    "uploaded": "2026-12-06T09:43+05:30",
+    "thumb": "set",
+    "scheduled": "2026-12-06T14:08:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-06T09:43+05:30"
+   },
+   {
+    "file": "05_December_2026",
+    "id": "pa0612-yo-5c",
+    "title": "GS-III Concept: Taxing Equity Gains | UPSC Prelims | 5 December 2026 #Shorts",
+    "status": "done",
+    "video": "K7i0sh0ETCY",
+    "url": "https://youtu.be/K7i0sh0ETCY",
+    "via": "own",
+    "uploaded": "2026-12-06T09:43+05:30",
+    "scheduled": "2026-12-06T15:35:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-06T09:43+05:30"
+   }
+  ],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
-  "updated": "2026-12-06T09:43+05:30"
+  "finished": "2026-12-06T09:44+05:30",
+  "updated": "2026-12-06T09:44+05:30"
  },
  "check": {
   "date": "2026-12-06",
