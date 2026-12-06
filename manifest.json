@@ -10842,12 +10842,10 @@
    "preban": true,
    "q_spans": null,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "4a8361a0c82b1b975a889ae6462e4182",
-    "why": [
-     "T2 Q57: the clip ends 2.2s before the voice finishes \" growing small towns. तो ये थे आज के सत्तावन सवाल।\""
-    ],
-    "checked": "2026-12-07T01:13+05:30"
+    "why": [],
+    "checked": "2026-12-07T03:27+05:30"
    }
   },
   {
