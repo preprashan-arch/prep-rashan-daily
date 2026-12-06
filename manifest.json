@@ -17459,16 +17459,10 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "8ac8e3eca44a0dce70f1733338811e29",
-    "why": [
-     "T3 highlights vs voice off by up to 2.2s inside the clip",
-     "T5 ROBOTIC – name heard wrongly: \"Concept\" – heard \"content\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-07T01:13+05:30",
-    "names": [
-     "Concept"
-    ]
+    "why": [],
+    "checked": "2026-12-07T02:42+05:30"
    }
   },
   {
