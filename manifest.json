@@ -14409,15 +14409,10 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "fc16440ad170b5ba79efb6002476b78b",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Concept\" – heard \"kilometer\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-07T01:13+05:30",
-    "names": [
-     "Concept"
-    ]
+    "why": [],
+    "checked": "2026-12-07T02:43+05:30"
    }
   },
   {
