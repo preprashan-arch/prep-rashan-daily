@@ -11049,17 +11049,10 @@
    "preban": true,
    "q_spans": null,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "03895ad5226cb13158c0e4d2fa5b576e",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Ijill\" – heard \"all\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
-     "T5 ROBOTIC – name heard wrongly: \"Kediet\" – heard \"kediat\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-07T01:13+05:30",
-    "names": [
-     "Ijill",
-     "Kediet"
-    ]
+    "why": [],
+    "checked": "2026-12-07T03:28+05:30"
    }
   },
   {
