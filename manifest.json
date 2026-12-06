@@ -15186,15 +15186,10 @@
    "answer": "✅ The Concept: (a) The effect of rising prices\n🎯 The UPSC Prep-Check: (c) II and III only\n🏆 The UPSC Expert: (d) All four",
    "title": "GS-III | MCQs Explained (3 levels) – Crisil's GDP forecast | Weekly revision – 2 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "2dfe9dbef8163e58dc3c8273d680d687",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Crisil\" – heard \"krizil\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-07T01:13+05:30",
-    "names": [
-     "Crisil"
-    ]
+    "why": [],
+    "checked": "2026-12-07T03:27+05:30"
    }
   },
   {
