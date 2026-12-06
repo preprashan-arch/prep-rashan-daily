@@ -1102,7 +1102,9 @@
    "id": "1465479556641770_122115776985531280",
    "url": "https://www.facebook.com/122107782309531280/posts/122115776985531280",
    "time": "2026-12-06T15:38:00+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0612-in-5c": {
    "status": "done",
