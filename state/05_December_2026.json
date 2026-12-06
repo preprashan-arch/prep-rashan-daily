@@ -1312,7 +1312,9 @@
     6,
     9
    ],
-   "tries": 0
+   "tries": 0,
+   "premiere": "set",
+   "premiere_at": "2026-12-06T18:35+05:30"
   },
   "live-promo-2026-12-06-te": {
    "status": "done",
