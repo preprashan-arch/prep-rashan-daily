@@ -287,7 +287,8 @@
    "processing": "succeeded",
    "error": null,
    "playlist": "added",
-   "tries": 0
+   "tries": 0,
+   "captions": "added"
   },
   "pa0612-yo-1q": {
    "status": "done",
