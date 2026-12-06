@@ -4,15 +4,46 @@
  "run": {
   "date": "2026-12-06",
   "started": "2026-12-06T10:21+05:30",
-  "phase": "processing",
+  "phase": "finished",
   "items": 2,
-  "done": [],
+  "done": [
+   {
+    "file": "05_December_2026",
+    "id": "pa0612-yo-6q",
+    "title": "High-Level Committee on Banking – 3-level UPSC Prelims MCQs | GS-III | 5 December 2026 #Sh",
+    "status": "done",
+    "video": "Z0cOghiMTHA",
+    "url": "https://youtu.be/Z0cOghiMTHA",
+    "via": "own",
+    "uploaded": "2026-12-06T10:21+05:30",
+    "thumb": "set",
+    "scheduled": "2026-12-06T16:10:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-06T10:21+05:30"
+   },
+   {
+    "file": "05_December_2026",
+    "id": "pa0612-yo-6a",
+    "title": "GS-III MCQ Answers (3 levels): High-Level Committee on Banking | 5 December 2026 #Shorts",
+    "status": "done",
+    "video": "1Lf9GMq__Lk",
+    "url": "https://youtu.be/1Lf9GMq__Lk",
+    "via": "own",
+    "uploaded": "2026-12-06T10:21+05:30",
+    "scheduled": "2026-12-06T17:05:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-06T10:21+05:30"
+   }
+  ],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
-  "updated": "2026-12-06T10:21+05:30"
+  "finished": "2026-12-06T10:22+05:30",
+  "updated": "2026-12-06T10:22+05:30"
  },
  "check": {
   "date": "2026-12-06",
