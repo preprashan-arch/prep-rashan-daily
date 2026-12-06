@@ -3054,14 +3054,10 @@
    "v51": true,
    "v51_publish": "20:55",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "a8e1543a5e93e4950175231340b10b5c",
-    "why": [
-     "T0 MISSING voice 515.7s: \"और इस बार हमें वो चुनने हैं जो सही नहीं हैं। सही जवाब है ऑप्शन डी,\" (heard 0%)",
-     "T0 MISSING voice 1399.5s: \"सही जवाब है ऑप्शन बी। Repo बढ़ने से loans महँगे होते हैं,\" (heard 14%)",
-     "T0 MISSING voice 2168.2s: \"यानी सवाल capital gains tax के पीछे के concept पर है,\" (heard 48%)"
-    ],
-    "checked": "2026-12-06T12:25+05:30"
+    "why": [],
+    "checked": "2026-12-06T12:30+05:30"
    }
   },
   {
