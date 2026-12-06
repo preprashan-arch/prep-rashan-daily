@@ -8132,12 +8132,10 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "3b766a587274cb0756ff494a58b412f9",
-    "why": [
-     "T3 Q34: line missing in the voice: \"यानी सवाल capital gains tax के पीछे के concept पर है,\""
-    ],
-    "checked": "2026-12-06T09:42+05:30"
+    "why": [],
+    "checked": "2026-12-06T09:58+05:30"
    }
   },
   {
