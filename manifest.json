@@ -31,7 +31,7 @@
      "name": "01_Prep-Rashan_Weekly_Revision_GS-4_30_November-5_December_2026_Daily_Current_Affairs-Rashan.pdf"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 13,
    "id": "c4-te-01",
    "paper": "GS-4",
@@ -57,7 +57,7 @@
      "name": "02_Prep-Rashan_Weekly_Revision_GS-4_30_November-5_December_2026_Info-Rashan_1-Topic-in-1-Page.pdf"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 13,
    "id": "c4-te-02",
    "paper": "GS-4",
@@ -83,7 +83,7 @@
      "name": "03_Prep-Rashan_Weekly_Revision_GS-4_30_November-5_December_2026_MCQs.pdf"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 13,
    "id": "c4-te-03",
    "paper": "GS-4",
@@ -109,7 +109,7 @@
      "name": "04_Prep-Rashan_Weekly_Revision_GS-4_30_November-5_December_2026_MCQ_Explanations.pdf"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 13,
    "id": "c4-te-04",
    "paper": "GS-4",
@@ -135,7 +135,7 @@
      "name": "05_Prep-Rashan_Weekly_Revision_GS-4_30_November-5_December_2026_PPT.zip"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 13,
    "id": "c4-te-05",
    "paper": "GS-4",
@@ -161,7 +161,7 @@
      "name": "06_Prep-Rashan_Weekly_Revision_GS-4_30_November-5_December_2026_Flash_Cards_Day-1_MCQs.zip"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 13,
    "id": "c4-te-06",
    "paper": "GS-4",
@@ -187,7 +187,7 @@
      "name": "07_Prep-Rashan_Weekly_Revision_GS-4_30_November-5_December_2026_Flash_Cards_Day-2_MCQs_and_Explanations.zip"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 13,
    "id": "c4-te-07",
    "paper": "GS-4",
@@ -213,7 +213,7 @@
      "name": "08_Prep-Rashan_Weekly_Revision_GS-4_30_November-5_December_2026_PPT_PDF.pdf"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 13,
    "id": "c4-te-08",
    "paper": "GS-4",
@@ -239,7 +239,7 @@
      "name": "09_Prep-Rashan_Weekly_Revision_GS-4_30_November-5_December_2026_Flash_Cards_Day-1_MCQs_PDF.pdf"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 13,
    "id": "c4-te-09",
    "paper": "GS-4",
@@ -265,7 +265,7 @@
      "name": "10_Prep-Rashan_Weekly_Revision_GS-4_30_November-5_December_2026_Flash_Cards_Day-2_MCQs_and_Explanations_PDF.pdf"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 13,
    "id": "c4-te-10",
    "paper": "GS-4",
@@ -291,7 +291,7 @@
      "name": "20_Prep-Rashan_Weekly_Revision_GS-4_30_November-5_December_2026_Concept_Images.pdf"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 13,
    "id": "c4-te-11",
    "paper": "GS-4",
@@ -317,7 +317,7 @@
      "name": "20_Prep-Rashan_Weekly_Revision_GS-4_30_November-5_December_2026_Concept_Images_HD.zip"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 13,
    "id": "c4-te-12",
    "paper": "GS-4",
@@ -369,7 +369,7 @@
      "name": "car_GS-4_04.jpg"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 18,
    "id": "c4-fa-14",
    "paper": "GS-4",
@@ -475,7 +475,7 @@
      "name": "deck_GS-4_ppt_10.jpg"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 18,
    "id": "c4-fa-16",
    "paper": "GS-4",
@@ -581,7 +581,7 @@
      "name": "deck_GS-4_d1_10.jpg"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 18,
    "id": "c4-fa-18",
    "paper": "GS-4",
@@ -687,7 +687,7 @@
      "name": "deck_GS-4_d2_10.jpg"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 18,
    "id": "c4-fa-20",
    "paper": "GS-4",
@@ -717,7 +717,7 @@
    "cover": "weekly_rev_cover_GS-4.jpg",
    "ig_cover": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/Compilation_Weekly_GS-4_30-05_December_2026/weekly_rev_cover_GS-4.jpg",
-   "day": 0,
+   "day": 1,
    "id": "c4-in-21",
    "paper": "GS-4",
    "needs_links": true,
@@ -743,7 +743,7 @@
     }
    ],
    "slot": 19,
-   "day": 0,
+   "day": 1,
    "id": "c4-fa-22",
    "paper": "GS-4",
    "needs_links": true,
@@ -791,7 +791,7 @@
    ],
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/v/Weekly_30-05_December_2026/11_Prep-Rashan_Weekly_Revision_GS-4_30_November-5_December_2026_PPT_Video_Thumbnail.jpg",
    "slot": 13,
-   "day": 0,
+   "day": 1,
    "id": "c4-yo-23",
    "paper": "GS-4",
    "needs_links": false
@@ -838,7 +838,7 @@
    ],
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/v/Weekly_30-05_December_2026/12_Prep-Rashan_Weekly_Revision_GS-4_30_November-5_December_2026_MCQs_Video_Thumbnail.jpg",
    "slot": 13,
-   "day": 0,
+   "day": 1,
    "id": "c4-yo-24",
    "paper": "GS-4",
    "needs_links": false
@@ -885,7 +885,7 @@
    ],
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/v/Weekly_30-05_December_2026/13_Prep-Rashan_Weekly_Revision_GS-4_30_November-5_December_2026_MCQs_and_Explanations_Video_Thumbnail.jpg",
    "slot": 13,
-   "day": 0,
+   "day": 1,
    "id": "c4-yo-25",
    "paper": "GS-4",
    "needs_links": false
@@ -932,7 +932,7 @@
    ],
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/v/Weekly_30-05_December_2026/21_Prep-Rashan_Weekly_Revision_GS-4_30_November-5_December_2026_Narrated_Concepts_Video_Thumbnail.jpg",
    "slot": 13,
-   "day": 0,
+   "day": 1,
    "id": "c4-yo-26",
    "paper": "GS-4",
    "needs_links": false
