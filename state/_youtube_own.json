@@ -2,19 +2,17 @@
  "posts": {},
  "links": {},
  "run": {
-  "date": "2026-12-05",
-  "started": "2026-12-05T12:51+05:30",
-  "phase": "finished",
-  "items": 0,
+  "date": "2026-12-06",
+  "started": "2026-12-06T07:46+05:30",
+  "phase": "staging",
+  "items": 8,
   "done": [],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
-  "mode": "midday",
-  "finished": "2026-12-05T12:51+05:30",
-  "note": "nothing to upload today",
-  "updated": "2026-12-05T12:51+05:30"
+  "mode": "morning",
+  "updated": "2026-12-06T07:46+05:30"
  },
  "check": {
   "date": "2026-12-06",
