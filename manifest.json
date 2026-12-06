@@ -16492,15 +16492,10 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "8a837ecb47fbf77236ff1e2f3b033984",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Kediet\" – heard \"kediat\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-07T03:24+05:30",
-    "names": [
-     "Kediet"
-    ]
+    "why": [],
+    "checked": "2026-12-07T03:28+05:30"
    }
   },
   {
