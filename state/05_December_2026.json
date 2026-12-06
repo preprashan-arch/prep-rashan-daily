@@ -917,7 +917,9 @@
    "id": "1233442155678512",
    "url": "https://www.facebook.com/reel/1233442155678512/",
    "time": "2026-12-06T13:12:00+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0612-in-4a": {
    "status": "done",
