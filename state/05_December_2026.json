@@ -417,7 +417,9 @@
    "id": "18018710435966569",
    "url": "https://www.instagram.com/reel/Dgl-eBJIU4v/",
    "time": "2026-12-06T09:47:35+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0612-in-1a": {
    "status": "done",
