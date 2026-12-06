@@ -1,0 +1,674 @@
+{
+ "edition": "5 December 2026",
+ "file": "05_December_2026",
+ "date": "6 December 2026",
+ "items": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "topic": "urban",
+   "case": false,
+   "q": "Why do official estimates of India's urban population differ so widely from estimates based on built-up area? Explain.",
+   "decode": {
+    "directive": "Why … explain – give the reasons for the gap",
+    "demands": [
+     "1. Why the official and built-up-area estimates differ"
+    ],
+    "limiters": "India; urban population; official vs built-up-area measures",
+    "skeleton": "Intro: the two numbers → Body: reasons for the gap → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The 2011 Census counted 31.2% of Indians as urban, while a satellite-based estimate put the share at 63% in 2015. The gap comes from what each method counts."
+    ],
+    [
+     "Why the estimates differ",
+     "• Legal status: statutory towns need a municipal body; many large villages have none.\n• Fixed tests: a census town needs 5,000 people, 400 persons per sq km and 75% of male main workers outside farming.\n• The work test counts men only, so women and marginal workers in non-farm jobs are missed.\n• Satellites see dense, built-up land whatever its administrative label, including peri-urban belts."
+    ],
+    [
+     "Conclusion",
+     "A technical review of the tests, checked with satellite and ground data, can show India's real urban footprint while keeping the Census comparable."
+    ]
+   ],
+   "check": [
+    "The demand – reasons for the gap – answered",
+    "Evidence: 31.2% vs 63%, census town tests",
+    "Women's work point",
+    "Balanced conclusion"
+   ],
+   "narr": {
+    "q": "पहला question, GS paper एक से, दस marks का, एक सौ पचास words. Why do official estimates of India urban population differ so widely from estimates based on built up area? Explain.",
+    "decode": "इस question को decode करते हैं। Directive है why और explain, यानी कारण बताने हैं कि official आँकड़े और built up area वाले आँकड़े इतने अलग क्यों हैं। एक ही demand है, gap के कारण।",
+    "a": [
+     "Introduction में दोनों आँकड़े रखते हैं। दो हज़ार ग्यारह के Census ने इकतीस point दो percent लोगों को urban गिना, जबकि satellite से दो हज़ार पंद्रह में यह हिस्सा तिरसठ percent दिखा। फ़र्क इस बात से आता है कि हर तरीका क्या गिनता है।",
+     "Body में कारण हैं। Statutory town के लिए municipal body चाहिए, और बहुत से बड़े गाँवों में वो नहीं है। Census town के लिए पाँच हज़ार लोग, हर square kilometre में चार सौ लोग, और पचहत्तर percent male main workers खेती से बाहर चाहिए। यह test सिर्फ़ पुरुषों को गिनता है, इसलिए non farm काम करने वाली महिलाएँ छूट जाती हैं। Satellite घनी बसी ज़मीन देखता है, चाहे उसका administrative label कुछ भी हो।",
+     "Conclusion में बात पूरी होती है। Tests का technical review, satellite और ground data के साथ, India का असली urban फैलाव दिखा सकता है, और Census की तुलना भी बनी रहेगी।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Gap के कारण साफ़ आए या नहीं। इकतीस point दो और तिरसठ percent, census town के tests और महिलाओं के काम वाला point आया या नहीं।"
+   },
+   "word_count": 113
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "topic": "indonesia",
+   "case": false,
+   "q": "Narrow sea passages shape both trade and strategy in the Indo-Pacific. Examine with reference to the straits around the Indonesian archipelago.",
+   "decode": {
+    "directive": "Examine – probe the statement with evidence and reach a view",
+    "demands": [
+     "1. How the straits shape trade",
+     "2. How they shape strategy, including India's"
+    ],
+    "limiters": "Indo-Pacific; straits around the Indonesian archipelago",
+    "skeleton": "Intro: location of the archipelago → Body: (a) the straits (b) trade (c) strategy and India → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Indonesia is an equatorial archipelago between the Indian and Pacific Oceans and between Asia and Australia. Its straits are the gates through which much of Asia's sea trade must pass."
+    ],
+    [
+     "The straits",
+     "• Malacca, between Sumatra and the Malay Peninsula, links the Andaman Sea to the South China Sea.\n• Sunda separates Sumatra and Java; Lombok separates Bali and Lombok; Makassar separates Borneo and Sulawesi."
+    ],
+    [
+     "How they shape trade",
+     "• They are the shortest routes between the Indian and Pacific Oceans.\n• Any closure forces longer, costlier voyages through other straits.\n• Port cities grow along them as transit and service hubs."
+    ],
+    [
+     "How they shape strategy",
+     "• Chokepoints give leverage to whoever can watch or block them.\n• India's Great Nicobar lies near the western entrance of Malacca, across the Six Degree Channel.\n• This lets India support maritime security in the eastern Indian Ocean and work with Indonesia on patrols."
+    ],
+    [
+     "Conclusion",
+     "Geography makes these straits both trade arteries and strategic levers; cooperative security with littoral States keeps them open for all."
+    ]
+   ],
+   "check": [
+    "Both demands – trade and strategy – examined",
+    "Evidence: Malacca, Sunda, Lombok, Makassar, Six Degree Channel",
+    "India's angle through Great Nicobar",
+    "Cooperative conclusion"
+   ],
+   "narr": {
+    "q": "दूसरा question, GS paper एक से, पंद्रह marks का, दो सौ पचास words. Narrow sea passages shape both trade and strategy in the Indo Pacific. Examine with reference to the straits around the Indonesian archipelago.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी evidence के साथ statement को परखना है। दो demands हैं, straits trade को कैसे shape करते हैं, और India समेत strategy को कैसे shape करते हैं।",
+    "a": [
+     "Introduction में location बताते हैं। Indonesia Indian और Pacific Oceans के बीच, और Asia और Australia के बीच एक equatorial archipelago है। इसके straits वो दरवाज़े हैं जिनसे Asia का बहुत सा समुद्री trade गुज़रता है।",
+     "पहली sub heading में straits हैं। मलक्का, सुमात्रा और Malay Peninsula के बीच है और Andaman Sea को South China Sea से जोड़ता है। सुंडा, सुमात्रा और जावा को अलग करता है, लोम्बोक, बाली और लोम्बोक को, और मकस्सर, बोर्नियो और सुलावेसी को।",
+     "दूसरी sub heading में trade है। ये दोनों oceans के बीच सबसे छोटे रास्ते हैं। कोई strait बंद हुआ तो जहाज़ों को लंबे और महँगे रास्ते लेने पड़ते हैं, और इनके किनारे port cities transit hubs बनती हैं।",
+     "तीसरी sub heading में strategy है। Chokepoints उसे ताक़त देते हैं जो इन पर नज़र रख सके। India का Great निकोबार, Six Degree Channel के पार, मलक्का के western entrance के पास है, जिससे India eastern Indian Ocean में maritime security और Indonesia के साथ patrols में मदद कर सकता है।",
+     "Conclusion में बात पूरी होती है। भूगोल इन straits को trade की नसें और strategy के lever दोनों बनाता है, और किनारे वाले देशों के साथ मिलकर security इन्हें सबके लिए खुला रखती है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Trade और strategy, दोनों demands examine हुईं या नहीं। चारों straits और Six Degree Channel का evidence आया या नहीं, और India का angle दिखा या नहीं।"
+   },
+   "word_count": 153
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "welfare",
+   "case": false,
+   "q": "Should welfare in India be judged by the money spent or by the deprivation it prevents and the choices it makes possible? Discuss with reference to the Directive Principles and recent cash transfer schemes.",
+   "decode": {
+    "directive": "Discuss – argue both ways and reach a view",
+    "demands": [
+     "1. Limits of judging welfare by spending",
+     "2. The case for judging by deprivation prevented and choices enabled",
+     "3. Link with the Directive Principles and cash transfers"
+    ],
+    "limiters": "India; Directive Principles; cash transfers",
+    "skeleton": "Intro: scale of cash transfers → Body: (a) constitutional base (b) why spending is a poor yardstick (c) a capability yardstick → Way forward → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "In 2025–26, 12 States budgeted about ₹1.68 lakh crore – roughly 0.5% of GDP – for largely unconditional cash transfers to women. Such sums invite the question of what welfare should achieve."
+    ],
+    [
+     "Constitutional base",
+     "• Article 38 asks the State to minimise inequalities; Article 41 links public assistance in old age and sickness to the State's capacity; Article 47 makes nutrition and public health primary duties.\n• Together they cover both protection and opportunity."
+    ],
+    [
+     "Why spending is a poor yardstick",
+     "• Accounts are scattered; Major Head 2235 shows only part of welfare spending.\n• A dashboard can count payments but miss eligible people who never enrolled.\n• An entitlement delivered, such as 5 kg of grain under the NFSA, is not the same as good nutrition."
+    ],
+    [
+     "A better yardstick",
+     "• Amartya Sen's capability approach asks what people can actually do or become.\n• The idea of yogakshema joins security today with the ability to acquire what one needs.\n• For a cash transfer to women, ask whether she controls the account and can travel independently."
+    ],
+    [
+     "Way forward",
+     "• Give each scheme a measurable purpose.\n• Publish comparable welfare accounts.\n• Pair beneficiary data with surveys and social audits."
+    ],
+    [
+     "Conclusion",
+     "Spending shows effort; welfare is proved by the deprivation prevented and the choices it opens."
+    ]
+   ],
+   "check": [
+    "All three demands answered",
+    "Evidence: ₹1.68 lakh crore, 12 States, Articles 38, 41, 47, NFSA",
+    "Capability approach used",
+    "Measurable way forward"
+   ],
+   "narr": {
+    "q": "तीसरा question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. Should welfare in India be judged by the money spent or by the deprivation it prevents and the choices it makes possible? Discuss with reference to the Directive Principles and recent cash transfer schemes.",
+    "decode": "इस question को decode करते हैं। Directive है discuss, यानी दोनों तरफ़ के arguments देकर राय बनानी है। तीन demands हैं, ख़र्च से welfare नापने की सीमाएँ, deprivation और choices से नापने का case, और Directive Principles और cash transfers से जोड़ना।",
+    "a": [
+     "Introduction में scale बताते हैं। दो हज़ार पच्चीस छब्बीस में बारह States ने महिलाओं को लगभग बिना शर्त cash देने के लिए लगभग एक point छह आठ लाख crore रुपये रखे, यानी GDP का लगभग शून्य point पाँच percent। इतनी बड़ी राशि यह सवाल उठाती है कि welfare से क्या हासिल होना चाहिए।",
+     "पहली sub heading में constitutional base है। Article अड़तीस inequality कम करने को कहता है, Article इकतालीस बुढ़ापे और बीमारी में public assistance को State की capacity से जोड़ता है, और Article सैंतालीस nutrition और public health को primary duty बनाता है। यानी protection और opportunity दोनों।",
+     "दूसरी sub heading में बताते हैं कि ख़र्च अच्छा पैमाना क्यों नहीं। Accounts बिखरे हैं, Major Head दो हज़ार दो सौ पैंतीस सिर्फ़ एक हिस्सा दिखाता है। Dashboard payments गिन सकता है पर छूटे हुए हक़दार नहीं। और NFSA का पाँच kilo अनाज मिलना अपने आप में अच्छा पोषण नहीं है।",
+     "तीसरी sub heading में बेहतर पैमाना है। अमर्त्य सेन का capability approach पूछता है कि लोग असल में क्या कर या बन सकते हैं। योगक्षेम का idea आज की security और ज़रूरत पाने की क्षमता को जोड़ता है। महिला को cash मिले तो देखें कि account उसके control में है या नहीं, और वो अकेले आ जा सकती है या नहीं।",
+     "Way forward में हर scheme का measurable मक़सद, comparable welfare accounts, और beneficiary data के साथ surveys और social audits।",
+     "Conclusion में बात पूरी होती है। ख़र्च मेहनत दिखाता है, पर welfare इससे साबित होता है कि कौन सी कमी रुकी और कौन से रास्ते खुले।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands पूरी हुईं या नहीं। एक point छह आठ लाख crore, Articles अड़तीस, इकतालीस, सैंतालीस और NFSA जैसे evidence आए या नहीं, और capability approach का इस्तेमाल हुआ या नहीं।"
+   },
+   "word_count": 189
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "assam",
+   "case": false,
+   "q": "Section 6A of the Citizenship Act, 1955 reflects a political settlement as much as a legal rule. Comment.",
+   "decode": {
+    "directive": "Comment – give an opinion backed by evidence",
+    "demands": [
+     "1. How Section 6A embodies the Assam Accord's settlement",
+     "2. Its legal standing and the balance it strikes"
+    ],
+    "limiters": "Section 6A; Assam Accord; citizenship",
+    "skeleton": "Intro: origin in the Accord → Body: (a) the cut-offs (b) the balance and legal standing → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Section 6A gives legal effect to the citizenship settlement of the Assam Accord, signed on 15 August 1985 after the six-year Assam Movement."
+    ],
+    [
+     "A negotiated balance",
+     "• Entrants before 1 January 1966 are deemed citizens.\n• Those who came between 1 January 1966 and 24 March 1971 register, stay off the electoral rolls for ten years, then become citizens.\n• Entrants on or after 25 March 1971 are to be detected and expelled in accordance with law.\n• The middle path answered both humanitarian concerns and Assamese fears about electoral rolls."
+    ],
+    [
+     "Legal standing",
+     "• On 17 October 2024, a five-judge bench upheld Section 6A by 4:1.\n• Cultural safeguards remain a separate promise under Clause 6 of the Accord."
+    ],
+    [
+     "Conclusion",
+     "Section 6A shows how law can carry a political compromise; its legitimacy rests on fair detection and honest delivery of the Accord's other promises."
+    ]
+   ],
+   "check": [
+    "Both demands answered",
+    "Evidence: 1985, 1966, 25 March 1971, 4:1 in 2024",
+    "Clause 6 distinguished",
+    "Reasoned comment"
+   ],
+   "narr": {
+    "q": "चौथा question, GS paper दो से, दस marks का, एक सौ पचास words. Section sixA of the Citizenship Act, nineteen fifty five reflects a political settlement as much as a legal rule. Comment.",
+    "decode": "इस question को decode करते हैं। Directive है comment, यानी evidence के साथ राय देनी है। दो demands हैं, Section छहA Assam Accord के settlement को कैसे दिखाता है, और इसकी legal स्थिति और balance।",
+    "a": [
+     "Introduction में origin बताते हैं। Section छहA, असम Accord के citizenship settlement को कानूनी रूप देता है, जो पंद्रह August उन्नीस सौ पचासी को छह साल के असम आंदोलन के बाद sign हुआ।",
+     "पहली sub heading में balance है। एक January उन्नीस सौ छियासठ से पहले आए लोग citizen माने गए। उन्नीस सौ छियासठ से चौबीस March उन्नीस सौ इकहत्तर के बीच आए लोग register करते हैं, दस साल voter list से बाहर रहते हैं, फिर citizen बनते हैं। पच्चीस March उन्नीस सौ इकहत्तर या बाद में आए लोगों को कानून के अनुसार detect करके बाहर करना है। यह बीच का रास्ता humanitarian चिंता और असमिया लोगों की voter list वाली चिंता, दोनों का जवाब था।",
+     "दूसरी sub heading में legal स्थिति है। सत्रह October दो हज़ार चौबीस को पाँच judges की bench ने Section छहA को चार के मुक़ाबले एक से सही ठहराया। Cultural safeguards, Accord के Clause छह में अलग वादा है।",
+     "Conclusion में बात पूरी होती है। Section छहA दिखाता है कि कानून political समझौते को कैसे ढो सकता है, और इसकी legitimacy fair detection और Accord के बाकी वादे पूरे करने पर टिकी है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands पूरी हुईं या नहीं। उन्नीस सौ पचासी, उन्नीस सौ छियासठ, पच्चीस March उन्नीस सौ इकहत्तर और दो हज़ार चौबीस का चार और एक वाला फ़ैसला आया या नहीं, और Clause छह का फ़र्क दिखा या नहीं।"
+   },
+   "word_count": 132
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "lahdc",
+   "case": false,
+   "q": "In a Union Territory without a legislature, how far can statutory hill councils deliver democratic decentralisation? Examine with reference to Ladakh.",
+   "decode": {
+    "directive": "How far … examine – assess the extent, with strengths and limits",
+    "demands": [
+     "1. What the councils deliver",
+     "2. Their limits"
+    ],
+    "limiters": "Ladakh; statutory hill councils; Union Territory without legislature",
+    "skeleton": "Intro: councils and the UT → Body: (a) strengths (b) limits → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Ladakh has no Legislative Assembly; its Autonomous Hill Development Councils, created under the LAHDC Act, 1997, carry the people's elected voice. On 4 December 2026 all eight district councils voted together, with a 71.85% turnout."
+    ],
+    [
+     "What they deliver",
+     "• District development plans and budgets made by elected members.\n• Powers over local subjects, including land vested in them.\n• Women's voice: 36 of the 100 elected seats were reserved for women."
+    ],
+    [
+     "Their limits",
+     "• Being statutory, their powers can be changed by an Act, unlike Sixth Schedule councils.\n• The Deputy Commissioner serves as Chief Executive Officer, so the administration stays close to the Union.\n• Three Kargil seats drew no nominations this time."
+    ],
+    [
+     "Conclusion",
+     "The councils deliver real local voice but limited autonomy; secure finances and clear powers can deepen decentralisation."
+    ]
+   ],
+   "check": [
+    "Both demands – strengths and limits – examined",
+    "Evidence: 1997 Act, 71.85%, 36 seats, DC as CEO",
+    "Sixth Schedule distinction",
+    "Balanced conclusion"
+   ],
+   "narr": {
+    "q": "पाँचवाँ question, GS paper दो से, दस marks का, एक सौ पचास words. In a Union Territory without a legislature, how far can statutory hill councils deliver democratic decentralisation? Examine with reference to Ladakh.",
+    "decode": "इस question को decode करते हैं। Directive है how far और examine, यानी हद आँकनी है, ताक़त और सीमाएँ दोनों। दो demands हैं, councils क्या देती हैं, और उनकी सीमाएँ।",
+    "a": [
+     "Introduction में context है। लद्दाख में Legislative Assembly नहीं है, और LAHDC Act उन्नीस सौ सत्तानवे से बनी hill councils लोगों की चुनी हुई आवाज़ हैं। चार December दो हज़ार छब्बीस को आठों district councils के चुनाव एक साथ हुए, इकहत्तर point आठ पाँच percent voting के साथ।",
+     "पहली sub heading में councils की देन है। चुने हुए members district development plans और budget बनाते हैं, local विषयों पर, उन्हें दी गई ज़मीन समेत, powers हैं, और एक सौ में से छत्तीस seats महिलाओं के लिए reserved थीं।",
+     "दूसरी sub heading में सीमाएँ हैं। Statutory होने से इनकी powers किसी Act से बदल सकती हैं, Sixth Schedule वाली councils की तरह नहीं। Deputy Commissioner इनके Chief Executive Officer हैं, इसलिए administration Union के क़रीब रहता है। और कारगिल की तीन seats पर इस बार कोई nomination नहीं आया।",
+     "Conclusion में बात पूरी होती है। Councils असली local आवाज़ देती हैं पर autonomy सीमित है, पक्का पैसा और साफ़ powers decentralisation को गहरा कर सकते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। ताक़त और सीमाएँ, दोनों examine हुईं या नहीं। उन्नीस सौ सत्तानवे का Act, इकहत्तर point आठ पाँच percent, छत्तीस seats और DC as CEO जैसे points आए या नहीं।"
+   },
+   "word_count": 120
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "repo",
+   "case": false,
+   "q": "The RBI has raised the repo rate to 6% even as growth remains strong. Explain how monetary transmission works and examine the trade-offs of tightening when inflation spreads beyond food.",
+   "decode": {
+    "directive": "Explain … examine – describe the mechanism, then weigh the trade-offs",
+    "demands": [
+     "1. How monetary transmission works",
+     "2. Trade-offs of tightening when inflation is broad-based"
+    ],
+    "limiters": "RBI; repo rate; inflation beyond food",
+    "skeleton": "Intro: the decision → Body: (a) transmission (b) why broad inflation matters (c) trade-offs → Way forward → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "On 4 December 2026, the MPC raised the repo rate by 50 basis points to 6% – after 25 basis points in October – while raising the 2026–27 growth forecast to 7.5%."
+    ],
+    [
+     "How transmission works",
+     "• A higher repo rate raises banks' cost of funds and, in turn, lending rates.\n• Households postpone purchases and firms rethink investment.\n• As demand cools, firms have less room to raise prices; expectations settle nearer the 4% target."
+    ],
+    [
+     "Why breadth matters",
+     "• Core inflation rose from 3.7% to 4.5% by October.\n• About one-third of the CPI basket showed inflation above 6%.\n• Spreading prices risk second-round effects through wages and costs."
+    ],
+    [
+     "Trade-offs",
+     "• Costlier EMIs and working capital can hurt small firms and jobs.\n• Policy acts with a lag, so the full effect of 75 basis points is still to come.\n• Rate hikes cannot fix food shortages caused by weather."
+    ],
+    [
+     "Way forward",
+     "• Watch core inflation and expectations.\n• Use buffer stocks and heat-resilient crops for food shocks.\n• Keep fiscal policy consistent with monetary tightening."
+    ],
+    [
+     "Conclusion",
+     "Tightening is justified when inflation spreads; supply-side steps must carry the food burden."
+    ]
+   ],
+   "check": [
+    "Both demands answered",
+    "Evidence: 6%, 75 basis points, 4.5% core, one-third of basket, 7.5% growth",
+    "Lags and limits discussed",
+    "Coordinated way forward"
+   ],
+   "narr": {
+    "q": "छठा question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. The RBI has raised the repo rate to six percent even as growth remains strong. Explain how monetary transmission works and examine the trade offs of tightening when inflation spreads beyond food.",
+    "decode": "इस question को decode करते हैं। Directive है explain और examine, यानी पहले mechanism समझाना है, फिर trade offs तौलने हैं। दो demands हैं, monetary transmission कैसे काम करता है, और inflation फैलने पर tightening के trade offs।",
+    "a": [
+     "Introduction में decision है। चार December दो हज़ार छब्बीस को MPC ने repo rate पचास basis points बढ़ाकर छह percent किया, October में पच्चीस basis points के बाद, और दो हज़ार छब्बीस सत्ताईस का growth अनुमान सात point पाँच percent किया।",
+     "पहली sub heading में transmission है। Repo बढ़ने से banks की funds की cost बढ़ती है, फिर lending rates। लोग ख़रीद टालते हैं और firms investment पर दोबारा सोचती हैं। माँग ठंडी होने पर दाम बढ़ाने की गुंजाइश घटती है, और उम्मीदें चार percent target के पास आती हैं।",
+     "दूसरी sub heading में breadth है। Core inflation October तक तीन point सात से चार point पाँच percent हुई, और CPI basket के लगभग एक तिहाई हिस्से में inflation छह percent से ऊपर थी। फैलते दाम wages और costs के ज़रिए second round effects ला सकते हैं।",
+     "तीसरी sub heading में trade offs हैं। महँगी EMIs और working capital छोटी firms और jobs को चोट पहुँचा सकते हैं। Policy का असर देर से आता है, इसलिए पचहत्तर basis points का पूरा असर अभी बाकी है। और rate hike मौसम से आई food की कमी ठीक नहीं कर सकती।",
+     "Way forward में core inflation और expectations पर नज़र, food shocks के लिए buffer stocks और heat resilient crops, और fiscal policy का monetary tightening से मेल।",
+     "Conclusion में बात पूरी होती है। Inflation फैले तो tightening सही है, पर food का बोझ supply side के क़दमों को उठाना होगा।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands पूरी हुईं या नहीं। छह percent, पचहत्तर basis points, चार point पाँच percent core और एक तिहाई basket जैसे evidence आए या नहीं, और lags की बात हुई या नहीं।"
+   },
+   "word_count": 168
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "aiinv",
+   "case": false,
+   "q": "Explain why large AI data-centre investments may not by themselves create lasting domestic value. Suggest measures to improve the bargain for India.",
+   "decode": {
+    "directive": "Explain … suggest – give reasons, then concrete measures",
+    "demands": [
+     "1. Why the investments may not create lasting value",
+     "2. Measures"
+    ],
+    "limiters": "AI data centres; India; domestic value",
+    "skeleton": "Intro: scale → Body: (a) reasons (b) measures → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Reliance alone has announced about $110 billion over seven years for AI and data infrastructure; a 100 MW AI data centre can cost about $3.2 billion."
+    ],
+    [
+     "Why value may not stay",
+     "• 75–90% of equipment may be imported, adding foreign-exchange exposure.\n• GPUs need replacing in three to five years.\n• Jobs fall sharply after construction.\n• Foreign cloud providers may keep profits and intellectual property."
+    ],
+    [
+     "Measures",
+     "• Link tax incentives to local jobs and domestic suppliers.\n• Make developers share grid, power and water costs fairly.\n• Give startups and universities affordable compute and back indigenous models."
+    ],
+    [
+     "Conclusion",
+     "India should judge AI investment by the value it keeps at home, not by announcements."
+    ]
+   ],
+   "check": [
+    "Both demands answered",
+    "Evidence: $110 billion, $3.2 billion, 75–90%, 3–5 years",
+    "Specific measures",
+    "Clear conclusion"
+   ],
+   "narr": {
+    "q": "सातवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. Explain why large AI data centre investments may not by themselves create lasting domestic value. Suggest measures to improve the bargain for India.",
+    "decode": "इस question को decode करते हैं। Directive है explain और suggest, यानी कारण बताने हैं और फिर ठोस उपाय। दो demands हैं, ये investments लंबी value क्यों नहीं बना पाते, और उपाय।",
+    "a": [
+     "Introduction में scale है। अकेले रिलायंस ने सात साल में AI और data infrastructure के लिए लगभग एक सौ दस billion dollar का announcement किया है, और एक सौ MW का AI data centre लगभग तीन point दो billion dollar का पड़ सकता है।",
+     "पहली sub heading में कारण हैं। पचहत्तर से नब्बे percent equipment imported हो सकता है, जिससे foreign exchange का ख़तरा बढ़ता है। GPUs तीन से पाँच साल में बदलने पड़ते हैं। Construction के बाद jobs तेज़ी से घटती हैं। और विदेशी cloud providers profits और intellectual property अपने पास रख सकते हैं।",
+     "दूसरी sub heading में उपाय हैं। Tax incentives को local jobs और देसी suppliers से जोड़ना, developers से grid, बिजली और पानी की cost का fair हिस्सा लेना, और startups और universities को सस्ता compute और देसी models को support।",
+     "Conclusion में बात पूरी होती है। India को AI investment इस बात से परखना चाहिए कि देश में कितनी value रुकती है, announcements से नहीं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands पूरी हुईं या नहीं। एक सौ दस billion, तीन point दो billion, पचहत्तर से नब्बे percent और GPU refresh जैसे evidence आए या नहीं।"
+   },
+   "word_count": 100
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "budget",
+   "case": false,
+   "q": "Large unspent allocations show that meeting the fiscal deficit target is not enough. Discuss the need for multi-year, outcome-based budgeting in India.",
+   "decode": {
+    "directive": "Discuss – explain the need with arguments and evidence",
+    "demands": [
+     "1. Why the deficit target alone is not enough",
+     "2. The case for multi-year, outcome-based budgeting"
+    ],
+    "limiters": "Union Budget; unspent allocations; India",
+    "skeleton": "Intro: the problem → Body: (a) evidence of under-use (b) causes (c) what reform needs → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "A budget is judged not only by the deficit it meets but by what its money delivers. Large unspent allocations show a gap between plans and results."
+    ],
+    [
+     "Evidence of under-use",
+     "• In 2025–26, several schemes outside defence, railways and roads left 25% to 100% of their allocations unspent.\n• At December 2025, about ₹69,000 crore lay unused with States under 53 schemes.\n• Their outlay of over ₹5 trillion was cut by more than 25% to ₹3.76 trillion in the Revised Estimates."
+    ],
+    [
+     "Why it happens",
+     "• Unrealistic estimates and frequent reappropriation.\n• Weak scheme design and absorptive capacity.\n• Quiet underfunding to meet deficit targets, as with pending MGNREGA claims."
+    ],
+    [
+     "What reform needs",
+     "• Multi-year projections of commitments and revenue to show real fiscal space.\n• Regular review to merge or end weak schemes.\n• Consultation with ministries, States and the Opposition, now that GST decisions rest with the GST Council."
+    ],
+    [
+     "Conclusion",
+     "Outcome-based, multi-year budgeting can turn allocations into roads, clinics and wages on time."
+    ]
+   ],
+   "check": [
+    "Both demands answered",
+    "Evidence: 25–100%, ₹69,000 crore, 53 schemes, ₹3.76 trillion",
+    "Causes identified",
+    "Specific reforms"
+   ],
+   "narr": {
+    "q": "आठवाँ question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. Large unspent allocations show that meeting the fiscal deficit target is not enough. Discuss the need for multi year, outcome based budgeting in India.",
+    "decode": "इस question को decode करते हैं। Directive है discuss, यानी arguments और evidence के साथ ज़रूरत समझानी है। दो demands हैं, सिर्फ़ deficit target क्यों काफ़ी नहीं, और multi year, outcome based budgeting का case।",
+    "a": [
+     "Introduction में problem है। Budget सिर्फ़ deficit से नहीं, बल्कि इससे परखा जाता है कि उसका पैसा क्या देता है। बिना ख़र्च हुआ बड़ा पैसा plans और नतीजों के बीच gap दिखाता है।",
+     "पहली sub heading में evidence है। दो हज़ार पच्चीस छब्बीस में कई schemes का पच्चीस से एक सौ percent पैसा बचा रहा। December दो हज़ार पच्चीस तक तिरपन schemes में States के पास लगभग उनहत्तर हज़ार करोड़ रुपये पड़े थे। इनका पाँच trillion रुपये से ज़्यादा का outlay revised estimates में पच्चीस percent से ज़्यादा घटकर तीन point सात छह trillion रुपये रह गया।",
+     "दूसरी sub heading में कारण हैं। ग़लत अनुमान और बार बार reappropriation, schemes का कमज़ोर design और absorptive capacity, और deficit target के लिए चुपचाप underfunding, जैसे MGNREGA के pending claims।",
+     "तीसरी sub heading में सुधार हैं। Commitments और revenue के multi year अनुमान, ताकि असली fiscal space दिखे। कमज़ोर schemes का नियमित review और merger। और ministries, States और Opposition से consultation, क्योंकि अब GST के फ़ैसले GST Council में होते हैं।",
+     "Conclusion में बात पूरी होती है। Outcome based, multi year budgeting पैसे को समय पर सड़कों, clinics और wages में बदल सकती है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands पूरी हुईं या नहीं। उनहत्तर हज़ार करोड़, तिरपन schemes और तीन point सात छह trillion जैसे evidence आए या नहीं, और कारण के साथ सुधार दिए गए या नहीं।"
+   },
+   "word_count": 146
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "topic": "ethics",
+   "case": false,
+   "q": "An officer is asked to 'improve' a scheme's figures before a review. What values are at stake in producing official data, and how should the officer respond?",
+   "decode": {
+    "directive": "Identify values and give a response – applied ethics",
+    "demands": [
+     "1. Values at stake in official data",
+     "2. How the officer should respond"
+    ],
+    "limiters": "Official data; scheme review; the officer's response",
+    "skeleton": "Intro: why data matters → Body: (a) values (b) response → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Official numbers decide where money, staff and attention go. Bending them misleads every later decision."
+    ],
+    [
+     "Values at stake",
+     "• Integrity: reporting what is true, not what pleases.\n• Accountability: public money must be answered for with honest results.\n• Fairness: hidden gaps hurt the people left out, such as eligible beneficiaries never enrolled.\n• Courage of conviction: saying no to pressure."
+    ],
+    [
+     "How to respond",
+     "• Decline politely and record the reasons in writing.\n• Present the true figures with an action plan to close the gaps.\n• Escalate through proper channels if pressure continues."
+    ],
+    [
+     "Conclusion",
+     "Honest data is the first step to honest governance."
+    ]
+   ],
+   "check": [
+    "Both demands answered",
+    "Values named and applied",
+    "Practical response with due process",
+    "Crisp conclusion"
+   ],
+   "narr": {
+    "q": "नौवाँ question, GS paper चार से, दस marks का, एक सौ पचास words. An officer is asked to improve a scheme figures before a review. What values are at stake in producing official data, and how should the officer respond?",
+    "decode": "इस question को decode करते हैं। ये applied ethics का question है। दो demands हैं, official data में कौन सी values दाँव पर हैं, और officer को कैसे respond करना चाहिए।",
+    "a": [
+     "Introduction में बताते हैं कि official आँकड़े तय करते हैं कि पैसा, staff और ध्यान कहाँ जाएगा। इन्हें मोड़ना हर अगले फ़ैसले को गुमराह करता है।",
+     "पहली sub heading में values हैं। Integrity, यानी सच बताना, ख़ुश करने वाली बात नहीं। Accountability, यानी public पैसे का जवाब सच्चे नतीजों से। Fairness, क्योंकि छुपाई गई कमियाँ छूटे हुए लोगों को चोट पहुँचाती हैं। और courage of conviction, यानी दबाव को ना कहना।",
+     "दूसरी sub heading में response है। विनम्रता से मना करना और कारण लिखकर रखना, सच्चे आँकड़े gaps भरने के action plan के साथ रखना, और दबाव बना रहे तो proper channel से ऊपर बात ले जाना।",
+     "Conclusion में बात पूरी होती है। ईमानदार data ईमानदार governance की पहली सीढ़ी है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Values और response, दोनों demands पूरी हुईं या नहीं। Values नाम से आईं और लागू हुईं या नहीं, और response due process के साथ practical है या नहीं।"
+   },
+   "word_count": 90
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "topic": "ethics_case",
+   "case": true,
+   "q": "Ms. Meera is the District Collector of a drought-prone district. A State scheme pays a monthly pension to widows, and its dashboard shows every enrolled beneficiary paid on time. A volunteer group brings her a list of 600 eligible widows who could never enrol: some lack documents, others live in hamlets far from any bank. The State plans to showcase the district as a model next week, and her superior asks her not to 'disturb a success story' before the event. Enrolling the excluded will take staff away from drought relief, and the volunteer group wants its list published in the media.\n(a) Identify the ethical issues and stakeholders involved.\n(b) What options does Ms. Meera have? Which course would you choose, and why?",
+   "decode": {
+    "directive": "Case study – identify the ethical issues, weigh the options, then give a reasoned course of action",
+    "demands": [
+     "(a) Ethical issues and stakeholders",
+     "(b) Options with merits and demerits",
+     "(b) Chosen course and reasons"
+    ],
+    "limiters": "Ms. Meera's role; excluded widows; showcase event; drought relief",
+    "skeleton": "Intro: the dilemma → Body: issues and stakeholders, options, course of action → Conclusion: values shown"
+   },
+   "answer": [
+    [
+     "The dilemma",
+     "Ms. Meera must choose between an honest picture of the scheme and a convenient success story, while drought relief also needs her staff."
+    ],
+    [
+     "(a) Ethical issues and stakeholders",
+     "• Integrity in reporting: a dashboard that counts only the enrolled hides exclusion.\n• Justice and dignity: eligible widows are denied a legal benefit.\n• Accountability and prudence: staff are scarce during a drought.\n• Privacy: publishing names of vulnerable women can harm them.\nStakeholders: the widows, the volunteer group, drought-hit families, her superior, the State government and the public."
+    ],
+    [
+     "(b) Options",
+     "• Stay silent till the event: safe, but it buries the truth and the widows' rights.\n• Hand the list to the media: quick pressure, but it breaks due process and privacy.\n• Report the gap honestly and start a time-bound enrolment drive: harder, but lawful and fair."
+    ],
+    [
+     "(b) Course of action",
+     "• Verify the list quickly and inform her superior in writing.\n• Run special camps with mobile banking and document help, using volunteers, without pulling key drought staff.\n• Present the showcase with the true coverage and the plan to close the gap.\n• Keep the list confidential."
+    ],
+    [
+     "Conclusion",
+     "Ms. Meera shows integrity, compassion and accountability – the success story becomes real only when no eligible widow is left out."
+    ]
+   ],
+   "check": [
+    "Both parts answered – (a) issues and stakeholders, (b) options and course",
+    "Values named: integrity, justice, dignity, privacy, prudence",
+    "Options weighed",
+    "Practical, lawful course"
+   ],
+   "narr": {
+    "q": "दसवाँ question, GS paper चार से, case study, बीस marks का, दो सौ पचास words. Ms. Meera is the District Collector of a drought prone district. A State scheme pays a monthly pension to widows, and its dashboard shows every enrolled beneficiary paid on time. A volunteer group brings her a list of six hundred eligible widows who could never enrol: some lack documents, others live in hamlets far from any bank. The State plans to showcase the district as a model next week, and her superior asks her not to disturb a success story before the event. Enrolling the excluded will take staff away from drought relief, and the volunteer group wants its list published in the media. option a, Identify the ethical issues and stakeholders involved. option b, What options does Ms. Meera have? Which course would you choose, and why?",
+    "decode": "इस case को decode करते हैं। ये case study है, यानी ethical issues पहचानने हैं, options तौलने हैं, और reasons के साथ course of action देना है। Part a में ethical issues और stakeholders, part b में options और सही course।",
+    "a": [
+     "सबसे पहले dilemma है। मीरा को scheme की सच्ची तस्वीर और सुविधाजनक success story में से चुनना है, जबकि drought relief को भी उनके staff की ज़रूरत है।",
+     "Part a में ethical issues हैं। Reporting में integrity, क्योंकि सिर्फ़ enrolled लोगों को गिनने वाला dashboard exclusion छुपाता है। Justice और dignity, क्योंकि हक़दार विधवाओं को कानूनी लाभ नहीं मिल रहा। Accountability और prudence, क्योंकि drought में staff कम है। Privacy, क्योंकि कमज़ोर महिलाओं के नाम छापना उन्हें नुकसान पहुँचा सकता है। Stakeholders हैं विधवाएँ, volunteer group, drought से प्रभावित परिवार, superior, State सरकार और जनता।",
+     "Part b में options हैं। Event तक चुप रहना, जो safe है पर सच और विधवाओं के हक़ को दबाता है। List media को देना, जो जल्दी दबाव बनाता है पर due process और privacy तोड़ता है। या gap को ईमानदारी से report करके समय बद्ध enrolment drive शुरू करना, जो कठिन है पर lawful और fair है।",
+     "Course of action में मीरा list को जल्दी verify करें और superior को लिखकर बताएँ। Mobile banking और documents की मदद के साथ special camps लगाएँ, volunteers की मदद से, drought के ज़रूरी staff को हटाए बिना। Showcase में सच्चा coverage और gap भरने का plan रखें, और list को confidential रखें।",
+     "Conclusion में बात पूरी होती है। मीरा integrity, compassion और accountability दिखाती हैं, success story तभी सच होती है जब कोई हक़दार विधवा छूटे नहीं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों parts answer हुए या नहीं। Integrity, justice, dignity और privacy जैसी values नाम से आईं या नहीं, options तौले गए या नहीं, और course practical और lawful है या नहीं।"
+   },
+   "word_count": 189
+  }
+ ],
+ "vote": {
+  "am": "Which question should we decode on YouTube tonight? Comment 1, 2, 3, 4 or 5 👇",
+  "pm": "Which one should we decode tonight at 8:15 PM? Vote 6, 7, 8, 9 or 10 in the comments 👇"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "q": "Why do official estimates of India's urban population differ so widely from estimates based on built-up area? Explain.",
+   "case": false,
+   "topic": "urban"
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "q": "Narrow sea passages shape both trade and strategy in the Indo-Pacific. Examine with reference to the straits around the Indonesian archipelago.",
+   "case": false,
+   "topic": "indonesia"
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "Should welfare in India be judged by the money spent or by the deprivation it prevents and the choices it makes possible? Discuss with reference to the Directive Principles and recent cash transfer schemes.",
+   "case": false,
+   "topic": "welfare"
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "Section 6A of the Citizenship Act, 1955 reflects a political settlement as much as a legal rule. Comment.",
+   "case": false,
+   "topic": "assam"
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "In a Union Territory without a legislature, how far can statutory hill councils deliver democratic decentralisation? Examine with reference to Ladakh.",
+   "case": false,
+   "topic": "lahdc"
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "The RBI has raised the repo rate to 6% even as growth remains strong. Explain how monetary transmission works and examine the trade-offs of tightening when inflation spreads beyond food.",
+   "case": false,
+   "topic": "repo"
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "Explain why large AI data-centre investments may not by themselves create lasting domestic value. Suggest measures to improve the bargain for India.",
+   "case": false,
+   "topic": "aiinv"
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "Large unspent allocations show that meeting the fiscal deficit target is not enough. Discuss the need for multi-year, outcome-based budgeting in India.",
+   "case": false,
+   "topic": "budget"
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "q": "An officer is asked to 'improve' a scheme's figures before a review. What values are at stake in producing official data, and how should the officer respond?",
+   "case": false,
+   "topic": "ethics"
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "q": "Ms. Meera is the District Collector of a drought-prone district. A State scheme pays a monthly pension to widows, and its dashboard shows every enrolled beneficiary paid on time. A volunteer group brings her a list of 600 eligible widows who could never enrol: some lack documents, others live in hamlets far from any bank. The State plans to showcase the district as a model next week, and her superior asks her not to 'disturb a success story' before the event. Enrolling the excluded will take staff away from drought relief, and the volunteer group wants its list published in the media.\n(a) Identify the ethical issues and stakeholders involved.\n(b) What options does Ms. Meera have? Which course would you choose, and why?",
+   "case": true,
+   "topic": "ethics_case"
+  }
+ ]
+}
