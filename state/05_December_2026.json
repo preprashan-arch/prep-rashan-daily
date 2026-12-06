@@ -860,7 +860,9 @@
    "id": "18109672253148329",
    "url": "https://www.instagram.com/reel/DgmSZiJBxQM/",
    "time": "2026-12-06T12:41:44+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0612-in-2c": {
    "status": "done",
