@@ -2239,6 +2239,21 @@
    "status": "uploaded",
    "source": "/home/claude/vs_compilations/Weekly_01-04_December_2026",
    "uploaded_at": "2026-12-06T04:54+05:30"
+  },
+  {
+   "date": "vstore-2026-12-05",
+   "name": "Prep-Rashan_Day_vstore-2026-12-05.zip",
+   "size": 377621950,
+   "md5": "dc9dd7bf14d73b45a3aab826c7d69d9d",
+   "parts": [
+    "vstore-2026-12-05/Prep-Rashan_Day_vstore-2026-12-05.zip.part00",
+    "vstore-2026-12-05/Prep-Rashan_Day_vstore-2026-12-05.zip.part01",
+    "vstore-2026-12-05/Prep-Rashan_Day_vstore-2026-12-05.zip.part02",
+    "vstore-2026-12-05/Prep-Rashan_Day_vstore-2026-12-05.zip.part03"
+   ],
+   "status": "uploaded",
+   "source": "/home/claude/scratch/vstore-2026-12-05",
+   "uploaded_at": "2026-12-06T07:16+05:30"
   }
  ]
 }
