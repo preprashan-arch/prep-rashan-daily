@@ -453,7 +453,9 @@
    "thumb": "set",
    "lang": "hi",
    "processing": "succeeded",
-   "error": null
+   "error": null,
+   "playlist": "added",
+   "tries": 0
   },
   "d1-yo-065": {
    "status": "done",
