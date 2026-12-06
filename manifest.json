@@ -14167,15 +14167,10 @@
    "answer": "✅ The Concept: (d) Its lake forms in a sea gulf, not in inhabited valleys\n🎯 The UPSC Prep-Check: (a) I and II only\n🏆 The UPSC Expert: (d) All four",
    "title": "GS-I | MCQs Explained (3 levels) – Kalpasar Project | Weekly revision – 30 November 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "eab3ba0f5371ccf37767d26475d7aa07",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Concept\" – heard \"kilometer\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-07T01:13+05:30",
-    "names": [
-     "Concept"
-    ]
+    "why": [],
+    "checked": "2026-12-07T02:43+05:30"
    }
   },
   {
