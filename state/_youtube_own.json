@@ -4,15 +4,32 @@
  "run": {
   "date": "2026-12-06",
   "started": "2026-12-06T08:38+05:30",
-  "phase": "processing",
+  "phase": "finished",
   "items": 1,
-  "done": [],
+  "done": [
+   {
+    "file": "05_December_2026",
+    "id": "d2-yo-070",
+    "title": "57 MCQs Explained in Hindi: Census definition of urban, IPCC and AR7 & more | 5 December 2",
+    "status": "done",
+    "video": "FaR2a0BPb44",
+    "url": "https://youtu.be/FaR2a0BPb44",
+    "via": "own",
+    "uploaded": "2026-12-06T08:38+05:30",
+    "thumb": "set",
+    "scheduled": "2026-12-06T20:55+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-06T08:38+05:30"
+   }
+  ],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
-  "updated": "2026-12-06T08:51+05:30"
+  "finished": "2026-12-06T08:52+05:30",
+  "updated": "2026-12-06T08:52+05:30"
  },
  "check": {
   "date": "2026-12-06",
