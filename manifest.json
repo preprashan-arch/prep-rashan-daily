@@ -14038,11 +14038,11 @@
     "result": "FAIL",
     "md5": "eab3ba0f5371ccf37767d26475d7aa07",
     "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Dyke\" – heard \"d\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+     "T5 ROBOTIC – name heard wrongly: \"Concept\" – heard \"kilometer\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-07T01:36+05:30",
+    "checked": "2026-12-07T01:13+05:30",
     "names": [
-     "Dyke"
+     "Concept"
     ]
    }
   },
@@ -14175,11 +14175,11 @@
     "result": "FAIL",
     "md5": "eab3ba0f5371ccf37767d26475d7aa07",
     "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Dyke\" – heard \"d\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+     "T5 ROBOTIC – name heard wrongly: \"Concept\" – heard \"kilometer\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-07T01:36+05:30",
+    "checked": "2026-12-07T01:13+05:30",
     "names": [
-     "Dyke"
+     "Concept"
     ]
    }
   },
@@ -14422,11 +14422,11 @@
     "result": "FAIL",
     "md5": "fc16440ad170b5ba79efb6002476b78b",
     "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Dyke\" – heard \"d\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+     "T5 ROBOTIC – name heard wrongly: \"Concept\" – heard \"kilometer\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-07T01:36+05:30",
+    "checked": "2026-12-07T01:13+05:30",
     "names": [
-     "Dyke"
+     "Concept"
     ]
    }
   },
@@ -14613,46 +14613,30 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 9.5,
-   "length": 172.0,
+   "length": 163.4,
    "page": 16,
    "summary": "ART keeps HIV in check but does not cure it, because HIV hides in latent reservoirs of memory T-cells. TB is the commonest opportunistic infection.",
    "clip_at": [
     1457.95,
-    1618.45
+    1609.84
    ],
    "media": [
-    "wk0712-in-2c_B1.mp4"
+    "wk0712-in-2c_B2.mp4"
    ],
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-2c_B1.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-2c_B2.mp4"
      ],
-     "md5": "374ee4c89a35722fefd76d41bc58c1bb",
-     "size": 5992344,
-     "name": "wk0712-in-2c_B1.mp4"
+     "md5": "d98729abb2d94178b799dd18b080e29c",
+     "size": 5702084,
+     "name": "wk0712-in-2c_B2.mp4"
     }
    ],
    "cover": "wk0712-in-2c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-2c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-II MCQ: World AIDS Day 2026\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – World AIDS Day 2026 | Weekly revision – 1 December 2026\nThe concept behind the 8 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 16.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS2",
-   "next_tag": "Next Question Tests your Knowledge on Crisil's GDP forecast at 10 AM",
-   "sync": {
-    "result": "FAIL",
-    "md5": "374ee4c89a35722fefd76d41bc58c1bb",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Answer\" – heard \"cases\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
-     "T5 ROBOTIC – name heard wrongly: \"East\" – heard \"at\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
-     "T5 ROBOTIC – name heard wrongly: \"North\" – heard \"youth\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-07T01:13+05:30",
-    "names": [
-     "Answer",
-     "East",
-     "North",
-     "Prelims"
-    ]
-   }
+   "next_tag": "Next Question Tests your Knowledge on Crisil's GDP forecast at 10 AM"
   },
   {
    "platform": "facebook",
@@ -14756,45 +14740,29 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 9.5,
-   "length": 172.0,
+   "length": 163.4,
    "page": 16,
    "summary": "ART keeps HIV in check but does not cure it, because HIV hides in latent reservoirs of memory T-cells. TB is the commonest opportunistic infection.",
    "clip_at": [
     1457.95,
-    1618.45
+    1609.84
    ],
    "media": [
-    "wk0712-in-2c_B1.mp4"
+    "wk0712-in-2c_B2.mp4"
    ],
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-2c_B1.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-2c_B2.mp4"
      ],
-     "md5": "374ee4c89a35722fefd76d41bc58c1bb",
-     "size": 5992344,
-     "name": "wk0712-in-2c_B1.mp4"
+     "md5": "d98729abb2d94178b799dd18b080e29c",
+     "size": 5702084,
+     "name": "wk0712-in-2c_B2.mp4"
     }
    ],
    "caption": "💡 The concept behind the GS-II MCQ: World AIDS Day 2026\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – World AIDS Day 2026 | Weekly revision – 1 December 2026\nThe concept behind the 8 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 16.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Crisil's GDP forecast at 10 AM",
-   "title": "GS-II | Concept – World AIDS Day 2026 | Weekly revision – 1 December 2026",
-   "sync": {
-    "result": "FAIL",
-    "md5": "374ee4c89a35722fefd76d41bc58c1bb",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Answer\" – heard \"cases\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
-     "T5 ROBOTIC – name heard wrongly: \"East\" – heard \"at\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
-     "T5 ROBOTIC – name heard wrongly: \"North\" – heard \"youth\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-07T01:13+05:30",
-    "names": [
-     "Answer",
-     "East",
-     "North",
-     "Prelims"
-    ]
-   }
+   "title": "GS-II | Concept – World AIDS Day 2026 | Weekly revision – 1 December 2026"
   },
   {
    "kind": "photo",
@@ -15009,24 +14977,24 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 9.5,
-   "length": 172.0,
+   "length": 163.4,
    "page": 16,
    "summary": "ART keeps HIV in check but does not cure it, because HIV hides in latent reservoirs of memory T-cells. TB is the commonest opportunistic infection.",
    "clip_at": [
     1457.95,
-    1618.45
+    1609.84
    ],
    "media": [
-    "wk0712-in-2c_yt_B1_916.mp4"
+    "wk0712-in-2c_yt_B2_916.mp4"
    ],
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-2c_yt_B1_916.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-2c_yt_B2_916.mp4"
      ],
-     "md5": "e52390ea459f0b12a6fccfba3fa8959b",
-     "size": 6360267,
-     "name": "wk0712-in-2c_yt_B1_916.mp4"
+     "md5": "9d504ca859aeef2b17736b56a36ac08e",
+     "size": 6054927,
+     "name": "wk0712-in-2c_yt_B2_916.mp4"
     }
    ],
    "next_tag": "Next Question Tests your Knowledge on Crisil's GDP forecast at 10:07 AM",
@@ -15049,23 +15017,7 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ],
-   "sync": {
-    "result": "FAIL",
-    "md5": "e52390ea459f0b12a6fccfba3fa8959b",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Answer\" – heard \"cases\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
-     "T5 ROBOTIC – name heard wrongly: \"East\" – heard \"at\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
-     "T5 ROBOTIC – name heard wrongly: \"North\" – heard \"youth\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-07T01:13+05:30",
-    "names": [
-     "Answer",
-     "East",
-     "North",
-     "Prelims"
-    ]
-   }
+   ]
   },
   {
    "platform": "instagram",
@@ -15172,43 +15124,30 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 11.5,
-   "length": 172.0,
+   "length": 171.0,
    "page": 28,
    "summary": "Crisil flagged a weak monsoon and heat for farm output, inflation and higher interest rates for household spending, and a split among firms.",
    "clip_at": [
     2597.02,
-    2757.52
+    2756.49
    ],
    "media": [
-    "wk0712-in-3c_B1.mp4"
+    "wk0712-in-3c_B2.mp4"
    ],
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-3c_B1.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-3c_B2.mp4"
      ],
-     "md5": "df56ff9f235d73f0abc75ef46a11d522",
-     "size": 5909146,
-     "name": "wk0712-in-3c_B1.mp4"
+     "md5": "60fa8086726cc34a116d8f06a65f8342",
+     "size": 5884775,
+     "name": "wk0712-in-3c_B2.mp4"
     }
    ],
    "cover": "wk0712-in-3c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-3c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-III MCQ: Crisil Raises India's FY27 Growth Forecast to 7.3%\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – Crisil Raises India's FY27 Growth Forecast to 7.3% | Weekly revision – 2 December 2026\nThe concept behind the 10 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 28.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS3",
-   "next_tag": "Next Question Tests your Knowledge on Ethics in today's news at 12 PM",
-   "sync": {
-    "result": "FAIL",
-    "md5": "df56ff9f235d73f0abc75ef46a11d522",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Crisil\" – heard \"krizil\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
-     "T5 ROBOTIC – name heard wrongly: \"Rating\" – heard \"warning\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-07T01:13+05:30",
-    "names": [
-     "Crisil",
-     "Rating"
-    ]
-   }
+   "next_tag": "Next Question Tests your Knowledge on Ethics in today's news at 12 PM"
   },
   {
    "platform": "facebook",
@@ -15314,42 +15253,29 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 11.5,
-   "length": 172.0,
+   "length": 171.0,
    "page": 28,
    "summary": "Crisil flagged a weak monsoon and heat for farm output, inflation and higher interest rates for household spending, and a split among firms.",
    "clip_at": [
     2597.02,
-    2757.52
+    2756.49
    ],
    "media": [
-    "wk0712-in-3c_B1.mp4"
+    "wk0712-in-3c_B2.mp4"
    ],
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-3c_B1.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-3c_B2.mp4"
      ],
-     "md5": "df56ff9f235d73f0abc75ef46a11d522",
-     "size": 5909146,
-     "name": "wk0712-in-3c_B1.mp4"
+     "md5": "60fa8086726cc34a116d8f06a65f8342",
+     "size": 5884775,
+     "name": "wk0712-in-3c_B2.mp4"
     }
    ],
    "caption": "💡 The concept behind the GS-III MCQ: Crisil Raises India's FY27 Growth Forecast to 7.3%\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – Crisil Raises India's FY27 Growth Forecast to 7.3% | Weekly revision – 2 December 2026\nThe concept behind the 10 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 28.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Ethics in today's news at 12 PM",
-   "title": "GS-III | Concept – Crisil Raises India's FY27 Growth Forecast to 7.3% | Weekly revision – 2 December 2026",
-   "sync": {
-    "result": "FAIL",
-    "md5": "df56ff9f235d73f0abc75ef46a11d522",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Crisil\" – heard \"krizil\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
-     "T5 ROBOTIC – name heard wrongly: \"Rating\" – heard \"warning\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-07T01:13+05:30",
-    "names": [
-     "Crisil",
-     "Rating"
-    ]
-   }
+   "title": "GS-III | Concept – Crisil Raises India's FY27 Growth Forecast to 7.3% | Weekly revision – 2 December 2026"
   },
   {
    "kind": "photo",
@@ -15566,24 +15492,24 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 11.5,
-   "length": 172.0,
+   "length": 171.0,
    "page": 28,
    "summary": "Crisil flagged a weak monsoon and heat for farm output, inflation and higher interest rates for household spending, and a split among firms.",
    "clip_at": [
     2597.02,
-    2757.52
+    2756.49
    ],
    "media": [
-    "wk0712-in-3c_yt_B1_916.mp4"
+    "wk0712-in-3c_yt_B2_916.mp4"
    ],
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-3c_yt_B1_916.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-3c_yt_B2_916.mp4"
      ],
-     "md5": "6063973633845d960fa030427e78105f",
-     "size": 6365821,
-     "name": "wk0712-in-3c_yt_B1_916.mp4"
+     "md5": "020469a4047f13d6a12d03122dea8bfd",
+     "size": 6232803,
+     "name": "wk0712-in-3c_yt_B2_916.mp4"
     }
    ],
    "next_tag": "Next Question Tests your Knowledge on Ethics in today's news at 12:08 PM",
@@ -15606,22 +15532,7 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ],
-   "sync": {
-    "result": "FAIL",
-    "md5": "6063973633845d960fa030427e78105f",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Crisil\" – heard \"krizil\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
-     "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
-     "T5 ROBOTIC – name heard wrongly: \"Rating\" – heard \"warning\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-07T01:13+05:30",
-    "names": [
-     "Crisil",
-     "Previous",
-     "Rating"
-    ]
-   }
+   ]
   },
   {
    "platform": "instagram",
@@ -15723,43 +15634,30 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 13.5,
-   "length": 175.1,
+   "length": 174.0,
    "page": 41,
    "summary": "Changing a definition to produce a wanted figure corrupts the data on which all planning rests.",
    "clip_at": [
     4267.93,
-    4431.43
+    4430.39
    ],
    "media": [
-    "wk0712-in-4c_B1.mp4"
+    "wk0712-in-4c_B2.mp4"
    ],
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-4c_B1.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-4c_B2.mp4"
      ],
-     "md5": "39ee54ec7bb4ed62d5b11fb784c2273f",
-     "size": 6286958,
-     "name": "wk0712-in-4c_B1.mp4"
+     "md5": "dd81c9d15bb49b9a04ab174c054834f7",
+     "size": 6242273,
+     "name": "wk0712-in-4c_B2.mp4"
     }
    ],
    "cover": "wk0712-in-4c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-4c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-IV MCQ: Ethics in Today's News\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV Concept – Ethics in Today's News | Weekly revision – 5 December 2026\nThe concept behind the 12 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 41.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS4",
-   "next_tag": "Next Question Tests your Knowledge on Mauritania – mapping at 2 PM",
-   "sync": {
-    "result": "FAIL",
-    "md5": "39ee54ec7bb4ed62d5b11fb784c2273f",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Obedience\" – heard \"direct\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
-     "T5 ROBOTIC – name heard wrongly: \"Tolerance\" – heard \"balance\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-07T01:13+05:30",
-    "names": [
-     "Obedience",
-     "Tolerance"
-    ]
-   }
+   "next_tag": "Next Question Tests your Knowledge on Mauritania – mapping at 2 PM"
   },
   {
    "platform": "facebook",
@@ -15860,42 +15758,29 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 13.5,
-   "length": 175.1,
+   "length": 174.0,
    "page": 41,
    "summary": "Changing a definition to produce a wanted figure corrupts the data on which all planning rests.",
    "clip_at": [
     4267.93,
-    4431.43
+    4430.39
    ],
    "media": [
-    "wk0712-in-4c_B1.mp4"
+    "wk0712-in-4c_B2.mp4"
    ],
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-4c_B1.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-4c_B2.mp4"
      ],
-     "md5": "39ee54ec7bb4ed62d5b11fb784c2273f",
-     "size": 6286958,
-     "name": "wk0712-in-4c_B1.mp4"
+     "md5": "dd81c9d15bb49b9a04ab174c054834f7",
+     "size": 6242273,
+     "name": "wk0712-in-4c_B2.mp4"
     }
    ],
    "caption": "💡 The concept behind the GS-IV MCQ: Ethics in Today's News\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV Concept – Ethics in Today's News | Weekly revision – 5 December 2026\nThe concept behind the 12 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 41.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Mauritania – mapping at 2 PM",
-   "title": "GS-IV | Concept – Ethics in Today's News | Weekly revision – 5 December 2026",
-   "sync": {
-    "result": "FAIL",
-    "md5": "39ee54ec7bb4ed62d5b11fb784c2273f",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Obedience\" – heard \"direct\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
-     "T5 ROBOTIC – name heard wrongly: \"Tolerance\" – heard \"balance\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-07T01:13+05:30",
-    "names": [
-     "Obedience",
-     "Tolerance"
-    ]
-   }
+   "title": "GS-IV | Concept – Ethics in Today's News | Weekly revision – 5 December 2026"
   },
   {
    "kind": "photo",
@@ -16107,24 +15992,24 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 13.5,
-   "length": 175.1,
+   "length": 174.0,
    "page": 41,
    "summary": "Changing a definition to produce a wanted figure corrupts the data on which all planning rests.",
    "clip_at": [
     4267.93,
-    4431.43
+    4430.39
    ],
    "media": [
-    "wk0712-in-4c_yt_B1_916.mp4"
+    "wk0712-in-4c_yt_B2_916.mp4"
    ],
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-4c_yt_B1_916.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-4c_yt_B2_916.mp4"
      ],
-     "md5": "d34a3bc9df0ce351b44610fb1c85d0ed",
-     "size": 6659567,
-     "name": "wk0712-in-4c_yt_B1_916.mp4"
+     "md5": "0658c63e9c34f200fe994f90380351e3",
+     "size": 6582307,
+     "name": "wk0712-in-4c_yt_B2_916.mp4"
     }
    ],
    "next_tag": "Next Question Tests your Knowledge on Mauritania – mapping at 2:09 PM",
@@ -16147,20 +16032,7 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ],
-   "sync": {
-    "result": "FAIL",
-    "md5": "d34a3bc9df0ce351b44610fb1c85d0ed",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Obedience\" – heard \"direct\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
-     "T5 ROBOTIC – name heard wrongly: \"Tolerance\" – heard \"balance\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-07T01:13+05:30",
-    "names": [
-     "Obedience",
-     "Tolerance"
-    ]
-   }
+   ]
   },
   {
    "platform": "instagram",
@@ -16270,41 +16142,30 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 15.5,
-   "length": 171.5,
+   "length": 170.7,
    "page": 10,
    "summary": "Mauritania borders Western Sahara, Algeria, Mali and Senegal – not Morocco. About 90%, not half, of it lies in the Sahara.",
    "clip_at": [
     820.41,
-    980.4
+    979.53
    ],
    "media": [
-    "wk0712-in-5c_B1.mp4"
+    "wk0712-in-5c_B2.mp4"
    ],
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-5c_B1.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-5c_B2.mp4"
      ],
-     "md5": "0e0272ec953c5763bb7c7f3d669ac279",
-     "size": 6468019,
-     "name": "wk0712-in-5c_B1.mp4"
+     "md5": "e6ead2eb51573f67962425c4d1394181",
+     "size": 6465712,
+     "name": "wk0712-in-5c_B2.mp4"
     }
    ],
    "cover": "wk0712-in-5c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-5c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: Mauritania\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Mauritania | Weekly revision – 3 December 2026\nThe concept behind the 2 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 10.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS1",
-   "next_tag": "Next Question Tests your Knowledge on Judicial review at 4 PM",
-   "sync": {
-    "result": "FAIL",
-    "md5": "0e0272ec953c5763bb7c7f3d669ac279",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Kediet\" – heard \"kediate\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-07T01:13+05:30",
-    "names": [
-     "Kediet"
-    ]
-   }
+   "next_tag": "Next Question Tests your Knowledge on Judicial review at 4 PM"
   },
   {
    "platform": "facebook",
@@ -16413,40 +16274,29 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 15.5,
-   "length": 171.5,
+   "length": 170.7,
    "page": 10,
    "summary": "Mauritania borders Western Sahara, Algeria, Mali and Senegal – not Morocco. About 90%, not half, of it lies in the Sahara.",
    "clip_at": [
     820.41,
-    980.4
+    979.53
    ],
    "media": [
-    "wk0712-in-5c_B1.mp4"
+    "wk0712-in-5c_B2.mp4"
    ],
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-5c_B1.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-5c_B2.mp4"
      ],
-     "md5": "0e0272ec953c5763bb7c7f3d669ac279",
-     "size": 6468019,
-     "name": "wk0712-in-5c_B1.mp4"
+     "md5": "e6ead2eb51573f67962425c4d1394181",
+     "size": 6465712,
+     "name": "wk0712-in-5c_B2.mp4"
     }
    ],
    "caption": "💡 The concept behind the GS-I MCQ: Mauritania\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Mauritania | Weekly revision – 3 December 2026\nThe concept behind the 2 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 10.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Judicial review at 4 PM",
-   "title": "GS-I | Concept – Mauritania | Weekly revision – 3 December 2026",
-   "sync": {
-    "result": "FAIL",
-    "md5": "0e0272ec953c5763bb7c7f3d669ac279",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Kediet\" – heard \"kediate\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-07T01:13+05:30",
-    "names": [
-     "Kediet"
-    ]
-   }
+   "title": "GS-I | Concept – Mauritania | Weekly revision – 3 December 2026"
   },
   {
    "kind": "photo",
@@ -16666,24 +16516,24 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 15.5,
-   "length": 171.5,
+   "length": 170.7,
    "page": 10,
    "summary": "Mauritania borders Western Sahara, Algeria, Mali and Senegal – not Morocco. About 90%, not half, of it lies in the Sahara.",
    "clip_at": [
     820.41,
-    980.4
+    979.53
    ],
    "media": [
-    "wk0712-in-5c_yt_B1_916.mp4"
+    "wk0712-in-5c_yt_B2_916.mp4"
    ],
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-5c_yt_B1_916.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-5c_yt_B2_916.mp4"
      ],
-     "md5": "c5720256cb7ab4c198fc0c6b5dd8df24",
-     "size": 6777720,
-     "name": "wk0712-in-5c_yt_B1_916.mp4"
+     "md5": "8a837ecb47fbf77236ff1e2f3b033984",
+     "size": 6774649,
+     "name": "wk0712-in-5c_yt_B2_916.mp4"
     }
    ],
    "next_tag": "Next Question Tests your Knowledge on Judicial review at 4:05 PM",
@@ -16706,18 +16556,7 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ],
-   "sync": {
-    "result": "FAIL",
-    "md5": "c5720256cb7ab4c198fc0c6b5dd8df24",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Kediet\" – heard \"kediate\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-07T01:13+05:30",
-    "names": [
-     "Kediet"
-    ]
-   }
+   ]
   },
   {
    "platform": "instagram",
@@ -16819,41 +16658,30 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 17.5,
-   "length": 175.1,
+   "length": 174.5,
    "page": 17,
    "summary": "Restraint still acts on real violations; passivity does not – so they differ (I). If both overreach and passivity are faults, courts can err in either direction (III).",
    "clip_at": [
     1541.09,
-    1704.59
+    1704.02
    ],
    "media": [
-    "wk0712-in-6c_B1.mp4"
+    "wk0712-in-6c_B2.mp4"
    ],
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-6c_B1.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-6c_B2.mp4"
      ],
-     "md5": "494b698d505dbdd986d4a9aad6964bbb",
-     "size": 6372863,
-     "name": "wk0712-in-6c_B1.mp4"
+     "md5": "049f71bb1e700862c0733d5fdb50216e",
+     "size": 6337657,
+     "name": "wk0712-in-6c_B2.mp4"
     }
    ],
    "cover": "wk0712-in-6c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-6c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-II MCQ: Judicial Review\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – Judicial Review | Weekly revision – 4 December 2026\nThe concept behind the 4 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 17.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS2",
-   "next_tag": "Next Question Tests your Knowledge on Cybercrime and deepfake abuse at 6 PM",
-   "sync": {
-    "result": "FAIL",
-    "md5": "494b698d505dbdd986d4a9aad6964bbb",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Reasoned\" – heard \"reason\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-07T01:13+05:30",
-    "names": [
-     "Reasoned"
-    ]
-   }
+   "next_tag": "Next Question Tests your Knowledge on Cybercrime and deepfake abuse at 6 PM"
   },
   {
    "platform": "facebook",
@@ -16954,40 +16782,29 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 17.5,
-   "length": 175.1,
+   "length": 174.5,
    "page": 17,
    "summary": "Restraint still acts on real violations; passivity does not – so they differ (I). If both overreach and passivity are faults, courts can err in either direction (III).",
    "clip_at": [
     1541.09,
-    1704.59
+    1704.02
    ],
    "media": [
-    "wk0712-in-6c_B1.mp4"
+    "wk0712-in-6c_B2.mp4"
    ],
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-6c_B1.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-6c_B2.mp4"
      ],
-     "md5": "494b698d505dbdd986d4a9aad6964bbb",
-     "size": 6372863,
-     "name": "wk0712-in-6c_B1.mp4"
+     "md5": "049f71bb1e700862c0733d5fdb50216e",
+     "size": 6337657,
+     "name": "wk0712-in-6c_B2.mp4"
     }
    ],
    "caption": "💡 The concept behind the GS-II MCQ: Judicial Review\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – Judicial Review | Weekly revision – 4 December 2026\nThe concept behind the 4 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 17.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Cybercrime and deepfake abuse at 6 PM",
-   "title": "GS-II | Concept – Judicial Review | Weekly revision – 4 December 2026",
-   "sync": {
-    "result": "FAIL",
-    "md5": "494b698d505dbdd986d4a9aad6964bbb",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Reasoned\" – heard \"reason\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-07T01:13+05:30",
-    "names": [
-     "Reasoned"
-    ]
-   }
+   "title": "GS-II | Concept – Judicial Review | Weekly revision – 4 December 2026"
   },
   {
    "kind": "photo",
@@ -17199,24 +17016,24 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 17.5,
-   "length": 175.1,
+   "length": 174.5,
    "page": 17,
    "summary": "Restraint still acts on real violations; passivity does not – so they differ (I). If both overreach and passivity are faults, courts can err in either direction (III).",
    "clip_at": [
     1541.09,
-    1704.59
+    1704.02
    ],
    "media": [
-    "wk0712-in-6c_yt_B1_916.mp4"
+    "wk0712-in-6c_yt_B2_916.mp4"
    ],
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-6c_yt_B1_916.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-6c_yt_B2_916.mp4"
      ],
-     "md5": "0c7fcabd45ee828ac4ebe1eb52b95f0c",
-     "size": 6691888,
-     "name": "wk0712-in-6c_yt_B1_916.mp4"
+     "md5": "492a479f902ea1d6b9b97790342f9b9b",
+     "size": 6645491,
+     "name": "wk0712-in-6c_yt_B2_916.mp4"
     }
    ],
    "next_tag": "Next Question Tests your Knowledge on Cybercrime and deepfake abuse at 6:06 PM",
@@ -17239,18 +17056,7 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ],
-   "sync": {
-    "result": "FAIL",
-    "md5": "0c7fcabd45ee828ac4ebe1eb52b95f0c",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Reasoned\" – heard \"reason\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-07T01:13+05:30",
-    "names": [
-     "Reasoned"
-    ]
-   }
+   ]
   },
   {
    "platform": "instagram",
@@ -17888,36 +17694,30 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 21.5,
-   "length": 175.1,
+   "length": 164.3,
    "page": 34,
    "summary": "Redrawing boundaries for a party is gerrymandering.",
    "clip_at": [
     3414.4,
-    3577.9
+    3567.21
    ],
    "media": [
-    "wk0712-in-8c_B1.mp4"
+    "wk0712-in-8c_B2.mp4"
    ],
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-8c_B1.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-8c_B2.mp4"
      ],
-     "md5": "2f273f07b03a75e6a2bd800578f0214a",
-     "size": 6073661,
-     "name": "wk0712-in-8c_B1.mp4"
+     "md5": "08cbab58943fbbdaa043f8a8f7662c5e",
+     "size": 5696111,
+     "name": "wk0712-in-8c_B2.mp4"
     }
    ],
    "cover": "wk0712-in-8c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-8c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-IV MCQ: Ethics in Today's News\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV Concept – Ethics in Today's News | Weekly revision – 1 December 2026\nThe concept behind the 8 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 34.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS4",
-   "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
-   "sync": {
-    "result": "PASS",
-    "md5": "2f273f07b03a75e6a2bd800578f0214a",
-    "why": [],
-    "checked": "2026-12-07T01:13+05:30"
-   }
+   "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan"
   },
   {
    "platform": "facebook",
@@ -18018,35 +17818,29 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 21.5,
-   "length": 175.1,
+   "length": 164.3,
    "page": 34,
    "summary": "Redrawing boundaries for a party is gerrymandering.",
    "clip_at": [
     3414.4,
-    3577.9
+    3567.21
    ],
    "media": [
-    "wk0712-in-8c_B1.mp4"
+    "wk0712-in-8c_B2.mp4"
    ],
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-8c_B1.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-8c_B2.mp4"
      ],
-     "md5": "2f273f07b03a75e6a2bd800578f0214a",
-     "size": 6073661,
-     "name": "wk0712-in-8c_B1.mp4"
+     "md5": "08cbab58943fbbdaa043f8a8f7662c5e",
+     "size": 5696111,
+     "name": "wk0712-in-8c_B2.mp4"
     }
    ],
    "caption": "💡 The concept behind the GS-IV MCQ: Ethics in Today's News\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV Concept – Ethics in Today's News | Weekly revision – 1 December 2026\nThe concept behind the 8 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 34.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
-   "title": "GS-IV | Concept – Ethics in Today's News | Weekly revision – 1 December 2026",
-   "sync": {
-    "result": "PASS",
-    "md5": "2f273f07b03a75e6a2bd800578f0214a",
-    "why": [],
-    "checked": "2026-12-07T01:13+05:30"
-   }
+   "title": "GS-IV | Concept – Ethics in Today's News | Weekly revision – 1 December 2026"
   },
   {
    "kind": "photo",
@@ -18258,24 +18052,24 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 21.5,
-   "length": 175.1,
+   "length": 164.3,
    "page": 34,
    "summary": "Redrawing boundaries for a party is gerrymandering.",
    "clip_at": [
     3414.4,
-    3577.9
+    3567.21
    ],
    "media": [
-    "wk0712-in-8c_yt_B1_916.mp4"
+    "wk0712-in-8c_yt_B2_916.mp4"
    ],
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-8c_yt_B1_916.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-8c_yt_B2_916.mp4"
      ],
-     "md5": "75ceb502d30aa3cbd5ef951a8ccf362a",
-     "size": 6426859,
-     "name": "wk0712-in-8c_yt_B1_916.mp4"
+     "md5": "6d6bdb98f3cf6c840f65b3f15a8a4d87",
+     "size": 6070997,
+     "name": "wk0712-in-8c_yt_B2_916.mp4"
     }
    ],
    "next_tag": "Next Questions: tomorrow at 6 AM on this channel",
@@ -18298,13 +18092,7 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ],
-   "sync": {
-    "result": "PASS",
-    "md5": "75ceb502d30aa3cbd5ef951a8ccf362a",
-    "why": [],
-    "checked": "2026-12-07T01:13+05:30"
-   }
+   ]
   }
  ],
  "extras": [
