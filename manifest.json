@@ -15663,7 +15663,13 @@
    "cover": "wk0712-in-4c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-4c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-IV MCQ: Ethics in Today's News\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV Concept – Ethics in Today's News | Weekly revision – 5 December 2026\nThe concept behind the 12 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 41.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS4",
-   "next_tag": "Next Question Tests your Knowledge on Mauritania – mapping at 2 PM"
+   "next_tag": "Next Question Tests your Knowledge on Mauritania – mapping at 2 PM",
+   "sync": {
+    "result": "PASS",
+    "md5": "d891ccb824d0d496442e458b6d53d8eb",
+    "why": [],
+    "checked": "2026-12-07T03:24+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -15786,7 +15792,13 @@
    ],
    "caption": "💡 The concept behind the GS-IV MCQ: Ethics in Today's News\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV Concept – Ethics in Today's News | Weekly revision – 5 December 2026\nThe concept behind the 12 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 41.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Mauritania – mapping at 2 PM",
-   "title": "GS-IV | Concept – Ethics in Today's News | Weekly revision – 5 December 2026"
+   "title": "GS-IV | Concept – Ethics in Today's News | Weekly revision – 5 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "d891ccb824d0d496442e458b6d53d8eb",
+    "why": [],
+    "checked": "2026-12-07T03:24+05:30"
+   }
   },
   {
    "kind": "photo",
@@ -16038,7 +16050,13 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "511ba5fb1775cf9530a790ded3946f96",
+    "why": [],
+    "checked": "2026-12-07T03:24+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -16165,10 +16183,15 @@
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: Mauritania\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Mauritania | Weekly revision – 3 December 2026\nThe concept behind the 2 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 10.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS1",
    "next_tag": "Next Question Tests your Knowledge on Judicial review at 4 PM",
    "sync": {
-    "result": "PASS",
+    "result": "FAIL",
     "md5": "e6ead2eb51573f67962425c4d1394181",
-    "why": [],
-    "checked": "2026-12-07T03:11+05:30"
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Kediet\" – heard \"kediat\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-07T03:24+05:30",
+    "names": [
+     "Kediet"
+    ]
    }
   },
   {
@@ -16294,10 +16317,15 @@
    "next_tag": "Next Question Tests your Knowledge on Judicial review at 4 PM",
    "title": "GS-I | Concept – Mauritania | Weekly revision – 3 December 2026",
    "sync": {
-    "result": "PASS",
+    "result": "FAIL",
     "md5": "e6ead2eb51573f67962425c4d1394181",
-    "why": [],
-    "checked": "2026-12-07T03:11+05:30"
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Kediet\" – heard \"kediat\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-07T03:24+05:30",
+    "names": [
+     "Kediet"
+    ]
    }
   },
   {
@@ -16552,10 +16580,15 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "PASS",
+    "result": "FAIL",
     "md5": "8a837ecb47fbf77236ff1e2f3b033984",
-    "why": [],
-    "checked": "2026-12-07T03:12+05:30"
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Kediet\" – heard \"kediat\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-07T03:24+05:30",
+    "names": [
+     "Kediet"
+    ]
    }
   },
   {
@@ -16683,10 +16716,15 @@
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-II MCQ: Judicial Review\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – Judicial Review | Weekly revision – 4 December 2026\nThe concept behind the 4 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 17.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS2",
    "next_tag": "Next Question Tests your Knowledge on Cybercrime and deepfake abuse at 6 PM",
    "sync": {
-    "result": "PASS",
+    "result": "FAIL",
     "md5": "049f71bb1e700862c0733d5fdb50216e",
-    "why": [],
-    "checked": "2026-12-07T03:11+05:30"
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Reasoned\" – heard \"reason\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-07T03:24+05:30",
+    "names": [
+     "Reasoned"
+    ]
    }
   },
   {
@@ -16812,10 +16850,15 @@
    "next_tag": "Next Question Tests your Knowledge on Cybercrime and deepfake abuse at 6 PM",
    "title": "GS-II | Concept – Judicial Review | Weekly revision – 4 December 2026",
    "sync": {
-    "result": "PASS",
+    "result": "FAIL",
     "md5": "049f71bb1e700862c0733d5fdb50216e",
-    "why": [],
-    "checked": "2026-12-07T03:12+05:30"
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Reasoned\" – heard \"reason\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-07T03:24+05:30",
+    "names": [
+     "Reasoned"
+    ]
    }
   },
   {
@@ -17070,10 +17113,15 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "PASS",
+    "result": "FAIL",
     "md5": "492a479f902ea1d6b9b97790342f9b9b",
-    "why": [],
-    "checked": "2026-12-07T03:12+05:30"
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Reasoned\" – heard \"reason\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-07T03:24+05:30",
+    "names": [
+     "Reasoned"
+    ]
    }
   },
   {
@@ -17204,7 +17252,7 @@
     "result": "PASS",
     "md5": "87ca443d092680c05bcd2262123b06a8",
     "why": [],
-    "checked": "2026-12-07T01:36+05:30"
+    "checked": "2026-12-07T03:24+05:30"
    }
   },
   {
@@ -17333,7 +17381,7 @@
     "result": "PASS",
     "md5": "87ca443d092680c05bcd2262123b06a8",
     "why": [],
-    "checked": "2026-12-07T01:36+05:30"
+    "checked": "2026-12-07T03:24+05:30"
    }
   },
   {
@@ -17591,7 +17639,7 @@
     "result": "PASS",
     "md5": "5786cda34884173441031966dda76afd",
     "why": [],
-    "checked": "2026-12-07T01:36+05:30"
+    "checked": "2026-12-07T03:24+05:30"
    }
   },
   {
@@ -17717,7 +17765,13 @@
    "cover": "wk0712-in-8c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/wk0712-in-8c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-IV MCQ: Ethics in Today's News\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV Concept – Ethics in Today's News | Weekly revision – 1 December 2026\nThe concept behind the 8 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 34.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS4",
-   "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan"
+   "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
+   "sync": {
+    "result": "PASS",
+    "md5": "d4a517266231e0c8d9e1a557ab9a4b7e",
+    "why": [],
+    "checked": "2026-12-07T03:24+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -17840,7 +17894,13 @@
    ],
    "caption": "💡 The concept behind the GS-IV MCQ: Ethics in Today's News\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV Concept – Ethics in Today's News | Weekly revision – 1 December 2026\nThe concept behind the 8 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 34.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
-   "title": "GS-IV | Concept – Ethics in Today's News | Weekly revision – 1 December 2026"
+   "title": "GS-IV | Concept – Ethics in Today's News | Weekly revision – 1 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "d4a517266231e0c8d9e1a557ab9a4b7e",
+    "why": [],
+    "checked": "2026-12-07T03:24+05:30"
+   }
   },
   {
    "kind": "photo",
@@ -18092,7 +18152,13 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "fe5bd3b0628e77706a19372cd8f86d6a",
+    "why": [],
+    "checked": "2026-12-07T03:24+05:30"
+   }
   }
  ],
  "extras": [
