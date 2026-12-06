@@ -16213,18 +16213,10 @@
    "answer": "✅ The Concept: (b) Most of its interior lies in the Sahara, with little water\n🎯 The UPSC Prep-Check: (b) III only\n🏆 The UPSC Expert: (a) Only one",
    "title": "GS-I | MCQs Explained (3 levels) – Mauritania – mapping | Weekly revision – 3 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "47f5e3dc85b5f478d890c63d0956fbc3",
-    "why": [
-     "T3 highlights vs voice off by up to 2.1s inside the clip",
-     "T5 ROBOTIC – name heard wrongly: \"Ijill\" – heard \"igil\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
-     "T5 ROBOTIC – name heard wrongly: \"Kediet\" – heard \"meditranian\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-07T01:13+05:30",
-    "names": [
-     "Ijill",
-     "Kediet"
-    ]
+    "why": [],
+    "checked": "2026-12-07T02:42+05:30"
    }
   },
   {
