@@ -12614,15 +12614,10 @@
    "links_file": "30_November_2026",
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "0eb5f52291b74bc1968eb5c7bc38a23a",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Cyber\" – heard \"cybercrime\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-07T01:13+05:30",
-    "names": [
-     "Cyber"
-    ]
+    "why": [],
+    "checked": "2026-12-07T03:28+05:30"
    }
   },
   {
