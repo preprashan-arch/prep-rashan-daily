@@ -429,9 +429,14 @@
    "tries": 0
   },
   "pa0612-yo-5a": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-06T09:59+05:30"
+   "time": "2026-12-06T09:59+05:30",
+   "id": "BIu5eV7aAvg",
+   "url": "https://youtu.be/BIu5eV7aAvg",
+   "uploaded": "2026-12-06T09:59+05:30",
+   "scheduled": "2026-12-06T15:02:00+05:30",
+   "lang": "hi"
   }
  },
  "links": {
