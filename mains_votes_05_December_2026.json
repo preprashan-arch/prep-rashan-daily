@@ -1,5 +1,7 @@
 {
- "votes": {},
+ "votes": {
+  "6": 1
+ },
  "poll": {
   "1": 0,
   "2": 0,
@@ -13,5 +15,5 @@
   "10": 0
  },
  "counted_at": "2026-12-06T17:03+05:30",
- "note": "Telegram 3 PM poll: 1 vote (Q6); no question-number comments on Instagram/Facebook/Telegram"
+ "note": "votes = Telegram 3 PM poll (1 vote, Q6) \u2013 no question-number comments on Instagram/Facebook/Telegram; poll = the poll counts"
 }
