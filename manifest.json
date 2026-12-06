@@ -12392,17 +12392,10 @@
    "links_file": "03_December_2026",
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "0e39e696fde7dd95c5e5dd001202e119",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Ijill\" – heard \"all\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
-     "T5 ROBOTIC – name heard wrongly: \"Kediet\" – heard \"kediat\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-07T01:13+05:30",
-    "names": [
-     "Ijill",
-     "Kediet"
-    ]
+    "why": [],
+    "checked": "2026-12-07T03:28+05:30"
    }
   },
   {
