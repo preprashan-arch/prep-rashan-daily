@@ -718,7 +718,9 @@
    "thumb": "set",
    "lang": "hi",
    "processing": "succeeded",
-   "error": null
+   "error": null,
+   "playlist": "added",
+   "tries": 0
   },
   "pa0612-yo-2c": {
    "status": "done",
