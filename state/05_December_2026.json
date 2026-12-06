@@ -489,7 +489,7 @@
    "tries": 0
   },
   "pa0612-yo-6q": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-06T10:21+05:30",
    "id": "Z0cOghiMTHA",
@@ -497,17 +497,21 @@
    "uploaded": "2026-12-06T10:21+05:30",
    "thumb": "set",
    "scheduled": "2026-12-06T16:10:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "pa0612-yo-6a": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-06T10:21+05:30",
    "id": "1Lf9GMq__Lk",
    "url": "https://youtu.be/1Lf9GMq__Lk",
    "uploaded": "2026-12-06T10:21+05:30",
    "scheduled": "2026-12-06T17:05:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   }
  },
  "links": {
