@@ -2919,1394 +2919,1406 @@ reviews PSL and Lead Bank Scheme.
 members में RBI Deputy Governor शिरीष चंद्र मुर्मू,
 
 731
-00:51:07,721 --> 00:51:11,809
+00:51:07,721 --> 00:51:11,639
 पूर्व Deputy Governor एन एस विश्वनाथन और पद्मजा चुंडुरु हैं,
 
 732
-00:51:11,809 --> 00:51:15,276
+00:51:11,639 --> 00:51:17,600
 और यह Priority Sector Lending और Lead Bank Scheme का भी review करेगी। Mains angle,
 
 733
-00:51:15,544 --> 00:51:16,037
-stability and inclusion by twenty forty seven.
+00:51:17,600 --> 00:51:20,200
+in English: Banking reforms for growth,
 
 734
-00:51:16,037 --> 00:51:27,101
-यानी Mains में पूछा जा सकता है कि विकसित भारत दो हज़ार सैंतालीस के लिए banks में कौन
+00:51:20,200 --> 00:51:22,600
+stability and inclusion by twenty forty seven.
 
 735
-00:51:27,101 --> 00:51:32,096
-से सुधार चाहिए, stability और inclusion बचाते हुए।
+00:51:22,600 --> 00:51:27,945
+यानी Mains में पूछा जा सकता है कि विकसित भारत दो हज़ार सैंतालीस के लिए banks में कौन
 
 736
-00:51:32,096 --> 00:51:37,949
-अब इसी विषय के PYQ और FQ। Previous year and possible questions. PYQ, Prelims,
+00:51:27,945 --> 00:51:31,797
+से सुधार चाहिए, stability और inclusion बचाते हुए।
 
 737
-00:51:37,949 --> 00:51:43,096
-in English: No direct PYQ, nearest: UPSC CSE Prelims twenty sixteen:
+00:51:31,797 --> 00:51:37,294
+अब इसी विषय के PYQ और FQ। Previous year and possible questions. PYQ,
 
 738
+00:51:37,294 --> 00:51:43,096
+Prelims, in English: No direct PYQ, nearest: UPSC CSE Prelims twenty sixteen:
+
+739
 00:51:43,096 --> 00:51:48,758
 The establishment of Payment Banks is being allowed in India to promote financial
 
-739
+740
 00:51:48,758 --> 00:51:53,907
 inclusion. Which of the following statements is or are correct in this context? one.
 
-740
+741
 00:51:53,907 --> 00:51:58,006
 Mobile telephone companies and supermarket chains that are owned and controlled by
 
-741
+742
 00:51:58,006 --> 00:52:01,937
 residents are eligible to be promoters of Payment Banks. two.
 
-742
+743
 00:52:01,937 --> 00:52:05,660
 Payment Banks can issue both credit cards and debit cards. three.
 
-743
+744
 00:52:05,660 --> 00:52:08,217
 Payment Banks cannot undertake lending activities.
 
-744
+745
 00:52:08,217 --> 00:52:11,462
 Select the correct answer using the code given below.
 
-745
+746
 00:52:11,462 --> 00:52:16,653
 a one and two only b one and three only c two only d one,
 
-746
+747
 00:52:16,653 --> 00:52:21,542
 two and three PYQ, Mains, in English: No direct PYQ, nearest:
 
-747
+748
 00:52:21,542 --> 00:52:25,982
 UPSC CSE Mains twenty sixteen, GS III:
 
-748
+749
 00:52:25,982 --> 00:52:31,350
 प्रधान मंत्री January Dhan योजना PMJDY is necessary for bringing unbanked to the
 
-749
+750
 00:52:31,350 --> 00:52:33,162
 institutional finance fold.
 
-750
+751
 00:52:33,162 --> 00:52:36,898
 Do you agree with this for financial inclusion of the poorer section of the Indian
 
-751
+752
 00:52:36,898 --> 00:52:41,322
 society? Give arguments to justify your opinion. FQ, Prelims, in English:
 
-752
+753
 00:52:41,322 --> 00:52:45,042
 With reference to the High Level Committee on Banking for विकसित भारत,
 
-753
+754
 00:52:45,042 --> 00:52:47,562
 consider the following statements: one.
 
-754
+755
 00:52:47,562 --> 00:52:51,542
 It was announced in the Union Budget twenty twenty six to twenty seven. two.
 
-755
+756
 00:52:51,542 --> 00:52:54,922
 It is headed by the Governor of the Reserve Bank of India. three.
 
-756
+757
 00:52:54,922 --> 00:52:57,742
 Its terms of reference include a review of the Lead Bank Scheme.
 
-757
+758
 00:52:57,742 --> 00:53:00,513
 Which of the statements given above are correct?
 
-758
+759
 00:53:00,513 --> 00:53:04,749
 a one and two only b two and three only c one and three only d one,
 
-759
+760
 00:53:04,749 --> 00:53:07,354
 two and three Ans: c FQ, Mains, in English:
 
-760
+761
 00:53:07,354 --> 00:53:11,542
 What reforms does India banking sector need to support the goal of विकसित भारत
 
-761
+762
 00:53:11,542 --> 00:53:15,551
 twenty forty seven while keeping it stable and inclusive? Discuss.
 
-762
+763
 00:53:15,551 --> 00:53:20,913
 Answer in one hundred fifty words ten चौदहवाँ topic, Economy,
 
-763
+764
 00:53:20,913 --> 00:53:23,635
 competition policy: Competition Commission of India:
 
-764
+765
 00:53:23,635 --> 00:53:25,715
 Clearing a Global Fertiliser Deal।
 
-765
+766
 00:53:25,715 --> 00:53:30,079
 चार December दो हज़ार छब्बीस को Competition Commission of India ने KAES Phosphate
 
-766
+767
 00:53:30,079 --> 00:53:34,335
 Holdings को जॉर्फ़ Fertilizers Company I में पचास percent हिस्सेदारी ख़रीदने का
 
-767
+768
 00:53:34,335 --> 00:53:39,702
 approval दिया। Deal विदेश की है, पर इस plant की DAP India तक आती है। Figures देखिए।
 
-768
+769
 00:53:39,702 --> 00:53:44,578
 पचास percent, यानी stake in जॉर्फ़ acquired। दो हज़ार दो, यानी competition Act।
 
-769
+770
 00:53:44,578 --> 00:53:49,821
 तीन से सात, यानी members incl. chair। पैंसठ, यानी upper age limit। Illustration में:
 
-770
+771
 00:53:49,821 --> 00:53:53,913
 The four jobs of the Competition Commission। इसमें हैं: Section तीन:
 
-771
+772
 00:53:53,913 --> 00:53:59,373
 anti competitive agreements; Section चार: abuse of dominance; Sections पाँच and छह:
 
-772
+773
 00:53:59,373 --> 00:54:04,200
 combinations; Section उनचास: competition advocacy। नीचे Reach abroad:
 
-773
+774
 00:54:04,200 --> 00:54:09,277
 Section बत्तीस, deals outside India that harm competition in India। Key terms:
 
-774
+775
 00:54:09,277 --> 00:54:15,074
 Combination, यानी merger or acquisition। Section बत्तीस, यानी effects inside India।
 
-775
+776
 00:54:15,074 --> 00:54:20,280
 NCLAT, यानी appeals forum। अब चार cards। पहला card, body: Section सात,
 
-776
+777
 00:54:20,280 --> 00:54:25,992
 दो हज़ार दो Act, तीन से सात members, और पाँच year terms। दूसरा card, jobs:
 
-777
+778
 00:54:25,992 --> 00:54:31,513
 Section तीन: agreements, Section चार: abuse, और Sections पाँच, छह: deals।
 
-778
+779
 00:54:31,513 --> 00:54:37,430
 तीसरा card, reach: Section बत्तीस abroad, जॉर्फ़ DAP supply, और Approve or block।
 
-779
+780
 00:54:37,430 --> 00:54:42,859
 चौथा card, appeals: NCLAT, Supreme Court, और Abuse barred। Prelims hook, in English:
 
-780
+781
 00:54:42,859 --> 00:54:46,834
 CCI: Section seven, Competition Act two thousand two;
 
-781
+782
 00:54:46,834 --> 00:54:52,761
 Section thirty two reaches deals abroad; appeals to NCLAT, then SC.
 
-782
+783
 00:54:52,761 --> 00:54:58,859
 यानी CCI Competition Act दो हज़ार दो के Section सात के तहत बनी statutory body है,
 
-783
+784
 00:54:58,859 --> 00:55:02,043
 इसमें chairperson के अलावा दो से छह members होते हैं,
 
-784
+785
 00:55:02,043 --> 00:55:07,115
 Section बत्तीस से यह विदेश के उन deals को भी देख सकता है जो India में competition को
 
-785
+786
 00:55:07,115 --> 00:55:11,845
 नुकसान पहुँचाएँ, और appeal NCLAT में जाती है। Mains angle, in English:
 
-786
+787
 00:55:11,845 --> 00:55:15,564
 Competition law in a globalised market for essential inputs.
 
-787
+788
 00:55:15,564 --> 00:55:19,875
 यानी Mains में पूछा जा सकता है कि India का competition regulator विदेश के mergers
 
-788
+789
 00:55:19,875 --> 00:55:24,018
 क्यों देखे, ख़ासकर fertiliser जैसे ज़रूरी inputs के मामले में।
 
-789
+790
 00:55:24,018 --> 00:55:29,950
 अब इसी विषय के PYQ और FQ। Previous year and possible questions. PYQ,
 
-790
+791
 00:55:29,950 --> 00:55:35,743
 Prelims, in English: No direct PYQ, nearest: UPSC CSE Mains twenty seventeen, GS II:
 
-791
+792
 00:55:35,743 --> 00:55:39,965
 Explain the salient features of the constitution One Hundred and First Amendment
 
-792
+793
 00:55:39,965 --> 00:55:41,061
 Act, twenty sixteen.
 
-793
+794
 00:55:41,061 --> 00:55:45,595
 Do you think it is efficacious enough to remove cascading effect of taxes and
 
-794
+795
 00:55:45,595 --> 00:55:50,806
 provide for common national market for goods and services? PYQ, Mains,
 
-795
+796
 00:55:50,806 --> 00:55:54,778
 in English: No direct PYQ, nearest:
 
-796
+797
 00:55:54,778 --> 00:55:57,755
 UPSC CSE Mains twenty seventeen, GS II:
 
-797
+798
 00:55:57,755 --> 00:56:02,980
 Explain the salient features of the constitution One Hundred and First Amendment
 
-798
+799
 00:56:02,980 --> 00:56:04,420
 Act, twenty sixteen.
 
-799
+800
 00:56:04,420 --> 00:56:08,716
 Do you think it is efficacious enough to remove cascading effect of taxes and
 
-800
+801
 00:56:08,716 --> 00:56:14,058
 provide for common national market for goods and services? FQ, Prelims, in English:
 
-801
+802
 00:56:14,058 --> 00:56:16,602
 With reference to the Competition Commission of India,
 
-802
+803
 00:56:16,602 --> 00:56:19,170
 consider the following statements: one.
 
-803
+804
 00:56:19,170 --> 00:56:23,080
 It is a constitutional body under Article three hundred twenty four. two.
 
-804
+805
 00:56:23,080 --> 00:56:27,463
 It can examine an acquisition made outside India if it is likely to harm competition
 
-805
+806
 00:56:27,463 --> 00:56:28,487
 in India. three.
 
-806
+807
 00:56:28,487 --> 00:56:32,816
 Appeals against its specified orders lie before the National Company Law Appellate
 
-807
+808
 00:56:32,816 --> 00:56:35,674
 Tribunal. Which of the statements given above are correct?
 
-808
+809
 00:56:35,674 --> 00:56:41,071
 a one and two only b two and three only c one and three only d one,
 
-809
+810
 00:56:41,071 --> 00:56:43,181
 two and three Ans: b FQ, Mains, in English:
 
-810
+811
 00:56:43,181 --> 00:56:47,397
 Why should India competition regulator examine mergers that take place abroad?
 
-811
+812
 00:56:47,397 --> 00:56:51,058
 Discuss with reference to supplies of essential inputs like fertilisers.
 
-812
+813
 00:56:51,058 --> 00:56:54,874
 Answer in one hundred fifty words ten पंद्रहवाँ topic, Agriculture,
 
-813
+814
 00:56:54,874 --> 00:56:58,624
 crop improvement: Four New MACS Wheat Varieties for a Warming Climate।
 
-814
+815
 00:56:58,624 --> 00:57:02,787
 पुणे के आघारकर Research Institute ने All India Coordinated Wheat and Barley
 
-815
+816
 00:57:02,787 --> 00:57:07,062
 Improvement Project के तहत चार नई climate resilient wheat varieties बनाई हैं,
 
-816
+817
 00:57:07,062 --> 00:57:10,628
 Peninsular और Central India के किसानों के लिए। Figures देखिए। चार,
 
-817
+818
 00:57:10,628 --> 00:57:16,211
 यानी new varieties। चौरासी point दो q या ha, यानी महाबल potential, Central।
 
-818
+819
 00:57:16,211 --> 00:57:21,014
 बारह point नौ percent, यानी protein in शिवनेरी। तीन, यानी already notified।
 
-819
+820
 00:57:21,014 --> 00:57:26,238
 Photo में खेत में उगते wheat के पौधे दिख रहे हैं। Key terms: Durum,
 
-820
+821
 00:57:26,238 --> 00:57:32,225
 यानी hard wheat for pasta। Terminal heat, यानी heat at grain filling। Lodging,
 
-821
+822
 00:57:32,225 --> 00:57:37,374
 यानी crop falling over। अब चार cards। पहला card, origin:
 
-822
+823
 00:57:37,374 --> 00:57:43,329
 ARI, पुणे, Under DST, और AICW and BIP project। दूसरा card,
 
-823
+824
 00:57:43,329 --> 00:57:49,124
 resilience: Rust resistant, Terminal heat, और Late sowing। तीसरा card, महाबल,
 
-824
+825
 00:57:49,124 --> 00:57:54,753
 शिवनेरी: Durum for pasta, Late sown Peninsular, और Zinc and iron rich। चौथा card,
 
-825
+826
 00:57:54,753 --> 00:57:59,938
 विंध्य, ताम्हिणी: Bread wheat, Central, Semi dwarf, और Late sown, both zones।
 
-826
+827
 00:57:59,938 --> 00:58:04,606
 Prelims hook, in English: ARI पुणे wheat: महाबल durum, शिवनेरी late sown,
 
-827
+828
 00:58:04,606 --> 00:58:07,831
 zinc or iron rich, विंध्य, ताम्हिणी; rust resistant.
 
-828
+829
 00:58:07,831 --> 00:58:13,239
 यानी MACS चार हज़ार एक सौ पैंतीस महाबल durum wheat है जो pasta और सूजी के लिए अच्छी
 
-829
+830
 00:58:13,435 --> 00:58:18,705
 MACS छह हज़ार आठ सौ तीस शिवनेरी देर से बोने के लिए है और इसमें बारह point नौ percent
 
-830
+831
 00:58:18,705 --> 00:58:22,095
 protein है, MACS छह हज़ार आठ सौ सैंतीस विंध्य bread wheat है,
 
-831
+832
 00:58:22,095 --> 00:58:25,472
 MACS छह हज़ार आठ सौ चौवन ताम्हिणी का approval बाकी है,
 
-832
+833
 00:58:25,472 --> 00:58:28,978
 और चारों rust रोगों से लड़ सकती हैं। Mains angle, in English:
 
-833
+834
 00:58:28,978 --> 00:58:33,065
 Climate resilient varieties and food security.
 
-834
+835
 00:58:33,065 --> 00:58:38,636
 यानी Mains में गर्म होती दुनिया में climate resilient varieties और food security पर
 
-835
+836
 00:58:38,636 --> 00:58:44,589
 सवाल बन सकता है। अब इसी विषय के PYQ और FQ। Previous year and possible questions.
 
-836
+837
 00:58:44,589 --> 00:58:50,146
 PYQ, Prelims, in English: No direct PYQ, nearest: UPSC CSE Mains twenty twenty,
 
-837
+838
 00:58:50,196 --> 00:58:54,981
 What are the major factors responsible for making the rice wheat system a success?
 
-838
+839
 00:58:54,981 --> 00:58:59,465
 In spite of this success how has this system become bane in India? PYQ, Mains,
 
-839
+840
 00:58:59,465 --> 00:59:03,974
 in English: No direct PYQ, nearest: UPSC CSE Mains twenty twenty, GS III:
 
-840
+841
 00:59:03,974 --> 00:59:08,559
 What are the major factors responsible for making the rice wheat system a success?
 
-841
+842
 00:59:08,559 --> 00:59:12,865
 In spite of this success how has this system become bane in India? FQ, Prelims,
 
-842
+843
 00:59:12,865 --> 00:59:16,215
 in English: Consider the following pairs: Wheat variety : Feature one.
 
-843
+844
 00:59:16,215 --> 00:59:19,196
 MACS four thousand one hundred thirty five महाबल :
 
-844
+845
 00:59:19,196 --> 00:59:22,089
 Durum wheat suited to pasta and semolina two.
 
-845
+846
 00:59:22,089 --> 00:59:24,553
 MACS six thousand eight hundred thirty शिवनेरी :
 
-846
+847
 00:59:24,553 --> 00:59:27,946
 Bred for timely sown conditions in the Central Zone three.
 
-847
+848
 00:59:27,946 --> 00:59:32,770
 MACS six thousand eight hundred thirty seven विंध्य : Semi dwarf,
 
-848
+849
 00:59:32,770 --> 00:59:35,002
 lodging resistant bread wheat.
 
-849
+850
 00:59:35,002 --> 00:59:38,256
 How many of the pairs given above are correctly matched?
 
-850
+851
 00:59:38,256 --> 00:59:43,740
 a Only one b Only two c All three d None Ans: b FQ, Mains, in English:
 
-851
+852
 00:59:43,740 --> 00:59:48,884
 Climate resilient crop varieties are central to India food security in a warming
 
-852
+853
 00:59:48,884 --> 00:59:53,229
 world. Discuss with reference to recent wheat varieties developed for Peninsular and
 
-853
+854
 00:59:53,229 --> 00:59:57,427
 Central India. Answer in one hundred fifty words ten सोलहवाँ topic,
 
-854
+855
 00:59:57,427 --> 01:00:02,206
 Science and Technology, space and navigation: NVS zero three Restores NavIC:
 
-855
+856
 01:00:02,206 --> 01:00:05,422
 India Own Navigation Back to Four Satellites।
 
-856
+857
 01:00:05,422 --> 01:00:09,493
 चार December दो हज़ार छब्बीस को ISRO ने बताया कि NVS तीन,
 
-857
-01:00:09,493 --> 01:00:12,886
+858
+01:00:09,493 --> 01:00:12,869
 in orbit tests पूरे करके तीन December को operational हो गया।
 
-858
-01:00:12,886 --> 01:00:14,626
+859
+01:00:12,869 --> 01:00:14,576
 इससे NavIC की positioning,
 
-859
-01:00:14,626 --> 01:00:18,870
+860
+01:00:14,576 --> 01:00:18,739
 navigation और timing services चार operational satellites के साथ फिर शुरू हो गईं।
 
-860
-01:00:18,870 --> 01:00:23,339
+861
+01:00:18,739 --> 01:00:23,123
 Figures देखिए। चार, यानी operational satellites।
 
-861
-01:00:23,339 --> 01:00:28,605
+862
+01:00:23,123 --> 01:00:28,288
 एक सौ ग्यारह point सात पाँच° E, यानी NVS zero three position।
 
-862
-01:00:28,605 --> 01:00:34,034
+863
+01:00:28,288 --> 01:00:33,614
 एक हज़ार पाँच सौ kilometre, यानी coverage beyond India। सात,
 
-863
-01:00:34,034 --> 01:00:38,866
+864
+01:00:33,614 --> 01:00:38,616
 यानी satellites in design। Illustration में: Why a receiver needs four satellites।
 
-864
-01:00:38,866 --> 01:00:43,779
+865
+01:00:38,616 --> 01:00:43,539
 इसमें हैं: Satellites एक से तीन; Fix three position coordinates; Satellite चार;
 
-865
-01:00:43,779 --> 01:00:48,503
+866
+01:00:43,539 --> 01:00:48,895
 Its signal fixes clock error; Receiver; Position, navigation, timing।
 
-866
-01:00:48,503 --> 01:00:51,859
+867
+01:00:48,895 --> 01:00:52,699
 नीचे Navic now: NVS zero three live on तीन December दो हज़ार छब्बीस,
 
-867
-01:00:51,859 --> 01:00:56,545
-four satellites deliver PNT। Key terms: NavIC,
-
 868
-01:00:56,545 --> 01:01:01,505
-यानी india navigation system। PNT, यानी position, navigation, timing। L एक band,
+01:00:52,699 --> 01:00:58,272
+four satellites deliver PNT। Key terms: NavIC, यानी india navigation system। PNT,
 
 869
-01:01:01,505 --> 01:01:06,489
-यानी phone friendly signal। अब चार cards। पहला card, nvs तीन: दो gen, third,
+01:00:58,272 --> 01:01:02,884
+यानी position, navigation, timing। L एक band, यानी phone friendly signal।
 
 870
-01:01:06,489 --> 01:01:12,485
-GSLV F अठारह, तीस October, और एक सौ ग्यारह point सात पाँच° East। दूसरा card,
+01:01:02,884 --> 01:01:08,828
+अब चार cards। पहला card, nvs तीन: दो gen, third, GSLV F अठारह, तीस October,
 
 871
-01:01:12,485 --> 01:01:17,893
-payload: L एक, L पाँच, S bands, Indigenous clock, और Timing to distance। तीसरा card,
+01:01:08,828 --> 01:01:14,810
+और एक सौ ग्यारह point सात पाँच° East। दूसरा card, payload: L एक, L पाँच, S bands,
 
 872
-01:01:17,893 --> 01:01:22,386
-navic: India और एक हज़ार पाँच सौ kilometre, SPS and RS,
+01:01:14,810 --> 01:01:17,859
+Indigenous clock, और Timing to distance। तीसरा card, navic:
 
 873
-01:01:22,386 --> 01:01:28,367
-और तीन GEO और चार IGSO। चौथा card, four needed: तीन coordinates, Clock error,
+01:01:17,859 --> 01:01:22,176
+India और एक हज़ार पाँच सौ kilometre, SPS and RS,
 
 874
-01:01:28,367 --> 01:01:33,251
-और Phones via L एक। Prelims hook, in English:
+01:01:22,176 --> 01:01:27,522
+और तीन GEO और चार IGSO। चौथा card, four needed:
 
 875
-01:01:33,251 --> 01:01:38,245
-NVS zero three live three December twenty twenty six: NavIC back to four satellites;
+01:01:27,522 --> 01:01:33,061
+तीन coordinates, Clock error, और Phones via L एक। Prelims hook, in English:
 
 876
-01:01:38,245 --> 01:01:43,660
-L one, L five, S bands; India and one thousand five hundred kilometres.
+01:01:33,061 --> 01:01:38,346
+NVS zero three live three December twenty twenty six: NavIC back to four satellites;
 
 877
-01:01:43,660 --> 01:01:50,467
-यानी NVS तीन को तीस October दो हज़ार छब्बीस को GSLV F अठारह ने श्रीहरिकोटा से launch
+01:01:38,346 --> 01:01:40,572
+L one, L five, S bands;
 
 878
-01:01:50,467 --> 01:01:54,101
-किया, यह एक सौ ग्यारह point सात पाँच degree East पर है, L एक,
+01:01:40,572 --> 01:01:44,615
+India and one thousand five hundred kilometres.
 
 879
-01:01:54,101 --> 01:01:59,458
-L पाँच और S bands में signal देता है, NavIC पहले IRNSS कहलाता था,
+01:01:44,615 --> 01:01:52,358
+यानी NVS तीन को तीस October दो हज़ार छब्बीस को GSLV F अठारह ने श्रीहरिकोटा से launch
 
 880
-01:01:59,458 --> 01:02:04,622
-और यह India और उसके एक हज़ार पाँच सौ kilometre आगे तक काम करता है। Mains angle,
+01:01:52,358 --> 01:01:55,382
+किया, यह एक सौ ग्यारह point सात पाँच degree East पर है, L एक,
 
 881
-01:02:04,622 --> 01:02:07,716
-in English: Strategic autonomy in satellite navigation.
+01:01:55,382 --> 01:01:59,021
+L पाँच और S bands में signal देता है,
 
 882
-01:02:07,716 --> 01:02:10,742
-यानी Mains में अपने navigation system की strategic अहमियत,
+01:01:59,021 --> 01:02:01,838
+NavIC पहले IRNSS कहलाता था,
 
 883
-01:02:10,742 --> 01:02:14,945
-और उसे पूरा चालू रखने की चुनौतियों पर सवाल बन सकता है।
+01:02:01,838 --> 01:02:04,642
+और यह India और उसके एक हज़ार पाँच सौ kilometre आगे तक काम करता है। Mains angle,
 
 884
-01:02:14,945 --> 01:02:20,831
-अब इसी विषय के PYQ और FQ। Previous year and possible questions. PYQ, Prelims,
+01:02:04,642 --> 01:02:07,337
+in English: Strategic autonomy in satellite navigation.
 
 885
-01:02:20,831 --> 01:02:24,489
-in English: UPSC CSE Prelims twenty eighteen:
+01:02:07,337 --> 01:02:10,802
+यानी Mains में अपने navigation system की strategic अहमियत,
 
 886
+01:02:10,802 --> 01:02:14,016
+और उसे पूरा चालू रखने की चुनौतियों पर सवाल बन सकता है।
+
+887
+01:02:14,016 --> 01:02:19,927
+अब इसी विषय के PYQ और FQ। Previous year and possible questions.
+
+888
+01:02:19,927 --> 01:02:24,489
+PYQ, Prelims, in English: UPSC CSE Prelims twenty eighteen:
+
+889
 01:02:24,489 --> 01:02:28,656
 With reference to the Indian Regional Navigation Satellite System IRNSS,
 
-887
+890
 01:02:28,656 --> 01:02:31,064
 consider the following statements: one.
 
-888
+891
 01:02:31,064 --> 01:02:37,250
 IRNSS has three satellites in geostationary and four satellites in geosynchronous
 
-889
+892
 01:02:37,250 --> 01:02:42,604
 orbits. two. IRNSS covers entire India and about five thousand five hundred sq.
 
-890
+893
 01:02:42,604 --> 01:02:45,458
 km beyond its borders. three.
 
-891
+894
 01:02:45,458 --> 01:02:49,999
 India will have its own satellite navigation system with full global coverage by the
 
-892
+895
 01:02:49,999 --> 01:02:54,713
 middle of twenty nineteen. Which of the statements given above is or are correct?
 
-893
+896
 01:02:54,713 --> 01:03:00,024
 a one only b one and two only c two and three only d None PYQ, Mains, in English:
 
-894
+897
 01:03:00,024 --> 01:03:04,453
 No direct PYQ, nearest: UPSC CSE Mains twenty nineteen, GS III:
 
-895
+898
 01:03:04,453 --> 01:03:09,366
 What is India plan to have its own space station and how will it benefit our space
 
-896
+899
 01:03:09,366 --> 01:03:12,846
 programme? FQ, Prelims, in English: With reference to NavIC,
 
-897
+900
 01:03:12,846 --> 01:03:15,052
 consider the following statements: one.
 
-898
+901
 01:03:15,052 --> 01:03:18,897
 It was earlier called the Indian Regional Navigation Satellite System. two.
 
-899
+902
 01:03:18,897 --> 01:03:23,854
 Its primary service area extends up to one thousand five hundred kilometres beyond
 
-900
+903
 01:03:23,854 --> 01:03:25,212
 India boundary. three.
 
-901
+904
 01:03:25,212 --> 01:03:31,486
 The second generation satellites drop the L one signal to avoid interference with
 
-902
+905
 01:03:31,486 --> 01:03:34,397
 GPS. Which of the statements given above are correct?
 
-903
+906
 01:03:34,397 --> 01:03:38,092
 a one and two only b two and three only c one and three only d one,
 
-904
+907
 01:03:38,092 --> 01:03:40,112
 two and three Ans: a FQ, Mains, in English:
 
-905
+908
 01:03:40,112 --> 01:03:43,842
 An independent regional navigation system is a strategic asset.
 
-906
+909
 01:03:43,842 --> 01:03:47,601
 Discuss the significance of NavIC and the challenges in keeping it fully
 
-907
+910
 01:03:47,601 --> 01:03:52,492
 operational. Answer in one hundred fifty words ten सत्रहवाँ topic,
 
-908
+911
 01:03:52,492 --> 01:03:55,678
 Security and Technology, missile defence: Arrow चार:
 
-909
+912
 01:03:55,678 --> 01:03:59,905
 इज़राइल Tests a Next Generation Missile Interceptor।
 
-910
+913
 01:03:59,905 --> 01:04:04,846
 इज़राइल ने अपने अगली पीढ़ी के Arrow चार interceptor missile का पहला flight test किया
 
-911
+914
 01:04:04,846 --> 01:04:08,778
 है, जो इसके development में एक अहम पड़ाव है। Figures देखिए। दो हज़ार इक्कीस,
 
-912
+915
 01:04:08,778 --> 01:04:14,092
 यानी programme announced। दो, यानी layers it covers। एक,
 
-913
+916
 01:04:14,092 --> 01:04:17,549
 यानी flight test done। दो, यानी partner countries।
 
-914
+917
 01:04:17,549 --> 01:04:22,699
 Photo में दो हज़ार तेरह के एक flight test में Arrow तीन interceptor का launch दिख
 
-915
+918
 01:04:22,699 --> 01:04:27,719
 रहा है, यही वह system है जिसके साथ Arrow चार काम करेगा। Key terms:
 
-916
+919
 01:04:27,719 --> 01:04:32,209
 Interceptor, यानी missile against missiles। Endo या exo,
 
-917
+920
 01:04:32,209 --> 01:04:36,753
 यानी inside या outside air। Layered defence, यानी many heights covered।
 
-918
+921
 01:04:36,753 --> 01:04:42,508
 अब चार cards। पहला card, builders: IMDO, इज़राइल, US MDA,
 
-919
+922
 01:04:42,508 --> 01:04:47,649
 और Announced in दो हज़ार इक्कीस। दूसरा card, role: Replace Arrow दो,
 
-920
+923
 01:04:47,649 --> 01:04:52,989
 Complement Arrow तीन, और Layered shield। तीसरा card, features: Inside and outside,
 
-921
+924
 01:04:52,989 --> 01:04:57,549
 Manoeuvrable threats, और Radar linked। चौथा card, meaning: Smarter threats,
 
-922
+925
 01:04:57,549 --> 01:05:02,029
 Costlier attacks, और Joint development। Prelims hook, in English: Arrow four:
 
-923
+926
 01:05:02,029 --> 01:05:06,729
 Israel, US interceptor; replaces Arrow two, complements Arrow three;
 
-924
+927
 01:05:06,729 --> 01:05:09,535
 works inside and outside the atmosphere.
 
-925
+928
 01:05:09,535 --> 01:05:15,779
 यानी Arrow चार को इज़राइल Missile Defense Organization और US Missile Defense Agency
 
-926
+929
 01:05:15,779 --> 01:05:20,598
 मिलकर बना रहे हैं, इसका programme February दो हज़ार इक्कीस में announce हुआ,
 
-927
+930
 01:05:20,598 --> 01:05:26,123
 यह पुराने Arrow दो की जगह लेगा और atmosphere के बाहर काम करने वाले Arrow तीन का साथ
 
-928
+931
 01:05:26,123 --> 01:05:30,438
 देगा, और यह atmosphere के अंदर और बाहर दोनों जगह interception कर सकता है।
 
-929
+932
 01:05:30,438 --> 01:05:34,858
 Mains angle, in English: Layered missile defence and technology partnerships.
 
-930
+933
 01:05:34,858 --> 01:05:37,654
 यानी Mains में layered missile defence की अहमियत,
 
-931
+934
 01:05:37,654 --> 01:05:41,487
 और India के लिए इसके सबक पर सवाल बन सकता है।
 
-932
+935
 01:05:41,487 --> 01:05:46,984
 अब इसी विषय के PYQ और FQ। Previous year and possible questions. PYQ,
 
-933
+936
 01:05:46,984 --> 01:05:51,393
 Prelims, in English: No direct PYQ, nearest:
 
-934
+937
 01:05:51,393 --> 01:05:56,288
 UPSC CSE Prelims twenty twenty three: Consider the following statements: one.
 
-935
+938
 01:05:56,288 --> 01:06:01,494
 Ballistic missiles are jet propelled at subsonic speeds throughout their flights,
 
-936
+939
 01:06:01,494 --> 01:06:06,605
 while cruise missiles are rocket powered only in the initial phase of flight. two.
 
-937
+940
 01:06:06,605 --> 01:06:10,729
 अग्नि V is a medium range supersonic cruise missile,
 
-938
+941
 01:06:10,729 --> 01:06:14,846
 while BrahMos is a solid fuelled intercontinental ballistic missile.
 
-939
+942
 01:06:14,846 --> 01:06:18,137
 Which of the statements given above is or are correct?
 
-940
+943
 01:06:18,137 --> 01:06:23,244
 a one only b two only c Both one and two d Neither one nor two PYQ, Mains,
 
-941
+944
 01:06:23,244 --> 01:06:26,650
 in English: No direct PYQ, nearest:
 
-942
+945
 01:06:26,650 --> 01:06:32,445
 UPSC CSE Mains twenty eighteen, GS II: India relations with Israel have,
 
-943
+946
 01:06:32,445 --> 01:06:37,922
 of late, acquired a depth and diversity, which cannot be rolled back. Discuss.
 
-944
+947
 01:06:37,922 --> 01:06:42,625
 FQ, Prelims, in English: With reference to the Arrow four interceptor,
 
-945
+948
 01:06:42,625 --> 01:06:45,145
 consider the following statements: one.
 
-946
+949
 01:06:45,145 --> 01:06:49,195
 It is being developed jointly by Israel and the United States. two.
 
-947
+950
 01:06:49,195 --> 01:06:53,479
 It is designed to intercept threats only outside the Earth atmosphere. three.
 
-948
+951
 01:06:53,479 --> 01:06:56,337
 It is meant to replace the Arrow three system entirely.
 
-949
+952
 01:06:56,337 --> 01:06:59,656
 Which of the statements given above is or are correct?
 
-950
+953
 01:06:59,656 --> 01:07:05,440
 a one only b one and two only c two and three only d one, two and three Ans:
 
-951
+954
 01:07:05,440 --> 01:07:07,507
 a FQ, Mains, in English:
 
-952
+955
 01:07:07,507 --> 01:07:10,548
 Discuss the significance of layered missile defence for India.
 
-953
+956
 01:07:10,548 --> 01:07:14,276
 Answer in one hundred fifty words ten अठारहवाँ topic, Environment,
 
-954
+957
 01:07:14,276 --> 01:07:19,036
 climate change and international bodies: IPCC Keeps AR सात Going: A Budget Passed,
 
-955
+958
 01:07:19,036 --> 01:07:20,029
 a Timetable Deferred।
 
-956
+959
 01:07:20,029 --> 01:07:24,519
 चार December दो हज़ार छब्बीस को IPCC ने अपना दो हज़ार सत्ताईस का budget पास किया,
 
-957
+960
 01:07:24,519 --> 01:07:26,956
 ताकि Seventh Assessment Report पर काम चलता रहे।
 
-958
+961
 01:07:26,956 --> 01:07:31,360
 अपने resumed पैंसठ session में इसने तीनों Working Group reports की तारीख़ का फ़ैसला
 
-959
+962
 01:07:31,360 --> 01:07:35,472
 March दो हज़ार सत्ताईस में सिंगापुर की अगली meeting तक टाल दिया। Figures देखिए।
 
-960
+963
 01:07:35,472 --> 01:07:40,011
 उन्नीस सौ अट्ठासी, यानी IPCC set up। एक सौ पचानवे, यानी member countries। तीन,
 
-961
+964
 01:07:40,011 --> 01:07:43,876
 यानी working Groups। दो हज़ार अट्ठाईस, यानी second Global Stocktake।
 
-962
+965
 01:07:43,876 --> 01:07:49,444
 Illustration में: From IPCC reports to the Global Stocktake। इसमें हैं:
 
-963
+966
 01:07:49,444 --> 01:07:54,647
 Working Group I; Physical science; Working Group II; Adaptation and impacts;
 
-964
+967
 01:07:54,647 --> 01:08:00,125
 Working Group III; Mitigation; Global Stocktake; Article चौदह से दो हज़ार तेईस,
 
-965
+968
 01:08:00,125 --> 01:08:02,937
 दो हज़ार अट्ठाईस। नीचे Open question:
 
-966
+969
 01:08:02,937 --> 01:08:07,342
 AR सात publication dates deferred to IPCC छियासठ, सिंगापुर,
 
-967
+970
 01:08:07,342 --> 01:08:12,352
 March दो हज़ार सत्ताईस। Key terms: AR सात, यानी seventh assessment।
 
-968
-01:08:12,352 --> 01:08:17,742
+971
+01:08:12,352 --> 01:08:17,982
 Global Stocktake, यानी five yearly review। WG III, यानी mitigation।
 
-969
-01:08:17,742 --> 01:08:22,674
-अब चार cards। पहला card, ipcc: WMO and UNEP, उन्नीस सौ अट्ठासी,
-
-970
-01:08:22,674 --> 01:08:28,195
-एक सौ पचानवे members, और Assesses, not researches। दूसरा card, groups: WG I:
-
-971
-01:08:28,195 --> 01:08:33,551
-science, WG II: impacts, और WG III: mitigation। तीसरा card, dispute:
-
 972
-01:08:33,551 --> 01:08:37,950
-Islands: by दो हज़ार अट्ठाईस, India: more time, और सिंगापुर,
+01:08:17,982 --> 01:08:22,205
+अब चार cards। पहला card, ipcc: WMO and UNEP,
 
 973
-01:08:37,950 --> 01:08:43,571
-March दो हज़ार सत्ताईस। चौथा card, paris: Article चौदह, Stocktake दो हज़ार तेईस,
+01:08:22,205 --> 01:08:27,519
+उन्नीस सौ अट्ठासी, एक सौ पचानवे members, और Assesses, not researches।
 
 974
-01:08:43,571 --> 01:08:48,046
-दो हज़ार अट्ठाईस, और Cities report। Prelims hook, in English: IPCC:
+01:08:27,519 --> 01:08:33,191
+दूसरा card, groups: WG I: science, WG II: impacts, और WG III: mitigation।
 
 975
-01:08:48,046 --> 01:08:52,533
-twenty twenty seven budget passed; AR seven dates deferred to Singapore,
+01:08:33,191 --> 01:08:39,097
+तीसरा card, dispute: Islands: by दो हज़ार अट्ठाईस, India: more time, और सिंगापुर,
 
 976
-01:08:52,533 --> 01:08:57,260
-March twenty twenty seven; WMO and UNEP, nineteen eighty eight;
+01:08:39,097 --> 01:08:44,561
+March दो हज़ार सत्ताईस। चौथा card, paris: Article चौदह, Stocktake दो हज़ार तेईस,
 
 977
-01:08:57,260 --> 01:09:02,652
-one hundred ninety five members.
+01:08:44,561 --> 01:08:48,636
+दो हज़ार अट्ठाईस, और Cities report। Prelims hook, in English: IPCC:
 
 978
-01:09:02,652 --> 01:09:04,297
-यानी IPCC को उन्नीस सौ अट्ठासी में WMO और UNEP ने बनाया,
+01:08:48,636 --> 01:08:53,103
+twenty twenty seven budget passed; AR seven dates deferred to Singapore,
 
 979
-01:09:04,297 --> 01:09:08,524
-इसके एक सौ पचानवे members हैं, secretariat जिनेवा में है, Working Group एक science,
+01:08:53,103 --> 01:08:57,420
+March twenty twenty seven; WMO and UNEP, nineteen eighty eight;
 
 980
+01:08:57,420 --> 01:08:59,146
+one hundred ninety five members.
+
+981
+01:08:59,146 --> 01:09:03,652
+यानी IPCC को उन्नीस सौ अट्ठासी में WMO और UNEP ने बनाया,
+
+982
+01:09:03,652 --> 01:09:08,524
+इसके एक सौ पचानवे members हैं, secretariat जिनेवा में है, Working Group एक science,
+
+983
 01:09:08,524 --> 01:09:11,911
 दो impacts और adaptation, और तीन mitigation देखता है,
 
-981
+984
 01:09:11,911 --> 01:09:15,523
 और Paris Agreement का Global Stocktake हर पाँच साल में होता है,
 
-982
+985
 01:09:15,523 --> 01:09:20,053
 पहला दो हज़ार तेईस में हुआ और दूसरा दो हज़ार अट्ठाईस में होगा। Mains angle,
 
-983
+986
 01:09:20,053 --> 01:09:23,393
 in English: Climate science, report timing and the Global Stocktake.
 
-984
+987
 01:09:23,393 --> 01:09:27,573
 यानी Mains में IPCC reports की timing और Global Stocktake पर इसके असर,
 
-985
+988
 01:09:27,573 --> 01:09:30,821
 और India के रुख़ पर सवाल बन सकता है।
 
-986
+989
 01:09:30,821 --> 01:09:35,927
 अब इसी विषय के PYQ और FQ। Previous year and possible questions.
 
-987
+990
 01:09:35,927 --> 01:09:41,501
 PYQ, Prelims, in English: No direct PYQ, nearest:
 
-988
+991
 01:09:41,501 --> 01:09:45,302
 UPSC CSE Mains twenty twenty one, GS III:
 
-989
+992
 01:09:45,302 --> 01:09:49,634
 Describe the major outcomes of the twenty sixth session of the Conference of the
 
-990
+993
 01:09:49,634 --> 01:09:53,966
 Parties COP to the United Nations Framework Convention on Climate Change UNFCCC.
 
-991
+994
 01:09:53,966 --> 01:09:58,604
 What are the commitments made by India in this conference? PYQ, Mains, in English:
 
-992
+995
 01:09:58,604 --> 01:10:04,453
 No direct PYQ, nearest: UPSC CSE Mains twenty twenty one, GS III:
 
-993
+996
 01:10:04,453 --> 01:10:08,597
 Describe the major outcomes of the twenty sixth session of the Conference of the
 
-994
+997
 01:10:08,597 --> 01:10:12,741
 Parties COP to the United Nations Framework Convention on Climate Change UNFCCC.
 
-995
+998
 01:10:12,741 --> 01:10:18,426
 What are the commitments made by India in this conference? FQ, Prelims, in English:
 
-996
+999
 01:10:18,426 --> 01:10:22,320
 With reference to the Intergovernmental Panel on Climate Change IPCC,
 
-997
+1000
 01:10:22,320 --> 01:10:24,777
 consider the following statements: one.
 
-998
+1001
 01:10:24,777 --> 01:10:29,240
 It was established by the WMO and UNEP in nineteen eighty eight. two.
 
-999
+1002
 01:10:29,240 --> 01:10:33,680
 It conducts its own original climate research through field stations. three.
 
-1000
+1003
 01:10:33,680 --> 01:10:37,389
 Its Working Group III assesses options for mitigation.
 
-1001
+1004
 01:10:37,389 --> 01:10:40,500
 Which of the statements given above are correct?
 
-1002
+1005
 01:10:40,500 --> 01:10:44,888
 a one and two only b two and three only c one and three only d one,
 
-1003
+1006
 01:10:44,888 --> 01:10:46,950
 two and three Ans: c FQ, Mains, in English:
 
-1004
+1007
 01:10:46,950 --> 01:10:51,896
 The timing of IPCC reports matters for the Global Stocktake under the Paris
 
-1005
+1008
 01:10:51,896 --> 01:10:52,556
 Agreement.
 
-1006
+1009
 01:10:52,556 --> 01:10:56,833
 Discuss the debate over the timetable of the Seventh Assessment Report and India
 
-1007
+1010
 01:10:56,833 --> 01:11:02,175
 position. Answer in one hundred fifty words ten और अब GS Paper चार,
 
-1008
+1011
 01:11:02,175 --> 01:11:07,954
 यानी ethics, integrity और aptitude। आज की news से चार values।
 
-1009
+1012
 01:11:07,954 --> 01:11:13,392
 उन्नीसवाँ topic, Ethics, values in public life: Ethics in Today News:
 
-1010
+1013
 01:11:13,392 --> 01:11:18,080
 Dignity, Honest Numbers, Accountability and Fairness। आज की news,
 
-1011
+1014
 01:11:18,080 --> 01:11:23,532
 यानी welfare की परिभाषा, Census के आँकड़ों पर बहस, बिना ख़र्च हुआ public पैसा,
 
-1012
+1015
 01:11:23,532 --> 01:11:27,216
 और investors पर tax, ये सब public life में dignity, honesty,
 
-1013
+1016
 01:11:27,216 --> 01:11:31,903
 accountability और fairness को परखते हैं। Figures देखिए। चार,
 
-1014
+1017
 01:11:31,903 --> 01:11:37,240
 यानी news items। चार, यानी values tested। उनहत्तर हज़ार करोड़ रुपये,
 
-1015
+1018
 01:11:37,240 --> 01:11:42,567
 यानी unspent with States। बारह, यानी states with women transfers।
 
-1016
+1019
 01:11:42,567 --> 01:11:48,268
 Illustration में: Today news and the value it tests। इसमें हैं: Welfare, dignity;
 
-1017
+1020
 01:11:48,268 --> 01:11:53,462
 Census numbers, honesty; Unspent funds, accountability; Equity tax, fairness।
 
-1018
+1021
 01:11:53,462 --> 01:11:58,330
 नीचे Common thread: Public money and public data must be used as a trust। Key terms:
 
-1019
+1022
 01:11:58,330 --> 01:12:03,219
 Dignity, यानी worth of every person। Accountability, यानी answer for public money।
 
-1020
+1023
 01:12:03,219 --> 01:12:08,408
 Stewardship, यानी resources held in trust। अब चार cards। पहला card, dignity:
 
-1021
+1024
 01:12:08,408 --> 01:12:12,825
 Care beyond earnings, No penalty for failures, और Respect, not labels। दूसरा card,
 
-1022
+1025
 01:12:12,825 --> 01:12:17,915
 honest numbers: Expert review, Independent statistics, और Count women work।
 
-1023
+1026
 01:12:17,915 --> 01:12:22,710
 तीसरा card, accountability: Unspent money hurts, No quiet cuts, और Outcomes matter।
 
-1024
+1027
 01:12:22,710 --> 01:12:27,388
 चौथा card, fairness: Not just the largest, No tax only choices, और Balance for all।
 
-1025
+1028
 01:12:27,388 --> 01:12:32,453
 Prelims hook, in English: Ethics: dignity in welfare, honest statistics,
 
-1026
+1029
 01:12:32,453 --> 01:12:35,909
 accountability for unspent money, fairness in tax.
 
-1027
+1030
 01:12:35,909 --> 01:12:41,846
 यानी आज की news से चार values निकलती हैं, welfare में dignity, आँकड़ों में honesty,
 
-1028
+1031
 01:12:41,846 --> 01:12:46,609
 public पैसे की accountability, और tax में fairness। Mains angle, in English:
 
-1029
+1032
 01:12:46,609 --> 01:12:50,044
 Values that make public money and public data trustworthy.
 
-1030
+1033
 01:12:50,044 --> 01:12:54,622
 यानी Mains में welfare delivery में सच्चे data और accountability की ethical अहमियत
 
-1031
+1034
 01:12:54,622 --> 01:12:59,284
 पर सवाल बन सकता है। Answer में आज की news से एक उदाहरण ज़रूर दीजिए।
 
-1032
+1035
 01:12:59,284 --> 01:13:04,229
 अब इसी विषय के PYQ और FQ। Previous year and possible questions. PYQ,
 
-1033
+1036
 01:13:04,229 --> 01:13:08,298
 Prelims, in English: No direct PYQ, nearest:
 
-1034
+1037
 01:13:08,298 --> 01:13:11,549
 UPSC CSE Mains twenty fourteen, GS IV:
 
-1035
+1038
 01:13:11,549 --> 01:13:14,774
 What does accountability mean in the context of public service?
 
-1036
+1039
 01:13:14,774 --> 01:13:19,038
 What measures can be adopted to ensure individual and collective accountability of
 
-1037
+1040
 01:13:19,038 --> 01:13:24,909
 public servants? PYQ, Mains, in English: UPSC CSE Mains twenty fourteen, GS IV:
 
-1038
+1041
 01:13:24,909 --> 01:13:28,091
 What does accountability mean in the context of public service?
 
-1039
+1042
 01:13:28,091 --> 01:13:32,192
 What measures can be adopted to ensure individual and collective accountability of
 
-1040
+1043
 01:13:32,192 --> 01:13:35,612
 public servants? FQ, Prelims, in English:
 
-1041
+1044
 01:13:35,612 --> 01:13:39,719
 A district officer finds that a scheme shows one hundred percent payments on its
 
-1042
+1045
 01:13:39,719 --> 01:13:42,861
 dashboard, but many eligible widows were never enrolled.
 
-1043
+1046
 01:13:42,861 --> 01:13:46,249
 She orders a door to door survey before reporting success.
 
-1044
+1047
 01:13:46,249 --> 01:13:48,412
 Which value does this most directly show?
 
-1045
+1048
 01:13:48,412 --> 01:13:53,790
 a Integrity in reporting outcomes b Political neutrality c Tolerance d Obedience to
 
-1046
+1049
 01:13:53,790 --> 01:13:58,078
 hierarchy Ans: a FQ, Mains, in English: What gets counted gets done.
 
-1047
+1050
 01:13:58,078 --> 01:14:01,697
 Discuss the ethical importance of honest data and accountability in welfare
 
-1048
+1051
 01:14:01,697 --> 01:14:06,341
 delivery, with examples. Answer in one hundred fifty words ten
 
-1049
+1052
 01:14:06,341 --> 01:14:10,558
 अब revision checklist, part एक। Census town, पाँच हज़ार लोग,
 
-1050
+1053
 01:14:10,558 --> 01:14:14,970
 चार सौ per square kilometre, पचहत्तर percent male non farm workers,
 
-1051
+1054
 01:14:14,970 --> 01:14:19,992
 दो हज़ार ग्यारह में इकतीस point दो percent, satellite से तिरसठ percent। इंडोनेशिया,
 
-1052
+1055
 01:14:19,992 --> 01:14:24,946
 मलेशिया, तिमोर लेस्ते, पापुआ न्यू गिनी, मलक्का, सुंडा, लोम्बोक, Six Degree Channel।
 
-1053
+1056
 01:14:24,946 --> 01:14:29,727
 Welfare, बारह States, एक point छह आठ लाख करोड़ रुपये,
 
-1054
+1057
 01:14:29,727 --> 01:14:35,499
 Article अड़तीस, इकतालीस, सैंतालीस, NFSA पाँच kilo, योगक्षेम।
 
-1055
+1058
 01:14:35,499 --> 01:14:40,832
 Revision checklist, part दो। असम Accord, पंद्रह August उन्नीस सौ पचासी,
 
-1056
+1059
 01:14:40,832 --> 01:14:46,820
 एक January उन्नीस सौ छियासठ, पच्चीस March उन्नीस सौ इकहत्तर, Section छह A,
 
-1057
+1060
 01:14:46,820 --> 01:14:50,494
 चार to एक। लद्दाख, आठ councils, इकहत्तर point आठ पाँच percent,
 
-1058
+1061
 01:14:50,494 --> 01:14:55,846
 LAHDC Act उन्नीस सौ सत्तानवे, छत्तीस seats महिलाओं के लिए। IIAS index,
 
-1059
+1062
 01:14:55,846 --> 01:15:01,526
 बावन, एक सौ चौंसठ देश, पचास indicators, डेनमार्क पहले। Exam Prep करो,
 
-1060
+1063
 01:15:01,526 --> 01:15:07,426
 NCERT aptitude test, IIT कानपुर, Ask प्रेपमित्र, Tele MANAS। Revision checklist,
 
-1061
+1064
 01:15:07,426 --> 01:15:10,745
 part तीन। Repo छह percent, पचहत्तर basis points,
 
-1062
+1065
 01:15:10,745 --> 01:15:14,700
 core inflation चार point पाँच percent, GDP सात point पाँच percent।
 
-1063
+1066
 01:15:14,700 --> 01:15:19,287
 Single Access Route, पंद्रह percent ceiling हटी, NRIs और OCIs। AI,
 
-1064
+1067
 01:15:19,287 --> 01:15:23,996
 तीन point दो billion dollar per एक सौ MW,
 
-1065
+1068
 01:15:23,996 --> 01:15:29,665
 पचहत्तर से नब्बे percent imported। Budget, उनहत्तर हज़ार करोड़ रुपये unused,
 
-1066
+1069
 01:15:29,665 --> 01:15:33,976
 तिरपन schemes, तीन point सात छह trillion रुपये। LTCG,
 
-1067
+1070
 01:15:33,976 --> 01:15:38,927
 बारह point पाँच percent, दस, सात point पाँच, पाँच percent का ladder,
 
-1068
+1071
 01:15:38,927 --> 01:15:44,307
 दो point पाँच लाख रुपये की छूट। Revision checklist, part चार। Banking committee,
 
-1069
+1072
 01:15:44,307 --> 01:15:49,460
 सुरेश एन पटेल, छह महीने, PSL, Lead Bank Scheme। CCI, Section सात,
 
-1070
+1073
 01:15:49,460 --> 01:15:55,403
 Section बत्तीस, NCLAT। Wheat, महाबल durum, शिवनेरी late sown, विंध्य, ताम्हिणी।
 
-1071
+1074
 01:15:55,403 --> 01:16:00,587
 NVS तीन, चार satellites, एक सौ ग्यारह point सात पाँच degree East, L एक, L पाँच,
 
-1072
+1075
 01:16:00,587 --> 01:16:06,272
 S। Arrow चार, इज़राइल और US, Arrow दो की जगह। IPCC, उन्नीस सौ अट्ठासी,
 
-1073
+1076
 01:16:06,272 --> 01:16:12,127
 एक सौ पचानवे members, सिंगापुर March दो हज़ार सत्ताईस। और ethics, dignity, honesty,
 
-1074
+1077
 01:16:12,127 --> 01:16:16,349
 accountability और fairness। तो आज के लिए इतना ही। आज रात prelims hooks revise कीजिए,
 
-1075
+1078
 01:16:16,349 --> 01:16:20,400
 और किसी एक Mains angle पर डेढ़ सौ words में answer लिखने की कोशिश कीजिए।
 
-1076
+1079
 01:16:20,400 --> 01:16:24,307
 प्रेप राशन के Daily Current Affairs राशन के साथ बने रहिए।
 
-1077
+1080
 01:16:24,307 --> 01:16:28,288
 आज की PDF टेलीग्राम पर free मिलेगी, link description में। Thank you,
 
-1078
+1081
 01:16:28,288 --> 01:16:30,189
 और कल फिर मिलते हैं।
 
