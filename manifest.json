@@ -75,7 +75,7 @@
     "result": "PASS",
     "md5": "c210bde368a7475e6af59d2df509f771",
     "why": [],
-    "checked": "2026-12-06T09:32+05:30"
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -144,7 +144,7 @@
     "result": "PASS",
     "md5": "c210bde368a7475e6af59d2df509f771",
     "why": [],
-    "checked": "2026-12-06T09:32+05:30"
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -295,7 +295,13 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/pa0612-in-2q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "4921a6ed3e2321b10ead96559559059c",
+    "why": [],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -358,7 +364,13 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "4921a6ed3e2321b10ead96559559059c",
+    "why": [],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "day": 1,
@@ -508,7 +520,16 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/pa0612-in-3q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "078487a41d02df78414d6764cc1410db",
+    "why": [],
+    "checked": "2026-12-06T12:25+05:30",
+    "names": [
+     "Tele"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -571,7 +592,16 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "078487a41d02df78414d6764cc1410db",
+    "why": [],
+    "checked": "2026-12-06T12:25+05:30",
+    "names": [
+     "Tele"
+    ]
+   }
   },
   {
    "day": 1,
@@ -726,7 +756,7 @@
     "result": "PASS",
     "md5": "ce57796c22daf5102d1748a6ab4ddfee",
     "why": [],
-    "checked": "2026-12-06T09:39+05:30"
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -795,7 +825,7 @@
     "result": "PASS",
     "md5": "ce57796c22daf5102d1748a6ab4ddfee",
     "why": [],
-    "checked": "2026-12-06T09:39+05:30"
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -951,7 +981,7 @@
     "result": "PASS",
     "md5": "ae757b95a2ce196ad4f4329622a82f84",
     "why": [],
-    "checked": "2026-12-06T09:42+05:30"
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -1020,7 +1050,7 @@
     "result": "PASS",
     "md5": "ae757b95a2ce196ad4f4329622a82f84",
     "why": [],
-    "checked": "2026-12-06T09:42+05:30"
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -1176,7 +1206,7 @@
     "result": "PASS",
     "md5": "eba2f5aa989948e784e2d5583c135c29",
     "why": [],
-    "checked": "2026-12-06T10:19+05:30"
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -1245,7 +1275,7 @@
     "result": "PASS",
     "md5": "eba2f5aa989948e784e2d5583c135c29",
     "why": [],
-    "checked": "2026-12-06T10:19+05:30"
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -1396,7 +1426,13 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/pa0612-in-7q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "165b5b1f367aa7dfd585a78a4fd2be65",
+    "why": [],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -1459,7 +1495,13 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "165b5b1f367aa7dfd585a78a4fd2be65",
+    "why": [],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "day": 1,
@@ -1609,7 +1651,13 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/pa0612-in-8q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "7fd98d746133f33d3b319c36960a3036",
+    "why": [],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -1672,7 +1720,13 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "7fd98d746133f33d3b319c36960a3036",
+    "why": [],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "day": 1,
@@ -1804,7 +1858,17 @@
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/Daily_Current_Affairs_-_Rashan_05_December_2026_PPT_Video_Hindi_Captions.srt",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/thumb_ppt.jpg",
    "v51": true,
-   "v51_publish": "05:30"
+   "v51_publish": "05:30",
+   "sync": {
+    "result": "FAIL",
+    "md5": "7a834ff3512a821da2bb0ea285554316",
+    "why": [
+     "T0 MISSING voice 562.3s: \"दो हज़ार पच्चीस छब्बीस में बारह States ने महिलाओं को लगभग बिना शर्त ca\" (heard 11%)",
+     "T0 MISSING voice 1010.1s: \"in English: No direct PYQ, nearest:\" (heard 19%)",
+     "T0 MISSING voice 1013.1s: \"UPSC CSE Mains twenty fifteen, GS III:\" (heard 18%)"
+    ],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -2371,7 +2435,7 @@
     "result": "PASS",
     "md5": "07b27b75d099834a72ef082289073bf8",
     "why": [],
-    "checked": "2026-12-06T09:28+05:30"
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -2994,10 +3058,14 @@
    "v51": true,
    "v51_publish": "20:55",
    "sync": {
-    "result": "PASS",
+    "result": "FAIL",
     "md5": "a8e1543a5e93e4950175231340b10b5c",
-    "why": [],
-    "checked": "2026-12-06T09:59+05:30"
+    "why": [
+     "T0 MISSING voice 515.7s: \"और इस बार हमें वो चुनने हैं जो सही नहीं हैं। सही जवाब है ऑप्शन डी,\" (heard 0%)",
+     "T0 MISSING voice 1399.5s: \"सही जवाब है ऑप्शन बी। Repo बढ़ने से loans महँगे होते हैं,\" (heard 14%)",
+     "T0 MISSING voice 2168.2s: \"यानी सवाल capital gains tax के पीछे के concept पर है,\" (heard 48%)"
+    ],
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -3103,7 +3171,13 @@
    "mains_reel": true,
    "cover": "mains_05_December_2026_am_cover.jpg",
    "ig_cover": true,
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/mains_05_December_2026_am_cover.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/mains_05_December_2026_am_cover.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "7c292f8c0abe7253f3e96c1b7f2790e6",
+    "why": [],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "day": 1,
@@ -3214,7 +3288,13 @@
    "mains_reel": true,
    "cover": "mains_05_December_2026_pm_cover.jpg",
    "ig_cover": true,
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/mains_05_December_2026_pm_cover.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/mains_05_December_2026_pm_cover.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "357e52a939f1430af75ceec941cc0cb8",
+    "why": [],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "day": 1,
@@ -3583,7 +3663,7 @@
     "result": "PASS",
     "md5": "f86033dc3e121356d16b427f77763d44",
     "why": [],
-    "checked": "2026-12-06T09:32+05:30"
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -3702,7 +3782,13 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "77d653f83ed4657946324dcfe31420df",
+    "why": [],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -3820,7 +3906,16 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "14fc03d675b9fa1ed5d36fa92289a043",
+    "why": [],
+    "checked": "2026-12-06T12:25+05:30",
+    "names": [
+     "Tele"
+    ]
+   }
   },
   {
    "platform": "youtube",
@@ -3943,7 +4038,7 @@
     "result": "PASS",
     "md5": "a41bd648df93df7842301afef28bfa89",
     "why": [],
-    "checked": "2026-12-06T09:39+05:30"
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -4067,7 +4162,7 @@
     "result": "PASS",
     "md5": "ad542f0b53e48f03fb865ff3a986c5d3",
     "why": [],
-    "checked": "2026-12-06T09:42+05:30"
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -4191,7 +4286,7 @@
     "result": "PASS",
     "md5": "dea775ab398a0616b52648a45eb6e18f",
     "why": [],
-    "checked": "2026-12-06T10:19+05:30"
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -4310,7 +4405,13 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "96fdb08f2ba526e554914ad8fcfae4fd",
+    "why": [],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -4428,7 +4529,13 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "def8bb710087ea39039b1fa273cd481f",
+    "why": [],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -5591,7 +5698,7 @@
     "result": "PASS",
     "md5": "063a2e9fe6823cccb20117d8c3775be9",
     "why": [],
-    "checked": "2026-12-06T09:32+05:30"
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -5644,7 +5751,13 @@
    "cover": "pa0612-in-1c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/pa0612-in-1c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-II MCQ: IIAS Governance Index 2026\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – IIAS Governance Index 2026 | 5 December 2026\nThe concept behind the 6 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 15.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS2",
-   "next_tag": "Next Question Tests your Knowledge on AI investments in India at 8 AM"
+   "next_tag": "Next Question Tests your Knowledge on AI investments in India at 8 AM",
+   "sync": {
+    "result": "PASS",
+    "md5": "82a8fac78974c97f4b15a63c947eaeb6",
+    "why": [],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -5773,7 +5886,7 @@
     "result": "PASS",
     "md5": "063a2e9fe6823cccb20117d8c3775be9",
     "why": [],
-    "checked": "2026-12-06T09:32+05:30"
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -5825,7 +5938,13 @@
    ],
    "caption": "💡 The concept behind the GS-II MCQ: IIAS Governance Index 2026\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – IIAS Governance Index 2026 | 5 December 2026\nThe concept behind the 6 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 15.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on AI investments in India at 8 AM",
-   "title": "GS-II | Concept – IIAS Governance Index 2026 | 5 December 2026"
+   "title": "GS-II | Concept – IIAS Governance Index 2026 | 5 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "82a8fac78974c97f4b15a63c947eaeb6",
+    "why": [],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "kind": "photo",
@@ -5995,7 +6114,7 @@
     "result": "PASS",
     "md5": "2c16119bb7e995d1f56f4b9335389a60",
     "why": [],
-    "checked": "2026-12-06T09:32+05:30"
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -6065,7 +6184,13 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "363bde665a610d3cbf3d8b46b3da7da4",
+    "why": [],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -6126,7 +6251,16 @@
    "cover": "pa0612-in-2a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/pa0612-in-2a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-III MCQ answers explained – all 3 levels: AI investments in India\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – AI investments in India | 5 December 2026\nThe questions went live at 8 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 9:30 AM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #MCQ #GS3",
-   "answer": "✅ The Concept: (d) For every unit its IT uses, the site draws 1.3 units in all\n🎯 The UPSC Prep-Check: (b) I only\n🏆 The UPSC Expert: (c) I and II only"
+   "answer": "✅ The Concept: (d) For every unit its IT uses, the site draws 1.3 units in all\n🎯 The UPSC Prep-Check: (b) I only\n🏆 The UPSC Expert: (c) I and II only",
+   "sync": {
+    "result": "FAIL",
+    "md5": "b153b950e7bd0c7bf3648ce691673228",
+    "why": [
+     "T2 Q28: the clip ends 2.1s before the voice finishes \"तीन unit और लगती है।\"",
+     "T3 highlights vs voice off by up to 2.8s inside the clip"
+    ],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -6178,7 +6312,15 @@
    "cover": "pa0612-in-2c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/pa0612-in-2c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-III MCQ: AI Investments in India\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – AI Investments in India | 5 December 2026\nThe concept behind the 8 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 23.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS3",
-   "next_tag": "Next Question Tests your Knowledge on Exam Prep Karo portal at 10 AM"
+   "next_tag": "Next Question Tests your Knowledge on Exam Prep Karo portal at 10 AM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "d568fbf1e61a3b431b0f4bbfeec53bda",
+    "why": [
+     "T3 line missing in the voice: \"तीन point दो billion dollar, यानी cost of एक सौ MW centre।\""
+    ],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -6302,7 +6444,16 @@
    ],
    "caption": "✅ GS-III MCQ answers explained – all 3 levels: AI investments in India\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – AI investments in India | 5 December 2026\nThe questions went live at 8 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 9:30 AM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "answer": "✅ The Concept: (d) For every unit its IT uses, the site draws 1.3 units in all\n🎯 The UPSC Prep-Check: (b) I only\n🏆 The UPSC Expert: (c) I and II only",
-   "title": "GS-III | MCQs Explained (3 levels) – AI investments in India | 5 December 2026"
+   "title": "GS-III | MCQs Explained (3 levels) – AI investments in India | 5 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "b153b950e7bd0c7bf3648ce691673228",
+    "why": [
+     "T2 Q28: the clip ends 2.1s before the voice finishes \"तीन unit और लगती है।\"",
+     "T3 highlights vs voice off by up to 2.8s inside the clip"
+    ],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -6353,7 +6504,15 @@
    ],
    "caption": "💡 The concept behind the GS-III MCQ: AI Investments in India\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – AI Investments in India | 5 December 2026\nThe concept behind the 8 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 23.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Exam Prep Karo portal at 10 AM",
-   "title": "GS-III | Concept – AI Investments in India | 5 December 2026"
+   "title": "GS-III | Concept – AI Investments in India | 5 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "d568fbf1e61a3b431b0f4bbfeec53bda",
+    "why": [
+     "T3 line missing in the voice: \"तीन point दो billion dollar, यानी cost of एक सौ MW centre।\""
+    ],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "kind": "photo",
@@ -6518,7 +6677,16 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "a0ad7791ee7e2a14bb9e1916ec9d2842",
+    "why": [
+     "T2 Q28: the clip ends 2.1s before the voice finishes \"तीन unit और लगती है।\"",
+     "T3 highlights vs voice off by up to 2.8s inside the clip"
+    ],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -6587,7 +6755,15 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "909d1d616040a4de337e2e2569af3e03",
+    "why": [
+     "T3 line missing in the voice: \"तीन point दो billion dollar, यानी cost of एक सौ MW centre।\""
+    ],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -6648,7 +6824,13 @@
    "cover": "pa0612-in-3a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/pa0612-in-3a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-II MCQ answers explained – all 3 levels: Exam Prep Karo portal\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II MCQs Explained – Exam Prep Karo portal | 5 December 2026\nThe questions went live at 10 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 11:30 AM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #MCQ #GS2",
-   "answer": "✅ The Concept: (c) To help students and parents see strengths before choosing subjects\n🎯 The UPSC Prep-Check: (a) Only one\n🏆 The UPSC Expert: (b) II only"
+   "answer": "✅ The Concept: (c) To help students and parents see strengths before choosing subjects\n🎯 The UPSC Prep-Check: (a) Only one\n🏆 The UPSC Expert: (b) II only",
+   "sync": {
+    "result": "PASS",
+    "md5": "fa4e81e26c8210d53eb125a1c2eae524",
+    "why": [],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -6700,7 +6882,13 @@
    "cover": "pa0612-in-3c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/pa0612-in-3c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-II MCQ: 'Exam Prep Karo'\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – 'Exam Prep Karo' | 5 December 2026\nThe concept behind the 10 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 17.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS2",
-   "next_tag": "Next Question Tests your Knowledge on Re-engineering the Budget at 12 PM"
+   "next_tag": "Next Question Tests your Knowledge on Re-engineering the Budget at 12 PM",
+   "sync": {
+    "result": "PASS",
+    "md5": "72d828aed0c13908aa87dd06253bd0b5",
+    "why": [],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -6824,7 +7012,13 @@
    ],
    "caption": "✅ GS-II MCQ answers explained – all 3 levels: Exam Prep Karo portal\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II MCQs Explained – Exam Prep Karo portal | 5 December 2026\nThe questions went live at 10 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 11:30 AM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "answer": "✅ The Concept: (c) To help students and parents see strengths before choosing subjects\n🎯 The UPSC Prep-Check: (a) Only one\n🏆 The UPSC Expert: (b) II only",
-   "title": "GS-II | MCQs Explained (3 levels) – Exam Prep Karo portal | 5 December 2026"
+   "title": "GS-II | MCQs Explained (3 levels) – Exam Prep Karo portal | 5 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "fa4e81e26c8210d53eb125a1c2eae524",
+    "why": [],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -6875,7 +7069,13 @@
    ],
    "caption": "💡 The concept behind the GS-II MCQ: 'Exam Prep Karo'\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – 'Exam Prep Karo' | 5 December 2026\nThe concept behind the 10 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 17.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Re-engineering the Budget at 12 PM",
-   "title": "GS-II | Concept – 'Exam Prep Karo' | 5 December 2026"
+   "title": "GS-II | Concept – 'Exam Prep Karo' | 5 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "72d828aed0c13908aa87dd06253bd0b5",
+    "why": [],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "kind": "photo",
@@ -7040,7 +7240,13 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "580fb20b1059ff8b1a3beae0f1812438",
+    "why": [],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -7109,7 +7315,13 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "ffdbacb8412d86119907e54d0465d31d",
+    "why": [],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -7175,7 +7387,7 @@
     "result": "PASS",
     "md5": "0ff8cb9ebc48e9d4ba9e960aa9c29992",
     "why": [],
-    "checked": "2026-12-06T09:39+05:30"
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -7233,7 +7445,7 @@
     "result": "PASS",
     "md5": "5c14d8e0e669ee14c84d566cf7f0ae49",
     "why": [],
-    "checked": "2026-12-06T09:39+05:30"
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -7363,7 +7575,7 @@
     "result": "PASS",
     "md5": "0ff8cb9ebc48e9d4ba9e960aa9c29992",
     "why": [],
-    "checked": "2026-12-06T09:39+05:30"
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -7420,7 +7632,7 @@
     "result": "PASS",
     "md5": "5c14d8e0e669ee14c84d566cf7f0ae49",
     "why": [],
-    "checked": "2026-12-06T09:39+05:30"
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -7591,7 +7803,7 @@
     "result": "PASS",
     "md5": "61046f115f3674169668e6de37805bb7",
     "why": [],
-    "checked": "2026-12-06T09:39+05:30"
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -7666,7 +7878,7 @@
     "result": "PASS",
     "md5": "51ef2b77c561b680eeab560089fd2c9e",
     "why": [],
-    "checked": "2026-12-06T09:39+05:30"
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -7730,10 +7942,12 @@
    "caption": "UPSC Current Affairs | ✅ GS-III MCQ answers explained – all 3 levels: Taxing equity gains\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – Taxing equity gains | 5 December 2026\nThe questions went live at 2 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 3:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #MCQ #GS3",
    "answer": "✅ The Concept: (c) Investors may hold shares just to avoid tax, not move to better firms\n🎯 The UPSC Prep-Check: (a) II and III only\n🏆 The UPSC Expert: (b) Only two",
    "sync": {
-    "result": "PASS",
+    "result": "FAIL",
     "md5": "5422428f8e8ae2894a274b13be2b60c5",
-    "why": [],
-    "checked": "2026-12-06T09:58+05:30"
+    "why": [
+     "T3 Q34: line missing in the voice: \"यानी सवाल capital gains tax के पीछे के concept पर है,\""
+    ],
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -7791,7 +8005,7 @@
     "result": "PASS",
     "md5": "351ce1f318d1bad23a08ac782f16dee8",
     "why": [],
-    "checked": "2026-12-06T09:42+05:30"
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -7918,10 +8132,12 @@
    "answer": "✅ The Concept: (c) Investors may hold shares just to avoid tax, not move to better firms\n🎯 The UPSC Prep-Check: (a) II and III only\n🏆 The UPSC Expert: (b) Only two",
    "title": "GS-III | MCQs Explained (3 levels) – Taxing equity gains | 5 December 2026",
    "sync": {
-    "result": "PASS",
+    "result": "FAIL",
     "md5": "5422428f8e8ae2894a274b13be2b60c5",
-    "why": [],
-    "checked": "2026-12-06T09:58+05:30"
+    "why": [
+     "T3 Q34: line missing in the voice: \"यानी सवाल capital gains tax के पीछे के concept पर है,\""
+    ],
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -7978,7 +8194,7 @@
     "result": "PASS",
     "md5": "351ce1f318d1bad23a08ac782f16dee8",
     "why": [],
-    "checked": "2026-12-06T09:42+05:30"
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -8146,10 +8362,12 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "PASS",
+    "result": "FAIL",
     "md5": "3b766a587274cb0756ff494a58b412f9",
-    "why": [],
-    "checked": "2026-12-06T09:58+05:30"
+    "why": [
+     "T3 Q34: line missing in the voice: \"यानी सवाल capital gains tax के पीछे के concept पर है,\""
+    ],
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -8224,7 +8442,7 @@
     "result": "PASS",
     "md5": "590ed12084ed9cb6df3df5eadf1d2f19",
     "why": [],
-    "checked": "2026-12-06T09:42+05:30"
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -8291,7 +8509,7 @@
     "result": "PASS",
     "md5": "52c5d7704af12ca4630f1b898a812019",
     "why": [],
-    "checked": "2026-12-06T10:19+05:30"
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -8344,7 +8562,15 @@
    "cover": "pa0612-in-6c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/pa0612-in-6c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-III MCQ: A High-Level Committee on Banking for Viksit Bharat\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – A High-Level Committee on Banking for Viksit Bharat | 5 December 2026\nThe concept behind the 4 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 29.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS3",
-   "next_tag": "Next Question Tests your Knowledge on New MACS wheat varieties at 6 PM"
+   "next_tag": "Next Question Tests your Knowledge on New MACS wheat varieties at 6 PM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "095e9d1dd637e19a3baec83e8a62ea3c",
+    "why": [
+     "T3 highlights vs voice off by up to 4.0s inside the clip"
+    ],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -8473,7 +8699,7 @@
     "result": "PASS",
     "md5": "52c5d7704af12ca4630f1b898a812019",
     "why": [],
-    "checked": "2026-12-06T10:19+05:30"
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -8525,7 +8751,15 @@
    ],
    "caption": "💡 The concept behind the GS-III MCQ: A High-Level Committee on Banking for Viksit Bharat\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – A High-Level Committee on Banking for Viksit Bharat | 5 December 2026\nThe concept behind the 4 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 29.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on New MACS wheat varieties at 6 PM",
-   "title": "GS-III | Concept – A High-Level Committee on Banking for Viksit Bharat | 5 December 2026"
+   "title": "GS-III | Concept – A High-Level Committee on Banking for Viksit Bharat | 5 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "095e9d1dd637e19a3baec83e8a62ea3c",
+    "why": [
+     "T3 highlights vs voice off by up to 4.0s inside the clip"
+    ],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "kind": "photo",
@@ -8695,7 +8929,7 @@
     "result": "PASS",
     "md5": "ff4de3ee42d7501c655cc9b05b228532",
     "why": [],
-    "checked": "2026-12-06T10:19+05:30"
+    "checked": "2026-12-06T12:25+05:30"
    }
   },
   {
@@ -8765,7 +8999,15 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "3d491a6aaa7f5897e124c6a91189f614",
+    "why": [
+     "T3 highlights vs voice off by up to 4.0s inside the clip"
+    ],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -8826,7 +9068,13 @@
    "cover": "pa0612-in-7a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/pa0612-in-7a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-III MCQ answers explained – all 3 levels: New MACS wheat varieties\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – New MACS wheat varieties | 5 December 2026\nThe questions went live at 6 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 7:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #MCQ #GS3",
-   "answer": "✅ The Concept: (d) Wheat often follows sugarcane there, so it faces heat as grain fills\n🎯 The UPSC Prep-Check: (b) Only two\n🏆 The UPSC Expert: (d) All four"
+   "answer": "✅ The Concept: (d) Wheat often follows sugarcane there, so it faces heat as grain fills\n🎯 The UPSC Prep-Check: (b) Only two\n🏆 The UPSC Expert: (d) All four",
+   "sync": {
+    "result": "PASS",
+    "md5": "f277107274494be8caf10403e1d062ae",
+    "why": [],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -8878,7 +9126,15 @@
    "cover": "pa0612-in-7c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/pa0612-in-7c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-III MCQ: Four New MACS Wheat Varieties for a Warming Climate\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – Four New MACS Wheat Varieties for a Warming Climate | 5 December 2026\nThe concept behind the 6 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 33.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS3",
-   "next_tag": "Next Question Tests your Knowledge on NVS-03 and NavIC at 8 PM"
+   "next_tag": "Next Question Tests your Knowledge on NVS-03 and NavIC at 8 PM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "04d8859e61b3bd59d0b44325180b47aa",
+    "why": [
+     "T2 a spoken word is cut at the clip end (3576.5s): \"above\""
+    ],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -9002,7 +9258,13 @@
    ],
    "caption": "✅ GS-III MCQ answers explained – all 3 levels: New MACS wheat varieties\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – New MACS wheat varieties | 5 December 2026\nThe questions went live at 6 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 7:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "answer": "✅ The Concept: (d) Wheat often follows sugarcane there, so it faces heat as grain fills\n🎯 The UPSC Prep-Check: (b) Only two\n🏆 The UPSC Expert: (d) All four",
-   "title": "GS-III | MCQs Explained (3 levels) – New MACS wheat varieties | 5 December 2026"
+   "title": "GS-III | MCQs Explained (3 levels) – New MACS wheat varieties | 5 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "f277107274494be8caf10403e1d062ae",
+    "why": [],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -9053,7 +9315,15 @@
    ],
    "caption": "💡 The concept behind the GS-III MCQ: Four New MACS Wheat Varieties for a Warming Climate\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – Four New MACS Wheat Varieties for a Warming Climate | 5 December 2026\nThe concept behind the 6 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 33.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on NVS-03 and NavIC at 8 PM",
-   "title": "GS-III | Concept – Four New MACS Wheat Varieties for a Warming Climate | 5 December 2026"
+   "title": "GS-III | Concept – Four New MACS Wheat Varieties for a Warming Climate | 5 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "04d8859e61b3bd59d0b44325180b47aa",
+    "why": [
+     "T2 a spoken word is cut at the clip end (3576.5s): \"above\""
+    ],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "kind": "photo",
@@ -9218,7 +9488,13 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "f62d9ef89b60289bf5e988b2a283979a",
+    "why": [],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -9287,7 +9563,15 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "f1dfc3debab3310e646cf4fefe98faf6",
+    "why": [
+     "T2 a spoken word is cut at the clip end (3576.5s): \"above\""
+    ],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -9348,7 +9632,13 @@
    "cover": "pa0612-in-8a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/pa0612-in-8a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-III MCQ answers explained – all 3 levels: NVS-03 and NavIC\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – NVS-03 and NavIC | 5 December 2026\nThe questions went live at 8 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 9:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #MCQ #GS3",
-   "answer": "✅ The Concept: (a) Three fix the position; a fourth corrects the receiver's clock error\n🎯 The UPSC Prep-Check: (d) I, II and III\n🏆 The UPSC Expert: (c) Only three"
+   "answer": "✅ The Concept: (a) Three fix the position; a fourth corrects the receiver's clock error\n🎯 The UPSC Prep-Check: (d) I, II and III\n🏆 The UPSC Expert: (c) Only three",
+   "sync": {
+    "result": "PASS",
+    "md5": "e2a827203009c100a134c2da4bfbc817",
+    "why": [],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -9400,7 +9690,15 @@
    "cover": "pa0612-in-8c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/05_December_2026/pa0612-in-8c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-III MCQ: NVS-03 Restores NavIC\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – NVS-03 Restores NavIC | 5 December 2026\nThe concept behind the 8 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 35.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan #Concept #GS3",
-   "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan"
+   "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
+   "sync": {
+    "result": "FAIL",
+    "md5": "2c1196bcbf5c9dcfb6d1fc2d1ec52456",
+    "why": [
+     "T2 a spoken word is cut at the clip end (3759.6s): \"entire\""
+    ],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -9524,7 +9822,13 @@
    ],
    "caption": "✅ GS-III MCQ answers explained – all 3 levels: NVS-03 and NavIC\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – NVS-03 and NavIC | 5 December 2026\nThe questions went live at 8 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 9:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "answer": "✅ The Concept: (a) Three fix the position; a fourth corrects the receiver's clock error\n🎯 The UPSC Prep-Check: (d) I, II and III\n🏆 The UPSC Expert: (c) Only three",
-   "title": "GS-III | MCQs Explained (3 levels) – NVS-03 and NavIC | 5 December 2026"
+   "title": "GS-III | MCQs Explained (3 levels) – NVS-03 and NavIC | 5 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "e2a827203009c100a134c2da4bfbc817",
+    "why": [],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -9575,7 +9879,15 @@
    ],
    "caption": "💡 The concept behind the GS-III MCQ: NVS-03 Restores NavIC\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – NVS-03 Restores NavIC | 5 December 2026\nThe concept behind the 8 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 35.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #PrepRashan",
    "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
-   "title": "GS-III | Concept – NVS-03 Restores NavIC | 5 December 2026"
+   "title": "GS-III | Concept – NVS-03 Restores NavIC | 5 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "2c1196bcbf5c9dcfb6d1fc2d1ec52456",
+    "why": [
+     "T2 a spoken word is cut at the clip end (3759.6s): \"entire\""
+    ],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "kind": "photo",
@@ -9740,7 +10052,13 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "79d53175632f103f482d989df588b926",
+    "why": [],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -9809,7 +10127,15 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "d50d43c6793e51f18b9bc8fa378d28df",
+    "why": [
+     "T2 a spoken word is cut at the clip end (3759.6s): \"entire\""
+    ],
+    "checked": "2026-12-06T12:25+05:30"
+   }
   },
   {
    "platform": "telegram",
