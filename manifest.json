@@ -28,7 +28,7 @@
    ],
    "slot": 6,
    "link_key": "TG_CDCA",
-   "day": 0,
+   "day": 1,
    "id": "cc-te-01",
    "paper": "Complete (GS-1 to GS-4)",
    "needs_links": true,
@@ -55,7 +55,7 @@
    ],
    "slot": 6,
    "link_key": "TG_CMCQ",
-   "day": 0,
+   "day": 1,
    "id": "cc-te-02",
    "paper": "Complete (GS-1 to GS-4)",
    "needs_links": true,
@@ -82,7 +82,7 @@
    ],
    "slot": 21,
    "link_key": "TG_CEXP",
-   "day": 0,
+   "day": 1,
    "id": "cc-te-03",
    "paper": "Complete (GS-1 to GS-4)",
    "needs_links": true,
@@ -107,7 +107,7 @@
      "name": "01_Prep-Rashan_Weekly_Revision_Complete_GS-1_to_GS-4_30_November-5_December_2026_PPT_PDF_Part-1-of-6.pdf"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 13,
    "id": "cc-te-04",
    "paper": "Complete (GS-1 to GS-4)",
@@ -133,7 +133,7 @@
      "name": "01_Prep-Rashan_Weekly_Revision_Complete_GS-1_to_GS-4_30_November-5_December_2026_PPT_PDF_Part-2-of-6.pdf"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 13,
    "id": "cc-te-05",
    "paper": "Complete (GS-1 to GS-4)",
@@ -159,7 +159,7 @@
      "name": "01_Prep-Rashan_Weekly_Revision_Complete_GS-1_to_GS-4_30_November-5_December_2026_PPT_PDF_Part-3-of-6.pdf"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 13,
    "id": "cc-te-06",
    "paper": "Complete (GS-1 to GS-4)",
@@ -185,7 +185,7 @@
      "name": "01_Prep-Rashan_Weekly_Revision_Complete_GS-1_to_GS-4_30_November-5_December_2026_PPT_PDF_Part-4-of-6.pdf"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 13,
    "id": "cc-te-07",
    "paper": "Complete (GS-1 to GS-4)",
@@ -211,7 +211,7 @@
      "name": "01_Prep-Rashan_Weekly_Revision_Complete_GS-1_to_GS-4_30_November-5_December_2026_PPT_PDF_Part-5-of-6.pdf"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 13,
    "id": "cc-te-08",
    "paper": "Complete (GS-1 to GS-4)",
@@ -237,7 +237,7 @@
      "name": "01_Prep-Rashan_Weekly_Revision_Complete_GS-1_to_GS-4_30_November-5_December_2026_PPT_PDF_Part-6-of-6.pdf"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 13,
    "id": "cc-te-09",
    "paper": "Complete (GS-1 to GS-4)",
@@ -263,7 +263,7 @@
      "name": "02_Prep-Rashan_Weekly_Revision_Complete_GS-1_to_GS-4_30_November-5_December_2026_Flash_Cards_Day-1_MCQs_PDF_Part-1-of-6.pdf"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 13,
    "id": "cc-te-10",
    "paper": "Complete (GS-1 to GS-4)",
@@ -289,7 +289,7 @@
      "name": "02_Prep-Rashan_Weekly_Revision_Complete_GS-1_to_GS-4_30_November-5_December_2026_Flash_Cards_Day-1_MCQs_PDF_Part-2-of-6.pdf"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 13,
    "id": "cc-te-11",
    "paper": "Complete (GS-1 to GS-4)",
@@ -315,7 +315,7 @@
      "name": "02_Prep-Rashan_Weekly_Revision_Complete_GS-1_to_GS-4_30_November-5_December_2026_Flash_Cards_Day-1_MCQs_PDF_Part-3-of-6.pdf"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 13,
    "id": "cc-te-12",
    "paper": "Complete (GS-1 to GS-4)",
@@ -341,7 +341,7 @@
      "name": "02_Prep-Rashan_Weekly_Revision_Complete_GS-1_to_GS-4_30_November-5_December_2026_Flash_Cards_Day-1_MCQs_PDF_Part-4-of-6.pdf"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 13,
    "id": "cc-te-13",
    "paper": "Complete (GS-1 to GS-4)",
@@ -367,7 +367,7 @@
      "name": "02_Prep-Rashan_Weekly_Revision_Complete_GS-1_to_GS-4_30_November-5_December_2026_Flash_Cards_Day-1_MCQs_PDF_Part-5-of-6.pdf"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 13,
    "id": "cc-te-14",
    "paper": "Complete (GS-1 to GS-4)",
@@ -393,7 +393,7 @@
      "name": "02_Prep-Rashan_Weekly_Revision_Complete_GS-1_to_GS-4_30_November-5_December_2026_Flash_Cards_Day-1_MCQs_PDF_Part-6-of-6.pdf"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 13,
    "id": "cc-te-15",
    "paper": "Complete (GS-1 to GS-4)",
@@ -419,7 +419,7 @@
      "name": "03_Prep-Rashan_Weekly_Revision_Complete_GS-1_to_GS-4_30_November-5_December_2026_Flash_Cards_Day-2_MCQs_and_Explanations_PDF_Part-1-of-3.pdf"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 13,
    "id": "cc-te-16",
    "paper": "Complete (GS-1 to GS-4)",
@@ -445,7 +445,7 @@
      "name": "03_Prep-Rashan_Weekly_Revision_Complete_GS-1_to_GS-4_30_November-5_December_2026_Flash_Cards_Day-2_MCQs_and_Explanations_PDF_Part-2-of-3.pdf"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 13,
    "id": "cc-te-17",
    "paper": "Complete (GS-1 to GS-4)",
@@ -471,7 +471,7 @@
      "name": "03_Prep-Rashan_Weekly_Revision_Complete_GS-1_to_GS-4_30_November-5_December_2026_Flash_Cards_Day-2_MCQs_and_Explanations_PDF_Part-3-of-3.pdf"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 13,
    "id": "cc-te-18",
    "paper": "Complete (GS-1 to GS-4)",
@@ -577,7 +577,7 @@
      "name": "deck_Complete_ppt_10.jpg"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 21,
    "id": "cc-fa-20",
    "paper": "Complete (GS-1 to GS-4)",
@@ -683,7 +683,7 @@
      "name": "deck_Complete_d1_10.jpg"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 21,
    "id": "cc-fa-22",
    "paper": "Complete (GS-1 to GS-4)",
@@ -789,7 +789,7 @@
      "name": "deck_Complete_d2_10.jpg"
     }
    ],
-   "day": 0,
+   "day": 1,
    "slot": 21,
    "id": "cc-fa-24",
    "paper": "Complete (GS-1 to GS-4)",
