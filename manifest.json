@@ -17068,7 +17068,13 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "492a479f902ea1d6b9b97790342f9b9b",
+    "why": [],
+    "checked": "2026-12-07T03:12+05:30"
+   }
   },
   {
    "platform": "instagram",
