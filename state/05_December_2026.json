@@ -1282,7 +1282,9 @@
    "id": "18139047928664256",
    "url": "https://www.instagram.com/reel/Dgm4GYeBdk4/",
    "time": "18:11",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0612-fa-7q": {
    "status": "done",
