@@ -595,7 +595,9 @@
    "id": "18007969749007793",
    "url": "https://www.instagram.com/reel/DgmPDHyJ3zO/",
    "time": "2026-12-06T12:12:47+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   }
  },
  "links": {
