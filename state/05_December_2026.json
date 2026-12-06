@@ -1461,6 +1461,15 @@
    "tries": 0,
    "boost": "done",
    "yt_in_comment": false
+  },
+  "mains-pdf-6 December 2026": {
+   "platform": "telegram",
+   "status": "done",
+   "id": 1914,
+   "url": "https://t.me/Prep_Rashan/1914",
+   "time": "2026-12-06T20:16+05:30",
+   "reply": 1915,
+   "tries": 0
   }
  },
  "links": {
