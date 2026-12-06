@@ -17219,16 +17219,10 @@
    "answer": "✅ The Concept: (b) Hash-matching so platforms block every copy\n🎯 The UPSC Prep-Check: (c) II and III only\n🏆 The UPSC Expert: (c) Only three",
    "title": "GS-III | MCQs Explained (3 levels) – Cybercrime and deepfake abuse | Weekly revision – 30 November 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "769849d11423b9d5ffbf51511f9326fc",
-    "why": [
-     "T3 highlights vs voice off by up to 2.2s inside the clip",
-     "T5 ROBOTIC – name heard wrongly: \"Concept\" – heard \"content\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-07T01:13+05:30",
-    "names": [
-     "Concept"
-    ]
+    "why": [],
+    "checked": "2026-12-07T02:42+05:30"
    }
   },
   {
