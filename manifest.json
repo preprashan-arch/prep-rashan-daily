@@ -12182,15 +12182,10 @@
    "links_file": "02_December_2026",
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "d63f530964152a704c7cfdca38a9bb33",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Crisil\" – heard \"kresil\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-07T01:13+05:30",
-    "names": [
-     "Crisil"
-    ]
+    "why": [],
+    "checked": "2026-12-07T03:27+05:30"
    }
   },
   {
