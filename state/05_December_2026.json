@@ -237,10 +237,18 @@
    "tries": 0
   },
   "d2-yo-070": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-06T08:38+05:30"
+   "time": "2026-12-06T08:38+05:30",
+   "id": "FaR2a0BPb44",
+   "url": "https://youtu.be/FaR2a0BPb44",
+   "uploaded": "2026-12-06T08:38+05:30",
+   "thumb": "set",
+   "scheduled": "2026-12-06T20:55+05:30",
+   "lang": "hi"
   }
  },
- "links": {}
+ "links": {
+  "YT_EXP": "https://youtu.be/FaR2a0BPb44"
+ }
 }
