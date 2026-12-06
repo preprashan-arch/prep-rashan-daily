@@ -684,7 +684,7 @@
    "error": null
   },
   "pa0612-yo-8q": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-06T12:29+05:30",
    "id": "1EaeW7tcvTw",
@@ -692,7 +692,9 @@
    "uploaded": "2026-12-06T12:29+05:30",
    "thumb": "set",
    "scheduled": "2026-12-06T20:03:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "pa0612-yo-8a": {
    "status": "done",
