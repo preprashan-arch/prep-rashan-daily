@@ -1449,7 +1449,9 @@
    "id": "17995058681863860",
    "url": "https://www.instagram.com/reel/DgnFqKTA80F/",
    "time": "20:09",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0612-fa-8q": {
    "status": "done",
