@@ -6496,12 +6496,10 @@
    "next_tag": "Next Question Tests your Knowledge on Exam Prep Karo portal at 10 AM",
    "title": "GS-III | Concept – AI Investments in India | 5 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "d568fbf1e61a3b431b0f4bbfeec53bda",
-    "why": [
-     "T3 line missing in the voice: \"तीन point दो billion dollar, यानी cost of एक सौ MW centre।\""
-    ],
-    "checked": "2026-12-06T12:25+05:30"
+    "why": [],
+    "checked": "2026-12-06T12:30+05:30"
    }
   },
   {
