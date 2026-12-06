@@ -750,7 +750,9 @@
    "id": "3804604706358776",
    "url": "https://www.facebook.com/reel/3804604706358776/",
    "time": "2026-12-06T12:29:24+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0612-fa-3a": {
    "status": "done",
