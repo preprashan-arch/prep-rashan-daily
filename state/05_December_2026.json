@@ -2040,7 +2040,9 @@
    "id": "18088678148329090",
    "url": "https://www.instagram.com/reel/DgoKViGIinh/",
    "time": "2026-12-07T06:09+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "wk0712-fa-1q": {
    "status": "done",
