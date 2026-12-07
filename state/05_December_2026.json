@@ -1990,6 +1990,12 @@
    "lang": "hi",
    "processing": "succeeded",
    "error": null
+  },
+  "shoutout-2026-12-07": {
+   "status": "skipped",
+   "reason": "no correct letter",
+   "tries": 0,
+   "time": "2026-12-07T06:02+05:30"
   }
  },
  "links": {
