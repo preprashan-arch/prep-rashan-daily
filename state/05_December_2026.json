@@ -2470,7 +2470,9 @@
    "id": "1165078142803446",
    "url": "https://www.facebook.com/reel/1165078142803446/",
    "time": "2026-12-07T14:02+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "wk0712-14-fs": {
    "status": "done",
