@@ -2595,7 +2595,10 @@
    "time": "2026-12-07T16:05+05:30",
    "tries": 0,
    "boost": "done",
-   "yt_in_comment": false
+   "yt_in_comment": false,
+   "replied": [
+    "18106023008069561"
+   ]
   },
   "wk0712-fa-6q": {
    "status": "done",
