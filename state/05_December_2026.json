@@ -2065,7 +2065,9 @@
    "id": "18030763178705504",
    "url": "https://www.instagram.com/reel/DgoRLyBMbUx/",
    "time": "2026-12-07T07:09+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "wk0712-fa-1a": {
    "status": "done",
