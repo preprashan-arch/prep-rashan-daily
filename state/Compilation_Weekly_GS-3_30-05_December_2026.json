@@ -154,9 +154,14 @@
    "via": "old connection"
   },
   "c3-yo-32": {
-   "status": "uploading",
+   "status": "processing",
    "tries": 0,
-   "time": "2026-12-07T13:22+05:30"
+   "time": "2026-12-07T13:36+05:30",
+   "id": "IfTM3tPGWd4",
+   "url": "https://youtu.be/IfTM3tPGWd4",
+   "uploaded": "2026-12-07T13:36+05:30",
+   "via": "old connection",
+   "scheduled": "2026-12-07T20:55:00+05:30"
   },
   "c3-yo-33": {
    "status": "uploading",
