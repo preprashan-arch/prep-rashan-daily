@@ -2786,6 +2786,14 @@
    "poll": 2067,
    "time": "2026-12-07T20:02+05:30",
    "tries": 0
+  },
+  "wk0712-te-8q3": {
+   "status": "done",
+   "id": 2068,
+   "url": "https://t.me/Prep_Rashan/2068",
+   "poll": 2069,
+   "time": "2026-12-07T20:02+05:30",
+   "tries": 0
   }
  },
  "links": {
