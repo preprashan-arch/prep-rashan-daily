@@ -96,7 +96,8 @@
    "id": "2253928952192612",
    "url": "https://www.facebook.com/reel/2253928952192612/",
    "time": "2026-12-07T13:03+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done"
   },
   "c2-in-22": {
    "status": "done",
