@@ -113,14 +113,19 @@
    "scheduled": "2026-12-07T20:55:00+05:30"
   },
   "c4-yo-26": {
-   "status": "uploading",
+   "status": "done",
    "tries": 0,
-   "time": "2026-12-07T13:22+05:30"
+   "time": "2026-12-07T13:36+05:30",
+   "id": "oqLT4kOyFZ0",
+   "url": "https://youtu.be/oqLT4kOyFZ0",
+   "uploaded": "2026-12-07T13:36+05:30",
+   "via": "old connection"
   }
  },
  "links": {
   "TG_CDCA": "https://t.me/Prep_Rashan/1924",
   "TG_CMCQ": "https://t.me/Prep_Rashan/1925",
-  "TG_CEXP": "https://t.me/Prep_Rashan/2018"
+  "TG_CEXP": "https://t.me/Prep_Rashan/2018",
+  "YT_CON": "https://youtu.be/oqLT4kOyFZ0"
  }
 }
