@@ -2852,7 +2852,8 @@
    "id": "18081307256769239",
    "url": "https://www.instagram.com/p/DgpwqdAlC4g/",
    "time": "2026-12-07T15:33:31Z",
-   "tries": 0
+   "tries": 0,
+   "boost": "done"
   },
   "best-quiz-2026-12-07": {
    "status": "done",
