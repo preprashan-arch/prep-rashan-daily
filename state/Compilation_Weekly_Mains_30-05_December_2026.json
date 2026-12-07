@@ -8,9 +8,13 @@
    "tries": 0
   },
   "cm-yo-02": {
-   "status": "uploading",
+   "status": "processing",
    "tries": 0,
-   "time": "2026-12-07T13:23+05:30"
+   "time": "2026-12-07T13:36+05:30",
+   "id": "UU-aIxaEAGc",
+   "url": "https://youtu.be/UU-aIxaEAGc",
+   "uploaded": "2026-12-07T13:36+05:30",
+   "via": "old connection"
   }
  },
  "links": {
