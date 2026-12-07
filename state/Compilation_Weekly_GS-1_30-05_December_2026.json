@@ -108,9 +108,13 @@
    "boost": "done"
   },
   "c1-yo-24": {
-   "status": "uploading",
+   "status": "processing",
    "tries": 0,
-   "time": "2026-12-07T13:22+05:30"
+   "time": "2026-12-07T13:36+05:30",
+   "id": "JpCrjw65iN0",
+   "url": "https://youtu.be/JpCrjw65iN0",
+   "uploaded": "2026-12-07T13:36+05:30",
+   "via": "old connection"
   },
   "c1-yo-25": {
    "status": "uploading",
