@@ -2870,7 +2870,9 @@
    "id": "1036050912880032",
    "url": "https://www.facebook.com/reel/1036050912880032/",
    "time": "2026-12-07T15:36:50Z",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "wk0712-in-8a": {
    "status": "done",
