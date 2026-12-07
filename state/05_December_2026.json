@@ -2924,6 +2924,13 @@
    "time": "2026-12-07T16:07:30Z",
    "tries": 0,
    "boost": "done"
+  },
+  "day-zip-2026-12-07": {
+   "status": "done",
+   "parts": 11,
+   "total_mb": 3489,
+   "time": "2026-12-07T17:47:00Z",
+   "tries": 0
   }
  },
  "links": {
