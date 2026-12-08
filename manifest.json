@@ -6994,14 +6994,13 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "be11ea8af99ac01a53ad89fd6676df38",
-    "why": [
+    "why": [],
+    "checked": "2026-12-08T12:52+05:30",
+    "reviewed": "Listened (English pass): 'CPI Maoist was formed from the merger of 2004' heard at 17.5 s – 'Maoist' spoken correctly; recognition miss (Hindi pass wrote 'माविस')",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Maoist\" – heard \"mauis\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-08T12:44+05:30",
-    "names": [
-     "Maoist"
     ]
    }
   },
