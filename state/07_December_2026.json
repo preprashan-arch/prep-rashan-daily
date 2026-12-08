@@ -276,14 +276,16 @@
    "error": null
   },
   "pa0812-yo-5c": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-08T10:37+05:30",
    "id": "W6SwTvlG2NA",
    "url": "https://youtu.be/W6SwTvlG2NA",
    "uploaded": "2026-12-08T10:37+05:30",
    "scheduled": "2026-12-08T15:31:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   }
  },
  "links": {
