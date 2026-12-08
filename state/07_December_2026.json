@@ -783,7 +783,9 @@
    "url": "https://www.facebook.com/122107782309531280/posts/122116204857531280",
    "at": "2026-12-08T15:31:05+05:30",
    "tries": 0,
-   "time": "2026-12-08T15:33+05:30"
+   "time": "2026-12-08T15:33+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0812-in-5c": {
    "status": "done",
