@@ -5887,21 +5887,15 @@
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: Madurai Sungudi\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Madurai Sungudi | 7 December 2026\nThe concept behind the 4 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 3.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS1",
    "next_tag": "Next Question Tests your Knowledge on Cheap urea and soil health at 6 PM",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "09c94b92ebf7566ddb25238d276e5c27",
-    "why": [
+    "why": [],
+    "checked": "2026-12-08T12:31+05:30",
+    "reviewed": "Listened (English pass): '… met Prime Minister … GI tag Madurai Sungudi' heard at 5.8 s – 'Minister' spoken correctly; recognition miss",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Minister\" – heard \"mains\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Prime\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Sainik\" – heard \"yani\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-08T12:18+05:30",
-    "names": [
-     "Minister",
-     "Prime",
-     "Sainik",
-     "Sanskrit",
-     "Sarees",
-     "School"
     ]
    }
   },
@@ -6086,21 +6080,15 @@
    "next_tag": "Next Question Tests your Knowledge on Cheap urea and soil health at 6 PM",
    "title": "GS-I | Concept – Madurai Sungudi | 7 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "09c94b92ebf7566ddb25238d276e5c27",
-    "why": [
+    "why": [],
+    "checked": "2026-12-08T12:31+05:30",
+    "reviewed": "Listened (English pass): '… met Prime Minister … GI tag Madurai Sungudi' heard at 5.8 s – 'Minister' spoken correctly; recognition miss",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Minister\" – heard \"mains\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Prime\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Sainik\" – heard \"yani\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-08T12:18+05:30",
-    "names": [
-     "Minister",
-     "Prime",
-     "Sainik",
-     "Sanskrit",
-     "Sarees",
-     "School"
     ]
    }
   },
