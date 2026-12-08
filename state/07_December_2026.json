@@ -1,14 +1,16 @@
 {
  "posts": {
   "ci0812-yo-10": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-08T10:03+05:30",
    "id": "qtEQTQSbTkM",
    "url": "https://youtu.be/qtEQTQSbTkM",
    "uploaded": "2026-12-08T10:03+05:30",
    "scheduled": "2026-12-08T10:04:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "ci0812-yo-12": {
    "status": "done",
@@ -24,14 +26,16 @@
    "error": null
   },
   "ci0812-yo-14": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-08T10:03+05:30",
    "id": "0fsI-NQv-eg",
    "url": "https://youtu.be/0fsI-NQv-eg",
    "uploaded": "2026-12-08T10:03+05:30",
    "scheduled": "2026-12-08T14:08:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "d1-yo-063": {
    "status": "processing",
@@ -65,34 +69,40 @@
    "lang": "hi"
   },
   "ci0812-yo-16": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-08T10:03+05:30",
    "id": "lTlQ6cGa_Sc",
    "url": "https://youtu.be/lTlQ6cGa_Sc",
    "uploaded": "2026-12-08T10:03+05:30",
    "scheduled": "2026-12-08T16:06:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "ci0812-yo-18": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-08T10:03+05:30",
    "id": "2Mp1l-u31Bs",
    "url": "https://youtu.be/2Mp1l-u31Bs",
    "uploaded": "2026-12-08T10:03+05:30",
    "scheduled": "2026-12-08T18:03:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "ci0812-yo-20": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-08T10:03+05:30",
    "id": "cYCB-Xh63w8",
    "url": "https://youtu.be/cYCB-Xh63w8",
    "uploaded": "2026-12-08T10:03+05:30",
    "scheduled": "2026-12-08T20:10:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "v51-pdf-dca": {
    "status": "done",
