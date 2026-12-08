@@ -586,7 +586,7 @@
    "yt_in_comment": false
   },
   "pa0812-yo-8a": {
-   "status": "processing",
+   "status": "done",
    "id": "AVxHtfayr7g",
    "url": "https://youtu.be/AVxHtfayr7g",
    "uploaded": "2026-12-08T13:31+05:30",
@@ -594,7 +594,8 @@
    "lang": "hi",
    "note": "re-cut answer Short (DAC7 12:42) uploaded by the 13:17 batch",
    "tries": 0,
-   "time": "2026-12-08T13:31+05:30"
+   "time": "2026-12-08T15:41+05:30",
+   "processing": "succeeded"
   },
   "pa0812-te-4c": {
    "status": "done",
