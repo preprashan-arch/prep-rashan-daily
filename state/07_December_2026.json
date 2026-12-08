@@ -16,19 +16,35 @@
    "time": "2026-12-08T10:02+05:30"
   },
   "d1-yo-063": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-08T10:02+05:30"
+   "time": "2026-12-08T10:03+05:30",
+   "id": "n3Ai_somsZ0",
+   "url": "https://youtu.be/n3Ai_somsZ0",
+   "uploaded": "2026-12-08T10:03+05:30",
+   "thumb": "set",
+   "lang": "hi"
   },
   "d1-yo-064": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-08T10:02+05:30"
+   "time": "2026-12-08T10:03+05:30",
+   "id": "oxAkmnxpB_Q",
+   "url": "https://youtu.be/oxAkmnxpB_Q",
+   "uploaded": "2026-12-08T10:03+05:30",
+   "thumb": "set",
+   "lang": "hi"
   },
   "d2-yo-065": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-08T10:02+05:30"
+   "time": "2026-12-08T10:03+05:30",
+   "id": "3sl6woA6V9A",
+   "url": "https://youtu.be/3sl6woA6V9A",
+   "uploaded": "2026-12-08T10:03+05:30",
+   "thumb": "set",
+   "scheduled": "2026-12-08T20:55+05:30",
+   "lang": "hi"
   },
   "ci0812-yo-16": {
    "status": "uploading",
@@ -46,5 +62,9 @@
    "time": "2026-12-08T10:02+05:30"
   }
  },
- "links": {}
+ "links": {
+  "YT_PPT": "https://youtu.be/n3Ai_somsZ0",
+  "YT_MCQ": "https://youtu.be/oxAkmnxpB_Q",
+  "YT_EXP": "https://youtu.be/3sl6woA6V9A"
+ }
 }
