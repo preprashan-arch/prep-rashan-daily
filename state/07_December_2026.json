@@ -457,7 +457,9 @@
    "id": "4417639658370238",
    "url": "https://www.facebook.com/reel/4417639658370238/",
    "time": "2026-12-08T06:32:32Z",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0812-in-4q": {
    "status": "done",
