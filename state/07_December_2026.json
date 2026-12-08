@@ -179,7 +179,9 @@
    "id": "18120611753091963",
    "url": "https://www.instagram.com/reel/DgrLQS_h822/",
    "time": "2026-12-08T04:45:34Z",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0812-fa-3q": {
    "status": "done",
