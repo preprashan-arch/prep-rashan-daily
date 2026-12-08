@@ -48,14 +48,16 @@
    "lang": "hi"
   },
   "d1-yo-064": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-08T10:03+05:30",
    "id": "oxAkmnxpB_Q",
    "url": "https://youtu.be/oxAkmnxpB_Q",
    "uploaded": "2026-12-08T10:03+05:30",
    "thumb": "set",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "d2-yo-065": {
    "status": "done",
