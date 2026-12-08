@@ -527,7 +527,7 @@
     "why": [
      "T5 ROBOTIC – name heard wrongly: \"Tenth\" – heard \"statement\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-08T10:36+05:30",
+    "checked": "2026-12-08T12:18+05:30",
     "names": [
      "Tenth"
     ]
@@ -601,7 +601,7 @@
     "why": [
      "T5 ROBOTIC – name heard wrongly: \"Tenth\" – heard \"statement\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-08T10:36+05:30",
+    "checked": "2026-12-08T12:18+05:30",
     "names": [
      "Tenth"
     ]
@@ -760,7 +760,7 @@
     "result": "PASS",
     "md5": "aec2450ba6495567b85755404578b344",
     "why": [],
-    "checked": "2026-12-08T10:47+05:30"
+    "checked": "2026-12-08T12:18+05:30"
    }
   },
   {
@@ -829,7 +829,7 @@
     "result": "PASS",
     "md5": "aec2450ba6495567b85755404578b344",
     "why": [],
-    "checked": "2026-12-08T10:47+05:30"
+    "checked": "2026-12-08T12:18+05:30"
    }
   },
   {
@@ -985,7 +985,7 @@
     "result": "PASS",
     "md5": "9ad7639f0b9e577a90cc9efc6bbc2f2e",
     "why": [],
-    "checked": "2026-12-08T11:00+05:30"
+    "checked": "2026-12-08T12:18+05:30"
    }
   },
   {
@@ -1054,7 +1054,7 @@
     "result": "PASS",
     "md5": "9ad7639f0b9e577a90cc9efc6bbc2f2e",
     "why": [],
-    "checked": "2026-12-08T11:00+05:30"
+    "checked": "2026-12-08T12:18+05:30"
    }
   },
   {
@@ -1205,7 +1205,15 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/07_December_2026/pa0812-in-8q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "73b9ebb82d275868fb2fa1e6686857d2",
+    "why": [
+     "T2 Q25: the clip does not open with \"Question number 25\" (heard: \"1, 2, and 3 question\")"
+    ],
+    "checked": "2026-12-08T12:18+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -1268,7 +1276,15 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "73b9ebb82d275868fb2fa1e6686857d2",
+    "why": [
+     "T2 Q25: the clip does not open with \"Question number 25\" (heard: \"1, 2, and 3 question\")"
+    ],
+    "checked": "2026-12-08T12:18+05:30"
+   }
   },
   {
    "day": 1,
@@ -2711,7 +2727,13 @@
    "mains_reel": true,
    "cover": "mains_07_December_2026_pm_cover.jpg",
    "ig_cover": true,
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/07_December_2026/mains_07_December_2026_pm_cover.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/07_December_2026/mains_07_December_2026_pm_cover.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "7764aecabc49d3a968d4e69366df445e",
+    "why": [],
+    "checked": "2026-12-08T12:18+05:30"
+   }
   },
   {
    "day": 1,
@@ -3305,7 +3327,7 @@
     "why": [
      "T5 ROBOTIC – name heard wrongly: \"Tenth\" – heard \"statement\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-08T10:36+05:30",
+    "checked": "2026-12-08T12:18+05:30",
     "names": [
      "Tenth"
     ]
@@ -3434,7 +3456,7 @@
     "result": "PASS",
     "md5": "8900a19de1a4b5a45c1827ecaea7d97d",
     "why": [],
-    "checked": "2026-12-08T10:47+05:30"
+    "checked": "2026-12-08T12:18+05:30"
    }
   },
   {
@@ -3560,7 +3582,7 @@
     "result": "PASS",
     "md5": "1010dc415e27f6e7a1cbd6ee9d6c1cc1",
     "why": [],
-    "checked": "2026-12-08T11:00+05:30"
+    "checked": "2026-12-08T12:18+05:30"
    }
   },
   {
@@ -3681,7 +3703,15 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "7f3c37598c378414e79a1ad1830c94f7",
+    "why": [
+     "T2 Q25: the clip does not open with \"Question number 25\" (heard: \"1, 2, and 3 question\")"
+    ],
+    "checked": "2026-12-08T12:18+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -5469,7 +5499,7 @@
     "why": [
      "T5 ROBOTIC – name heard wrongly: \"Tenth\" – heard \"statement\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-08T10:36+05:30",
+    "checked": "2026-12-08T12:18+05:30",
     "names": [
      "Tenth"
     ]
@@ -5604,7 +5634,7 @@
     "why": [
      "T5 ROBOTIC – name heard wrongly: \"Tenth\" – heard \"statement\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-08T10:36+05:30",
+    "checked": "2026-12-08T12:18+05:30",
     "names": [
      "Tenth"
     ]
@@ -5738,7 +5768,7 @@
     "why": [
      "T5 ROBOTIC – name heard wrongly: \"Tenth\" – heard \"statement\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-08T10:36+05:30",
+    "checked": "2026-12-08T12:18+05:30",
     "names": [
      "Tenth"
     ]
@@ -5808,7 +5838,7 @@
     "result": "PASS",
     "md5": "0c56a71e91f256a22c490072181eb8b9",
     "why": [],
-    "checked": "2026-12-08T10:47+05:30"
+    "checked": "2026-12-08T12:18+05:30"
    }
   },
   {
@@ -5870,7 +5900,7 @@
      "T5 ROBOTIC – name heard wrongly: \"Prime\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Sainik\" – heard \"yani\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-08T10:47+05:30",
+    "checked": "2026-12-08T12:18+05:30",
     "names": [
      "Minister",
      "Prime",
@@ -6008,7 +6038,7 @@
     "result": "PASS",
     "md5": "0c56a71e91f256a22c490072181eb8b9",
     "why": [],
-    "checked": "2026-12-08T10:47+05:30"
+    "checked": "2026-12-08T12:18+05:30"
    }
   },
   {
@@ -6069,7 +6099,7 @@
      "T5 ROBOTIC – name heard wrongly: \"Prime\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Sainik\" – heard \"yani\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-08T10:47+05:30",
+    "checked": "2026-12-08T12:18+05:30",
     "names": [
      "Minister",
      "Prime",
@@ -6249,7 +6279,7 @@
     "result": "PASS",
     "md5": "a8e3f7c904e0d68e630e30485e0b9744",
     "why": [],
-    "checked": "2026-12-08T10:47+05:30"
+    "checked": "2026-12-08T12:18+05:30"
    }
   },
   {
@@ -6329,7 +6359,7 @@
      "T5 ROBOTIC – name heard wrongly: \"Prime\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Sainik\" – heard \"yani\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-08T10:47+05:30",
+    "checked": "2026-12-08T12:18+05:30",
     "names": [
      "Minister",
      "Prime",
@@ -6404,7 +6434,7 @@
     "result": "PASS",
     "md5": "b990beb935ad1e249156cc4dcf9928c3",
     "why": [],
-    "checked": "2026-12-08T11:00+05:30"
+    "checked": "2026-12-08T12:18+05:30"
    }
   },
   {
@@ -6534,7 +6564,7 @@
     "result": "PASS",
     "md5": "b990beb935ad1e249156cc4dcf9928c3",
     "why": [],
-    "checked": "2026-12-08T11:00+05:30"
+    "checked": "2026-12-08T12:18+05:30"
    }
   },
   {
@@ -6663,7 +6693,7 @@
     "result": "PASS",
     "md5": "fea5b9dba0c2962fc7bc7a645173c6a3",
     "why": [],
-    "checked": "2026-12-08T11:00+05:30"
+    "checked": "2026-12-08T12:18+05:30"
    }
   },
   {
@@ -6725,7 +6755,21 @@
    "cover": "pa0812-in-8a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/07_December_2026/pa0812-in-8a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-III MCQ answers explained – all 3 levels: Beyond Naxalism\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – Beyond Naxalism | 7 December 2026\nThe questions went live at 8 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 9:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS3",
-   "answer": "✅ The Concept: (c) Grievances over land, forests and livelihoods may still remain\n🎯 The UPSC Prep-Check: (a) I and II only\n🏆 The UPSC Expert: (c) Only three"
+   "answer": "✅ The Concept: (c) Grievances over land, forests and livelihoods may still remain\n🎯 The UPSC Prep-Check: (a) I and II only\n🏆 The UPSC Expert: (c) Only three",
+   "sync": {
+    "result": "FAIL",
+    "md5": "9b48ad88c200ca5010fec9a927be5ea3",
+    "why": [
+     "T2 Q26: the clip ends 0.8s before the voice finishes \"lan दो हज़ार पंद्रह में आया, दो हज़ार दस में नहीं।\"",
+     "T5 ROBOTIC – name heard wrongly: \"Maoist\" – heard \"mauis\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"West\" – heard \"thrust\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-08T12:18+05:30",
+    "names": [
+     "Maoist",
+     "West"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -6849,7 +6893,21 @@
    ],
    "caption": "✅ GS-III MCQ answers explained – all 3 levels: Beyond Naxalism\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – Beyond Naxalism | 7 December 2026\nThe questions went live at 8 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 9:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (c) Grievances over land, forests and livelihoods may still remain\n🎯 The UPSC Prep-Check: (a) I and II only\n🏆 The UPSC Expert: (c) Only three",
-   "title": "GS-III | MCQs Explained (3 levels) – Beyond Naxalism | 7 December 2026"
+   "title": "GS-III | MCQs Explained (3 levels) – Beyond Naxalism | 7 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "9b48ad88c200ca5010fec9a927be5ea3",
+    "why": [
+     "T2 Q26: the clip ends 0.8s before the voice finishes \"lan दो हज़ार पंद्रह में आया, दो हज़ार दस में नहीं।\"",
+     "T5 ROBOTIC – name heard wrongly: \"Maoist\" – heard \"mauis\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"West\" – heard \"thrust\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-08T12:18+05:30",
+    "names": [
+     "Maoist",
+     "West"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -6972,7 +7030,21 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "7a75e871d4fd19fe5ffdafadd42d53ee",
+    "why": [
+     "T2 Q26: the clip ends 0.8s before the voice finishes \"lan दो हज़ार पंद्रह में आया, दो हज़ार दस में नहीं।\"",
+     "T5 ROBOTIC – name heard wrongly: \"Maoist\" – heard \"mauis\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"West\" – heard \"thrust\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-08T12:18+05:30",
+    "names": [
+     "Maoist",
+     "West"
+    ]
+   }
   },
   {
    "platform": "instagram",
@@ -7082,7 +7154,20 @@
    "cover": "pa0812-in-5c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/07_December_2026/pa0812-in-5c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-II MCQ: The Tenth Schedule's 15-Day Condonation Rule\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – The Tenth Schedule's 15-Day Condonation Rule | 7 December 2026\nThe concept behind the 2 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 16.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS2",
-   "next_tag": "Next Question Tests your Knowledge on Madurai Sungudi at 4 PM"
+   "next_tag": "Next Question Tests your Knowledge on Madurai Sungudi at 4 PM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "79ddc49255ceb336e7d6b8e4a24461e5",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Ravi\" – heard \"ravius\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Tenth\" – heard \"th\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-08T12:18+05:30",
+    "names": [
+     "Ravi",
+     "Tenth"
+    ]
+   }
   },
   {
    "platform": "instagram",
@@ -7134,7 +7219,13 @@
    "cover": "pa0812-in-7c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/07_December_2026/pa0812-in-7c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-III MCQ: Cheap Urea, Tired Soils\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – Cheap Urea, Tired Soils | 7 December 2026\nThe concept behind the 6 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 23.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS3",
-   "next_tag": "Next Question Tests your Knowledge on Beyond Naxalism at 8 PM"
+   "next_tag": "Next Question Tests your Knowledge on Beyond Naxalism at 8 PM",
+   "sync": {
+    "result": "PASS",
+    "md5": "907d53f0379fa0330d8bc37b690edf63",
+    "why": [],
+    "checked": "2026-12-08T12:18+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -7186,7 +7277,22 @@
    "cover": "pa0812-in-8c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/07_December_2026/pa0812-in-8c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-III MCQ: Beyond Naxalism\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – Beyond Naxalism | 7 December 2026\nThe concept behind the 8 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 21.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS3",
-   "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan"
+   "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
+   "sync": {
+    "result": "FAIL",
+    "md5": "0ff91e44158b57787363d17eb3581948",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Banks\" – heard \"mains\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Education\" – heard \"action\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Illustration\" – heard \"stations\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-08T12:18+05:30",
+    "names": [
+     "Banks",
+     "Education",
+     "Illustration"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -7401,7 +7507,20 @@
    ],
    "caption": "💡 The concept behind the GS-II MCQ: The Tenth Schedule's 15-Day Condonation Rule\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – The Tenth Schedule's 15-Day Condonation Rule | 7 December 2026\nThe concept behind the 2 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 16.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Madurai Sungudi at 4 PM",
-   "title": "GS-II | Concept – The Tenth Schedule's 15-Day Condonation Rule | 7 December 2026"
+   "title": "GS-II | Concept – The Tenth Schedule's 15-Day Condonation Rule | 7 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "79ddc49255ceb336e7d6b8e4a24461e5",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Ravi\" – heard \"ravius\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Tenth\" – heard \"th\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-08T12:18+05:30",
+    "names": [
+     "Ravi",
+     "Tenth"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -7514,7 +7633,20 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "c3c8d34618b1f8516fd7e4e1e52f8ff9",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Ravi\" – heard \"ravius\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Tenth\" – heard \"th\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-08T12:18+05:30",
+    "names": [
+     "Ravi",
+     "Tenth"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -7565,7 +7697,13 @@
    ],
    "caption": "💡 The concept behind the GS-III MCQ: Cheap Urea, Tired Soils\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – Cheap Urea, Tired Soils | 7 December 2026\nThe concept behind the 6 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 23.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Beyond Naxalism at 8 PM",
-   "title": "GS-III | Concept – Cheap Urea, Tired Soils | 7 December 2026"
+   "title": "GS-III | Concept – Cheap Urea, Tired Soils | 7 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "907d53f0379fa0330d8bc37b690edf63",
+    "why": [],
+    "checked": "2026-12-08T12:18+05:30"
+   }
   },
   {
    "kind": "photo",
@@ -7678,7 +7816,18 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "6bac642de7db0704c69934578a8bba62",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Mains\" – heard \"means\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-08T12:18+05:30",
+    "names": [
+     "Mains"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -7729,7 +7878,22 @@
    ],
    "caption": "💡 The concept behind the GS-III MCQ: Beyond Naxalism\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – Beyond Naxalism | 7 December 2026\nThe concept behind the 8 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 21.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
-   "title": "GS-III | Concept – Beyond Naxalism | 7 December 2026"
+   "title": "GS-III | Concept – Beyond Naxalism | 7 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "0ff91e44158b57787363d17eb3581948",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Banks\" – heard \"mains\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Education\" – heard \"action\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Illustration\" – heard \"stations\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-08T12:18+05:30",
+    "names": [
+     "Banks",
+     "Education",
+     "Illustration"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -7842,7 +8006,22 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "1b972a0d2003df6cf63c76fd5fb87f05",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Banks\" – heard \"mains\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Education\" – heard \"action\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Illustration\" – heard \"stations\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-08T12:18+05:30",
+    "names": [
+     "Banks",
+     "Education",
+     "Illustration"
+    ]
+   }
   }
  ],
  "extras": [
