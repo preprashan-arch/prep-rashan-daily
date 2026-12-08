@@ -7101,7 +7101,7 @@
     "result": "PASS",
     "md5": "d7029d552dbd8eb5676bafc9a175d059",
     "why": [],
-    "checked": "2026-12-08T11:22+05:30"
+    "checked": "2026-12-08T12:26+05:30"
    }
   },
   {
@@ -7162,7 +7162,7 @@
      "T5 ROBOTIC – name heard wrongly: \"Ravi\" – heard \"ravius\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Tenth\" – heard \"th\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-08T12:18+05:30",
+    "checked": "2026-12-08T12:26+05:30",
     "names": [
      "Ravi",
      "Tenth"
@@ -7224,7 +7224,7 @@
     "result": "PASS",
     "md5": "907d53f0379fa0330d8bc37b690edf63",
     "why": [],
-    "checked": "2026-12-08T12:18+05:30"
+    "checked": "2026-12-08T12:26+05:30"
    }
   },
   {
@@ -7286,7 +7286,7 @@
      "T5 ROBOTIC – name heard wrongly: \"Education\" – heard \"action\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Illustration\" – heard \"stations\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-08T12:18+05:30",
+    "checked": "2026-12-08T12:26+05:30",
     "names": [
      "Banks",
      "Education",
@@ -7343,7 +7343,13 @@
    ],
    "caption": "💡 The concept behind the GS-IV MCQ: Ethics in Today's News\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV Concept – Ethics in Today's News | 7 December 2026\nThe concept behind the 12 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 37.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Tenth Schedule – 15-day condonation at 2 PM",
-   "title": "GS-IV | Concept – Ethics in Today's News | 7 December 2026"
+   "title": "GS-IV | Concept – Ethics in Today's News | 7 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "d7029d552dbd8eb5676bafc9a175d059",
+    "why": [],
+    "checked": "2026-12-08T12:26+05:30"
+   }
   },
   {
    "kind": "photo",
@@ -7456,7 +7462,13 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "55a2bd42bb9d638b15b6897eceeb8757",
+    "why": [],
+    "checked": "2026-12-08T12:26+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -7515,7 +7527,7 @@
      "T5 ROBOTIC – name heard wrongly: \"Ravi\" – heard \"ravius\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Tenth\" – heard \"th\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-08T12:18+05:30",
+    "checked": "2026-12-08T12:26+05:30",
     "names": [
      "Ravi",
      "Tenth"
@@ -7641,7 +7653,7 @@
      "T5 ROBOTIC – name heard wrongly: \"Ravi\" – heard \"ravius\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Tenth\" – heard \"th\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-08T12:18+05:30",
+    "checked": "2026-12-08T12:26+05:30",
     "names": [
      "Ravi",
      "Tenth"
@@ -7702,7 +7714,7 @@
     "result": "PASS",
     "md5": "907d53f0379fa0330d8bc37b690edf63",
     "why": [],
-    "checked": "2026-12-08T12:18+05:30"
+    "checked": "2026-12-08T12:26+05:30"
    }
   },
   {
@@ -7818,15 +7830,10 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "6bac642de7db0704c69934578a8bba62",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Mains\" – heard \"means\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-08T12:18+05:30",
-    "names": [
-     "Mains"
-    ]
+    "why": [],
+    "checked": "2026-12-08T12:26+05:30"
    }
   },
   {
@@ -7887,7 +7894,7 @@
      "T5 ROBOTIC – name heard wrongly: \"Education\" – heard \"action\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Illustration\" – heard \"stations\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-08T12:18+05:30",
+    "checked": "2026-12-08T12:26+05:30",
     "names": [
      "Banks",
      "Education",
@@ -8015,7 +8022,7 @@
      "T5 ROBOTIC – name heard wrongly: \"Education\" – heard \"action\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Illustration\" – heard \"stations\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-08T12:18+05:30",
+    "checked": "2026-12-08T12:26+05:30",
     "names": [
      "Banks",
      "Education",
