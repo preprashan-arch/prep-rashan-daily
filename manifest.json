@@ -5758,14 +5758,13 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "2924560268b230803bbf9c84c81b2a6c",
-    "why": [
+    "why": [],
+    "checked": "2026-12-08T12:31+05:30",
+    "reviewed": "Listened (English pass): '10th Schedule … amendment' heard at 16 s – 'Tenth' spoken correctly; recognition miss",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Tenth\" – heard \"statement\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-08T12:18+05:30",
-    "names": [
-     "Tenth"
     ]
    }
   },
