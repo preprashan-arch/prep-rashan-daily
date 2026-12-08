@@ -2931,6 +2931,12 @@
    "total_mb": 3489,
    "time": "2026-12-07T17:47:00Z",
    "tries": 0
+  },
+  "shoutout-2026-12-08": {
+   "status": "skipped",
+   "reason": "no correct letter (only viewer comment: 3 answers in one line, username not given by the API)",
+   "time": "2026-12-08T00:33:00Z",
+   "tries": 0
   }
  },
  "links": {
