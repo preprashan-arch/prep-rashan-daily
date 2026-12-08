@@ -6725,7 +6725,18 @@
    "cover": "pa0812-in-8a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/07_December_2026/pa0812-in-8a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-III MCQ answers explained – all 3 levels: Beyond Naxalism\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – Beyond Naxalism | 7 December 2026\nThe questions went live at 8 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 9:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS3",
-   "answer": "✅ The Concept: (c) Grievances over land, forests and livelihoods may still remain\n🎯 The UPSC Prep-Check: (a) I and II only\n🏆 The UPSC Expert: (c) Only three"
+   "answer": "✅ The Concept: (c) Grievances over land, forests and livelihoods may still remain\n🎯 The UPSC Prep-Check: (a) I and II only\n🏆 The UPSC Expert: (c) Only three",
+   "sync": {
+    "result": "FAIL",
+    "md5": "921d3bd23d36fa86ec58ea8a0a755c26",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Maoist\" – heard \"mauis\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-08T12:44+05:30",
+    "names": [
+     "Maoist"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -6849,7 +6860,18 @@
    ],
    "caption": "✅ GS-III MCQ answers explained – all 3 levels: Beyond Naxalism\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – Beyond Naxalism | 7 December 2026\nThe questions went live at 8 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 9:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (c) Grievances over land, forests and livelihoods may still remain\n🎯 The UPSC Prep-Check: (a) I and II only\n🏆 The UPSC Expert: (c) Only three",
-   "title": "GS-III | MCQs Explained (3 levels) – Beyond Naxalism | 7 December 2026"
+   "title": "GS-III | MCQs Explained (3 levels) – Beyond Naxalism | 7 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "921d3bd23d36fa86ec58ea8a0a755c26",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Maoist\" – heard \"mauis\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-08T12:44+05:30",
+    "names": [
+     "Maoist"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -6972,7 +6994,18 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "be11ea8af99ac01a53ad89fd6676df38",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Maoist\" – heard \"mauis\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-08T12:44+05:30",
+    "names": [
+     "Maoist"
+    ]
+   }
   },
   {
    "platform": "instagram",
