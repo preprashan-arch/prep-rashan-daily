@@ -755,7 +755,13 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/07_December_2026/pa0812-in-6q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "aec2450ba6495567b85755404578b344",
+    "why": [],
+    "checked": "2026-12-08T10:47+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -818,7 +824,13 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "aec2450ba6495567b85755404578b344",
+    "why": [],
+    "checked": "2026-12-08T10:47+05:30"
+   }
   },
   {
    "day": 1,
@@ -3405,7 +3417,13 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "8900a19de1a4b5a45c1827ecaea7d97d",
+    "why": [],
+    "checked": "2026-12-08T10:47+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -6235,7 +6253,13 @@
    "cover": "pa0812-in-6a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/07_December_2026/pa0812-in-6a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: Madurai Sungudi\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Madurai Sungudi | 7 December 2026\nThe questions went live at 4 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 5:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS1",
-   "answer": "✅ The Concept: (c) The tied portions resist the dye and keep the base colour\n🎯 The UPSC Prep-Check: (b) I and III only\n🏆 The UPSC Expert: (c) Only three"
+   "answer": "✅ The Concept: (c) The tied portions resist the dye and keep the base colour\n🎯 The UPSC Prep-Check: (b) I and III only\n🏆 The UPSC Expert: (c) Only three",
+   "sync": {
+    "result": "PASS",
+    "md5": "0c56a71e91f256a22c490072181eb8b9",
+    "why": [],
+    "checked": "2026-12-08T10:47+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -6287,7 +6311,25 @@
    "cover": "pa0812-in-6c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/07_December_2026/pa0812-in-6c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: Madurai Sungudi\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Madurai Sungudi | 7 December 2026\nThe concept behind the 4 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 3.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS1",
-   "next_tag": "Next Question Tests your Knowledge on Cheap urea and soil health at 6 PM"
+   "next_tag": "Next Question Tests your Knowledge on Cheap urea and soil health at 6 PM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "09c94b92ebf7566ddb25238d276e5c27",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Minister\" – heard \"mains\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Prime\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Sainik\" – heard \"yani\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-08T10:47+05:30",
+    "names": [
+     "Minister",
+     "Prime",
+     "Sainik",
+     "Sanskrit",
+     "Sarees",
+     "School"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -6411,7 +6453,13 @@
    ],
    "caption": "✅ GS-I MCQ answers explained – all 3 levels: Madurai Sungudi\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Madurai Sungudi | 7 December 2026\nThe questions went live at 4 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 5:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (c) The tied portions resist the dye and keep the base colour\n🎯 The UPSC Prep-Check: (b) I and III only\n🏆 The UPSC Expert: (c) Only three",
-   "title": "GS-I | MCQs Explained (3 levels) – Madurai Sungudi | 7 December 2026"
+   "title": "GS-I | MCQs Explained (3 levels) – Madurai Sungudi | 7 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "0c56a71e91f256a22c490072181eb8b9",
+    "why": [],
+    "checked": "2026-12-08T10:47+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -6462,7 +6510,25 @@
    ],
    "caption": "💡 The concept behind the GS-I MCQ: Madurai Sungudi\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Madurai Sungudi | 7 December 2026\nThe concept behind the 4 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 3.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Cheap urea and soil health at 6 PM",
-   "title": "GS-I | Concept – Madurai Sungudi | 7 December 2026"
+   "title": "GS-I | Concept – Madurai Sungudi | 7 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "09c94b92ebf7566ddb25238d276e5c27",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Minister\" – heard \"mains\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Prime\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Sainik\" – heard \"yani\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-08T10:47+05:30",
+    "names": [
+     "Minister",
+     "Prime",
+     "Sainik",
+     "Sanskrit",
+     "Sarees",
+     "School"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -6628,7 +6694,13 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "a8e3f7c904e0d68e630e30485e0b9744",
+    "why": [],
+    "checked": "2026-12-08T10:47+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -6698,7 +6770,25 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "89038dc789a29e400794af5496fbfb98",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Minister\" – heard \"mains\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Prime\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Sainik\" – heard \"yani\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-08T10:47+05:30",
+    "names": [
+     "Minister",
+     "Prime",
+     "Sainik",
+     "Sanskrit",
+     "Sarees",
+     "School"
+    ]
+   }
   },
   {
    "platform": "instagram",
