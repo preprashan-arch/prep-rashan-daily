@@ -522,14 +522,13 @@
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/07_December_2026/pa0812-in-5q_cover_B1.jpg",
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "11ffa4caf43da7114828bbb6c6c0baae",
-    "why": [
+    "why": [],
+    "checked": "2026-12-08T12:30+05:30",
+    "reviewed": "Listened (English pass): 'With reference to the 10th schedule of the Constitution of India' at 51 s and 'Under the 10th schedule' at 99.8 s – 'Tenth' spoken correctly; recognition miss",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Tenth\" – heard \"statement\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-08T12:18+05:30",
-    "names": [
-     "Tenth"
     ]
    }
   },
@@ -596,14 +595,13 @@
    "v51": true,
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "11ffa4caf43da7114828bbb6c6c0baae",
-    "why": [
+    "why": [],
+    "checked": "2026-12-08T12:30+05:30",
+    "reviewed": "Listened (English pass): 'With reference to the 10th schedule of the Constitution of India' at 51 s and 'Under the 10th schedule' at 99.8 s – 'Tenth' spoken correctly; recognition miss",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Tenth\" – heard \"statement\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-08T12:18+05:30",
-    "names": [
-     "Tenth"
     ]
    }
   },
