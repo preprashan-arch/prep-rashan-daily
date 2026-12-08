@@ -571,7 +571,9 @@
    "at": "2026-12-08T13:06:00+05:30",
    "note": "posted in a cell that timed out – confirmed on the Page videos list",
    "tries": 0,
-   "time": "2026-12-08T13:06+05:30"
+   "time": "2026-12-08T13:06+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0812-in-4a": {
    "status": "done",
