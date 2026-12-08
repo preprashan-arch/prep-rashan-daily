@@ -74,6 +74,10 @@ def _fb_objects(days):
 
 def _fb_comments(pid):
     r, e = run_composio_tool("FACEBOOK_GET_COMMENTS", {"object_id": pid, "fields": "id,message,created_time,from,comments{from,created_time}"})
+    if e and "several Facebook Pages" in str(e):
+        # 8 Dec 2026 17:24: the connection now manages several Pages – a bare video id must name our Page
+        r, e = run_composio_tool("FACEBOOK_GET_COMMENTS", {"object_id": pid, "page_id": RC_PAGE,
+                                                           "fields": "id,message,created_time,from,comments{from,created_time}"})
     if e:
         return [], ([] if "does not exist" in str(e) else [f"facebook {pid}: {str(e)[:120]}"])
     out = []
