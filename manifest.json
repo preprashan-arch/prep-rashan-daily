@@ -5491,14 +5491,13 @@
    "caption": "UPSC Current Affairs | ✅ GS-II MCQ answers explained – all 3 levels: Tenth Schedule – 15-day condonation\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II MCQs Explained – Tenth Schedule – 15-day condonation | 7 December 2026\nThe questions went live at 2 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 3:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS2",
    "answer": "✅ The Concept: (d) Statement-I is incorrect but Statement-II is correct\n🎯 The UPSC Prep-Check: (b) II only\n🏆 The UPSC Expert: (d) I and III only",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "5c7acf5898ea65e3358fc40e11fb4621",
-    "why": [
+    "why": [],
+    "checked": "2026-12-08T12:30+05:30",
+    "reviewed": "Listened (English pass): '10th Schedule … amendment' heard at 16 s – 'Tenth' spoken correctly; recognition miss",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Tenth\" – heard \"statement\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-08T12:18+05:30",
-    "names": [
-     "Tenth"
     ]
    }
   },
@@ -5626,14 +5625,13 @@
    "answer": "✅ The Concept: (d) Statement-I is incorrect but Statement-II is correct\n🎯 The UPSC Prep-Check: (b) II only\n🏆 The UPSC Expert: (d) I and III only",
    "title": "GS-II | MCQs Explained (3 levels) – Tenth Schedule – 15-day condonation | 7 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "5c7acf5898ea65e3358fc40e11fb4621",
-    "why": [
+    "why": [],
+    "checked": "2026-12-08T12:30+05:30",
+    "reviewed": "Listened (English pass): '10th Schedule … amendment' heard at 16 s – 'Tenth' spoken correctly; recognition miss",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Tenth\" – heard \"statement\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-08T12:18+05:30",
-    "names": [
-     "Tenth"
     ]
    }
   },
