@@ -58,7 +58,7 @@
    "lang": "hi"
   },
   "d2-yo-065": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-08T10:03+05:30",
    "id": "3sl6woA6V9A",
@@ -66,7 +66,9 @@
    "uploaded": "2026-12-08T10:03+05:30",
    "thumb": "set",
    "scheduled": "2026-12-08T20:55+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "ci0812-yo-16": {
    "status": "done",
