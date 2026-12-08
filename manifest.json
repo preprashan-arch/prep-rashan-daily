@@ -7782,7 +7782,9 @@
     "result": "PASS",
     "md5": "6bac642de7db0704c69934578a8bba62",
     "why": [],
-    "checked": "2026-12-08T12:26+05:30"
+    "checked": "2026-12-08T12:55+05:30",
+    "reviewed": "The YouTube copy has bit-identical audio to pa0812-in-7c (decoded PCM md5 b249ea0b298a), which PASSED the same check with \"Mains\" heard correctly; the larger model hears \"means\" only where the narration says यानी – recognition miss on this copy.",
+    "fails_before": []
    }
   },
   {
