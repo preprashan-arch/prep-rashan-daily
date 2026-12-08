@@ -38,14 +38,16 @@
    "error": null
   },
   "d1-yo-063": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-08T10:03+05:30",
    "id": "n3Ai_somsZ0",
    "url": "https://youtu.be/n3Ai_somsZ0",
    "uploaded": "2026-12-08T10:03+05:30",
    "thumb": "set",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "d1-yo-064": {
    "status": "done",
