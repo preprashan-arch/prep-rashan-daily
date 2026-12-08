@@ -1205,12 +1205,10 @@
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/07_December_2026/pa0812-in-8q_cover_B1.jpg",
    "preban": true,
    "sync": {
-    "result": "FAIL",
-    "md5": "73b9ebb82d275868fb2fa1e6686857d2",
-    "why": [
-     "T2 Q25: the clip does not open with \"Question number 25\" (heard: \"1, 2, and 3 question\")"
-    ],
-    "checked": "2026-12-08T12:18+05:30"
+    "result": "PASS",
+    "md5": "3a400789ab3f3a428370f557d27233b2",
+    "why": [],
+    "checked": "2026-12-08T12:33+05:30"
    }
   },
   {
@@ -1276,12 +1274,10 @@
    "v51": true,
    "preban": true,
    "sync": {
-    "result": "FAIL",
-    "md5": "73b9ebb82d275868fb2fa1e6686857d2",
-    "why": [
-     "T2 Q25: the clip does not open with \"Question number 25\" (heard: \"1, 2, and 3 question\")"
-    ],
-    "checked": "2026-12-08T12:18+05:30"
+    "result": "PASS",
+    "md5": "3a400789ab3f3a428370f557d27233b2",
+    "why": [],
+    "checked": "2026-12-08T12:33+05:30"
    }
   },
   {
@@ -3702,12 +3698,10 @@
    ],
    "preban": true,
    "sync": {
-    "result": "FAIL",
-    "md5": "7f3c37598c378414e79a1ad1830c94f7",
-    "why": [
-     "T2 Q25: the clip does not open with \"Question number 25\" (heard: \"1, 2, and 3 question\")"
-    ],
-    "checked": "2026-12-08T12:18+05:30"
+    "result": "PASS",
+    "md5": "fe755ac73986cc2ba03d03ba81dbffe4",
+    "why": [],
+    "checked": "2026-12-08T12:33+05:30"
    }
   },
   {
