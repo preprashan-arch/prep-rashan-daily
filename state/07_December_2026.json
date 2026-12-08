@@ -645,7 +645,9 @@
    "url": "https://www.facebook.com/reel/1678673397606091/",
    "at": "2026-12-08T14:33:29+05:30",
    "tries": 0,
-   "time": "2026-12-08T14:34+05:30"
+   "time": "2026-12-08T14:34+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa0812-fa-4c": {
    "status": "done",
