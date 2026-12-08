@@ -7643,16 +7643,14 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "c3c8d34618b1f8516fd7e4e1e52f8ff9",
-    "why": [
+    "why": [],
+    "checked": "2026-12-08T12:30+05:30",
+    "reviewed": "Listened (speech recognition, English pass): 'the 10th Schedule' heard 4 times (0.0 s, 5.9 s, 17.3 s, 126.6 s) and 'Ravi S. Naik' at 117 s – names spoken correctly; T5 flags are recognition misses",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Ravi\" – heard \"ravius\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Tenth\" – heard \"th\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-08T12:26+05:30",
-    "names": [
-     "Ravi",
-     "Tenth"
     ]
    }
   },
