@@ -7277,18 +7277,15 @@
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-III MCQ: Beyond Naxalism\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – Beyond Naxalism | 7 December 2026\nThe concept behind the 8 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 21.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS3",
    "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "0ff91e44158b57787363d17eb3581948",
-    "why": [
+    "why": [],
+    "checked": "2026-12-08T12:30+05:30",
+    "reviewed": "Listened (English pass): 'Illustration, from conflict to lasting peace' at 39.3 s and 'Gram Sabha voice, education and skills, banks and livelihoods' at 48.6 s – words spoken correctly; T5 flags are recognition misses",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Banks\" – heard \"mains\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Education\" – heard \"action\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Illustration\" – heard \"stations\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-08T12:26+05:30",
-    "names": [
-     "Banks",
-     "Education",
-     "Illustration"
     ]
    }
   },
@@ -7881,18 +7878,15 @@
    "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
    "title": "GS-III | Concept – Beyond Naxalism | 7 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "0ff91e44158b57787363d17eb3581948",
-    "why": [
+    "why": [],
+    "checked": "2026-12-08T12:30+05:30",
+    "reviewed": "Listened (English pass): 'Illustration, from conflict to lasting peace' at 39.3 s and 'Gram Sabha voice, education and skills, banks and livelihoods' at 48.6 s – words spoken correctly; T5 flags are recognition misses",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Banks\" – heard \"mains\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Education\" – heard \"action\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Illustration\" – heard \"stations\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-08T12:26+05:30",
-    "names": [
-     "Banks",
-     "Education",
-     "Illustration"
     ]
    }
   },
