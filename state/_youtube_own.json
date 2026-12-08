@@ -3,32 +3,16 @@
  "links": {},
  "run": {
   "date": "2026-12-08",
-  "started": "2026-12-08T10:37+05:30",
-  "phase": "finished",
-  "items": 1,
-  "done": [
-   {
-    "file": "07_December_2026",
-    "id": "pa0812-yo-5c",
-    "title": "GS-II Concept: The Tenth Schedule's 15-Day Condonation Rule | UPSC Prelims | 7 December 20",
-    "status": "done",
-    "video": "W6SwTvlG2NA",
-    "url": "https://youtu.be/W6SwTvlG2NA",
-    "via": "own",
-    "uploaded": "2026-12-08T10:37+05:30",
-    "scheduled": "2026-12-08T15:31:00+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-08T10:37+05:30"
-   }
-  ],
+  "started": "2026-12-08T10:49+05:30",
+  "phase": "staging",
+  "items": 2,
+  "done": [],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
-  "finished": "2026-12-08T10:39+05:30",
-  "updated": "2026-12-08T10:39+05:30"
+  "updated": "2026-12-08T10:49+05:30"
  },
  "check": {
   "date": "2026-12-08",
