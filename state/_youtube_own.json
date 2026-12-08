@@ -4,15 +4,60 @@
  "run": {
   "date": "2026-12-08",
   "started": "2026-12-08T10:26+05:30",
-  "phase": "processing",
+  "phase": "finished",
   "items": 3,
-  "done": [],
+  "done": [
+   {
+    "file": "07_December_2026",
+    "id": "pa0812-yo-4q",
+    "title": "Ethics in today's news – 3-level UPSC Prelims MCQs | GS-IV | 7 December 2026 #Shorts",
+    "status": "done",
+    "video": "LZI9uVn_T2s",
+    "url": "https://youtu.be/LZI9uVn_T2s",
+    "via": "own",
+    "uploaded": "2026-12-08T10:26+05:30",
+    "thumb": "set",
+    "scheduled": "2026-12-08T12:03:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-08T10:26+05:30"
+   },
+   {
+    "file": "07_December_2026",
+    "id": "pa0812-yo-4a",
+    "title": "GS-IV MCQ Answers (3 levels): Ethics in today's news | 7 December 2026 #Shorts",
+    "status": "done",
+    "video": "HXNBvH-r_hA",
+    "url": "https://youtu.be/HXNBvH-r_hA",
+    "via": "own",
+    "uploaded": "2026-12-08T10:26+05:30",
+    "scheduled": "2026-12-08T13:06:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-08T10:26+05:30"
+   },
+   {
+    "file": "07_December_2026",
+    "id": "pa0812-yo-4c",
+    "title": "GS-IV Concept: Ethics in Today's News | UPSC Prelims | 7 December 2026 #Shorts",
+    "status": "done",
+    "video": "BmcdOML6GAM",
+    "url": "https://youtu.be/BmcdOML6GAM",
+    "via": "own",
+    "uploaded": "2026-12-08T10:26+05:30",
+    "scheduled": "2026-12-08T13:32:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-08T10:26+05:30"
+   }
+  ],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
-  "updated": "2026-12-08T10:26+05:30"
+  "finished": "2026-12-08T10:27+05:30",
+  "updated": "2026-12-08T10:27+05:30"
  },
  "check": {
   "date": "2026-12-08",
