@@ -1,0 +1,689 @@
+{
+ "edition": "7 December 2026",
+ "file": "07_December_2026",
+ "date": "8 December 2026",
+ "vote": {
+  "am": "Which question should we decode on YouTube tonight? Comment 1, 2, 3, 4 or 5 👇",
+  "pm": "Which one should we decode tonight at 8:15 PM? Vote 6, 7, 8, 9 or 10 in the comments 👇"
+ },
+ "items": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "topic": "ambedkar",
+   "case": false,
+   "q": "Dr. B. R. Ambedkar held that political democracy cannot last unless it rests on social democracy. Examine how this idea shaped the Fundamental Rights in the Constitution of India.",
+   "decode": {
+    "directive": "Examine – look closely at the idea and trace its effect, with evidence",
+    "demands": [
+     "1. What Ambedkar meant by social democracy",
+     "2. How the idea shaped specific Fundamental Rights"
+    ],
+    "limiters": "Constitution of India; Fundamental Rights; Ambedkar's thought",
+    "skeleton": "Intro: the idea → Body: meaning; rights it shaped (17, 15, 23–24, 32) → Conclusion: an unfinished agenda"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "For Dr. B. R. Ambedkar, chairman of the Drafting Committee, one person one vote was not enough while society denied one person one value. Social democracy – liberty, equality and fraternity in daily life – was to be the base of political democracy."
+    ],
+    [
+     "Meaning of social democracy",
+     "• Equality of status, not only equality before law.\n• Fraternity as a sense of common brotherhood across castes.\n• Liberty protected from the State and from social tyranny alike.\n• Struggles such as the Mahad Satyagraha (1927) and the Kalaram temple entry (1930) show this aim."
+    ],
+    [
+     "How it shaped the Fundamental Rights",
+     "• Article 17 abolishes untouchability and makes its practice an offence.\n• Article 15 bars discrimination and allows special provisions for weaker sections.\n• Articles 23 and 24 forbid forced labour and hazardous child labour.\n• Article 32, which he called the heart and soul of the Constitution, makes these rights enforceable."
+    ],
+    [
+     "Limits",
+     "Social prejudice still survives in many places, so rights on paper need social reform, education and effective enforcement."
+    ],
+    [
+     "Conclusion",
+     "Ambedkar wrote a social revolution into the rights chapter. Seventy years after his death, the test of Indian democracy remains equality in daily life."
+    ]
+   ],
+   "check": [
+    "Both demands answered – meaning of social democracy and its effect on rights",
+    "Specific Articles: 17, 15, 23–24, 32",
+    "A link to his own movements",
+    "Balanced conclusion with present-day relevance"
+   ],
+   "narr": {
+    "q": "पहला question, GS paper एक से, पंद्रह marks का, दो सौ पचास words. Dr. B. R. Ambedkar held that political democracy cannot last unless it rests on social democracy. Examine how this idea shaped the Fundamental Rights in the Constitution of India.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी idea को ध्यान से देखकर उसका असर evidence के साथ दिखाना। दो demands हैं, पहली, social democracy का मतलब, और दूसरी, इसने कौन से Fundamental Rights बनाए।",
+    "a": [
+     "Introduction में Ambedkar का idea रखते हैं। उनके लिए एक व्यक्ति एक vote काफ़ी नहीं था, जब तक समाज एक व्यक्ति को एक value न दे। Social democracy यानी रोज़ की ज़िंदगी में liberty, equality और fraternity, यही political democracy की नींव है।",
+     "Social democracy का मतलब है status की बराबरी, सिर्फ़ क़ानून के सामने बराबरी नहीं, सब जातियों में भाईचारा, और State के साथ साथ समाज के दबाव से भी आज़ादी। Mahad Satyagraha और Kalaram temple entry यही दिखाते हैं।",
+     "अब असर। Article सत्रह untouchability ख़त्म करता है, Article पंद्रह भेदभाव रोकता है और कमज़ोर वर्गों के लिए special provisions की छूट देता है, Article तेईस और चौबीस forced labour और ख़तरनाक बाल श्रम रोकते हैं, और Article बत्तीस इन सबको लागू करवाता है, जिसे उन्होंने Constitution का दिल और आत्मा कहा।",
+     "Limits भी लिखिए। समाज में भेदभाव आज भी कई जगह है, इसलिए काग़ज़ के rights को social reform, education और सख़्त enforcement चाहिए।",
+     "Conclusion में बात पूरी कीजिए। Ambedkar ने rights के chapter में एक social revolution लिख दी, और आज भी democracy की असली परीक्षा रोज़ की ज़िंदगी में बराबरी है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands answer हुईं या नहीं, Articles नाम से आए या नहीं, Ambedkar के आंदोलनों से link है या नहीं, और conclusion आज से जुड़ा है या नहीं।"
+   },
+   "word_count": 174
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "topic": "sungudi",
+   "case": false,
+   "q": "A Geographical Indication tag protects the name of a craft but not always the livelihood of its makers. Discuss with reference to the traditional textile crafts of India.",
+   "decode": {
+    "directive": "Discuss – present both sides and reach a view",
+    "demands": [
+     "1. What a GI tag protects",
+     "2. Why it may not secure artisans' livelihoods",
+     "3. What can be done"
+    ],
+    "limiters": "Traditional textile crafts; India",
+    "skeleton": "Intro: Sungudi example → Body: protection; gaps; measures → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Madurai Sungudi, the dotted tie-and-dye cotton brought by Saurashtrian weavers, received a GI tag in 2005. Such tags tie a product's fame to its place of origin."
+    ],
+    [
+     "What the tag protects",
+     "• Legal right over the name against imitations.\n• Recognition that can raise price and demand."
+    ],
+    [
+     "Why livelihoods may still suffer",
+     "• Machine-made copies sell cheaply under loose labels.\n• Weavers often lack direct market access, credit and design support.\n• Many are unaware of how to register as authorised users."
+    ],
+    [
+     "Way forward",
+     "• Enforcement against fakes and clear consumer labels.\n• Producer groups, online markets and fair prices.\n• Skill and design support so young weavers stay in the craft."
+    ],
+    [
+     "Conclusion",
+     "A GI tag is a starting point; the craft survives only if its makers earn a dignified living."
+    ]
+   ],
+   "check": [
+    "All three demands answered",
+    "A named example – Madurai Sungudi",
+    "Both sides shown",
+    "Practical measures"
+   ],
+   "narr": {
+    "q": "दूसरा question, GS paper एक से, दस marks का, एक सौ पचास words. A Geographical Indication tag protects the name of a craft but not always the livelihood of its makers. Discuss with reference to the traditional textile crafts of India.",
+    "decode": "इसे decode करते हैं। Directive है discuss, यानी दोनों पहलू रखकर राय बनाना। तीन demands हैं, GI tag क्या बचाता है, कारीगरों की कमाई फिर भी क्यों नहीं बचती, और क्या किया जाए।",
+    "a": [
+     "Introduction में example लीजिए। Madurai की Sungudi, यानी dots वाला tie and dye cotton, जिसे Saurashtrian बुनकर लाए, उसे दो हज़ार पाँच में GI tag मिला। ऐसा tag product की पहचान उसकी जगह से जोड़ता है।",
+     "Tag क्या बचाता है, नाम पर क़ानूनी हक़, ताकि नक़ल न हो, और पहचान, जिससे दाम और माँग बढ़ सकती है।",
+     "फिर भी कमाई क्यों गिरती है, machine से बनी सस्ती नक़ल बिकती है, बुनकरों के पास सीधा market, credit और design की मदद नहीं होती, और बहुतों को authorised user बनने का तरीका भी नहीं पता।",
+     "Way forward में नक़ल पर सख़्ती और साफ़ labels, producer groups, online market और सही दाम, और नए बुनकरों के लिए skill और design support लिखिए।",
+     "Conclusion में कहिए कि GI tag शुरुआत भर है, craft तभी बचेगा जब उसके कारीगर इज़्ज़त की कमाई करें।"
+    ],
+    "check": "अब check कीजिए। तीनों demands answer हुईं या नहीं, Sungudi का example आया या नहीं, दोनों पहलू दिखे या नहीं, और measures practical हैं या नहीं।"
+   },
+   "word_count": 111
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "swachh",
+   "case": false,
+   "q": "Cleanliness that depends on campaigns fades, while cleanliness that rests on accountable local institutions lasts. Discuss in the context of Swachh Survekshan.",
+   "decode": {
+    "directive": "Discuss – weigh the statement with evidence and reach a view",
+    "demands": [
+     "1. What the survey has achieved",
+     "2. Why campaign-led gains fade",
+     "3. How local institutions can make them last"
+    ],
+    "limiters": "Urban India; Swachh Survekshan; municipalities and citizens",
+    "skeleton": "Intro: survey and its idea → Body: gains; limits; institutional measures → Conclusion: civic habit"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Swachh Survekshan, the Ministry of Housing and Urban Affairs' survey since 2016, now covers more than 4,750 urban local bodies. Its tenth edition stresses cleanliness as a habit and a value."
+    ],
+    [
+     "What it has achieved",
+     "• Waste collected from homes went up from 44% to 84%, and the share processed from about 16% to 54.7%.\n• About 2.7 crore citizens gave feedback.\n• Under Swachh Shehar Jodi, 70 mentor cities paired with 191 mentee cities; mentee scores rose from 48% to 70%."
+    ],
+    [
+     "Why campaign gains fade",
+     "• Survey pressure favours visible roads over informal settlements.\n• Segregated waste is often mixed again during collection.\n• Building toilets and plants is easier to fund than maintaining them.\n• Sanitation workers still handle mixed waste unsafely."
+    ],
+    [
+     "What makes cleanliness last",
+     "• Municipalities using their Twelfth Schedule role under Article 243W with steady funds and staff.\n• Ward-wise data on waste from collection to destination.\n• Worker safety in contracts and inclusion of waste pickers.\n• Ward committees, schools and women's groups that check and repair gaps."
+    ],
+    [
+     "Conclusion",
+     "Competition started the change; accountable, well-funded local institutions and citizens who keep their side of the bargain can make it permanent."
+    ]
+   ],
+   "check": [
+    "All three demands answered",
+    "Data: 84%, 54.7%, 4,750+ ULBs, 48% to 70%",
+    "Constitutional base – Article 243W, Twelfth Schedule",
+    "Balanced view with a clear conclusion"
+   ],
+   "narr": {
+    "q": "तीसरा question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. Cleanliness that depends on campaigns fades, while cleanliness that rests on accountable local institutions lasts. Discuss in the context of Swachh Survekshan.",
+    "decode": "इसे decode करते हैं। Directive है discuss। तीन demands हैं, survey ने क्या हासिल किया, campaign वाली सफ़ाई क्यों फीकी पड़ती है, और local institutions इसे कैसे टिकाऊ बनाएँ।",
+    "a": [
+     "Introduction में survey रखिए। Swachh Survekshan, Ministry of Housing and Urban Affairs का survey है, दो हज़ार सोलह से, और अब चार हज़ार सात सौ पचास से ज़्यादा urban local bodies इसमें हैं। दसवाँ edition सफ़ाई को आदत और value बनाने पर ज़ोर देता है।",
+     "Achievements में door to door collection चवालीस से चौरासी percent, processing लगभग सोलह से चौवन point सात percent, लगभग दो point सात crore citizens का feedback, और Swachh Shehar Jodi में सत्तर mentor शहर एक सौ इक्यानवे mentee शहरों से जुड़े, जिनका score अड़तालीस से सत्तर percent हुआ।",
+     "Campaign की सफ़ाई क्यों फीकी पड़ती है, survey का दबाव दिखने वाली सड़कों पर रहता है, segregated कूड़ा फिर मिला दिया जाता है, maintenance के लिए पैसा कम रहता है, और सफ़ाई कर्मी असुरक्षित तरीके से कूड़ा छाँटते हैं।",
+     "टिकाऊ सफ़ाई के लिए Article दो सौ तैंतालीस W और Twelfth Schedule के तहत municipalities को पक्का पैसा और staff, ward wise data, contracts में worker safety और waste pickers को जगह, और ward committees, schools और महिला groups की निगरानी चाहिए।",
+     "Conclusion में कहिए कि competition ने बदलाव शुरू किया, पर जवाबदेह local institutions और अपना हिस्सा निभाने वाले citizens ही इसे स्थायी बनाएँगे।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands आईं या नहीं, data आया या नहीं, Article दो सौ तैंतालीस W का आधार लिखा या नहीं, और conclusion साफ़ है या नहीं।"
+   },
+   "word_count": 175
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "tenth",
+   "case": false,
+   "q": "The anti-defection law seeks a balance between party discipline and the legislator's freedom of conscience. Examine with reference to the condonation provision of the Tenth Schedule.",
+   "decode": {
+    "directive": "Examine – probe the provision and judge how well it strikes the balance",
+    "demands": [
+     "1. What the condonation provision is",
+     "2. How far it balances discipline and conscience"
+    ],
+    "limiters": "Tenth Schedule, Paragraph 2(1)(b)",
+    "skeleton": "Intro: the law → Body: provision; strengths; limits → Conclusion: reform"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The Tenth Schedule, added by the 52nd Amendment Act, 1985, disqualifies members who defect. Paragraph 2(1)(b) covers voting or abstaining against the party's direction."
+    ],
+    [
+     "The condonation provision",
+     "• Prior permission from the party, or its pardon within 15 days of the vote, saves the member.\n• The Speaker or Chairman decides the disqualification question; Kihoto Hollohan (1992) kept that decision open to judicial review."
+    ],
+    [
+     "How far it balances",
+     "• It gives parties room to forgive a vote of conscience instead of losing a member.\n• But the choice rests with the party, not the legislator, so whips cover almost every vote.\n• There is no deadline for the Speaker's ruling, which can delay justice."
+    ],
+    [
+     "Conclusion",
+     "Limiting whips to confidence and money votes, and fixing a time limit for decisions, would give conscience more space without inviting instability."
+    ]
+   ],
+   "check": [
+    "Both demands answered",
+    "Paragraph 2(1)(b), 15 days, Kihoto Hollohan",
+    "A judgement on the balance",
+    "A reform in the conclusion"
+   ],
+   "narr": {
+    "q": "चौथा question, GS paper दो से, दस marks का, एक सौ पचास words. The anti defection law seeks a balance between party discipline and the legislator's freedom of conscience. Examine with reference to the condonation provision of the Tenth Schedule.",
+    "decode": "इसे decode करते हैं। Directive है examine। दो demands हैं, condonation provision क्या है, और यह party discipline और conscience के बीच कितना balance बनाता है।",
+    "a": [
+     "Introduction में law रखिए। Tenth Schedule बावनवें Amendment Act, उन्नीस सौ पचासी से आया, और defection पर disqualification देता है। Paragraph दो एक b party की direction के ख़िलाफ़ vote या abstain करने पर लागू होता है।",
+     "Provision यह है कि party पहले से इजाज़त दे सकती है, या vote के पंद्रह दिन के अंदर उसे माफ़ कर सकती है। फ़ैसला Speaker या Chairman करते हैं, और Kihoto Hollohan case ने उस फ़ैसले को judicial review में रखा।",
+     "Balance कितना है, party conscience वाले vote को माफ़ करके member को बचा सकती है, पर फ़ैसला party का है, legislator का नहीं, इसलिए whip लगभग हर vote पर लगता है, और Speaker के फ़ैसले की कोई deadline नहीं है।",
+     "Conclusion में reform लिखिए, whip सिर्फ़ confidence और money votes तक सीमित हो, और फ़ैसले के लिए time limit तय हो, इससे conscience को जगह मिलेगी और स्थिरता भी बनी रहेगी।"
+    ],
+    "check": "अब check कीजिए। दोनों demands आईं या नहीं, Paragraph दो एक b, पंद्रह दिन और Kihoto Hollohan लिखे या नहीं, balance पर राय दी या नहीं, और conclusion में reform है या नहीं।"
+   },
+   "word_count": 126
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "bis",
+   "case": false,
+   "q": "Standards serve consumers only when enforced and widely understood. In this light, discuss the role of the Bureau of Indian Standards, with reference to gold hallmarking.",
+   "decode": {
+    "directive": "Discuss – explain the role and its limits, then reach a view",
+    "demands": [
+     "1. The role of BIS",
+     "2. Hallmarking as an example",
+     "3. Gaps in enforcement and awareness"
+    ],
+    "limiters": "BIS; gold hallmarking; consumer protection",
+    "skeleton": "Intro: BIS → Body: functions; hallmark; gaps; measures → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The Bureau of Indian Standards, a statutory body under the Department of Consumer Affairs, began in 1987 and now works under the BIS Act, 2016."
+    ],
+    [
+     "Role of BIS",
+     "• Sets Indian Standards and runs certification schemes.\n• Recognises testing labs and assaying centres.\n• Standards become compulsory through Quality Control Orders."
+    ],
+    [
+     "Hallmarking",
+     "• A hallmark carries the BIS logo, the purity such as 22K916 (91.6% gold) and a six-character HUID.\n• Buyers can verify the HUID on the BIS Care app.\n• Rhenium and tungsten have now been prohibited after adulteration reports."
+    ],
+    [
+     "Gaps",
+     "• Adulterants that pass ordinary tests.\n• Low buyer awareness of how to read and check a mark."
+    ],
+    [
+     "Conclusion",
+     "Better testing methods, surprise checks and consumer awareness can turn the hallmark from a symbol into real protection."
+    ]
+   ],
+   "check": [
+    "All three demands answered",
+    "Hallmark parts: logo, 22K916, HUID",
+    "The new ban on rhenium and tungsten",
+    "Measures in the conclusion"
+   ],
+   "narr": {
+    "q": "पाँचवाँ question, GS paper दो से, दस marks का, एक सौ पचास words. Standards serve consumers only when enforced and widely understood. In this light, discuss the role of the Bureau of Indian Standards, with reference to gold hallmarking.",
+    "decode": "इसे decode करते हैं। Directive है discuss। तीन demands हैं, BIS की भूमिका, hallmarking का example, और enforcement और awareness की कमियाँ।",
+    "a": [
+     "Introduction में BIS रखिए। यह Department of Consumer Affairs के तहत एक statutory body है, उन्नीस सौ सत्तासी में शुरू हुई, और अब BIS Act दो हज़ार सोलह के तहत काम करती है।",
+     "भूमिका, Indian Standards बनाना और certification चलाना, testing labs और assaying centres को मान्यता देना, और Quality Control Orders से standards को compulsory बनाना।",
+     "Hallmark में BIS logo, purity, जैसे बाईस K नौ सौ सोलह, यानी इक्यानवे point छह percent सोना, और छह अक्षरों का HUID होता है, जिसे BIS Care app पर check कर सकते हैं। मिलावट की ख़बरों के बाद rhenium और tungsten पर रोक लगी है।",
+     "कमियाँ, ऐसी मिलावट जो आम test में पकड़ी नहीं जाती, और buyers को mark पढ़ना और check करना नहीं आता।",
+     "Conclusion में कहिए कि बेहतर testing, अचानक जाँच और consumer awareness से hallmark एक निशान से असली सुरक्षा बनेगा।"
+    ],
+    "check": "अब check कीजिए। तीनों demands आईं या नहीं, hallmark के तीनों हिस्से लिखे या नहीं, नई रोक का ज़िक्र है या नहीं, और conclusion में measures हैं या नहीं।"
+   },
+   "word_count": 117
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "naxal",
+   "case": false,
+   "q": "Ending armed insurgency differs from building a lasting peace. Examine India's strategy against Left Wing Extremism and suggest measures to consolidate peace in the formerly affected regions.",
+   "decode": {
+    "directive": "Examine and suggest – assess the strategy with evidence, then propose measures",
+    "demands": [
+     "1. India's strategy against LWE",
+     "2. Its outcomes",
+     "3. Measures to consolidate peace"
+    ],
+    "limiters": "Left Wing Extremism; formerly affected regions",
+    "skeleton": "Intro: Naxal-free milestone → Body: strategy; outcomes; risks; measures → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Rooted in the 1967 Naxalbari uprising, Left Wing Extremism grew on land, forest and governance grievances. India declared itself Naxal-free on 31 March 2026."
+    ],
+    [
+     "The strategy",
+     "• The 2015 National Policy and Action Plan joined security, development, rights and perception management.\n• 668 security camps, 615 fortified police stations and Centre–State intelligence sharing.\n• The NIA targeted Maoist finance; surrender and rehabilitation offered a way out."
+    ],
+    [
+     "Outcomes",
+     "• Affected districts fell from 126 in 2014 to zero.\n• Incidents fell from 870 to 33 and deaths from 310 to 12.\n• 15,189 km of roads and 9,561 mobile towers reached remote villages."
+    ],
+    [
+     "Risks that remain",
+     "• Unsettled land and forest-rights claims and displacement.\n• Uneven delivery of welfare.\n• 38 Legacy and Thrust Districts still need attention."
+    ],
+    [
+     "Measures to consolidate peace",
+     "• Settle forest-rights claims on time and give Gram Sabhas a real voice in projects.\n• Turn security camps into service hubs, as the Seva Dera plan proposes.\n• Value chains for minor forest produce and skills for youth.\n• Complete rehabilitation of surrendered cadres."
+    ],
+    [
+     "Conclusion",
+     "Force broke the insurgency; trust, rights and livelihoods will decide whether the peace holds."
+    ]
+   ],
+   "check": [
+    "All three demands answered",
+    "Data: 126 to zero, 870 to 33, roads and towers",
+    "Risks named",
+    "Specific, tribal-centred measures"
+   ],
+   "narr": {
+    "q": "छठा question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. Ending armed insurgency differs from building a lasting peace. Examine India's strategy against Left Wing Extremism and suggest measures to consolidate peace in the formerly affected regions.",
+    "decode": "इसे decode करते हैं। Directive है examine और suggest। तीन demands हैं, LWE के ख़िलाफ़ strategy, उसके नतीजे, और शांति पक्की करने के उपाय।",
+    "a": [
+     "Introduction में जड़ें बताइए। उन्नीस सौ सड़सठ के Naxalbari uprising से शुरू हुआ LWE ज़मीन, जंगल और governance की शिकायतों पर फैला। इकतीस March दो हज़ार छब्बीस को India ने ख़ुद को Naxal free घोषित किया।",
+     "Strategy में दो हज़ार पंद्रह का National Policy and Action Plan, जिसने security, development, rights और perception को जोड़ा, छह सौ अड़सठ security camps और छह सौ पंद्रह fortified police stations, Centre और State की intelligence sharing, NIA की Maoist finance पर कार्रवाई, और surrender और rehabilitation का रास्ता।",
+     "नतीजे, affected districts एक सौ छब्बीस से zero, घटनाएँ आठ सौ सत्तर से तैंतीस, मौतें तीन सौ दस से बारह, और पंद्रह हज़ार एक सौ नवासी km सड़कें और नौ हज़ार पाँच सौ इकसठ mobile towers।",
+     "बाक़ी ख़तरे, ज़मीन और forest rights के लंबित दावे, विस्थापन, welfare की कमज़ोर delivery, और अड़तीस Legacy and Thrust Districts।",
+     "उपाय, forest rights के दावे समय पर निपटें, projects में Gram Sabha की असली आवाज़ हो, security camps service hubs बनें, minor forest produce की value chain और युवाओं को skills मिलें, और surrender करने वालों का पूरा rehabilitation हो।",
+     "Conclusion में कहिए कि ताक़त ने insurgency तोड़ी, पर trust, rights और रोज़ी तय करेंगे कि शांति टिकती है या नहीं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands आईं या नहीं, data आया या नहीं, ख़तरे नाम से लिखे या नहीं, और उपाय tribal communities पर केंद्रित हैं या नहीं।"
+   },
+   "word_count": 170
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "urea",
+   "case": false,
+   "q": "The present structure of fertiliser subsidy has distorted nutrient use in Indian agriculture. Examine its consequences and suggest reforms for sustainable soil health.",
+   "decode": {
+    "directive": "Examine and suggest – show the cause and effects, then propose reforms",
+    "demands": [
+     "1. How the subsidy structure distorts nutrient use",
+     "2. Consequences",
+     "3. Reforms"
+    ],
+    "limiters": "Fertiliser subsidy; soil health; India",
+    "skeleton": "Intro: the puzzle → Body: distortion; consequences; reforms → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Despite heavy urea use, 72% of the soil samples tested in 2025–26 showed low nitrogen. The answer lies partly in how fertilisers are priced."
+    ],
+    [
+     "How the subsidy distorts use",
+     "• Since 2010, the Nutrient Based Subsidy covers phosphatic and potassic fertilisers, whose prices move with markets.\n• Urea stays at a fixed, low price, so nitrogen is cheap compared with potash.\n• Potash use fell from 16.5 to 9 kg per hectare against 32 kg recommended."
+    ],
+    [
+     "Consequences",
+     "• Crops take up only 30–45% of applied nitrogen; the rest pollutes water and air.\n• Nitrous oxide is a powerful greenhouse gas.\n• Zinc and boron deficiencies cause hidden hunger.\n• The subsidy bill, budgeted at ₹1.71 lakh crore for 2026–27, keeps rising."
+    ],
+    [
+     "Reforms",
+     "• Bring urea under the Nutrient Based Subsidy in stages.\n• Move gradually to per-hectare support that also reaches tenant farmers through Agristack.\n• Soil Health Entrepreneurs, one lakh planned, to turn soil tests into field advice.\n• Promote organic manure, legumes and tested biochar."
+    ],
+    [
+     "Conclusion",
+     "Reform should be gradual and farmer-friendly, so that cheaper inputs today do not cost the soil tomorrow."
+    ]
+   ],
+   "check": [
+    "All three demands answered",
+    "Data: 72%, potash 9 kg/ha, 30–45% uptake, ₹1.71 lakh crore",
+    "Equity concern for tenant farmers",
+    "Phased reform in the conclusion"
+   ],
+   "narr": {
+    "q": "सातवाँ question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. The present structure of fertiliser subsidy has distorted nutrient use in Indian agriculture. Examine its consequences and suggest reforms for sustainable soil health.",
+    "decode": "इसे decode करते हैं। Directive है examine और suggest। तीन demands हैं, subsidy का ढाँचा nutrient use कैसे बिगाड़ता है, उसके नतीजे, और reforms।",
+    "a": [
+     "Introduction में पहेली रखिए। किसान ख़ूब urea डालते हैं, फिर भी दो हज़ार पच्चीस छब्बीस में जाँचे गए बहत्तर percent samples में nitrogen कम निकली। इसकी एक वजह fertilisers के दाम का ढाँचा है।",
+     "Distortion, दो हज़ार दस से Nutrient Based Subsidy phosphatic और potassic fertilisers पर है, जिनके दाम market से बदलते हैं, पर urea fixed सस्ते दाम पर है, इसलिए nitrogen potash से सस्ता पड़ता है। Potash का इस्तेमाल साढ़े सोलह से घटकर नौ kg per hectare रह गया, जबकि बत्तीस kg चाहिए।",
+     "नतीजे, फ़सल सिर्फ़ तीस से पैंतालीस percent nitrogen लेती है, बाक़ी पानी और हवा को गंदा करता है, nitrous oxide एक ताक़तवर greenhouse gas है, zinc और boron की कमी से hidden hunger होती है, और subsidy का बोझ बढ़ता है।",
+     "Reforms, urea को धीरे धीरे Nutrient Based Subsidy में लाना, per hectare support जो Agristack से tenant किसानों तक भी पहुँचे, एक lakh Soil Health Entrepreneurs से खेत तक सलाह, और organic खाद, दालें और परखा हुआ biochar।",
+     "Conclusion में कहिए कि reform धीरे और किसान के हित में हो, ताकि आज का सस्ता input कल मिट्टी की क़ीमत पर न आए।"
+    ],
+    "check": "अब check कीजिए। तीनों demands आईं या नहीं, data आया या नहीं, tenant किसानों की बात है या नहीं, और conclusion में धीरे धीरे reform है या नहीं।"
+   },
+   "word_count": 171
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "aquifer",
+   "case": false,
+   "q": "Explain why the creation of water-harvesting structures alone has not made Indian agriculture drought-proof. Suggest a framework for aquifer-level management.",
+   "decode": {
+    "directive": "Explain and suggest – give the reasons, then a framework",
+    "demands": [
+     "1. Why structures alone have not worked",
+     "2. A framework for aquifer-level management"
+    ],
+    "limiters": "Indian agriculture; drought; groundwater",
+    "skeleton": "Intro: 70 million structures → Body: reasons; framework → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "About 70 million water structures had been built by 2026, yet six States declared drought after a 13% monsoon deficit."
+    ],
+    [
+     "Why structures alone fail",
+     "• Groundwater serves over 60% of irrigated area, and pumping is an individual choice on a shared aquifer.\n• Recharge cannot keep pace when extraction keeps rising; 730 of 6,762 units are over-exploited.\n• Cropping patterns ignore local water limits."
+    ],
+    [
+     "A framework",
+     "• Village water budgets of recharge, extraction and demand, as in the Atal Bhujal Yojana.\n• Gram Panchayats and technical agencies to set shared limits, with drinking water first.\n• Less water-intensive crops, efficient irrigation and restored tanks."
+    ],
+    [
+     "Conclusion",
+     "Drought-proofing needs managing the aquifer as a commons, not only building more structures."
+    ]
+   ],
+   "check": [
+    "Both demands answered",
+    "Data: 70 million structures, 60%+, 730 units",
+    "Atal Bhujal example",
+    "Commons framing in the conclusion"
+   ],
+   "narr": {
+    "q": "आठवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. Explain why the creation of water harvesting structures alone has not made Indian agriculture drought proof. Suggest a framework for aquifer level management.",
+    "decode": "इसे decode करते हैं। Directive है explain और suggest। दो demands हैं, सिर्फ़ structures से बात क्यों नहीं बनी, और aquifer level management का framework।",
+    "a": [
+     "Introduction में बताइए कि दो हज़ार छब्बीस तक लगभग सात करोड़ water structures बने, फिर भी तेरह percent कम बारिश के बाद छह States ने drought घोषित किया।",
+     "कारण, groundwater साठ percent से ज़्यादा irrigation देता है, और pumping हर किसान का अपना फ़ैसला है, पर aquifer साझा है। Extraction बढ़ता रहे तो recharge पीछे रह जाता है, छह हज़ार सात सौ बासठ में से सात सौ तीस units over exploited हैं, और फ़सलें local पानी की सीमा नहीं देखतीं।",
+     "Framework, Atal Bhujal Yojana जैसे गाँव के water budgets, Gram Panchayat और technical agencies मिलकर साझा सीमा तय करें, पीने का पानी पहले, और कम पानी वाली फ़सलें, efficient irrigation और पुराने तालाबों की मरम्मत।",
+     "Conclusion में कहिए कि drought से बचाव के लिए aquifer को commons की तरह संभालना होगा, सिर्फ़ और structures बनाना काफ़ी नहीं।"
+    ],
+    "check": "अब check कीजिए। दोनों demands आईं या नहीं, data आया या नहीं, Atal Bhujal का example है या नहीं, और conclusion में commons की बात है या नहीं।"
+   },
+   "word_count": 106
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "topic": "ethics",
+   "case": false,
+   "q": "What is the role of trust between citizens and the State in sustaining peace and public order? Illustrate with examples.",
+   "decode": {
+    "directive": "Explain the role and illustrate – define, show how trust works, give examples",
+    "demands": [
+     "1. Role of trust in peace and order",
+     "2. Examples"
+    ],
+    "limiters": "Citizens and the State; peace and public order",
+    "skeleton": "Intro: trust defined → Body: role; examples; how to build it → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Trust is the citizen's confidence that the State will act fairly, keep its promises and protect rights. It turns obedience from fear into consent."
+    ],
+    [
+     "Role of trust",
+     "• People cooperate with law and share information when they trust institutions.\n• Grievances are taken to courts and offices instead of armed groups.\n• Public goods such as clean streets need citizens and officials to keep their side."
+    ],
+    [
+     "Examples",
+     "• In formerly Naxal-affected areas, timely forest rights, roads and banks have drawn people towards the State.\n• Swachh Survekshan works where residents see their segregated waste kept separate.\n• Honest hallmarking keeps buyers' faith in markets."
+    ],
+    [
+     "Conclusion",
+     "Trust is built slowly by fairness, transparency and kept promises, and lost quickly by broken ones; public servants must guard it."
+    ]
+   ],
+   "check": [
+    "Both demands answered",
+    "Trust defined in the opening",
+    "Examples from current events",
+    "Values named: fairness, transparency, accountability"
+   ],
+   "narr": {
+    "q": "नौवाँ question, GS paper चार से, दस marks का, एक सौ पचास words. What is the role of trust between citizens and the State in sustaining peace and public order? Illustrate with examples.",
+    "decode": "इसे decode करते हैं। Directive है role बताना और examples से समझाना। दो demands हैं, शांति और public order में trust की भूमिका, और examples।",
+    "a": [
+     "Introduction में trust की परिभाषा दीजिए। Trust यानी citizen का भरोसा कि State fair रहेगा, वादे निभाएगा और rights की रक्षा करेगा। यह डर से मानने को सहमति में बदल देता है।",
+     "भूमिका, भरोसा हो तो लोग क़ानून के साथ सहयोग करते हैं और जानकारी साझा करते हैं, शिकायत हथियारबंद groups के पास नहीं, courts और दफ़्तरों में जाती है, और साफ़ सड़क जैसी चीज़ें तभी बनती हैं जब citizen और अधिकारी दोनों अपना हिस्सा निभाएँ।",
+     "Examples, Naxal प्रभावित रहे इलाक़ों में समय पर forest rights, सड़कें और banks लोगों को State के क़रीब लाए, Swachh Survekshan वहाँ चलता है जहाँ लोग देखते हैं कि उनका अलग किया कूड़ा अलग ही रहता है, और ईमानदार hallmarking market में भरोसा बनाए रखती है।",
+     "Conclusion में कहिए कि trust fairness, transparency और निभाए गए वादों से धीरे बनता है, और टूटे वादों से जल्दी टूटता है, इसलिए public servants को इसकी रक्षा करनी चाहिए।"
+    ],
+    "check": "अब check कीजिए। दोनों demands आईं या नहीं, शुरुआत में trust की परिभाषा है या नहीं, आज की news से examples आए या नहीं, और values नाम से लिखी गईं या नहीं।"
+   },
+   "word_count": 115
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "topic": "ethics_case",
+   "case": true,
+   "q": "Mr. Arun is the District Collector of a tribal district recently declared free of Left Wing Extremism. A company has applied for land to set up a stone-crushing unit that promises 300 local jobs. The Gram Sabha has not yet given its consent, and 40 families have pending claims under the Forest Rights Act on part of the land. The State wants the project cleared within a month to showcase investment in the region. Some surrendered cadres, now under rehabilitation, warn that people feel ignored, while local youth want the jobs quickly.\n(a) Identify the ethical issues and stakeholders involved.\n(b) What options does Mr. Arun have? Which course would you choose, and why?",
+   "decode": {
+    "directive": "Case study – identify the issues, weigh the options, then give a reasoned course of action",
+    "demands": [
+     "(a) Ethical issues and stakeholders",
+     "(b) Options with merits and demerits",
+     "(b) Chosen course and reasons"
+    ],
+    "limiters": "Mr. Arun's role; Gram Sabha consent; forest-rights claims; showcase deadline",
+    "skeleton": "Intro: the dilemma → Body: issues and stakeholders, options, course of action → Conclusion: values shown"
+   },
+   "answer": [
+    [
+     "The dilemma",
+     "Mr. Arun must balance quick investment and jobs against tribal rights and the fragile trust of a region just out of conflict."
+    ],
+    [
+     "(a) Ethical issues and stakeholders",
+     "• Rule of law and justice: Gram Sabha consent and forest-rights claims must be respected.\n• Trust: ignoring people could revive old grievances.\n• Livelihood: youth need jobs.\n• Integrity: pressure to clear the project for a showcase.\nStakeholders: the 40 families, the Gram Sabha, local youth, rehabilitated cadres, the company, the State and the wider public."
+    ],
+    [
+     "(b) Options",
+     "• Clear the project within a month: fast, but unlawful and risky for peace.\n• Reject the project: protects rights, but denies jobs.\n• Settle the forest-rights claims first and seek free Gram Sabha consent: slower, but lawful and fair."
+    ],
+    [
+     "(b) Course of action",
+     "• Inform the State in writing of the legal steps and a realistic timeline.\n• Hold an open Gram Sabha with the company, explaining jobs, safeguards and benefit-sharing.\n• Decide the 40 claims quickly and fairly.\n• Link local hiring and skill training to the project if it is approved."
+    ],
+    [
+     "Conclusion",
+     "Mr. Arun shows integrity, justice and empathy: development that respects rights builds the trust on which lasting peace depends."
+    ]
+   ],
+   "check": [
+    "Both parts answered – (a) issues and stakeholders, (b) options and course",
+    "Values named: rule of law, justice, trust, integrity, empathy",
+    "Options weighed",
+    "Practical, lawful course"
+   ],
+   "narr": {
+    "q": "दसवाँ question, GS paper चार से, case study, बीस marks का, दो सौ पचास words. Mr. Arun is the District Collector of a tribal district recently declared free of Left Wing Extremism. A company has applied for land to set up a stone crushing unit that promises three hundred local jobs. The Gram Sabha has not yet given its consent, and forty families have pending claims under the Forest Rights Act on part of the land. The State wants the project cleared within a month to showcase investment in the region. Some surrendered cadres, now under rehabilitation, warn that people feel ignored, while local youth want the jobs quickly. option a, Identify the ethical issues and stakeholders involved. option b, What options does Mr. Arun have? Which course would you choose, and why?",
+    "decode": "इस case को decode करते हैं। यह case study है, यानी ethical issues पहचानने हैं, options तौलने हैं, और reasons के साथ course of action देना है। Part a में issues और stakeholders, part b में options और सही course।",
+    "a": [
+     "सबसे पहले dilemma है। अरुण को जल्दी investment और jobs, और tribal rights और conflict से निकले इलाक़े के नाज़ुक भरोसे के बीच balance बनाना है।",
+     "Part a में issues हैं, rule of law और justice, क्योंकि Gram Sabha की सहमति और forest rights के दावे मानने होंगे, trust, क्योंकि लोगों की अनदेखी पुरानी शिकायतें जगा सकती है, livelihood, क्योंकि युवाओं को jobs चाहिए, और integrity, क्योंकि showcase के लिए project जल्दी पास करने का दबाव है। Stakeholders हैं चालीस परिवार, Gram Sabha, local युवा, rehabilitated cadres, company, State और जनता।",
+     "Part b में options हैं, एक महीने में project पास करना, जो तेज़ है पर ग़ैरक़ानूनी और शांति के लिए ख़तरनाक, project ठुकराना, जो rights बचाता है पर jobs छीनता है, या पहले forest rights के दावे निपटाकर Gram Sabha की आज़ाद सहमति लेना, जो धीमा है पर lawful और fair है।",
+     "Course of action में अरुण State को लिखकर क़ानूनी steps और सही timeline बताएँ, company के साथ खुली Gram Sabha करें जिसमें jobs, safeguards और benefit sharing समझाई जाए, चालीस दावों को जल्दी और fair तरीके से निपटाएँ, और project पास हो तो local hiring और skill training उससे जोड़ें।",
+     "Conclusion में बात पूरी होती है। अरुण integrity, justice और empathy दिखाते हैं, rights का सम्मान करने वाला development ही वह trust बनाता है जिस पर स्थायी शांति टिकती है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों parts answer हुए या नहीं, rule of law, justice, trust, integrity और empathy जैसी values नाम से आईं या नहीं, options तौले गए या नहीं, और course practical और lawful है या नहीं।"
+   },
+   "word_count": 177
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "q": "Dr. B. R. Ambedkar held that political democracy cannot last unless it rests on social democracy. Examine how this idea shaped the Fundamental Rights in the Constitution of India.",
+   "case": false,
+   "topic": "ambedkar"
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "q": "A Geographical Indication tag protects the name of a craft but not always the livelihood of its makers. Discuss with reference to the traditional textile crafts of India.",
+   "case": false,
+   "topic": "sungudi"
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "Cleanliness that depends on campaigns fades, while cleanliness that rests on accountable local institutions lasts. Discuss in the context of Swachh Survekshan.",
+   "case": false,
+   "topic": "swachh"
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "The anti-defection law seeks a balance between party discipline and the legislator's freedom of conscience. Examine with reference to the condonation provision of the Tenth Schedule.",
+   "case": false,
+   "topic": "tenth"
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "Standards serve consumers only when enforced and widely understood. In this light, discuss the role of the Bureau of Indian Standards, with reference to gold hallmarking.",
+   "case": false,
+   "topic": "bis"
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "Ending armed insurgency differs from building a lasting peace. Examine India's strategy against Left Wing Extremism and suggest measures to consolidate peace in the formerly affected regions.",
+   "case": false,
+   "topic": "naxal"
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "The present structure of fertiliser subsidy has distorted nutrient use in Indian agriculture. Examine its consequences and suggest reforms for sustainable soil health.",
+   "case": false,
+   "topic": "urea"
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "Explain why the creation of water-harvesting structures alone has not made Indian agriculture drought-proof. Suggest a framework for aquifer-level management.",
+   "case": false,
+   "topic": "aquifer"
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "q": "What is the role of trust between citizens and the State in sustaining peace and public order? Illustrate with examples.",
+   "case": false,
+   "topic": "ethics"
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "q": "Mr. Arun is the District Collector of a tribal district recently declared free of Left Wing Extremism. A company has applied for land to set up a stone-crushing unit that promises 300 local jobs. The Gram Sabha has not yet given its consent, and 40 families have pending claims under the Forest Rights Act on part of the land. The State wants the project cleared within a month to showcase investment in the region. Some surrendered cadres, now under rehabilitation, warn that people feel ignored, while local youth want the jobs quickly.\n(a) Identify the ethical issues and stakeholders involved.\n(b) What options does Mr. Arun have? Which course would you choose, and why?",
+   "case": true,
+   "topic": "ethics_case"
+  }
+ ]
+}
