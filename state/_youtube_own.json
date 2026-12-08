@@ -2,109 +2,17 @@
  "posts": {},
  "links": {},
  "run": {
-  "date": "2026-12-07",
-  "started": "2026-12-07T12:55+05:30",
-  "phase": "finished",
-  "items": 0,
+  "date": "2026-12-08",
+  "started": "2026-12-08T10:02+05:30",
+  "phase": "staging",
+  "items": 9,
   "done": [],
   "processing": [],
-  "fallback": [
-   {
-    "file": "Compilation_Weekly_GS-1_30-05_December_2026",
-    "id": "c1-yo-24",
-    "error": "publish time not staged – posting chat"
-   },
-   {
-    "file": "Compilation_Weekly_GS-1_30-05_December_2026",
-    "id": "c1-yo-25",
-    "error": "publish time not staged – posting chat"
-   },
-   {
-    "file": "Compilation_Weekly_GS-1_30-05_December_2026",
-    "id": "c1-yo-26",
-    "error": "publish time not staged – posting chat"
-   },
-   {
-    "file": "Compilation_Weekly_GS-1_30-05_December_2026",
-    "id": "c1-yo-27",
-    "error": "publish time not staged – posting chat"
-   },
-   {
-    "file": "Compilation_Weekly_GS-2_30-05_December_2026",
-    "id": "c2-yo-24",
-    "error": "publish time not staged – posting chat"
-   },
-   {
-    "file": "Compilation_Weekly_GS-2_30-05_December_2026",
-    "id": "c2-yo-25",
-    "error": "publish time not staged – posting chat"
-   },
-   {
-    "file": "Compilation_Weekly_GS-2_30-05_December_2026",
-    "id": "c2-yo-26",
-    "error": "publish time not staged – posting chat"
-   },
-   {
-    "file": "Compilation_Weekly_GS-2_30-05_December_2026",
-    "id": "c2-yo-27",
-    "error": "publish time not staged – posting chat"
-   },
-   {
-    "file": "Compilation_Weekly_GS-3_30-05_December_2026",
-    "id": "c3-yo-29",
-    "error": "publish time not staged – posting chat"
-   },
-   {
-    "file": "Compilation_Weekly_GS-3_30-05_December_2026",
-    "id": "c3-yo-30",
-    "error": "publish time not staged – posting chat"
-   },
-   {
-    "file": "Compilation_Weekly_GS-3_30-05_December_2026",
-    "id": "c3-yo-31",
-    "error": "publish time not staged – posting chat"
-   },
-   {
-    "file": "Compilation_Weekly_GS-3_30-05_December_2026",
-    "id": "c3-yo-32",
-    "error": "publish time not staged – posting chat"
-   },
-   {
-    "file": "Compilation_Weekly_GS-3_30-05_December_2026",
-    "id": "c3-yo-33",
-    "error": "publish time not staged – posting chat"
-   },
-   {
-    "file": "Compilation_Weekly_GS-4_30-05_December_2026",
-    "id": "c4-yo-23",
-    "error": "publish time not staged – posting chat"
-   },
-   {
-    "file": "Compilation_Weekly_GS-4_30-05_December_2026",
-    "id": "c4-yo-24",
-    "error": "publish time not staged – posting chat"
-   },
-   {
-    "file": "Compilation_Weekly_GS-4_30-05_December_2026",
-    "id": "c4-yo-25",
-    "error": "publish time not staged – posting chat"
-   },
-   {
-    "file": "Compilation_Weekly_GS-4_30-05_December_2026",
-    "id": "c4-yo-26",
-    "error": "publish time not staged – posting chat"
-   },
-   {
-    "file": "Compilation_Weekly_Mains_30-05_December_2026",
-    "id": "cm-yo-02",
-    "error": "publish time not staged – posting chat"
-   }
-  ],
+  "fallback": [],
   "alerts": [],
   "todo_old": [],
-  "mode": "midday",
-  "finished": "2026-12-07T12:56+05:30",
-  "updated": "2026-12-07T12:56+05:30"
+  "mode": "morning",
+  "updated": "2026-12-08T10:02+05:30"
  },
  "check": {
   "date": "2026-12-08",
