@@ -3,47 +3,16 @@
  "links": {},
  "run": {
   "date": "2026-12-08",
-  "started": "2026-12-08T10:49+05:30",
-  "phase": "finished",
+  "started": "2026-12-08T11:01+05:30",
+  "phase": "staging",
   "items": 2,
-  "done": [
-   {
-    "file": "07_December_2026",
-    "id": "pa0812-yo-6q",
-    "title": "Madurai Sungudi – 3-level UPSC Prelims MCQs | GS-I | 7 December 2026 #Shorts",
-    "status": "done",
-    "video": "NA3ksNAzb6k",
-    "url": "https://youtu.be/NA3ksNAzb6k",
-    "via": "own",
-    "uploaded": "2026-12-08T10:49+05:30",
-    "thumb": "set",
-    "scheduled": "2026-12-08T16:06:00+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-08T10:49+05:30"
-   },
-   {
-    "file": "07_December_2026",
-    "id": "pa0812-yo-6a",
-    "title": "GS-I MCQ Answers Explained (3 levels): Madurai Sungudi | UPSC Prelims | 7 December 2026 #S",
-    "status": "done",
-    "video": "36xYw7KTZyU",
-    "url": "https://youtu.be/36xYw7KTZyU",
-    "via": "own",
-    "uploaded": "2026-12-08T10:49+05:30",
-    "scheduled": "2026-12-08T17:08:00+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-08T10:49+05:30"
-   }
-  ],
+  "done": [],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
-  "finished": "2026-12-08T10:51+05:30",
-  "updated": "2026-12-08T10:51+05:30"
+  "updated": "2026-12-08T11:01+05:30"
  },
  "check": {
   "date": "2026-12-08",
