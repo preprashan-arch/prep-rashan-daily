@@ -3,32 +3,16 @@
  "links": {},
  "run": {
   "date": "2026-12-08",
-  "started": "2026-12-08T12:28+05:30",
-  "phase": "finished",
-  "items": 1,
-  "done": [
-   {
-    "file": "07_December_2026",
-    "id": "pa0812-yo-7c",
-    "title": "GS-III Concept: Cheap Urea, Tired Soils | UPSC Prelims | 7 December 2026 #Shorts",
-    "status": "done",
-    "video": "yjW_yKDC-3g",
-    "url": "https://youtu.be/yjW_yKDC-3g",
-    "via": "own",
-    "uploaded": "2026-12-08T12:29+05:30",
-    "scheduled": "2026-12-08T19:40:00+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-08T12:29+05:30"
-   }
-  ],
+  "started": "2026-12-08T12:35+05:30",
+  "phase": "staging",
+  "items": 5,
+  "done": [],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
-  "finished": "2026-12-08T12:30+05:30",
-  "updated": "2026-12-08T12:30+05:30"
+  "updated": "2026-12-08T12:35+05:30"
  },
  "check": {
   "date": "2026-12-08",
