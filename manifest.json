@@ -75,7 +75,7 @@
     "result": "PASS",
     "md5": "b1c6cdfa008b0738484ff2b0acecf2a1",
     "why": [],
-    "checked": "2026-12-10T22:38+05:30"
+    "checked": "2026-12-10T22:42+05:30"
    }
   },
   {
@@ -144,7 +144,7 @@
     "result": "PASS",
     "md5": "b1c6cdfa008b0738484ff2b0acecf2a1",
     "why": [],
-    "checked": "2026-12-10T22:38+05:30"
+    "checked": "2026-12-10T22:42+05:30"
    }
   },
   {
@@ -1683,7 +1683,7 @@
     "result": "PASS",
     "md5": "634d5fc32d81c2dfb8814a4680e8885d",
     "why": [],
-    "checked": "2026-12-10T22:38+05:30"
+    "checked": "2026-12-10T22:42+05:30"
    }
   },
   {
@@ -1924,7 +1924,7 @@
     "result": "PASS",
     "md5": "a8488fe8a2a270a23afacea512ecd2fa",
     "why": [],
-    "checked": "2026-12-10T22:38+05:30"
+    "checked": "2026-12-10T22:42+05:30"
    }
   },
   {
@@ -1979,19 +1979,10 @@
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-II MCQ: Evening Courts\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – Evening Courts | 9 December 2026\nThe concept behind the 10 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 8.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS2",
    "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "ed07d6cabe8a96b3c04854857f25fd6e",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Authorities\" – heard \"subordinate\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
-     "T5 ROBOTIC – name heard wrongly: \"Legal\" – heard \"regular\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
-     "T5 ROBOTIC – name heard wrongly: \"Services\" – heard \"justice\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-10T22:38+05:30",
-    "names": [
-     "Authorities",
-     "Legal",
-     "Services"
-    ]
+    "why": [],
+    "checked": "2026-12-10T22:42+05:30"
    }
   },
   {
@@ -2121,7 +2112,7 @@
     "result": "PASS",
     "md5": "a8488fe8a2a270a23afacea512ecd2fa",
     "why": [],
-    "checked": "2026-12-10T22:38+05:30"
+    "checked": "2026-12-10T22:42+05:30"
    }
   },
   {
@@ -2175,19 +2166,10 @@
    "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
    "title": "GS-II | Concept – Evening Courts | 9 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "ed07d6cabe8a96b3c04854857f25fd6e",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Authorities\" – heard \"subordinate\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
-     "T5 ROBOTIC – name heard wrongly: \"Legal\" – heard \"regular\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
-     "T5 ROBOTIC – name heard wrongly: \"Services\" – heard \"justice\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-10T22:38+05:30",
-    "names": [
-     "Authorities",
-     "Legal",
-     "Services"
-    ]
+    "why": [],
+    "checked": "2026-12-10T22:42+05:30"
    }
   },
   {
@@ -2359,7 +2341,7 @@
     "result": "PASS",
     "md5": "97362c07e53e84112da12de0a4a03b00",
     "why": [],
-    "checked": "2026-12-10T22:38+05:30"
+    "checked": "2026-12-10T22:42+05:30"
    }
   },
   {
@@ -2435,7 +2417,7 @@
     "result": "PASS",
     "md5": "dde4b420aefa57c2ca349c631fbb56a3",
     "why": [],
-    "checked": "2026-12-10T22:38+05:30"
+    "checked": "2026-12-10T22:42+05:30"
    }
   }
  ],
