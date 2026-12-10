@@ -70,7 +70,13 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/09_December_2026/pa1012-in-1q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "b1c6cdfa008b0738484ff2b0acecf2a1",
+    "why": [],
+    "checked": "2026-12-10T22:38+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -133,7 +139,13 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "b1c6cdfa008b0738484ff2b0acecf2a1",
+    "why": [],
+    "checked": "2026-12-10T22:38+05:30"
+   }
   },
   {
    "day": 1,
@@ -266,7 +278,17 @@
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/09_December_2026/Daily_Current_Affairs_-_Rashan_09_December_2026_PPT_Video_Hindi_Captions.srt",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/09_December_2026/thumb_ppt.jpg",
    "v51": true,
-   "v51_publish": "05:30"
+   "v51_publish": "05:30",
+   "sync": {
+    "result": "PASS",
+    "md5": "905eb055017e4483dfb6533621094168",
+    "why": [],
+    "checked": "2026-12-10T22:38+05:30",
+    "reviewed": "listened to the real video (faster-whisper small, beam 5): at 1995.5–2005.5 s heard '2026-27, 236.22 GWh by 2031-32 and 7-fold rise. 2nd card, Gaps, only 9.08…'; at 4228.5–4238.5 s heard 'Battery storage 236.22 GWh, 9.0 GWh, China 84%, PLI 18,100 crore' – the Hindi number words are spoken; the CPU H",
+    "fails_before": [
+     "T0 MISSING voice 4229.9s: \"दो सौ छत्तीस point दो दो gigawatt hour, नौ point शून्य आठ gigawatt hou\" (heard 44%)"
+    ]
+   }
   },
   {
    "platform": "youtube",
@@ -802,7 +824,15 @@
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/09_December_2026/Daily_Current_Affairs_-_Rashan_09_December_2026_MCQs_Video_Hindi_Captions.srt",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/09_December_2026/thumb_d1.jpg",
    "v51": true,
-   "v51_publish": "10:00"
+   "v51_publish": "10:00",
+   "sync": {
+    "result": "FAIL",
+    "md5": "f4f971c8a0e786baa0461fdbfb226d51",
+    "why": [
+     "T0 MISSING voice 1063.4s: \"eighteen thousand one hundred करोड़ rupees,\" (heard 44%)"
+    ],
+    "checked": "2026-12-10T22:38+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -1393,7 +1423,13 @@
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/09_December_2026/Daily_Current_Affairs_-_Rashan_09_December_2026_MCQs_and_Explanations_Video_Hindi_Captions.srt",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/09_December_2026/thumb_d2.jpg",
    "v51": true,
-   "v51_publish": "20:55"
+   "v51_publish": "20:55",
+   "sync": {
+    "result": "PASS",
+    "md5": "6ceee0fd56f224366a10f21cfc04faab",
+    "why": [],
+    "checked": "2026-12-10T22:38+05:30"
+   }
   },
   {
    "platform": "telegram",
@@ -1642,7 +1678,13 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "634d5fc32d81c2dfb8814a4680e8885d",
+    "why": [],
+    "checked": "2026-12-10T22:38+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -1877,7 +1919,13 @@
    "cover": "pa1012-in-1a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/09_December_2026/pa1012-in-1a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-II MCQ answers explained – all 3 levels: Evening courts\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II MCQs Explained – Evening courts | 9 December 2026\nThe questions went live at 10 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 11:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS2",
-   "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (b) I and III only\n🏆 The UPSC Expert: (b) I, II and III only"
+   "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (b) I and III only\n🏆 The UPSC Expert: (b) I, II and III only",
+   "sync": {
+    "result": "PASS",
+    "md5": "a8488fe8a2a270a23afacea512ecd2fa",
+    "why": [],
+    "checked": "2026-12-10T22:38+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -1929,7 +1977,22 @@
    "cover": "pa1012-in-1c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/09_December_2026/pa1012-in-1c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-II MCQ: Evening Courts\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – Evening Courts | 9 December 2026\nThe concept behind the 10 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 8.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS2",
-   "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan"
+   "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
+   "sync": {
+    "result": "FAIL",
+    "md5": "ed07d6cabe8a96b3c04854857f25fd6e",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Authorities\" – heard \"subordinate\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Legal\" – heard \"regular\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Services\" – heard \"justice\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-10T22:38+05:30",
+    "names": [
+     "Authorities",
+     "Legal",
+     "Services"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -2053,7 +2116,13 @@
    ],
    "caption": "✅ GS-II MCQ answers explained – all 3 levels: Evening courts\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II MCQs Explained – Evening courts | 9 December 2026\nThe questions went live at 10 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 11:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (b) I and III only\n🏆 The UPSC Expert: (b) I, II and III only",
-   "title": "GS-II | MCQs Explained (3 levels) – Evening courts | 9 December 2026"
+   "title": "GS-II | MCQs Explained (3 levels) – Evening courts | 9 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "a8488fe8a2a270a23afacea512ecd2fa",
+    "why": [],
+    "checked": "2026-12-10T22:38+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -2104,7 +2173,22 @@
    ],
    "caption": "💡 The concept behind the GS-II MCQ: Evening Courts\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – Evening Courts | 9 December 2026\nThe concept behind the 10 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 8.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
-   "title": "GS-II | Concept – Evening Courts | 9 December 2026"
+   "title": "GS-II | Concept – Evening Courts | 9 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "ed07d6cabe8a96b3c04854857f25fd6e",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Authorities\" – heard \"subordinate\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Legal\" – heard \"regular\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Services\" – heard \"justice\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-10T22:38+05:30",
+    "names": [
+     "Authorities",
+     "Legal",
+     "Services"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -2270,7 +2354,13 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "97362c07e53e84112da12de0a4a03b00",
+    "why": [],
+    "checked": "2026-12-10T22:38+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -2340,7 +2430,13 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "dde4b420aefa57c2ca349c631fbb56a3",
+    "why": [],
+    "checked": "2026-12-10T22:38+05:30"
+   }
   }
  ],
  "extras": [
