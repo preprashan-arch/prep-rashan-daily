@@ -1,0 +1,76 @@
+PREP-RASHAN – DEFAULT ENVIRONMENT TEST (owner, 11 Dec 2026, 1:28 AM – "Sure. Reverify. Don't miss even a pinch. fullproof 100%")
+
+Purpose: before the posting chat moves to this Default-environment session, check EVERY tool, connection, program and permission the posting chat uses. This is a TEST ONLY.
+
+HARD RULES FOR THIS TEST – no exceptions:
+- Post NOTHING on any platform (no post, comment, reply, story, upload, poll, message to a channel). Read-only calls only.
+- Never change, pause, delete or re-book any existing scheduled task, and never book one with a "Prep-Rashan" name. The only task you may book is the test reminder in step 5, named "DEFAULT TEST – delete me", and you delete it yourself.
+- Never edit main of either repository yourself. The only writes allowed: the test branch in step 10, and the one line `yt_own.py check` records by itself in the posting record (its normal behaviour).
+- Never print a key or token, even partly.
+- Fully automated: never stop to ask me anything. If a check fails, mark it FAIL with the exact error and carry on to the next check.
+- Workbench cells: at most 150 s each – split long work into several cells.
+- At the end, run a second pass of every check that FAILed (reverify), then report.
+
+CHECKS (record each as PASS / FAIL + one line of evidence):
+
+1. Environment
+   a. Run `env | grep CLAUDE_CODE_REMOTE_ENVIRONMENT_TYPE`, `df -h /home/claude`, `nproc`, `free -g`.
+   b. Disk: at least 30 GB free.
+
+2. Repositories
+   a. add_repo preprashan-arch/prep-rashan-voice (read) and preprashan-arch/prep-rashan-daily (access "push").
+   b. Clone: `git clone -q --depth 50 https://github.com/preprashan-arch/prep-rashan-voice /home/claude/prep-rashan-voice` and the daily repo LIGHT: `git clone -q --filter=blob:none --single-branch --branch main https://github.com/preprashan-arch/prep-rashan-daily /home/claude/prep-rashan-daily`. Never run object-walking git commands (git log -p, fsck, gc) on the daily repo.
+   c. `git -C /home/claude/prep-rashan-daily ls-remote --heads origin 'd/*' | tail -3` and `git fetch -q --filter=blob:none origin d/09_December_2026` (branch reading works).
+
+3. Programs and Python libraries
+   a. `which ffmpeg ffprobe soffice pdftoppm pdftotext git zip unzip` – all present.
+   b. `python3 -c "import docx, PIL, cv2, numpy, faster_whisper, fitz, pypdf, requests, openpyxl, pptx, reportlab, spellchecker"` – install any missing one with `pip install --break-system-packages <name>` (spellchecker = pyspellchecker, fitz = pymupdf, docx = python-docx, pptx = python-pptx) and re-test.
+   c. Speech model: `python3 -c "from faster_whisper import WhisperModel; WhisperModel('base', device='cpu', compute_type='int8'); WhisperModel('small', device='cpu', compute_type='int8'); print('models ok')"` (downloads must work through this environment's network).
+
+4. Pipeline scripts (read-only runs, from /home/claude/prep-rashan-voice/pipeline/step5_publish)
+   a. `python3 run_due.py due | head -c 400` – runs without error.
+   b. `python3 checklist.py --date 2026-12-10 --md /tmp/cl.md` – prints "N of M confirmed".
+   c. `python3 boost.py todo | head -c 300`  d. `python3 handover.py status | tail -3`
+   e. `python3 /home/claude/prep-rashan-voice/pipeline/rules_check.py | tail -3` (read only – do NOT do any "DO NOW" it prints; just record the summary line).
+   f. `python3 chains.py list` and `python3 night_eta.py 10_December_2026` – both run.
+   g. `python3 stage_gate.py 09_December_2026 | tail -2` – runs (PASS or FAIL both fine; it must run).
+   h. `python3 ../step6_recheck/sync_check.py --help 2>&1 | head -3` and `python3 ../step6_recheck/content_check.py --help 2>&1 | head -3` – they start.
+
+5. Scheduled tasks (claude-code-remote tools)
+   a. list_triggers (enabled) – works; record how many tasks it lists.
+   b. send_later with delay_minutes 2, name "DEFAULT TEST – delete me", message: "DEFAULT TEST reminder fired. Reply only: TEST REMINDER OK at <time>." (a fired reminder is used up – nothing to delete) – record the trigger_id.
+   c. Book a second one ("DEFAULT TEST – delete me 2", delay 60 min) and delete it at once with delete_trigger – delete works.
+   d. update_trigger is available (look it up with ToolSearch; do not call it).
+
+6. Messages, files and push
+   a. SendUserMessage: "Default test: message OK".
+   b. PushNotification: "Prep-Rashan Default test – push OK" (load it with ToolSearch if deferred).
+   c. Make a 1-page Word file /home/claude/test_default.docx (python-docx, one line "Default environment test") and SendUserFile it (display attach). Also SendUserFile a small MP4: `ffmpeg -f lavfi -i color=c=navy:s=320x240:d=2 -c:v libx264 -pix_fmt yuv420p /home/claude/test_default.mp4`.
+   d. ReadNotifications is available (call it once).
+
+7. Composio (the posting chat's main tool)
+   a. COMPOSIO_REMOTE_WORKBENCH: load the live poster with print silenced:
+      import urllib.request, time, json, io, contextlib, builtins; _p=builtins.print; builtins.print=lambda *a,**k: None
+      exec(urllib.request.urlopen("https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/main/pr_publish.py?t=%d"%time.time()).read().decode()); builtins.print=_p
+      assert PAGE_ID == "1465479556641770"; print("poster ok")
+   b. Instagram (read): proxy_execute("GET","/me/content_publishing_limit","instagram",query_params={"fields":"config,quota_usage"}) and proxy_execute("GET","/me","instagram",query_params={"fields":"followers_count,media_count"}).
+   c. Facebook (read): run_composio_tool("FACEBOOK_GET_PAGE_DETAILS",{"page_id":"1465479556641770","fields":"followers_count"}).
+   d. Telegram (read): run_composio_tool("TELEGRAM_GET_CHAT_MEMBERS_COUNT",{"chat_id":"@Prep_Rashan"}).
+   e. YouTube shared connection (read): run_composio_tool("YOUTUBE_GET_CHANNEL_STATISTICS",{"mine":True}) – a quota error before 1:30 PM IST is expected; record it as "quota (expected)", not FAIL.
+   f. Reply checker loads: exec the source of https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/main/reply_check.py the same way, then ids, errs = _fb_objects(2); print(len(ids), errs[:1]) – read only.
+
+8. OWN YouTube quota (the main reason for the move)
+   a. `cd /home/claude/prep-rashan-voice/pipeline/step5_publish && python3 yt_own.py check` – must print "OK UPSC-Rashan … (UCSIYewCD5ru2dFNBJ373IPQ)" (or the channel's current name).
+   b. `python3 yt_own.py probe H0IWI9tm8lQ` – read-only status of the 10 Dec PPT video.
+   c. `python3 yt_own.py status` – record the line.
+
+9. Other tools the posting chat uses – confirm each is AVAILABLE (ToolSearch; do not use them to change anything):
+   mcp__claude-artifacts__ (get_artifact on slug d8c5b5a8-ce9c-4a2a-a1fd-afc11473e703 – read only; and that publish_files exists), mcp__memory__memory_list (read), mcp__claude_ai__current_time (call it), WebSearch / WebFetch (available), AskUserQuestion, TaskCreate/TaskUpdate, Skill (list the skills), mcp__claude-code-remote__add_repo / register_repo_root, request_computer / enable__mcp__claude-in-chrome (present or not – just record), the Visualizer / chart widgets (present or not – record).
+
+10. Report – write it and save it where the posting chat can read it
+   a. Write /home/claude/default_test_report.md: a table # | check | PASS/FAIL | evidence (one line each), then "Second pass" for every first-pass FAIL, then the overall verdict: "READY" only if every check passed (expected YouTube-quota lines aside), else "NOT READY" with the list of what failed and why.
+   b. Push it to a NEW test branch of prep-rashan-daily (the only repo write allowed): in a temp clone `git clone -q --filter=blob:none --no-checkout --depth 1 https://github.com/preprashan-arch/prep-rashan-daily /tmp/rt && cd /tmp/rt && git checkout -q --orphan test/default-env-11dec && git rm -rq --cached . 2>/dev/null; cp /home/claude/default_test_report.md . && git add default_test_report.md && git -c user.name="Prep-Rashan Default test" -c user.email=preprashan@gmail.com commit -qm "Default environment test report" && git push -q origin test/default-env-11dec` – record PASS if the push works (this also proves pushing from this environment).
+   c. SendUserMessage with the table and the verdict.
+   d. When the 2-minute test reminder fires (5b), reply exactly as it says. That proves scheduled reminders reach this session.
+
+Never reply "No response requested".
