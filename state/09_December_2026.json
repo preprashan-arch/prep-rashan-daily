@@ -133,6 +133,17 @@
    "note": "uploaded public late by the posting chat (own connection not usable here; staged ~21:10, stamped 22:38)",
    "tries": 0,
    "time": "2026-12-10T22:48+05:30"
+  },
+  "d1-yo-068": {
+   "status": "processing",
+   "id": "6qw3uP-KRkA",
+   "url": "https://youtu.be/6qw3uP-KRkA",
+   "at": "2026-12-10T22:50:00+05:30",
+   "lang": "hi",
+   "thumb": true,
+   "note": "uploaded public late by the posting chat",
+   "tries": 0,
+   "time": "2026-12-10T22:49+05:30"
   }
  },
  "links": {}
