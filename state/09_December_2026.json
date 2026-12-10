@@ -122,6 +122,17 @@
    "time": "2026-12-10T22:45+05:30",
    "boost": "done",
    "yt_in_comment": false
+  },
+  "d1-yo-067": {
+   "status": "processing",
+   "id": "H0IWI9tm8lQ",
+   "url": "https://youtu.be/H0IWI9tm8lQ",
+   "at": "2026-12-10T22:47:40+05:30",
+   "lang": "hi",
+   "thumb": true,
+   "note": "uploaded public late by the posting chat (own connection not usable here; staged ~21:10, stamped 22:38)",
+   "tries": 0,
+   "time": "2026-12-10T22:48+05:30"
   }
  },
  "links": {}
