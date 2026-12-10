@@ -260,6 +260,14 @@
    "time": "2026-12-10T23:47+05:30",
    "processing": "succeeded",
    "error": null
+  },
+  "tg-links-ppt": {
+   "status": "done",
+   "id": 2137,
+   "url": "https://t.me/Prep_Rashan/2137",
+   "at": "2026-12-11T00:02:00+05:30",
+   "tries": 0,
+   "time": "2026-12-10T23:57+05:30"
   }
  },
  "links": {}
