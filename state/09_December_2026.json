@@ -167,13 +167,15 @@
    "time": "2026-12-10T22:50+05:30"
   },
   "pa1012-yo-1a": {
-   "status": "processing",
+   "status": "done",
    "id": "Wr6RJUX9ymA",
    "url": "https://youtu.be/Wr6RJUX9ymA",
    "at": "2026-12-10T22:50:01+05:30",
-   "note": "uploaded PRIVATE – publish time 23:02 not set: YouTube quota exceeded right after the upload; make public after the 13:30 reset",
+   "note": "uploaded PRIVATE (quota, 9 Dec) – made public on the own connection 10 Dec 23:5x at the owner's request",
    "tries": 0,
-   "time": "2026-12-10T22:50+05:30"
+   "time": "2026-12-10T22:50+05:30",
+   "processing": "succeeded",
+   "public_at": "2026-12-10T23:48+05:30"
   },
   "pa1012-te-1a": {
    "status": "done",
