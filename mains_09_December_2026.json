@@ -1,0 +1,675 @@
+{
+ "edition": "9 December 2026",
+ "file": "09_December_2026",
+ "date": "10 December 2026",
+ "vote": {
+  "am": "Which question should we decode on YouTube tonight? Comment 1, 2, 3, 4 or 5 👇",
+  "pm": "Which one should we decode tonight at 8:15 PM? Vote 6, 7, 8, 9 or 10 in the comments 👇"
+ },
+ "items": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "topic": "haiti",
+   "case": false,
+   "q": "Explain why regions along plate boundaries are prone to destructive earthquakes. How do steep relief and deforestation turn such hazards into disasters in small island states?",
+   "decode": {
+    "directive": "Explain – give the cause clearly, step by step, with examples",
+    "demands": [
+     "1. Why plate boundaries cause earthquakes",
+     "2. How relief and deforestation raise disaster risk in small islands"
+    ],
+    "limiters": "Plate boundaries; earthquakes; small island states",
+    "skeleton": "Intro: hazard vs disaster → Body: plate mechanism; relief and deforestation as multipliers; island vulnerability → Conclusion: risk reduction"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "An earthquake is a natural hazard; it becomes a disaster when people and assets are exposed and vulnerable. Small mountainous islands near plate margins, such as Haiti, face both."
+    ],
+    [
+     "Why plate boundaries shake",
+     "• Plates move against each other – converging, pulling apart or sliding past.\n• Friction locks their edges; strain builds and is released suddenly as an earthquake.\n• Haiti lies near the meeting zone of the Caribbean and North American plates, so quakes are a constant risk."
+    ],
+    [
+     "How relief and deforestation multiply the risk",
+     "• Steep slopes speed up landslides triggered by shaking and heavy rain.\n• Loss of forest cover removes roots that bind soil, worsening erosion, floods and slope failure.\n• Settlements crowd onto narrow coastal plains and valleys, close to hazards."
+    ],
+    [
+     "Why small islands suffer more",
+     "• Limited land leaves little room to relocate people.\n• Weak building standards and poverty increase losses.\n• Ports, roads and food supply can be cut off at once, delaying relief."
+    ],
+    [
+     "Way forward",
+     "• Quake-resistant building codes and retrofitting.\n• Reforestation and slope stabilisation.\n• Hazard mapping, early warning and community drills."
+    ],
+    [
+     "Conclusion",
+     "Plate tectonics cannot be stopped, but vulnerability can be reduced. Resilient buildings and restored forests decide whether a hazard becomes a disaster."
+    ]
+   ],
+   "check": [
+    "Both demands answered – mechanism and multipliers",
+    "Hazard vs disaster distinction made",
+    "Haiti used as an example",
+    "Practical measures in the way forward"
+   ],
+   "narr": {
+    "q": "पहला question, GS paper एक से, पंद्रह marks का, दो सौ पचास words. Explain why regions along plate boundaries are prone to destructive earthquakes. How do steep relief and deforestation turn such hazards into disasters in small island states?",
+    "decode": "इस question को decode करते हैं। Directive है explain, यानी कारण साफ़ साफ़, step by step समझाना। दो demands हैं, पहली, plate boundaries पर भूकंप क्यों आते हैं, और दूसरी, ढलानें और कटते जंगल छोटे islands में इस ख़तरे को आपदा कैसे बनाते हैं।",
+    "a": [
+     "Introduction में hazard और disaster का फ़र्क़ रखते हैं। भूकंप एक प्राकृतिक ख़तरा है, पर आपदा तब बनता है जब लोग और सामान उसकी चपेट में हों। Haiti जैसे पहाड़ी islands दोनों झेलते हैं।",
+     "अब पहली demand। Plates एक दूसरे से टकराती, अलग होती या खिसकती हैं। किनारे अटक जाते हैं, तनाव जमा होता है, और अचानक निकलकर भूकंप लाता है। Haiti, Caribbean और North American plates की सीमा के पास है।",
+     "दूसरी demand में multipliers लिखिए। तेज़ ढलानें landslides को तेज़ करती हैं, जंगल कटने से मिट्टी बाँधने वाली जड़ें चली जाती हैं, और बस्तियाँ तंग coastal plains और valleys में भीड़ लगाती हैं।",
+     "फिर बताइए कि छोटे islands ज़्यादा क्यों झेलते हैं। ज़मीन कम है, कमज़ोर buildings और ग़रीबी नुक़सान बढ़ाती है, और ports, सड़कें और खाने की supply एक साथ कट सकती हैं।",
+     "Way forward में practical कदम लिखिए, भूकंप रोधी building codes, जंगल फिर लगाना, ढलानों को मज़बूत करना, hazard mapping, early warning और community drills।",
+     "Conclusion में बात पूरी कीजिए। Plates को रोका नहीं जा सकता, पर vulnerability घटाई जा सकती है, और यही तय करता है कि ख़तरा आपदा बनेगा या नहीं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands answer हुईं या नहीं, hazard और disaster का फ़र्क़ आया या नहीं, Haiti का example है या नहीं, और way forward practical है या नहीं।"
+   },
+   "word_count": 175
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "topic": "drc",
+   "case": false,
+   "q": "Equatorial rivers such as the Congo maintain a fairly steady flow through the year. Explain.",
+   "decode": {
+    "directive": "Explain – give the reasons behind the fact",
+    "demands": [
+     "1. Reasons for the steady flow of equatorial rivers"
+    ],
+    "limiters": "Equatorial rivers; the Congo; seasonal regime",
+    "skeleton": "Intro: the regime → Body: rainfall pattern; basin on both sides of the Equator; forest and tributaries → Conclusion: contrast with monsoon rivers"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "A river's regime is the pattern of its flow through the year. The Congo, which crosses the Equator twice, keeps a high and fairly even flow."
+    ],
+    [
+     "Reasons",
+     "• Equatorial climate brings rain in most months, with convectional showers almost daily.\n• The basin lies on both sides of the Equator; rainy seasons in the two hemispheres come at different times, so some part of the basin is always wet.\n• Tributaries from the north and the south peak in different months and balance each other.\n• Dense forest and wetlands store water and release it slowly."
+    ],
+    [
+     "Contrast",
+     "Monsoon-fed rivers of India swell in the rainy season and shrink in the dry months, while snow-fed rivers peak in summer."
+    ],
+    [
+     "Conclusion",
+     "Rain through the year and a basin across both hemispheres give the Congo its steady flow – which also suits hydropower and river navigation."
+    ]
+   ],
+   "check": [
+    "The idea of regime defined",
+    "Both-hemisphere basin explained",
+    "Contrast with monsoon rivers",
+    "Within 150 words"
+   ],
+   "narr": {
+    "q": "दूसरा question, GS paper एक से, दस marks का, एक सौ पचास words. Equatorial rivers such as the Congo maintain a fairly steady flow through the year. Explain.",
+    "decode": "इस question को decode करते हैं। Directive है explain, यानी इस fact के पीछे के कारण बताना। एक ही demand है, equatorial नदियों का flow साल भर steady क्यों रहता है।",
+    "a": [
+     "Introduction में regime समझाइए, यानी साल भर नदी के बहाव का pattern। Congo, Equator को दो बार पार करती है और इसका flow ऊँचा और लगभग बराबर रहता है।",
+     "अब कारण लिखिए। Equatorial climate में लगभग हर महीने बारिश होती है। Basin, Equator के दोनों तरफ़ है, और दोनों hemispheres में बरसात अलग समय पर आती है, इसलिए basin का कोई न कोई हिस्सा हमेशा गीला रहता है। उत्तर और दक्षिण की सहायक नदियाँ अलग महीनों में उफ़ान पर आती हैं, और घने जंगल और wetlands पानी रोककर धीरे धीरे छोड़ते हैं।",
+     "फिर contrast दीजिए। India की monsoon वाली नदियाँ बरसात में उफ़नती हैं और सूखे महीनों में सिकुड़ जाती हैं, और बर्फ़ से भरने वाली नदियाँ गर्मी में चढ़ती हैं।",
+     "Conclusion में बात पूरी कीजिए। साल भर की बारिश और दोनों hemispheres में फैला basin, Congo को steady flow देते हैं, जो hydropower और navigation के लिए भी अच्छा है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Regime का मतलब आया या नहीं, दोनों hemispheres वाला basin समझाया या नहीं, monsoon नदियों से तुलना है या नहीं, और answer डेढ़ सौ words में है या नहीं।"
+   },
+   "word_count": 135
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "courts",
+   "case": false,
+   "q": "Judicial pendency in India is as much a problem of process as of capacity. In this light, examine the potential and limits of evening courts and alternative dispute resolution in reducing pendency.",
+   "decode": {
+    "directive": "Examine – look at both the potential and the limits, with evidence",
+    "demands": [
+     "1. Pendency as a process and capacity problem",
+     "2. Potential of evening courts and ADR",
+     "3. Their limits"
+    ],
+    "limiters": "Judicial pendency in India; evening courts; ADR",
+    "skeleton": "Intro: scale of pendency → Body: process vs capacity; potential; limits; complementary reforms → Conclusion: speed with fairness"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "About 5.65 crore cases were pending across Indian courts on 30 July 2026, 4.99 crore of them in district and subordinate courts. Adding hours helps only if the process also changes."
+    ],
+    [
+     "Process and capacity",
+     "• Capacity: judge vacancies, few courtrooms and staff.\n• Process: frequent adjournments, poor case listing, delays in summons and evidence.\n• Both must be fixed together."
+    ],
+    [
+     "Potential of evening courts and ADR",
+     "• Evening courts, proposed as a pilot in Delhi, Bihar and Andhra Pradesh with retired judges, add hearings without overloading serving judges.\n• They help daily-wage earners and distant litigants.\n• Lok Adalats, mediation and arbitration settle suitable disputes by compromise, faster and cheaper."
+    ],
+    [
+     "Limits",
+     "• Risk of rushed hearings – quantity over quality.\n• Need for staff, security, transport and funds.\n• Retired judges cannot replace filled posts.\n• ADR suits only compoundable and civil matters."
+    ],
+    [
+     "Complementary reforms",
+     "• Fill vacancies and add courtrooms.\n• Digital case management and strict adjournment rules.\n• Evaluate the pilot before scaling it up."
+    ],
+    [
+     "Conclusion",
+     "Evening courts and ADR can ease pendency at the margin, but lasting relief needs more judges and better processes. Justice must be faster without becoming careless."
+    ]
+   ],
+   "check": [
+    "All three demands answered",
+    "Data used: 5.65 crore; district-court share",
+    "Both potential and limits weighed",
+    "Balanced conclusion on speed and fairness"
+   ],
+   "narr": {
+    "q": "तीसरा question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. Judicial pendency in India is as much a problem of process as of capacity. In this light, examine the potential and limits of evening courts and alternative dispute resolution in reducing pendency.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी potential और limits दोनों को evidence के साथ देखना। तीन demands हैं, pendency, process और capacity दोनों की समस्या कैसे है, evening courts और ADR का potential, और उनकी limits।",
+    "a": [
+     "Introduction में scale बताइए। तीस July दो हज़ार छब्बीस को देश की अदालतों में लगभग पाँच point छह पाँच करोड़ cases pending थे, इनमें चार point नौ नौ करोड़ district और subordinate courts में। सिर्फ़ घंटे बढ़ाने से काम नहीं चलेगा, process भी बदलना होगा।",
+     "पहली demand में फ़र्क़ समझाइए। Capacity यानी judges की ख़ाली posts, कम courtrooms और staff। Process यानी बार बार adjournments, कमज़ोर case listing, और summons और evidence में देरी। दोनों साथ ठीक करने होंगे।",
+     "दूसरी demand में potential लिखिए। Delhi, Bihar और Andhra Pradesh में pilot के तौर पर evening courts, retired judges के साथ, serving judges पर बोझ बढ़ाए बिना सुनवाई बढ़ाती हैं, और दिहाड़ी मज़दूरों और दूर के litigants की मदद करती हैं। Lok Adalats, mediation और arbitration सही मामलों को समझौते से जल्दी और सस्ते में निपटाते हैं।",
+     "तीसरी demand में limits लिखिए। जल्दबाज़ी में सुनवाई का ख़तरा, staff, security, transport और funds की ज़रूरत, retired judges भरी हुई posts की जगह नहीं ले सकते, और ADR सिर्फ़ civil और compoundable मामलों में चलता है।",
+     "फिर साथ के reforms दीजिए। Vacancies भरना, courtrooms बढ़ाना, digital case management, adjournments पर सख़्त नियम, और pilot का evaluation करके ही उसे आगे बढ़ाना।",
+     "Conclusion में बात पूरी कीजिए। Evening courts और ADR थोड़ी राहत दे सकते हैं, पर स्थायी राहत के लिए ज़्यादा judges और बेहतर process चाहिए। न्याय तेज़ हो, पर लापरवाह नहीं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands answer हुईं या नहीं, pendency का data आया या नहीं, potential और limits दोनों तौले गए या नहीं, और conclusion में speed और fairness का balance है या नहीं।"
+   },
+   "word_count": 169
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "nhrc",
+   "case": false,
+   "q": "The recommendatory nature of the National Human Rights Commission's advice limits its effectiveness. Discuss, with reference to the role of legal aid in bridging rights and remedies.",
+   "decode": {
+    "directive": "Discuss – present the argument with its sides and a reasoned view",
+    "demands": [
+     "1. How recommendatory advice limits the NHRC",
+     "2. How legal aid can bridge rights and remedies"
+    ],
+    "limiters": "NHRC; recommendatory powers; legal aid",
+    "skeleton": "Intro: NHRC's status → Body: powers vs limits; legal aid as bridge → Conclusion: stronger follow-up"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The NHRC, set up in 1993 under the Protection of Human Rights Act, is a statutory and quasi-judicial body. It can inquire, but it cannot enforce."
+    ],
+    [
+     "Powers and limits",
+     "• It takes suo motu cases, has civil court powers to summon witnesses and can visit prisons.\n• It recommends compensation and prosecution, but governments may delay or ignore its advice.\n• Victims are often left with a finding but no remedy."
+    ],
+    [
+     "Legal aid as a bridge",
+     "• Article 39A promises equal justice and free legal aid.\n• The new Legal Aid Centre of the NHRC and the Supreme Court Legal Services Committee helps victims take their cases to court.\n• Courts can enforce what the Commission can only recommend."
+    ],
+    [
+     "Conclusion",
+     "Publishing action-taken reports and time-bound responses to its advice, along with free legal aid, can turn the NHRC's findings into real remedies."
+    ]
+   ],
+   "check": [
+    "Both demands answered",
+    "Specific powers and limits named",
+    "Article 39A and the Legal Aid Centre used",
+    "Within 150 words"
+   ],
+   "narr": {
+    "q": "चौथा question, GS paper दो से, दस marks का, एक सौ पचास words. The recommendatory nature of the National Human Rights Commission's advice limits its effectiveness. Discuss, with reference to the role of legal aid in bridging rights and remedies.",
+    "decode": "इस question को decode करते हैं। Directive है discuss, यानी बात को उसके पक्षों के साथ रखकर एक तर्कपूर्ण राय देना। दो demands हैं, सिर्फ़ सलाह देने वाली ताक़त NHRC को कैसे सीमित करती है, और legal aid अधिकार और उपाय के बीच पुल कैसे बनता है।",
+    "a": [
+     "Introduction में NHRC का status बताइए। यह उन्नीस सौ तिरानवे में Protection of Human Rights Act के तहत बनी statutory और quasi judicial body है। यह जाँच कर सकती है, पर लागू नहीं करवा सकती।",
+     "पहली demand में powers और limits लिखिए। यह suo motu cases लेती है, witnesses बुलाने की civil court वाली powers हैं, और jails जा सकती है। यह compensation और prosecution की सिफ़ारिश करती है, पर सरकारें देर कर सकती हैं या अनदेखा कर सकती हैं, और पीड़ित के पास finding तो रहती है, remedy नहीं।",
+     "दूसरी demand में legal aid लिखिए। Article उनतालीस A equal justice और free legal aid का वादा करता है। NHRC और Supreme Court Legal Services Committee का नया Legal Aid Centre पीड़ितों को court तक ले जाने में मदद करता है, और court वो लागू करवा सकता है जो Commission सिर्फ़ सुझा सकता है।",
+     "Conclusion में बात पूरी कीजिए। Action taken reports छापना, सलाह पर समय सीमा में जवाब, और free legal aid, NHRC की findings को असली remedy में बदल सकते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands answer हुईं या नहीं, powers और limits नाम से आईं या नहीं, Article उनतालीस A और Legal Aid Centre का ज़िक्र है या नहीं, और answer डेढ़ सौ words में है या नहीं।"
+   },
+   "word_count": 127
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "diaspora",
+   "case": false,
+   "q": "India receives the world's largest remittances, yet its diaspora contributes little to investment and research at home. Examine the reasons and suggest measures.",
+   "decode": {
+    "directive": "Examine – find the reasons with evidence, then suggest measures",
+    "demands": [
+     "1. Reasons for low diaspora investment and research links",
+     "2. Measures to change it"
+    ],
+    "limiters": "Indian diaspora; investment; research",
+    "skeleton": "Intro: the paradox → Body: reasons; measures → Conclusion: from remittances to brain circulation"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Remittances to India rose from US$22 billion in 2005 to US$138 billion in 2024. Yet diaspora-led investment and research links remain thin."
+    ],
+    [
+     "Reasons",
+     "• Most Indians abroad work in services, unlike overseas Chinese who built factories at home.\n• Little patient risk capital for deep-tech ventures.\n• Less than 7% of Indian students in the US pursue PhDs.\n• Weak autonomy in universities and labs; the Institutions of Eminence target was cut from 20 to 12."
+    ],
+    [
+     "Measures",
+     "• Platforms linking diaspora capital to manufacturing and technology firms.\n• Expand VAIBHAV-type joint faculty, labs and PhD guidance.\n• Simpler rules, better cities and autonomy for institutions."
+    ],
+    [
+     "Conclusion",
+     "Success should be judged by patents, jobs and investment, not remittances alone – turning brain drain into brain circulation."
+    ]
+   ],
+   "check": [
+    "Both demands answered",
+    "Data used: remittances, PhD share, IoE",
+    "Specific measures such as VAIBHAV",
+    "Within 150 words"
+   ],
+   "narr": {
+    "q": "पाँचवाँ question, GS paper दो से, दस marks का, एक सौ पचास words. India receives the world's largest remittances, yet its diaspora contributes little to investment and research at home. Examine the reasons and suggest measures.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी evidence के साथ कारण ढूँढना, और फिर उपाय सुझाना। दो demands हैं, diaspora का investment और research में कम योगदान क्यों है, और इसे बदलने के उपाय।",
+    "a": [
+     "Introduction में paradox रखिए। Remittances दो हज़ार पाँच के बाईस billion dollar से बढ़कर दो हज़ार चौबीस में एक सौ अड़तीस billion dollar हो गए, फिर भी diaspora का investment और research से रिश्ता कमज़ोर है।",
+     "पहली demand में कारण लिखिए। ज़्यादातर Indians विदेश में services में हैं, जबकि overseas Chinese ने घर में factories लगाईं। Deep tech के लिए patient risk capital कम है। US में Indian students में सात percent से कम PhD करते हैं। और universities और labs को autonomy कम है, Institutions of Eminence का target बीस से घटाकर बारह किया गया।",
+     "दूसरी demand में उपाय लिखिए। Diaspora capital को manufacturing और technology firms से जोड़ने वाले platforms, VAIBHAV जैसी joint faculty, labs और PhD guidance को बढ़ाना, और आसान नियम, बेहतर शहर और institutions को autonomy।",
+     "Conclusion में बात पूरी कीजिए। Success को patents, jobs और investment से नापना चाहिए, सिर्फ़ remittances से नहीं, ताकि brain drain, brain circulation बन जाए।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands answer हुईं या नहीं, remittances, PhD और IoE का data आया या नहीं, VAIBHAV जैसे ठोस उपाय हैं या नहीं, और answer डेढ़ सौ words में है या नहीं।"
+   },
+   "word_count": 116
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "bess",
+   "case": false,
+   "q": "What is battery energy storage, and why is it critical to India's renewable energy transition? Discuss the challenges in scaling it up and suggest measures.",
+   "decode": {
+    "directive": "Discuss – explain the concept and its importance, weigh the challenges, then suggest measures",
+    "demands": [
+     "1. What battery energy storage is and why it matters",
+     "2. Challenges in scaling it up",
+     "3. Measures"
+    ],
+    "limiters": "Battery energy storage; India's renewable energy transition",
+    "skeleton": "Intro: definition → Body: why critical; challenges; measures → Conclusion: storage as the backbone of clean power"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "A Battery Energy Storage System stores electricity and releases it when needed. Power (GW) is the rate of supply; energy (GWh) is the amount stored – 100 MW for two hours is 200 MWh."
+    ],
+    [
+     "Why it is critical",
+     "• Solar peaks at noon while demand peaks in the evening; storage shifts the power.\n• It reduces curtailment of wind and solar power.\n• It steadies the grid as renewable share grows.\n• India's need may rise from 34.72 GWh in 2026–27 to 236.22 GWh by 2031–32."
+    ],
+    [
+     "Challenges",
+     "• Only 9.08 GWh was operational on 31 August 2026.\n• China's share of lithium-ion battery imports rose from 75% to 84%.\n• Storage tariffs fell over 71% while pack prices fell only 36%, making many two-hour projects unviable.\n• Gujarat and Rajasthan hold nearly 88% of utility-scale storage."
+    ],
+    [
+     "Measures",
+     "• PLI for Advanced Chemistry Cells: ₹18,100 crore for 50 gigawatt-hours.\n• PM-DHARA: ₹50,000 crore for 50 gigawatt-hours by 2032–33.\n• Energy Storage Obligation rising from 1% to 4% by 2029–30.\n• Site storage by grid need; realistic tariffs; recycling and domestic cell supply chains."
+    ],
+    [
+     "Conclusion",
+     "Without storage, renewable capacity cannot become round-the-clock power. Viable, home-grown and well-placed storage is the backbone of India's energy transition."
+    ]
+   ],
+   "check": [
+    "All three demands answered",
+    "GW vs GWh distinction made",
+    "Data used: need, operational capacity, import share",
+    "Schemes named with figures"
+   ],
+   "narr": {
+    "q": "छठा question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. What is battery energy storage, and why is it critical to India's renewable energy transition? Discuss the challenges in scaling it up and suggest measures.",
+    "decode": "इस question को decode करते हैं। Directive है discuss, यानी concept और उसकी अहमियत समझाकर चुनौतियाँ तौलना और उपाय सुझाना। तीन demands हैं, battery storage क्या है और क्यों ज़रूरी है, इसे बढ़ाने की चुनौतियाँ, और उपाय।",
+    "a": [
+     "Introduction में definition दीजिए। Battery Energy Storage System बिजली जमा करता है और ज़रूरत पर देता है। GW रफ़्तार है और GWh जमा energy, यानी एक सौ megawatt दो घंटे के लिए दो सौ megawatt hours।",
+     "पहली demand में अहमियत लिखिए। Solar दोपहर में चढ़ता है और demand शाम को, storage बिजली को शाम तक ले जाता है। यह wind और solar की बर्बादी घटाता है, grid को steady रखता है, और ज़रूरत दो हज़ार छब्बीस से सत्ताईस के चौंतीस point सात दो gigawatt hour से दो हज़ार इकतीस से बत्तीस तक दो सौ छत्तीस point दो दो gigawatt hour हो सकती है।",
+     "दूसरी demand में चुनौतियाँ लिखिए। इकतीस August दो हज़ार छब्बीस को सिर्फ़ नौ point शून्य आठ gigawatt hour चालू था, lithium ion imports में China का हिस्सा पचहत्तर से चौरासी percent हुआ, tariffs इकहत्तर percent से ज़्यादा गिरे पर pack के दाम सिर्फ़ छत्तीस percent, इसलिए कई दो घंटे वाले projects घाटे में, और Gujarat और Rajasthan के पास लगभग अट्ठासी percent storage है।",
+     "तीसरी demand में उपाय लिखिए। Advanced Chemistry Cell के लिए PLI, अठारह हज़ार एक सौ करोड़ रुपये और पचास gigawatt hour, PM DHARA, पचास हज़ार करोड़ रुपये से पचास gigawatt hour, Energy Storage Obligation एक से चार percent, grid की ज़रूरत के हिसाब से storage की जगह, सही tariffs, recycling और देश में cell supply chain।",
+     "Conclusion में बात पूरी कीजिए। Storage के बिना renewable capacity चौबीसों घंटे की बिजली नहीं बन सकती। Viable, देसी और सही जगह लगा storage ही energy transition की रीढ़ है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands answer हुईं या नहीं, GW और GWh का फ़र्क़ आया या नहीं, ज़रूरत, चालू capacity और imports का data है या नहीं, और schemes figures के साथ आईं या नहीं।"
+   },
+   "word_count": 192
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "ozone",
+   "case": false,
+   "q": "Ground-level ozone is a secondary pollutant that needs a regional approach to control. Explain, and bring out its impact on agriculture.",
+   "decode": {
+    "directive": "Explain and bring out – give the reasons, then show the impact",
+    "demands": [
+     "1. Why ozone is secondary and needs regional control",
+     "2. Its impact on agriculture"
+    ],
+    "limiters": "Ground-level ozone; regional control; agriculture",
+    "skeleton": "Intro: two ozones → Body: formation and spread; regional control; farm impact → Conclusion: precursor-based action"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Ozone in the stratosphere shields us from UV rays, but near the ground it is a pollutant. In 2026, about 70% of India's area recorded peak-season ozone above 110 µg/m³."
+    ],
+    [
+     "Why a regional approach",
+     "• It is not emitted directly: sunlight drives reactions of nitrogen oxides and volatile organic compounds.\n• These precursors come from vehicles, industry, solvents and biomass burning.\n• Winds carry them and the ozone far from the source, so rural areas also suffer.\n• Control must target precursors across sectors and States."
+    ],
+    [
+     "Impact on agriculture",
+     "• Ozone enters leaves through stomata and cuts photosynthesis.\n• It lowers yields of crops such as wheat, hurting farm incomes and food security."
+    ],
+    [
+     "Conclusion",
+     "Airshed-level plans that cut NOx and VOCs, with better monitoring against India's 8-hour standard of 100 µg/m³, can protect both health and harvests."
+    ]
+   ],
+   "check": [
+    "Both demands answered",
+    "Secondary formation explained",
+    "Crop impact with mechanism",
+    "Within 150 words"
+   ],
+   "narr": {
+    "q": "सातवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. Ground level ozone is a secondary pollutant that needs a regional approach to control. Explain, and bring out its impact on agriculture.",
+    "decode": "इस question को decode करते हैं। Directive हैं explain और bring out, यानी कारण बताना और फिर असर दिखाना। दो demands हैं, ozone secondary क्यों है और इसे regional तरीके से क्यों रोकना होगा, और खेती पर इसका असर।",
+    "a": [
+     "Introduction में दो ozones का फ़र्क़ रखिए। ऊपर stratosphere में ozone UV से बचाता है, पर ज़मीन के पास यह pollutant है। दो हज़ार छब्बीस में India के लगभग सत्तर percent इलाक़े में peak season ozone, एक सौ दस micrograms per cubic metre से ऊपर था।",
+     "पहली demand में बताइए कि ozone सीधे नहीं निकलता। धूप में nitrogen oxides और volatile organic compounds की reaction से बनता है, जो vehicles, industry, solvents और biomass burning से आते हैं। हवा इन्हें और ozone को दूर ले जाती है, इसलिए गाँव भी झेलते हैं, और control कई sectors और States में precursors पर करना होगा।",
+     "दूसरी demand में खेती पर असर लिखिए। Ozone पत्तों के stomata से घुसकर photosynthesis घटाता है, और wheat जैसी फ़सलों की पैदावार गिराता है, जिससे किसानों की कमाई और food security पर चोट पड़ती है।",
+     "Conclusion में बात पूरी कीजिए। NOx और VOCs घटाने वाले airshed level plans, और India के आठ hour वाले एक सौ micrograms के standard के हिसाब से बेहतर monitoring, सेहत और फ़सल दोनों बचा सकते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands answer हुईं या नहीं, secondary बनने का तरीका समझाया या नहीं, फ़सल पर असर mechanism के साथ आया या नहीं, और answer डेढ़ सौ words में है या नहीं।"
+   },
+   "word_count": 125
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "aviation",
+   "case": false,
+   "q": "Despite rapid growth in air traffic, many Indian airlines have failed financially. Examine the structural reasons and suggest reforms.",
+   "decode": {
+    "directive": "Examine – find the structural reasons with evidence, then suggest reforms",
+    "demands": [
+     "1. Structural reasons for airline failures",
+     "2. Reforms"
+    ],
+    "limiters": "Indian airlines; structural reasons",
+    "skeleton": "Intro: growth vs failure → Body: reasons; reforms → Conclusion: viable, competitive aviation"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "India is the world's third-largest domestic aviation market, and operational airports rose from 74 in 2014 to 166 by November 2026. Yet at least 11 airlines have shut down since 2016."
+    ],
+    [
+     "Structural reasons",
+     "• Currency mismatch: fares in rupees, but leases, parts and loans in foreign currency.\n• Aviation Turbine Fuel is outside the operational GST framework and taxed differently by States.\n• Fare wars and thin margins; two groups held 90.7% of the market in October 2026.\n• Higher lease costs after past recovery problems."
+    ],
+    [
+     "Reforms",
+     "• Bring ATF under GST through Union–State consensus.\n• Early-warning checks on airline finances by the DGCA and protection of passengers' advance payments.\n• Implement the Aircraft Objects Act, 2025; grow leasing in GIFT City and maintenance at home."
+    ],
+    [
+     "Conclusion",
+     "Airports alone do not make a healthy aviation sector; viable airlines, fair competition and passenger protection do."
+    ]
+   ],
+   "check": [
+    "Both demands answered",
+    "Data used: airports, exits, market share",
+    "ATF–GST and Cape Town law named",
+    "Within 150 words"
+   ],
+   "narr": {
+    "q": "आठवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. Despite rapid growth in air traffic, many Indian airlines have failed financially. Examine the structural reasons and suggest reforms.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी evidence के साथ structural कारण ढूँढना, और फिर reforms सुझाना। दो demands हैं, airlines के डूबने के structural कारण, और reforms।",
+    "a": [
+     "Introduction में paradox रखिए। India तीसरा सबसे बड़ा domestic aviation market है, airports दो हज़ार चौदह के चौहत्तर से November दो हज़ार छब्बीस तक एक सौ छियासठ हो गए, फिर भी दो हज़ार सोलह से कम से कम ग्यारह airlines बंद हुईं।",
+     "पहली demand में कारण लिखिए। Currency mismatch, यानी कमाई रुपये में पर leases, parts और loans विदेशी currency में। ATF, operational GST से बाहर है और States अलग अलग tax लेते हैं। Fare wars और कम margins, October दो हज़ार छब्बीस में दो groups के पास नब्बे point सात percent हिस्सा था, और पुरानी दिक़्क़तों के बाद leases महँगे हुए।",
+     "दूसरी demand में reforms लिखिए। Union और States की सहमति से ATF को GST में लाना, DGCA की early warning जाँच और passengers के advance पैसे की protection, और Aircraft Objects Act दो हज़ार पच्चीस लागू करना, GIFT City में leasing और देश में maintenance बढ़ाना।",
+     "Conclusion में बात पूरी कीजिए। सिर्फ़ airports से aviation sector मज़बूत नहीं होता, viable airlines, fair competition और passengers की protection से होता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands answer हुईं या नहीं, airports, बंद airlines और market share का data है या नहीं, ATF और GST और Cape Town वाला क़ानून आया या नहीं, और answer डेढ़ सौ words में है या नहीं।"
+   },
+   "word_count": 135
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "topic": "ethics_theory",
+   "case": false,
+   "q": "\"Speed without fairness is not justice.\" Discuss this statement with reference to the working of public institutions.",
+   "decode": {
+    "directive": "Discuss – explain the statement, examine it with examples, and give a view",
+    "demands": [
+     "1. Meaning of the statement",
+     "2. Its application to public institutions"
+    ],
+    "limiters": "Public institutions; speed and fairness",
+    "skeleton": "Intro: meaning → Body: why both matter; examples; balance → Conclusion: fair and timely"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Delay denies justice, but haste can also deny it. Justice needs both timeliness and a fair process in which each side is properly heard."
+    ],
+    [
+     "Why both matter",
+     "• Speed protects those who cannot wait – daily-wage earners, victims, small businesses.\n• Fairness protects the right to be heard and to a reasoned decision.\n• Decisions rushed for targets are often overturned, adding more delay."
+    ],
+    [
+     "In public institutions",
+     "• Courts: evening sittings must not become rushed hearings.\n• Administration: quick clearances must still follow consultation and the law.\n• Regulators: early action should rest on evidence, not pressure."
+    ],
+    [
+     "Conclusion",
+     "Institutions should be judged by outcomes that are both timely and fair. Fairness gives speed its legitimacy."
+    ]
+   ],
+   "check": [
+    "Both demands answered",
+    "Examples from courts and administration",
+    "Balance of speed and fairness",
+    "Within 150 words"
+   ],
+   "narr": {
+    "q": "नौवाँ question, GS paper चार से, दस marks का, एक सौ पचास words. Speed without fairness is not justice. Discuss this statement with reference to the working of public institutions.",
+    "decode": "इस question को decode करते हैं। Directive है discuss, यानी statement का मतलब समझाकर examples के साथ परखना और राय देना। दो demands हैं, statement का मतलब, और public institutions पर उसका इस्तेमाल।",
+    "a": [
+     "Introduction में मतलब समझाइए। देरी न्याय छीनती है, पर जल्दबाज़ी भी। न्याय के लिए समय पर फ़ैसला और fair process, दोनों चाहिए, जिसमें हर पक्ष को ठीक से सुना जाए।",
+     "फिर बताइए कि दोनों क्यों ज़रूरी हैं। Speed उनकी रक्षा करती है जो इंतज़ार नहीं कर सकते, जैसे दिहाड़ी मज़दूर और पीड़ित। Fairness सुने जाने और तर्कपूर्ण फ़ैसले का अधिकार बचाती है। Targets के लिए जल्दी में लिए फ़ैसले अक्सर पलट जाते हैं, और देरी और बढ़ती है।",
+     "दूसरी demand में institutions के examples दीजिए। Courts में evening sittings जल्दबाज़ी वाली सुनवाई न बनें, administration में जल्दी clearance भी consultation और क़ानून से हो, और regulators का जल्दी action evidence पर टिका हो, दबाव पर नहीं।",
+     "Conclusion में बात पूरी कीजिए। Institutions को ऐसे नतीजों से परखिए जो समय पर भी हों और fair भी। Fairness ही speed को legitimacy देती है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands answer हुईं या नहीं, courts और administration के examples आए या नहीं, speed और fairness का balance है या नहीं, और answer डेढ़ सौ words में है या नहीं।"
+   },
+   "word_count": 101
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "topic": "ethics_case",
+   "case": true,
+   "q": "Ms. Kavya heads finance at a private airline that is running short of cash. Lenders may stop support within weeks, and the airline could halt flights. The management asks her to keep the booking system open for flights three months ahead, as advance fares are its main source of cash. She knows thousands of passengers, including students and migrant workers, may lose their money if flights stop. Disclosing the crisis could trigger panic, cancellations and job losses for 2,000 employees. The regulator has asked all airlines for a routine financial update next week.\n(a) Identify the ethical issues and stakeholders involved.\n(b) What options does Ms. Kavya have? Which course would you choose, and why?",
+   "decode": {
+    "directive": "Case study – identify the issues, weigh the options, then give a reasoned course of action",
+    "demands": [
+     "(a) Ethical issues and stakeholders",
+     "(b) Options with merits and demerits",
+     "(b) Chosen course and reasons"
+    ],
+    "limiters": "Ms. Kavya's role; advance fares; regulator's update",
+    "skeleton": "Intro: the dilemma → Body: issues and stakeholders, options, course of action → Conclusion: values shown"
+   },
+   "answer": [
+    [
+     "The dilemma",
+     "Ms. Kavya must choose between loyalty to her employer and her duty of care towards passengers whose money is at risk."
+    ],
+    [
+     "(a) Ethical issues and stakeholders",
+     "• Duty of care: advance fares are held in trust.\n• Honesty and transparency towards the regulator.\n• Loyalty to the company and concern for 2,000 jobs.\n• Integrity under pressure from management.\nStakeholders: passengers, employees, lenders, management, the regulator and the public."
+    ],
+    [
+     "(b) Options",
+     "• Keep sales open and stay silent: protects cash flow, but risks passengers' money and deceives the regulator.\n• Resign quietly: avoids personal blame, but leaves the harm unaddressed.\n• Stop far-ahead sales, give the regulator a true update and work on a revival plan: harder now, but honest and fair."
+    ],
+    [
+     "(b) Course of action",
+     "• Advise the board in writing to pause bookings beyond a safe period.\n• Give the regulator an accurate financial picture.\n• Propose an escrow or refund protection for advance fares.\n• Pursue fresh funding or partners to save jobs."
+    ],
+    [
+     "Conclusion",
+     "Ms. Kavya shows integrity, courage and empathy: protecting the public's money and telling the truth builds the trust on which any revival depends."
+    ]
+   ],
+   "check": [
+    "Both parts answered – (a) issues and stakeholders, (b) options and course",
+    "Values named: duty of care, honesty, integrity, empathy",
+    "Options weighed",
+    "Practical, lawful course"
+   ],
+   "narr": {
+    "q": "दसवाँ question, GS paper चार से, case study, बीस marks का, दो सौ पचास words. Ms. Kavya heads finance at a private airline that is running short of cash. Lenders may stop support within weeks, and the airline could halt flights. The management asks her to keep the booking system open for flights three months ahead, as advance fares are its main source of cash. She knows thousands of passengers, including students and migrant workers, may lose their money if flights stop. Disclosing the crisis could trigger panic, cancellations and job losses for two thousand employees. The regulator has asked all airlines for a routine financial update next week. Part a, Identify the ethical issues and stakeholders involved. Part b, What options does Ms. Kavya have? Which course would you choose, and why?",
+    "decode": "इस case को decode करते हैं। यह case study है, यानी ethical issues पहचानने हैं, options तौलने हैं, और reasons के साथ course of action देना है। Part a में issues और stakeholders, part b में options और सही course।",
+    "a": [
+     "सबसे पहले dilemma है। काव्या को company के प्रति loyalty और उन passengers के प्रति duty of care के बीच चुनना है, जिनका पैसा ख़तरे में है।",
+     "Part a में issues हैं, duty of care, क्योंकि advance fares भरोसे पर रखा पैसा है, regulator के प्रति honesty और transparency, company के प्रति loyalty और दो हज़ार jobs की चिंता, और management के दबाव में integrity। Stakeholders हैं passengers, कर्मचारी, lenders, management, regulator और जनता।",
+     "Part b में options हैं, बिक्री चालू रखकर चुप रहना, जो cash बचाता है पर passengers का पैसा जोखिम में डालता है और regulator को धोखा देता है, चुपचाप इस्तीफ़ा देना, जो अपनी ज़िम्मेदारी से बचाता है पर नुक़सान नहीं रोकता, या दूर की bookings रोककर regulator को सच्ची जानकारी देना और revival plan पर काम करना, जो अभी मुश्किल है पर honest और fair है।",
+     "Course of action में काव्या board को लिखकर सलाह दें कि सुरक्षित समय के आगे की bookings रोकी जाएँ, regulator को सही financial तस्वीर दें, advance fares के लिए escrow या refund protection सुझाएँ, और jobs बचाने के लिए नई funding या partners ढूँढें।",
+     "Conclusion में बात पूरी होती है। काव्या integrity, courage और empathy दिखाती हैं, जनता का पैसा बचाना और सच बोलना ही वह trust बनाता है जिस पर कोई भी revival टिकता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों parts answer हुए या नहीं, duty of care, honesty, integrity और empathy जैसी values नाम से आईं या नहीं, options तौले गए या नहीं, और course practical और lawful है या नहीं।"
+   },
+   "word_count": 168
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "q": "Explain why regions along plate boundaries are prone to destructive earthquakes. How do steep relief and deforestation turn such hazards into disasters in small island states?",
+   "case": false,
+   "topic": "haiti"
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "q": "Equatorial rivers such as the Congo maintain a fairly steady flow through the year. Explain.",
+   "case": false,
+   "topic": "drc"
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "Judicial pendency in India is as much a problem of process as of capacity. In this light, examine the potential and limits of evening courts and alternative dispute resolution in reducing pendency.",
+   "case": false,
+   "topic": "courts"
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "The recommendatory nature of the National Human Rights Commission's advice limits its effectiveness. Discuss, with reference to the role of legal aid in bridging rights and remedies.",
+   "case": false,
+   "topic": "nhrc"
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "India receives the world's largest remittances, yet its diaspora contributes little to investment and research at home. Examine the reasons and suggest measures.",
+   "case": false,
+   "topic": "diaspora"
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "What is battery energy storage, and why is it critical to India's renewable energy transition? Discuss the challenges in scaling it up and suggest measures.",
+   "case": false,
+   "topic": "bess"
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "Ground-level ozone is a secondary pollutant that needs a regional approach to control. Explain, and bring out its impact on agriculture.",
+   "case": false,
+   "topic": "ozone"
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "Despite rapid growth in air traffic, many Indian airlines have failed financially. Examine the structural reasons and suggest reforms.",
+   "case": false,
+   "topic": "aviation"
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "q": "\"Speed without fairness is not justice.\" Discuss this statement with reference to the working of public institutions.",
+   "case": false,
+   "topic": "ethics_theory"
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "q": "Ms. Kavya heads finance at a private airline that is running short of cash. Lenders may stop support within weeks, and the airline could halt flights. The management asks her to keep the booking system open for flights three months ahead, as advance fares are its main source of cash. She knows thousands of passengers, including students and migrant workers, may lose their money if flights stop. Disclosing the crisis could trigger panic, cancellations and job losses for 2,000 employees. The regulator has asked all airlines for a routine financial update next week.\n(a) Identify the ethical issues and stakeholders involved.\n(b) What options does Ms. Kavya have? Which course would you choose, and why?",
+   "case": true,
+   "topic": "ethics_case"
+  }
+ ]
+}
