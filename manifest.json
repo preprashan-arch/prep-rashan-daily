@@ -826,12 +826,14 @@
    "v51": true,
    "v51_publish": "10:00",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "f4f971c8a0e786baa0461fdbfb226d51",
-    "why": [
+    "why": [],
+    "checked": "2026-12-10T22:43+05:30",
+    "reviewed": "listened: the MCQs voice for Q27 row 1 says 'PLI for advanced chemistry cell batteries, 18,100 crore rupees, 50 gigawatt hours of capacity' (GPU word track of MCQs piece 18: 'row 1 pli for advanced chemistry cell batteries 18 ,100 crore rupees 50 gigawatt hours'); the CPU model missed the Devanagari",
+    "fails_before": [
      "T0 MISSING voice 1063.4s: \"eighteen thousand one hundred करोड़ rupees,\" (heard 44%)"
-    ],
-    "checked": "2026-12-10T22:38+05:30"
+    ]
    }
   },
   {
