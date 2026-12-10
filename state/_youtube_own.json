@@ -18,8 +18,8 @@
  },
  "check": {
   "date": "2026-12-11",
-  "ok": false,
-  "time": "2026-12-11T01:20+05:30",
-  "info": "{\"message\": \"No authentication provided\", \"code\": 906, \"slug\": \"Auth_NoAuthProvided\", \"status\": 401, \"request_id\": \"1a5c"
+  "ok": true,
+  "time": "2026-12-11T01:39+05:30",
+  "info": "UPSC-Rashan (A Unit of Prep-Rashan Tutorial) (UCSIYewCD5ru2dFNBJ373IPQ)"
  }
 }
