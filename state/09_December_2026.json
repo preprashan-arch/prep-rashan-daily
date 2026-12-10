@@ -165,6 +165,15 @@
    "note": "uploaded public (its 22:05 time had passed)",
    "tries": 0,
    "time": "2026-12-10T22:50+05:30"
+  },
+  "pa1012-yo-1a": {
+   "status": "processing",
+   "id": "Wr6RJUX9ymA",
+   "url": "https://youtu.be/Wr6RJUX9ymA",
+   "at": "2026-12-10T22:50:01+05:30",
+   "note": "uploaded PRIVATE – publish time 23:02 not set: YouTube quota exceeded right after the upload; make public after the 13:30 reset",
+   "tries": 0,
+   "time": "2026-12-10T22:50+05:30"
   }
  },
  "links": {}
