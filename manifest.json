@@ -1982,7 +1982,9 @@
     "result": "PASS",
     "md5": "ed07d6cabe8a96b3c04854857f25fd6e",
     "why": [],
-    "checked": "2026-12-10T22:42+05:30"
+    "checked": "2026-12-10T22:43+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5, word times): at 113.5–115 s the clip says 'Lok Adalat, i.e. Legal Services Authorities Act' in full – the names are spoken correctly; T5 compared against misaligned words ('subordinate courts' is the line before)",
+    "fails_before": []
    }
   },
   {
@@ -2169,7 +2171,9 @@
     "result": "PASS",
     "md5": "ed07d6cabe8a96b3c04854857f25fd6e",
     "why": [],
-    "checked": "2026-12-10T22:42+05:30"
+    "checked": "2026-12-10T22:43+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5, word times): at 113.5–115 s the clip says 'Lok Adalat, i.e. Legal Services Authorities Act' in full – the names are spoken correctly; T5 compared against misaligned words ('subordinate courts' is the line before)",
+    "fails_before": []
    }
   },
   {
