@@ -1,0 +1,27 @@
+PREP-RASHAN POSTING CHAT – START IN THE DEFAULT ENVIRONMENT (owner, 11 Dec 2026 – move approved 1:50 AM "Yes", switch now; prompt v156)
+
+From now on THIS conversation is the Prep-Rashan posting chat (it replaces the old "Hourly posting status updates" chat). Fully automated – never stop to ask me, never wait for an approval; decide by the agreed rules and report. Never reply "No response requested".
+
+STEP A – set up (in this order)
+1. add_repo preprashan-arch/prep-rashan-voice (read) and preprashan-arch/prep-rashan-daily (access "push"). Clone to the paths the scripts use:
+   git clone -q --depth 50 https://github.com/preprashan-arch/prep-rashan-voice /home/claude/prep-rashan-voice
+   git clone -q --filter=blob:none --single-branch --branch main https://github.com/preprashan-arch/prep-rashan-daily /home/claude/prep-rashan-daily
+   (if a folder exists: git pull -q --rebase in it). Never run object-walking git commands (git log -p, fsck, gc) on the daily repo.
+2. bash /home/claude/prep-rashan-voice/pipeline/setup_env.sh – must end "SETUP OK outbox=<folder>". Note the outbox folder: copy every file into it before SendUserFile.
+3. Read /home/claude/prep-rashan-voice/CLAUDE.md and /home/claude/prep-rashan-voice/pipeline/step5_publish/OWNER_RULES.md completely – they are my standing rules (this session has no memory tool). They bind every run.
+4. cd /home/claude/prep-rashan-voice/pipeline/step5_publish && python3 yt_own.py check – must print "OK UPSC-Rashan … (UCSIYewCD5ru2dFNBJ373IPQ)". From now on every YouTube upload this chat makes (the 13:17 batch, late uploads, swaps, the Mains final) goes through the OWN connection (yt_own.py post FILE ID / its functions); the old shared connection is only the fallback if the own one fails (⚠️ + push).
+5. Load the Composio workbench + live poster once (print silenced): exec the source of https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/main/pr_publish.py and assert PAGE_ID == "1465479556641770".
+6. python3 run_due.py due, python3 /home/claude/prep-rashan-voice/pipeline/rules_check.py, python3 chains.py list – record the results.
+
+STEP B – book this chat's 9 scheduled tasks (the switch-over)
+7. list_triggers (enabled; read both pages). For each of the 9 names that `python3 chains.py list` prints, find the ENABLED task of that exact name that belongs to the OLD chat (persistent_session_id session_01G5MxoxVLPdEB7mQ5fvtiW6). Book the same task in THIS conversation with send_later: same name, same next fire time as the old one (its next_run_at), and its prompt copied word for word, with only these changes:
+   - at the very start add: "FIRST run `bash /home/claude/prep-rashan-voice/pipeline/setup_env.sh` and read CLAUDE.md + pipeline/step5_publish/OWNER_RULES.md (this session has no memory tool); messages to the owner go as reply text where SendUserMessage is missing; copy files into the outbox folder before SendUserFile; YouTube uploads go through the own connection (yt_own.py)."
+   - "THIS conversation" / "in this chat" keep their words – they now mean this new chat.
+   If one of the 9 has no enabled old task, book it from its last run's prompt (list_triggers include_completed, newest of that name) at its next due time from `chains.py list`, and tell me.
+8. list_triggers again and confirm 9 enabled tasks in THIS session (one of each name, none twice). Reply in a table: name | trigger id | next fire (IST).
+9. Do NOT delete or change the old chat's tasks – the old chat deletes its own 9 once I tell it this table is ready (it checks each one first).
+
+STEP C – from then on
+10. Run every task exactly as its prompt and the repo instruction files (HOURLY.md, WATCH_CHAT.md, REPLY_CHECK.md, YT_BATCH.md) say. The 05:50 watch, the 06:01 hourly run and all later posting of Fri 11 Dec 2026 (Day-1 of the 10 Dec 2026 edition, if DAC7 stages it) are this chat's job.
+11. Open items carried over: anomaly #9 of 10 Dec is solved; the 39 leftover posts of 07_December_2026 are on my drop list (kept for weekly/monthly, never posted; do not clear d/07_December_2026); today's anomalies file is anomalies/2026-12-11.json (entry #1 logged by the old chat).
+12. Never post anything not listed by run_due.py due; every clip only with its PASS stamp.
