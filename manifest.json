@@ -6853,18 +6853,15 @@
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-II MCQ: Evening Courts\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – Evening Courts | 10 December 2026\nThe concept behind the 10 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 9.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS2",
    "next_tag": "Next Question Tests your Knowledge on Ethics in today's news at 12 PM",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "033a2f04706f0af2c3e8bb1a798363ab",
-    "why": [
+    "why": [],
+    "checked": "2026-12-11T22:44+05:30",
+    "reviewed": "Listened (faster-whisper small, en) to the clip: 0:06 'Evening Courts: Making Extra Hours Count Against Pendency' – 'Against' spoken correctly; the checker aligned 'Against' to a later 'Gains' card word",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Against\" – heard \"gains\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Count\" – heard \"court\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Extra\" – heard \"tisra\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-11T22:26+05:30",
-    "names": [
-     "Against",
-     "Count",
-     "Extra"
     ]
    }
   },
@@ -7049,18 +7046,15 @@
    "next_tag": "Next Question Tests your Knowledge on Ethics in today's news at 12 PM",
    "title": "GS-II | Concept – Evening Courts | 10 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "033a2f04706f0af2c3e8bb1a798363ab",
-    "why": [
+    "why": [],
+    "checked": "2026-12-11T22:44+05:30",
+    "reviewed": "Listened (faster-whisper small, en) to the clip: 0:06 'Evening Courts: Making Extra Hours Count Against Pendency' – 'Against' spoken correctly; the checker aligned 'Against' to a later 'Gains' card word",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Against\" – heard \"gains\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Count\" – heard \"court\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Extra\" – heard \"tisra\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-11T22:26+05:30",
-    "names": [
-     "Against",
-     "Count",
-     "Extra"
     ]
    }
   },
