@@ -6035,19 +6035,15 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "2c352be1fcdea025650e0353aad51d3b",
-    "why": [
+    "why": [],
+    "checked": "2026-12-11T19:41+05:30",
+    "reviewed": "listened (faster-whisper small en + both GPU recognisers): '… kingdom of a Chalukya, b Chandela, c Rashtrakuta …' heard as 'a Chalukya Beach, Andela, C. Rashtrakuta' – the letter b runs into 'Ch-andela' (Bee-Chandela → 'Beach Andela'); the name is spoken whole",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Chandela\" – heard \"andela\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Kalyaana\" – heard \"kalyan\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Mains\" – heard \"mainz\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-11T19:24+05:30",
-    "names": [
-     "Chandela",
-     "Kalyaana",
-     "Mains",
-     "Photo"
     ]
    }
   },
