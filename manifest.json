@@ -3548,7 +3548,20 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "8d0aabe5af1bf7ecae46c7e14c4bcf93",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Fifteenth\" – heard \"statement\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Link\" – heard \"linked\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-11T19:24+05:30",
+    "names": [
+     "Fifteenth",
+     "Link"
+    ]
+   }
   },
   {
    "platform": "youtube",
@@ -5940,7 +5953,13 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "e970f66f8f9af91e7bffa9672af26a08",
+    "why": [],
+    "checked": "2026-12-11T19:24+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -6010,7 +6029,23 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "2c352be1fcdea025650e0353aad51d3b",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Chandela\" – heard \"andela\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Kalyaana\" – heard \"kalyan\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Mains\" – heard \"mainz\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-11T19:24+05:30",
+    "names": [
+     "Chandela",
+     "Kalyaana",
+     "Mains",
+     "Photo"
+    ]
+   }
   },
   {
    "platform": "instagram",
