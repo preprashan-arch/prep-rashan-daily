@@ -129,7 +129,7 @@
    "tries": 0
   },
   "d2-yo-068": {
-   "status": "processing",
+   "status": "done",
    "id": "0bnDGHCEIbM",
    "url": "https://youtu.be/0bnDGHCEIbM",
    "via": "own",
@@ -137,7 +137,9 @@
    "thumb": "set",
    "scheduled": "2026-12-11T20:55+05:30",
    "lang": "hi",
-   "time": "2026-12-11T20:04+05:30"
+   "time": "2026-12-11T20:04+05:30",
+   "processing": "succeeded",
+   "error": null
   },
   "pa1112-te-7q1": {
    "status": "done",
