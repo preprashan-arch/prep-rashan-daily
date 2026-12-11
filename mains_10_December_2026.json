@@ -1,0 +1,688 @@
+{
+ "edition": "10 December 2026",
+ "file": "10_December_2026",
+ "date": "11 December 2026",
+ "vote": {
+  "am": "Which question should we decode on YouTube tonight? Comment 1, 2, 3, 4 or 5 👇",
+  "pm": "Which one should we decode tonight at 8:15 PM? Vote 6, 7, 8, 9 or 10 in the comments 👇"
+ },
+ "items": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "topic": "tirumala",
+   "case": false,
+   "q": "Temple inscriptions are as much a source of economic and administrative history as of religious history. Discuss with reference to South Indian temples.",
+   "decode": {
+    "directive": "Discuss – examine the statement from different angles and give a reasoned view",
+    "demands": [
+     "1. Inscriptions as sources of economic history",
+     "2. Inscriptions as sources of administrative history",
+     "3. Their value for religious history"
+    ],
+    "limiters": "Temple inscriptions; South Indian temples",
+    "skeleton": "Intro: what inscriptions are → Body: economy, administration, religion and society, limits → Conclusion: need to document and preserve"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Inscriptions cut on temple walls and copper plates are dated, first-hand records. In South India, temples such as Tirumala carry hundreds of them in Telugu, Tamil, Kannada and Sanskrit."
+    ],
+    [
+     "Economic history",
+     "• Grants of land, villages, gold and cattle show how temples were endowed.\n• Gifts from many dynasties – Pallavas, Cholas, Pandyas, Yadavas and Vijayanagara rulers – trace changing wealth and patronage.\n• Temples emerge as landholders, employers and centres of exchange."
+    ],
+    [
+     "Administrative history",
+     "• Records name officials, assemblies and trustees who managed temple property.\n• They describe how grants were recorded, protected and enforced.\n• Royal visits and orders show the link between the State and the temple."
+    ],
+    [
+     "Religious and social history",
+     "• Rituals, festivals and daily worship are described in detail.\n• Copper plates at Tirumala preserve songs of the fifteenth-century composer Tallapaka Annamacharya.\n• Languages used reveal the reach of donors from different regions."
+    ],
+    [
+     "Limits",
+     "• Records mostly reflect donors and elites, not ordinary people.\n• Many inscriptions are worn or undocumented, which makes systematic study urgent."
+    ],
+    [
+     "Conclusion",
+     "Temple inscriptions are archives of economy, governance and faith together. Completing their documentation, as the ASI had begun at Tirumala, protects a primary source of Indian history."
+    ]
+   ],
+   "check": [
+    "All three angles covered – economy, administration, religion",
+    "South Indian examples, including Tirumala",
+    "Limits of the source noted",
+    "Balanced conclusion"
+   ],
+   "narr": {
+    "q": "पहला question, GS paper एक से, पंद्रह marks का, दो सौ पचास words. Temple inscriptions are as much a source of economic and administrative history as of religious history. Discuss with reference to South Indian temples.",
+    "decode": "इस question को decode करते हैं। Directive है discuss, यानी statement को अलग अलग पहलुओं से परखना और अपनी राय देना। तीन demands हैं, economic history, administrative history, और religious history। Limiter है South Indian temples, इसलिए examples दक्षिण के मंदिरों से देने हैं।",
+    "a": [
+     "Introduction में बताइए कि inscriptions, मंदिर की दीवारों और copper plates पर लिखे, तारीख़ वाले, पहले हाथ के records हैं, और Tirumala पर ही चार भाषाओं में सैकड़ों inscriptions हैं।",
+     "पहली demand, economic history। ज़मीन, गाँव, सोना और पशुओं के दान बताते हैं कि मंदिरों को कैसे संपत्ति मिली। Pallava से Vijayanagara तक कई राजवंशों के दान, बदलती दौलत और patronage दिखाते हैं, और मंदिर, ज़मींदार, employer और लेन देन के केंद्र बनकर उभरते हैं।",
+     "दूसरी demand, administrative history। Records में अधिकारियों, सभाओं और trustees के नाम हैं जो मंदिर की संपत्ति संभालते थे, दान कैसे दर्ज और लागू होते थे, और राजाओं के visits और आदेश राज्य और मंदिर का रिश्ता दिखाते हैं।",
+     "तीसरी demand, religious और social history। Rituals, festivals और रोज़ की पूजा का वर्णन है, Tirumala की copper plates पर Annamacharya के भजन बचे हैं, और भाषाएँ बताती हैं कि दानदाता अलग अलग इलाक़ों से आए।",
+     "फिर limits लिखिए, ये records ज़्यादातर दानदाताओं और elite की आवाज़ हैं, आम लोगों की नहीं, और कई inscriptions घिस गए हैं, इसलिए documentation ज़रूरी है।",
+     "Conclusion में कहिए कि inscriptions, economy, governance और आस्था, तीनों के archive हैं, और उनका पूरा documentation एक primary source को बचाता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों पहलू आए या नहीं, South Indian examples हैं या नहीं, source की limits लिखीं या नहीं, और conclusion balanced है या नहीं।"
+   },
+   "word_count": 176
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "topic": "venezuela",
+   "case": false,
+   "q": "Large hydrocarbon reserves do not automatically translate into high production. Explain with suitable examples.",
+   "decode": {
+    "directive": "Explain – give the reasons clearly, with examples",
+    "demands": [
+     "1. Why large reserves may not mean high output",
+     "2. Suitable examples"
+    ],
+    "limiters": "Hydrocarbon reserves; production",
+    "skeleton": "Intro: reserves vs production → Body: quality of crude, infrastructure, investment and policy, markets → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Proven reserves show how much oil can be recovered; production depends on whether it can actually be extracted, processed and sold. Venezuela holds the world's largest proven reserves, about 303 billion barrels, yet struggles to raise output."
+    ],
+    [
+     "Reasons",
+     "• Quality of crude: heavy, sour oil, as in the Orinoco Oil Belt, needs special upgrading and refining.\n• Infrastructure: worn-out storage, pipelines and processing units cap output.\n• Investment and technology: deep, heavy or offshore fields need capital that may not flow.\n• Policy and markets: sanctions, weak governance or limited buyers reduce demand for a country's crude."
+    ],
+    [
+     "Conclusion",
+     "Reserves are potential, not production. Working infrastructure, investment and market access convert geology into output."
+    ]
+   ],
+   "check": [
+    "Reserves and production distinguished",
+    "Several reasons with Venezuela as example",
+    "Crisp conclusion"
+   ],
+   "narr": {
+    "q": "दूसरा question, GS paper एक से, दस marks का, डेढ़ सौ words. Large hydrocarbon reserves do not automatically translate into high production. Explain with suitable examples.",
+    "decode": "इस question को decode करते हैं। Directive है explain, यानी कारण साफ़ बताने हैं, examples के साथ। Demand है, बड़े reserves हमेशा ज़्यादा production क्यों नहीं देते।",
+    "a": [
+     "Introduction में reserves और production का फ़र्क़ बताइए, reserves बताते हैं कितना oil निकाला जा सकता है, production इस पर टिका है कि उसे निकाला, process और बेचा जा सके। Venezuela के पास सबसे बड़ा proven reserve, लगभग तीन सौ तीन billion barrels है, फिर भी output नहीं बढ़ पाता।",
+     "अब कारण। पहला, crude की quality, Orinoco Oil Belt का heavy और sour oil ख़ास refining माँगता है। दूसरा, जर्जर storage, pipelines और processing units। तीसरा, भारी या गहरे fields के लिए investment और technology। चौथा, sanctions, कमज़ोर governance या कम buyers जैसी policy और market की बाधाएँ।",
+     "Conclusion में कहिए कि reserves सिर्फ़ potential हैं, production नहीं, infrastructure, investment और market access ही geology को output में बदलते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Reserves और production का फ़र्क़ आया या नहीं, कई कारण Venezuela के example के साथ आए या नहीं, और conclusion crisp है या नहीं।"
+   },
+   "word_count": 107
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "courts",
+   "case": false,
+   "q": "Judicial pendency in India is as much a problem of capacity as of case management. Examine, and evaluate the role of measures such as evening courts.",
+   "decode": {
+    "directive": "Examine and evaluate – probe the causes, then judge the worth of a measure",
+    "demands": [
+     "1. Pendency as a capacity problem",
+     "2. Pendency as a case-management problem",
+     "3. Evaluation of evening courts"
+    ],
+    "limiters": "Judicial pendency in India; evening courts",
+    "skeleton": "Intro: scale of pendency → Body: capacity, case management, evening courts – gains and limits → Way forward → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "More than 5.8 crore cases were pending in Indian courts in November 2026. Pendency grows when new cases outnumber disposals, and both too few judges and poor handling of cases feed it."
+    ],
+    [
+     "A capacity problem",
+     "• Over 7,300 posts in the district judiciary were vacant.\n• Staff, courtrooms and digital support lag behind filings.\n• Article 21's right to a speedy trial is weakened when capacity falls short."
+    ],
+    [
+     "A case-management problem",
+     "• Frequent adjournments and procedural delays stretch hearings.\n• Simple and complex cases often wait in the same queue.\n• Data from the National Judicial Data Grid is not fully used to track ageing cases."
+    ],
+    [
+     "Evening courts – an evaluation",
+     "• Gains: idle courtrooms used after hours; working litigants spared a lost day's wage; retired judges add experience; Gujarat tried evening courts for petty cases in 2006.\n• Limits: they cannot fill vacancies; complex cases need long hearings; extra sittings need staff, security and Bar support; judicial control over allocation must be protected."
+    ],
+    [
+     "Way forward",
+     "• Fill vacancies and strengthen subordinate courts.\n• Scientific case classification, limits on adjournments, more use of e-Courts and Lok Adalats.\n• Judge the evening courts pilot by disposal, age of pending cases and litigant feedback before expanding."
+    ],
+    [
+     "Conclusion",
+     "Evening courts can supplement, not replace, deeper reform. Justice speeds up only when capacity and case management improve together."
+    ]
+   ],
+   "check": [
+    "All three demands answered",
+    "Data used – 5.8 crore, 7,300 vacancies",
+    "Balanced evaluation of evening courts",
+    "Measurable way forward"
+   ],
+   "narr": {
+    "q": "तीसरा question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. Judicial pendency in India is as much a problem of capacity as of case management. Examine, and evaluate the role of measures such as evening courts.",
+    "decode": "इस question को decode करते हैं। Directives हैं examine और evaluate, यानी कारणों को गहराई से परखना, फिर एक उपाय की क़ीमत आँकना। तीन demands हैं, capacity की समस्या, case management की समस्या, और evening courts का evaluation।",
+    "a": [
+     "Introduction में scale बताइए, November दो हज़ार छब्बीस में पाँच point आठ करोड़ से ज़्यादा cases pending थे, और pendency तब बढ़ती है जब नए cases निपटाए गए cases से ज़्यादा हों।",
+     "पहली demand, capacity। District judiciary में सात हज़ार तीन सौ से ज़्यादा पद ख़ाली हैं, staff, courtrooms और digital support पीछे हैं, और इससे Article इक्कीस का speedy trial का अधिकार कमज़ोर होता है।",
+     "दूसरी demand, case management। बार बार adjournments और procedural देरी, आसान और मुश्किल cases एक ही कतार में, और National Judicial Data Grid के data का पूरा इस्तेमाल नहीं।",
+     "तीसरी demand, evening courts का evaluation। फ़ायदे, ख़ाली courtrooms का इस्तेमाल, कामकाजी litigants की दिहाड़ी बचती है, retired judges का अनुभव, और Gujarat का दो हज़ार छह का प्रयोग। Limits, vacancies नहीं भरतीं, मुश्किल cases लंबी सुनवाई माँगते हैं, staff और Bar का साथ चाहिए, और allocation पर judicial control बचाना है।",
+     "Way forward में लिखिए, vacancies भरना, cases का scientific classification, adjournments पर सीमा, e Courts और Lok Adalats का ज़्यादा इस्तेमाल, और pilot को disposal और litigant feedback से परखना।",
+     "Conclusion में कहिए कि evening courts गहरे reform की जगह नहीं, साथ हैं, न्याय तभी तेज़ होगा जब capacity और case management दोनों सुधरें।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands आईं या नहीं, data का इस्तेमाल हुआ या नहीं, evening courts का balanced evaluation है या नहीं, और way forward measurable है या नहीं।"
+   },
+   "word_count": 201
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "sampada",
+   "case": false,
+   "q": "Why is cause-specific measurement essential for anaemia control in India? Discuss in the light of recent national survey evidence.",
+   "decode": {
+    "directive": "Discuss – explain why, using evidence, and give a view",
+    "demands": [
+     "1. Why cause-specific measurement matters",
+     "2. Use of recent survey evidence"
+    ],
+    "limiters": "Anaemia control in India; national survey evidence",
+    "skeleton": "Intro: SAMPADA → Body: evidence on causes, what it means for programmes → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The ICMR's SAMPADA survey (2023–2025) measured haemoglobin with venous blood samples from over 2 lakh people, giving a reliable national picture of anaemia."
+    ],
+    [
+     "What the evidence shows",
+     "• About 56% of women of reproductive age are anaemic, but only 27% have both anaemia and iron deficiency.\n• Iron deficiency explains about half of anaemia among women, adolescent girls and children.\n• Vitamin B12 deficiency is common but occurs equally with and without anaemia.\n• Burden varies – from 29% in Keralam to 72% in West Bengal among women."
+    ],
+    [
+     "Why it matters",
+     "• Iron alone cannot treat anaemia from infections, haemoglobin disorders or inflammation.\n• Targeting girls, women and high-burden States improves value for money.\n• Test-and-treat under Anaemia Mukt Bharat needs cause data to work."
+    ],
+    [
+     "Conclusion",
+     "Measuring causes, not just prevalence, turns spending into results. Regular surveys with open data should guide anaemia policy."
+    ]
+   ],
+   "check": [
+    "Survey evidence quoted accurately",
+    "Link from evidence to programme design",
+    "Concise conclusion"
+   ],
+   "narr": {
+    "q": "चौथा question, GS paper दो से, दस marks का, डेढ़ सौ words. Why is cause-specific measurement essential for anaemia control in India? Discuss in the light of recent national survey evidence.",
+    "decode": "इस question को decode करते हैं। Directive है discuss, यानी evidence के साथ कारण समझाना और राय देना। Demand है, anaemia की वजह के हिसाब से measurement क्यों ज़रूरी है, और limiter है recent national survey, यानी SAMPADA।",
+    "a": [
+     "Introduction में SAMPADA का ज़िक्र कीजिए, ICMR का दो हज़ार तेईस से दो हज़ार पच्चीस का survey, दो लाख से ज़्यादा लोगों के venous blood samples से haemoglobin मापा गया।",
+     "अब evidence। Reproductive age की लगभग छप्पन percent महिलाएँ anaemic हैं, पर सिर्फ़ सत्ताईस percent में iron की कमी भी है, iron लगभग आधे मामलों की वजह है, B12 की कमी आम है पर anaemia से जुड़ी नहीं, और States में उनतीस से बहत्तर percent तक फ़र्क़ है।",
+     "फिर बताइए क्यों ज़रूरी है। Iron, infections या haemoglobin disorders से हुए anaemia का इलाज नहीं करता, girls, महिलाओं और ज़्यादा burden वाले States पर focus से पैसा सही लगता है, और Anaemia Mukt Bharat का test and treat, वजह के data से ही चलता है।",
+     "Conclusion में कहिए कि सिर्फ़ prevalence नहीं, वजह मापने से ख़र्च नतीजों में बदलता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Survey का evidence सही आया या नहीं, evidence से programme design तक link बना या नहीं, और conclusion concise है या नहीं।"
+   },
+   "word_count": 129
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "namaste",
+   "case": false,
+   "q": "Despite a statutory ban, deaths in sewers and septic tanks continue in India. Examine the gaps, and suggest how mechanisation and rehabilitation can end the practice.",
+   "decode": {
+    "directive": "Examine and suggest – probe the gaps, then give practical measures",
+    "demands": [
+     "1. Why deaths continue despite the ban",
+     "2. Role of mechanisation",
+     "3. Role of rehabilitation"
+    ],
+    "limiters": "Sewer and septic tank deaths; statutory ban; India",
+    "skeleton": "Intro: legal ban → Body: gaps, mechanisation, rehabilitation, accountability → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The Prohibition of Employment as Manual Scavengers and their Rehabilitation Act, 2013 bans manual scavenging and hazardous cleaning of sewers and septic tanks. Articles 17, 21 and 23 add constitutional protection. Yet workers still die in confined spaces."
+    ],
+    [
+     "The gaps",
+     "• Contractors and local bodies send workers in to save cost and time.\n• Few machines and trained crews in smaller towns.\n• Weak enforcement; offences rarely prosecuted though cognizable and non-bailable.\n• Workers lack identification, safety gear and alternative livelihoods."
+    ],
+    [
+     "Mechanisation",
+     "• The NAMASTE scheme (2023) aims at zero deaths and no direct contact with human waste.\n• Capital subsidy under the Swachhta Udyami Yojana helps workers own machines and vehicles.\n• Emergency Response Sanitation Units with rescue equipment for every city."
+    ],
+    [
+     "Rehabilitation",
+     "• Digital identification – 90,194 workers validated by October 2026 – opens access to welfare.\n• PPE kits, training and health cover under AB-PMJAY.\n• Self-help groups, skills and enterprise support; coverage widened to waste pickers in 2024."
+    ],
+    [
+     "Accountability",
+     "• The Supreme Court in Balram Singh v. Union of India (2023) raised sewer-death compensation to ₹30 lakh.\n• Fix liability on contractors and local bodies; publish death audits."
+    ],
+    [
+     "Conclusion",
+     "Ending sewer deaths needs machines, money and accountability together. Dignity of labour is achieved only when no worker has to enter a sewer."
+    ]
+   ],
+   "check": [
+    "All three demands answered",
+    "Law, scheme and judgment cited",
+    "Concrete measures",
+    "Value-based conclusion"
+   ],
+   "narr": {
+    "q": "पाँचवाँ question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. Despite a statutory ban, deaths in sewers and septic tanks continue in India. Examine the gaps, and suggest how mechanisation and rehabilitation can end the practice.",
+    "decode": "इस question को decode करते हैं। Directives हैं examine और suggest, यानी कमियाँ परखनी हैं और practical उपाय देने हैं। तीन demands हैं, ban के बावजूद मौतें क्यों, mechanisation की भूमिका, और rehabilitation की भूमिका।",
+    "a": [
+     "Introduction में क़ानून बताइए, दो हज़ार तेरह का Act manual scavenging और sewers की hazardous सफ़ाई पर रोक लगाता है, Articles सत्रह, इक्कीस और तेईस भी साथ हैं, फिर भी workers बंद जगहों में मर रहे हैं।",
+     "पहली demand, कमियाँ। Contractors और local bodies पैसा और समय बचाने के लिए workers को अंदर भेजते हैं, छोटे शहरों में machines और trained crews कम हैं, enforcement कमज़ोर है, और workers के पास पहचान, safety gear और दूसरी रोज़ी नहीं।",
+     "दूसरी demand, mechanisation। NAMASTE scheme का लक्ष्य zero deaths है, Swachhta Udyami Yojana से machines के लिए capital subsidy, और हर शहर में Emergency Response Sanitation Units।",
+     "तीसरी demand, rehabilitation। Digital पहचान, October दो हज़ार छब्बीस तक नब्बे हज़ार एक सौ चौरानवे workers validate हुए, PPE kits, training, AB PMJAY का health cover, SHGs और enterprise support, और दो हज़ार चौबीस से waste pickers भी शामिल।",
+     "फिर accountability लिखिए, Balram Singh case में Supreme Court ने compensation तीस लाख रुपये किया, और contractors और local bodies की ज़िम्मेदारी तय होनी चाहिए।",
+     "Conclusion में कहिए कि machines, पैसा और accountability साथ हों, तभी sewer की मौतें रुकेंगी, और dignity of labour तभी है जब किसी को sewer में न उतरना पड़े।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands आईं या नहीं, क़ानून, scheme और judgment का ज़िक्र है या नहीं, उपाय ठोस हैं या नहीं, और conclusion में value है या नहीं।"
+   },
+   "word_count": 197
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "theatre",
+   "case": false,
+   "q": "Theatreisation of the armed forces requires more than restructuring of commands. Discuss the legal and institutional prerequisites for effective joint warfighting in India.",
+   "decode": {
+    "directive": "Discuss – examine the statement and bring out what is needed",
+    "demands": [
+     "1. Why restructuring alone is not enough",
+     "2. Legal prerequisites",
+     "3. Institutional prerequisites"
+    ],
+    "limiters": "Theatreisation; joint warfighting; India",
+    "skeleton": "Intro: theatre commands → Body: limits of restructuring, legal and institutional needs → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "A theatre command places forces of two or more services under one commander for a region or function. India's proposals await approval from the Cabinet Committee on Security."
+    ],
+    [
+     "Why restructuring is not enough",
+     "• New headquarters without a clear chain of command can create parallel authority.\n• The Chief of Defence Staff chairs the Chiefs of Staff Committee but does not command the service chiefs.\n• Scarce assets needed by several theatres may lose flexibility if split by region.\n• The Andaman and Nicobar Command showed authority lagging behind responsibility."
+    ],
+    [
+     "Legal prerequisites",
+     "• A law defining the operational chain of command above theatre commanders.\n• The Inter-Services Organisations Act, 2023 covers discipline and administration; operational authority and inter-theatre allocation need clear rules.\n• Mechanisms to resolve inter-service disputes."
+    ],
+    [
+     "Institutional prerequisites",
+     "• Separate operations from the services' raise-train-sustain role.\n• Joint training, common doctrine and cross-service postings.\n• Keep civilian supremacy over strategic decisions; review the reform in phases."
+    ],
+    [
+     "Lessons",
+     "• The US Goldwater–Nichols Act, 1986 set a clear chain from the President to combatant commanders; India must adapt, not copy."
+    ],
+    [
+     "Conclusion",
+     "Theatreisation succeeds when authority matches accountability, the law is clear and jointness becomes culture, not just structure."
+    ]
+   ],
+   "check": [
+    "All demands covered",
+    "CDS role and 2023 Act used accurately",
+    "Civilian supremacy noted",
+    "Comparative lesson"
+   ],
+   "narr": {
+    "q": "छठा question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. Theatreisation of the armed forces requires more than restructuring of commands. Discuss the legal and institutional prerequisites for effective joint warfighting in India.",
+    "decode": "इस question को decode करते हैं। Directive है discuss, यानी statement को परखना और ज़रूरतें बताना। तीन demands हैं, सिर्फ़ restructuring काफ़ी क्यों नहीं, legal prerequisites, और institutional prerequisites।",
+    "a": [
+     "Introduction में theatre command समझाइए, दो या ज़्यादा services एक commander के नीचे, और India के प्रस्ताव अभी Cabinet Committee on Security की approval के इंतज़ार में हैं।",
+     "पहली demand। साफ़ chain of command के बिना नए headquarters parallel authority बना सकते हैं, CDS, COSC के chairman हैं पर chiefs को command नहीं करते, कम assets region में बँटने से flexibility घटती है, और Andaman and Nicobar Command में authority, ज़िम्मेदारी से पीछे रही।",
+     "दूसरी demand, legal। Theatre commanders के ऊपर operational chain of command तय करने वाला क़ानून, Inter Services Organisations Act दो हज़ार तेईस सिर्फ़ discipline और administration देखता है, और services के बीच झगड़े सुलझाने का mechanism।",
+     "तीसरी demand, institutional। Operations को services के raise, train, sustain role से अलग करना, joint training, common doctrine और cross service postings, civilian supremacy, और चरणों में review।",
+     "फिर lesson लिखिए, US के Goldwater Nichols Act उन्नीस सौ छियासी ने साफ़ chain बनाई, India को copy नहीं, adapt करना है।",
+     "Conclusion में कहिए कि theatreisation तब सफल है जब authority और accountability मेल खाएँ, क़ानून साफ़ हो और jointness culture बने।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। सारी demands आईं या नहीं, CDS और दो हज़ार तेईस Act सही लिखे या नहीं, civilian supremacy है या नहीं, और comparative lesson है या नहीं।"
+   },
+   "word_count": 177
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "jobs",
+   "case": false,
+   "q": "Explain why rapid GDP growth in India has not been matched by employment growth. Suggest measures for employment-intensive growth.",
+   "decode": {
+    "directive": "Explain and suggest – give reasons, then measures",
+    "demands": [
+     "1. Reasons for slow job growth",
+     "2. Measures for employment-intensive growth"
+    ],
+    "limiters": "India; GDP growth vs employment",
+    "skeleton": "Intro: 7.9% growth → Body: reasons, measures → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "India's GDP grew 7.9% in July–September 2026, above the RBI's projection, but employment has not kept pace."
+    ],
+    [
+     "Reasons",
+     "• Capital-intensive growth: electronics exports rose 70% but support only about 25 lakh jobs.\n• Slow labour-intensive exports: textiles and apparel, employing about 4.5 crore people, grew 2.4%; apparel fell 6.2%.\n• Mechanised construction and fewer days under the rural jobs scheme.\n• Agriculture still employs 41.7% of workers but grew only 2.1%."
+    ],
+    [
+     "Measures",
+     "• Extend PLI to garments, footwear, leather and toys.\n• Easier credit and faster payments for MSMEs.\n• Labour-heavy public works – housing, rural roads, water.\n• Skills linked to industry needs."
+    ],
+    [
+     "Conclusion",
+     "India must move from growth-led to employment-led growth, where output and jobs rise together."
+    ]
+   ],
+   "check": [
+    "Reasons backed by data",
+    "Practical measures",
+    "Clear conclusion"
+   ],
+   "narr": {
+    "q": "सातवाँ question, GS paper तीन से, दस marks का, डेढ़ सौ words. Explain why rapid GDP growth in India has not been matched by employment growth. Suggest measures for employment-intensive growth.",
+    "decode": "इस question को decode करते हैं। Directives हैं explain और suggest, यानी पहले कारण, फिर उपाय। दो demands हैं, jobs धीरे क्यों बढ़ रही हैं, और employment intensive growth के उपाय।",
+    "a": [
+     "Introduction में बताइए कि July से September दो हज़ार छब्बीस में GDP सात point नौ percent बढ़ी, RBI के अनुमान से ज़्यादा, पर jobs पीछे रहीं।",
+     "अब कारण। Capital intensive growth, electronics exports सत्तर percent बढ़े पर लगभग पच्चीस लाख jobs, textiles और apparel में चार point पाँच करोड़ लोग पर exports सिर्फ़ दो point चार percent बढ़े, construction में machines, और agriculture में इकतालीस point सात percent workers पर growth सिर्फ़ दो point एक percent।",
+     "फिर उपाय, garments, footwear, leather और toys तक PLI, MSMEs को आसान credit और जल्दी payment, housing, rural roads और पानी जैसे ज़्यादा jobs वाले public works, और industry से जुड़े skills।",
+     "Conclusion में कहिए कि India को growth led से employment led growth की ओर बढ़ना है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। कारण data के साथ आए या नहीं, उपाय practical हैं या नहीं, और conclusion साफ़ है या नहीं।"
+   },
+   "word_count": 114
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "msp",
+   "case": false,
+   "q": "Should Minimum Support Price be fixed on C2 cost rather than A2 + FL? Examine the implications for farmers and public finances.",
+   "decode": {
+    "directive": "Examine – weigh both sides and give a view",
+    "demands": [
+     "1. Difference between A2 + FL and C2",
+     "2. Implications for farmers",
+     "3. Implications for public finances"
+    ],
+    "limiters": "MSP; C2 vs A2 + FL",
+    "skeleton": "Intro: current rule → Body: cost concepts, farmers, fisc → Balanced view"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Since 2018–19, MSP is fixed at least at 1.5 times the A2 + FL cost. Farmer groups seek the same margin on C2."
+    ],
+    [
+     "Cost concepts",
+     "• A2: paid-out costs such as seed, fertiliser and hired labour.\n• A2 + FL: adds unpaid family labour.\n• C2: further adds rent on owned land and interest on owned capital, so it is higher."
+    ],
+    [
+     "For farmers",
+     "• Higher MSP would raise incomes and cover the full cost of owning land and capital.\n• But MSP helps only where procurement happens; most farmers and crops gain little."
+    ],
+    [
+     "For public finances",
+     "• Costlier procurement and stocks raise the food subsidy.\n• Higher prices may distort cropping towards procured crops and fuel inflation."
+    ],
+    [
+     "Conclusion",
+     "A C2 basis is fairer on paper but costly in practice. Wider procurement reach, price deficiency payments and lower input costs may help farmers more sustainably."
+    ]
+   ],
+   "check": [
+    "Cost concepts explained correctly",
+    "Both sides – farmers and fisc",
+    "Balanced, reasoned view"
+   ],
+   "narr": {
+    "q": "आठवाँ question, GS paper तीन से, दस marks का, डेढ़ सौ words. Should Minimum Support Price be fixed on C2 cost rather than A2 plus FL? Examine the implications for farmers and public finances.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी दोनों पक्ष तौलकर राय देना। तीन demands हैं, A2 plus FL और C2 का फ़र्क़, किसानों पर असर, और public finances पर असर।",
+    "a": [
+     "Introduction में मौजूदा नियम बताइए, दो हज़ार अठारह से उन्नीस से MSP कम से कम A2 plus FL cost का डेढ़ गुना है, और किसान यही margin C2 पर माँगते हैं।",
+     "फिर cost concepts। A2 में बीज, खाद और मज़दूरी जैसे paid out costs, A2 plus FL में परिवार की बिना वेतन की मेहनत भी, और C2 में अपनी ज़मीन का rent और अपनी capital का interest भी, इसलिए यह ज़्यादा है।",
+     "किसानों के लिए, ऊँचा MSP आमदनी बढ़ाएगा, पर फ़ायदा वहीं होगा जहाँ ख़रीद होती है, ज़्यादातर किसान और फसलें इससे बाहर हैं।",
+     "Public finances के लिए, महँगी ख़रीद और stocks से food subsidy बढ़ेगी, और ऊँचे दाम cropping pattern बिगाड़ सकते हैं और महँगाई बढ़ा सकते हैं।",
+     "Conclusion में balanced राय दीजिए, C2 काग़ज़ पर ज़्यादा fair है पर महँगा है, ख़रीद की पहुँच बढ़ाना, price deficiency payments और input cost घटाना ज़्यादा टिकाऊ रास्ते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Cost concepts सही समझाए या नहीं, किसान और fisc दोनों पक्ष आए या नहीं, और राय balanced है या नहीं।"
+   },
+   "word_count": 129
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "topic": "ethics_theory",
+   "case": false,
+   "q": "What do you understand by 'stewardship' in public service? Illustrate with an example from the management of public heritage.",
+   "decode": {
+    "directive": "Explain and illustrate – define the term, then show it in practice",
+    "demands": [
+     "1. Meaning of stewardship in public service",
+     "2. Example from heritage management"
+    ],
+    "limiters": "Public service; public heritage",
+    "skeleton": "Intro: definition → Body: features, heritage example → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Stewardship means holding a resource in trust for others – including future generations – and managing it responsibly rather than as one's own."
+    ],
+    [
+     "Features",
+     "• Trusteeship: public assets belong to citizens, not officials.\n• Long-term view: decisions weigh the needs of future generations.\n• Accountability and transparency in how assets are used."
+    ],
+    [
+     "Heritage example",
+     "• Under the Heritage PPP policy, private partners may run visitor facilities, but conservation stays with the government.\n• A steward officer welcomes better services yet refuses any work that harms a monument's authenticity, and keeps contracts transparent."
+    ],
+    [
+     "Conclusion",
+     "Stewardship turns public office into a trust: assets are improved for today and protected for tomorrow."
+    ]
+   ],
+   "check": [
+    "Clear definition",
+    "Features of the value",
+    "Apt heritage example"
+   ],
+   "narr": {
+    "q": "नौवाँ question, GS paper चार से, दस marks का, डेढ़ सौ words. What do you understand by stewardship in public service? Illustrate with an example from the management of public heritage.",
+    "decode": "इस question को decode करते हैं। Directives हैं explain और illustrate, यानी term की परिभाषा, फिर व्यवहार में example। दो demands हैं, stewardship का मतलब, और heritage management से example।",
+    "a": [
+     "Introduction में परिभाषा दीजिए, stewardship का मतलब है किसी resource को दूसरों के लिए, आने वाली पीढ़ियों के लिए भी, भरोसे में रखना और ज़िम्मेदारी से संभालना।",
+     "फिर features, public assets नागरिकों के हैं, अधिकारियों के नहीं, फ़ैसलों में लंबी सोच, और इस्तेमाल में accountability और transparency।",
+     "अब heritage example। Heritage PPP policy में private partners visitor facilities चला सकते हैं, पर conservation सरकार के पास है। एक steward officer बेहतर services का स्वागत करता है, पर monument की authenticity को नुक़सान पहुँचाने वाला काम मना करता है, और contracts transparent रखता है।",
+     "Conclusion में कहिए कि stewardship, public office को एक trust बना देती है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। परिभाषा साफ़ है या नहीं, value के features आए या नहीं, और heritage का example सटीक है या नहीं।"
+   },
+   "word_count": 98
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "topic": "ethics_case",
+   "case": true,
+   "q": "Mr. Arun is the executive engineer of a municipal corporation. A sewer line in a crowded market is blocked before a festival. The contractor says the suction machine has broken down and proposes sending three workers into the manhole at night to clear it quickly. The workers agree because they need the daily wage. The commissioner wants the line cleared by morning, and traders are pressing for action. Arun knows that such work without machines and safety gear is banned and has cost lives elsewhere. The nearest city with a working machine is four hours away, and hiring it will exceed his budget for the month.\n(a) What are the ethical issues involved in this case?\n(b) What course of action should Arun take, and why?",
+   "decode": {
+    "directive": "Case study – identify the issues, weigh the options, then give a reasoned course of action",
+    "demands": [
+     "(a) Ethical issues and stakeholders",
+     "(b) Course of action with reasons"
+    ],
+    "limiters": "Arun's role; the ban; the deadline; the budget",
+    "skeleton": "Intro: the dilemma → Body: issues, options, course of action → Conclusion: values shown"
+   },
+   "answer": [
+    [
+     "The dilemma",
+     "Arun must choose between meeting a deadline under pressure and protecting the lives and dignity of workers, as the law demands."
+    ],
+    [
+     "(a) Ethical issues",
+     "• Right to life and dignity of workers versus speed and convenience.\n• Rule of law: manual entry without safety is banned.\n• Consent under economic compulsion is not free consent.\n• Accountability to superiors and the public, and integrity under pressure.\nStakeholders: workers and families, traders, citizens, the commissioner, the contractor."
+    ],
+    [
+     "Options",
+     "• Allow manual entry: quick, but illegal and life-threatening.\n• Leave the line blocked: safe, but harms public health and trade.\n• Hire the machine from the other city and manage the delay: lawful and safe, though costly and slower."
+    ],
+    [
+     "(b) Course of action",
+     "• Refuse manual entry in writing and explain the legal bar to the commissioner.\n• Arrange the machine from the nearby city at once; seek emergency funds or reallocate the budget.\n• Use temporary measures – diversion and barricading – to limit inconvenience.\n• Pay the workers for the day so they do not lose wages.\n• Hold the contractor to account for the faulty machine and plan backup equipment."
+    ],
+    [
+     "Conclusion",
+     "Arun shows courage, compassion and respect for law: no deadline is worth a worker's life."
+    ]
+   ],
+   "check": [
+    "Both parts answered",
+    "Values named – dignity, rule of law, compassion, integrity",
+    "Options weighed",
+    "Practical, lawful course"
+   ],
+   "narr": {
+    "q": "दसवाँ question, GS paper चार से, case study, बीस marks का, दो सौ पचास words. Mr. Arun is the executive engineer of a municipal corporation. A sewer line in a crowded market is blocked before a festival. The contractor says the suction machine has broken down and proposes sending three workers into the manhole at night to clear it quickly. The workers agree because they need the daily wage. The commissioner wants the line cleared by morning, and traders are pressing for action. Arun knows that such work without machines and safety gear is banned and has cost lives elsewhere. The nearest city with a working machine is four hours away, and hiring it will exceed his budget for the month. Part a, What are the ethical issues involved in this case? Part b, What course of action should Arun take, and why?",
+    "decode": "इस case को decode करते हैं। यह case study है, यानी ethical issues पहचानने हैं, options तौलने हैं, और reasons के साथ course of action देना है। Part a में issues और stakeholders हैं, और part b में course of action।",
+    "a": [
+     "सबसे पहले dilemma है। अरुण को दबाव में deadline पूरी करने और workers की जान और dignity बचाने के बीच चुनना है, जैसा क़ानून माँगता है।",
+     "Part a में issues हैं, workers का जीने का अधिकार और dignity बनाम speed, rule of law क्योंकि बिना safety के अंदर उतरना banned है, मजबूरी में दी गई सहमति असली सहमति नहीं, और दबाव में integrity। Stakeholders हैं workers और उनके परिवार, traders, नागरिक, commissioner और contractor।",
+     "फिर options तौलिए, workers को उतारना जल्दी है पर ग़ैरक़ानूनी और जानलेवा, line बंद छोड़ना सुरक्षित है पर public health और व्यापार को नुक़सान, और दूसरे शहर से machine मँगाना क़ानूनी और सुरक्षित है, भले महँगा और धीमा।",
+     "Part b में course of action। अरुण लिखकर manual entry मना करें और commissioner को क़ानूनी रोक समझाएँ, दूसरे शहर से तुरंत machine मँगाएँ, emergency funds माँगें या budget बदलें, diversion और barricading से असुविधा घटाएँ, workers को दिन की मज़दूरी दें, और ख़राब machine के लिए contractor की ज़िम्मेदारी तय करें।",
+     "Conclusion में कहिए कि अरुण courage, compassion और क़ानून के प्रति सम्मान दिखाते हैं, कोई deadline किसी worker की जान से बड़ी नहीं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों parts आए या नहीं, dignity, rule of law, compassion और integrity जैसी values नाम से आईं या नहीं, options तौले गए या नहीं, और course practical और क़ानूनी है या नहीं।"
+   },
+   "word_count": 184
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "q": "Temple inscriptions are as much a source of economic and administrative history as of religious history. Discuss with reference to South Indian temples.",
+   "case": false,
+   "topic": "tirumala"
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "q": "Large hydrocarbon reserves do not automatically translate into high production. Explain with suitable examples.",
+   "case": false,
+   "topic": "venezuela"
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "Judicial pendency in India is as much a problem of capacity as of case management. Examine, and evaluate the role of measures such as evening courts.",
+   "case": false,
+   "topic": "courts"
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "Why is cause-specific measurement essential for anaemia control in India? Discuss in the light of recent national survey evidence.",
+   "case": false,
+   "topic": "sampada"
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "Despite a statutory ban, deaths in sewers and septic tanks continue in India. Examine the gaps, and suggest how mechanisation and rehabilitation can end the practice.",
+   "case": false,
+   "topic": "namaste"
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "Theatreisation of the armed forces requires more than restructuring of commands. Discuss the legal and institutional prerequisites for effective joint warfighting in India.",
+   "case": false,
+   "topic": "theatre"
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "Explain why rapid GDP growth in India has not been matched by employment growth. Suggest measures for employment-intensive growth.",
+   "case": false,
+   "topic": "jobs"
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "Should Minimum Support Price be fixed on C2 cost rather than A2 + FL? Examine the implications for farmers and public finances.",
+   "case": false,
+   "topic": "msp"
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "q": "What do you understand by 'stewardship' in public service? Illustrate with an example from the management of public heritage.",
+   "case": false,
+   "topic": "ethics_theory"
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "q": "Mr. Arun is the executive engineer of a municipal corporation. A sewer line in a crowded market is blocked before a festival. The contractor says the suction machine has broken down and proposes sending three workers into the manhole at night to clear it quickly. The workers agree because they need the daily wage. The commissioner wants the line cleared by morning, and traders are pressing for action. Arun knows that such work without machines and safety gear is banned and has cost lives elsewhere. The nearest city with a working machine is four hours away, and hiring it will exceed his budget for the month.\n(a) What are the ethical issues involved in this case?\n(b) What course of action should Arun take, and why?",
+   "case": true,
+   "topic": "ethics_case"
+  }
+ ]
+}
