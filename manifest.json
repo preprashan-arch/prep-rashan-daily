@@ -9516,12 +9516,14 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "82ac5f2cd204fceb1dcf7d267aca3346",
-    "why": [
+    "why": [],
+    "checked": "2026-12-11T22:45+05:30",
+    "reviewed": "Listened to the source Explanations video 2316–2325 s: 'चारों statements सही' ends 2320.2, 'दो हज़ार चौबीस…' starts ~2320.6; its highlight starts 2319.0 – a real 1.6 s lead on this ONE line (under the T3 fail rule: ≥2 lines >1 s or one >2 s); the 2.2 s figure came from the recogniser writing '2024' ",
+    "fails_before": [
      "T3 highlights vs voice off by up to 2.2s inside the clip"
-    ],
-    "checked": "2026-12-11T22:26+05:30"
+    ]
    }
   },
   {
