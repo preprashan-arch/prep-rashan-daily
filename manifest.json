@@ -4244,14 +4244,16 @@
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/Daily_Current_Affairs_-_Rashan_10_December_2026_PPT_Video_Hindi_Captions.srt",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/thumb_ppt.jpg",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "dad0bbfb5c45ba0e9b15efe1ddf943eb",
-    "why": [
+    "why": [],
+    "checked": "2026-12-11T19:00+05:30",
+    "reviewed": "listened (audio/diagnosis.txt 19:10, MD order #5): 2418–2438 s and 2478–2494 s – every failing line is spoken at its slide time (faster-whisper small en+hi); 'ten' = the 10 marks printed as '(Answer in 150 words) 10' on every FQ-Mains slide",
+    "fails_before": [
      "T0 MISSING voice 2424.9s: \"Council more than the will of the wider membership. Discuss.\" (heard 12%)",
      "T0 MISSING voice 2428.8s: \"Answer in one hundred fifty words ten ग्यारहवाँ topic, International r\" (heard 11%)",
      "T0 MISSING voice 2482.4s: \"It sits beside India limited peace framework for the रूस, यूक्रेन war:\" (heard 10%)"
-    ],
-    "checked": "2026-12-11T18:12+05:30"
+    ]
    }
   },
   {
