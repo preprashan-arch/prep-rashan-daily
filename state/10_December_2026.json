@@ -325,7 +325,9 @@
    "id": "17979311973168871",
    "url": "https://www.instagram.com/reel/Dgz-dCEMW6B/",
    "time": "2026-12-11T20:16+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "ci1112-yo-14": {
    "status": "done",
