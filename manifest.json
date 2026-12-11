@@ -3943,7 +3943,16 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "574e82e2d64f9ab13202b5f7cb776e74",
+    "why": [
+     "T2 Q55: the clip does not open with \"Question number 55\" (heard: \"1. 2 and 4 only.\")",
+     "T3 highlights vs voice off by up to 2.2s inside the clip"
+    ],
+    "checked": "2026-12-11T19:58+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -7645,7 +7654,13 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "d4c0f9ca6161497f7ae3fcbe8425dabf",
+    "why": [],
+    "checked": "2026-12-11T19:58+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -7715,7 +7730,20 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "de1ff0112e7d732b58750b151e359fcf",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Economy\" – heard \"contractor\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Hierarchy\" – heard \"which\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-11T19:58+05:30",
+    "names": [
+     "Economy",
+     "Hierarchy"
+    ]
+   }
   },
   {
    "platform": "instagram",
