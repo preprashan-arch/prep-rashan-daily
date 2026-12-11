@@ -3681,7 +3681,13 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "06b4744db4cc87b73914e86e44d68c57",
+    "why": [],
+    "checked": "2026-12-11T19:35+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -6499,7 +6505,20 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "5e928e9be2343c139b777c94abc23477",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Angel\" – heard \"answer\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Falls\" – heard \"flat\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-11T19:35+05:30",
+    "names": [
+     "Angel",
+     "Falls"
+    ]
+   }
   },
   {
    "platform": "youtube",
@@ -6569,7 +6588,13 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "42c11689a601bbaec93064a5a959cfe4",
+    "why": [],
+    "checked": "2026-12-11T19:35+05:30"
+   }
   },
   {
    "platform": "instagram",
