@@ -667,9 +667,9 @@
    "media": [
     "set_1112_4q_Q55-Q57_in_S_V_B1.mp4"
    ],
-   "length": 103.6,
+   "length": 101.4,
    "clip_at": [
-    2160.4,
+    2162.6,
     2260.43
    ],
    "kind": "clip",
@@ -693,16 +693,16 @@
    "morning": "2026-12-11",
    "q_spans": [
     [
-     0.05,
-     30.98
+     0.0,
+     28.78
     ],
     [
-     30.98,
-     64.18
+     28.78,
+     61.98
     ],
     [
-     64.18,
-     100.03
+     61.98,
+     97.83
     ]
    ],
    "day": 1,
@@ -714,8 +714,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/set_1112_4q_Q55-Q57_in_S_V_B1.mp4"
      ],
-     "md5": "4c0b278e1df8c008b59a69f6509d4a10",
-     "size": 4105456,
+     "md5": "3eb6fe74d26c649aaa92bd2b0d52396c",
+     "size": 3981701,
      "name": "set_1112_4q_Q55-Q57_in_S_V_B1.mp4"
     }
    ],
@@ -731,9 +731,9 @@
    "media": [
     "set_1112_4q_Q55-Q57_in_S_V_B1.mp4"
    ],
-   "length": 103.6,
+   "length": 101.4,
    "clip_at": [
-    2160.4,
+    2162.6,
     2260.43
    ],
    "kind": "clip",
@@ -757,16 +757,16 @@
    "morning": "2026-12-11",
    "q_spans": [
     [
-     0.05,
-     30.98
+     0.0,
+     28.78
     ],
     [
-     30.98,
-     64.18
+     28.78,
+     61.98
     ],
     [
-     64.18,
-     100.03
+     61.98,
+     97.83
     ]
    ],
    "day": 1,
@@ -778,8 +778,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/set_1112_4q_Q55-Q57_in_S_V_B1.mp4"
      ],
-     "md5": "4c0b278e1df8c008b59a69f6509d4a10",
-     "size": 4105456,
+     "md5": "3eb6fe74d26c649aaa92bd2b0d52396c",
+     "size": 3981701,
      "name": "set_1112_4q_Q55-Q57_in_S_V_B1.mp4"
     }
    ],
@@ -880,10 +880,10 @@
    "media": [
     "set_1112_5q_Q13-Q15_in_S_V_B1.mp4"
    ],
-   "length": 130.0,
+   "length": 131.2,
    "clip_at": [
     501.03,
-    627.46
+    628.66
    ],
    "kind": "clip",
    "tag": "pair",
@@ -906,7 +906,7 @@
    "morning": "2026-12-11",
    "q_spans": [
     [
-     0.05,
+     0.0,
      34.69
     ],
     [
@@ -915,7 +915,7 @@
     ],
     [
      69.72,
-     126.43
+     127.63
     ]
    ],
    "day": 1,
@@ -927,22 +927,14 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/set_1112_5q_Q13-Q15_in_S_V_B1.mp4"
      ],
-     "md5": "c9e99af920b387fc5b23a4d323e5c609",
-     "size": 5379867,
+     "md5": "13f07846db76415260863b3e1445403a",
+     "size": 5416061,
      "name": "set_1112_5q_Q13-Q15_in_S_V_B1.mp4"
     }
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-5q_cover_B1.jpg",
-   "preban": true,
-   "sync": {
-    "result": "FAIL",
-    "md5": "c9e99af920b387fc5b23a4d323e5c609",
-    "why": [
-     "T2 Q15: the clip ends 0.5s before the voice finishes \"Option D, one. two and three.\""
-    ],
-    "checked": "2026-12-11T20:17+05:30"
-   }
+   "preban": true
   },
   {
    "platform": "facebook",
@@ -952,10 +944,10 @@
    "media": [
     "set_1112_5q_Q13-Q15_in_S_V_B1.mp4"
    ],
-   "length": 130.0,
+   "length": 131.2,
    "clip_at": [
     501.03,
-    627.46
+    628.66
    ],
    "kind": "clip",
    "tag": "pair",
@@ -978,7 +970,7 @@
    "morning": "2026-12-11",
    "q_spans": [
     [
-     0.05,
+     0.0,
      34.69
     ],
     [
@@ -987,7 +979,7 @@
     ],
     [
      69.72,
-     126.43
+     127.63
     ]
    ],
    "day": 1,
@@ -999,21 +991,13 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/set_1112_5q_Q13-Q15_in_S_V_B1.mp4"
      ],
-     "md5": "c9e99af920b387fc5b23a4d323e5c609",
-     "size": 5379867,
+     "md5": "13f07846db76415260863b3e1445403a",
+     "size": 5416061,
      "name": "set_1112_5q_Q13-Q15_in_S_V_B1.mp4"
     }
    ],
    "v51": true,
-   "preban": true,
-   "sync": {
-    "result": "FAIL",
-    "md5": "c9e99af920b387fc5b23a4d323e5c609",
-    "why": [
-     "T2 Q15: the clip ends 0.5s before the voice finishes \"Option D, one. two and three.\""
-    ],
-    "checked": "2026-12-11T20:17+05:30"
-   }
+   "preban": true
   },
   {
    "day": 1,
@@ -3903,9 +3887,9 @@
    "media": [
     "pa1112-in-4q_yt_B1.mp4"
    ],
-   "length": 103.6,
+   "length": 101.4,
    "clip_at": [
-    2160.4,
+    2162.6,
     2260.43
    ],
    "kind": "clip",
@@ -3929,16 +3913,16 @@
    "morning": "2026-12-11",
    "q_spans": [
     [
-     0.05,
-     30.98
+     0.0,
+     28.78
     ],
     [
-     30.98,
-     64.18
+     28.78,
+     61.98
     ],
     [
-     64.18,
-     100.03
+     61.98,
+     97.83
     ]
    ],
    "day": 1,
@@ -3949,8 +3933,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-4q_yt_B1.mp4"
      ],
-     "md5": "574e82e2d64f9ab13202b5f7cb776e74",
-     "size": 4113706,
+     "md5": "272b1c750b37beebb074a49cd5d0c0da",
+     "size": 3986896,
      "name": "pa1112-in-4q_yt_B1.mp4"
     }
    ],
@@ -3971,16 +3955,7 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true,
-   "sync": {
-    "result": "FAIL",
-    "md5": "574e82e2d64f9ab13202b5f7cb776e74",
-    "why": [
-     "T2 Q55: the clip does not open with \"Question number 55\" (heard: \"1. 2 and 4 only.\")",
-     "T3 highlights vs voice off by up to 2.2s inside the clip"
-    ],
-    "checked": "2026-12-11T19:58+05:30"
-   }
+   "preban": true
   },
   {
    "platform": "youtube",
@@ -4032,10 +4007,10 @@
    "media": [
     "pa1112-in-5q_yt_B1.mp4"
    ],
-   "length": 130.0,
+   "length": 131.2,
    "clip_at": [
     501.03,
-    627.46
+    628.66
    ],
    "kind": "clip",
    "tag": "pair",
@@ -4058,7 +4033,7 @@
    "morning": "2026-12-11",
    "q_spans": [
     [
-     0.05,
+     0.0,
      34.69
     ],
     [
@@ -4067,7 +4042,7 @@
     ],
     [
      69.72,
-     126.43
+     127.63
     ]
    ],
    "day": 1,
@@ -4078,8 +4053,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-5q_yt_B1.mp4"
      ],
-     "md5": "5f67f91a6f5a42df151ce7d267fdb346",
-     "size": 5386298,
+     "md5": "99f66cb3cd954986665993883cf5722a",
+     "size": 5427640,
      "name": "pa1112-in-5q_yt_B1.mp4"
     }
    ],
@@ -4100,15 +4075,7 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true,
-   "sync": {
-    "result": "FAIL",
-    "md5": "5f67f91a6f5a42df151ce7d267fdb346",
-    "why": [
-     "T2 Q15: the clip ends 0.5s before the voice finishes \"Option D, one. two and three.\""
-    ],
-    "checked": "2026-12-11T20:17+05:30"
-   }
+   "preban": true
   },
   {
    "platform": "youtube",
@@ -5662,12 +5629,12 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 7.5,
-   "length": 175.1,
+   "length": 129.8,
    "page": 3,
    "summary": "Krishnadevaraya was the Vijayanagara emperor named in the records; Annamacharya was the fifteenth-century poet-composer.",
    "clip_at": [
     82.85,
-    246.35
+    201.11
    ],
    "media": [
     "pa1112-in-1c_B1.mp4"
@@ -5677,8 +5644,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-1c_B1.mp4"
      ],
-     "md5": "1783df8761c7a14bf27f3e2fdcd393be",
-     "size": 6626993,
+     "md5": "ad7d00fd8efd5f1604c1bccec3ecf026",
+     "size": 4619729,
      "name": "pa1112-in-1c_B1.mp4"
     }
    ],
@@ -5838,12 +5805,12 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 7.5,
-   "length": 175.1,
+   "length": 129.8,
    "page": 3,
    "summary": "Krishnadevaraya was the Vijayanagara emperor named in the records; Annamacharya was the fifteenth-century poet-composer.",
    "clip_at": [
     82.85,
-    246.35
+    201.11
    ],
    "media": [
     "pa1112-in-1c_B1.mp4"
@@ -5853,8 +5820,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-1c_B1.mp4"
      ],
-     "md5": "1783df8761c7a14bf27f3e2fdcd393be",
-     "size": 6626993,
+     "md5": "ad7d00fd8efd5f1604c1bccec3ecf026",
+     "size": 4619729,
      "name": "pa1112-in-1c_B1.mp4"
     }
    ],
@@ -6061,12 +6028,12 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 7.5,
-   "length": 175.1,
+   "length": 129.8,
    "page": 3,
    "summary": "Krishnadevaraya was the Vijayanagara emperor named in the records; Annamacharya was the fifteenth-century poet-composer.",
    "clip_at": [
     82.85,
-    246.35
+    201.11
    ],
    "media": [
     "pa1112-in-1c_yt_B1_916.mp4"
@@ -6076,8 +6043,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-1c_yt_B1_916.mp4"
      ],
-     "md5": "2c352be1fcdea025650e0353aad51d3b",
-     "size": 6964168,
+     "md5": "2ccde74b707e7e34e492449c5f973b7b",
+     "size": 4888472,
      "name": "pa1112-in-1c_yt_B1_916.mp4"
     }
    ],
@@ -6102,19 +6069,7 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ],
-   "sync": {
-    "result": "PASS",
-    "md5": "2c352be1fcdea025650e0353aad51d3b",
-    "why": [],
-    "checked": "2026-12-11T19:41+05:30",
-    "reviewed": "listened (faster-whisper small en + both GPU recognisers): '… kingdom of a Chalukya, b Chandela, c Rashtrakuta …' heard as 'a Chalukya Beach, Andela, C. Rashtrakuta' – the letter b runs into 'Ch-andela' (Bee-Chandela → 'Beach Andela'); the name is spoken whole",
-    "fails_before": [
-     "T5 ROBOTIC – name heard wrongly: \"Chandela\" – heard \"andela\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
-     "T5 ROBOTIC – name heard wrongly: \"Kalyaana\" – heard \"kalyan\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
-     "T5 ROBOTIC – name heard wrongly: \"Mains\" – heard \"mainz\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ]
-   }
+   ]
   },
   {
    "platform": "instagram",
@@ -6204,12 +6159,12 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 9.5,
-   "length": 175.1,
+   "length": 143.6,
    "page": 5,
    "summary": "Venezuela borders Colombia to the west and south-west, Brazil to the south and Guyana to the east.",
    "clip_at": [
     276.16,
-    439.66
+    408.21
    ],
    "media": [
     "pa1112-in-2c_B1.mp4"
@@ -6219,8 +6174,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-2c_B1.mp4"
      ],
-     "md5": "2686bce2fb1646ab7bcc1b001d2bc80c",
-     "size": 6457421,
+     "md5": "5f686a0fa779698dee9ea9833fa7b052",
+     "size": 4917222,
      "name": "pa1112-in-2c_B1.mp4"
     }
    ],
@@ -6380,12 +6335,12 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 9.5,
-   "length": 175.1,
+   "length": 143.6,
    "page": 5,
    "summary": "Venezuela borders Colombia to the west and south-west, Brazil to the south and Guyana to the east.",
    "clip_at": [
     276.16,
-    439.66
+    408.21
    ],
    "media": [
     "pa1112-in-2c_B1.mp4"
@@ -6395,8 +6350,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-2c_B1.mp4"
      ],
-     "md5": "2686bce2fb1646ab7bcc1b001d2bc80c",
-     "size": 6457421,
+     "md5": "5f686a0fa779698dee9ea9833fa7b052",
+     "size": 4917222,
      "name": "pa1112-in-2c_B1.mp4"
     }
    ],
@@ -6608,12 +6563,12 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 9.5,
-   "length": 175.1,
+   "length": 143.6,
    "page": 5,
    "summary": "Venezuela borders Colombia to the west and south-west, Brazil to the south and Guyana to the east.",
    "clip_at": [
     276.16,
-    439.66
+    408.21
    ],
    "media": [
     "pa1112-in-2c_yt_B1_916.mp4"
@@ -6623,8 +6578,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-2c_yt_B1_916.mp4"
      ],
-     "md5": "42c11689a601bbaec93064a5a959cfe4",
-     "size": 6784709,
+     "md5": "9fd60685aec6558ff09dacd59c311f0d",
+     "size": 5216026,
      "name": "pa1112-in-2c_yt_B1_916.mp4"
     }
    ],
@@ -6649,13 +6604,7 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ],
-   "sync": {
-    "result": "PASS",
-    "md5": "42c11689a601bbaec93064a5a959cfe4",
-    "why": [],
-    "checked": "2026-12-11T19:35+05:30"
-   }
+   ]
   },
   {
    "platform": "instagram",
@@ -6751,12 +6700,12 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 11.5,
-   "length": 175.1,
+   "length": 151.9,
    "page": 9,
    "summary": "The pilot covers Delhi, Bihar and Andhra Pradesh, and pendency crossed 5.8 crore in November 2026.",
    "clip_at": [
     746.79,
-    910.29
+    887.17
    ],
    "media": [
     "pa1112-in-3c_B1.mp4"
@@ -6766,30 +6715,15 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-3c_B1.mp4"
      ],
-     "md5": "77018ffc0b9e02999e1f979b03e95f61",
-     "size": 6280952,
+     "md5": "033a2f04706f0af2c3e8bb1a798363ab",
+     "size": 5424141,
      "name": "pa1112-in-3c_B1.mp4"
     }
    ],
    "cover": "pa1112-in-3c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-3c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-II MCQ: Evening Courts\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – Evening Courts | 10 December 2026\nThe concept behind the 10 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 9.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS2",
-   "next_tag": "Next Question Tests your Knowledge on Ethics in today's news at 12 PM",
-   "sync": {
-    "result": "FAIL",
-    "md5": "77018ffc0b9e02999e1f979b03e95f61",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Against\" – heard \"gains\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
-     "T5 ROBOTIC – name heard wrongly: \"Count\" – heard \"court\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
-     "T5 ROBOTIC – name heard wrongly: \"Extra\" – heard \"teasra\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-11T19:52+05:30",
-    "names": [
-     "Against",
-     "Count",
-     "Extra"
-    ]
-   }
+   "next_tag": "Next Question Tests your Knowledge on Ethics in today's news at 12 PM"
   },
   {
    "platform": "facebook",
@@ -6948,12 +6882,12 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 11.5,
-   "length": 175.1,
+   "length": 151.9,
    "page": 9,
    "summary": "The pilot covers Delhi, Bihar and Andhra Pradesh, and pendency crossed 5.8 crore in November 2026.",
    "clip_at": [
     746.79,
-    910.29
+    887.17
    ],
    "media": [
     "pa1112-in-3c_B1.mp4"
@@ -6963,29 +6897,14 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-3c_B1.mp4"
      ],
-     "md5": "77018ffc0b9e02999e1f979b03e95f61",
-     "size": 6280952,
+     "md5": "033a2f04706f0af2c3e8bb1a798363ab",
+     "size": 5424141,
      "name": "pa1112-in-3c_B1.mp4"
     }
    ],
    "caption": "💡 The concept behind the GS-II MCQ: Evening Courts\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – Evening Courts | 10 December 2026\nThe concept behind the 10 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 9.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Ethics in today's news at 12 PM",
-   "title": "GS-II | Concept – Evening Courts | 10 December 2026",
-   "sync": {
-    "result": "FAIL",
-    "md5": "77018ffc0b9e02999e1f979b03e95f61",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Against\" – heard \"gains\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
-     "T5 ROBOTIC – name heard wrongly: \"Count\" – heard \"court\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
-     "T5 ROBOTIC – name heard wrongly: \"Extra\" – heard \"teasra\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-11T19:52+05:30",
-    "names": [
-     "Against",
-     "Count",
-     "Extra"
-    ]
-   }
+   "title": "GS-II | Concept – Evening Courts | 10 December 2026"
   },
   {
    "kind": "photo",
@@ -7186,12 +7105,12 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 11.5,
-   "length": 175.1,
+   "length": 151.9,
    "page": 9,
    "summary": "The pilot covers Delhi, Bihar and Andhra Pradesh, and pendency crossed 5.8 crore in November 2026.",
    "clip_at": [
     746.79,
-    910.29
+    887.17
    ],
    "media": [
     "pa1112-in-3c_yt_B1_916.mp4"
@@ -7201,8 +7120,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-3c_yt_B1_916.mp4"
      ],
-     "md5": "3f49a34467281a1a0fb0f6f9ec0f25c4",
-     "size": 6597493,
+     "md5": "60aa43fa078c9a83209d90358040b80d",
+     "size": 5717198,
      "name": "pa1112-in-3c_yt_B1_916.mp4"
     }
    ],
@@ -7227,22 +7146,7 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ],
-   "sync": {
-    "result": "FAIL",
-    "md5": "3f49a34467281a1a0fb0f6f9ec0f25c4",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Against\" – heard \"gains\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
-     "T5 ROBOTIC – name heard wrongly: \"Count\" – heard \"court\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
-     "T5 ROBOTIC – name heard wrongly: \"Extra\" – heard \"teasra\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-11T19:52+05:30",
-    "names": [
-     "Against",
-     "Count",
-     "Extra"
-    ]
-   }
+   ]
   },
   {
    "platform": "instagram",
@@ -7332,12 +7236,12 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 13.5,
-   "length": 174.7,
+   "length": 124.1,
    "page": 41,
    "summary": "Under the Heritage PPP policy, conservation stays with the government.",
    "clip_at": [
     4578.86,
-    4741.97
+    4691.44
    ],
    "media": [
     "pa1112-in-4c_B1.mp4"
@@ -7347,8 +7251,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-4c_B1.mp4"
      ],
-     "md5": "d51cc4afe8a2b8d73e4ad6053b2b5b80",
-     "size": 6596971,
+     "md5": "cdb39554cd9741ef9990e89f543d4259",
+     "size": 4402234,
      "name": "pa1112-in-4c_B1.mp4"
     }
    ],
@@ -7508,12 +7412,12 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 13.5,
-   "length": 174.7,
+   "length": 124.1,
    "page": 41,
    "summary": "Under the Heritage PPP policy, conservation stays with the government.",
    "clip_at": [
     4578.86,
-    4741.97
+    4691.44
    ],
    "media": [
     "pa1112-in-4c_B1.mp4"
@@ -7523,8 +7427,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-4c_B1.mp4"
      ],
-     "md5": "d51cc4afe8a2b8d73e4ad6053b2b5b80",
-     "size": 6596971,
+     "md5": "cdb39554cd9741ef9990e89f543d4259",
+     "size": 4402234,
      "name": "pa1112-in-4c_B1.mp4"
     }
    ],
@@ -7731,12 +7635,12 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 13.5,
-   "length": 174.7,
+   "length": 124.1,
    "page": 41,
    "summary": "Under the Heritage PPP policy, conservation stays with the government.",
    "clip_at": [
     4578.86,
-    4741.97
+    4691.44
    ],
    "media": [
     "pa1112-in-4c_yt_B1_916.mp4"
@@ -7746,8 +7650,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-4c_yt_B1_916.mp4"
      ],
-     "md5": "de1ff0112e7d732b58750b151e359fcf",
-     "size": 6922647,
+     "md5": "5624250c852c4aead5d82a0769650976",
+     "size": 4632476,
      "name": "pa1112-in-4c_yt_B1_916.mp4"
     }
    ],
@@ -7772,20 +7676,7 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ],
-   "sync": {
-    "result": "FAIL",
-    "md5": "de1ff0112e7d732b58750b151e359fcf",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Economy\" – heard \"contractor\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
-     "T5 ROBOTIC – name heard wrongly: \"Hierarchy\" – heard \"which\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-11T19:58+05:30",
-    "names": [
-     "Economy",
-     "Hierarchy"
-    ]
-   }
+   ]
   },
   {
    "platform": "instagram",
@@ -7881,12 +7772,12 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 15.5,
-   "length": 175.1,
+   "length": 173.7,
    "page": 12,
    "summary": "Inference I follows – girls' anaemia is about twice that of boys. Inference III follows – the burden varies widely between States.",
    "clip_at": [
     1025.81,
-    1189.31
+    1188.0
    ],
    "media": [
     "pa1112-in-5c_B1.mp4"
@@ -7896,26 +7787,15 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-5c_B1.mp4"
      ],
-     "md5": "717062c57923bda5a4a6bc5990364059",
-     "size": 6393223,
+     "md5": "bf38a9df5a7abf797eb18bdcd27822f4",
+     "size": 6316862,
      "name": "pa1112-in-5c_B1.mp4"
     }
    ],
    "cover": "pa1112-in-5c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-5c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-II MCQ: SAMPADA Survey\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – SAMPADA Survey | 10 December 2026\nThe concept behind the 2 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 12.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS2",
-   "next_tag": "Next Question Tests your Knowledge on Heritage PPP policy at 4 PM",
-   "sync": {
-    "result": "FAIL",
-    "md5": "717062c57923bda5a4a6bc5990364059",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-11T20:17+05:30",
-    "names": [
-     "Previous"
-    ]
-   }
+   "next_tag": "Next Question Tests your Knowledge on Heritage PPP policy at 4 PM"
   },
   {
    "platform": "facebook",
@@ -8074,12 +7954,12 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 15.5,
-   "length": 175.1,
+   "length": 173.7,
    "page": 12,
    "summary": "Inference I follows – girls' anaemia is about twice that of boys. Inference III follows – the burden varies widely between States.",
    "clip_at": [
     1025.81,
-    1189.31
+    1188.0
    ],
    "media": [
     "pa1112-in-5c_B1.mp4"
@@ -8089,25 +7969,14 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-5c_B1.mp4"
      ],
-     "md5": "717062c57923bda5a4a6bc5990364059",
-     "size": 6393223,
+     "md5": "bf38a9df5a7abf797eb18bdcd27822f4",
+     "size": 6316862,
      "name": "pa1112-in-5c_B1.mp4"
     }
    ],
    "caption": "💡 The concept behind the GS-II MCQ: SAMPADA Survey\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – SAMPADA Survey | 10 December 2026\nThe concept behind the 2 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 12.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Heritage PPP policy at 4 PM",
-   "title": "GS-II | Concept – SAMPADA Survey | 10 December 2026",
-   "sync": {
-    "result": "FAIL",
-    "md5": "717062c57923bda5a4a6bc5990364059",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-11T20:17+05:30",
-    "names": [
-     "Previous"
-    ]
-   }
+   "title": "GS-II | Concept – SAMPADA Survey | 10 December 2026"
   },
   {
    "kind": "photo",
@@ -8308,12 +8177,12 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 15.5,
-   "length": 175.1,
+   "length": 173.7,
    "page": 12,
    "summary": "Inference I follows – girls' anaemia is about twice that of boys. Inference III follows – the burden varies widely between States.",
    "clip_at": [
     1025.81,
-    1189.31
+    1188.0
    ],
    "media": [
     "pa1112-in-5c_yt_B1_916.mp4"
@@ -8323,8 +8192,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-5c_yt_B1_916.mp4"
      ],
-     "md5": "2439a2d8bd790dcf4a859b9f5c5b1600",
-     "size": 6715681,
+     "md5": "78ef7bbee6f7a174f73eb57f1576b12c",
+     "size": 6625655,
      "name": "pa1112-in-5c_yt_B1_916.mp4"
     }
    ],
@@ -8349,18 +8218,7 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ],
-   "sync": {
-    "result": "FAIL",
-    "md5": "2439a2d8bd790dcf4a859b9f5c5b1600",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-11T20:17+05:30",
-    "names": [
-     "Previous"
-    ]
-   }
+   ]
   },
   {
    "platform": "instagram",
@@ -8461,12 +8319,12 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 17.5,
-   "length": 175.1,
+   "length": 144.3,
    "page": 7,
    "summary": "Bundling helps because a single low-footfall monument may not repay an investor (I), and nearby monuments can share facilities and costs (II).",
    "clip_at": [
     495.45,
-    658.95
+    628.16
    ],
    "media": [
     "pa1112-in-6c_B1.mp4"
@@ -8476,26 +8334,15 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-6c_B1.mp4"
      ],
-     "md5": "c3a07516da1908348bd528cc9588b193",
-     "size": 6956996,
+     "md5": "eb4aeb7de152a9c4ee99fa1839e2d95e",
+     "size": 5244484,
      "name": "pa1112-in-6c_B1.mp4"
     }
    ],
    "cover": "pa1112-in-6c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-6c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: Heritage PPP Policy\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Heritage PPP Policy | 10 December 2026\nThe concept behind the 4 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 7.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS1",
-   "next_tag": "Next Question Tests your Knowledge on Sports goods manufacturing at 6 PM",
-   "sync": {
-    "result": "FAIL",
-    "md5": "c3a07516da1908348bd528cc9588b193",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Sarees\" – heard \"saris\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-11T20:33+05:30",
-    "names": [
-     "Sarees"
-    ]
-   }
+   "next_tag": "Next Question Tests your Knowledge on Sports goods manufacturing at 6 PM"
   },
   {
    "platform": "facebook",
@@ -8659,12 +8506,12 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 17.5,
-   "length": 175.1,
+   "length": 144.3,
    "page": 7,
    "summary": "Bundling helps because a single low-footfall monument may not repay an investor (I), and nearby monuments can share facilities and costs (II).",
    "clip_at": [
     495.45,
-    658.95
+    628.16
    ],
    "media": [
     "pa1112-in-6c_B1.mp4"
@@ -8674,25 +8521,14 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-6c_B1.mp4"
      ],
-     "md5": "c3a07516da1908348bd528cc9588b193",
-     "size": 6956996,
+     "md5": "eb4aeb7de152a9c4ee99fa1839e2d95e",
+     "size": 5244484,
      "name": "pa1112-in-6c_B1.mp4"
     }
    ],
    "caption": "💡 The concept behind the GS-I MCQ: Heritage PPP Policy\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Heritage PPP Policy | 10 December 2026\nThe concept behind the 4 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 7.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Sports goods manufacturing at 6 PM",
-   "title": "GS-I | Concept – Heritage PPP Policy | 10 December 2026",
-   "sync": {
-    "result": "FAIL",
-    "md5": "c3a07516da1908348bd528cc9588b193",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Sarees\" – heard \"saris\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-11T20:33+05:30",
-    "names": [
-     "Sarees"
-    ]
-   }
+   "title": "GS-I | Concept – Heritage PPP Policy | 10 December 2026"
   },
   {
    "kind": "photo",
@@ -8898,12 +8734,12 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 17.5,
-   "length": 175.1,
+   "length": 144.3,
    "page": 7,
    "summary": "Bundling helps because a single low-footfall monument may not repay an investor (I), and nearby monuments can share facilities and costs (II).",
    "clip_at": [
     495.45,
-    658.95
+    628.16
    ],
    "media": [
     "pa1112-in-6c_yt_B1_916.mp4"
@@ -8913,8 +8749,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-6c_yt_B1_916.mp4"
      ],
-     "md5": "711e38ab495ae683ac33edf03784cce8",
-     "size": 7324847,
+     "md5": "c790eda6f9ecaa0846bfd6fce0f8fd90",
+     "size": 5550062,
      "name": "pa1112-in-6c_yt_B1_916.mp4"
     }
    ],
@@ -8939,18 +8775,7 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ],
-   "sync": {
-    "result": "FAIL",
-    "md5": "711e38ab495ae683ac33edf03784cce8",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Sarees\" – heard \"saris\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-11T20:33+05:30",
-    "names": [
-     "Sarees"
-    ]
-   }
+   ]
   },
   {
    "platform": "instagram",
@@ -9040,12 +8865,12 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 19.5,
-   "length": 174.6,
+   "length": 176.9,
    "page": 29,
    "summary": "Anchors investing ₹100 crore or more get 20% capital support; Turnover Linked Support gives up to 15% for ₹10 crore or more.",
    "clip_at": [
     2948,
-    3111.1
+    3113.33
    ],
    "media": [
     "pa1112-in-7c_B1.mp4"
@@ -9055,8 +8880,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-7c_B1.mp4"
      ],
-     "md5": "9f32fad3a6f21905e89318b08548c57e",
-     "size": 6416209,
+     "md5": "c49bf1e2690ff94bd606b5f6d2551e21",
+     "size": 6464606,
      "name": "pa1112-in-7c_B1.mp4"
     }
    ],
@@ -9216,12 +9041,12 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 19.5,
-   "length": 174.6,
+   "length": 176.9,
    "page": 29,
    "summary": "Anchors investing ₹100 crore or more get 20% capital support; Turnover Linked Support gives up to 15% for ₹10 crore or more.",
    "clip_at": [
     2948,
-    3111.1
+    3113.33
    ],
    "media": [
     "pa1112-in-7c_B1.mp4"
@@ -9231,8 +9056,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-7c_B1.mp4"
      ],
-     "md5": "9f32fad3a6f21905e89318b08548c57e",
-     "size": 6416209,
+     "md5": "c49bf1e2690ff94bd606b5f6d2551e21",
+     "size": 6464606,
      "name": "pa1112-in-7c_B1.mp4"
     }
    ],
@@ -9433,12 +9258,12 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 19.5,
-   "length": 174.6,
+   "length": 176.9,
    "page": 29,
    "summary": "Anchors investing ₹100 crore or more get 20% capital support; Turnover Linked Support gives up to 15% for ₹10 crore or more.",
    "clip_at": [
     2948,
-    3111.1
+    3113.33
    ],
    "media": [
     "pa1112-in-7c_yt_B1_916.mp4"
@@ -9448,8 +9273,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-7c_yt_B1_916.mp4"
      ],
-     "md5": "18b7b7eceb4cf59129c3c23e486344f4",
-     "size": 6799234,
+     "md5": "a5f7e6243b31a4ba6a9688bf9c480737",
+     "size": 6897665,
      "name": "pa1112-in-7c_yt_B1_916.mp4"
     }
    ],
@@ -9564,12 +9389,12 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 21.5,
-   "length": 175.1,
+   "length": 150.0,
    "page": 27,
    "summary": "The Kargil Review Committee came in 1999, the Group of Ministers in 2001, the CDS post in December 2019, and the Inter-Services Organisations Act.",
    "clip_at": [
     2714.44,
-    2877.94
+    2852.86
    ],
    "media": [
     "pa1112-in-8c_B1.mp4"
@@ -9579,8 +9404,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-8c_B1.mp4"
      ],
-     "md5": "764b23b53a49262350058e79012eb052",
-     "size": 6737181,
+     "md5": "3d594653b024be0f37f092fe7c5be153",
+     "size": 5362392,
      "name": "pa1112-in-8c_B1.mp4"
     }
    ],
@@ -9740,12 +9565,12 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 21.5,
-   "length": 175.1,
+   "length": 150.0,
    "page": 27,
    "summary": "The Kargil Review Committee came in 1999, the Group of Ministers in 2001, the CDS post in December 2019, and the Inter-Services Organisations Act.",
    "clip_at": [
     2714.44,
-    2877.94
+    2852.86
    ],
    "media": [
     "pa1112-in-8c_B1.mp4"
@@ -9755,8 +9580,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-8c_B1.mp4"
      ],
-     "md5": "764b23b53a49262350058e79012eb052",
-     "size": 6737181,
+     "md5": "3d594653b024be0f37f092fe7c5be153",
+     "size": 5362392,
      "name": "pa1112-in-8c_B1.mp4"
     }
    ],
@@ -9957,12 +9782,12 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 21.5,
-   "length": 175.1,
+   "length": 150.0,
    "page": 27,
    "summary": "The Kargil Review Committee came in 1999, the Group of Ministers in 2001, the CDS post in December 2019, and the Inter-Services Organisations Act.",
    "clip_at": [
     2714.44,
-    2877.94
+    2852.86
    ],
    "media": [
     "pa1112-in-8c_yt_B1_916.mp4"
@@ -9972,8 +9797,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-8c_yt_B1_916.mp4"
      ],
-     "md5": "763ad5be2db1b4651616dd8f8085fbd0",
-     "size": 7099178,
+     "md5": "7388518786a2c37866f2e2a53c2bc8c7",
+     "size": 5651798,
      "name": "pa1112-in-8c_yt_B1_916.mp4"
     }
    ],
