@@ -10163,14 +10163,13 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "7388518786a2c37866f2e2a53c2bc8c7",
-    "why": [
+    "why": [],
+    "checked": "2026-12-11T22:45+05:30",
+    "reviewed": "Clip ends inside the pause before 'अब इसी विषय के PYQ और FQ। Previous year…' (GPU words + silencedetect on the source PPT video, end 2852.86 s: 'है' ends 2852.60, pause 2852.60–2853.59) – 'Previous' is not in this clip, nothing misread; the clip's last sentence ends '…सवाल बन सकता है।'",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-11T22:26+05:30",
-    "names": [
-     "Previous"
     ]
    }
   }
