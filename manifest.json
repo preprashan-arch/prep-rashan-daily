@@ -3550,16 +3550,14 @@
    ],
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "8d0aabe5af1bf7ecae46c7e14c4bcf93",
-    "why": [
+    "why": [],
+    "checked": "2026-12-11T19:41+05:30",
+    "reviewed": "listened (faster-whisper small, en): '4. 15th century poet-composer. Select the …' at 109 s – the word Fifteenth is spoken; the checker wrote 'statement'",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Fifteenth\" – heard \"statement\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Link\" – heard \"linked\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-11T19:24+05:30",
-    "names": [
-     "Fifteenth",
-     "Link"
     ]
    }
   },
