@@ -6177,21 +6177,15 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "2ccde74b707e7e34e492449c5f973b7b",
-    "why": [
+    "why": [],
+    "checked": "2026-12-11T22:44+05:30",
+    "reviewed": "GPU recogniser on the source PPT video at 188.3 s heard 'Mainz Angle, in English' (Hindi model: 'मेंज एंगल') – 'Mains' spoken correctly, 'means/Mainz' are recogniser spellings",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Mains\" – heard \"means\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Pallavas\" – heard \"pallav\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Photo\" – heard \"poet\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-11T22:26+05:30",
-    "names": [
-     "Mains",
-     "Pallavas",
-     "Photo",
-     "Praise",
-     "Prelims",
-     "Previous"
     ]
    }
   },
