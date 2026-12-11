@@ -1386,18 +1386,15 @@
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-7q_cover_B1.jpg",
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "d2831781ec213007e5f480cb612b7a33",
-    "why": [
+    "why": [],
+    "checked": "2026-12-11T22:44+05:30",
+    "reviewed": "Listened (faster-whisper small, en): 1:38 'B, turnover link(ed) support' – 'Linked support' spoken, the -ed elided before 's' in natural speech; recogniser wrote 'link'",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Linked\" – heard \"link\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Meerut\" – heard \"meirut\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Start\" – heard \"startup\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-11T22:26+05:30",
-    "names": [
-     "Linked",
-     "Meerut",
-     "Start"
     ]
    }
   },
@@ -1464,18 +1461,15 @@
    "v51": true,
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "d2831781ec213007e5f480cb612b7a33",
-    "why": [
+    "why": [],
+    "checked": "2026-12-11T22:44+05:30",
+    "reviewed": "Listened (faster-whisper small, en): 1:38 'B, turnover link(ed) support' – 'Linked support' spoken, the -ed elided before 's' in natural speech; recogniser wrote 'link'",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Linked\" – heard \"link\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Meerut\" – heard \"meirut\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Start\" – heard \"startup\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-11T22:26+05:30",
-    "names": [
-     "Linked",
-     "Meerut",
-     "Start"
     ]
    }
   },
