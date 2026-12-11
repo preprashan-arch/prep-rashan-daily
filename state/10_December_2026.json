@@ -551,7 +551,9 @@
    "photo_id": "122116918617531280",
    "url": "https://www.facebook.com/122107782309531280/posts/122116918635531280",
    "time": "2026-12-11T21:09+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "v51-answers-fa": {
    "status": "done",
