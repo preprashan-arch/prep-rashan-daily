@@ -9720,14 +9720,13 @@
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-III MCQ: Theatre Commands\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – Theatre Commands | 10 December 2026\nThe concept behind the 8 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 27.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS3",
    "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "3d594653b024be0f37f092fe7c5be153",
-    "why": [
+    "why": [],
+    "checked": "2026-12-11T22:45+05:30",
+    "reviewed": "Clip ends inside the pause before 'अब इसी विषय के PYQ और FQ। Previous year…' (GPU words + silencedetect on the source PPT video, end 2852.86 s: 'है' ends 2852.60, pause 2852.60–2853.59) – 'Previous' is not in this clip, nothing misread; the clip's last sentence ends '…सवाल बन सकता है।'",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-11T22:26+05:30",
-    "names": [
-     "Previous"
     ]
    }
   },
@@ -9912,14 +9911,13 @@
    "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
    "title": "GS-III | Concept – Theatre Commands | 10 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "3d594653b024be0f37f092fe7c5be153",
-    "why": [
+    "why": [],
+    "checked": "2026-12-11T22:45+05:30",
+    "reviewed": "Clip ends inside the pause before 'अब इसी विषय के PYQ और FQ। Previous year…' (GPU words + silencedetect on the source PPT video, end 2852.86 s: 'है' ends 2852.60, pause 2852.60–2853.59) – 'Previous' is not in this clip, nothing misread; the clip's last sentence ends '…सवाल बन सकता है।'",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-11T22:26+05:30",
-    "names": [
-     "Previous"
     ]
    }
   },
