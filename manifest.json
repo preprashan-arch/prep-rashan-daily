@@ -501,7 +501,7 @@
     "result": "PASS",
     "md5": "a3020ae3f6dba23085a8b68c667a91bb",
     "why": [],
-    "checked": "2026-12-11T19:52+05:30"
+    "checked": "2026-12-11T22:26+05:30"
    }
   },
   {
@@ -570,7 +570,7 @@
     "result": "PASS",
     "md5": "a3020ae3f6dba23085a8b68c667a91bb",
     "why": [],
-    "checked": "2026-12-11T19:52+05:30"
+    "checked": "2026-12-11T22:26+05:30"
    }
   },
   {
@@ -934,7 +934,13 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-5q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "13f07846db76415260863b3e1445403a",
+    "why": [],
+    "checked": "2026-12-11T22:26+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -997,7 +1003,13 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "13f07846db76415260863b3e1445403a",
+    "why": [],
+    "checked": "2026-12-11T22:26+05:30"
+   }
   },
   {
    "day": 1,
@@ -1152,7 +1164,7 @@
     "result": "PASS",
     "md5": "494b1cd9523497a81544d7e2fdf563c2",
     "why": [],
-    "checked": "2026-12-11T20:33+05:30"
+    "checked": "2026-12-11T22:26+05:30"
    }
   },
   {
@@ -1221,7 +1233,7 @@
     "result": "PASS",
     "md5": "494b1cd9523497a81544d7e2fdf563c2",
     "why": [],
-    "checked": "2026-12-11T20:33+05:30"
+    "checked": "2026-12-11T22:26+05:30"
    }
   },
   {
@@ -1381,7 +1393,7 @@
      "T5 ROBOTIC – name heard wrongly: \"Meerut\" – heard \"meirut\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Start\" – heard \"startup\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-11T20:52+05:30",
+    "checked": "2026-12-11T22:26+05:30",
     "names": [
      "Linked",
      "Meerut",
@@ -1459,7 +1471,7 @@
      "T5 ROBOTIC – name heard wrongly: \"Meerut\" – heard \"meirut\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Start\" – heard \"startup\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-11T20:52+05:30",
+    "checked": "2026-12-11T22:26+05:30",
     "names": [
      "Linked",
      "Meerut",
@@ -1620,7 +1632,7 @@
     "result": "PASS",
     "md5": "2675d883871793f042e6685599640237",
     "why": [],
-    "checked": "2026-12-11T21:07+05:30"
+    "checked": "2026-12-11T22:26+05:30"
    }
   },
   {
@@ -1689,7 +1701,7 @@
     "result": "PASS",
     "md5": "2675d883871793f042e6685599640237",
     "why": [],
-    "checked": "2026-12-11T21:07+05:30"
+    "checked": "2026-12-11T22:26+05:30"
    }
   },
   {
@@ -1830,7 +1842,7 @@
      "T0 MISSING voice 2428.8s: \"Answer in one hundred fifty words ten ग्यारहवाँ topic, International r\" (heard 11%)",
      "T0 MISSING voice 2482.4s: \"It sits beside India limited peace framework for the रूस, यूक्रेन war:\" (heard 10%)"
     ],
-    "checked": "2026-12-11T19:16+05:30"
+    "checked": "2026-12-11T22:26+05:30"
    },
    "v51": true,
    "v51_publish": "05:30"
@@ -2399,7 +2411,7 @@
     "result": "PASS",
     "md5": "1668011dbf8047b10fd2944ad5798800",
     "why": [],
-    "checked": "2026-12-11T19:16+05:30"
+    "checked": "2026-12-11T22:26+05:30"
    },
    "v51": true,
    "v51_publish": "10:00"
@@ -3138,7 +3150,13 @@
    "mains_reel": true,
    "cover": "mains_10_December_2026_am_cover.jpg",
    "ig_cover": true,
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/mains_10_December_2026_am_cover.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/mains_10_December_2026_am_cover.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "b94c662ce390dec7d802923efe2a7c09",
+    "why": [],
+    "checked": "2026-12-11T22:26+05:30"
+   }
   },
   {
    "day": 1,
@@ -3249,7 +3267,13 @@
    "mains_reel": true,
    "cover": "mains_10_December_2026_pm_cover.jpg",
    "ig_cover": true,
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/mains_10_December_2026_pm_cover.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/mains_10_December_2026_pm_cover.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "58c4cde4c407425bc1fcf2f465eeef1b",
+    "why": [],
+    "checked": "2026-12-11T22:26+05:30"
+   }
   },
   {
    "day": 1,
@@ -3750,7 +3774,7 @@
     "result": "PASS",
     "md5": "06b4744db4cc87b73914e86e44d68c57",
     "why": [],
-    "checked": "2026-12-11T19:35+05:30"
+    "checked": "2026-12-11T22:26+05:30"
    }
   },
   {
@@ -3876,7 +3900,7 @@
     "result": "PASS",
     "md5": "8707f1e54b25d09282792ddad8c56ceb",
     "why": [],
-    "checked": "2026-12-11T19:52+05:30"
+    "checked": "2026-12-11T22:26+05:30"
    }
   },
   {
@@ -3997,7 +4021,13 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "272b1c750b37beebb074a49cd5d0c0da",
+    "why": [],
+    "checked": "2026-12-11T22:26+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -4117,7 +4147,13 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "99f66cb3cd954986665993883cf5722a",
+    "why": [],
+    "checked": "2026-12-11T22:26+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -4242,7 +4278,7 @@
     "result": "PASS",
     "md5": "d2ecba345e93e54fc52d860df835b473",
     "why": [],
-    "checked": "2026-12-11T20:33+05:30"
+    "checked": "2026-12-11T22:26+05:30"
    }
   },
   {
@@ -4372,7 +4408,7 @@
      "T5 ROBOTIC – name heard wrongly: \"Meerut\" – heard \"meirut\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Start\" – heard \"startup\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-11T20:52+05:30",
+    "checked": "2026-12-11T22:26+05:30",
     "names": [
      "Linked",
      "Meerut",
@@ -4503,7 +4539,7 @@
     "result": "PASS",
     "md5": "22dc1730cffd71aef196ffcfe0444930",
     "why": [],
-    "checked": "2026-12-11T21:07+05:30"
+    "checked": "2026-12-11T22:26+05:30"
    }
   },
   {
@@ -6061,7 +6097,7 @@
     "result": "PASS",
     "md5": "e970f66f8f9af91e7bffa9672af26a08",
     "why": [],
-    "checked": "2026-12-11T19:24+05:30"
+    "checked": "2026-12-11T22:26+05:30"
    }
   },
   {
@@ -6132,7 +6168,25 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "2ccde74b707e7e34e492449c5f973b7b",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Mains\" – heard \"means\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Pallavas\" – heard \"pallav\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Photo\" – heard \"poet\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-11T22:26+05:30",
+    "names": [
+     "Mains",
+     "Pallavas",
+     "Photo",
+     "Praise",
+     "Prelims",
+     "Previous"
+    ]
+   }
   },
   {
    "platform": "instagram",
@@ -6667,7 +6721,18 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "9fd60685aec6558ff09dacd59c311f0d",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-11T22:26+05:30",
+    "names": [
+     "Previous"
+    ]
+   }
   },
   {
    "platform": "instagram",
@@ -6733,7 +6798,7 @@
     "result": "PASS",
     "md5": "af503326d67a79680e28dbe5a05676c8",
     "why": [],
-    "checked": "2026-12-11T19:52+05:30"
+    "checked": "2026-12-11T22:26+05:30"
    }
   },
   {
@@ -6786,7 +6851,22 @@
    "cover": "pa1112-in-3c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-3c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-II MCQ: Evening Courts\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – Evening Courts | 10 December 2026\nThe concept behind the 10 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 9.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS2",
-   "next_tag": "Next Question Tests your Knowledge on Ethics in today's news at 12 PM"
+   "next_tag": "Next Question Tests your Knowledge on Ethics in today's news at 12 PM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "033a2f04706f0af2c3e8bb1a798363ab",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Against\" – heard \"gains\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Count\" – heard \"court\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Extra\" – heard \"tisra\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-11T22:26+05:30",
+    "names": [
+     "Against",
+     "Count",
+     "Extra"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -6915,7 +6995,7 @@
     "result": "PASS",
     "md5": "af503326d67a79680e28dbe5a05676c8",
     "why": [],
-    "checked": "2026-12-11T19:52+05:30"
+    "checked": "2026-12-11T22:26+05:30"
    }
   },
   {
@@ -6967,7 +7047,22 @@
    ],
    "caption": "💡 The concept behind the GS-II MCQ: Evening Courts\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – Evening Courts | 10 December 2026\nThe concept behind the 10 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 9.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Ethics in today's news at 12 PM",
-   "title": "GS-II | Concept – Evening Courts | 10 December 2026"
+   "title": "GS-II | Concept – Evening Courts | 10 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "033a2f04706f0af2c3e8bb1a798363ab",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Against\" – heard \"gains\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Count\" – heard \"court\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Extra\" – heard \"tisra\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-11T22:26+05:30",
+    "names": [
+     "Against",
+     "Count",
+     "Extra"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -7138,7 +7233,7 @@
     "result": "PASS",
     "md5": "cd858a38800b3c3b3d9fd9b022eda0ab",
     "why": [],
-    "checked": "2026-12-11T19:52+05:30"
+    "checked": "2026-12-11T22:26+05:30"
    }
   },
   {
@@ -7209,7 +7304,22 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "60aa43fa078c9a83209d90358040b80d",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Against\" – heard \"gains\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Count\" – heard \"court\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Extra\" – heard \"tisra\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-11T22:26+05:30",
+    "names": [
+     "Against",
+     "Count",
+     "Extra"
+    ]
+   }
   },
   {
    "platform": "instagram",
@@ -7668,7 +7778,7 @@
     "result": "PASS",
     "md5": "d4c0f9ca6161497f7ae3fcbe8425dabf",
     "why": [],
-    "checked": "2026-12-11T19:58+05:30"
+    "checked": "2026-12-11T22:26+05:30"
    }
   },
   {
@@ -7739,7 +7849,13 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "5624250c852c4aead5d82a0769650976",
+    "why": [],
+    "checked": "2026-12-11T22:26+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -7802,10 +7918,12 @@
    "caption": "UPSC Current Affairs | ✅ GS-II MCQ answers explained – all 3 levels: SAMPADA survey\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II MCQs Explained – SAMPADA survey | 10 December 2026\nThe questions went live at 2 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 3:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS2",
    "answer": "✅ The Concept: (c) Many women are anaemic for other reasons\n🎯 The UPSC Prep-Check: (d) II and III only\n🏆 The UPSC Expert: (a) I and III only",
    "sync": {
-    "result": "PASS",
+    "result": "FAIL",
     "md5": "e35c63575f20fb91e53542a751d0871f",
-    "why": [],
-    "checked": "2026-12-11T20:17+05:30"
+    "why": [
+     "T2 a spoken word is cut at the clip end (799.4s): \"یعنفلمیشن.\""
+    ],
+    "checked": "2026-12-11T22:26+05:30"
    }
   },
   {
@@ -7858,7 +7976,18 @@
    "cover": "pa1112-in-5c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-5c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-II MCQ: SAMPADA Survey\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – SAMPADA Survey | 10 December 2026\nThe concept behind the 2 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 12.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS2",
-   "next_tag": "Next Question Tests your Knowledge on Heritage PPP policy at 4 PM"
+   "next_tag": "Next Question Tests your Knowledge on Heritage PPP policy at 4 PM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "bf38a9df5a7abf797eb18bdcd27822f4",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-11T22:26+05:30",
+    "names": [
+     "Previous"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -7984,10 +8113,12 @@
    "answer": "✅ The Concept: (c) Many women are anaemic for other reasons\n🎯 The UPSC Prep-Check: (d) II and III only\n🏆 The UPSC Expert: (a) I and III only",
    "title": "GS-II | MCQs Explained (3 levels) – SAMPADA survey | 10 December 2026",
    "sync": {
-    "result": "PASS",
+    "result": "FAIL",
     "md5": "e35c63575f20fb91e53542a751d0871f",
-    "why": [],
-    "checked": "2026-12-11T20:17+05:30"
+    "why": [
+     "T2 a spoken word is cut at the clip end (799.4s): \"یعنفلمیشن.\""
+    ],
+    "checked": "2026-12-11T22:26+05:30"
    }
   },
   {
@@ -8039,7 +8170,18 @@
    ],
    "caption": "💡 The concept behind the GS-II MCQ: SAMPADA Survey\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – SAMPADA Survey | 10 December 2026\nThe concept behind the 2 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 12.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Heritage PPP policy at 4 PM",
-   "title": "GS-II | Concept – SAMPADA Survey | 10 December 2026"
+   "title": "GS-II | Concept – SAMPADA Survey | 10 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "bf38a9df5a7abf797eb18bdcd27822f4",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-11T22:26+05:30",
+    "names": [
+     "Previous"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -8207,10 +8349,12 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "PASS",
+    "result": "FAIL",
     "md5": "db71380ce64b353210be264ed23ca9d4",
-    "why": [],
-    "checked": "2026-12-11T20:17+05:30"
+    "why": [
+     "T2 a spoken word is cut at the clip end (799.4s): \"یعنفلمیشن.\""
+    ],
+    "checked": "2026-12-11T22:26+05:30"
    }
   },
   {
@@ -8281,7 +8425,18 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "78ef7bbee6f7a174f73eb57f1576b12c",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-11T22:26+05:30",
+    "names": [
+     "Previous"
+    ]
+   }
   },
   {
    "platform": "instagram",
@@ -8349,7 +8504,7 @@
     "why": [
      "T5 ROBOTIC – name heard wrongly: \"Private\" – heard \"coordinate\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-11T20:33+05:30",
+    "checked": "2026-12-11T22:26+05:30",
     "names": [
      "Private"
     ]
@@ -8405,7 +8560,18 @@
    "cover": "pa1112-in-6c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-6c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: Heritage PPP Policy\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Heritage PPP Policy | 10 December 2026\nThe concept behind the 4 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 7.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS1",
-   "next_tag": "Next Question Tests your Knowledge on Sports goods manufacturing at 6 PM"
+   "next_tag": "Next Question Tests your Knowledge on Sports goods manufacturing at 6 PM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "eb4aeb7de152a9c4ee99fa1839e2d95e",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-11T22:26+05:30",
+    "names": [
+     "Previous"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -8536,7 +8702,7 @@
     "why": [
      "T5 ROBOTIC – name heard wrongly: \"Private\" – heard \"coordinate\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-11T20:33+05:30",
+    "checked": "2026-12-11T22:26+05:30",
     "names": [
      "Private"
     ]
@@ -8591,7 +8757,18 @@
    ],
    "caption": "💡 The concept behind the GS-I MCQ: Heritage PPP Policy\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Heritage PPP Policy | 10 December 2026\nThe concept behind the 4 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 7.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Sports goods manufacturing at 6 PM",
-   "title": "GS-I | Concept – Heritage PPP Policy | 10 December 2026"
+   "title": "GS-I | Concept – Heritage PPP Policy | 10 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "eb4aeb7de152a9c4ee99fa1839e2d95e",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-11T22:26+05:30",
+    "names": [
+     "Previous"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -8764,7 +8941,7 @@
     "why": [
      "T5 ROBOTIC – name heard wrongly: \"Private\" – heard \"coordinate\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-11T20:33+05:30",
+    "checked": "2026-12-11T22:26+05:30",
     "names": [
      "Private"
     ]
@@ -8838,7 +9015,18 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "c790eda6f9ecaa0846bfd6fce0f8fd90",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-11T22:26+05:30",
+    "names": [
+     "Previous"
+    ]
+   }
   },
   {
    "platform": "instagram",
@@ -8906,7 +9094,7 @@
     "why": [
      "T3 highlights vs voice off by up to 2.2s inside the clip"
     ],
-    "checked": "2026-12-11T20:52+05:30"
+    "checked": "2026-12-11T22:26+05:30"
    }
   },
   {
@@ -8962,11 +9150,11 @@
    "next_tag": "Next Question Tests your Knowledge on Theatre commands at 8 PM",
    "sync": {
     "result": "FAIL",
-    "md5": "9f32fad3a6f21905e89318b08548c57e",
+    "md5": "c49bf1e2690ff94bd606b5f6d2551e21",
     "why": [
      "T5 ROBOTIC – name heard wrongly: \"Hurdle\" – heard \"huddle\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-11T20:52+05:30",
+    "checked": "2026-12-11T22:26+05:30",
     "names": [
      "Hurdle"
     ]
@@ -9101,7 +9289,7 @@
     "why": [
      "T3 highlights vs voice off by up to 2.2s inside the clip"
     ],
-    "checked": "2026-12-11T20:52+05:30"
+    "checked": "2026-12-11T22:26+05:30"
    }
   },
   {
@@ -9156,11 +9344,11 @@
    "title": "GS-III | Concept – Sports Goods Manufacturing | 10 December 2026",
    "sync": {
     "result": "FAIL",
-    "md5": "9f32fad3a6f21905e89318b08548c57e",
+    "md5": "c49bf1e2690ff94bd606b5f6d2551e21",
     "why": [
      "T5 ROBOTIC – name heard wrongly: \"Hurdle\" – heard \"huddle\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-11T20:52+05:30",
+    "checked": "2026-12-11T22:26+05:30",
     "names": [
      "Hurdle"
     ]
@@ -9337,7 +9525,7 @@
     "why": [
      "T3 highlights vs voice off by up to 2.2s inside the clip"
     ],
-    "checked": "2026-12-11T20:52+05:30"
+    "checked": "2026-12-11T22:26+05:30"
    }
   },
   {
@@ -9411,11 +9599,11 @@
    ],
    "sync": {
     "result": "FAIL",
-    "md5": "18b7b7eceb4cf59129c3c23e486344f4",
+    "md5": "a5f7e6243b31a4ba6a9688bf9c480737",
     "why": [
      "T5 ROBOTIC – name heard wrongly: \"Hurdle\" – heard \"huddle\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-11T20:52+05:30",
+    "checked": "2026-12-11T22:26+05:30",
     "names": [
      "Hurdle"
     ]
@@ -9485,7 +9673,7 @@
     "result": "PASS",
     "md5": "1f410a72945eebe566d343de17ab86f2",
     "why": [],
-    "checked": "2026-12-11T21:07+05:30"
+    "checked": "2026-12-11T22:26+05:30"
    }
   },
   {
@@ -9545,7 +9733,7 @@
     "why": [
      "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-11T21:07+05:30",
+    "checked": "2026-12-11T22:26+05:30",
     "names": [
      "Previous"
     ]
@@ -9678,7 +9866,7 @@
     "result": "PASS",
     "md5": "1f410a72945eebe566d343de17ab86f2",
     "why": [],
-    "checked": "2026-12-11T21:07+05:30"
+    "checked": "2026-12-11T22:26+05:30"
    }
   },
   {
@@ -9737,7 +9925,7 @@
     "why": [
      "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-11T21:07+05:30",
+    "checked": "2026-12-11T22:26+05:30",
     "names": [
      "Previous"
     ]
@@ -9912,7 +10100,7 @@
     "result": "PASS",
     "md5": "ed6ff47ccbddbd3f0b02367b6c5bf0a5",
     "why": [],
-    "checked": "2026-12-11T21:07+05:30"
+    "checked": "2026-12-11T22:26+05:30"
    }
   },
   {
@@ -9990,7 +10178,7 @@
     "why": [
      "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-11T21:07+05:30",
+    "checked": "2026-12-11T22:26+05:30",
     "names": [
      "Previous"
     ]
