@@ -605,7 +605,9 @@
    "id": "1060150387102049",
    "url": "https://www.facebook.com/reel/1060150387102049/",
    "time": "2026-12-11T22:18+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa1112-fa-8p": {
    "status": "done",
