@@ -222,7 +222,9 @@
    "id": "18136698787688938",
    "url": "https://www.instagram.com/reel/Dgz9ipezf0T/",
    "time": "2026-12-11T20:08+05:30",
-   "tries": 0
+   "tries": 0,
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa1112-fa-3a": {
    "status": "done",
