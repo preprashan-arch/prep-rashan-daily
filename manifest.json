@@ -8901,14 +8901,13 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "e72c9092fb0b94360dd516fe0f49d1ad",
-    "why": [
+    "why": [],
+    "checked": "2026-12-11T22:44+05:30",
+    "reviewed": "Listened (faster-whisper small, en): 0:06.5 'Private partners only make visitor facilities and run…' – 'Private' spoken correctly; 'coordinate' is a later word ('Heritage Investment Cell will coordinate') the checker aligned to it",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Private\" – heard \"coordinate\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-11T22:26+05:30",
-    "names": [
-     "Private"
     ]
    }
   },
