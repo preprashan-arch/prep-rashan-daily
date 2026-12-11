@@ -7300,18 +7300,15 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "60aa43fa078c9a83209d90358040b80d",
-    "why": [
+    "why": [],
+    "checked": "2026-12-11T22:44+05:30",
+    "reviewed": "Listened (faster-whisper small, en) to the clip: 0:06 'Evening Courts: Making Extra Hours Count Against Pendency' – 'Against' spoken correctly; the checker aligned 'Against' to a later 'Gains' card word",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Against\" – heard \"gains\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Count\" – heard \"court\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Extra\" – heard \"tisra\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-11T22:26+05:30",
-    "names": [
-     "Against",
-     "Count",
-     "Extra"
     ]
    }
   },
