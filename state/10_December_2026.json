@@ -661,5 +661,15 @@
   "YT_MCQ": "https://youtu.be/w_MKFd8IkgU",
   "YT_PPT": "https://youtu.be/L8-72X_186k",
   "YT_EXP": "https://youtu.be/0bnDGHCEIbM"
+ },
+ "swaps": {
+  "d1-yo-067": {
+   "md5": "abae8da9edeec8727b264e3f7077fdde",
+   "live": "w_MKFd8IkgU",
+   "live_url": "https://youtu.be/w_MKFd8IkgU",
+   "why": "MCQs Complete rebuilt: the Question 55 slide came up 2.3 s early while Q54's option D was still being read (qstart missed 'Question No. 55'); now in step (Checker 3 PASS)",
+   "marked": "2026-12-11T23:07+05:30",
+   "status": "waiting"
+  }
  }
 }
