@@ -4242,7 +4242,17 @@
     }
    ],
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/Daily_Current_Affairs_-_Rashan_10_December_2026_PPT_Video_Hindi_Captions.srt",
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/thumb_ppt.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/thumb_ppt.jpg",
+   "sync": {
+    "result": "FAIL",
+    "md5": "dad0bbfb5c45ba0e9b15efe1ddf943eb",
+    "why": [
+     "T0 MISSING voice 2424.9s: \"Council more than the will of the wider membership. Discuss.\" (heard 12%)",
+     "T0 MISSING voice 2428.8s: \"Answer in one hundred fifty words ten ग्यारहवाँ topic, International r\" (heard 11%)",
+     "T0 MISSING voice 2482.4s: \"It sits beside India limited peace framework for the रूस, यूक्रेन war:\" (heard 10%)"
+    ],
+    "checked": "2026-12-11T18:12+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -4803,7 +4813,13 @@
     }
    ],
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/Daily_Current_Affairs_-_Rashan_10_December_2026_MCQs_Video_Hindi_Captions.srt",
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/thumb_d1.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/thumb_d1.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "1668011dbf8047b10fd2944ad5798800",
+    "why": [],
+    "checked": "2026-12-11T18:12+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -5422,7 +5438,17 @@
     }
    ],
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/Daily_Current_Affairs_-_Rashan_10_December_2026_MCQs_and_Explanations_Video_Hindi_Captions.srt",
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/thumb_d2.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/thumb_d2.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "30ab87731582d4c47ec1c9d09ec0fc2a",
+    "why": [],
+    "checked": "2026-12-11T18:12+05:30",
+    "reviewed": "listened (audio/diagnosis.txt): the answer key 1D … 40C is spoken in order (faster-whisper small heard every key); recognisers write digits for the Hindi number words",
+    "fails_before": [
+     "T0 MISSING voice 3457.7s: \"उन्नीस डी; बीस बी। इक्कीस सी; बाईस ए; तेईस सी; चौबीस बी; पच्चीस सी;\" (heard 5%)"
+    ]
+   }
   },
   {
    "platform": "youtube",
@@ -5470,7 +5496,15 @@
      "name": "top_topics.mp4"
     }
    ],
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/thumb_top.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/thumb_top.jpg",
+   "sync": {
+    "result": "FAIL",
+    "md5": "2575fd9a6343cb306184a52dac6473d6",
+    "why": [
+     "no audio check for this deck"
+    ],
+    "checked": "2026-12-11T18:12+05:30"
+   }
   },
   {
    "platform": "telegram",
