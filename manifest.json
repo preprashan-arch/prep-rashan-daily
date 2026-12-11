@@ -1372,7 +1372,22 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-7q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "d2831781ec213007e5f480cb612b7a33",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Linked\" – heard \"link\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Meerut\" – heard \"meirut\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Start\" – heard \"startup\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-11T20:52+05:30",
+    "names": [
+     "Linked",
+     "Meerut",
+     "Start"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -1435,7 +1450,22 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "d2831781ec213007e5f480cb612b7a33",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Linked\" – heard \"link\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Meerut\" – heard \"meirut\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Start\" – heard \"startup\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-11T20:52+05:30",
+    "names": [
+     "Linked",
+     "Meerut",
+     "Start"
+    ]
+   }
   },
   {
    "day": 1,
@@ -4321,7 +4351,22 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "a96be04756d508cef363f9860aecede8",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Linked\" – heard \"link\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Meerut\" – heard \"meirut\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Start\" – heard \"startup\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-11T20:52+05:30",
+    "names": [
+     "Linked",
+     "Meerut",
+     "Start"
+    ]
+   }
   },
   {
    "platform": "youtube",
@@ -8836,7 +8881,15 @@
    "cover": "pa1112-in-7a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-7a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-III MCQ answers explained – all 3 levels: Sports goods manufacturing\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – Sports goods manufacturing | 10 December 2026\nThe questions went live at 6 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 7:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS3",
-   "answer": "✅ The Concept: (d) Incentives mask costs only while they last\n🎯 The UPSC Prep-Check: (d) All four\n🏆 The UPSC Expert: (b) A-4, B-1, C-2, D-3"
+   "answer": "✅ The Concept: (d) Incentives mask costs only while they last\n🎯 The UPSC Prep-Check: (d) All four\n🏆 The UPSC Expert: (b) A-4, B-1, C-2, D-3",
+   "sync": {
+    "result": "FAIL",
+    "md5": "86744a89bb24416ce0ef5c7119c65d45",
+    "why": [
+     "T3 highlights vs voice off by up to 2.2s inside the clip"
+    ],
+    "checked": "2026-12-11T20:52+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -8888,7 +8941,18 @@
    "cover": "pa1112-in-7c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-7c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-III MCQ: Sports Goods Manufacturing\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – Sports Goods Manufacturing | 10 December 2026\nThe concept behind the 6 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 29.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS3",
-   "next_tag": "Next Question Tests your Knowledge on Theatre commands at 8 PM"
+   "next_tag": "Next Question Tests your Knowledge on Theatre commands at 8 PM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "9f32fad3a6f21905e89318b08548c57e",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Hurdle\" – heard \"huddle\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-11T20:52+05:30",
+    "names": [
+     "Hurdle"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -9012,7 +9076,15 @@
    ],
    "caption": "✅ GS-III MCQ answers explained – all 3 levels: Sports goods manufacturing\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – Sports goods manufacturing | 10 December 2026\nThe questions went live at 6 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 7:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (d) Incentives mask costs only while they last\n🎯 The UPSC Prep-Check: (d) All four\n🏆 The UPSC Expert: (b) A-4, B-1, C-2, D-3",
-   "title": "GS-III | MCQs Explained (3 levels) – Sports goods manufacturing | 10 December 2026"
+   "title": "GS-III | MCQs Explained (3 levels) – Sports goods manufacturing | 10 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "86744a89bb24416ce0ef5c7119c65d45",
+    "why": [
+     "T3 highlights vs voice off by up to 2.2s inside the clip"
+    ],
+    "checked": "2026-12-11T20:52+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -9063,7 +9135,18 @@
    ],
    "caption": "💡 The concept behind the GS-III MCQ: Sports Goods Manufacturing\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – Sports Goods Manufacturing | 10 December 2026\nThe concept behind the 6 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 29.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Theatre commands at 8 PM",
-   "title": "GS-III | Concept – Sports Goods Manufacturing | 10 December 2026"
+   "title": "GS-III | Concept – Sports Goods Manufacturing | 10 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "9f32fad3a6f21905e89318b08548c57e",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Hurdle\" – heard \"huddle\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-11T20:52+05:30",
+    "names": [
+     "Hurdle"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -9229,7 +9312,15 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "82ac5f2cd204fceb1dcf7d267aca3346",
+    "why": [
+     "T3 highlights vs voice off by up to 2.2s inside the clip"
+    ],
+    "checked": "2026-12-11T20:52+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -9299,7 +9390,18 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "18b7b7eceb4cf59129c3c23e486344f4",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Hurdle\" – heard \"huddle\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-11T20:52+05:30",
+    "names": [
+     "Hurdle"
+    ]
+   }
   },
   {
    "platform": "instagram",
