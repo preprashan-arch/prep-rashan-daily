@@ -2,19 +2,20 @@
  "posts": {},
  "links": {},
  "run": {
-  "date": "2026-12-08",
-  "started": "2026-12-08T12:51+05:30",
+  "date": "2026-12-11",
+  "mode": "morning",
   "phase": "finished",
+  "started": "2026-12-11T12:47+05:30",
+  "finished": "2026-12-11T12:47+05:30",
   "items": 0,
   "done": [],
   "processing": [],
   "fallback": [],
-  "alerts": [],
   "todo_old": [],
-  "mode": "midday",
-  "finished": "2026-12-08T12:51+05:30",
-  "note": "nothing to upload today",
-  "updated": "2026-12-08T12:51+05:30"
+  "alerts": [
+   "Prep-Rashan ALERT: no YouTube posts staged for today by 12:45 – the night run's YouTube items are missing"
+  ],
+  "updated": "2026-12-11T12:47+05:30"
  },
  "check": {
   "date": "2026-12-11",
