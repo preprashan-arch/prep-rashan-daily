@@ -934,7 +934,15 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-5q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "c9e99af920b387fc5b23a4d323e5c609",
+    "why": [
+     "T2 Q15: the clip ends 0.5s before the voice finishes \"Option D, one. two and three.\""
+    ],
+    "checked": "2026-12-11T20:17+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -997,7 +1005,15 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "c9e99af920b387fc5b23a4d323e5c609",
+    "why": [
+     "T2 Q15: the clip ends 0.5s before the voice finishes \"Option D, one. two and three.\""
+    ],
+    "checked": "2026-12-11T20:17+05:30"
+   }
   },
   {
    "day": 1,
@@ -4072,7 +4088,15 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "5f67f91a6f5a42df151ce7d267fdb346",
+    "why": [
+     "T2 Q15: the clip ends 0.5s before the voice finishes \"Option D, one. two and three.\""
+    ],
+    "checked": "2026-12-11T20:17+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -7804,7 +7828,13 @@
    "cover": "pa1112-in-5a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-5a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-II MCQ answers explained – all 3 levels: SAMPADA survey\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II MCQs Explained – SAMPADA survey | 10 December 2026\nThe questions went live at 2 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 3:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS2",
-   "answer": "✅ The Concept: (c) Many women are anaemic for other reasons\n🎯 The UPSC Prep-Check: (d) II and III only\n🏆 The UPSC Expert: (a) I and III only"
+   "answer": "✅ The Concept: (c) Many women are anaemic for other reasons\n🎯 The UPSC Prep-Check: (d) II and III only\n🏆 The UPSC Expert: (a) I and III only",
+   "sync": {
+    "result": "PASS",
+    "md5": "e35c63575f20fb91e53542a751d0871f",
+    "why": [],
+    "checked": "2026-12-11T20:17+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -7856,7 +7886,18 @@
    "cover": "pa1112-in-5c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/10_December_2026/pa1112-in-5c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-II MCQ: SAMPADA Survey\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – SAMPADA Survey | 10 December 2026\nThe concept behind the 2 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 12.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS2",
-   "next_tag": "Next Question Tests your Knowledge on Heritage PPP policy at 4 PM"
+   "next_tag": "Next Question Tests your Knowledge on Heritage PPP policy at 4 PM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "717062c57923bda5a4a6bc5990364059",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-11T20:17+05:30",
+    "names": [
+     "Previous"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -7980,7 +8021,13 @@
    ],
    "caption": "✅ GS-II MCQ answers explained – all 3 levels: SAMPADA survey\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II MCQs Explained – SAMPADA survey | 10 December 2026\nThe questions went live at 2 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 3:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (c) Many women are anaemic for other reasons\n🎯 The UPSC Prep-Check: (d) II and III only\n🏆 The UPSC Expert: (a) I and III only",
-   "title": "GS-II | MCQs Explained (3 levels) – SAMPADA survey | 10 December 2026"
+   "title": "GS-II | MCQs Explained (3 levels) – SAMPADA survey | 10 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "e35c63575f20fb91e53542a751d0871f",
+    "why": [],
+    "checked": "2026-12-11T20:17+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -8031,7 +8078,18 @@
    ],
    "caption": "💡 The concept behind the GS-II MCQ: SAMPADA Survey\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – SAMPADA Survey | 10 December 2026\nThe concept behind the 2 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 12.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Heritage PPP policy at 4 PM",
-   "title": "GS-II | Concept – SAMPADA Survey | 10 December 2026"
+   "title": "GS-II | Concept – SAMPADA Survey | 10 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "717062c57923bda5a4a6bc5990364059",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-11T20:17+05:30",
+    "names": [
+     "Previous"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -8197,7 +8255,13 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "db71380ce64b353210be264ed23ca9d4",
+    "why": [],
+    "checked": "2026-12-11T20:17+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -8267,7 +8331,18 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "2439a2d8bd790dcf4a859b9f5c5b1600",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-11T20:17+05:30",
+    "names": [
+     "Previous"
+    ]
+   }
   },
   {
    "platform": "instagram",
