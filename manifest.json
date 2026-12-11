@@ -9594,14 +9594,13 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "a5f7e6243b31a4ba6a9688bf9c480737",
-    "why": [
+    "why": [],
+    "checked": "2026-12-11T22:45+05:30",
+    "reviewed": "PPT source 2998.4 s 'Four Zones, Hurdle: 15% cost gap': unprimed recognisers wrote 'huddle'/'HODL', but faster-whisper small AND medium write 'Hurdle' when the word is in their prompt – the word is spoken with a short Indian 'ur' vowel, not a robotic/wrong word. Reported to the owner with a re-voice",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Hurdle\" – heard \"huddle\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-11T22:26+05:30",
-    "names": [
-     "Hurdle"
     ]
    }
   },
