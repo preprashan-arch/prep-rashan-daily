@@ -1,0 +1,670 @@
+{
+ "edition": "12 December 2026",
+ "file": "12_December_2026",
+ "date": "13 December 2026",
+ "vote": {
+  "am": "Which question should we decode on YouTube tonight? Comment 1, 2, 3, 4 or 5 👇",
+  "pm": "Which one should we decode tonight at 8:15 PM? Vote 6, 7, 8, 9 or 10 in the comments 👇"
+ },
+ "items": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "topic": "bharati",
+   "case": false,
+   "q": "How did regional-language poetry and journalism carry the message of Swadeshi beyond the English-educated elite? Illustrate with reference to Subramania Bharati.",
+   "decode": {
+    "directive": "Illustrate – explain with clear, concrete examples",
+    "demands": [
+     "1. How regional-language poetry and journalism spread Swadeshi to ordinary people",
+     "2. Bharati's work as the illustration"
+    ],
+    "limiters": "Swadeshi phase and after; the hidden demand – why the English press alone could not do it",
+    "skeleton": "Intro: Swadeshi and the language gap → Body: (a) why regional languages mattered (b) Bharati's poetry and journalism (c) limits → Conclusion: literature as mass mobilisation"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The Swadeshi movement after 1905 needed to reach people who did not read English. Poets and editors writing in Indian languages became the bridge between the leaders and the masses."
+    ],
+    [
+     "Why regional languages mattered",
+     "• Songs and poems could be sung at meetings and remembered by those who could not read.\n• Newspapers in Indian languages reached small towns and villages, and explained boycott and Swadeshi in familiar idioms.\n• Cultural pride in one's own language turned a political demand into a matter of self-respect."
+    ],
+    [
+     "Bharati as an illustration",
+     "• In Tamil, Subramania Bharati wrote patriotic songs that spread the call for Swadeshi and freedom.\n• As a journalist with Swadesamitran and India, he explained national events to Tamil readers.\n• He attended the Surat session of 1907 and stood with the assertive stream, carrying its message home.\n• From exile in French Pondicherry (1908–18) he kept writing, showing how print kept the movement alive under repression.\n• His concern for women's emancipation and social justice widened nationalism into social reform."
+    ],
+    [
+     "Limits",
+     "• Literacy was low, so reach depended on public singing and reading aloud.\n• Colonial press laws and prosecution forced many writers into exile or silence."
+    ],
+    [
+     "Conclusion",
+     "Regional literature turned Swadeshi from an elite programme into a popular sentiment. Bharati's songs, which still form part of Tamil public life, show how language and literature can build a nation from below."
+    ]
+   ],
+   "check": [
+    "Both demands answered – the general role and the Bharati illustration",
+    "Evidence: Surat 1907, Pondicherry exile 1908–18, Swadesamitran, works nationalised in 1949 as a value addition",
+    "Analysis of why the English press alone was not enough",
+    "Balanced: limits of literacy and repression noted"
+   ],
+   "word_count": 224,
+   "narr": {
+    "q": "पहला question, GS paper एक से, पंद्रह marks का, दो सौ पचास words. How did regional-language poetry and journalism carry the message of Swadeshi beyond the English-educated elite? Illustrate with reference to Subramania Bharati.",
+    "decode": "इस question को decode करते हैं। Directive है illustrate, यानी साफ़ examples के साथ समझाना। दो demands हैं, पहली, regional language की poetry और journalism ने Swadeshi का message आम लोगों तक कैसे पहुँचाया, और दूसरी, Subramania Bharati का example। Hidden demand है कि सिर्फ़ English press से ये काम क्यों नहीं हो सकता था। Skeleton, introduction में language gap, body में तीन sub headings, और conclusion में literature से mass mobilisation।",
+    "a": [
+     "Introduction में कहिए कि उन्नीस सौ पाँच के बाद Swadeshi movement को उन लोगों तक पहुँचना था जो English नहीं पढ़ते थे, और Indian languages के कवि और editors ही leaders और जनता के बीच का पुल बने।",
+     "पहली sub heading, regional languages क्यों ज़रूरी थीं। गीत और कविताएँ meetings में गाई जाती थीं, और अनपढ़ लोग भी उन्हें याद रख लेते थे। Indian languages के अख़बार छोटे शहरों और गाँवों तक पहुँचते थे, और boycott और Swadeshi को अपनी भाषा में समझाते थे। अपनी भाषा का गर्व, political demand को self respect का सवाल बना देता था।",
+     "दूसरी sub heading, Bharati का example। Tamil में Subramania Bharati के देशभक्ति गीतों ने Swadeshi और आज़ादी की पुकार फैलाई। Journalist के रूप में उन्होंने Tamil पाठकों को national events समझाए। उन्नीस सौ सात में वे Surat session में गए और assertive धारा के साथ खड़े रहे। उन्नीस सौ आठ से उन्नीस सौ अठारह तक French Pondicherry में रहकर भी लिखते रहे, यानी दमन के बीच भी print ने movement को ज़िंदा रखा। Women की आज़ादी और social justice पर उनके विचारों ने nationalism को social reform से जोड़ा।",
+     "अब limits भी लिखिए। Literacy कम थी, इसलिए असर गाने और पढ़कर सुनाने पर टिका था, और colonial press laws ने कई लेखकों को exile या चुप्पी में धकेल दिया।",
+     "Conclusion में कहिए कि regional literature ने Swadeshi को elite programme से जनता की भावना बना दिया, और Bharati के गीत आज भी दिखाते हैं कि भाषा और साहित्य नीचे से nation बना सकते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands आईं या नहीं, Surat, Pondicherry और उन्नीस सौ उनचास जैसे facts सही हैं या नहीं, English press की सीमा का analysis है या नहीं, और limits के साथ answer balanced है या नहीं।"
+   }
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "topic": "eritrea",
+   "case": false,
+   "q": "Why do narrow maritime chokepoints such as the Bab-el-Mandeb matter far more to world trade than their size suggests? Explain with reference to India.",
+   "decode": {
+    "directive": "Explain – make clear how and why",
+    "demands": [
+     "1. Why chokepoints carry outsized importance",
+     "2. What this means for India"
+    ],
+    "limiters": "Bab-el-Mandeb as the example; India's trade and energy",
+    "skeleton": "Intro: what a chokepoint is → Body: (a) why they matter (b) India's stakes → Conclusion: secure sea lanes"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "A chokepoint is a narrow sea passage on a major shipping route. The Bab-el-Mandeb links the Red Sea with the Gulf of Aden, between the Horn of Africa and the Arabian Peninsula."
+    ],
+    [
+     "Why they matter",
+     "• Shipping concentrates there, so any disruption delays a large share of world trade at once.\n• Alternatives are long: avoiding the Red Sea–Suez route means sailing around Africa, raising freight and insurance costs.\n• Coastal states and conflicts nearby can affect safe passage."
+    ],
+    [
+     "India's stakes",
+     "• India's sea trade with Europe runs through the Bab-el-Mandeb, the Red Sea and the Suez Canal.\n• Energy imports and exports of refined products depend on secure sea lanes.\n• The Indian Navy's anti-piracy and escort deployments in the Gulf of Aden protect this route."
+    ],
+    [
+     "Conclusion",
+     "Small in size, chokepoints are large in effect. India's interest lies in freedom of navigation, a naval presence and partnerships with coastal states."
+    ]
+   ],
+   "check": [
+    "Both demands – the general logic and India's stakes",
+    "Location stated correctly",
+    "A simple sketch of the route earns marks",
+    "Neutral tone on regional conflicts"
+   ],
+   "word_count": 147,
+   "narr": {
+    "q": "दूसरा question, GS paper एक से, दस marks का, एक सौ पचास words. Why do narrow maritime chokepoints such as the Bab-el-Mandeb matter far more to world trade than their size suggests? Explain with reference to India.",
+    "decode": "इस question को decode करते हैं। Directive है explain, यानी कैसे और क्यों। दो demands हैं, पहली, छोटे chokepoints इतने अहम क्यों हैं, और दूसरी, India के लिए इसका मतलब। Limiter है Bab el Mandeb का example।",
+    "a": [
+     "Introduction में chokepoint की definition दीजिए, यानी बड़े shipping route पर एक संकरा समुद्री रास्ता, और बताइए कि Bab el Mandeb, Red Sea को Gulf of Aden से जोड़ता है।",
+     "पहली demand। ऐसे रास्तों पर shipping इकट्ठा होती है, इसलिए एक रुकावट से दुनिया के trade का बड़ा हिस्सा एक साथ रुक जाता है। दूसरा रास्ता Africa के चारों ओर है, जिससे freight और insurance महँगे हो जाते हैं। आसपास के देश और conflicts भी सुरक्षित रास्ते पर असर डालते हैं।",
+     "दूसरी demand, India के stakes। Europe के साथ India का समुद्री trade इसी रास्ते से जाता है, energy का आयात और refined products का निर्यात भी सुरक्षित sea lanes पर टिका है, और Indian Navy, Gulf of Aden में anti piracy deployments से इस route की रक्षा करती है।",
+     "Conclusion में कहिए कि chokepoints आकार में छोटे पर असर में बड़े हैं, और India का हित freedom of navigation, naval presence और coastal देशों से partnership में है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands आईं या नहीं, location सही है या नहीं, route का एक छोटा sketch है या नहीं, और regional conflicts पर tone neutral है या नहीं।"
+   }
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "rename",
+   "case": false,
+   "q": "Article 3 gives Parliament, not the States, the final word on the names and boundaries of States. Is this consistent with the federal character of the Constitution? Comment.",
+   "decode": {
+    "directive": "Comment – give a reasoned opinion on the statement",
+    "demands": [
+     "1. What Article 3 provides",
+     "2. Whether it fits Indian federalism"
+    ],
+    "limiters": "Names and boundaries; the hidden demand – the safeguards that exist",
+    "skeleton": "Intro: Article 3 → Body: (a) the procedure (b) the federal debate → Conclusion: a flexible Union with consultation"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Article 3 empowers Parliament, by law, to alter the name, area or boundaries of any State. West Bengal's resolution for the name 'Paschimbanga' is the latest request under it."
+    ],
+    [
+     "The procedure",
+     "• The Bill needs the President's recommendation, and the President refers it to the State Legislature for its views within a set period.\n• Those views are not binding, and a simple majority suffices, since Article 4(2) keeps such laws outside Article 368."
+    ],
+    [
+     "The federal debate",
+     "• Critics see an 'indestructible Union of destructible States'.\n• Yet the design suited a diverse new nation that had to reorganise States on linguistic lines.\n• In practice, names change only on a State's own request, as with Keralam in 2026."
+    ],
+    [
+     "Conclusion",
+     "Article 3 reflects a cooperative, Union-led federalism. Consultation and convention keep it fair; a stronger role for State views could deepen trust."
+    ]
+   ],
+   "check": [
+    "Both demands – the provision and the opinion",
+    "Evidence: Article 4(2), Keralam 2026",
+    "A clear, balanced opinion",
+    "No political criticism"
+   ],
+   "word_count": 139,
+   "narr": {
+    "q": "तीसरा question, GS paper दो से, दस marks का, एक सौ पचास words. Article 3 gives Parliament, not the States, the final word on the names and boundaries of States. Is this consistent with the federal character of the Constitution? Comment.",
+    "decode": "इस question को decode करते हैं। Directive है comment, यानी statement पर अपनी तर्कसंगत राय देनी है। दो demands हैं, Article 3 क्या कहता है, और क्या ये Indian federalism के साथ मेल खाता है। Hidden demand है कि जो safeguards हैं, वो भी बताने हैं।",
+    "a": [
+     "Introduction में बताइए कि Article 3, Parliament को law बनाकर किसी State का नाम, area या boundaries बदलने की power देता है, और West Bengal का Paschimbanga वाला resolution इसी के तहत ताज़ा request है।",
+     "पहली sub heading, procedure। Bill के लिए President की recommendation चाहिए, और President उसे तय समय में राय देने के लिए State Legislature को भेजते हैं। ये राय binding नहीं है, और simple majority काफ़ी है, क्योंकि Article चार दो ऐसे laws को Article तीन सौ अड़सठ से बाहर रखता है।",
+     "दूसरी sub heading, federal debate। Critics इसे indestructible Union of destructible States कहते हैं। पर एक विविध नए देश को linguistic आधार पर States बनाने थे, इसलिए ये design ज़रूरी था। Practice में नाम State की अपनी request पर ही बदलते हैं, जैसे दो हज़ार छब्बीस में Keralam।",
+     "Conclusion में कहिए कि Article 3 एक cooperative, Union led federalism दिखाता है, consultation और convention इसे fair रखते हैं, और State की राय को ज़्यादा वज़न देने से भरोसा और बढ़ सकता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Provision और राय, दोनों आए या नहीं, Article चार दो और Keralam जैसे evidence हैं या नहीं, और राय balanced है या नहीं।"
+   }
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "multialign",
+   "case": false,
+   "q": "Multialignment is often presented as India's answer to a fragmenting world order. Critically examine its gains and limits for India's foreign policy.",
+   "decode": {
+    "directive": "Critically examine – look at both sides and give a reasoned judgement",
+    "demands": [
+     "1. What multialignment is and why it emerged",
+     "2. Its gains",
+     "3. Its limits and risks"
+    ],
+    "limiters": "India's foreign policy; the present, fragmenting order",
+    "skeleton": "Intro: definition → Body: (a) the context (b) gains (c) limits → Conclusion: multialignment with reformed multilateralism"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Multialignment means engaging several major and middle powers at once, issue by issue, while keeping the freedom to decide. It differs from Cold War non-alignment, which kept a distance from rival blocs."
+    ],
+    [
+     "Why it emerged",
+     "• Universal bodies such as the UN Security Council are often deadlocked.\n• Power is shifting, supply chains are being reshaped, and protectionism is rising.\n• Issue-based coalitions offer quicker results."
+    ],
+    [
+     "Gains",
+     "• Room to manoeuvre: India works with the Quad as well as BRICS and the SCO.\n• New platforms led by India – the International Solar Alliance, the Coalition for Disaster Resilient Infrastructure and the Global Biofuels Alliance – give it agenda-setting power.\n• A voice for the Global South, as in its G20 presidency and the Voice of Global South Summits.\n• Diversified partners for technology, energy and markets."
+    ],
+    [
+     "Limits",
+     "• Pressure to take sides in sharp rivalries can test credibility.\n• Competing interests of partners may clash on trade or security.\n• Small coalitions can leave out weaker countries and fragment global governance.\n• Influence finally rests on domestic economic and military strength."
+    ],
+    [
+     "Conclusion",
+     "Multialignment is a sound strategy for an uncertain world, but not a substitute for strength at home or for reformed multilateralism. India gains most when its coalitions add to, rather than replace, inclusive universal institutions."
+    ]
+   ],
+   "check": [
+    "All three demands answered – meaning, gains, limits",
+    "Evidence: Quad, BRICS, SCO, ISA, CDRI, GBA, G20 presidency",
+    "A clear judgement in the conclusion",
+    "No praise or blame of any government"
+   ],
+   "word_count": 206,
+   "narr": {
+    "q": "चौथा question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. Multialignment is often presented as India's answer to a fragmenting world order. Critically examine its gains and limits for India's foreign policy.",
+    "decode": "इस question को decode करते हैं। Directive है critically examine, यानी दोनों पहलू देखकर अपना judgement देना है। तीन demands हैं, पहली, multialignment क्या है और क्यों उभरा, दूसरी, इसके फ़ायदे, और तीसरी, इसकी सीमाएँ। Limiter है India की foreign policy और आज का बिखरता world order।",
+    "a": [
+     "Introduction में definition दीजिए। Multialignment यानी कई बड़ी और middle powers से एक साथ, issue के हिसाब से जुड़ना, और फ़ैसले की आज़ादी बनाए रखना। ये Cold War वाले non alignment से अलग है, जिसमें blocs से दूरी रखी जाती थी।",
+     "पहली sub heading, ये क्यों उभरा। UN Security Council जैसी universal bodies अक्सर अटक जाती हैं, power shift हो रही है, supply chains बदल रही हैं और protectionism बढ़ रहा है। ऐसे में issue based coalitions जल्दी नतीजे देती हैं।",
+     "दूसरी sub heading, फ़ायदे। India, Quad के साथ BRICS और SCO में भी काम करता है, यानी manoeuvre की जगह। International Solar Alliance, CDRI और Global Biofuels Alliance जैसे platforms उसे agenda तय करने की ताक़त देते हैं। G20 presidency और Voice of Global South Summits से वो Global South की आवाज़ बनता है, और technology, energy और markets के लिए partners diversify होते हैं।",
+     "तीसरी sub heading, सीमाएँ। तीखी rivalries में पक्ष चुनने का दबाव credibility को परखता है, partners के हित trade या security पर टकरा सकते हैं, छोटी coalitions कमज़ोर देशों को छोड़ देती हैं, और आख़िर में असर घर की economic और military ताक़त पर ही टिका है।",
+     "Conclusion में judgement दीजिए। Multialignment अनिश्चित दुनिया के लिए सही रणनीति है, पर घर की ताक़त और reformed multilateralism का विकल्प नहीं। India को सबसे ज़्यादा फ़ायदा तब है जब उसकी coalitions, inclusive universal institutions की जगह न लें, उनके साथ काम करें।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands आईं या नहीं, Quad, BRICS, ISA और G20 जैसे evidence हैं या नहीं, conclusion में साफ़ judgement है या नहीं, और किसी सरकार की तारीफ़ या आलोचना तो नहीं है।"
+   }
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "ballot",
+   "case": false,
+   "q": "Postal ballots can widen electoral participation, but they also raise concerns about the secrecy and integrity of the vote. Examine with reference to internally displaced voters, and suggest safeguards.",
+   "decode": {
+    "directive": "Examine – probe the issue and bring out its key facets",
+    "demands": [
+     "1. How postal ballots widen participation",
+     "2. The concerns of secrecy and integrity",
+     "3. Safeguards"
+    ],
+    "limiters": "Internally displaced voters; the Indian law on postal ballots",
+    "skeleton": "Intro: the Manipur decision → Body: (a) participation (b) concerns (c) safeguards → Conclusion: inclusion with integrity"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The Election Commission has allowed eligible internally displaced persons in Manipur to vote by postal ballot through Form 12D. Postal voting rests on Section 60 of the RP Act, 1951, read with the election rules of 1961."
+    ],
+    [
+     "How participation widens",
+     "• Voters who cannot reach their polling stations – service voters, those on election duty, electors above 85 and persons with 40% or more benchmark disability – can still vote.\n• For displaced voters, it keeps the link with their home constituency without a risky journey.\n• ETPBS, since 2016, sends ballots electronically to service voters, cutting delays."
+    ],
+    [
+     "Concerns",
+     "• Secrecy: a ballot marked outside a booth can be watched or pressured, especially in crowded relief camps.\n• Integrity: risk of ballots being collected by agents, or of impersonation.\n• Timeliness: ballots arriving late are rejected, and invalid declarations are common."
+    ],
+    [
+     "Safeguards",
+     "• Voting at supervised facilitation centres in relief camps, with videography.\n• Strict identity checks and a clear ban on collection by agents, with penalties.\n• Wide awareness of the Form 12D deadline – within five days of notification.\n• Counting that begins 30 minutes before EVM counting and ends before the last rounds, as now required."
+    ],
+    [
+     "Conclusion",
+     "Postal ballots are a tool of inclusion. With supervision and clear rules, they can let displaced citizens vote freely and secretly, strengthening faith in elections."
+    ]
+   ],
+   "check": [
+    "All three demands – participation, concerns, safeguards",
+    "Evidence: Section 60, Form 12D, 85 years, 40% disability, ETPBS 2016",
+    "Specific safeguards with who does what",
+    "Neutral tone on the Manipur situation"
+   ],
+   "word_count": 213,
+   "narr": {
+    "q": "पाँचवाँ question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. Postal ballots can widen electoral participation, but they also raise concerns about the secrecy and integrity of the vote. Examine with reference to internally displaced voters, and suggest safeguards.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी issue को गहराई से परखना। तीन demands हैं, पहली, postal ballot से participation कैसे बढ़ता है, दूसरी, secrecy और integrity की चिंताएँ, और तीसरी, safeguards। Limiter है internally displaced voters।",
+    "a": [
+     "Introduction में ताज़ा decision से शुरू कीजिए। Election Commission ने Manipur के eligible IDPs को Form बारह D से postal ballot की इजाज़त दी है, और ये सुविधा RP Act उन्नीस सौ इक्यावन के Section साठ और उन्नीस सौ इकसठ के Rules पर टिकी है।",
+     "पहली sub heading, participation। जो voters booth तक नहीं पहुँच सकते, जैसे service voters, election duty वाले, पचासी साल से ऊपर के electors और चालीस percent या ज़्यादा disability वाले, वे भी vote कर पाते हैं। Displaced voter का अपने constituency से रिश्ता, बिना जोखिम भरे सफ़र के, बना रहता है। और ETPBS, दो हज़ार सोलह से, service voters को ballot electronically भेजता है।",
+     "दूसरी sub heading, चिंताएँ। Booth के बाहर भरे ballot पर नज़र रखी जा सकती है या दबाव डाला जा सकता है, ख़ासकर भीड़ वाले relief camps में। Agents के ballot इकट्ठा करने या impersonation का risk है। और देर से पहुँचे ballots reject हो जाते हैं।",
+     "तीसरी sub heading, safeguards। Relief camps में supervised facilitation centres पर voting, videography के साथ। सख़्त identity checks, और agents के ballot इकट्ठा करने पर साफ़ रोक और सज़ा। Form बारह D की पाँच दिन वाली deadline की जानकारी फैलाना। और counting, EVM से तीस minute पहले शुरू होकर आख़िरी rounds से पहले पूरी हो।",
+     "Conclusion में कहिए कि postal ballot inclusion का औज़ार है, और supervision और साफ़ नियमों के साथ ये displaced नागरिकों को आज़ादी से और गुप्त रूप से vote करने देता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands आईं या नहीं, Section साठ, Form बारह D, पचासी साल, चालीस percent और ETPBS जैसे evidence हैं या नहीं, safeguards में कौन क्या करेगा ये साफ़ है या नहीं, और tone neutral है या नहीं।"
+   }
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "toll",
+   "case": false,
+   "q": "Explain the working of the proposed BOT Toll-cum-Annuity model for National Highways. To what extent can it revive private investment in highway projects with low traffic?",
+   "decode": {
+    "directive": "Explain + To what extent – describe the working, then judge how far it can succeed",
+    "demands": [
+     "1. How the model works",
+     "2. How far it can revive private investment"
+    ],
+    "limiters": "National Highways; projects with low traffic",
+    "skeleton": "Intro: the investment gap → Body: (a) working (b) strengths (c) limits → Conclusion: a calibrated tool"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Private investment in National Highways has slowed where toll revenue is too low to repay the cost. The Ministry of Road Transport and Highways has proposed a BOT Toll-cum-Annuity model that combines the BOT (Toll) model with the Hybrid Annuity Model."
+    ],
+    [
+     "How it works",
+     "• The private concessionaire finances, builds, operates and maintains the road, and collects the toll.\n• The government gives viability gap funding of up to 40% of the project cost during construction.\n• An additional 25% of the cost is paid through assured annuities.\n• The concessionaire thus earns both market-linked toll revenue and fixed payments."
+    ],
+    [
+     "How far it can help",
+     "• It lowers the traffic risk that kept bidders away from weak corridors.\n• Private capital and efficiency return to projects the government would otherwise fund alone.\n• Private responsibility for upkeep can improve quality over the life of the road."
+    ],
+    [
+     "Limits",
+     "• Annuities add long-term fiscal commitments for the government.\n• Wrong traffic forecasts may still lead to stressed projects.\n• Delays in land acquisition and clearances, and the cost of finance, remain hurdles.\n• Fair bidding and clear contracts are needed to avoid renegotiation."
+    ],
+    [
+     "Conclusion",
+     "The model can revive investment to a fair extent, provided support is calibrated to each project, traffic studies are sound and land is ready before award. It shares risk; it cannot remove risk altogether."
+    ]
+   ],
+   "check": [
+    "Both demands – the working and a judgement on 'to what extent'",
+    "Evidence: 40% VGF, 25% annuity, comparison with BOT (Toll) and HAM",
+    "Balanced: fiscal and execution limits noted",
+    "A small comparison table earns marks"
+   ],
+   "word_count": 216,
+   "narr": {
+    "q": "छठा question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. Explain the working of the proposed BOT Toll-cum-Annuity model for National Highways. To what extent can it revive private investment in highway projects with low traffic?",
+    "decode": "इस question को decode करते हैं। यहाँ दो directive words हैं, explain, यानी model कैसे काम करता है, और to what extent, यानी ये private investment को कितना वापस ला सकता है, इस पर judgement। Limiter है कम traffic वाले highway projects।",
+    "a": [
+     "Introduction में बताइए कि जहाँ toll revenue लागत नहीं चुका पाता, वहाँ National Highways में private investment धीमा पड़ा है, और Ministry of Road Transport and Highways ने BOT Toll cum Annuity model प्रस्तावित किया है, जो BOT Toll और Hybrid Annuity Model को जोड़ता है।",
+     "पहली sub heading, model का काम। Private concessionaire सड़क के लिए पैसा लगाता है, बनाता है, चलाता है, maintain करता है और toll वसूलता है। सरकार construction के दौरान project cost का चालीस percent तक viability gap funding देती है, और अलग से पच्चीस percent assured annuity के रूप में। यानी concessionaire को toll भी मिलता है और तय payments भी।",
+     "दूसरी sub heading, ये कितना मदद करेगा। Traffic risk कम होता है, जिसकी वजह से कमज़ोर corridors से bidders दूर रहते थे। Private capital और efficiency उन projects में लौटती है जिन्हें वरना सरकार अकेले बनाती, और upkeep की private ज़िम्मेदारी से सड़क की quality बेहतर रह सकती है।",
+     "तीसरी sub heading, सीमाएँ। Annuities से सरकार पर लंबी fiscal देनदारी बनती है, गलत traffic forecast से projects फिर भी फँस सकते हैं, land acquisition और clearances की देरी और finance की लागत बाधा बनी रहती है, और साफ़ contracts ज़रूरी हैं ताकि renegotiation न हो।",
+     "Conclusion में judgement दीजिए। अगर support हर project के हिसाब से तय हो, traffic studies ठोस हों और award से पहले ज़मीन तैयार हो, तो ये model investment को काफ़ी हद तक वापस ला सकता है। ये risk बाँटता है, ख़त्म नहीं करता।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Working और to what extent वाला judgement, दोनों आए या नहीं, चालीस percent VGF और पच्चीस percent annuity जैसे facts सही हैं या नहीं, fiscal और execution की सीमाएँ हैं या नहीं, और models की एक छोटी comparison table है या नहीं।"
+   }
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "forest",
+   "case": false,
+   "q": "Satellite imagery and GIS can map forests precisely, yet they cannot by themselves settle rights over forest land. Examine in the context of forest governance in India.",
+   "decode": {
+    "directive": "Examine – probe the claim and bring out its facets",
+    "demands": [
+     "1. What digital tools can do",
+     "2. Why they cannot settle rights by themselves"
+    ],
+    "limiters": "Forest governance in India; legal status and rights",
+    "skeleton": "Intro: the digital push → Body: (a) strengths (b) limits → Conclusion: tools plus law and people"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "States are building digital forest records using GIS, DGPS surveys and remote sensing, to map forest boundaries and track change."
+    ],
+    [
+     "What the tools do well",
+     "• Detect deforestation, encroachment and fire quickly.\n• Fix boundaries precisely and support geofencing alerts.\n• Records under the Bharatiya Sakshya Adhiniyam, 2023 can be admitted as evidence."
+    ],
+    [
+     "Why they are not enough",
+     "• Legal status comes from notifications and records; since the Godavarman ruling of 1996, 'forest' also covers land in its dictionary meaning.\n• Digitisation cannot resolve disputed ownership or pending claims under the Forest Rights Act, 2006.\n• Errors in old records become 'official' once digitised."
+    ],
+    [
+     "Conclusion",
+     "Digital maps must sit on settled rights. Verifying records first, mapping with Gram Sabhas and a single shared repository can make them both accurate and just."
+    ]
+   ],
+   "check": [
+    "Both demands – strengths and limits",
+    "Evidence: Godavarman 1996, FRA 2006, BSA 2023",
+    "Analysis of seen cover versus legal status",
+    "Specific way forward"
+   ],
+   "word_count": 126,
+   "narr": {
+    "q": "सातवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. Satellite imagery and GIS can map forests precisely, yet they cannot by themselves settle rights over forest land. Examine in the context of forest governance in India.",
+    "decode": "इस question को decode करते हैं। Directive है examine। दो demands हैं, digital tools क्या कर सकते हैं, और वे अकेले rights क्यों तय नहीं कर सकते। Limiter है India का forest governance।",
+    "a": [
+     "Introduction में बताइए कि States, GIS, DGPS surveys और remote sensing से digital forest records बना रहे हैं, ताकि boundaries और बदलाव पर नज़र रहे।",
+     "पहली sub heading, tools की ताक़त। ये deforestation, encroachment और आग को जल्दी पकड़ते हैं, boundaries को सटीक बनाते हैं और geofencing alerts देते हैं, और Bharatiya Sakshya Adhiniyam, दो हज़ार तेईस के तहत ऐसे records evidence के रूप में माने जा सकते हैं।",
+     "दूसरी sub heading, ये काफ़ी क्यों नहीं। Legal status, notifications और records से आता है, और उन्नीस सौ छियानवे के Godavarman ruling के बाद forest का dictionary meaning भी गिना जाता है। Digitisation, disputed ownership या Forest Rights Act के pending claims को हल नहीं करता, और पुराने records की गलतियाँ digital होकर official बन जाती हैं।",
+     "Conclusion में कहिए कि digital maps, settled rights की नींव पर ही टिकने चाहिए। पहले records verify करना, Gram Sabhas के साथ mapping, और एक shared repository, इन्हें सटीक भी बनाएँगे और न्यायपूर्ण भी।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Strengths और limits, दोनों आए या नहीं, Godavarman, FRA और BSA जैसे evidence हैं या नहीं, और way forward specific है या नहीं।"
+   }
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "dam",
+   "case": false,
+   "q": "Discuss the institutional framework for dam safety in India under the Dam Safety Act, 2021. What gaps still need attention?",
+   "decode": {
+    "directive": "Discuss – examine from different angles and conclude",
+    "demands": [
+     "1. The institutional framework",
+     "2. The remaining gaps"
+    ],
+    "limiters": "Dam Safety Act, 2021; national bodies",
+    "skeleton": "Intro: why dam safety matters → Body: (a) framework (b) gaps → Conclusion: from law to practice"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "India has a large number of big dams, many of them ageing, so their safety is vital for lives, water and power. The national dam safety committee met for the 13th time in December 2026."
+    ],
+    [
+     "The framework",
+     "• The Dam Safety Act, 2021 gives the system a statutory basis.\n• The National Committee on Dam Safety, under the Ministry of Jal Shakti and chaired by the Chairman of the Central Water Commission, recommends standards and studies dam failures.\n• It may set up sub-committees with States to watch selected inter-State dams.\n• States have their own dam safety organisations."
+    ],
+    [
+     "Gaps",
+     "• Many old dams need costly rehabilitation.\n• Inspection and instrumentation vary across States.\n• Inter-State dams can see disputes over responsibility.\n• Emergency action plans and public warning systems are uneven."
+    ],
+    [
+     "Conclusion",
+     "The law is in place; the task now is funding, regular inspection and tested emergency plans, so that no dam failure repeats."
+    ]
+   ],
+   "check": [
+    "Both demands – framework and gaps",
+    "Evidence: Act 2021, NCDS under Jal Shakti, CWC Chairman",
+    "Gaps are specific",
+    "Practical conclusion"
+   ],
+   "word_count": 148,
+   "narr": {
+    "q": "आठवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. Discuss the institutional framework for dam safety in India under the Dam Safety Act, 2021. What gaps still need attention?",
+    "decode": "इस question को decode करते हैं। Directive है discuss। दो demands हैं, institutional framework, और बाक़ी gaps। Limiter है Dam Safety Act, दो हज़ार इक्कीस।",
+    "a": [
+     "Introduction में बताइए कि India में बड़े dams बहुत हैं, कई पुराने, इसलिए उनकी safety जान, पानी और बिजली के लिए ज़रूरी है, और National Committee on Dam Safety की तेरहवीं meeting दिसंबर दो हज़ार छब्बीस में हुई।",
+     "पहली sub heading, framework। Dam Safety Act, दो हज़ार इक्कीस इस system को statutory आधार देता है। NCDS, Ministry of Jal Shakti के तहत है, Central Water Commission के Chairman इसके Chairperson हैं, ये standards सुझाती है और dam failures की study करती है, और States के साथ sub committees बनाकर inter State dams पर नज़र रख सकती है।",
+     "दूसरी sub heading, gaps। कई पुराने dams को महँगी मरम्मत चाहिए, inspection और instrumentation हर State में अलग है, inter State dams पर ज़िम्मेदारी के झगड़े हो सकते हैं, और emergency action plans और warning systems असमान हैं।",
+     "Conclusion में कहिए कि law मौजूद है, अब ज़रूरत funding, नियमित inspection और tested emergency plans की है, ताकि कोई dam failure दोबारा न हो।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Framework और gaps, दोनों आए या नहीं, Act, Jal Shakti और CWC Chairman जैसे facts सही हैं या नहीं, gaps specific हैं या नहीं, और conclusion practical है या नहीं।"
+   }
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "topic": "ethics",
+   "case": false,
+   "q": "'A noble end does not justify every means.' Examine this statement with reference to public service.",
+   "decode": {
+    "directive": "Examine – probe the statement and bring out its facets",
+    "demands": [
+     "1. Meaning of the means–ends principle",
+     "2. Its relevance in public service"
+    ],
+    "limiters": "Public service; examples from administration",
+    "skeleton": "Intro: the principle → Body: (a) meaning (b) public service examples → Conclusion: integrity of process"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The principle holds that the moral worth of an action depends on how a goal is pursued, not only on the goal. Gandhi held that pure ends need pure means."
+    ],
+    [
+     "Meaning",
+     "• Wrong means corrupt the end itself and harm innocent people.\n• History shows that even acts of great courage, when they hurt the innocent, invite questions about method."
+    ],
+    [
+     "In public service",
+     "• An officer who fakes records to show quick results damages trust, even if the target is good.\n• Bypassing due process for a development project may violate the rights of forest dwellers or voters.\n• Pressure on voters, even for 'good' outcomes, defeats a free and secret ballot."
+    ],
+    [
+     "Conclusion",
+     "In public service, process is part of the result. Lawful, transparent and fair means keep public trust, which no single achievement can replace."
+    ]
+   ],
+   "check": [
+    "Both demands – meaning and application",
+    "Examples from administration",
+    "A thinker used correctly",
+    "Clear conclusion on process"
+   ],
+   "word_count": 132,
+   "narr": {
+    "q": "नौवाँ question, GS paper चार से, दस marks का, एक सौ पचास words. 'A noble end does not justify every means.' Examine this statement with reference to public service.",
+    "decode": "इस question को decode करते हैं। Directive है examine। दो demands हैं, means और ends वाले principle का मतलब, और public service में इसकी relevance। Limiter है administration के examples।",
+    "a": [
+     "Introduction में principle बताइए, कि किसी काम की नैतिकता सिर्फ़ goal से नहीं, goal तक पहुँचने के तरीक़े से भी तय होती है, और Gandhi जी कहते थे कि pure ends के लिए pure means चाहिए।",
+     "पहली sub heading, मतलब। गलत तरीक़े ख़ुद goal को दूषित करते हैं और बेक़सूर लोगों को नुक़सान पहुँचाते हैं। इतिहास भी दिखाता है कि बड़ी हिम्मत वाले काम भी, अगर बेक़सूरों को चोट पहुँचाएँ, तो तरीक़े पर सवाल उठते हैं।",
+     "दूसरी sub heading, public service। जो officer जल्दी नतीजे दिखाने के लिए records बदलता है, वो भरोसा तोड़ता है, चाहे target अच्छा हो। Development project के लिए due process छोड़ना, forest dwellers या voters के अधिकार छीन सकता है। और voters पर दबाव, किसी अच्छे नतीजे के लिए भी, free और secret ballot को ख़त्म करता है।",
+     "Conclusion में कहिए कि public service में process भी result का हिस्सा है, और lawful, transparent और fair तरीक़े ही वो भरोसा बचाते हैं जिसकी जगह कोई एक उपलब्धि नहीं ले सकती।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। मतलब और application, दोनों आए या नहीं, administration के examples हैं या नहीं, Gandhi जी का उल्लेख सही जगह है या नहीं, और conclusion process पर साफ़ है या नहीं।"
+   }
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "topic": "ethics_case",
+   "case": true,
+   "q": "Ravi is the district collector of a forest district. A mining company's project, which promises jobs and revenue, awaits his recommendation, and the State government wants it cleared within a week. While reviewing the file, Ravi finds that part of the land is recorded as forest and that a community forest rights claim of a nearby village is still pending before the Gram Sabha. The company argues that the digital land records show the area as open land. A senior officer advises him to recommend the project now and let the claim be settled later. Villagers have begun protesting, and local media are watching. Ravi also knows that a delay could hurt his annual appraisal, and the company has hinted that it may go to court if the file is held up.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate Ravi's options and suggest the course of action he should take, with reasons.",
+   "decode": {
+    "directive": "Case study – (a) issues and stakeholders, (b) options and a reasoned course of action",
+    "demands": [
+     "(a) Ethical issues and stakeholders",
+     "(b) Options with merits and demerits, and the chosen course"
+    ],
+    "limiters": "The collector's role; the pending claim; the one-week deadline",
+    "skeleton": "Dilemma → (a) issues + stakeholders → options → chosen course → long-term measures → values"
+   },
+   "answer": [
+    [
+     "The dilemma",
+     "Ravi must balance pressure for quick development against the legal rights of forest dwellers and his duty to follow due process."
+    ],
+    [
+     "(a) Ethical issues and stakeholders",
+     "• Rule of law and due process versus speed and political pressure.\n• Justice to a community whose rights claim is pending.\n• Integrity: not hiding a known fact behind a convenient digital record.\n• Stakeholders: villagers, the company and its future workers, the State government, the environment, and public trust in administration."
+    ],
+    [
+     "Options",
+     "• Recommend now: quick and pleasing to superiors, but may extinguish a legal right and invite litigation.\n• Reject outright: protects the village, but ignores jobs and revenue without reasons.\n• Hold the recommendation until the claim is verified, while speeding up that verification: lawful and fair, though slower."
+    ],
+    [
+     "Course of action",
+     "• Record the pending claim and the forest status formally, and inform the government in writing.\n• Ask the Gram Sabha and revenue officials to verify the claim within a fixed time, with the village heard.\n• Then recommend on facts – with conditions on compensation, benefit-sharing and environmental safeguards if the project proceeds."
+    ],
+    [
+     "Long-term measures and values",
+     "• Verify land and forest records before digitisation, with Gram Sabha mapping.\n• Values shown: integrity, courage, fairness, accountability and concern for the vulnerable."
+    ]
+   ],
+   "check": [
+    "Both parts (a) and (b) answered",
+    "All stakeholders named",
+    "Options with merits and demerits",
+    "A clear, lawful, practical course of action with values"
+   ],
+   "word_count": 203,
+   "narr": {
+    "q": "दसवाँ question, GS paper चार से, case study, बीस marks का, दो सौ पचास words. Ravi is the district collector of a forest district. A mining company's project, which promises jobs and revenue, awaits his recommendation, and the State government wants it cleared within a week. While reviewing the file, Ravi finds that part of the land is recorded as forest and that a community forest rights claim of a nearby village is still pending before the Gram Sabha. The company argues that the digital land records show the area as open land. A senior officer advises him to recommend the project now and let the claim be settled later. Villagers have begun protesting, and local media are watching. Ravi also knows that a delay could hurt his annual appraisal, and the company has hinted that it may go to court if the file is held up.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate Ravi's options and suggest the course of action he should take, with reasons.",
+    "decode": "इस case को decode करते हैं। ये case study है, यानी part a में ethical issues और stakeholders, और part b में options तौलकर reasons के साथ course of action देना है। Limiters हैं, collector की भूमिका, pending claim, और एक हफ़्ते की deadline।",
+    "a": [
+     "पहले dilemma एक line में लिखिए। Ravi को जल्दी development के दबाव और forest dwellers के legal rights और due process की duty के बीच balance करना है।",
+     "Part a, ethical issues। Rule of law और due process बनाम जल्दी और political दबाव, जिस community का claim pending है उसके साथ न्याय, और integrity, यानी एक जानी हुई सच्चाई को सुविधाजनक digital record के पीछे न छिपाना। Stakeholders हैं, गाँव वाले, company और उसके भावी workers, State government, environment, और administration पर public trust।",
+     "अब options। अभी recommend करना जल्दी है और ऊपर वालों को पसंद आएगा, पर एक legal right ख़त्म कर सकता है और litigation ला सकता है। सीधे reject करना गाँव को बचाता है, पर बिना कारण jobs और revenue को नकारता है। Claim verify होने तक recommendation रोकना, और verification तेज़ करना, lawful और fair है, भले थोड़ा धीमा हो।",
+     "Part b, course of action। Pending claim और forest status को formally record कीजिए और सरकार को लिखित में बताइए। Gram Sabha और revenue officials से तय समय में claim verify करवाइए, गाँव की बात सुनकर। फिर facts पर recommend कीजिए, और project आगे बढ़े तो compensation, benefit sharing और environmental safeguards की शर्तों के साथ।",
+     "आख़िर में long term measures और values। Digitisation से पहले land और forest records को Gram Sabha mapping के साथ verify करना। और values, यानी integrity, courage, fairness, accountability और कमज़ोर वर्गों की चिंता।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Part a और part b, दोनों आए या नहीं, सारे stakeholders हैं या नहीं, options के merits और demerits हैं या नहीं, और course of action साफ़, lawful और practical है या नहीं।"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "q": "How did regional-language poetry and journalism carry the message of Swadeshi beyond the English-educated elite? Illustrate with reference to Subramania Bharati.",
+   "case": false,
+   "topic": "bharati"
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "q": "Why do narrow maritime chokepoints such as the Bab-el-Mandeb matter far more to world trade than their size suggests? Explain with reference to India.",
+   "case": false,
+   "topic": "eritrea"
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "Article 3 gives Parliament, not the States, the final word on the names and boundaries of States. Is this consistent with the federal character of the Constitution? Comment.",
+   "case": false,
+   "topic": "rename"
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "Multialignment is often presented as India's answer to a fragmenting world order. Critically examine its gains and limits for India's foreign policy.",
+   "case": false,
+   "topic": "multialign"
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "Postal ballots can widen electoral participation, but they also raise concerns about the secrecy and integrity of the vote. Examine with reference to internally displaced voters, and suggest safeguards.",
+   "case": false,
+   "topic": "ballot"
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "Explain the working of the proposed BOT Toll-cum-Annuity model for National Highways. To what extent can it revive private investment in highway projects with low traffic?",
+   "case": false,
+   "topic": "toll"
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "Satellite imagery and GIS can map forests precisely, yet they cannot by themselves settle rights over forest land. Examine in the context of forest governance in India.",
+   "case": false,
+   "topic": "forest"
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "Discuss the institutional framework for dam safety in India under the Dam Safety Act, 2021. What gaps still need attention?",
+   "case": false,
+   "topic": "dam"
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "q": "'A noble end does not justify every means.' Examine this statement with reference to public service.",
+   "case": false,
+   "topic": "ethics"
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "q": "Ravi is the district collector of a forest district. A mining company's project, which promises jobs and revenue, awaits his recommendation, and the State government wants it cleared within a week. While reviewing the file, Ravi finds that part of the land is recorded as forest and that a community forest rights claim of a nearby village is still pending before the Gram Sabha. The company argues that the digital land records show the area as open land. A senior officer advises him to recommend the project now and let the claim be settled later. Villagers have begun protesting, and local media are watching. Ravi also knows that a delay could hurt his annual appraisal, and the company has hinted that it may go to court if the file is held up.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate Ravi's options and suggest the course of action he should take, with reasons.",
+   "case": true,
+   "topic": "ethics_case"
+  }
+ ]
+}
