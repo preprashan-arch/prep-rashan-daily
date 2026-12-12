@@ -4127,14 +4127,13 @@
    ],
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "15ace9703104fc7b22581b8f433fb4e8",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Helped\" – heard \"help\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
+    "why": [],
     "checked": "2026-12-12T10:52+05:30",
-    "names": [
-     "Helped"
+    "reviewed": "listened (faster-whisper small, beam 5, word times): Row II '… 53.4 billion, helped narrow the overall trade deficit' at 103.4–108.1 s – the voice says the line in full; 'helped' before 'narrow' has an unreleased final t that the recogniser writes as 'help' – an English verb, not a name, nothing rob",
+    "fails_before": [
+     "T5 ROBOTIC – name heard wrongly: \"Helped\" – heard \"help\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ]
    }
   },
