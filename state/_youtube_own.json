@@ -3,46 +3,15 @@
  "links": {},
  "run": {
   "date": "2026-12-12",
-  "started": "2026-12-12T09:43+05:30",
-  "phase": "finished",
-  "items": 2,
-  "done": [
-   {
-    "file": "11_December_2026",
-    "id": "pa1212-yo-4q",
-    "title": "Ethics in today's news – 3-level UPSC Prelims MCQs | GS-IV | 11 December 2026 #Shorts",
-    "status": "done",
-    "video": "wnAcoTAmE_M",
-    "url": "https://youtu.be/wnAcoTAmE_M",
-    "via": "own",
-    "uploaded": "2026-12-12T09:43+05:30",
-    "thumb": "set",
-    "scheduled": "2026-12-12T12:01:00+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-12T09:43+05:30"
-   },
-   {
-    "file": "11_December_2026",
-    "id": "pa1212-yo-4a",
-    "title": "GS-IV MCQ Answers (3 levels): Ethics in today's news | 11 December 2026 #Shorts",
-    "status": "done",
-    "video": "xUrKUAIBo_8",
-    "url": "https://youtu.be/xUrKUAIBo_8",
-    "via": "own",
-    "uploaded": "2026-12-12T09:43+05:30",
-    "scheduled": "2026-12-12T13:02:00+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-12T09:43+05:30"
-   }
-  ],
+  "started": "2026-12-12T09:44+05:30",
+  "phase": "staging",
+  "items": 1,
+  "done": [],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
-  "finished": "2026-12-12T09:44+05:30",
   "updated": "2026-12-12T09:44+05:30"
  },
  "check": {
