@@ -6174,14 +6174,13 @@
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-III MCQ: From FTAs to Exports\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – From FTAs to Exports | 11 December 2026\nThe concept behind the 8 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 24.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS3",
    "next_tag": "Next Question Tests your Knowledge on Renaming of States at 10 AM",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "323280e0887b55c153ee2acc921dd967",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T09:28+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5): the clip's voice ends at 163–166 s with the Mains angle '… इस पर सवाल बन सकता है', then the end card – by design the Concept clip stops before 'अब इसी विषय के PYQ … Previous year and possible questions' (concept.ppt_clauses, 11 Dec 2026), so 'Previous' is not",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T09:14+05:30",
-    "names": [
-     "Previous"
     ]
    }
   },
@@ -6366,14 +6365,13 @@
    "next_tag": "Next Question Tests your Knowledge on Renaming of States at 10 AM",
    "title": "GS-III | Concept – From FTAs to Exports | 11 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "323280e0887b55c153ee2acc921dd967",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T09:28+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5): the clip's voice ends at 163–166 s with the Mains angle '… इस पर सवाल बन सकता है', then the end card – by design the Concept clip stops before 'अब इसी विषय के PYQ … Previous year and possible questions' (concept.ppt_clauses, 11 Dec 2026), so 'Previous' is not",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T09:14+05:30",
-    "names": [
-     "Previous"
     ]
    }
   },
