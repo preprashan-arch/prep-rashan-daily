@@ -520,7 +520,13 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/pa1212-in-3q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "585c92ceb42833864e9aee737872eb7b",
+    "why": [],
+    "checked": "2026-12-12T09:24+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -583,7 +589,13 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "585c92ceb42833864e9aee737872eb7b",
+    "why": [],
+    "checked": "2026-12-12T09:24+05:30"
+   }
   },
   {
    "day": 1,
@@ -3765,7 +3777,13 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "7737b3c92794eedec20e9a4806044e07",
+    "why": [],
+    "checked": "2026-12-12T09:24+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -6671,7 +6689,13 @@
    "cover": "pa1212-in-3a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/pa1212-in-3a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-II MCQ answers explained – all 3 levels: Renaming of States\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II MCQs Explained – Renaming of States | 11 December 2026\nThe questions went live at 10 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 11:30 AM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS2",
-   "answer": "✅ The Concept: (b) Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I\n🎯 The UPSC Prep-Check: (a) I and III only\n🏆 The UPSC Expert: (c) There are two correct statements, that are statements I and III."
+   "answer": "✅ The Concept: (b) Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I\n🎯 The UPSC Prep-Check: (a) I and III only\n🏆 The UPSC Expert: (c) There are two correct statements, that are statements I and III.",
+   "sync": {
+    "result": "PASS",
+    "md5": "0e9e6907cedab3080575c81674cc9681",
+    "why": [],
+    "checked": "2026-12-12T09:24+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -6723,7 +6747,18 @@
    "cover": "pa1212-in-3c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/pa1212-in-3c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-II MCQ: Paschimbanga\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – Paschimbanga | 11 December 2026\nThe concept behind the 10 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 12.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS2",
-   "next_tag": "Next Question Tests your Knowledge on Ethics in today's news at 12 PM"
+   "next_tag": "Next Question Tests your Knowledge on Ethics in today's news at 12 PM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "88d07f28d212ea643657941a894330c1",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Prelims\" – heard \"parliament\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T09:24+05:30",
+    "names": [
+     "Prelims"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -6847,7 +6882,13 @@
    ],
    "caption": "✅ GS-II MCQ answers explained – all 3 levels: Renaming of States\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II MCQs Explained – Renaming of States | 11 December 2026\nThe questions went live at 10 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 11:30 AM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (b) Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I\n🎯 The UPSC Prep-Check: (a) I and III only\n🏆 The UPSC Expert: (c) There are two correct statements, that are statements I and III.",
-   "title": "GS-II | MCQs Explained (3 levels) – Renaming of States | 11 December 2026"
+   "title": "GS-II | MCQs Explained (3 levels) – Renaming of States | 11 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "0e9e6907cedab3080575c81674cc9681",
+    "why": [],
+    "checked": "2026-12-12T09:24+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -6898,7 +6939,18 @@
    ],
    "caption": "💡 The concept behind the GS-II MCQ: Paschimbanga\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – Paschimbanga | 11 December 2026\nThe concept behind the 10 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 12.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Ethics in today's news at 12 PM",
-   "title": "GS-II | Concept – Paschimbanga | 11 December 2026"
+   "title": "GS-II | Concept – Paschimbanga | 11 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "88d07f28d212ea643657941a894330c1",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Prelims\" – heard \"parliament\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T09:24+05:30",
+    "names": [
+     "Prelims"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -7064,7 +7116,13 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "934e6d766231f01dbe4d27d5b32bfa2e",
+    "why": [],
+    "checked": "2026-12-12T09:24+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -7134,7 +7192,18 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "20dcbad14f315d168bfbbc0ca4c767a3",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Prelims\" – heard \"parliament\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T09:24+05:30",
+    "names": [
+     "Prelims"
+    ]
+   }
   },
   {
    "platform": "instagram",
