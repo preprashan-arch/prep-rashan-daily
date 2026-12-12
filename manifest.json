@@ -295,7 +295,13 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/pa1212-in-2q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "385ad7257b4ab3e0913daa107dcb7955",
+    "why": [],
+    "checked": "2026-12-12T09:14+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -358,7 +364,13 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "385ad7257b4ab3e0913daa107dcb7955",
+    "why": [],
+    "checked": "2026-12-12T09:14+05:30"
+   }
   },
   {
    "day": 1,
@@ -3627,7 +3639,13 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "20d5fb5e8ea79b7e9fc0783bbfc497de",
+    "why": [],
+    "checked": "2026-12-12T09:14+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -6081,7 +6099,13 @@
    "cover": "pa1212-in-2a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/pa1212-in-2a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-III MCQ answers explained – all 3 levels: FTAs and export competitiveness\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – FTAs and export competitiveness | 11 December 2026\nThe questions went live at 8 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 9:30 AM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS3",
-   "answer": "✅ The Concept: (b) Imports move from a cheaper outsider to a costlier partner\n🎯 The UPSC Prep-Check: (b) I, II and III\n🏆 The UPSC Expert: (d) A-2, B-3, C-4, D-1"
+   "answer": "✅ The Concept: (b) Imports move from a cheaper outsider to a costlier partner\n🎯 The UPSC Prep-Check: (b) I, II and III\n🏆 The UPSC Expert: (d) A-2, B-3, C-4, D-1",
+   "sync": {
+    "result": "PASS",
+    "md5": "047cd49177e4d3f549b35cefc848db88",
+    "why": [],
+    "checked": "2026-12-12T09:14+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -6133,7 +6157,18 @@
    "cover": "pa1212-in-2c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/pa1212-in-2c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-III MCQ: From FTAs to Exports\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – From FTAs to Exports | 11 December 2026\nThe concept behind the 8 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 24.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS3",
-   "next_tag": "Next Question Tests your Knowledge on Renaming of States at 10 AM"
+   "next_tag": "Next Question Tests your Knowledge on Renaming of States at 10 AM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "323280e0887b55c153ee2acc921dd967",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T09:14+05:30",
+    "names": [
+     "Previous"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -6257,7 +6292,13 @@
    ],
    "caption": "✅ GS-III MCQ answers explained – all 3 levels: FTAs and export competitiveness\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – FTAs and export competitiveness | 11 December 2026\nThe questions went live at 8 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 9:30 AM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (b) Imports move from a cheaper outsider to a costlier partner\n🎯 The UPSC Prep-Check: (b) I, II and III\n🏆 The UPSC Expert: (d) A-2, B-3, C-4, D-1",
-   "title": "GS-III | MCQs Explained (3 levels) – FTAs and export competitiveness | 11 December 2026"
+   "title": "GS-III | MCQs Explained (3 levels) – FTAs and export competitiveness | 11 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "047cd49177e4d3f549b35cefc848db88",
+    "why": [],
+    "checked": "2026-12-12T09:14+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -6308,7 +6349,18 @@
    ],
    "caption": "💡 The concept behind the GS-III MCQ: From FTAs to Exports\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – From FTAs to Exports | 11 December 2026\nThe concept behind the 8 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 24.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Renaming of States at 10 AM",
-   "title": "GS-III | Concept – From FTAs to Exports | 11 December 2026"
+   "title": "GS-III | Concept – From FTAs to Exports | 11 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "323280e0887b55c153ee2acc921dd967",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T09:14+05:30",
+    "names": [
+     "Previous"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -6474,7 +6526,13 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "618979e38549048e359c181ffe429dcb",
+    "why": [],
+    "checked": "2026-12-12T09:14+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -6544,7 +6602,18 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "c7d5995ba41f79287b7f358ce1ac7ba7",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T09:14+05:30",
+    "names": [
+     "Previous"
+    ]
+   }
   },
   {
    "platform": "instagram",
