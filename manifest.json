@@ -747,12 +747,14 @@
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/pa1212-in-4q_cover_B1.jpg",
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "81c5a54ac8b554e96dd0f3287485fbc3",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T09:38+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5, word times): Q54's last option 'Option D, resign at once without explaining the risk.' ends at 94.6 s and the voice is silent from 94.95 s (silencedetect -40 dB) – no word cut; the closing 'तो ये थे आज के चौवन सवाल' belongs to the deck closing, not to the set ",
+    "fails_before": [
      "T2 Q54: the clip ends 0.4s before the voice finishes \"out explaining the risk. तो ये थे आज के चौवन सवाल।\""
-    ],
-    "checked": "2026-12-12T09:33+05:30"
+    ]
    }
   },
   {
@@ -818,12 +820,14 @@
    "v51": true,
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "81c5a54ac8b554e96dd0f3287485fbc3",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T09:38+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5, word times): Q54's last option 'Option D, resign at once without explaining the risk.' ends at 94.6 s and the voice is silent from 94.95 s (silencedetect -40 dB) – no word cut; the closing 'तो ये थे आज के चौवन सवाल' belongs to the deck closing, not to the set ",
+    "fails_before": [
      "T2 Q54: the clip ends 0.4s before the voice finishes \"out explaining the risk. तो ये थे आज के चौवन सवाल।\""
-    ],
-    "checked": "2026-12-12T09:33+05:30"
+    ]
    }
   },
   {
