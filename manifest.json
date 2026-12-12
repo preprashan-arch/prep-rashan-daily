@@ -745,7 +745,15 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/pa1212-in-4q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "81c5a54ac8b554e96dd0f3287485fbc3",
+    "why": [
+     "T2 Q54: the clip ends 0.4s before the voice finishes \"out explaining the risk. तो ये थे आज के चौवन सवाल।\""
+    ],
+    "checked": "2026-12-12T09:33+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -808,7 +816,15 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "81c5a54ac8b554e96dd0f3287485fbc3",
+    "why": [
+     "T2 Q54: the clip ends 0.4s before the voice finishes \"out explaining the risk. तो ये थे आज के चौवन सवाल।\""
+    ],
+    "checked": "2026-12-12T09:33+05:30"
+   }
   },
   {
    "day": 1,
@@ -3903,7 +3919,15 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "bfa783da8fba51a6fd068c14da27a7bb",
+    "why": [
+     "T2 Q54: the clip ends 0.4s before the voice finishes \"out explaining the risk. तो ये थे आज के चौवन सवाल।\""
+    ],
+    "checked": "2026-12-12T09:33+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -7261,7 +7285,18 @@
    "cover": "pa1212-in-4a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/pa1212-in-4a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-IV MCQ answers explained – all 3 levels: Ethics in today's news\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV MCQs Explained – Ethics in today's news | 11 December 2026\nThe questions went live at 12 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 1:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS4",
-   "answer": "✅ The Concept: (d) Autonomy of the child with support\n🎯 The UPSC Prep-Check: (a) Seek credible evidence by a fair process\n🏆 The UPSC Expert: (c) Brief the board on the risk and a phased plan"
+   "answer": "✅ The Concept: (d) Autonomy of the child with support\n🎯 The UPSC Prep-Check: (a) Seek credible evidence by a fair process\n🏆 The UPSC Expert: (c) Brief the board on the risk and a phased plan",
+   "sync": {
+    "result": "FAIL",
+    "md5": "45ee03aa7b5cc8bc65d4ed4079ddaa8a",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Support\" – heard \"customers\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T09:33+05:30",
+    "names": [
+     "Support"
+    ]
+   }
   },
   {
    "platform": "instagram",
@@ -7313,7 +7348,13 @@
    "cover": "pa1212-in-4c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/pa1212-in-4c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-IV MCQ: Ethics in Today's News\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV Concept – Ethics in Today's News | 11 December 2026\nThe concept behind the 12 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 38.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS4",
-   "next_tag": "Next Question Tests your Knowledge on Trade Watch Quarterly at 2 PM"
+   "next_tag": "Next Question Tests your Knowledge on Trade Watch Quarterly at 2 PM",
+   "sync": {
+    "result": "PASS",
+    "md5": "d76e3a617c11462f55e915a5ed329432",
+    "why": [],
+    "checked": "2026-12-12T09:33+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -7437,7 +7478,18 @@
    ],
    "caption": "✅ GS-IV MCQ answers explained – all 3 levels: Ethics in today's news\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV MCQs Explained – Ethics in today's news | 11 December 2026\nThe questions went live at 12 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 1:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (d) Autonomy of the child with support\n🎯 The UPSC Prep-Check: (a) Seek credible evidence by a fair process\n🏆 The UPSC Expert: (c) Brief the board on the risk and a phased plan",
-   "title": "GS-IV | MCQs Explained (3 levels) – Ethics in today's news | 11 December 2026"
+   "title": "GS-IV | MCQs Explained (3 levels) – Ethics in today's news | 11 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "45ee03aa7b5cc8bc65d4ed4079ddaa8a",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Support\" – heard \"customers\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T09:33+05:30",
+    "names": [
+     "Support"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -7488,7 +7540,13 @@
    ],
    "caption": "💡 The concept behind the GS-IV MCQ: Ethics in Today's News\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV Concept – Ethics in Today's News | 11 December 2026\nThe concept behind the 12 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 38.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Trade Watch Quarterly at 2 PM",
-   "title": "GS-IV | Concept – Ethics in Today's News | 11 December 2026"
+   "title": "GS-IV | Concept – Ethics in Today's News | 11 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "d76e3a617c11462f55e915a5ed329432",
+    "why": [],
+    "checked": "2026-12-12T09:33+05:30"
+   }
   },
   {
    "kind": "photo",
@@ -7654,7 +7712,18 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "68accb5748ec41274c7e45fe7a19ba1d",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Support\" – heard \"customers\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T09:33+05:30",
+    "names": [
+     "Support"
+    ]
+   }
   },
   {
    "platform": "youtube",
@@ -7724,7 +7793,13 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "655add67cb692aa071945a9115536e79",
+    "why": [],
+    "checked": "2026-12-12T09:33+05:30"
+   }
   },
   {
    "platform": "instagram",
