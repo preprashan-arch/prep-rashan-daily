@@ -1434,14 +1434,13 @@
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/pa1212-in-7q_cover_B1.jpg",
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "31020e2180311d92874bec2418d1f6b2",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T10:46+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5): 'Match List 1 with List 2, where List 1 is person and List 2 is link with Indian archaeology' at 93.0 s – 'link' said correctly",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Link\" – heard \"linked\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T10:01+05:30",
-    "names": [
-     "Link"
     ]
    }
   },
@@ -1508,14 +1507,13 @@
    "v51": true,
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "31020e2180311d92874bec2418d1f6b2",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T10:46+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5): 'Match List 1 with List 2, where List 1 is person and List 2 is link with Indian archaeology' at 93.0 s – 'link' said correctly",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Link\" – heard \"linked\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T10:01+05:30",
-    "names": [
-     "Link"
     ]
    }
   },
