@@ -1667,7 +1667,18 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/pa1212-in-8q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "759c28382e2ba9762f2a6595a24e8876",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Vallabhbhai\" – heard \"valabhai\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T10:17+05:30",
+    "names": [
+     "Vallabhbhai"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -1730,7 +1741,18 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "759c28382e2ba9762f2a6595a24e8876",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Vallabhbhai\" – heard \"valabhai\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T10:17+05:30",
+    "names": [
+     "Vallabhbhai"
+    ]
+   }
   },
   {
    "day": 1,
@@ -4488,7 +4510,18 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "323413afdd2bb934064262ba947efb1f",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Vallabhbhai\" – heard \"valabhai\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T10:17+05:30",
+    "names": [
+     "Vallabhbhai"
+    ]
+   }
   },
   {
    "platform": "youtube",
@@ -9732,7 +9765,22 @@
    "cover": "pa1212-in-8a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/pa1212-in-8a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: C. Rajagopalachari\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – C. Rajagopalachari | 11 December 2026\nThe questions went live at 8 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 9:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS1",
-   "answer": "✅ The Concept: (d) They opposed council entry and stressed Gandhi's constructive programme\n🎯 The UPSC Prep-Check: (b) Only two\n🏆 The UPSC Expert: (a) II-IV-I-III"
+   "answer": "✅ The Concept: (d) They opposed council entry and stressed Gandhi's constructive programme\n🎯 The UPSC Prep-Check: (b) Only two\n🏆 The UPSC Expert: (a) II-IV-I-III",
+   "sync": {
+    "result": "FAIL",
+    "md5": "5d3a6058209d261186cf0961caa9962a",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Formula\" – heard \"or\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"General\" – heard \"rajendr\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Governor\" – heard \"cooperation\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T10:17+05:30",
+    "names": [
+     "Formula",
+     "General",
+     "Governor"
+    ]
+   }
   },
   {
    "platform": "instagram",
@@ -9784,7 +9832,28 @@
    "cover": "pa1212-in-8c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/pa1212-in-8c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: C. Rajagopalachari\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – C. Rajagopalachari | 11 December 2026\nThe concept behind the 8 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 3.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS1",
-   "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan"
+   "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
+   "sync": {
+    "result": "FAIL",
+    "md5": "710b25a7f62225d901ee6f1292e16846",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Award\" – heard \"card\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Figures\" – heard \"fighter\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Illustration\" – heard \"milestones\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T10:17+05:30",
+    "names": [
+     "Award",
+     "Figures",
+     "Illustration",
+     "League",
+     "Mains",
+     "Minister",
+     "Prime",
+     "Satyagrahi",
+     "Thorapalli"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -9908,7 +9977,22 @@
    ],
    "caption": "✅ GS-I MCQ answers explained – all 3 levels: C. Rajagopalachari\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – C. Rajagopalachari | 11 December 2026\nThe questions went live at 8 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 9:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (d) They opposed council entry and stressed Gandhi's constructive programme\n🎯 The UPSC Prep-Check: (b) Only two\n🏆 The UPSC Expert: (a) II-IV-I-III",
-   "title": "GS-I | MCQs Explained (3 levels) – C. Rajagopalachari | 11 December 2026"
+   "title": "GS-I | MCQs Explained (3 levels) – C. Rajagopalachari | 11 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "5d3a6058209d261186cf0961caa9962a",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Formula\" – heard \"or\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"General\" – heard \"rajendr\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Governor\" – heard \"cooperation\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T10:17+05:30",
+    "names": [
+     "Formula",
+     "General",
+     "Governor"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -9959,7 +10043,28 @@
    ],
    "caption": "💡 The concept behind the GS-I MCQ: C. Rajagopalachari\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – C. Rajagopalachari | 11 December 2026\nThe concept behind the 8 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 3.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
-   "title": "GS-I | Concept – C. Rajagopalachari | 11 December 2026"
+   "title": "GS-I | Concept – C. Rajagopalachari | 11 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "710b25a7f62225d901ee6f1292e16846",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Award\" – heard \"card\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Figures\" – heard \"fighter\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Illustration\" – heard \"milestones\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T10:17+05:30",
+    "names": [
+     "Award",
+     "Figures",
+     "Illustration",
+     "League",
+     "Mains",
+     "Minister",
+     "Prime",
+     "Satyagrahi",
+     "Thorapalli"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -10125,7 +10230,18 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "94d5ee512bb57e0cdec830070c4513a1",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Swarajists\" – heard \"swaragist\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T10:17+05:30",
+    "names": [
+     "Swarajists"
+    ]
+   }
   },
   {
    "platform": "youtube",
@@ -10195,7 +10311,28 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "026be24b059edd4b48f1c023f5641cee",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Award\" – heard \"card\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Figures\" – heard \"first\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Illustration\" – heard \"milestones\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T10:17+05:30",
+    "names": [
+     "Award",
+     "Figures",
+     "Illustration",
+     "League",
+     "Mains",
+     "Minister",
+     "Prime",
+     "Satyagrahi",
+     "Thorapalli"
+    ]
+   }
   }
  ],
  "extras": [
