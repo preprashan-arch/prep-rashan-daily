@@ -94,9 +94,9 @@
   "d2-yo-068": {
    "status": "done",
    "via": "own",
-   "time": "2026-12-12T08:58+05:30",
-   "id": "zTiE73CP-XA",
-   "url": "https://youtu.be/zTiE73CP-XA",
+   "time": "2026-12-12T15:15+05:30",
+   "id": "545bYsYYZUM",
+   "url": "https://youtu.be/545bYsYYZUM",
    "uploaded": "2026-12-12T08:58+05:30",
    "thumb": "set",
    "scheduled": "2026-12-12T20:55+05:30",
@@ -106,7 +106,10 @@
    "playlist": "added",
    "playlist_via": "own",
    "captions": "added",
-   "captions_via": "own"
+   "captions_via": "own",
+   "replaced": "zTiE73CP-XA",
+   "swap": "uploaded 2026-12-12T15:15+05:30",
+   "tries": 0
   },
   "ci1212-yo-16": {
    "status": "done",
@@ -1073,7 +1076,7 @@
  "links": {
   "YT_PPT": "https://youtu.be/Gf2mvjVrEI8",
   "YT_MCQ": "https://youtu.be/Xl4XCdLDdC8",
-  "YT_EXP": "https://youtu.be/zTiE73CP-XA"
+  "YT_EXP": "https://youtu.be/545bYsYYZUM"
  },
  "swaps": {
   "d2-yo-068": {
