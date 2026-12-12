@@ -1546,6 +1546,15 @@
    "url": "https://www.instagram.com/reel/Dg2pThDqWa3/",
    "tries": 0,
    "time": "2026-12-12T21:09+05:30"
+  },
+  "best-fb-2026-12-12": {
+   "platform": "facebook",
+   "status": "done",
+   "id": "1588252473065810",
+   "url": "https://www.facebook.com/reel/1588252473065810/",
+   "source": "pa1212-in-7q",
+   "tries": 0,
+   "time": "2026-12-12T21:31+05:30"
   }
  },
  "links": {
