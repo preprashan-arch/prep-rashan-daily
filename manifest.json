@@ -4127,7 +4127,13 @@
     }
    ],
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/Daily_Current_Affairs_-_Rashan_11_December_2026_PPT_Video_Hindi_Captions.srt",
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/thumb_ppt.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/thumb_ppt.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "5c60ac66e3dfde096b48738d26468534",
+    "why": [],
+    "checked": "2026-12-12T08:09+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -4661,7 +4667,13 @@
     }
    ],
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/Daily_Current_Affairs_-_Rashan_11_December_2026_MCQs_Video_Hindi_Captions.srt",
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/thumb_d1.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/thumb_d1.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "d89f66844c3516f61fb23ca6d0ce4555",
+    "why": [],
+    "checked": "2026-12-12T08:09+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -5250,7 +5262,17 @@
     }
    ],
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/Daily_Current_Affairs_-_Rashan_11_December_2026_MCQs_and_Explanations_Video_Hindi_Captions.srt",
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/thumb_d2.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/thumb_d2.jpg",
+   "sync": {
+    "result": "FAIL",
+    "md5": "9b20dc88c56c6dc1efa29c83d911f119",
+    "why": [
+     "T0 MISSING voice 3253.0s: \"उन्नीस डी; बीस सी। इक्कीस बी; बाईस ए; तेईस डी; चौबीस बी; पच्चीस डी;\" (heard 14%)",
+     "T0 MISSING voice 3258.3s: \"छब्बीस सी; सत्ताईस सी; अट्ठाईस सी; उनतीस ए; तीस सी। इकतीस बी;\" (heard 14%)",
+     "T0 MISSING voice 3263.4s: \"बत्तीस बी; तैंतीस डी; चौंतीस ए; पैंतीस बी; छत्तीस डी; सैंतीस सी; अड़ती\" (heard 0%)"
+    ],
+    "checked": "2026-12-12T08:09+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -5298,7 +5320,15 @@
      "name": "top_topics.mp4"
     }
    ],
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/thumb_top.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/thumb_top.jpg",
+   "sync": {
+    "result": "FAIL",
+    "md5": "777ded5576cb3b64b037c0d00c1f9adb",
+    "why": [
+     "no audio check for this deck"
+    ],
+    "checked": "2026-12-12T08:09+05:30"
+   }
   },
   {
    "platform": "telegram",
