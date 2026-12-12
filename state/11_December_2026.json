@@ -115,14 +115,16 @@
    "error": null
   },
   "ci1212-yo-20": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-12T08:58+05:30",
    "id": "nQzYdaKa7jE",
    "url": "https://youtu.be/nQzYdaKa7jE",
    "uploaded": "2026-12-12T08:58+05:30",
    "scheduled": "2026-12-12T20:07:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   }
  },
  "links": {
