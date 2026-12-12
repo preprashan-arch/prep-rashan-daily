@@ -1,0 +1,655 @@
+{
+ "edition": "11 December 2026",
+ "file": "11_December_2026",
+ "date": "12 December 2026",
+ "vote": {
+  "am": "Which question should we decode on YouTube tonight? Comment 1, 2, 3, 4 or 5 👇",
+  "pm": "Which one should we decode tonight at 8:15 PM? Vote 6, 7, 8, 9 or 10 in the comments 👇"
+ },
+ "items": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "topic": "rajaji",
+   "case": false,
+   "q": "C. Rajagopalachari's political life reflects both the unity and the inner debates of the Indian national movement. Discuss.",
+   "decode": {
+    "directive": "Discuss – examine the claim from different angles and reach a reasoned view",
+    "demands": [
+     "1. How his career shows the unity of the movement",
+     "2. How it shows the movement's inner debates"
+    ],
+    "limiters": "Rajagopalachari's political life; the national movement up to Independence and just after",
+    "skeleton": "Intro: who he was → Body: unity (Gandhian programme, salt march, office under the 1935 Act), debates (No-Changers, Quit India, C. R. Formula) → Conclusion: a movement that argued yet held together"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "C. Rajagopalachari (1878–1972), a lawyer from Salem, rose to become the only Indian Governor-General. His career shows a movement that stayed united on its goal while arguing hard over the means."
+    ],
+    [
+     "Reflecting unity",
+     "• He joined the Gandhian programme and led the Vedaranyam salt march in 1930, the southern echo of Dandi.\n• As Premier of Madras Presidency (1937–39) he showed that Congress could govern under the 1935 Act.\n• After Independence he served as Governor-General (1948–50), a symbol of continuity."
+    ],
+    [
+     "Reflecting inner debates",
+     "• After Non-Cooperation he sided with the No-Changers against council entry, while the Swarajists chose the councils.\n• He opposed the launch of Quit India in 1942 and argued for a negotiated path.\n• His C. R. Formula of 1944 sought a settlement with the Muslim League, which many leaders resisted."
+    ],
+    [
+     "Beyond Independence",
+     "• He founded the Swatantra Party in 1959 for free enterprise, showing that the debate on India's economic path continued."
+    ],
+    [
+     "Conclusion",
+     "Rajaji's life shows that the national movement was a broad platform: leaders disagreed openly on strategy, yet stayed bound by the shared aim of freedom and democratic self-rule."
+    ]
+   ],
+   "check": [
+    "Both unity and debates covered",
+    "Accurate dates and events",
+    "Examples beyond one phase",
+    "Balanced conclusion"
+   ],
+   "narr": {
+    "q": "पहला question, GS paper एक से, पंद्रह marks का, दो सौ पचास words. C. Rajagopalachari's political life reflects both the unity and the inner debates of the Indian national movement. Discuss.",
+    "decode": "इस question को decode करते हैं। Directive है discuss, यानी claim को अलग अलग पहलुओं से परखकर अपनी राय देनी है। दो demands हैं, पहली, Rajaji के career में movement की unity कैसे दिखती है, और दूसरी, अंदर की debates कैसे दिखती हैं। Hidden demand है कि दोनों को balance करना है।",
+    "a": [
+     "Introduction में बताइए कि Salem के lawyer, C. Rajagopalachari, आगे चलकर अकेले Indian Governor General बने, और उनका career दिखाता है कि movement goal पर एक रहा पर तरीक़ों पर खुलकर बहस हुई।",
+     "पहली demand, unity। उन्नीस सौ तीस में उन्होंने Vedaranyam salt march चलाया, जो Dandi की दक्षिण में गूँज था। उन्नीस सौ सैंतीस से उन्नीस सौ उनतालीस तक Madras के Premier बनकर दिखाया कि Congress, उन्नीस सौ पैंतीस के Act के तहत सरकार चला सकती है, और उन्नीस सौ अड़तालीस से उन्नीस सौ पचास तक Governor General रहे, यानी continuity का symbol।",
+     "दूसरी demand, inner debates। Non Cooperation के बाद वे No Changers के साथ रहे, council entry के ख़िलाफ़, जबकि Swarajists councils में गए। उन्नीस सौ बयालीस में उन्होंने Quit India शुरू करने का विरोध किया, और उन्नीस सौ चवालीस का C R Formula, Muslim League से settlement की कोशिश थी, जिसका कई नेताओं ने विरोध किया।",
+     "Independence के बाद भी बहस चलती रही, उन्नीस सौ उनसठ में उन्होंने free enterprise के लिए Swatantra Party बनाई।",
+     "Conclusion में कहिए कि national movement एक बड़ा platform था, नेता strategy पर खुलकर असहमत हुए, फिर भी आज़ादी और democratic self rule के साझा goal से बँधे रहे।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। unity और debates, दोनों आए या नहीं, dates और events सही हैं या नहीं, examples एक से ज़्यादा phase के हैं या नहीं, और conclusion balanced है या नहीं।"
+   },
+   "word_count": 174
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "topic": "redfort",
+   "case": false,
+   "q": "How does urban air pollution threaten India's built heritage? Suggest measures to protect monuments in polluted cities.",
+   "decode": {
+    "directive": "How does … suggest – explain the mechanism, then give practical measures",
+    "demands": [
+     "1. How air pollution damages monuments",
+     "2. Measures to protect them"
+    ],
+    "limiters": "Urban air pollution; built heritage; India",
+    "skeleton": "Intro: heritage in polluted cities → Body: mechanisms of damage, measures → Conclusion: clean air as heritage policy"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Many of India's great monuments stand in crowded, polluted cities. Their stone and surfaces face slow but steady chemical damage."
+    ],
+    [
+     "How pollution harms",
+     "• Pollutants settle on stone and react with it, forming black crusts, as seen on the red sandstone of the Red Fort.\n• Acidic gases eat into marble and lime plaster.\n• Soot and dust discolour surfaces and hide carvings and inscriptions."
+    ],
+    [
+     "Measures",
+     "• Cut local emissions: buffer zones, cleaner transport and curbs on nearby industry.\n• Regular scientific cleaning and conservation by the Archaeological Survey of India.\n• Monitoring of air quality and surface condition at each major monument.\n• Public awareness and city plans that treat heritage as a stakeholder."
+    ]
+   ],
+   "check": [
+    "Mechanism explained",
+    "Indian example",
+    "Practical, specific measures"
+   ],
+   "narr": {
+    "q": "दूसरा question, GS paper एक से, दस marks का, डेढ़ सौ words. How does urban air pollution threaten India's built heritage? Suggest measures to protect monuments in polluted cities.",
+    "decode": "इस question को decode करते हैं। पहले how does, यानी pollution नुक़सान कैसे करता है, ये mechanism समझाना है, फिर suggest, यानी practical measures देने हैं। Limiter है शहरों का air pollution और India की built heritage।",
+    "a": [
+     "Introduction में बताइए कि India के कई बड़े monuments भीड़ भरे, polluted शहरों में हैं, और उनके पत्थर पर धीमा पर लगातार chemical नुक़सान होता है।",
+     "अब mechanism। Pollutants पत्थर पर बैठकर उससे react करते हैं और काली परत बनाते हैं, जैसे Red Fort के red sandstone पर। Acidic gases, marble और lime plaster को खाती हैं, और कालिख और धूल नक़्क़ाशी और inscriptions को ढक देती हैं।",
+     "फिर measures। Monument के आसपास buffer zones, साफ़ transport और industry पर रोक से local emissions घटाइए, ASI से नियमित scientific cleaning और conservation, हर बड़े monument पर air quality और पत्थर की हालत की monitoring, और city planning में heritage को भी एक stakeholder मानना।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Mechanism समझाया या नहीं, Indian example है या नहीं, और measures practical और specific हैं या नहीं।"
+   },
+   "word_count": 104
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "rename",
+   "case": false,
+   "q": "Article 3 gives Parliament the final word on the names and boundaries of States. Does this weaken Indian federalism? Examine.",
+   "decode": {
+    "directive": "Examine – look closely at the claim and weigh the evidence on both sides",
+    "demands": [
+     "1. What Article 3 allows",
+     "2. Whether this weakens federalism"
+    ],
+    "limiters": "Article 3; names and boundaries of States; Indian federalism",
+    "skeleton": "Intro: Article 3 procedure → Body: why it looks unitary, why it is balanced in practice → Conclusion: flexible federation"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Under Article 3, Parliament may form new States or change their areas, boundaries or names by an ordinary law, on the President's recommendation, after seeking the views of the State Legislature."
+    ],
+    [
+     "Why it seems to weaken federalism",
+     "• The State's views are not binding on Parliament.\n• A simple majority is enough, and Article 4 keeps such laws outside Article 368.\n• This reflects the idea of an indestructible Union of destructible States."
+    ],
+    [
+     "Why the balance holds",
+     "• Renamings such as Odisha, Uttarakhand and Keralam began with the States' own demands.\n• Political practice gives great weight to State opinion and public consultation.\n• The flexibility helped integrate diverse regions after Independence."
+    ],
+    [
+     "Conclusion",
+     "Article 3 tilts power towards the Union by design, but convention and consultation make it a tool of accommodation rather than domination."
+    ]
+   ],
+   "check": [
+    "Constitutional procedure correct",
+    "Both sides weighed",
+    "Examples of renaming",
+    "Reasoned conclusion"
+   ],
+   "narr": {
+    "q": "तीसरा question, GS paper दो से, दस marks का, डेढ़ सौ words. Article 3 gives Parliament the final word on the names and boundaries of States. Does this weaken Indian federalism? Examine.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी claim को ध्यान से परखकर दोनों तरफ़ के तर्क तौलने हैं। दो demands हैं, Article तीन क्या अनुमति देता है, और क्या इससे federalism कमज़ोर होता है।",
+    "a": [
+     "Introduction में Article तीन की procedure बताइए, President की recommendation पर, State Legislature की राय लेकर, Parliament साधारण law से नया State बना सकती है या नाम और सीमा बदल सकती है।",
+     "अब पहला पक्ष, federalism कमज़ोर क्यों लगता है। State की राय Parliament पर binding नहीं है, simple majority काफ़ी है, और Article चार ऐसे laws को Article तीन सौ अड़सठ से बाहर रखता है। यही indestructible Union of destructible States का idea है।",
+     "दूसरा पक्ष, balance कैसे बना रहता है। Odisha, Uttarakhand और Keralam जैसे नाम बदलाव States की अपनी माँग से शुरू हुए, व्यवहार में State की राय को बहुत वज़न मिलता है, और इसी flexibility से आज़ादी के बाद अलग अलग इलाक़े जुड़े।",
+     "Conclusion में कहिए कि Article तीन, design से Union की ओर झुका है, पर convention और consultation इसे दबाव का नहीं, accommodation का tool बनाते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Constitutional procedure सही लिखी या नहीं, दोनों पक्ष तौले या नहीं, renaming के examples हैं या नहीं, और conclusion तर्क के साथ है या नहीं।"
+   },
+   "word_count": 118
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "idd",
+   "case": false,
+   "q": "Meeting technical accessibility standards does not by itself make the internet usable and safe for children with intellectual disabilities. Examine, and suggest a rights-based approach.",
+   "decode": {
+    "directive": "Examine … suggest – test the claim with evidence, then propose a way forward",
+    "demands": [
+     "1. Why technical standards fall short",
+     "2. The risks these children face online",
+     "3. A rights-based approach"
+    ],
+    "limiters": "Children with intellectual disabilities; internet use; India",
+    "skeleton": "Intro: the right to internet access → Body: gap in standards, risks, rights-based approach → Conclusion: protect without excluding"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The Supreme Court has linked access to the internet with the right to life under Article 21 and with free speech, and children share this right. For children with intellectual and developmental disabilities, however, having access is not the same as being able to use it."
+    ],
+    [
+     "Why standards fall short",
+     "• Rules such as screen-reader support, captions and keyboard access address sensory and physical barriers.\n• Cognitive needs – plain language, simple steps, predictable menus – are largely left out.\n• A website can therefore conform on paper and still shut such a child out."
+    ],
+    [
+     "Risks online",
+     "• Difficulty in recognising scams, grooming or harmful content.\n• Guardians may respond with blanket bans, which cut children off from learning and play.\n• POCSO protection ends at 18, while guardianship may continue, leaving a gap at transition."
+    ],
+    [
+     "A rights-based approach",
+     "• Add cognitive accessibility to Indian standards such as IS 17802 and to the RPwD framework.\n• Supported decision-making: safeguards proportionate to real risk, not blanket exclusion.\n• Easy-read safety tools, reporting systems and training for parents, teachers and platforms.\n• A planned transition when the child turns 18."
+    ],
+    [
+     "Conclusion",
+     "Inclusion online means designing for the mind as well as the senses. The aim is to protect these children without excluding them, in line with the UNCRPD's promise of accessibility."
+    ]
+   ],
+   "check": [
+    "All three demands answered",
+    "Legal anchors – Article 21, RPwD, POCSO, UNCRPD",
+    "Specific, workable measures",
+    "Rights language throughout"
+   ],
+   "narr": {
+    "q": "चौथा question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. Meeting technical accessibility standards does not by itself make the internet usable and safe for children with intellectual disabilities. Examine, and suggest a rights-based approach.",
+    "decode": "इस question को decode करते हैं। Directives हैं examine और suggest, यानी पहले claim को परखना, फिर रास्ता बताना। तीन demands हैं, technical standards क्यों कम पड़ते हैं, ऐसे बच्चों को online क्या risks हैं, और rights based approach क्या हो।",
+    "a": [
+     "Introduction में बताइए कि Supreme Court ने internet access को Article इक्कीस के right to life और free speech से जोड़ा है, और ये बच्चों का भी हक़ है। पर intellectual disability वाले बच्चे के लिए access होना और इस्तेमाल कर पाना, एक बात नहीं है।",
+     "पहली demand, standards क्यों कम पड़ते हैं। Screen reader, captions और keyboard access जैसे rules sensory और physical barriers हटाते हैं, पर आसान भाषा, आसान steps और predictable menus जैसी cognitive ज़रूरतें छूट जाती हैं। इसलिए website काग़ज़ पर सही होकर भी बच्चे को बाहर रख सकती है।",
+     "दूसरी demand, online risks। Scams, grooming या harmful content पहचानने में मुश्किल, guardians की पूरी पाबंदी जो बच्चे को पढ़ाई और खेल से काट देती है, और POCSO की protection अठारह साल पर ख़त्म होती है जबकि guardianship चल सकती है, यानी transition पर gap।",
+     "तीसरी demand, rights based approach। IS सत्रह हज़ार आठ सौ दो और RPwD framework में cognitive accessibility जोड़िए, supported decision making अपनाइए जिसमें safeguards असली risk के हिसाब से हों, easy read safety tools, reporting systems और parents, teachers और platforms की training, और अठारह साल पर planned transition।",
+     "Conclusion में कहिए कि online inclusion का मतलब senses के साथ mind के लिए भी design करना है, यानी बच्चों को बचाना, पर बाहर किए बिना, UNCRPD के accessibility के वादे के मुताबिक़।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands आईं या नहीं, Article इक्कीस, RPwD, POCSO और UNCRPD जैसे legal anchors हैं या नहीं, measures specific हैं या नहीं, और पूरे answer में rights की भाषा है या नहीं।"
+   },
+   "word_count": 197
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "canada",
+   "case": false,
+   "q": "The Indian diaspora can be both a bridge and a source of friction in India's foreign relations. Discuss with reference to India–Canada relations.",
+   "decode": {
+    "directive": "Discuss – examine both sides and give a reasoned view",
+    "demands": [
+     "1. The diaspora as a bridge",
+     "2. The diaspora as a source of friction",
+     "3. The India–Canada case"
+    ],
+    "limiters": "Indian diaspora; foreign relations; India–Canada",
+    "skeleton": "Intro: size and role of the diaspora → Body: bridge, friction, the Canada case → Conclusion: engage the many, address the few"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "India's diaspora is among the largest in the world. Initiatives such as the Pravasi Bharatiya Divas, held every two years since 2015, aim to turn this presence into a lasting connection with India."
+    ],
+    [
+     "A bridge",
+     "• Remittances, investment, skills and technology flow back to India.\n• Diaspora voices build goodwill and support closer political ties.\n• They carry Indian culture, education links and business networks abroad."
+    ],
+    [
+     "A source of friction",
+     "• Small extremist groups abroad can raise security concerns for India.\n• Host-country politics may court diaspora votes, mixing domestic and foreign policy.\n• Disputes over such groups can spill into diplomatic relations."
+    ],
+    [
+     "The India–Canada case",
+     "• After the 2023 killing of Hardeep Singh Nijjar and Canada's allegations, both sides expelled diplomats and 41 Canadian diplomats left under parity.\n• Ties were reset step by step: High Commissioners returned after the G7 Summit in June 2025, and CEPA talks were formally launched in February 2026.\n• The large Indian community in Canada is the main reason both sides seek a stable relationship."
+    ],
+    [
+     "Conclusion",
+     "The diaspora is an asset when engagement is broad and security concerns are handled through dialogue and evidence. India's approach should be to engage the many while addressing the few through institutional channels."
+    ]
+   ],
+   "check": [
+    "Both sides of the diaspora role",
+    "Accurate Canada timeline",
+    "Balanced, India-centred conclusion"
+   ],
+   "narr": {
+    "q": "पाँचवाँ question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. The Indian diaspora can be both a bridge and a source of friction in India's foreign relations. Discuss with reference to India–Canada relations.",
+    "decode": "इस question को decode करते हैं। Directive है discuss, यानी दोनों पक्ष देखकर राय देनी है। Demands हैं, diaspora एक bridge कैसे है, friction का कारण कैसे बनता है, और India Canada relations का case। Limiter है India Canada, इसलिए main example वहीं से।",
+    "a": [
+     "Introduction में बताइए कि India का diaspora दुनिया के सबसे बड़े diasporas में से है, और दो हज़ार पंद्रह से हर दो साल पर होने वाला Pravasi Bharatiya Divas इस connection को मज़बूत करने की कोशिश है।",
+     "पहला पक्ष, bridge। Remittances, investment, skills और technology India लौटते हैं, diaspora की आवाज़ goodwill और बेहतर political ties बनाती है, और वे भारतीय culture, education links और business networks विदेश में ले जाते हैं।",
+     "दूसरा पक्ष, friction। विदेश में छोटे extremist groups, India के लिए security concerns खड़े कर सकते हैं, host country की politics diaspora votes के लिए domestic और foreign policy मिला सकती है, और ऐसे groups पर विवाद diplomatic रिश्तों तक पहुँच जाते हैं।",
+     "अब Canada का case। दो हज़ार तेईस में Nijjar की हत्या और Canada के आरोपों के बाद दोनों ने diplomats निकाले, और parity के तहत इकतालीस Canadian diplomats गए। फिर धीरे धीरे reset हुआ, June दो हज़ार पच्चीस के G7 के बाद High Commissioners लौटे, और February दो हज़ार छब्बीस में CEPA की बातचीत formally शुरू हुई। Canada में बड़ा Indian community ही वजह है कि दोनों stable रिश्ता चाहते हैं।",
+     "Conclusion में कहिए कि diaspora तब asset है जब engagement व्यापक हो और security concerns, dialogue और evidence से सुलझें, यानी बहुतों से जुड़िए और कुछ की चुनौती institutional channels से संभालिए।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Diaspora के दोनों पक्ष आए या नहीं, Canada की timeline सही है या नहीं, और conclusion balanced और India centred है या नहीं।"
+   },
+   "word_count": 187
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "fta",
+   "case": false,
+   "q": "India's expanding network of free trade agreements has not led to proportionate export gains. Examine the reasons and suggest measures to improve their utilisation.",
+   "decode": {
+    "directive": "Examine … suggest – find the causes, then propose measures",
+    "demands": [
+     "1. Reasons for low gains from FTAs",
+     "2. Measures to raise utilisation"
+    ],
+    "limiters": "India's free trade agreements; exports; utilisation",
+    "skeleton": "Intro: India's recent FTAs → Body: reasons, measures, recent signs → Conclusion: access must become competitiveness"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "India has widened its trade agreements – the UAE CEPA in 2022, the EFTA TEPA in 2025, and agreements with the United Kingdom and New Zealand in 2026. Yet market access does not automatically become exports."
+    ],
+    [
+     "Reasons for low gains",
+     "• Low utilisation: many exporters do not claim the preferences available to them.\n• Complex rules of origin, standards and traceability raise compliance costs, especially for MSMEs.\n• Non-tariff barriers in partner markets.\n• Limited scale and weak links to global value chains.\n• Preferences to partners can also divert imports rather than create new trade."
+    ],
+    [
+     "Measures",
+     "• FTA facilitation centres and simple guides on rules of origin for MSMEs.\n• Quality labs and mutual recognition agreements to clear standards.\n• Digital certificates of origin to cut paperwork.\n• Link FTAs with manufacturing policy so firms gain scale.\n• Track utilisation data agreement by agreement."
+    ],
+    [
+     "Signs of change",
+     "• NITI Aayog's Trade Watch Quarterly for Q2 of 2026–27 recorded exports to FTA partners rising 22.1% to US$42.2 billion."
+    ],
+    [
+     "Conclusion",
+     "Trade agreements open doors; firms must be able to walk through them. Turning access into competitiveness needs support at the level of the exporter, not only the negotiating table."
+    ]
+   ],
+   "check": [
+    "Reasons classified clearly",
+    "Concrete measures",
+    "Use of recent data",
+    "Concept of trade diversion"
+   ],
+   "narr": {
+    "q": "छठा question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. India's expanding network of free trade agreements has not led to proportionate export gains. Examine the reasons and suggest measures to improve their utilisation.",
+    "decode": "इस question को decode करते हैं। Directives हैं examine और suggest, यानी पहले कारण ढूँढने हैं, फिर measures देने हैं। Hidden demand है utilisation का concept, यानी FTA की सुविधा का असल में इस्तेमाल।",
+    "a": [
+     "Introduction में बताइए कि India ने trade agreements बढ़ाए हैं, दो हज़ार बाईस में UAE CEPA, दो हज़ार पच्चीस में EFTA TEPA, और दो हज़ार छब्बीस में United Kingdom और New Zealand के साथ। पर market access अपने आप exports नहीं बनता।",
+     "पहली demand, कारण। Low utilisation, यानी कई exporters मिलने वाली preferences claim ही नहीं करते, rules of origin, standards और traceability की जटिलता MSMEs की cost बढ़ाती है, partner markets में non tariff barriers, scale की कमी और global value chains से कमज़ोर जुड़ाव, और preference कभी कभी नया trade बनाने की जगह imports को divert कर देती है।",
+     "दूसरी demand, measures। MSMEs के लिए FTA facilitation centres और rules of origin की आसान guides, standards के लिए quality labs और mutual recognition agreements, paperwork घटाने के लिए digital certificates of origin, scale के लिए FTAs को manufacturing policy से जोड़ना, और हर agreement का utilisation data track करना।",
+     "बदलाव के संकेत भी लिखिए, NITI Aayog की Trade Watch Quarterly के मुताबिक़, दो हज़ार छब्बीस सत्ताईस की दूसरी तिमाही में FTA partners को exports बाईस point एक percent बढ़कर बयालीस point दो billion dollar हुए।",
+     "Conclusion में कहिए कि trade agreements दरवाज़ा खोलते हैं, पर कंपनियों को उससे गुज़रना भी आना चाहिए, यानी access को competitiveness में बदलने के लिए exporter के स्तर पर मदद चाहिए।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। कारण साफ़ बाँटे या नहीं, measures concrete हैं या नहीं, recent data है या नहीं, और trade diversion का concept आया या नहीं।"
+   },
+   "word_count": 181
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "quantum",
+   "case": false,
+   "q": "What is post-quantum cryptography? Explain why the RBI's SETU framework calls for an early transition in the financial sector.",
+   "decode": {
+    "directive": "What is … explain – define the concept, then give the reasons",
+    "demands": [
+     "1. Meaning of post-quantum cryptography",
+     "2. Why an early transition is needed in finance"
+    ],
+    "limiters": "Post-quantum cryptography; RBI's SETU framework; financial sector",
+    "skeleton": "Intro: definition → Body: the quantum threat, the readiness gap, SETU → Conclusion: start now"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Post-quantum cryptography (PQC) means encryption methods designed to stay secure even against powerful quantum computers, which use qubits to solve some problems far faster than ordinary machines."
+    ],
+    [
+     "Why act early",
+     "• A capable quantum computer could break some encryption that protects payments and records today.\n• Data stolen now can be decrypted later, so long-lived data is already at risk.\n• An RBI survey found about 56% of institutions had not begun PQC adoption, and about 83% cited a shortage of skilled staff."
+    ],
+    [
+     "What SETU asks",
+     "• 21 recommendations across eight pillars.\n• A Cryptographic Bill of Materials listing every cryptographic asset.\n• Phased, risk-based migration, starting with the most critical systems."
+    ],
+    [
+     "Conclusion",
+     "Because migration takes years, the safest time to start is before the threat arrives."
+    ]
+   ],
+   "check": [
+    "Clear definition",
+    "Reason for urgency",
+    "Survey data and SETU features"
+   ],
+   "narr": {
+    "q": "सातवाँ question, GS paper तीन से, दस marks का, डेढ़ सौ words. What is post-quantum cryptography? Explain why the RBI's SETU framework calls for an early transition in the financial sector.",
+    "decode": "इस question को decode करते हैं। पहले what is, यानी परिभाषा, फिर explain, यानी कारण बताने हैं कि financial sector में जल्दी transition क्यों ज़रूरी है।",
+    "a": [
+     "Introduction में परिभाषा दीजिए, post quantum cryptography यानी ऐसी encryption जो ताक़तवर quantum computers के सामने भी safe रहे, जो qubits की मदद से कुछ problems आम computers से कहीं तेज़ हल कर सकते हैं।",
+     "अब कारण। एक capable quantum computer आज के payments और records की कुछ encryption तोड़ सकता है, आज चुराया data बाद में decrypt हो सकता है, इसलिए लंबे समय तक रहने वाला data अभी से risk में है, और RBI survey में लगभग छप्पन percent institutions ने PQC शुरू ही नहीं किया था, और लगभग तिरासी percent ने skilled staff की कमी बताई।",
+     "फिर SETU क्या कहता है। आठ pillars में इक्कीस recommendations, हर cryptographic asset की list यानी Cryptographic Bill of Materials, और सबसे critical systems से शुरू होकर phased, risk based migration।",
+     "Conclusion में कहिए कि migration में सालों लगते हैं, इसलिए शुरू करने का सबसे सही समय threat आने से पहले है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। परिभाषा साफ़ है या नहीं, urgency का कारण आया या नहीं, और survey data और SETU के features हैं या नहीं।"
+   },
+   "word_count": 114
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "ozone",
+   "case": false,
+   "q": "Ground-level ozone harms both human health and crop yields. Explain how it forms and suggest measures for its control in India.",
+   "decode": {
+    "directive": "Explain … suggest – describe the formation, then propose controls",
+    "demands": [
+     "1. How ground-level ozone forms (and why it harms)",
+     "2. Measures to control it"
+    ],
+    "limiters": "Ground-level ozone; health and crops; India",
+    "skeleton": "Intro: good and bad ozone → Body: formation and harm, measures → Conclusion: control the precursors"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Ozone high in the stratosphere shields us from ultraviolet rays, but near the ground it is a harmful pollutant. Data from the Copernicus Atmosphere Monitoring Service put it in the hazardous range over most of India in 2026."
+    ],
+    [
+     "Formation and harm",
+     "• It is a secondary pollutant: nitrogen oxides and volatile organic compounds react in sunlight.\n• Hot, sunny conditions raise its levels; it is a major part of photochemical smog.\n• It inflames the lungs and lowers photosynthesis, reducing crop yields."
+    ],
+    [
+     "Measures",
+     "• Cut the precursors: cleaner vehicles and fuels, industrial controls on solvents and emissions.\n• Monitor ozone alongside particulate matter and add it to air-quality action plans.\n• Regional cooperation, since ozone travels across cities and States.\n• Research on ozone-tolerant crop varieties."
+    ]
+   ],
+   "check": [
+    "Formation explained correctly",
+    "Both health and crop effects",
+    "Precursor-focused measures"
+   ],
+   "narr": {
+    "q": "आठवाँ question, GS paper तीन से, दस marks का, डेढ़ सौ words. Ground-level ozone harms both human health and crop yields. Explain how it forms and suggest measures for its control in India.",
+    "decode": "इस question को decode करते हैं। Directives हैं explain और suggest, यानी पहले ozone कैसे बनती है और क्यों नुक़सान करती है, फिर control के measures। Hidden demand है कि health और crops, दोनों का ज़िक्र हो।",
+    "a": [
+     "Introduction में बताइए कि stratosphere की ozone हमें ultraviolet rays से बचाती है, पर ज़मीन के पास वही ozone pollutant है, और Copernicus Atmosphere Monitoring Service के data में दो हज़ार छब्बीस में ये India के ज़्यादातर हिस्से में hazardous range में थी।",
+     "अब formation और नुक़सान। ये secondary pollutant है, nitrogen oxides और volatile organic compounds, sunlight में react करके इसे बनाते हैं। गर्म और धूप वाले मौसम में ये बढ़ती है, photochemical smog का बड़ा हिस्सा है, फेफड़ों में सूजन लाती है, और photosynthesis घटाकर फ़सल की पैदावार कम करती है।",
+     "फिर measures। Precursors घटाइए, यानी साफ़ vehicles और fuels, solvents और emissions पर industrial controls, particulate matter के साथ ozone की भी monitoring और उसे air quality action plans में जोड़ना, regional cooperation क्योंकि ozone शहरों और States के पार जाती है, और ozone झेलने वाली crop varieties पर research।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Formation सही समझाया या नहीं, health और crops दोनों के असर आए या नहीं, और measures precursors पर focused हैं या नहीं।"
+   },
+   "word_count": 115
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "topic": "ethics",
+   "case": false,
+   "q": "Care for a vulnerable person can slide into paternalism. Distinguish between the two and illustrate how supported decision-making balances protection with autonomy.",
+   "decode": {
+    "directive": "Distinguish … illustrate – bring out the difference, then show it with an example",
+    "demands": [
+     "1. Difference between care and paternalism",
+     "2. How supported decision-making balances the two"
+    ],
+    "limiters": "Vulnerable persons; protection and autonomy",
+    "skeleton": "Intro: the tension → Body: distinction, supported decision-making with an example → Conclusion: dignity as the test"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Protecting someone who is vulnerable is a duty, but protection that ignores the person's own voice can become paternalism."
+    ],
+    [
+     "Care and paternalism",
+     "• Care works with the person, respects their preferences and uses the least restrictive safeguard.\n• Paternalism decides for the person, assuming they cannot choose, and often uses blanket restrictions.\n• Care builds capacity; paternalism can deepen dependence."
+    ],
+    [
+     "Supported decision-making",
+     "• The person makes the choice, with help to understand options and risks.\n• Safeguards are proportionate to real risks.\n• Example: instead of banning a child with an intellectual disability from the internet, a guardian sets up a simple learning app, explains safety rules in plain words and checks in regularly."
+    ],
+    [
+     "Conclusion",
+     "The test of good care is dignity: protection should widen a person's freedom, not replace it."
+    ]
+   ],
+   "check": [
+    "Clear distinction",
+    "Supported decision-making explained",
+    "Apt example"
+   ],
+   "narr": {
+    "q": "नौवाँ question, GS paper चार से, दस marks का, डेढ़ सौ words. Care for a vulnerable person can slide into paternalism. Distinguish between the two and illustrate how supported decision-making balances protection with autonomy.",
+    "decode": "इस question को decode करते हैं। Directives हैं distinguish और illustrate, यानी पहले care और paternalism का फ़र्क़ बताना है, फिर example से दिखाना है कि supported decision making दोनों में balance कैसे लाती है।",
+    "a": [
+     "Introduction में कहिए कि कमज़ोर व्यक्ति को protect करना एक duty है, पर जो protection उसकी अपनी आवाज़ को अनसुना करे, वो paternalism बन जाती है।",
+     "अब फ़र्क़। Care व्यक्ति के साथ मिलकर काम करती है, उसकी पसंद का सम्मान करती है, और सबसे कम रोक वाला safeguard चुनती है। Paternalism व्यक्ति के लिए ख़ुद फ़ैसला करता है, मानकर कि वो चुन नहीं सकता, और अक्सर पूरी पाबंदी लगाता है। Care capacity बढ़ाती है, paternalism dependence गहरा कर सकता है।",
+     "फिर supported decision making। फ़ैसला व्यक्ति ख़ुद करता है, options और risks समझने में मदद के साथ, और safeguards असली risk के हिसाब से होते हैं। Example दीजिए, intellectual disability वाले बच्चे पर internet की पूरी पाबंदी की जगह guardian एक आसान learning app देता है, safety rules आसान शब्दों में समझाता है, और नियमित रूप से check करता है।",
+     "Conclusion में कहिए कि अच्छी care की कसौटी dignity है, protection को व्यक्ति की आज़ादी बढ़ानी चाहिए, उसकी जगह नहीं लेनी चाहिए।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। फ़र्क़ साफ़ है या नहीं, supported decision making समझाया या नहीं, और example सटीक है या नहीं।"
+   },
+   "word_count": 119
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "topic": "ethics_case",
+   "case": true,
+   "q": "Ms. Meera is the chief technology officer of a mid-sized bank. A regulator's survey warns that future quantum computers could break the encryption protecting customers' data, and advises a phased move to quantum-safe systems. Meera's assessment shows the upgrade will cost a large share of this year's technology budget. The board, keen to report higher profits, wants to postpone the work by three years, arguing that the threat is distant. A senior colleague advises Meera to stay quiet, since the decision rests with the board and pressing it may hurt her career. Meera also knows that data stolen today could be decrypted later.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate Meera's options and suggest the course of action she should take, with reasons.",
+   "decode": {
+    "directive": "Case study – identify the issues and stakeholders, weigh the options, then give a reasoned course of action",
+    "demands": [
+     "(a) Ethical issues and stakeholders",
+     "(b) Options and the course of action with reasons"
+    ],
+    "limiters": "Meera's role as CTO; the board's authority; the budget; long-term risk to customers",
+    "skeleton": "Intro: the dilemma → Body: issues, stakeholders, options, course of action → Conclusion: values shown"
+   },
+   "answer": [
+    [
+     "The dilemma",
+     "Meera must choose between silent compliance with a profit-focused board and her professional duty to warn of a real, long-term risk to customers."
+    ],
+    [
+     "(a) Ethical issues and stakeholders",
+     "• Duty of care towards customers' data versus short-term profit.\n• Foresight and prudence: a risk that is distant is not unreal.\n• Professional integrity and courage versus career self-interest.\n• Stakeholders: customers, the bank and its shareholders, the board, employees, the regulator and public trust in the financial system."
+    ],
+    [
+     "Options",
+     "• Stay silent: protects her career, but fails the duty of care.\n• Quietly shift other security funds: hides the issue and weakens other defences.\n• Resign in protest: keeps her conscience clear, but leaves the problem unsolved.\n• Present the risk formally with a phased, affordable plan: transparent and constructive."
+    ],
+    [
+     "(b) Course of action",
+     "• Put the risk on record before the board, with the survey's findings and the danger of data being stolen now and decrypted later.\n• Offer a phased plan: first an inventory of cryptographic assets, then the most critical systems, spreading the cost over years.\n• Show that early action protects reputation and avoids regulatory penalties.\n• If the board still refuses, record her advice and use proper channels such as the risk committee."
+    ],
+    [
+     "Conclusion",
+     "Meera shows integrity, foresight and courage: speaking up with a workable plan serves both the bank and its customers."
+    ]
+   ],
+   "check": [
+    "Both parts answered",
+    "Values named – duty of care, prudence, integrity, courage",
+    "Options weighed with merits and demerits",
+    "Practical, lawful course"
+   ],
+   "narr": {
+    "q": "दसवाँ question, GS paper चार से, case study, बीस marks का, दो सौ पचास words. Ms. Meera is the chief technology officer of a mid-sized bank. A regulator's survey warns that future quantum computers could break the encryption protecting customers' data, and advises a phased move to quantum-safe systems. Meera's assessment shows the upgrade will cost a large share of this year's technology budget. The board, keen to report higher profits, wants to postpone the work by three years, arguing that the threat is distant. A senior colleague advises Meera to stay quiet, since the decision rests with the board and pressing it may hurt her career. Meera also knows that data stolen today could be decrypted later. (a) What are the ethical issues involved, and who are the stakeholders? (b) Evaluate Meera's options and suggest the course of action she should take, with reasons.",
+    "decode": "इस case को decode करते हैं। यह case study है, यानी part a में ethical issues और stakeholders, और part b में options तौलकर reasons के साथ course of action देना है। Limiters हैं, Meera की CTO की भूमिका, board का अधिकार, budget, और customers के लिए लंबा risk।",
+    "a": [
+     "सबसे पहले dilemma। Meera को profit पर focused board के आगे चुप रहने और customers के लिए असली, लंबे risk की चेतावनी देने की professional duty के बीच चुनना है।",
+     "Part a में issues हैं, customers के data के प्रति duty of care बनाम short term profit, foresight और prudence क्योंकि दूर का risk नक़ली नहीं होता, और professional integrity और courage बनाम career का स्वार्थ। Stakeholders हैं customers, bank और shareholders, board, employees, regulator, और financial system पर जनता का भरोसा।",
+     "फिर options तौलिए। चुप रहना career बचाता है पर duty of care में चूक है, चुपके से दूसरे security funds खिसकाना बात छिपाता है और दूसरी security कमज़ोर करता है, विरोध में resign करना ज़मीर साफ़ रखता है पर समस्या अनसुलझी छोड़ता है, और phased, affordable plan के साथ risk को formally रखना transparent और constructive है।",
+     "Part b में course of action। Meera board के सामने risk को record पर रखें, survey के findings और आज data चुराकर बाद में decrypt होने के ख़तरे के साथ, phased plan दें, पहले cryptographic assets की list, फिर सबसे critical systems, cost सालों में बाँटकर, बताएँ कि जल्दी action से reputation बचती है और regulatory penalties से बचाव होता है, और अगर board फिर भी मना करे तो अपनी सलाह record करें और risk committee जैसे सही channels अपनाएँ।",
+     "Conclusion में कहिए कि Meera integrity, foresight और courage दिखाती हैं, workable plan के साथ आवाज़ उठाना bank और customers, दोनों के हित में है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों parts आए या नहीं, duty of care, prudence, integrity और courage जैसी values नाम से आईं या नहीं, options के फ़ायदे नुक़सान तौले या नहीं, और course of action practical और lawful है या नहीं।"
+   },
+   "word_count": 205
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "q": "C. Rajagopalachari's political life reflects both the unity and the inner debates of the Indian national movement. Discuss.",
+   "case": false,
+   "topic": "rajaji"
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "q": "How does urban air pollution threaten India's built heritage? Suggest measures to protect monuments in polluted cities.",
+   "case": false,
+   "topic": "redfort"
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "Article 3 gives Parliament the final word on the names and boundaries of States. Does this weaken Indian federalism? Examine.",
+   "case": false,
+   "topic": "rename"
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "Meeting technical accessibility standards does not by itself make the internet usable and safe for children with intellectual disabilities. Examine, and suggest a rights-based approach.",
+   "case": false,
+   "topic": "idd"
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "The Indian diaspora can be both a bridge and a source of friction in India's foreign relations. Discuss with reference to India–Canada relations.",
+   "case": false,
+   "topic": "canada"
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "India's expanding network of free trade agreements has not led to proportionate export gains. Examine the reasons and suggest measures to improve their utilisation.",
+   "case": false,
+   "topic": "fta"
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "What is post-quantum cryptography? Explain why the RBI's SETU framework calls for an early transition in the financial sector.",
+   "case": false,
+   "topic": "quantum"
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "Ground-level ozone harms both human health and crop yields. Explain how it forms and suggest measures for its control in India.",
+   "case": false,
+   "topic": "ozone"
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "q": "Care for a vulnerable person can slide into paternalism. Distinguish between the two and illustrate how supported decision-making balances protection with autonomy.",
+   "case": false,
+   "topic": "ethics"
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "q": "Ms. Meera is the chief technology officer of a mid-sized bank. A regulator's survey warns that future quantum computers could break the encryption protecting customers' data, and advises a phased move to quantum-safe systems. Meera's assessment shows the upgrade will cost a large share of this year's technology budget. The board, keen to report higher profits, wants to postpone the work by three years, arguing that the threat is distant. A senior colleague advises Meera to stay quiet, since the decision rests with the board and pressing it may hurt her career. Meera also knows that data stolen today could be decrypted later.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate Meera's options and suggest the course of action she should take, with reasons.",
+   "case": true,
+   "topic": "ethics_case"
+  }
+ ]
+}
