@@ -7907,14 +7907,13 @@
    "caption": "UPSC Current Affairs | ✅ GS-III MCQ answers explained – all 3 levels: Trade Watch Quarterly\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – Trade Watch Quarterly | 11 December 2026\nThe questions went live at 2 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 3:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS3",
    "answer": "✅ The Concept: (a) A large services surplus offset much of the goods deficit\n🎯 The UPSC Prep-Check: (b) Only two\n🏆 The UPSC Expert: (d) All four",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "c7abfd4a4840dfa4ec05b5e64833f606",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T09:53+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5, Hindi): at 28.0 s '… services के 113 billion से ज़्यादा, और crude में Gulf (गल्फ) का हिस्सा घटा, बढ़ा नहीं' – Gulf is said correctly; the CPU model's 'surplus' is the earlier word 'services surplus'",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Gulf\" – heard \"surplus\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T09:43+05:30",
-    "names": [
-     "Gulf"
     ]
    }
   },
@@ -8100,14 +8099,13 @@
    "answer": "✅ The Concept: (a) A large services surplus offset much of the goods deficit\n🎯 The UPSC Prep-Check: (b) Only two\n🏆 The UPSC Expert: (d) All four",
    "title": "GS-III | MCQs Explained (3 levels) – Trade Watch Quarterly | 11 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "c7abfd4a4840dfa4ec05b5e64833f606",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T09:53+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5, Hindi): at 28.0 s '… services के 113 billion से ज़्यादा, और crude में Gulf (गल्फ) का हिस्सा घटा, बढ़ा नहीं' – Gulf is said correctly; the CPU model's 'surplus' is the earlier word 'services surplus'",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Gulf\" – heard \"surplus\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T09:43+05:30",
-    "names": [
-     "Gulf"
     ]
    }
   },
