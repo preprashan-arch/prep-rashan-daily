@@ -924,7 +924,7 @@
    "media": [
     "set_1212_5q_Q34-Q36_in_S_V_B1.mp4"
    ],
-   "length": 130.8,
+   "length": 131.8,
    "clip_at": [
     1318.17,
     1445.48
@@ -971,22 +971,14 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/set_1212_5q_Q34-Q36_in_S_V_B1.mp4"
      ],
-     "md5": "cb6028c7a7202baf4c030e94c0a47fa2",
-     "size": 5394770,
+     "md5": "cdf8b1e74838ee86e1d01aeb4684a32c",
+     "size": 5392888,
      "name": "set_1212_5q_Q34-Q36_in_S_V_B1.mp4"
     }
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/pa1212-in-5q_cover_B1.jpg",
-   "preban": true,
-   "sync": {
-    "result": "FAIL",
-    "md5": "cb6028c7a7202baf4c030e94c0a47fa2",
-    "why": [
-     "T2 Q36: the clip ends 0.5s before the voice finishes \"Option D, all four.\""
-    ],
-    "checked": "2026-12-12T09:43+05:30"
-   }
+   "preban": true
   },
   {
    "platform": "facebook",
@@ -996,7 +988,7 @@
    "media": [
     "set_1212_5q_Q34-Q36_in_S_V_B1.mp4"
    ],
-   "length": 130.8,
+   "length": 131.8,
    "clip_at": [
     1318.17,
     1445.48
@@ -1043,21 +1035,13 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/set_1212_5q_Q34-Q36_in_S_V_B1.mp4"
      ],
-     "md5": "cb6028c7a7202baf4c030e94c0a47fa2",
-     "size": 5394770,
+     "md5": "cdf8b1e74838ee86e1d01aeb4684a32c",
+     "size": 5392888,
      "name": "set_1212_5q_Q34-Q36_in_S_V_B1.mp4"
     }
    ],
    "v51": true,
-   "preban": true,
-   "sync": {
-    "result": "FAIL",
-    "md5": "cb6028c7a7202baf4c030e94c0a47fa2",
-    "why": [
-     "T2 Q36: the clip ends 0.5s before the voice finishes \"Option D, all four.\""
-    ],
-    "checked": "2026-12-12T09:43+05:30"
-   }
+   "preban": true
   },
   {
    "day": 1,
@@ -4053,7 +4037,7 @@
    "media": [
     "pa1212-in-5q_yt_B1.mp4"
    ],
-   "length": 130.8,
+   "length": 131.8,
    "clip_at": [
     1318.17,
     1445.48
@@ -4099,8 +4083,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/pa1212-in-5q_yt_B1.mp4"
      ],
-     "md5": "19b2f31f349d88cb26f170801954734d",
-     "size": 5405021,
+     "md5": "15ace9703104fc7b22581b8f433fb4e8",
+     "size": 5404669,
      "name": "pa1212-in-5q_yt_B1.mp4"
     }
    ],
@@ -4121,15 +4105,7 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true,
-   "sync": {
-    "result": "FAIL",
-    "md5": "19b2f31f349d88cb26f170801954734d",
-    "why": [
-     "T2 Q36: the clip ends 0.5s before the voice finishes \"Option D, all four.\""
-    ],
-    "checked": "2026-12-12T09:43+05:30"
-   }
+   "preban": true
   },
   {
    "platform": "youtube",
