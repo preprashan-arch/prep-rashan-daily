@@ -4379,14 +4379,13 @@
    ],
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "9c9d9e441df7d1640a3d80a59cdad534",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T10:46+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5): 'Match List 1 with List 2, where List 1 is person and List 2 is link with Indian archaeology' at 93.0 s – 'link' said correctly (the YouTube 9:16 copy carries the same audio track)",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Link\" – heard \"linked\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T10:01+05:30",
-    "names": [
-     "Link"
     ]
    }
   },
