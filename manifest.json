@@ -3830,7 +3830,13 @@
     }
    ],
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/12_December_2026/Daily_Current_Affairs_-_Rashan_12_December_2026_PPT_Video_Hindi_Captions.srt",
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/12_December_2026/thumb_ppt.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/12_December_2026/thumb_ppt.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "65d1a1ba545bbd8faff51e6f6a026f72",
+    "why": [],
+    "checked": "2026-12-13T04:08+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -4310,7 +4316,13 @@
     }
    ],
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/12_December_2026/Daily_Current_Affairs_-_Rashan_12_December_2026_MCQs_Video_Hindi_Captions.srt",
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/12_December_2026/thumb_d1.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/12_December_2026/thumb_d1.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "423a910e7790ee14256b48a667e1df18",
+    "why": [],
+    "checked": "2026-12-13T04:08+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -4839,7 +4851,17 @@
     }
    ],
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/12_December_2026/Daily_Current_Affairs_-_Rashan_12_December_2026_MCQs_and_Explanations_Video_Hindi_Captions.srt",
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/12_December_2026/thumb_d2.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/12_December_2026/thumb_d2.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "0d0c8066bf210ebbcba616620acf7dad",
+    "why": [],
+    "checked": "2026-12-13T04:08+05:30",
+    "reviewed": "listened (large-v3-turbo) to the real Explanations Complete video 2992-3000 s: '42 A, 43 B, 44 D, 45 D, 46 A, 47 D, 48 C' all spoken; frame at 2996 s highlights Q45 (d) while '45 D' is said – recognition miss on a dense number+letter list, no voice missing",
+    "fails_before": [
+     "T0 MISSING voice 2994.6s: \"बयालीस ए; तैंतालीस बी; चवालीस डी; पैंतालीस डी; छियालीस ए; सैंतालीस डी;\" (heard 0%)"
+    ]
+   }
   },
   {
    "platform": "youtube",
@@ -4887,7 +4909,15 @@
      "name": "top_topics.mp4"
     }
    ],
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/12_December_2026/thumb_top.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/12_December_2026/thumb_top.jpg",
+   "sync": {
+    "result": "FAIL",
+    "md5": "12f18ef7b0cafe2d4ef46a4347dbc29c",
+    "why": [
+     "no audio check for this deck"
+    ],
+    "checked": "2026-12-13T04:08+05:30"
+   }
   },
   {
    "platform": "telegram",
