@@ -581,7 +581,11 @@
    "processing": "succeeded",
    "error": null,
    "playlist": "added",
-   "tries": 0
+   "tries": 0,
+   "captions": "added",
+   "captions_via": "own",
+   "captions_id": "AUieDabf8ZVDLi10YuP0nyU_kgSi32EJVAt_HtLrxf9LPYc6gnWaeA",
+   "captions_src": "regenerated with srt.py from w/<date> work_step4 timings (MD #47, 12 Dec 2026)"
   },
   "pa0512-yo-3c": {
    "status": "done",
@@ -786,7 +790,11 @@
    "processing": "succeeded",
    "error": null,
    "playlist": "added",
-   "tries": 0
+   "tries": 0,
+   "captions": "added",
+   "captions_via": "own",
+   "captions_id": "AUieDaYbWb9yoNWKJUjb4-7gBaBNGGtdBm7QeiuuyGfWWuxSDuw_WQ",
+   "captions_src": "regenerated with srt.py from w/<date> work_step4 timings (MD #47, 12 Dec 2026)"
   },
   "tg-links-ppt": {
    "status": "done",
