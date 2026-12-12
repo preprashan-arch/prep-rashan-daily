@@ -3,58 +3,16 @@
  "links": {},
  "run": {
   "date": "2026-12-12",
-  "started": "2026-12-12T09:17+05:30",
-  "phase": "finished",
-  "items": 3,
-  "done": [
-   {
-    "file": "11_December_2026",
-    "id": "pa1212-yo-1c",
-    "title": "GS-II Concept: Online, Included and Safe | UPSC Prelims | 11 December 2026 #Shorts",
-    "status": "done",
-    "video": "LqSQg9-yqAc",
-    "url": "https://youtu.be/LqSQg9-yqAc",
-    "via": "own",
-    "uploaded": "2026-12-12T09:17+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-12T09:17+05:30"
-   },
-   {
-    "file": "11_December_2026",
-    "id": "pa1212-yo-2q",
-    "title": "FTAs and export competitiveness – 3-level UPSC Prelims MCQs | GS-III | 11 December 2026 #S",
-    "status": "done",
-    "video": "J45hACtFqi8",
-    "url": "https://youtu.be/J45hACtFqi8",
-    "via": "own",
-    "uploaded": "2026-12-12T09:17+05:30",
-    "thumb": "set",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-12T09:17+05:30"
-   },
-   {
-    "file": "11_December_2026",
-    "id": "pa1212-yo-2a",
-    "title": "GS-III MCQ Answers (3 levels): FTAs and export competitiveness | 11 December 2026 #Shorts",
-    "status": "done",
-    "video": "cB6ABMq4mKs",
-    "url": "https://youtu.be/cB6ABMq4mKs",
-    "via": "own",
-    "uploaded": "2026-12-12T09:17+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-12T09:17+05:30"
-   }
-  ],
+  "started": "2026-12-12T09:24+05:30",
+  "phase": "staging",
+  "items": 2,
+  "done": [],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
-  "finished": "2026-12-12T09:19+05:30",
-  "updated": "2026-12-12T09:19+05:30"
+  "updated": "2026-12-12T09:24+05:30"
  },
  "check": {
   "date": "2026-12-12",
