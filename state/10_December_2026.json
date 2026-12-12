@@ -13,7 +13,8 @@
    "error": null,
    "replaced": "w_MKFd8IkgU",
    "swap": "uploaded 2026-12-12T08:37+05:30",
-   "tries": 0
+   "tries": 0,
+   "old_deleted": "w_MKFd8IkgU deleted 2026-12-12T08:37+05:30 (swap.py – owner 1 Dec 2026 23:22)"
   },
   "d1-yo-066": {
    "status": "done",
@@ -984,9 +985,10 @@
    "live_url": "https://youtu.be/w_MKFd8IkgU",
    "why": "MCQs Complete rebuilt: the Question 55 slide came up 2.3 s early while Q54's option D was still being read (qstart missed 'Question No. 55'); now in step (Checker 3 PASS)",
    "marked": "2026-12-11T23:07+05:30",
-   "status": "uploaded",
+   "status": "done",
    "new": "CmXAKppdvo4",
-   "uploaded": "2026-12-12T08:37+05:30"
+   "uploaded": "2026-12-12T08:37+05:30",
+   "deleted": "2026-12-12T08:37+05:30"
   }
  }
 }
