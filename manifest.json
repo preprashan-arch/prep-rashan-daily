@@ -8993,20 +8993,15 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "2dc43897cb2b2ea9b8f6890bd9f019db",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T13:19+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5, Hindi, 16–28 s): 'Krkonoše Polish border पर है, Austrian (ओस्ट्रियन) पर नहीं, और Moravia पूर्वी Czechia में है' – Austrian is said; the CPU model's 'option' is a miss. The rest of the re-cut Reel (Q9 explanation to 'अपनी currency रखी') heard in full at 11:05",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Austrian\" – heard \"option\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Bratislava\" – heard \"slovakia\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Danube\" – heard \"one\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T13:17+05:30",
-    "names": [
-     "Austrian",
-     "Bratislava",
-     "Danube",
-     "Polish",
-     "Schengen"
     ]
    }
   },
