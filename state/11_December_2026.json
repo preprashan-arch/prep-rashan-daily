@@ -969,5 +969,15 @@
   "YT_PPT": "https://youtu.be/Gf2mvjVrEI8",
   "YT_MCQ": "https://youtu.be/Xl4XCdLDdC8",
   "YT_EXP": "https://youtu.be/zTiE73CP-XA"
+ },
+ "swaps": {
+  "d2-yo-068": {
+   "md5": "e82fd43a3a61d08afef32d5d46090fb1",
+   "live": "zTiE73CP-XA",
+   "live_url": "https://youtu.be/zTiE73CP-XA",
+   "why": "Q10 slide 4.6 s early – rebuilt 11:00 (restaged 12:23), Checker 3 PASS 13:17",
+   "marked": "2026-12-12T13:49+05:30",
+   "status": "waiting"
+  }
  }
 }
