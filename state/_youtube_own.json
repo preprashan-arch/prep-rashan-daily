@@ -4,14 +4,45 @@
  "run": {
   "date": "2026-12-12",
   "started": "2026-12-12T09:56+05:30",
-  "phase": "processing",
+  "phase": "finished",
   "items": 2,
-  "done": [],
+  "done": [
+   {
+    "file": "11_December_2026",
+    "id": "pa1212-yo-5a",
+    "title": "GS-III MCQ Answers (3 levels): Trade Watch Quarterly | 11 December 2026 #Shorts",
+    "status": "done",
+    "video": "zp_7ssIVtWA",
+    "url": "https://youtu.be/zp_7ssIVtWA",
+    "via": "own",
+    "uploaded": "2026-12-12T09:56+05:30",
+    "scheduled": "2026-12-12T15:02:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-12T09:56+05:30"
+   },
+   {
+    "file": "11_December_2026",
+    "id": "pa1212-yo-6q",
+    "title": "Czechia – 3-level UPSC Prelims MCQs | GS-I | 11 December 2026 #Shorts",
+    "status": "done",
+    "video": "TJr7O7_ywcM",
+    "url": "https://youtu.be/TJr7O7_ywcM",
+    "via": "own",
+    "uploaded": "2026-12-12T09:56+05:30",
+    "thumb": "set",
+    "scheduled": "2026-12-12T16:10:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-12T09:56+05:30"
+   }
+  ],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
+  "finished": "2026-12-12T09:57+05:30",
   "updated": "2026-12-12T09:57+05:30"
  },
  "check": {
