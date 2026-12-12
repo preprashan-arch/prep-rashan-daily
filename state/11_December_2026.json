@@ -1302,6 +1302,25 @@
    "url": "https://www.instagram.com/reel/Dg2UPBiPh65/",
    "tries": 0,
    "time": "2026-12-12T18:06+05:30"
+  },
+  "mains-premiere-12 December 2026": {
+   "platform": "youtube",
+   "status": "done",
+   "id": "Iu7J7MD9tOE",
+   "url": "https://youtu.be/Iu7J7MD9tOE",
+   "time": "2026-12-12T18:15+05:30",
+   "publish_at": "2026-12-12T20:15:00+05:30",
+   "av_check": "PASS",
+   "av_md5": "7250a66d58eaa077f896e4313c446e50",
+   "questions": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    9
+   ],
+   "tries": 0
   }
  },
  "links": {
