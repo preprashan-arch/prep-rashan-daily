@@ -320,6 +320,13 @@
    "poll": 2211,
    "tries": 0,
    "time": "2026-12-12T09:42+05:30"
+  },
+  "pa1212-te-2a": {
+   "status": "done",
+   "id": 2212,
+   "url": "https://t.me/Prep_Rashan/2212",
+   "tries": 0,
+   "time": "2026-12-12T09:42+05:30"
   }
  },
  "links": {
