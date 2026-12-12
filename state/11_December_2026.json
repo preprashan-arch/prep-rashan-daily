@@ -942,14 +942,16 @@
    "time": "2026-12-12T13:34+05:30"
   },
   "pa1212-yo-6a": {
-   "status": "processing",
+   "status": "done",
    "id": "CB64j1W3Z6k",
    "url": "https://youtu.be/CB64j1W3Z6k",
    "uploaded": "2026-12-12T13:34+05:30",
    "scheduled": "2026-12-12T17:06+05:30",
    "lang": "hi",
    "tries": 0,
-   "time": "2026-12-12T13:34+05:30"
+   "time": "2026-12-12T13:38+05:30",
+   "processing": "succeeded",
+   "via": "old"
   },
   "pa1212-in-4c": {
    "status": "done",
