@@ -1027,6 +1027,15 @@
    "url": "https://t.me/Prep_Rashan/2243",
    "tries": 0,
    "time": "2026-12-12T15:02+05:30"
+  },
+  "v51-mains-pm-te": {
+   "status": "done",
+   "id": 2245,
+   "url": "https://t.me/Prep_Rashan/2245",
+   "poll": 2244,
+   "poll_first": true,
+   "tries": 0,
+   "time": "2026-12-12T15:02+05:30"
   }
  },
  "links": {
