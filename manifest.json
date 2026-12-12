@@ -8509,7 +8509,7 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 17,
-   "length": 39.4,
+   "length": 43.7,
    "clip_at": [
     [
      429.35,
@@ -8521,7 +8521,7 @@
     ],
     [
      530.86,
-     537.9
+     542.13
     ]
    ],
    "media": [
@@ -8532,32 +8532,15 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/pa1212-in-6a_B1.mp4"
      ],
-     "md5": "e54ca1c26a557b7e97508077fddb8649",
-     "size": 1377436,
+     "md5": "994dc5598be01868aed15074790f268d",
+     "size": 1483195,
      "name": "pa1212-in-6a_B1.mp4"
     }
    ],
    "cover": "pa1212-in-6a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/pa1212-in-6a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: Czechia\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Czechia | 11 December 2026\nThe questions went live at 4 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 5:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS1",
-   "answer": "✅ The Concept: (a) Czechia\n🎯 The UPSC Prep-Check: (a) Only one\n🏆 The UPSC Expert: (b) I, II and IV only",
-   "sync": {
-    "result": "FAIL",
-    "md5": "e54ca1c26a557b7e97508077fddb8649",
-    "why": [
-     "T2 Q9: the clip ends 3.7s before the voice finishes \"अपनी currency रखी।\"",
-     "T2 the voice is still speaking when the end card starts",
-     "T5 ROBOTIC – name heard wrongly: \"Austrian\" – heard \"option\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T09:53+05:30",
-    "names": [
-     "Austrian",
-     "Bratislava",
-     "Danube",
-     "Polish",
-     "Schengen"
-    ]
-   }
+   "answer": "✅ The Concept: (a) Czechia\n🎯 The UPSC Prep-Check: (a) Only one\n🏆 The UPSC Expert: (b) I, II and IV only"
   },
   {
    "platform": "instagram",
@@ -8715,7 +8698,7 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 17,
-   "length": 39.4,
+   "length": 43.7,
    "clip_at": [
     [
      429.35,
@@ -8727,7 +8710,7 @@
     ],
     [
      530.86,
-     537.9
+     542.13
     ]
    ],
    "media": [
@@ -8738,31 +8721,14 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/pa1212-in-6a_B1.mp4"
      ],
-     "md5": "e54ca1c26a557b7e97508077fddb8649",
-     "size": 1377436,
+     "md5": "994dc5598be01868aed15074790f268d",
+     "size": 1483195,
      "name": "pa1212-in-6a_B1.mp4"
     }
    ],
    "caption": "✅ GS-I MCQ answers explained – all 3 levels: Czechia\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Czechia | 11 December 2026\nThe questions went live at 4 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 5:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (a) Czechia\n🎯 The UPSC Prep-Check: (a) Only one\n🏆 The UPSC Expert: (b) I, II and IV only",
-   "title": "GS-I | MCQs Explained (3 levels) – Czechia | 11 December 2026",
-   "sync": {
-    "result": "FAIL",
-    "md5": "e54ca1c26a557b7e97508077fddb8649",
-    "why": [
-     "T2 Q9: the clip ends 3.7s before the voice finishes \"अपनी currency रखी।\"",
-     "T2 the voice is still speaking when the end card starts",
-     "T5 ROBOTIC – name heard wrongly: \"Austrian\" – heard \"option\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T09:53+05:30",
-    "names": [
-     "Austrian",
-     "Bratislava",
-     "Danube",
-     "Polish",
-     "Schengen"
-    ]
-   }
+   "title": "GS-I | MCQs Explained (3 levels) – Czechia | 11 December 2026"
   },
   {
    "platform": "facebook",
@@ -8942,7 +8908,7 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 17,
-   "length": 39.4,
+   "length": 43.7,
    "clip_at": [
     [
      429.35,
@@ -8954,7 +8920,7 @@
     ],
     [
      530.86,
-     537.9
+     542.13
     ]
    ],
    "media": [
@@ -8965,8 +8931,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/pa1212-in-6a_yt_B1_916.mp4"
      ],
-     "md5": "21d2553a724bdbf46e1095265f9e2a3c",
-     "size": 1429624,
+     "md5": "2dc43897cb2b2ea9b8f6890bd9f019db",
+     "size": 1586808,
      "name": "pa1212-in-6a_yt_B1_916.mp4"
     }
    ],
@@ -8991,24 +8957,7 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ],
-   "sync": {
-    "result": "FAIL",
-    "md5": "21d2553a724bdbf46e1095265f9e2a3c",
-    "why": [
-     "T2 Q9: the clip ends 3.7s before the voice finishes \"अपनी currency रखी।\"",
-     "T2 the voice is still speaking when the end card starts",
-     "T5 ROBOTIC – name heard wrongly: \"Austrian\" – heard \"option\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T09:53+05:30",
-    "names": [
-     "Austrian",
-     "Bratislava",
-     "Danube",
-     "Polish",
-     "Schengen"
-    ]
-   }
+   ]
   },
   {
    "platform": "youtube",
