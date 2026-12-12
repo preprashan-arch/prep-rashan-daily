@@ -4507,14 +4507,13 @@
    ],
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "323413afdd2bb934064262ba947efb1f",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T10:47+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5, English): '… along with Vallabhbhai Patel and Rajendra Prasad. Statement 2 …' heard at 46.4 s – the name is said correctly (the YouTube 9:16 copy carries the same audio track)",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Vallabhbhai\" – heard \"valabhai\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T10:17+05:30",
-    "names": [
-     "Vallabhbhai"
     ]
    }
   },
