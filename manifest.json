@@ -9588,14 +9588,13 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "cf6e471960a8cd2544ca15f5168d2494",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T10:46+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5, Hindi): 'Cunningham पहले Director General थे, और Curzon उस समय Viceroy (वैस्रोई) थे, जब 1904 का Monuments Act आया' at 32.5 s – Viceroy said (the YouTube 9:16 copy carries the same audio track)",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Viceroy\" – heard \"vice\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T10:01+05:30",
-    "names": [
-     "Viceroy"
     ]
    }
   },
