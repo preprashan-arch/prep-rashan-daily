@@ -1085,10 +1085,11 @@
    "live_url": "https://youtu.be/zTiE73CP-XA",
    "why": "Q10 slide 4.6 s early – rebuilt 11:00 (restaged 12:23), Checker 3 PASS 13:17",
    "marked": "2026-12-12T13:49+05:30",
-   "status": "processing",
+   "status": "uploaded",
    "new": "545bYsYYZUM",
    "processing_since": "2026-12-12T14:47+05:30",
-   "note": "uploaded private 14:45 via old connection, publishAt 20:55, Hindi, thumbnail, playlist, Hindi captions done – waiting for processing; NEXT: when yt_processing=succeeded run swap.py uploaded, delete zTiE73CP-XA, verify, swap.py deleted. Never upload again."
+   "note": "uploaded private 14:45 via old connection, publishAt 20:55, Hindi, thumbnail, playlist, Hindi captions done – waiting for processing; NEXT: when yt_processing=succeeded run swap.py uploaded, delete zTiE73CP-XA, verify, swap.py deleted. Never upload again.",
+   "uploaded": "2026-12-12T15:15+05:30"
   }
  }
 }
