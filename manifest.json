@@ -983,10 +983,9 @@
     "result": "FAIL",
     "md5": "cdf8b1e74838ee86e1d01aeb4684a32c",
     "why": [
-     "T2 Q36: the clip ends 0.5s before the voice finishes \"Option D, all four.\"",
      "T5 ROBOTIC – name heard wrongly: \"Helped\" – heard \"help\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-12T10:49+05:30",
+    "checked": "2026-12-12T10:52+05:30",
     "names": [
      "Helped"
     ]
@@ -1058,10 +1057,9 @@
     "result": "FAIL",
     "md5": "cdf8b1e74838ee86e1d01aeb4684a32c",
     "why": [
-     "T2 Q36: the clip ends 0.5s before the voice finishes \"Option D, all four.\"",
      "T5 ROBOTIC – name heard wrongly: \"Helped\" – heard \"help\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-12T10:49+05:30",
+    "checked": "2026-12-12T10:52+05:30",
     "names": [
      "Helped"
     ]
@@ -4134,10 +4132,9 @@
     "result": "FAIL",
     "md5": "15ace9703104fc7b22581b8f433fb4e8",
     "why": [
-     "T2 Q36: the clip ends 0.5s before the voice finishes \"Option D, all four.\"",
      "T5 ROBOTIC – name heard wrongly: \"Helped\" – heard \"help\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-12T10:49+05:30",
+    "checked": "2026-12-12T10:52+05:30",
     "names": [
      "Helped"
     ]
