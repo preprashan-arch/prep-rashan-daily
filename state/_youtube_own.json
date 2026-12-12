@@ -3,47 +3,16 @@
  "links": {},
  "run": {
   "date": "2026-12-12",
-  "started": "2026-12-12T09:24+05:30",
-  "phase": "finished",
-  "items": 2,
-  "done": [
-   {
-    "file": "11_December_2026",
-    "id": "pa1212-yo-3q",
-    "title": "Renaming of States – 3-level UPSC Prelims MCQs | GS-II | 11 December 2026 #Shorts",
-    "status": "done",
-    "video": "-1gc9FtLWSA",
-    "url": "https://youtu.be/-1gc9FtLWSA",
-    "via": "own",
-    "uploaded": "2026-12-12T09:24+05:30",
-    "thumb": "set",
-    "scheduled": "2026-12-12T10:02:00+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-12T09:24+05:30"
-   },
-   {
-    "file": "11_December_2026",
-    "id": "pa1212-yo-3a",
-    "title": "GS-II MCQ Answers Explained (3 levels): Renaming of States | UPSC Prelims | 11 December 20",
-    "status": "done",
-    "video": "q9VU-6KxKkY",
-    "url": "https://youtu.be/q9VU-6KxKkY",
-    "via": "own",
-    "uploaded": "2026-12-12T09:24+05:30",
-    "scheduled": "2026-12-12T11:06:00+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-12T09:24+05:30"
-   }
-  ],
+  "started": "2026-12-12T09:30+05:30",
+  "phase": "staging",
+  "items": 1,
+  "done": [],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
-  "finished": "2026-12-12T09:25+05:30",
-  "updated": "2026-12-12T09:25+05:30"
+  "updated": "2026-12-12T09:30+05:30"
  },
  "check": {
   "date": "2026-12-12",
