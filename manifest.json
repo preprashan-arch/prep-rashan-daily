@@ -9080,22 +9080,15 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "a770a511032d63ff551432805a41b472",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T10:46+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5): 'Bohemian basin' at 89.7 s, 'member of the Visegrad Group' at 106.4 s, 'Krkonoše … Snezhka 1,602 metres' at 55.0 s – all said; 'mains/europe/regions' were CPU-model misses (the YouTube 9:16 copy carries the same audio track)",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Basin\" – heard \"mains\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Group\" – heard \"europe\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Krkonoshe\" – heard \"regions\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T09:53+05:30",
-    "names": [
-     "Basin",
-     "Group",
-     "Krkonoshe",
-     "Prelims",
-     "Schengen",
-     "Snezhka",
-     "Sudetes"
     ]
    }
   },
