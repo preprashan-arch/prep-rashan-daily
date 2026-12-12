@@ -61,7 +61,7 @@
    "error": null
   },
   "d1-yo-063": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-13T05:11+05:30",
    "id": "j2AxLBxjCLQ",
@@ -69,7 +69,9 @@
    "uploaded": "2026-12-13T05:11+05:30",
    "thumb": "set",
    "scheduled": "2026-12-13T05:30+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "d1-yo-064": {
    "status": "done",
