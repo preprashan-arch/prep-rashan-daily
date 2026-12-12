@@ -9734,18 +9734,15 @@
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: C. Rajagopalachari\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – C. Rajagopalachari | 11 December 2026\nThe questions went live at 8 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 9:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS1",
    "answer": "✅ The Concept: (d) They opposed council entry and stressed Gandhi's constructive programme\n🎯 The UPSC Prep-Check: (b) Only two\n🏆 The UPSC Expert: (a) II-IV-I-III",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "5d3a6058209d261186cf0961caa9962a",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T10:47+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5): 'Then in 1944, C. R. Formula' at 38.7 s and 'And finally in 1948, Governor-General' at 41.4 s; 'Swarajist councils' at 0–4 s – all said",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Formula\" – heard \"or\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"General\" – heard \"rajendr\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Governor\" – heard \"cooperation\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T10:17+05:30",
-    "names": [
-     "Formula",
-     "General",
-     "Governor"
     ]
    }
   },
@@ -9946,18 +9943,15 @@
    "answer": "✅ The Concept: (d) They opposed council entry and stressed Gandhi's constructive programme\n🎯 The UPSC Prep-Check: (b) Only two\n🏆 The UPSC Expert: (a) II-IV-I-III",
    "title": "GS-I | MCQs Explained (3 levels) – C. Rajagopalachari | 11 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "5d3a6058209d261186cf0961caa9962a",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T10:47+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5): 'Then in 1944, C. R. Formula' at 38.7 s and 'And finally in 1948, Governor-General' at 41.4 s; 'Swarajist councils' at 0–4 s – all said",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Formula\" – heard \"or\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"General\" – heard \"rajendr\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Governor\" – heard \"cooperation\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T10:17+05:30",
-    "names": [
-     "Formula",
-     "General",
-     "Governor"
     ]
    }
   },
