@@ -6027,14 +6027,13 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "98a673681c2c3f4f4bb2ccc68aa2eea4",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T09:14+05:30",
+    "reviewed": "same clip content as pa1212-in-1c (9:16 YouTube copy): 'Section 40 and 42' heard correctly at 142.8 s; 'protection' was the CPU model's miss",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Section\" – heard \"protection\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T09:05+05:30",
-    "names": [
-     "Section"
     ]
    }
   },
