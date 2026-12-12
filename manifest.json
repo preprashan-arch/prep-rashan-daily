@@ -9798,24 +9798,15 @@
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: C. Rajagopalachari\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – C. Rajagopalachari | 11 December 2026\nThe concept behind the 8 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 3.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS1",
    "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "710b25a7f62225d901ee6f1292e16846",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T10:47+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5): 'Look at the figures' 17.4 s, 'In the illustration, Rajaji, Milestones of a Public Life' 29.6 s, '… Sahitya Akademi Award' 131.9 s – all said",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Award\" – heard \"card\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Figures\" – heard \"fighter\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Illustration\" – heard \"milestones\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T10:17+05:30",
-    "names": [
-     "Award",
-     "Figures",
-     "Illustration",
-     "League",
-     "Mains",
-     "Minister",
-     "Prime",
-     "Satyagrahi",
-     "Thorapalli"
     ]
    }
   },
@@ -10006,24 +9997,15 @@
    "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
    "title": "GS-I | Concept – C. Rajagopalachari | 11 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "710b25a7f62225d901ee6f1292e16846",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T10:47+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5): 'Look at the figures' 17.4 s, 'In the illustration, Rajaji, Milestones of a Public Life' 29.6 s, '… Sahitya Akademi Award' 131.9 s – all said",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Award\" – heard \"card\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Figures\" – heard \"fighter\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Illustration\" – heard \"milestones\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T10:17+05:30",
-    "names": [
-     "Award",
-     "Figures",
-     "Illustration",
-     "League",
-     "Mains",
-     "Minister",
-     "Prime",
-     "Satyagrahi",
-     "Thorapalli"
     ]
    }
   },
