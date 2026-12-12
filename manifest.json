@@ -1667,14 +1667,13 @@
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/pa1212-in-8q_cover_B1.jpg",
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "759c28382e2ba9762f2a6595a24e8876",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T10:47+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5, English): '… along with Vallabhbhai Patel and Rajendra Prasad. Statement 2 …' heard at 46.4 s – the name is said correctly",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Vallabhbhai\" – heard \"valabhai\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T10:17+05:30",
-    "names": [
-     "Vallabhbhai"
     ]
    }
   },
@@ -1741,14 +1740,13 @@
    "v51": true,
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "759c28382e2ba9762f2a6595a24e8876",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T10:47+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5, English): '… along with Vallabhbhai Patel and Rajendra Prasad. Statement 2 …' heard at 46.4 s – the name is said correctly",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Vallabhbhai\" – heard \"valabhai\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T10:17+05:30",
-    "names": [
-     "Vallabhbhai"
     ]
    }
   },
