@@ -237,6 +237,14 @@
    "lang": "hi",
    "processing": "succeeded",
    "error": null
+  },
+  "pa1212-te-1q1": {
+   "status": "done",
+   "id": 2195,
+   "url": "https://t.me/Prep_Rashan/2195",
+   "poll": 2196,
+   "tries": 0,
+   "time": "2026-12-12T09:41+05:30"
   }
  },
  "links": {
