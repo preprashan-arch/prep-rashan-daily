@@ -7718,14 +7718,13 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "68accb5748ec41274c7e45fe7a19ba1d",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T09:38+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5): 'Along with support, autonomy respects the child's dignity' at 5.0 s – 'support' said correctly; 'customers' is a different word heard later ('protection of customers' data' at 26 s) (same audio, 9:16 YouTube copy)",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Support\" – heard \"customers\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T09:33+05:30",
-    "names": [
-     "Support"
     ]
    }
   },
