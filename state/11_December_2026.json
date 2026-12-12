@@ -190,14 +190,25 @@
    "error": null
   },
   "pa1212-yo-3q": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-12T09:24+05:30"
+   "time": "2026-12-12T09:24+05:30",
+   "id": "-1gc9FtLWSA",
+   "url": "https://youtu.be/-1gc9FtLWSA",
+   "uploaded": "2026-12-12T09:24+05:30",
+   "thumb": "set",
+   "scheduled": "2026-12-12T10:02:00+05:30",
+   "lang": "hi"
   },
   "pa1212-yo-3a": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-12T09:24+05:30"
+   "time": "2026-12-12T09:24+05:30",
+   "id": "q9VU-6KxKkY",
+   "url": "https://youtu.be/q9VU-6KxKkY",
+   "uploaded": "2026-12-12T09:24+05:30",
+   "scheduled": "2026-12-12T11:06:00+05:30",
+   "lang": "hi"
   }
  },
  "links": {
