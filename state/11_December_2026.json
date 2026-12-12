@@ -84,7 +84,7 @@
    "error": null
   },
   "d2-yo-068": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-12T08:58+05:30",
    "id": "zTiE73CP-XA",
@@ -92,7 +92,9 @@
    "uploaded": "2026-12-12T08:58+05:30",
    "thumb": "set",
    "scheduled": "2026-12-12T20:55+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "ci1212-yo-16": {
    "status": "done",
