@@ -5817,14 +5817,13 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "21f322115f2971c3944e202dbb5cb8ee",
-    "why": [
+    "why": [],
+    "checked": "2026-12-13T05:21+05:30",
+    "reviewed": "listened (large-v3-turbo, hi) to the YouTube copy pa1312-in-1a_yt_B1_916.mp4: at 17 s 'Multi alignment में इंडिया कई partners के साथ active रहता है' – the name is said whole; recognition miss",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Multialignment\" – heard \"alignment\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T05:14+05:30",
-    "names": [
-     "Multialignment"
     ]
    }
   },
