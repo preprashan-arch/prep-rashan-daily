@@ -7293,14 +7293,13 @@
    "caption": "UPSC Current Affairs | ✅ GS-IV MCQ answers explained – all 3 levels: Ethics in today's news\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV MCQs Explained – Ethics in today's news | 11 December 2026\nThe questions went live at 12 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 1:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS4",
    "answer": "✅ The Concept: (d) Autonomy of the child with support\n🎯 The UPSC Prep-Check: (a) Seek credible evidence by a fair process\n🏆 The UPSC Expert: (c) Brief the board on the risk and a phased plan",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "45ee03aa7b5cc8bc65d4ed4079ddaa8a",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T09:38+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5): 'Along with support, autonomy respects the child's dignity' at 5.0 s – 'support' said correctly; 'customers' is a different word heard later ('protection of customers' data' at 26 s)",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Support\" – heard \"customers\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T09:33+05:30",
-    "names": [
-     "Support"
     ]
    }
   },
@@ -7486,14 +7485,13 @@
    "answer": "✅ The Concept: (d) Autonomy of the child with support\n🎯 The UPSC Prep-Check: (a) Seek credible evidence by a fair process\n🏆 The UPSC Expert: (c) Brief the board on the risk and a phased plan",
    "title": "GS-IV | MCQs Explained (3 levels) – Ethics in today's news | 11 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "45ee03aa7b5cc8bc65d4ed4079ddaa8a",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T09:38+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5): 'Along with support, autonomy respects the child's dignity' at 5.0 s – 'support' said correctly; 'customers' is a different word heard later ('protection of customers' data' at 26 s)",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Support\" – heard \"customers\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T09:33+05:30",
-    "names": [
-     "Support"
     ]
    }
   },
