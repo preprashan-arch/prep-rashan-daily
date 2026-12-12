@@ -1207,7 +1207,13 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/pa1212-in-6q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "77ec7f5833dc09a280abed1df41bcef5",
+    "why": [],
+    "checked": "2026-12-12T09:53+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -1270,7 +1276,13 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "77ec7f5833dc09a280abed1df41bcef5",
+    "why": [],
+    "checked": "2026-12-12T09:53+05:30"
+   }
   },
   {
    "day": 1,
@@ -4197,7 +4209,13 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "19e9f9cf36d553f942584777c6c9217c",
+    "why": [],
+    "checked": "2026-12-12T09:53+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -8462,7 +8480,24 @@
    "cover": "pa1212-in-6a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/pa1212-in-6a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: Czechia\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Czechia | 11 December 2026\nThe questions went live at 4 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 5:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS1",
-   "answer": "✅ The Concept: (a) Czechia\n🎯 The UPSC Prep-Check: (a) Only one\n🏆 The UPSC Expert: (b) I, II and IV only"
+   "answer": "✅ The Concept: (a) Czechia\n🎯 The UPSC Prep-Check: (a) Only one\n🏆 The UPSC Expert: (b) I, II and IV only",
+   "sync": {
+    "result": "FAIL",
+    "md5": "e54ca1c26a557b7e97508077fddb8649",
+    "why": [
+     "T2 Q9: the clip ends 3.7s before the voice finishes \"अपनी currency रखी।\"",
+     "T2 the voice is still speaking when the end card starts",
+     "T5 ROBOTIC – name heard wrongly: \"Austrian\" – heard \"option\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T09:53+05:30",
+    "names": [
+     "Austrian",
+     "Bratislava",
+     "Danube",
+     "Polish",
+     "Schengen"
+    ]
+   }
   },
   {
    "platform": "instagram",
@@ -8514,7 +8549,26 @@
    "cover": "pa1212-in-6c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/pa1212-in-6c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: Czechia\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Czechia | 11 December 2026\nThe concept behind the 4 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 7.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS1",
-   "next_tag": "Next Question Tests your Knowledge on Red Fort's black crust and the ASI at 6 PM"
+   "next_tag": "Next Question Tests your Knowledge on Red Fort's black crust and the ASI at 6 PM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "e2eb2c9d0b75125f6bf6e778ce63f15d",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Basin\" – heard \"mains\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Group\" – heard \"europe\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Krkonoshe\" – heard \"regions\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T09:53+05:30",
+    "names": [
+     "Basin",
+     "Group",
+     "Krkonoshe",
+     "Prelims",
+     "Schengen",
+     "Snezhka",
+     "Sudetes"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -8638,7 +8692,24 @@
    ],
    "caption": "✅ GS-I MCQ answers explained – all 3 levels: Czechia\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Czechia | 11 December 2026\nThe questions went live at 4 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 5:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (a) Czechia\n🎯 The UPSC Prep-Check: (a) Only one\n🏆 The UPSC Expert: (b) I, II and IV only",
-   "title": "GS-I | MCQs Explained (3 levels) – Czechia | 11 December 2026"
+   "title": "GS-I | MCQs Explained (3 levels) – Czechia | 11 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "e54ca1c26a557b7e97508077fddb8649",
+    "why": [
+     "T2 Q9: the clip ends 3.7s before the voice finishes \"अपनी currency रखी।\"",
+     "T2 the voice is still speaking when the end card starts",
+     "T5 ROBOTIC – name heard wrongly: \"Austrian\" – heard \"option\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T09:53+05:30",
+    "names": [
+     "Austrian",
+     "Bratislava",
+     "Danube",
+     "Polish",
+     "Schengen"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -8689,7 +8760,26 @@
    ],
    "caption": "💡 The concept behind the GS-I MCQ: Czechia\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Czechia | 11 December 2026\nThe concept behind the 4 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 7.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Red Fort's black crust and the ASI at 6 PM",
-   "title": "GS-I | Concept – Czechia | 11 December 2026"
+   "title": "GS-I | Concept – Czechia | 11 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "e2eb2c9d0b75125f6bf6e778ce63f15d",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Basin\" – heard \"mains\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Group\" – heard \"europe\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Krkonoshe\" – heard \"regions\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T09:53+05:30",
+    "names": [
+     "Basin",
+     "Group",
+     "Krkonoshe",
+     "Prelims",
+     "Schengen",
+     "Snezhka",
+     "Sudetes"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -8855,7 +8945,24 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "21d2553a724bdbf46e1095265f9e2a3c",
+    "why": [
+     "T2 Q9: the clip ends 3.7s before the voice finishes \"अपनी currency रखी।\"",
+     "T2 the voice is still speaking when the end card starts",
+     "T5 ROBOTIC – name heard wrongly: \"Austrian\" – heard \"option\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T09:53+05:30",
+    "names": [
+     "Austrian",
+     "Bratislava",
+     "Danube",
+     "Polish",
+     "Schengen"
+    ]
+   }
   },
   {
    "platform": "youtube",
@@ -8925,7 +9032,26 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "a770a511032d63ff551432805a41b472",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Basin\" – heard \"mains\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Group\" – heard \"europe\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Krkonoshe\" – heard \"regions\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T09:53+05:30",
+    "names": [
+     "Basin",
+     "Group",
+     "Krkonoshe",
+     "Prelims",
+     "Schengen",
+     "Snezhka",
+     "Sudetes"
+    ]
+   }
   },
   {
    "platform": "instagram",
