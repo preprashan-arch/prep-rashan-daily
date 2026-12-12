@@ -1432,7 +1432,18 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/pa1212-in-7q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "31020e2180311d92874bec2418d1f6b2",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Link\" – heard \"linked\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T10:01+05:30",
+    "names": [
+     "Link"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -1495,7 +1506,18 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "31020e2180311d92874bec2418d1f6b2",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Link\" – heard \"linked\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T10:01+05:30",
+    "names": [
+     "Link"
+    ]
+   }
   },
   {
    "day": 1,
@@ -4335,7 +4357,18 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "9c9d9e441df7d1640a3d80a59cdad534",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Link\" – heard \"linked\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T10:01+05:30",
+    "names": [
+     "Link"
+    ]
+   }
   },
   {
    "platform": "youtube",
@@ -9109,7 +9142,18 @@
    "cover": "pa1212-in-7a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/pa1212-in-7a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: Red Fort's black crust and the ASI\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Red Fort's black crust and the ASI | 11 December 2026\nThe questions went live at 6 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 7:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS1",
-   "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (d) I and II only\n🏆 The UPSC Expert: (c) A-2, B-1, C-4, D-3"
+   "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (d) I and II only\n🏆 The UPSC Expert: (c) A-2, B-1, C-4, D-3",
+   "sync": {
+    "result": "FAIL",
+    "md5": "b8bd94b04eaa39401fee57c04bc9164c",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Viceroy\" – heard \"vice\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T10:01+05:30",
+    "names": [
+     "Viceroy"
+    ]
+   }
   },
   {
    "platform": "instagram",
@@ -9161,7 +9205,18 @@
    "cover": "pa1212-in-7c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/11_December_2026/pa1212-in-7c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: Red Fort's Black Crust\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Red Fort's Black Crust | 11 December 2026\nThe concept behind the 6 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 5.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS1",
-   "next_tag": "Next Question Tests your Knowledge on C. Rajagopalachari at 8 PM"
+   "next_tag": "Next Question Tests your Knowledge on C. Rajagopalachari at 8 PM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "2125ccb58c4411a014f6a33eb888459b",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T10:01+05:30",
+    "names": [
+     "Previous"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -9285,7 +9340,18 @@
    ],
    "caption": "✅ GS-I MCQ answers explained – all 3 levels: Red Fort's black crust and the ASI\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Red Fort's black crust and the ASI | 11 December 2026\nThe questions went live at 6 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 7:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (d) I and II only\n🏆 The UPSC Expert: (c) A-2, B-1, C-4, D-3",
-   "title": "GS-I | MCQs Explained (3 levels) – Red Fort's black crust and the ASI | 11 December 2026"
+   "title": "GS-I | MCQs Explained (3 levels) – Red Fort's black crust and the ASI | 11 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "b8bd94b04eaa39401fee57c04bc9164c",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Viceroy\" – heard \"vice\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T10:01+05:30",
+    "names": [
+     "Viceroy"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -9336,7 +9402,18 @@
    ],
    "caption": "💡 The concept behind the GS-I MCQ: Red Fort's Black Crust\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Red Fort's Black Crust | 11 December 2026\nThe concept behind the 6 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 5.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on C. Rajagopalachari at 8 PM",
-   "title": "GS-I | Concept – Red Fort's Black Crust | 11 December 2026"
+   "title": "GS-I | Concept – Red Fort's Black Crust | 11 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "2125ccb58c4411a014f6a33eb888459b",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T10:01+05:30",
+    "names": [
+     "Previous"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -9502,7 +9579,18 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "cf6e471960a8cd2544ca15f5168d2494",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Viceroy\" – heard \"vice\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T10:01+05:30",
+    "names": [
+     "Viceroy"
+    ]
+   }
   },
   {
    "platform": "youtube",
@@ -9572,7 +9660,18 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "d0396d0e27f195128f3bd0e66574db28",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-12T10:01+05:30",
+    "names": [
+     "Previous"
+    ]
+   }
   },
   {
    "platform": "instagram",
