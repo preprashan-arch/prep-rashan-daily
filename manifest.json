@@ -7327,14 +7327,13 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "20dcbad14f315d168bfbbc0ca4c767a3",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T10:46+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5): 'Prelims Hook, in English, renaming Article 3' heard at 82.4 s – Prelims said correctly; 'parliament' was the CPU model's miss (the YouTube 9:16 copy carries the same audio track)",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Prelims\" – heard \"parliament\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T09:24+05:30",
-    "names": [
-     "Prelims"
     ]
    }
   },
