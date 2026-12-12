@@ -9153,14 +9153,13 @@
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: Red Fort's black crust and the ASI\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Red Fort's black crust and the ASI | 11 December 2026\nThe questions went live at 6 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 7:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS1",
    "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (d) I and II only\n🏆 The UPSC Expert: (c) A-2, B-1, C-4, D-3",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "b8bd94b04eaa39401fee57c04bc9164c",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T10:46+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5, Hindi): 'Cunningham पहले Director General थे, और Curzon उस समय Viceroy (वैस्रोई) थे, जब 1904 का Monuments Act आया' at 32.5 s – Viceroy said",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Viceroy\" – heard \"vice\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T10:01+05:30",
-    "names": [
-     "Viceroy"
     ]
    }
   },
@@ -9351,14 +9350,13 @@
    "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (d) I and II only\n🏆 The UPSC Expert: (c) A-2, B-1, C-4, D-3",
    "title": "GS-I | MCQs Explained (3 levels) – Red Fort's black crust and the ASI | 11 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "b8bd94b04eaa39401fee57c04bc9164c",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T10:46+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5, Hindi): 'Cunningham पहले Director General थे, और Curzon उस समय Viceroy (वैस्रोई) थे, जब 1904 का Monuments Act आया' at 32.5 s – Viceroy said",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Viceroy\" – heard \"vice\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T10:01+05:30",
-    "names": [
-     "Viceroy"
     ]
    }
   },
