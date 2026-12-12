@@ -8332,14 +8332,13 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "23a18a458c34707e19fe1e9f37fed94b",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T09:53+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5, Hindi): at 28.0 s '… services के 113 billion से ज़्यादा, और crude में Gulf (गल्फ) का हिस्सा घटा, बढ़ा नहीं' – Gulf is said correctly; the CPU model's 'surplus' is the earlier word 'services surplus'",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Gulf\" – heard \"surplus\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T09:43+05:30",
-    "names": [
-     "Gulf"
     ]
    }
   },
