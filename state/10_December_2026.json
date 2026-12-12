@@ -14,7 +14,9 @@
    "replaced": "w_MKFd8IkgU",
    "swap": "uploaded 2026-12-12T08:37+05:30",
    "tries": 0,
-   "old_deleted": "w_MKFd8IkgU deleted 2026-12-12T08:37+05:30 (swap.py – owner 1 Dec 2026 23:22)"
+   "old_deleted": "w_MKFd8IkgU deleted 2026-12-12T08:37+05:30 (swap.py – owner 1 Dec 2026 23:22)",
+   "playlist": "added",
+   "playlist_via": "own"
   },
   "d1-yo-066": {
    "status": "done",
@@ -26,7 +28,11 @@
    "lang": "hi",
    "time": "2026-12-11T19:03+05:30",
    "processing": "succeeded",
-   "error": null
+   "error": null,
+   "playlist": "added",
+   "playlist_via": "own",
+   "captions": "added",
+   "captions_via": "own"
   },
   "v51-pdf-dca": {
    "status": "done",
@@ -143,7 +149,11 @@
    "lang": "hi",
    "time": "2026-12-11T20:04+05:30",
    "processing": "succeeded",
-   "error": null
+   "error": null,
+   "playlist": "added",
+   "playlist_via": "own",
+   "captions": "added",
+   "captions_via": "own"
   },
   "pa1112-te-7q1": {
    "status": "done",
