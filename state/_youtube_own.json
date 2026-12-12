@@ -3,33 +3,19 @@
  "links": {},
  "run": {
   "date": "2026-12-12",
-  "started": "2026-12-12T10:54+05:30",
+  "mode": "morning",
   "phase": "finished",
-  "items": 1,
-  "done": [
-   {
-    "file": "11_December_2026",
-    "id": "pa1212-yo-5q",
-    "title": "Trade Watch Quarterly – 3-level UPSC Prelims MCQs | GS-III | 11 December 2026 #Shorts",
-    "status": "done",
-    "video": "qDcvG7FlI2w",
-    "url": "https://youtu.be/qDcvG7FlI2w",
-    "via": "own",
-    "uploaded": "2026-12-12T10:54+05:30",
-    "thumb": "set",
-    "scheduled": "2026-12-12T14:03:00+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-12T10:54+05:30"
-   }
-  ],
+  "started": "2026-12-12T12:49+05:30",
+  "finished": "2026-12-12T12:49+05:30",
+  "items": 0,
+  "done": [],
   "processing": [],
   "fallback": [],
-  "alerts": [],
   "todo_old": [],
-  "mode": "morning",
-  "finished": "2026-12-12T10:56+05:30",
-  "updated": "2026-12-12T10:56+05:30"
+  "alerts": [
+   "Prep-Rashan ALERT: no YouTube posts staged for today by 12:45 – the night run's YouTube items are missing"
+  ],
+  "updated": "2026-12-12T12:49+05:30"
  },
  "check": {
   "date": "2026-12-12",
