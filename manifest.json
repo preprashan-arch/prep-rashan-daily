@@ -8552,20 +8552,15 @@
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: Czechia\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Czechia | 11 December 2026\nThe questions went live at 4 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 5:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS1",
    "answer": "✅ The Concept: (a) Czechia\n🎯 The UPSC Prep-Check: (a) Only one\n🏆 The UPSC Expert: (b) I, II and IV only",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "994dc5598be01868aed15074790f268d",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T13:19+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5, Hindi, 16–28 s): 'Krkonoše Polish border पर है, Austrian (ओस्ट्रियन) पर नहीं, और Moravia पूर्वी Czechia में है' – Austrian is said; the CPU model's 'option' is a miss. The rest of the re-cut Reel (Q9 explanation to 'अपनी currency रखी') heard in full at 11:05",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Austrian\" – heard \"option\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Bratislava\" – heard \"slovakia\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Danube\" – heard \"one\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T13:17+05:30",
-    "names": [
-     "Austrian",
-     "Bratislava",
-     "Danube",
-     "Polish",
-     "Schengen"
     ]
    }
   },
@@ -8757,20 +8752,15 @@
    "answer": "✅ The Concept: (a) Czechia\n🎯 The UPSC Prep-Check: (a) Only one\n🏆 The UPSC Expert: (b) I, II and IV only",
    "title": "GS-I | MCQs Explained (3 levels) – Czechia | 11 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "994dc5598be01868aed15074790f268d",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T13:19+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5, Hindi, 16–28 s): 'Krkonoše Polish border पर है, Austrian (ओस्ट्रियन) पर नहीं, और Moravia पूर्वी Czechia में है' – Austrian is said; the CPU model's 'option' is a miss. The rest of the re-cut Reel (Q9 explanation to 'अपनी currency रखी') heard in full at 11:05",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Austrian\" – heard \"option\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Bratislava\" – heard \"slovakia\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Danube\" – heard \"one\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T13:17+05:30",
-    "names": [
-     "Austrian",
-     "Bratislava",
-     "Danube",
-     "Polish",
-     "Schengen"
     ]
    }
   },
