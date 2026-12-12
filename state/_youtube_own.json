@@ -4,14 +4,43 @@
  "run": {
   "date": "2026-12-12",
   "started": "2026-12-12T09:11+05:30",
-  "phase": "processing",
+  "phase": "finished",
   "items": 2,
-  "done": [],
+  "done": [
+   {
+    "file": "11_December_2026",
+    "id": "pa1212-yo-1q",
+    "title": "Digital rights of children with IDDs – 3-level UPSC Prelims MCQs | GS-II | 11 December 202",
+    "status": "done",
+    "video": "_Ta6OBNWDoo",
+    "url": "https://youtu.be/_Ta6OBNWDoo",
+    "via": "own",
+    "uploaded": "2026-12-12T09:11+05:30",
+    "thumb": "set",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-12T09:11+05:30"
+   },
+   {
+    "file": "11_December_2026",
+    "id": "pa1212-yo-1a",
+    "title": "GS-II MCQ Answers (3 levels): Digital rights of children with IDDs | 11 December 2026 #Sho",
+    "status": "done",
+    "video": "NxDdgWtgEvA",
+    "url": "https://youtu.be/NxDdgWtgEvA",
+    "via": "own",
+    "uploaded": "2026-12-12T09:11+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-12T09:11+05:30"
+   }
+  ],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
+  "finished": "2026-12-12T09:12+05:30",
   "updated": "2026-12-12T09:12+05:30"
  },
  "check": {
