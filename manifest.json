@@ -8611,22 +8611,15 @@
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: Czechia\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Czechia | 11 December 2026\nThe concept behind the 4 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 7.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS1",
    "next_tag": "Next Question Tests your Knowledge on Red Fort's black crust and the ASI at 6 PM",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "e2eb2c9d0b75125f6bf6e778ce63f15d",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T10:46+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5): 'Bohemian basin' at 89.7 s, 'member of the Visegrad Group' at 106.4 s, 'Krkonoše … Snezhka 1,602 metres' at 55.0 s – all said; 'mains/europe/regions' were CPU-model misses",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Basin\" – heard \"mains\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Group\" – heard \"europe\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Krkonoshe\" – heard \"regions\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T09:53+05:30",
-    "names": [
-     "Basin",
-     "Group",
-     "Krkonoshe",
-     "Prelims",
-     "Schengen",
-     "Snezhka",
-     "Sudetes"
     ]
    }
   },
@@ -8822,22 +8815,15 @@
    "next_tag": "Next Question Tests your Knowledge on Red Fort's black crust and the ASI at 6 PM",
    "title": "GS-I | Concept – Czechia | 11 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "e2eb2c9d0b75125f6bf6e778ce63f15d",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T10:46+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5): 'Bohemian basin' at 89.7 s, 'member of the Visegrad Group' at 106.4 s, 'Krkonoše … Snezhka 1,602 metres' at 55.0 s – all said; 'mains/europe/regions' were CPU-model misses",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Basin\" – heard \"mains\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Group\" – heard \"europe\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Krkonoshe\" – heard \"regions\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T09:53+05:30",
-    "names": [
-     "Basin",
-     "Group",
-     "Krkonoshe",
-     "Prelims",
-     "Schengen",
-     "Snezhka",
-     "Sudetes"
     ]
    }
   },
