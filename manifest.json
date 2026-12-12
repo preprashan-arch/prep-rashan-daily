@@ -10193,14 +10193,13 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "94d5ee512bb57e0cdec830070c4513a1",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T10:47+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5): 'Then in 1944, C. R. Formula' at 38.7 s and 'And finally in 1948, Governor-General' at 41.4 s; 'Swarajist councils' at 0–4 s – all said (the YouTube 9:16 copy carries the same audio track)",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Swarajists\" – heard \"swaragist\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T10:17+05:30",
-    "names": [
-     "Swarajists"
     ]
    }
   },
