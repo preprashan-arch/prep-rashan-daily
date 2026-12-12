@@ -59,14 +59,16 @@
    "error": null
   },
   "d1-yo-066": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-12T08:58+05:30",
    "id": "Gf2mvjVrEI8",
    "url": "https://youtu.be/Gf2mvjVrEI8",
    "uploaded": "2026-12-12T08:58+05:30",
    "thumb": "set",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "d1-yo-067": {
    "status": "done",
