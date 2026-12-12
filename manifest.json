@@ -10255,24 +10255,15 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "026be24b059edd4b48f1c023f5641cee",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T10:47+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5): 'Look at the figures' 17.4 s, 'In the illustration, Rajaji, Milestones of a Public Life' 29.6 s, '… Sahitya Akademi Award' 131.9 s – all said (the YouTube 9:16 copy carries the same audio track)",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Award\" – heard \"card\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Figures\" – heard \"first\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Illustration\" – heard \"milestones\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T10:17+05:30",
-    "names": [
-     "Award",
-     "Figures",
-     "Illustration",
-     "League",
-     "Mains",
-     "Minister",
-     "Prime",
-     "Satyagrahi",
-     "Thorapalli"
     ]
    }
   }
