@@ -5584,14 +5584,13 @@
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-II MCQ: Online, Included and Safe\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – Online, Included and Safe | 11 December 2026\nThe concept behind the 6 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 9.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS2",
    "next_tag": "Next Question Tests your Knowledge on FTAs and export competitiveness at 8 AM",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "cd94f830626706b87033c0c77739def3",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T09:14+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5, word times): 'Section 40 and 42' heard at 142.8 s and 'Section …' again at 149.2 s – the word Section is said correctly; 'protection' was the CPU model's miss ('Child Protection' follows at 159.4 s)",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Section\" – heard \"protection\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T09:05+05:30",
-    "names": [
-     "Section"
     ]
    }
   },
@@ -5776,14 +5775,13 @@
    "next_tag": "Next Question Tests your Knowledge on FTAs and export competitiveness at 8 AM",
    "title": "GS-II | Concept – Online, Included and Safe | 11 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "cd94f830626706b87033c0c77739def3",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T09:14+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5, word times): 'Section 40 and 42' heard at 142.8 s and 'Section …' again at 149.2 s – the word Section is said correctly; 'protection' was the CPU model's miss ('Child Protection' follows at 159.4 s)",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Section\" – heard \"protection\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T09:05+05:30",
-    "names": [
-     "Section"
     ]
    }
   },
