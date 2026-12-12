@@ -72,7 +72,7 @@
    "lang": "hi"
   },
   "d1-yo-064": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-13T05:11+05:30",
    "id": "bVsgHpZ_g4w",
@@ -80,7 +80,9 @@
    "uploaded": "2026-12-13T05:11+05:30",
    "thumb": "set",
    "scheduled": "2026-12-13T10:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "d2-yo-065": {
    "status": "processing",
