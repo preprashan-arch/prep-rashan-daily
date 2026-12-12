@@ -6617,14 +6617,13 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "c7d5995ba41f79287b7f358ce1ac7ba7",
-    "why": [
+    "why": [],
+    "checked": "2026-12-12T09:28+05:30",
+    "reviewed": "listened (faster-whisper small, beam 5): the clip's voice ends at 163–166 s with the Mains angle '… इस पर सवाल बन सकता है', then the end card – by design the Concept clip stops before 'अब इसी विषय के PYQ … Previous year and possible questions' (concept.ppt_clauses, 11 Dec 2026), so 'Previous' is not",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-12T09:14+05:30",
-    "names": [
-     "Previous"
     ]
    }
   },
