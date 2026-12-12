@@ -1213,7 +1213,9 @@
    "photo_id": "122117077749531280",
    "url": "https://www.facebook.com/122107782309531280/posts/122117077767531280",
    "tries": 0,
-   "time": "2026-12-12T17:30+05:30"
+   "time": "2026-12-12T17:30+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa1212-te-6c": {
    "status": "done",
