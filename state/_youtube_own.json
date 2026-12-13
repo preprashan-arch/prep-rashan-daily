@@ -4,15 +4,60 @@
  "run": {
   "date": "2026-12-13",
   "started": "2026-12-13T05:57+05:30",
-  "phase": "processing",
+  "phase": "finished",
   "items": 3,
-  "done": [],
+  "done": [
+   {
+    "file": "12_December_2026",
+    "id": "pa1312-yo-6q",
+    "title": "Best Tourism Villages – Dholavira – 3-level UPSC Prelims MCQs | GS-I | 12 December 2026 #S",
+    "status": "done",
+    "video": "ojwhTU25S1w",
+    "url": "https://youtu.be/ojwhTU25S1w",
+    "via": "own",
+    "uploaded": "2026-12-13T05:57+05:30",
+    "thumb": "set",
+    "scheduled": "2026-12-13T16:02:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-13T05:57+05:30"
+   },
+   {
+    "file": "12_December_2026",
+    "id": "pa1312-yo-6a",
+    "title": "GS-I MCQ Answers (3 levels): Best Tourism Villages – Dholavira and Ahobilam | 12 December…",
+    "status": "done",
+    "video": "JSN8Lyf07-E",
+    "url": "https://youtu.be/JSN8Lyf07-E",
+    "via": "own",
+    "uploaded": "2026-12-13T05:58+05:30",
+    "scheduled": "2026-12-13T17:05:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-13T05:58+05:30"
+   },
+   {
+    "file": "12_December_2026",
+    "id": "pa1312-yo-6c",
+    "title": "GS-I Concept: Dholavira and Ahobilam | UPSC Prelims | 12 December 2026 #Shorts",
+    "status": "done",
+    "video": "OE3ll90JwHk",
+    "url": "https://youtu.be/OE3ll90JwHk",
+    "via": "own",
+    "uploaded": "2026-12-13T05:58+05:30",
+    "scheduled": "2026-12-13T17:32:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-13T05:58+05:30"
+   }
+  ],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
-  "updated": "2026-12-13T05:58+05:30"
+  "finished": "2026-12-13T05:59+05:30",
+  "updated": "2026-12-13T05:59+05:30"
  },
  "check": {
   "date": "2026-12-13",
