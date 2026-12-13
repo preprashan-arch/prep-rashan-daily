@@ -4,14 +4,59 @@
  "run": {
   "date": "2026-12-13",
   "started": "2026-12-13T05:38+05:30",
-  "phase": "processing",
+  "phase": "finished",
   "items": 3,
-  "done": [],
+  "done": [
+   {
+    "file": "12_December_2026",
+    "id": "pa1312-yo-3c",
+    "title": "GS-II Concept: Paschimbanga | UPSC Prelims | 12 December 2026 #Shorts",
+    "status": "done",
+    "video": "R3YEql0V5OE",
+    "url": "https://youtu.be/R3YEql0V5OE",
+    "via": "own",
+    "uploaded": "2026-12-13T05:38+05:30",
+    "scheduled": "2026-12-13T11:38:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-13T05:38+05:30"
+   },
+   {
+    "file": "12_December_2026",
+    "id": "pa1312-yo-4q",
+    "title": "Ethics in Today's News – 3-level UPSC Prelims MCQs | GS-IV | 12 December 2026 #Shorts",
+    "status": "done",
+    "video": "EI7SooRS4nc",
+    "url": "https://youtu.be/EI7SooRS4nc",
+    "via": "own",
+    "uploaded": "2026-12-13T05:38+05:30",
+    "thumb": "set",
+    "scheduled": "2026-12-13T12:03:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-13T05:38+05:30"
+   },
+   {
+    "file": "12_December_2026",
+    "id": "pa1312-yo-4a",
+    "title": "GS-IV MCQ Answers (3 levels): Ethics in Today's News | 12 December 2026 #Shorts",
+    "status": "done",
+    "video": "_RD2OAHYilA",
+    "url": "https://youtu.be/_RD2OAHYilA",
+    "via": "own",
+    "uploaded": "2026-12-13T05:38+05:30",
+    "scheduled": "2026-12-13T13:10:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-13T05:38+05:30"
+   }
+  ],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
+  "finished": "2026-12-13T05:39+05:30",
   "updated": "2026-12-13T05:39+05:30"
  },
  "check": {
