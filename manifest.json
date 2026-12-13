@@ -16905,15 +16905,14 @@
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: Eritrea\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Eritrea | Weekly revision – 12 December 2026\nThe questions went live at 4 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 5:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS1",
    "answer": "✅ The Concept: (a) Ships between India and Europe through the Suez Canal pass the Bab-el-Mandeb\n🎯 The UPSC Prep-Check: (a) Only one\n🏆 The UPSC Expert: (a) III only",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "7a9b74527baa9d8e5ca496f2ca193948",
-    "why": [
+    "why": [],
+    "checked": "2026-12-13T20:10+05:30",
+    "reviewed": "T2+T5 false: clip audio at the span-2 join is <= -47 dB for 28.10-28.40s (no fragment); source 'Question' onset 657.80s is after the cut 657.79s. Medium hears 'from India to Europe' (2.3s).",
+    "fails_before": [
      "T2 a spoken word is cut at the clip end (657.8s): \"Question\"",
      "T5 ROBOTIC – name heard wrongly: \"Europe\" – heard \"eritrea\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T18:01+05:30",
-    "names": [
-     "Europe"
     ]
    }
   },
@@ -17048,15 +17047,14 @@
    "answer": "✅ The Concept: (a) Ships between India and Europe through the Suez Canal pass the Bab-el-Mandeb\n🎯 The UPSC Prep-Check: (a) Only one\n🏆 The UPSC Expert: (a) III only",
    "title": "GS-I | MCQs Explained (3 levels) – Eritrea | Weekly revision – 12 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "7a9b74527baa9d8e5ca496f2ca193948",
-    "why": [
+    "why": [],
+    "checked": "2026-12-13T20:10+05:30",
+    "reviewed": "T2+T5 false: clip audio at the span-2 join is <= -47 dB for 28.10-28.40s (no fragment); source 'Question' onset 657.80s is after the cut 657.79s. Medium hears 'from India to Europe' (2.3s).",
+    "fails_before": [
      "T2 a spoken word is cut at the clip end (657.8s): \"Question\"",
      "T5 ROBOTIC – name heard wrongly: \"Europe\" – heard \"eritrea\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T18:01+05:30",
-    "names": [
-     "Europe"
     ]
    }
   },
