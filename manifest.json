@@ -17380,16 +17380,14 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
-    "md5": "61b6d4b7035bb454950d21dd9e8e64db",
-    "why": [
+    "result": "PASS",
+    "md5": "79b8f27804ebc1ac992625a758405d3d",
+    "why": [],
+    "checked": "2026-12-13T20:11+05:30",
+    "reviewed": "T5 misses: medium hears 'Red Sea to Gulf of Aden' (36.9s) and 'Relief. Central Highlands. Danakil depression' (53.8s).",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Gulf\" – heard \"angle\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Highlands\" – heard \"land\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T20:09+05:30",
-    "names": [
-     "Gulf",
-     "Highlands"
     ]
    }
   },
