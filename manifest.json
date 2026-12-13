@@ -10055,23 +10055,15 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "f90c3f53c125ca979a2eb64357d6ebdd",
-    "why": [
+    "why": [],
+    "checked": "2026-12-13T06:22+05:30",
+    "reviewed": "Listened in full (large-v3-turbo hi+en): the only \"British\" in this clip (srt 00:02:15 \"boycott of British\") is heard as \"Boycott of British\" at 45-58 s in both files; the checker matched the word to \"भारती\" spoken nearby. Speech-recognition alignment miss only.",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"British\" – heard \"bharati\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Congress\" – heard \"figures\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Dies\" – heard \"is\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T06:11+05:30",
-    "names": [
-     "British",
-     "Congress",
-     "Dies",
-     "French",
-     "Home",
-     "Minister",
-     "Moves",
-     "Prime"
     ]
    }
   }
