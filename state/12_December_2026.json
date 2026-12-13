@@ -1092,7 +1092,9 @@
    "url": "https://www.facebook.com/reel/1140361125671997/",
    "at": "2026-12-13T15:10:20+05:30",
    "tries": 0,
-   "time": "2026-12-13T15:10+05:30"
+   "time": "2026-12-13T15:10+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa1312-in-5a": {
    "status": "done",
