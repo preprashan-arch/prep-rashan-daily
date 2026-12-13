@@ -16831,14 +16831,13 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
-    "md5": "0304fbc691f93e292f62903b9a55d36e",
-    "why": [
+    "result": "PASS",
+    "md5": "ff1d7ece6b64f74539bb281ba4ad73e2",
+    "why": [],
+    "checked": "2026-12-13T20:10+05:30",
+    "reviewed": "T5 miss: CEPA spoken as an acronym word 'see-pa'; medium model hears 'SIPA talks launched' (25-30s) every time, small 'sipa' – the normal reading of CEPA.",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Cepa\" – heard \"sipa\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T20:09+05:30",
-    "names": [
-     "Cepa"
     ]
    }
   },
