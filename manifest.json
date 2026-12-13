@@ -17553,7 +17553,24 @@
    "cover": "wk1412-in-7c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/12_December_2026/wk1412-in-7c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: Dr. B. R. Ambedkar\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Dr. B. R. Ambedkar | Weekly revision – 7 December 2026\nThe concept behind the 6 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 5.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS1",
-   "next_tag": "Next Question Tests your Knowledge on Growth, jobs and Textile PLI at 8 PM"
+   "next_tag": "Next Question Tests your Knowledge on Growth, jobs and Textile PLI at 8 PM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "247d9bb99670d8e699e176ec9e07a9b0",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Barrister\" – heard \"answer\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Columbia\" – heard \"ambitkar\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Gray\" – heard \"legacy\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T18:28+05:30",
+    "names": [
+     "Barrister",
+     "Columbia",
+     "Gray",
+     "Mains",
+     "Temple"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -17685,7 +17702,24 @@
    ],
    "caption": "💡 The concept behind the GS-I MCQ: Dr. B. R. Ambedkar\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Dr. B. R. Ambedkar | Weekly revision – 7 December 2026\nThe concept behind the 6 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 5.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Growth, jobs and Textile PLI at 8 PM",
-   "title": "GS-I | Concept – Dr. B. R. Ambedkar | Weekly revision – 7 December 2026"
+   "title": "GS-I | Concept – Dr. B. R. Ambedkar | Weekly revision – 7 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "247d9bb99670d8e699e176ec9e07a9b0",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Barrister\" – heard \"answer\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Columbia\" – heard \"ambitkar\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Gray\" – heard \"legacy\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T18:28+05:30",
+    "names": [
+     "Barrister",
+     "Columbia",
+     "Gray",
+     "Mains",
+     "Temple"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -17948,7 +17982,24 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "19d8311ae61ca2c1130a58d0e7277eea",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Barrister\" – heard \"answer\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Columbia\" – heard \"ambitkar\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Gray\" – heard \"legacy\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T18:28+05:30",
+    "names": [
+     "Barrister",
+     "Columbia",
+     "Gray",
+     "Mains",
+     "Temple"
+    ]
+   }
   },
   {
    "platform": "instagram",
