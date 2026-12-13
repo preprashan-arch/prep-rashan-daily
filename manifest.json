@@ -10762,12 +10762,14 @@
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/12_December_2026/wk1412-in-4q_cover_B1.jpg",
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "0737509fc5dd19e01c67290926d54604",
-    "why": [
+    "why": [],
+    "checked": "2026-12-13T20:10+05:30",
+    "reviewed": "T2 false alarm: source 10 Dec MCQs words – 'walls.' ends 2260.03s, closing 'So/तो' starts 2260.65s; clip ends 2260.43s in that pause = whole Q57, no closing.",
+    "fails_before": [
      "T2 Q57: the clip ends 0.2s before the voice finishes \"gn that spares walls. तो ये थे आज के सत्तावन सवाल।\""
-    ],
-    "checked": "2026-12-13T18:01+05:30"
+    ]
    }
   },
   {
@@ -10821,12 +10823,14 @@
    "preban": true,
    "q_spans": null,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "0737509fc5dd19e01c67290926d54604",
-    "why": [
+    "why": [],
+    "checked": "2026-12-13T20:10+05:30",
+    "reviewed": "T2 false alarm: source 10 Dec MCQs words – 'walls.' ends 2260.03s, closing 'So/तो' starts 2260.65s; clip ends 2260.43s in that pause = whole Q57, no closing.",
+    "fails_before": [
      "T2 Q57: the clip ends 0.2s before the voice finishes \"gn that spares walls. तो ये थे आज के सत्तावन सवाल।\""
-    ],
-    "checked": "2026-12-13T18:01+05:30"
+    ]
    }
   },
   {
