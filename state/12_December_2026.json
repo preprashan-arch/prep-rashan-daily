@@ -1601,6 +1601,17 @@
    "tries": 0,
    "time": "2026-12-13T21:03+05:30",
    "boost": "done"
+  },
+  "best-quiz-2026-12-13": {
+   "status": "done",
+   "id": 2366,
+   "url": "https://t.me/Prep_Rashan/2366",
+   "poll": 2367,
+   "source": "pa1312-in-5q",
+   "views": 221,
+   "at": "2026-12-13T21:04:36+05:30",
+   "tries": 0,
+   "time": "2026-12-13T21:04+05:30"
   }
  },
  "links": {
