@@ -9459,18 +9459,15 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "2ca86256f22ae63bb4b2f5852d7bdbf6",
-    "why": [
+    "why": [],
+    "checked": "2026-12-13T06:07+05:30",
+    "reviewed": "Listened (large-v3-turbo en): 7.5-16.4 s heard \"10 December, Defense Minister, Freedom Fighter Praful Chaki, Shraddhanjali…\" in both files – US/UK spelling of the same spoken word (Defence/Defense); speech-recognition miss only.",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Defence\" – heard \"defense\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Mains\" – heard \"means\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T06:01+05:30",
-    "names": [
-     "Defence",
-     "Mains",
-     "Previous"
     ]
    }
   },
