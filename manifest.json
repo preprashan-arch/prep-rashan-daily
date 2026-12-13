@@ -8848,19 +8848,15 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "d6b18bb12d65d32ad31f9f7a4c5895a6",
-    "why": [
+    "why": [],
+    "checked": "2026-12-13T05:57+05:30",
+    "reviewed": "Listened in full (large-v3-turbo hi+en): \"Sixth\" spoken at 27-30 s (\"सिक्स्त यानि एडिशन\"), \"Prelims Hook in English\" at 70.9 s, \"Mains Angle in English\" at 111.9 s; clip ends at \"…सवाल बन सकता है\" (srt 00:10:55) before \"Previous year and possible questions\" which shares that caption line and is corr",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Mains\" – heard \"marks\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Prelims\" – heard \"pradesh\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"pradesh\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T05:52+05:30",
-    "names": [
-     "Mains",
-     "Prelims",
-     "Previous",
-     "Sixth"
     ]
    }
   },
