@@ -17860,18 +17860,15 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "f673bf899888d63cdc291fcddff18e31",
-    "why": [
+    "why": [],
+    "checked": "2026-12-13T20:11+05:30",
+    "reviewed": "T5 misses: medium hears '1932. Independent Labour Party was formed' (29.0-31.6s).",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Independent\" – heard \"depressed\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Labour\" – heard \"legislatures\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Party\" – heard \"pact\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T18:01+05:30",
-    "names": [
-     "Independent",
-     "Labour",
-     "Party"
     ]
    }
   },
