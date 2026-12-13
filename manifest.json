@@ -15779,14 +15779,13 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
-    "md5": "d179215d3f114ad758938cb254a3981b",
-    "why": [
+    "result": "PASS",
+    "md5": "a296cb5215659fafc7b785e7e85fadf8",
+    "why": [],
+    "checked": "2026-12-13T20:10+05:30",
+    "reviewed": "T5 miss: 'Mains' heard as 'mainz' – identical sound /meinz/, spelling only.",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Mains\" – heard \"mainz\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T20:09+05:30",
-    "names": [
-     "Mains"
     ]
    }
   },
