@@ -1420,7 +1420,20 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/12_December_2026/pa1312-in-7q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "17d4f968eef8373b215ab495cdec2dcd",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Bampfylde\" – heard \"bamfilde\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Link\" – heard \"linked\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T06:01+05:30",
+    "names": [
+     "Bampfylde",
+     "Link"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -1483,7 +1496,20 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "17d4f968eef8373b215ab495cdec2dcd",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Bampfylde\" – heard \"bamfilde\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Link\" – heard \"linked\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T06:01+05:30",
+    "names": [
+     "Bampfylde",
+     "Link"
+    ]
+   }
   },
   {
    "day": 1,
@@ -4201,7 +4227,20 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "b945c660a1dd7739ab3de8ebefd5c1e1",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Bampfylde\" – heard \"bamfilde\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Link\" – heard \"linked\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T06:01+05:30",
+    "names": [
+     "Bampfylde",
+     "Link"
+    ]
+   }
   },
   {
    "platform": "youtube",
@@ -8919,7 +8958,13 @@
    "cover": "pa1312-in-7a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/12_December_2026/pa1312-in-7a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: Prafulla Chaki\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Prafulla Chaki | 12 December 2026\nThe questions went live at 6 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 7:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS1",
-   "answer": "✅ The Concept: (d) They put innocent lives at risk and invited harsher repression\n🎯 The UPSC Prep-Check: (c) II and III only\n🏆 The UPSC Expert: (b) A-3, B-1, C-4, D-2"
+   "answer": "✅ The Concept: (d) They put innocent lives at risk and invited harsher repression\n🎯 The UPSC Prep-Check: (c) II and III only\n🏆 The UPSC Expert: (b) A-3, B-1, C-4, D-2",
+   "sync": {
+    "result": "PASS",
+    "md5": "3f361aa0efbb60609886db09193e2d52",
+    "why": [],
+    "checked": "2026-12-13T06:01+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -8971,7 +9016,22 @@
    "cover": "pa1312-in-7c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/12_December_2026/pa1312-in-7c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: Prafulla Chaki\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Prafulla Chaki | 12 December 2026\nThe concept behind the 6 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 5.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS1",
-   "next_tag": "Next Question Tests your Knowledge on Subramania Bharati at 8 PM"
+   "next_tag": "Next Question Tests your Knowledge on Subramania Bharati at 8 PM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "b5916332150d32d2c75a6730982d1d00",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Defence\" – heard \"defense\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Mains\" – heard \"means\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T06:01+05:30",
+    "names": [
+     "Defence",
+     "Mains",
+     "Previous"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -9095,7 +9155,13 @@
    ],
    "caption": "✅ GS-I MCQ answers explained – all 3 levels: Prafulla Chaki\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Prafulla Chaki | 12 December 2026\nThe questions went live at 6 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 7:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (d) They put innocent lives at risk and invited harsher repression\n🎯 The UPSC Prep-Check: (c) II and III only\n🏆 The UPSC Expert: (b) A-3, B-1, C-4, D-2",
-   "title": "GS-I | MCQs Explained (3 levels) – Prafulla Chaki | 12 December 2026"
+   "title": "GS-I | MCQs Explained (3 levels) – Prafulla Chaki | 12 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "3f361aa0efbb60609886db09193e2d52",
+    "why": [],
+    "checked": "2026-12-13T06:01+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -9146,7 +9212,22 @@
    ],
    "caption": "💡 The concept behind the GS-I MCQ: Prafulla Chaki\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Prafulla Chaki | 12 December 2026\nThe concept behind the 6 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 5.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Subramania Bharati at 8 PM",
-   "title": "GS-I | Concept – Prafulla Chaki | 12 December 2026"
+   "title": "GS-I | Concept – Prafulla Chaki | 12 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "b5916332150d32d2c75a6730982d1d00",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Defence\" – heard \"defense\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Mains\" – heard \"means\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T06:01+05:30",
+    "names": [
+     "Defence",
+     "Mains",
+     "Previous"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -9312,7 +9393,13 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "7665f0dd7908ff80ac6cb2312d1e9dd2",
+    "why": [],
+    "checked": "2026-12-13T06:01+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -9382,7 +9469,22 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "2ca86256f22ae63bb4b2f5852d7bdbf6",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Defence\" – heard \"defense\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Mains\" – heard \"means\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T06:01+05:30",
+    "names": [
+     "Defence",
+     "Mains",
+     "Previous"
+    ]
+   }
   },
   {
    "platform": "instagram",
