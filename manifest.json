@@ -11904,12 +11904,14 @@
    "links_file": "07_December_2026",
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "1a30d27721dedac19c35dea0cbb559d5",
-    "why": [
+    "why": [],
+    "checked": "2026-12-13T20:10+05:30",
+    "reviewed": "T3 false alarm (DAC7 13 Dec): looked at source 07 Dec MCQs video – rows block lights 1258.28s as voice says 'Row one' 1258.34s; Option D box 1243.88s vs voice 1243.86s; Q33 slide 1246.8s vs 'Question' 1246.5s. 2.4s = caption cue split, not highlight.",
+    "fails_before": [
      "T3 highlights vs voice off by up to 2.4s inside the clip"
-    ],
-    "checked": "2026-12-13T18:01+05:30"
+    ]
    }
   },
   {
