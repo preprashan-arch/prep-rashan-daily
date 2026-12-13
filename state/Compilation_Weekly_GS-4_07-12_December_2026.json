@@ -7,10 +7,13 @@
    "time": "2026-12-13T13:31+05:30"
   },
   "c4-yo-24": {
-   "status": "uploading",
-   "note": "MD order #68 – weekly uploaded Sunday private with Monday publishAt",
+   "status": "done",
+   "note": "MD order #68 – uploaded Sun private, publishAt Mon 06:00",
    "tries": 0,
-   "time": "2026-12-13T13:31+05:30"
+   "time": "2026-12-13T13:32+05:30",
+   "id": "LgFrZRO1NkM",
+   "url": "https://youtu.be/LgFrZRO1NkM",
+   "scheduled": "2026-12-14T06:00+05:30"
   },
   "c4-yo-25": {
    "status": "uploading",
@@ -19,5 +22,7 @@
    "time": "2026-12-13T13:31+05:30"
   }
  },
- "links": {}
+ "links": {
+  "YT_MCQ": "https://youtu.be/LgFrZRO1NkM"
+ }
 }
