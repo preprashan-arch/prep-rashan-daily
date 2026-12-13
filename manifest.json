@@ -15380,14 +15380,13 @@
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-II MCQ: Peace20\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – Peace20 | Weekly revision – 9 December 2026\nThe concept behind the 10 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 10.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS2",
    "next_tag": "Next Question Tests your Knowledge on Ethics in today's news at 12 PM",
    "sync": {
-    "result": "FAIL",
-    "md5": "d2be0957fe788beb1dfd5382a77355a6",
-    "why": [
+    "result": "PASS",
+    "md5": "02122fabe6ade106cb0c45d073fb9595",
+    "why": [],
+    "checked": "2026-12-13T20:10+05:30",
+    "reviewed": "T5 miss: 'Mains' heard as 'mainz' – identical sound /meinz/, spelling only.",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Mains\" – heard \"mainz\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T20:09+05:30",
-    "names": [
-     "Mains"
     ]
    }
   },
@@ -15514,14 +15513,13 @@
    "next_tag": "Next Question Tests your Knowledge on Ethics in today's news at 12 PM",
    "title": "GS-II | Concept – Peace20 | Weekly revision – 9 December 2026",
    "sync": {
-    "result": "FAIL",
-    "md5": "d2be0957fe788beb1dfd5382a77355a6",
-    "why": [
+    "result": "PASS",
+    "md5": "02122fabe6ade106cb0c45d073fb9595",
+    "why": [],
+    "checked": "2026-12-13T20:10+05:30",
+    "reviewed": "T5 miss: 'Mains' heard as 'mainz' – identical sound /meinz/, spelling only.",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Mains\" – heard \"mainz\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T20:09+05:30",
-    "names": [
-     "Mains"
     ]
    }
   },
