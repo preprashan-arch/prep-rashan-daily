@@ -1,0 +1,714 @@
+{
+ "edition": "Week 7 Dec–12 Dec 2026",
+ "file": "wk1412",
+ "date": "14 December 2026",
+ "kind": "weekly",
+ "items": [
+  {
+   "n": 1,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "ballot",
+   "case": false,
+   "q": "Postal ballots can widen electoral participation, but they also raise concerns about the secrecy and integrity of the vote. Examine with reference to internally displaced voters, and suggest safeguards.",
+   "decode": {
+    "directive": "Examine – probe the issue and bring out its key facets",
+    "demands": [
+     "1. How postal ballots widen participation",
+     "2. The concerns of secrecy and integrity",
+     "3. Safeguards"
+    ],
+    "limiters": "Internally displaced voters; the Indian law on postal ballots",
+    "skeleton": "Intro: the Manipur decision → Body: (a) participation (b) concerns (c) safeguards → Conclusion: inclusion with integrity"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The Election Commission has allowed eligible internally displaced persons in Manipur to vote by postal ballot through Form 12D. Postal voting rests on Section 60 of the RP Act, 1951, read with the election rules of 1961."
+    ],
+    [
+     "How participation widens",
+     "• Voters who cannot reach their polling stations – service voters, those on election duty, electors above 85 and persons with 40% or more benchmark disability – can still vote.\n• For displaced voters, it keeps the link with their home constituency without a risky journey.\n• ETPBS, since 2016, sends ballots electronically to service voters, cutting delays."
+    ],
+    [
+     "Concerns",
+     "• Secrecy: a ballot marked outside a booth can be watched or pressured, especially in crowded relief camps.\n• Integrity: risk of ballots being collected by agents, or of impersonation.\n• Timeliness: ballots arriving late are rejected, and invalid declarations are common."
+    ],
+    [
+     "Safeguards",
+     "• Voting at supervised facilitation centres in relief camps, with videography.\n• Strict identity checks and a clear ban on collection by agents, with penalties.\n• Wide awareness of the Form 12D deadline – within five days of notification.\n• Counting that begins 30 minutes before EVM counting and ends before the last rounds, as now required."
+    ],
+    [
+     "Conclusion",
+     "Postal ballots are a tool of inclusion. With supervision and clear rules, they can let displaced citizens vote freely and secretly, strengthening faith in elections."
+    ]
+   ],
+   "check": [
+    "All three demands – participation, concerns, safeguards",
+    "Evidence: Section 60, Form 12D, 85 years, 40% disability, ETPBS 2016",
+    "Specific safeguards with who does what",
+    "Neutral tone on the Manipur situation"
+   ],
+   "word_count": 213,
+   "narr": {
+    "q": "पहला question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. Postal ballots can widen electoral participation, but they also raise concerns about the secrecy and integrity of the vote. Examine with reference to internally displaced voters, and suggest safeguards.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी issue को गहराई से परखना। तीन demands हैं, पहली, postal ballot से participation कैसे बढ़ता है, दूसरी, secrecy और integrity की चिंताएँ, और तीसरी, safeguards। Limiter है internally displaced voters।",
+    "a": [
+     "Introduction में ताज़ा decision से शुरू कीजिए। Election Commission ने Manipur के eligible IDPs को Form बारह D से postal ballot की इजाज़त दी है, और ये सुविधा RP Act उन्नीस सौ इक्यावन के Section साठ और उन्नीस सौ इकसठ के Rules पर टिकी है।",
+     "पहली sub heading, participation। जो voters booth तक नहीं पहुँच सकते, जैसे service voters, election duty वाले, पचासी साल से ऊपर के electors और चालीस percent या ज़्यादा disability वाले, वे भी vote कर पाते हैं। Displaced voter का अपने constituency से रिश्ता, बिना जोखिम भरे सफ़र के, बना रहता है। और ETPBS, दो हज़ार सोलह से, service voters को ballot electronically भेजता है।",
+     "दूसरी sub heading, चिंताएँ। Booth के बाहर भरे ballot पर नज़र रखी जा सकती है या दबाव डाला जा सकता है, ख़ासकर भीड़ वाले relief camps में। Agents के ballot इकट्ठा करने या impersonation का risk है। और देर से पहुँचे ballots reject हो जाते हैं।",
+     "तीसरी sub heading, safeguards। Relief camps में supervised facilitation centres पर voting, videography के साथ। सख़्त identity checks, और agents के ballot इकट्ठा करने पर साफ़ रोक और सज़ा। Form बारह D की पाँच दिन वाली deadline की जानकारी फैलाना। और counting, EVM से तीस minute पहले शुरू होकर आख़िरी rounds से पहले पूरी हो।",
+     "Conclusion में कहिए कि postal ballot inclusion का औज़ार है, और supervision और साफ़ नियमों के साथ ये displaced नागरिकों को आज़ादी से और गुप्त रूप से vote करने देता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands आईं या नहीं, Section साठ, Form बारह D, पचासी साल, चालीस percent और ETPBS जैसे evidence हैं या नहीं, safeguards में कौन क्या करेगा ये साफ़ है या नहीं, और tone neutral है या नहीं।"
+   },
+   "src": {
+    "file": "12_December_2026",
+    "n": 5
+   }
+  },
+  {
+   "n": 2,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "canada",
+   "case": false,
+   "q": "The Indian diaspora can be both a bridge and a source of friction in India's foreign relations. Discuss with reference to India–Canada relations.",
+   "decode": {
+    "directive": "Discuss – examine both sides and give a reasoned view",
+    "demands": [
+     "1. The diaspora as a bridge",
+     "2. The diaspora as a source of friction",
+     "3. The India–Canada case"
+    ],
+    "limiters": "Indian diaspora; foreign relations; India–Canada",
+    "skeleton": "Intro: size and role of the diaspora → Body: bridge, friction, the Canada case → Conclusion: engage the many, address the few"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "India's diaspora is among the largest in the world. Initiatives such as the Pravasi Bharatiya Divas, held every two years since 2015, aim to turn this presence into a lasting connection with India."
+    ],
+    [
+     "A bridge",
+     "• Remittances, investment, skills and technology flow back to India.\n• Diaspora voices build goodwill and support closer political ties.\n• They carry Indian culture, education links and business networks abroad."
+    ],
+    [
+     "A source of friction",
+     "• Small extremist groups abroad can raise security concerns for India.\n• Host-country politics may court diaspora votes, mixing domestic and foreign policy.\n• Disputes over such groups can spill into diplomatic relations."
+    ],
+    [
+     "The India–Canada case",
+     "• After the 2023 killing of Hardeep Singh Nijjar and Canada's allegations, both sides expelled diplomats and 41 Canadian diplomats left under parity.\n• Ties were reset step by step: High Commissioners returned after the G7 Summit in June 2025, and CEPA talks were formally launched in February 2026.\n• The large Indian community in Canada is the main reason both sides seek a stable relationship."
+    ],
+    [
+     "Conclusion",
+     "The diaspora is an asset when engagement is broad and security concerns are handled through dialogue and evidence. India's approach should be to engage the many while addressing the few through institutional channels."
+    ]
+   ],
+   "check": [
+    "Both sides of the diaspora role",
+    "Accurate Canada timeline",
+    "Balanced, India-centred conclusion"
+   ],
+   "narr": {
+    "q": "दूसरा question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. The Indian diaspora can be both a bridge and a source of friction in India's foreign relations. Discuss with reference to India–Canada relations.",
+    "decode": "इस question को decode करते हैं। Directive है discuss, यानी दोनों पक्ष देखकर राय देनी है। Demands हैं, diaspora एक bridge कैसे है, friction का कारण कैसे बनता है, और India Canada relations का case। Limiter है India Canada, इसलिए main example वहीं से।",
+    "a": [
+     "Introduction में बताइए कि India का diaspora दुनिया के सबसे बड़े diasporas में से है, और दो हज़ार पंद्रह से हर दो साल पर होने वाला Pravasi Bharatiya Divas इस connection को मज़बूत करने की कोशिश है।",
+     "पहला पक्ष, bridge। Remittances, investment, skills और technology India लौटते हैं, diaspora की आवाज़ goodwill और बेहतर political ties बनाती है, और वे भारतीय culture, education links और business networks विदेश में ले जाते हैं।",
+     "दूसरा पक्ष, friction। विदेश में छोटे extremist groups, India के लिए security concerns खड़े कर सकते हैं, host country की politics diaspora votes के लिए domestic और foreign policy मिला सकती है, और ऐसे groups पर विवाद diplomatic रिश्तों तक पहुँच जाते हैं।",
+     "अब Canada का case। दो हज़ार तेईस में Nijjar की हत्या और Canada के आरोपों के बाद दोनों ने diplomats निकाले, और parity के तहत इकतालीस Canadian diplomats गए। फिर धीरे धीरे reset हुआ, June दो हज़ार पच्चीस के G7 के बाद High Commissioners लौटे, और February दो हज़ार छब्बीस में CEPA की बातचीत formally शुरू हुई। Canada में बड़ा Indian community ही वजह है कि दोनों stable रिश्ता चाहते हैं।",
+     "Conclusion में कहिए कि diaspora तब asset है जब engagement व्यापक हो और security concerns, dialogue और evidence से सुलझें, यानी बहुतों से जुड़िए और कुछ की चुनौती institutional channels से संभालिए।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Diaspora के दोनों पक्ष आए या नहीं, Canada की timeline सही है या नहीं, और conclusion balanced और India centred है या नहीं।"
+   },
+   "word_count": 187,
+   "src": {
+    "file": "11_December_2026",
+    "n": 5
+   }
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "namaste",
+   "case": false,
+   "q": "Despite a statutory ban, deaths in sewers and septic tanks continue in India. Examine the gaps, and suggest how mechanisation and rehabilitation can end the practice.",
+   "decode": {
+    "directive": "Examine and suggest – probe the gaps, then give practical measures",
+    "demands": [
+     "1. Why deaths continue despite the ban",
+     "2. Role of mechanisation",
+     "3. Role of rehabilitation"
+    ],
+    "limiters": "Sewer and septic tank deaths; statutory ban; India",
+    "skeleton": "Intro: legal ban → Body: gaps, mechanisation, rehabilitation, accountability → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The Prohibition of Employment as Manual Scavengers and their Rehabilitation Act, 2013 bans manual scavenging and hazardous cleaning of sewers and septic tanks. Articles 17, 21 and 23 add constitutional protection. Yet workers still die in confined spaces."
+    ],
+    [
+     "The gaps",
+     "• Contractors and local bodies send workers in to save cost and time.\n• Few machines and trained crews in smaller towns.\n• Weak enforcement; offences rarely prosecuted though cognizable and non-bailable.\n• Workers lack identification, safety gear and alternative livelihoods."
+    ],
+    [
+     "Mechanisation",
+     "• The NAMASTE scheme (2023) aims at zero deaths and no direct contact with human waste.\n• Capital subsidy under the Swachhta Udyami Yojana helps workers own machines and vehicles.\n• Emergency Response Sanitation Units with rescue equipment for every city."
+    ],
+    [
+     "Rehabilitation",
+     "• Digital identification – 90,194 workers validated by October 2026 – opens access to welfare.\n• PPE kits, training and health cover under AB-PMJAY.\n• Self-help groups, skills and enterprise support; coverage widened to waste pickers in 2024."
+    ],
+    [
+     "Accountability",
+     "• The Supreme Court in Balram Singh v. Union of India (2023) raised sewer-death compensation to ₹30 lakh.\n• Fix liability on contractors and local bodies; publish death audits."
+    ],
+    [
+     "Conclusion",
+     "Ending sewer deaths needs machines, money and accountability together. Dignity of labour is achieved only when no worker has to enter a sewer."
+    ]
+   ],
+   "check": [
+    "All three demands answered",
+    "Law, scheme and judgment cited",
+    "Concrete measures",
+    "Value-based conclusion"
+   ],
+   "narr": {
+    "q": "तीसरा question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. Despite a statutory ban, deaths in sewers and septic tanks continue in India. Examine the gaps, and suggest how mechanisation and rehabilitation can end the practice.",
+    "decode": "इस question को decode करते हैं। Directives हैं examine और suggest, यानी कमियाँ परखनी हैं और practical उपाय देने हैं। तीन demands हैं, ban के बावजूद मौतें क्यों, mechanisation की भूमिका, और rehabilitation की भूमिका।",
+    "a": [
+     "Introduction में क़ानून बताइए, दो हज़ार तेरह का Act manual scavenging और sewers की hazardous सफ़ाई पर रोक लगाता है, Articles सत्रह, इक्कीस और तेईस भी साथ हैं, फिर भी workers बंद जगहों में मर रहे हैं।",
+     "पहली demand, कमियाँ। Contractors और local bodies पैसा और समय बचाने के लिए workers को अंदर भेजते हैं, छोटे शहरों में machines और trained crews कम हैं, enforcement कमज़ोर है, और workers के पास पहचान, safety gear और दूसरी रोज़ी नहीं।",
+     "दूसरी demand, mechanisation। NAMASTE scheme का लक्ष्य zero deaths है, Swachhta Udyami Yojana से machines के लिए capital subsidy, और हर शहर में Emergency Response Sanitation Units।",
+     "तीसरी demand, rehabilitation। Digital पहचान, October दो हज़ार छब्बीस तक नब्बे हज़ार एक सौ चौरानवे workers validate हुए, PPE kits, training, AB PMJAY का health cover, SHGs और enterprise support, और दो हज़ार चौबीस से waste pickers भी शामिल।",
+     "फिर accountability लिखिए, Balram Singh case में Supreme Court ने compensation तीस लाख रुपये किया, और contractors और local bodies की ज़िम्मेदारी तय होनी चाहिए।",
+     "Conclusion में कहिए कि machines, पैसा और accountability साथ हों, तभी sewer की मौतें रुकेंगी, और dignity of labour तभी है जब किसी को sewer में न उतरना पड़े।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands आईं या नहीं, क़ानून, scheme और judgment का ज़िक्र है या नहीं, उपाय ठोस हैं या नहीं, और conclusion में value है या नहीं।"
+   },
+   "word_count": 197,
+   "src": {
+    "file": "10_December_2026",
+    "n": 5
+   }
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "diaspora",
+   "case": false,
+   "q": "India receives the world's largest remittances, yet its diaspora contributes little to investment and research at home. Examine the reasons and suggest measures.",
+   "decode": {
+    "directive": "Examine – find the reasons with evidence, then suggest measures",
+    "demands": [
+     "1. Reasons for low diaspora investment and research links",
+     "2. Measures to change it"
+    ],
+    "limiters": "Indian diaspora; investment; research",
+    "skeleton": "Intro: the paradox → Body: reasons; measures → Conclusion: from remittances to brain circulation"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Remittances to India rose from US$22 billion in 2005 to US$138 billion in 2024. Yet diaspora-led investment and research links remain thin."
+    ],
+    [
+     "Reasons",
+     "• Most Indians abroad work in services, unlike overseas Chinese who built factories at home.\n• Little patient risk capital for deep-tech ventures.\n• Less than 7% of Indian students in the US pursue PhDs.\n• Weak autonomy in universities and labs; the Institutions of Eminence target was cut from 20 to 12."
+    ],
+    [
+     "Measures",
+     "• Platforms linking diaspora capital to manufacturing and technology firms.\n• Expand VAIBHAV-type joint faculty, labs and PhD guidance.\n• Simpler rules, better cities and autonomy for institutions."
+    ],
+    [
+     "Conclusion",
+     "Success should be judged by patents, jobs and investment, not remittances alone – turning brain drain into brain circulation."
+    ]
+   ],
+   "check": [
+    "Both demands answered",
+    "Data used: remittances, PhD share, IoE",
+    "Specific measures such as VAIBHAV",
+    "Within 150 words"
+   ],
+   "narr": {
+    "q": "चौथा question, GS paper दो से, दस marks का, एक सौ पचास words. India receives the world's largest remittances, yet its diaspora contributes little to investment and research at home. Examine the reasons and suggest measures.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी evidence के साथ कारण ढूँढना, और फिर उपाय सुझाना। दो demands हैं, diaspora का investment और research में कम योगदान क्यों है, और इसे बदलने के उपाय।",
+    "a": [
+     "Introduction में paradox रखिए। Remittances दो हज़ार पाँच के बाईस billion dollar से बढ़कर दो हज़ार चौबीस में एक सौ अड़तीस billion dollar हो गए, फिर भी diaspora का investment और research से रिश्ता कमज़ोर है।",
+     "पहली demand में कारण लिखिए। ज़्यादातर Indians विदेश में services में हैं, जबकि overseas Chinese ने घर में factories लगाईं। Deep tech के लिए patient risk capital कम है। US में Indian students में सात percent से कम PhD करते हैं। और universities और labs को autonomy कम है, Institutions of Eminence का target बीस से घटाकर बारह किया गया।",
+     "दूसरी demand में उपाय लिखिए। Diaspora capital को manufacturing और technology firms से जोड़ने वाले platforms, VAIBHAV जैसी joint faculty, labs और PhD guidance को बढ़ाना, और आसान नियम, बेहतर शहर और institutions को autonomy।",
+     "Conclusion में बात पूरी कीजिए। Success को patents, jobs और investment से नापना चाहिए, सिर्फ़ remittances से नहीं, ताकि brain drain, brain circulation बन जाए।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands answer हुईं या नहीं, remittances, PhD और IoE का data आया या नहीं, VAIBHAV जैसे ठोस उपाय हैं या नहीं, और answer डेढ़ सौ words में है या नहीं।"
+   },
+   "word_count": 116,
+   "src": {
+    "file": "09_December_2026",
+    "n": 5
+   }
+  },
+  {
+   "n": 5,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "forest",
+   "case": false,
+   "q": "Satellite imagery and GIS can map forests precisely, yet they cannot by themselves settle rights over forest land. Examine in the context of forest governance in India.",
+   "decode": {
+    "directive": "Examine – probe the claim and bring out its facets",
+    "demands": [
+     "1. What digital tools can do",
+     "2. Why they cannot settle rights by themselves"
+    ],
+    "limiters": "Forest governance in India; legal status and rights",
+    "skeleton": "Intro: the digital push → Body: (a) strengths (b) limits → Conclusion: tools plus law and people"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "States are building digital forest records using GIS, DGPS surveys and remote sensing, to map forest boundaries and track change."
+    ],
+    [
+     "What the tools do well",
+     "• Detect deforestation, encroachment and fire quickly.\n• Fix boundaries precisely and support geofencing alerts.\n• Records under the Bharatiya Sakshya Adhiniyam, 2023 can be admitted as evidence."
+    ],
+    [
+     "Why they are not enough",
+     "• Legal status comes from notifications and records; since the Godavarman ruling of 1996, 'forest' also covers land in its dictionary meaning.\n• Digitisation cannot resolve disputed ownership or pending claims under the Forest Rights Act, 2006.\n• Errors in old records become 'official' once digitised."
+    ],
+    [
+     "Conclusion",
+     "Digital maps must sit on settled rights. Verifying records first, mapping with Gram Sabhas and a single shared repository can make them both accurate and just."
+    ]
+   ],
+   "check": [
+    "Both demands – strengths and limits",
+    "Evidence: Godavarman 1996, FRA 2006, BSA 2023",
+    "Analysis of seen cover versus legal status",
+    "Specific way forward"
+   ],
+   "word_count": 126,
+   "narr": {
+    "q": "पाँचवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. Satellite imagery and GIS can map forests precisely, yet they cannot by themselves settle rights over forest land. Examine in the context of forest governance in India.",
+    "decode": "इस question को decode करते हैं। Directive है examine। दो demands हैं, digital tools क्या कर सकते हैं, और वे अकेले rights क्यों तय नहीं कर सकते। Limiter है India का forest governance।",
+    "a": [
+     "Introduction में बताइए कि States, GIS, DGPS surveys और remote sensing से digital forest records बना रहे हैं, ताकि boundaries और बदलाव पर नज़र रहे।",
+     "पहली sub heading, tools की ताक़त। ये deforestation, encroachment और आग को जल्दी पकड़ते हैं, boundaries को सटीक बनाते हैं और geofencing alerts देते हैं, और Bharatiya Sakshya Adhiniyam, दो हज़ार तेईस के तहत ऐसे records evidence के रूप में माने जा सकते हैं।",
+     "दूसरी sub heading, ये काफ़ी क्यों नहीं। Legal status, notifications और records से आता है, और उन्नीस सौ छियानवे के Godavarman ruling के बाद forest का dictionary meaning भी गिना जाता है। Digitisation, disputed ownership या Forest Rights Act के pending claims को हल नहीं करता, और पुराने records की गलतियाँ digital होकर official बन जाती हैं।",
+     "Conclusion में कहिए कि digital maps, settled rights की नींव पर ही टिकने चाहिए। पहले records verify करना, Gram Sabhas के साथ mapping, और एक shared repository, इन्हें सटीक भी बनाएँगे और न्यायपूर्ण भी।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Strengths और limits, दोनों आए या नहीं, Godavarman, FRA और BSA जैसे evidence हैं या नहीं, और way forward specific है या नहीं।"
+   },
+   "src": {
+    "file": "12_December_2026",
+    "n": 7
+   }
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "dam",
+   "case": false,
+   "q": "Discuss the institutional framework for dam safety in India under the Dam Safety Act, 2021. What gaps still need attention?",
+   "decode": {
+    "directive": "Discuss – examine from different angles and conclude",
+    "demands": [
+     "1. The institutional framework",
+     "2. The remaining gaps"
+    ],
+    "limiters": "Dam Safety Act, 2021; national bodies",
+    "skeleton": "Intro: why dam safety matters → Body: (a) framework (b) gaps → Conclusion: from law to practice"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "India has a large number of big dams, many of them ageing, so their safety is vital for lives, water and power. The national dam safety committee met for the 13th time in December 2026."
+    ],
+    [
+     "The framework",
+     "• The Dam Safety Act, 2021 gives the system a statutory basis.\n• The National Committee on Dam Safety, under the Ministry of Jal Shakti and chaired by the Chairman of the Central Water Commission, recommends standards and studies dam failures.\n• It may set up sub-committees with States to watch selected inter-State dams.\n• States have their own dam safety organisations."
+    ],
+    [
+     "Gaps",
+     "• Many old dams need costly rehabilitation.\n• Inspection and instrumentation vary across States.\n• Inter-State dams can see disputes over responsibility.\n• Emergency action plans and public warning systems are uneven."
+    ],
+    [
+     "Conclusion",
+     "The law is in place; the task now is funding, regular inspection and tested emergency plans, so that no dam failure repeats."
+    ]
+   ],
+   "check": [
+    "Both demands – framework and gaps",
+    "Evidence: Act 2021, NCDS under Jal Shakti, CWC Chairman",
+    "Gaps are specific",
+    "Practical conclusion"
+   ],
+   "word_count": 148,
+   "narr": {
+    "q": "छठा question, GS paper तीन से, दस marks का, एक सौ पचास words. Discuss the institutional framework for dam safety in India under the Dam Safety Act, 2021. What gaps still need attention?",
+    "decode": "इस question को decode करते हैं। Directive है discuss। दो demands हैं, institutional framework, और बाक़ी gaps। Limiter है Dam Safety Act, दो हज़ार इक्कीस।",
+    "a": [
+     "Introduction में बताइए कि India में बड़े dams बहुत हैं, कई पुराने, इसलिए उनकी safety जान, पानी और बिजली के लिए ज़रूरी है, और National Committee on Dam Safety की तेरहवीं meeting दिसंबर दो हज़ार छब्बीस में हुई।",
+     "पहली sub heading, framework। Dam Safety Act, दो हज़ार इक्कीस इस system को statutory आधार देता है। NCDS, Ministry of Jal Shakti के तहत है, Central Water Commission के Chairman इसके Chairperson हैं, ये standards सुझाती है और dam failures की study करती है, और States के साथ sub committees बनाकर inter State dams पर नज़र रख सकती है।",
+     "दूसरी sub heading, gaps। कई पुराने dams को महँगी मरम्मत चाहिए, inspection और instrumentation हर State में अलग है, inter State dams पर ज़िम्मेदारी के झगड़े हो सकते हैं, और emergency action plans और warning systems असमान हैं।",
+     "Conclusion में कहिए कि law मौजूद है, अब ज़रूरत funding, नियमित inspection और tested emergency plans की है, ताकि कोई dam failure दोबारा न हो।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Framework और gaps, दोनों आए या नहीं, Act, Jal Shakti और CWC Chairman जैसे facts सही हैं या नहीं, gaps specific हैं या नहीं, और conclusion practical है या नहीं।"
+   },
+   "src": {
+    "file": "12_December_2026",
+    "n": 8
+   }
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "quantum",
+   "case": false,
+   "q": "What is post-quantum cryptography? Explain why the RBI's SETU framework calls for an early transition in the financial sector.",
+   "decode": {
+    "directive": "What is … explain – define the concept, then give the reasons",
+    "demands": [
+     "1. Meaning of post-quantum cryptography",
+     "2. Why an early transition is needed in finance"
+    ],
+    "limiters": "Post-quantum cryptography; RBI's SETU framework; financial sector",
+    "skeleton": "Intro: definition → Body: the quantum threat, the readiness gap, SETU → Conclusion: start now"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Post-quantum cryptography (PQC) means encryption methods designed to stay secure even against powerful quantum computers, which use qubits to solve some problems far faster than ordinary machines."
+    ],
+    [
+     "Why act early",
+     "• A capable quantum computer could break some encryption that protects payments and records today.\n• Data stolen now can be decrypted later, so long-lived data is already at risk.\n• An RBI survey found about 56% of institutions had not begun PQC adoption, and about 83% cited a shortage of skilled staff."
+    ],
+    [
+     "What SETU asks",
+     "• 21 recommendations across eight pillars.\n• A Cryptographic Bill of Materials listing every cryptographic asset.\n• Phased, risk-based migration, starting with the most critical systems."
+    ],
+    [
+     "Conclusion",
+     "Because migration takes years, the safest time to start is before the threat arrives."
+    ]
+   ],
+   "check": [
+    "Clear definition",
+    "Reason for urgency",
+    "Survey data and SETU features"
+   ],
+   "narr": {
+    "q": "सातवाँ question, GS paper तीन से, दस marks का, डेढ़ सौ words. What is post-quantum cryptography? Explain why the RBI's SETU framework calls for an early transition in the financial sector.",
+    "decode": "इस question को decode करते हैं। पहले what is, यानी परिभाषा, फिर explain, यानी कारण बताने हैं कि financial sector में जल्दी transition क्यों ज़रूरी है।",
+    "a": [
+     "Introduction में परिभाषा दीजिए, post quantum cryptography यानी ऐसी encryption जो ताक़तवर quantum computers के सामने भी safe रहे, जो qubits की मदद से कुछ problems आम computers से कहीं तेज़ हल कर सकते हैं।",
+     "अब कारण। एक capable quantum computer आज के payments और records की कुछ encryption तोड़ सकता है, आज चुराया data बाद में decrypt हो सकता है, इसलिए लंबे समय तक रहने वाला data अभी से risk में है, और RBI survey में लगभग छप्पन percent institutions ने PQC शुरू ही नहीं किया था, और लगभग तिरासी percent ने skilled staff की कमी बताई।",
+     "फिर SETU क्या कहता है। आठ pillars में इक्कीस recommendations, हर cryptographic asset की list यानी Cryptographic Bill of Materials, और सबसे critical systems से शुरू होकर phased, risk based migration।",
+     "Conclusion में कहिए कि migration में सालों लगते हैं, इसलिए शुरू करने का सबसे सही समय threat आने से पहले है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। परिभाषा साफ़ है या नहीं, urgency का कारण आया या नहीं, और survey data और SETU के features हैं या नहीं।"
+   },
+   "word_count": 114,
+   "src": {
+    "file": "11_December_2026",
+    "n": 7
+   }
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "ozone",
+   "case": false,
+   "q": "Ground-level ozone harms both human health and crop yields. Explain how it forms and suggest measures for its control in India.",
+   "decode": {
+    "directive": "Explain … suggest – describe the formation, then propose controls",
+    "demands": [
+     "1. How ground-level ozone forms (and why it harms)",
+     "2. Measures to control it"
+    ],
+    "limiters": "Ground-level ozone; health and crops; India",
+    "skeleton": "Intro: good and bad ozone → Body: formation and harm, measures → Conclusion: control the precursors"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Ozone high in the stratosphere shields us from ultraviolet rays, but near the ground it is a harmful pollutant. Data from the Copernicus Atmosphere Monitoring Service put it in the hazardous range over most of India in 2026."
+    ],
+    [
+     "Formation and harm",
+     "• It is a secondary pollutant: nitrogen oxides and volatile organic compounds react in sunlight.\n• Hot, sunny conditions raise its levels; it is a major part of photochemical smog.\n• It inflames the lungs and lowers photosynthesis, reducing crop yields."
+    ],
+    [
+     "Measures",
+     "• Cut the precursors: cleaner vehicles and fuels, industrial controls on solvents and emissions.\n• Monitor ozone alongside particulate matter and add it to air-quality action plans.\n• Regional cooperation, since ozone travels across cities and States.\n• Research on ozone-tolerant crop varieties."
+    ]
+   ],
+   "check": [
+    "Formation explained correctly",
+    "Both health and crop effects",
+    "Precursor-focused measures"
+   ],
+   "narr": {
+    "q": "आठवाँ question, GS paper तीन से, दस marks का, डेढ़ सौ words. Ground-level ozone harms both human health and crop yields. Explain how it forms and suggest measures for its control in India.",
+    "decode": "इस question को decode करते हैं। Directives हैं explain और suggest, यानी पहले ozone कैसे बनती है और क्यों नुक़सान करती है, फिर control के measures। Hidden demand है कि health और crops, दोनों का ज़िक्र हो।",
+    "a": [
+     "Introduction में बताइए कि stratosphere की ozone हमें ultraviolet rays से बचाती है, पर ज़मीन के पास वही ozone pollutant है, और Copernicus Atmosphere Monitoring Service के data में दो हज़ार छब्बीस में ये India के ज़्यादातर हिस्से में hazardous range में थी।",
+     "अब formation और नुक़सान। ये secondary pollutant है, nitrogen oxides और volatile organic compounds, sunlight में react करके इसे बनाते हैं। गर्म और धूप वाले मौसम में ये बढ़ती है, photochemical smog का बड़ा हिस्सा है, फेफड़ों में सूजन लाती है, और photosynthesis घटाकर फ़सल की पैदावार कम करती है।",
+     "फिर measures। Precursors घटाइए, यानी साफ़ vehicles और fuels, solvents और emissions पर industrial controls, particulate matter के साथ ozone की भी monitoring और उसे air quality action plans में जोड़ना, regional cooperation क्योंकि ozone शहरों और States के पार जाती है, और ozone झेलने वाली crop varieties पर research।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Formation सही समझाया या नहीं, health और crops दोनों के असर आए या नहीं, और measures precursors पर focused हैं या नहीं।"
+   },
+   "word_count": 115,
+   "src": {
+    "file": "11_December_2026",
+    "n": 8
+   }
+  },
+  {
+   "n": 9,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "jobs",
+   "case": false,
+   "q": "Explain why rapid GDP growth in India has not been matched by employment growth. Suggest measures for employment-intensive growth.",
+   "decode": {
+    "directive": "Explain and suggest – give reasons, then measures",
+    "demands": [
+     "1. Reasons for slow job growth",
+     "2. Measures for employment-intensive growth"
+    ],
+    "limiters": "India; GDP growth vs employment",
+    "skeleton": "Intro: 7.9% growth → Body: reasons, measures → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "India's GDP grew 7.9% in July–September 2026, above the RBI's projection, but employment has not kept pace."
+    ],
+    [
+     "Reasons",
+     "• Capital-intensive growth: electronics exports rose 70% but support only about 25 lakh jobs.\n• Slow labour-intensive exports: textiles and apparel, employing about 4.5 crore people, grew 2.4%; apparel fell 6.2%.\n• Mechanised construction and fewer days under the rural jobs scheme.\n• Agriculture still employs 41.7% of workers but grew only 2.1%."
+    ],
+    [
+     "Measures",
+     "• Extend PLI to garments, footwear, leather and toys.\n• Easier credit and faster payments for MSMEs.\n• Labour-heavy public works – housing, rural roads, water.\n• Skills linked to industry needs."
+    ],
+    [
+     "Conclusion",
+     "India must move from growth-led to employment-led growth, where output and jobs rise together."
+    ]
+   ],
+   "check": [
+    "Reasons backed by data",
+    "Practical measures",
+    "Clear conclusion"
+   ],
+   "narr": {
+    "q": "नौवाँ question, GS paper तीन से, दस marks का, डेढ़ सौ words. Explain why rapid GDP growth in India has not been matched by employment growth. Suggest measures for employment-intensive growth.",
+    "decode": "इस question को decode करते हैं। Directives हैं explain और suggest, यानी पहले कारण, फिर उपाय। दो demands हैं, jobs धीरे क्यों बढ़ रही हैं, और employment intensive growth के उपाय।",
+    "a": [
+     "Introduction में बताइए कि July से September दो हज़ार छब्बीस में GDP सात point नौ percent बढ़ी, RBI के अनुमान से ज़्यादा, पर jobs पीछे रहीं।",
+     "अब कारण। Capital intensive growth, electronics exports सत्तर percent बढ़े पर लगभग पच्चीस लाख jobs, textiles और apparel में चार point पाँच करोड़ लोग पर exports सिर्फ़ दो point चार percent बढ़े, construction में machines, और agriculture में इकतालीस point सात percent workers पर growth सिर्फ़ दो point एक percent।",
+     "फिर उपाय, garments, footwear, leather और toys तक PLI, MSMEs को आसान credit और जल्दी payment, housing, rural roads और पानी जैसे ज़्यादा jobs वाले public works, और industry से जुड़े skills।",
+     "Conclusion में कहिए कि India को growth led से employment led growth की ओर बढ़ना है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। कारण data के साथ आए या नहीं, उपाय practical हैं या नहीं, और conclusion साफ़ है या नहीं।"
+   },
+   "word_count": 114,
+   "src": {
+    "file": "10_December_2026",
+    "n": 7
+   }
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "topic": "ethics_case",
+   "case": true,
+   "q": "Ravi is the district collector of a forest district. A mining company's project, which promises jobs and revenue, awaits his recommendation, and the State government wants it cleared within a week. While reviewing the file, Ravi finds that part of the land is recorded as forest and that a community forest rights claim of a nearby village is still pending before the Gram Sabha. The company argues that the digital land records show the area as open land. A senior officer advises him to recommend the project now and let the claim be settled later. Villagers have begun protesting, and local media are watching. Ravi also knows that a delay could hurt his annual appraisal, and the company has hinted that it may go to court if the file is held up.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate Ravi's options and suggest the course of action he should take, with reasons.",
+   "decode": {
+    "directive": "Case study – (a) issues and stakeholders, (b) options and a reasoned course of action",
+    "demands": [
+     "(a) Ethical issues and stakeholders",
+     "(b) Options with merits and demerits, and the chosen course"
+    ],
+    "limiters": "The collector's role; the pending claim; the one-week deadline",
+    "skeleton": "Dilemma → (a) issues + stakeholders → options → chosen course → long-term measures → values"
+   },
+   "answer": [
+    [
+     "The dilemma",
+     "Ravi must balance pressure for quick development against the legal rights of forest dwellers and his duty to follow due process."
+    ],
+    [
+     "(a) Ethical issues and stakeholders",
+     "• Rule of law and due process versus speed and political pressure.\n• Justice to a community whose rights claim is pending.\n• Integrity: not hiding a known fact behind a convenient digital record.\n• Stakeholders: villagers, the company and its future workers, the State government, the environment, and public trust in administration."
+    ],
+    [
+     "Options",
+     "• Recommend now: quick and pleasing to superiors, but may extinguish a legal right and invite litigation.\n• Reject outright: protects the village, but ignores jobs and revenue without reasons.\n• Hold the recommendation until the claim is verified, while speeding up that verification: lawful and fair, though slower."
+    ],
+    [
+     "Course of action",
+     "• Record the pending claim and the forest status formally, and inform the government in writing.\n• Ask the Gram Sabha and revenue officials to verify the claim within a fixed time, with the village heard.\n• Then recommend on facts – with conditions on compensation, benefit-sharing and environmental safeguards if the project proceeds."
+    ],
+    [
+     "Long-term measures and values",
+     "• Verify land and forest records before digitisation, with Gram Sabha mapping.\n• Values shown: integrity, courage, fairness, accountability and concern for the vulnerable."
+    ]
+   ],
+   "check": [
+    "Both parts (a) and (b) answered",
+    "All stakeholders named",
+    "Options with merits and demerits",
+    "A clear, lawful, practical course of action with values"
+   ],
+   "word_count": 203,
+   "narr": {
+    "q": "दसवाँ question, GS paper चार से, case study, बीस marks का, दो सौ पचास words. Ravi is the district collector of a forest district. A mining company's project, which promises jobs and revenue, awaits his recommendation, and the State government wants it cleared within a week. While reviewing the file, Ravi finds that part of the land is recorded as forest and that a community forest rights claim of a nearby village is still pending before the Gram Sabha. The company argues that the digital land records show the area as open land. A senior officer advises him to recommend the project now and let the claim be settled later. Villagers have begun protesting, and local media are watching. Ravi also knows that a delay could hurt his annual appraisal, and the company has hinted that it may go to court if the file is held up.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate Ravi's options and suggest the course of action he should take, with reasons.",
+    "decode": "इस case को decode करते हैं। ये case study है, यानी part a में ethical issues और stakeholders, और part b में options तौलकर reasons के साथ course of action देना है। Limiters हैं, collector की भूमिका, pending claim, और एक हफ़्ते की deadline।",
+    "a": [
+     "पहले dilemma एक line में लिखिए। Ravi को जल्दी development के दबाव और forest dwellers के legal rights और due process की duty के बीच balance करना है।",
+     "Part a, ethical issues। Rule of law और due process बनाम जल्दी और political दबाव, जिस community का claim pending है उसके साथ न्याय, और integrity, यानी एक जानी हुई सच्चाई को सुविधाजनक digital record के पीछे न छिपाना। Stakeholders हैं, गाँव वाले, company और उसके भावी workers, State government, environment, और administration पर public trust।",
+     "अब options। अभी recommend करना जल्दी है और ऊपर वालों को पसंद आएगा, पर एक legal right ख़त्म कर सकता है और litigation ला सकता है। सीधे reject करना गाँव को बचाता है, पर बिना कारण jobs और revenue को नकारता है। Claim verify होने तक recommendation रोकना, और verification तेज़ करना, lawful और fair है, भले थोड़ा धीमा हो।",
+     "Part b, course of action। Pending claim और forest status को formally record कीजिए और सरकार को लिखित में बताइए। Gram Sabha और revenue officials से तय समय में claim verify करवाइए, गाँव की बात सुनकर। फिर facts पर recommend कीजिए, और project आगे बढ़े तो compensation, benefit sharing और environmental safeguards की शर्तों के साथ।",
+     "आख़िर में long term measures और values। Digitisation से पहले land और forest records को Gram Sabha mapping के साथ verify करना। और values, यानी integrity, courage, fairness, accountability और कमज़ोर वर्गों की चिंता।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Part a और part b, दोनों आए या नहीं, सारे stakeholders हैं या नहीं, options के merits और demerits हैं या नहीं, और course of action साफ़, lawful और practical है या नहीं।"
+   },
+   "src": {
+    "file": "12_December_2026",
+    "n": 10
+   }
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "Postal ballots can widen electoral participation, but they also raise concerns about the secrecy and integrity of the vote. Examine with reference to internally displaced voters, and suggest safeguards.",
+   "case": false,
+   "topic": "ballot"
+  },
+  {
+   "n": 2,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "The Indian diaspora can be both a bridge and a source of friction in India's foreign relations. Discuss with reference to India–Canada relations.",
+   "case": false,
+   "topic": "canada"
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "Despite a statutory ban, deaths in sewers and septic tanks continue in India. Examine the gaps, and suggest how mechanisation and rehabilitation can end the practice.",
+   "case": false,
+   "topic": "namaste"
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "India receives the world's largest remittances, yet its diaspora contributes little to investment and research at home. Examine the reasons and suggest measures.",
+   "case": false,
+   "topic": "diaspora"
+  },
+  {
+   "n": 5,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "Satellite imagery and GIS can map forests precisely, yet they cannot by themselves settle rights over forest land. Examine in the context of forest governance in India.",
+   "case": false,
+   "topic": "forest"
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "Discuss the institutional framework for dam safety in India under the Dam Safety Act, 2021. What gaps still need attention?",
+   "case": false,
+   "topic": "dam"
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "What is post-quantum cryptography? Explain why the RBI's SETU framework calls for an early transition in the financial sector.",
+   "case": false,
+   "topic": "quantum"
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "Ground-level ozone harms both human health and crop yields. Explain how it forms and suggest measures for its control in India.",
+   "case": false,
+   "topic": "ozone"
+  },
+  {
+   "n": 9,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "Explain why rapid GDP growth in India has not been matched by employment growth. Suggest measures for employment-intensive growth.",
+   "case": false,
+   "topic": "jobs"
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "q": "Ravi is the district collector of a forest district. A mining company's project, which promises jobs and revenue, awaits his recommendation, and the State government wants it cleared within a week. While reviewing the file, Ravi finds that part of the land is recorded as forest and that a community forest rights claim of a nearby village is still pending before the Gram Sabha. The company argues that the digital land records show the area as open land. A senior officer advises him to recommend the project now and let the claim be settled later. Villagers have begun protesting, and local media are watching. Ravi also knows that a delay could hurt his annual appraisal, and the company has hinted that it may go to court if the file is held up.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate Ravi's options and suggest the course of action he should take, with reasons.",
+   "case": true,
+   "topic": "ethics_case"
+  }
+ ],
+ "vote": {
+  "am": "Which question should we decode on YouTube tonight? Comment 1, 2, 3, 4 or 5 👇",
+  "pm": "Which one should we decode tonight at 8:15 PM? Vote 6, 7, 8, 9 or 10 in the comments 👇"
+ },
+ "slots": [
+  9,
+  15
+ ],
+ "src_editions": [
+  "07_December_2026",
+  "09_December_2026",
+  "10_December_2026",
+  "11_December_2026",
+  "12_December_2026"
+ ]
+}
