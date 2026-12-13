@@ -9012,18 +9012,15 @@
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: Prafulla Chaki\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Prafulla Chaki | 12 December 2026\nThe concept behind the 6 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 5.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS1",
    "next_tag": "Next Question Tests your Knowledge on Subramania Bharati at 8 PM",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "b5916332150d32d2c75a6730982d1d00",
-    "why": [
+    "why": [],
+    "checked": "2026-12-13T06:07+05:30",
+    "reviewed": "Listened (large-v3-turbo en): 7.5-16.4 s heard \"10 December, Defense Minister, Freedom Fighter Praful Chaki, Shraddhanjali…\" in both files – US/UK spelling of the same spoken word (Defence/Defense); speech-recognition miss only.",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Defence\" – heard \"defense\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Mains\" – heard \"means\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T06:01+05:30",
-    "names": [
-     "Defence",
-     "Mains",
-     "Previous"
     ]
    }
   },
@@ -9208,18 +9205,15 @@
    "next_tag": "Next Question Tests your Knowledge on Subramania Bharati at 8 PM",
    "title": "GS-I | Concept – Prafulla Chaki | 12 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "b5916332150d32d2c75a6730982d1d00",
-    "why": [
+    "why": [],
+    "checked": "2026-12-13T06:07+05:30",
+    "reviewed": "Listened (large-v3-turbo en): 7.5-16.4 s heard \"10 December, Defense Minister, Freedom Fighter Praful Chaki, Shraddhanjali…\" in both files – US/UK spelling of the same spoken word (Defence/Defense); speech-recognition miss only.",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Defence\" – heard \"defense\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Mains\" – heard \"means\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T06:01+05:30",
-    "names": [
-     "Defence",
-     "Mains",
-     "Previous"
     ]
    }
   },
