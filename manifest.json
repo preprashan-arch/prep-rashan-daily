@@ -10340,12 +10340,14 @@
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/12_December_2026/wk1412-in-2q_cover_B1.jpg",
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "2429e5303e2e2c5b857785d45c565b63",
-    "why": [
+    "why": [],
+    "checked": "2026-12-13T20:10+05:30",
+    "reviewed": "T2 false alarm: source 09 Dec MCQs words – 'correction.' ends 2121.02s, closing 'तो ये थे' starts 2121.76s; clip ends 2121.53s in that pause = whole Q54, no closing. 0.4s came from the cue-share estimate.",
+    "fails_before": [
      "T2 Q54: the clip ends 0.4s before the voice finishes \"r and seek a correction. तो ये थे आज के चौवन सवाल।\""
-    ],
-    "checked": "2026-12-13T18:01+05:30"
+    ]
    }
   },
   {
@@ -10399,12 +10401,14 @@
    "preban": true,
    "q_spans": null,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "2429e5303e2e2c5b857785d45c565b63",
-    "why": [
+    "why": [],
+    "checked": "2026-12-13T20:10+05:30",
+    "reviewed": "T2 false alarm: source 09 Dec MCQs words – 'correction.' ends 2121.02s, closing 'तो ये थे' starts 2121.76s; clip ends 2121.53s in that pause = whole Q54, no closing. 0.4s came from the cue-share estimate.",
+    "fails_before": [
      "T2 Q54: the clip ends 0.4s before the voice finishes \"r and seek a correction. तो ये थे आज के चौवन सवाल।\""
-    ],
-    "checked": "2026-12-13T18:01+05:30"
+    ]
    }
   },
   {
