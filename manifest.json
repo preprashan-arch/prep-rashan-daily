@@ -14843,16 +14843,14 @@
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-IV MCQ: Ethics in Today's News\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV Concept – Ethics in Today's News | Weekly revision – 9 December 2026\nThe concept behind the 8 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 38.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS4",
    "next_tag": "Next Question Tests your Knowledge on Peace20 and India's diplomacy at 10 AM",
    "sync": {
-    "result": "FAIL",
-    "md5": "076b96806d0acba7af324b70db303bce",
-    "why": [
+    "result": "PASS",
+    "md5": "44907512d79b174da5f2ff0d4e716d3a",
+    "why": [],
+    "checked": "2026-12-13T20:10+05:30",
+    "reviewed": "T5 misses: medium hears 'legal aid center' (8.4s; Centre = same word, US spelling) and 'public reports or feedback' (58.7s).",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Centre\" – heard \"center\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Feedback\" – heard \"each\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T20:09+05:30",
-    "names": [
-     "Centre",
-     "Feedback"
     ]
    }
   },
@@ -14979,16 +14977,14 @@
    "next_tag": "Next Question Tests your Knowledge on Peace20 and India's diplomacy at 10 AM",
    "title": "GS-IV | Concept – Ethics in Today's News | Weekly revision – 9 December 2026",
    "sync": {
-    "result": "FAIL",
-    "md5": "076b96806d0acba7af324b70db303bce",
-    "why": [
+    "result": "PASS",
+    "md5": "44907512d79b174da5f2ff0d4e716d3a",
+    "why": [],
+    "checked": "2026-12-13T20:10+05:30",
+    "reviewed": "T5 misses: medium hears 'legal aid center' (8.4s; Centre = same word, US spelling) and 'public reports or feedback' (58.7s).",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Centre\" – heard \"center\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Feedback\" – heard \"each\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T20:09+05:30",
-    "names": [
-     "Centre",
-     "Feedback"
     ]
    }
   },
