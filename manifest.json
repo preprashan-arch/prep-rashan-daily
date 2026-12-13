@@ -7677,16 +7677,14 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "0c461448c693ccbb4bf3c2ff745b9742",
-    "why": [
+    "why": [],
+    "checked": "2026-12-13T05:40+05:30",
+    "reviewed": "listened (large-v3-turbo, hi + en): 'पहला card, sacrifice, courage, means and ends और restraint' at 55.7 s and 'Prelims hook, in English: Ethics today, sacrifice and means ends' at 73.7 s – both words said whole; recognition misses",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Prelims\" – heard \"english\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Restraint\" – heard \"question\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T05:36+05:30",
-    "names": [
-     "Prelims",
-     "Restraint"
     ]
    }
   },
