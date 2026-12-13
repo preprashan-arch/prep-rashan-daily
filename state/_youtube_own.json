@@ -3,47 +3,16 @@
  "links": {},
  "run": {
   "date": "2026-12-13",
-  "started": "2026-12-13T05:31+05:30",
-  "phase": "finished",
-  "items": 2,
-  "done": [
-   {
-    "file": "12_December_2026",
-    "id": "pa1312-yo-3q",
-    "title": "Renaming of States – Paschimbanga – 3-level UPSC Prelims MCQs | GS-II | 12 December 2026 #",
-    "status": "done",
-    "video": "7ufDw0v9RXs",
-    "url": "https://youtu.be/7ufDw0v9RXs",
-    "via": "own",
-    "uploaded": "2026-12-13T05:31+05:30",
-    "thumb": "set",
-    "scheduled": "2026-12-13T10:03:00+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-13T05:31+05:30"
-   },
-   {
-    "file": "12_December_2026",
-    "id": "pa1312-yo-3a",
-    "title": "GS-II MCQ Answers (3 levels): Renaming of States – Paschimbanga | 12 December 2026 #Shorts",
-    "status": "done",
-    "video": "vLYQ6QsayKc",
-    "url": "https://youtu.be/vLYQ6QsayKc",
-    "via": "own",
-    "uploaded": "2026-12-13T05:31+05:30",
-    "scheduled": "2026-12-13T11:01:00+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-13T05:31+05:30"
-   }
-  ],
+  "started": "2026-12-13T05:38+05:30",
+  "phase": "staging",
+  "items": 3,
+  "done": [],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
-  "finished": "2026-12-13T05:32+05:30",
-  "updated": "2026-12-13T05:32+05:30"
+  "updated": "2026-12-13T05:38+05:30"
  },
  "check": {
   "date": "2026-12-13",
