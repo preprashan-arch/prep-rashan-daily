@@ -3,46 +3,15 @@
  "links": {},
  "run": {
   "date": "2026-12-13",
-  "started": "2026-12-13T06:10+05:30",
-  "phase": "finished",
+  "started": "2026-12-13T06:12+05:30",
+  "phase": "staging",
   "items": 2,
-  "done": [
-   {
-    "file": "12_December_2026",
-    "id": "pa1312-yo-7q",
-    "title": "Prafulla Chaki – 3-level UPSC Prelims MCQs | GS-I | 12 December 2026 #Shorts",
-    "status": "done",
-    "video": "cokUj1kU_x4",
-    "url": "https://youtu.be/cokUj1kU_x4",
-    "via": "own",
-    "uploaded": "2026-12-13T06:10+05:30",
-    "thumb": "set",
-    "scheduled": "2026-12-13T18:04:00+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-13T06:10+05:30"
-   },
-   {
-    "file": "12_December_2026",
-    "id": "pa1312-yo-7c",
-    "title": "GS-I Concept: Prafulla Chaki | UPSC Prelims | 12 December 2026 #Shorts",
-    "status": "done",
-    "video": "CXFWF2szAOY",
-    "url": "https://youtu.be/CXFWF2szAOY",
-    "via": "own",
-    "uploaded": "2026-12-13T06:10+05:30",
-    "scheduled": "2026-12-13T19:33:00+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-13T06:10+05:30"
-   }
-  ],
+  "done": [],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
-  "finished": "2026-12-13T06:12+05:30",
   "updated": "2026-12-13T06:12+05:30"
  },
  "check": {
