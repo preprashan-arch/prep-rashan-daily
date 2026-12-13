@@ -3,31 +3,15 @@
  "links": {},
  "run": {
   "date": "2026-12-13",
-  "started": "2026-12-13T05:45+05:30",
-  "phase": "finished",
-  "items": 1,
-  "done": [
-   {
-    "file": "12_December_2026",
-    "id": "pa1312-yo-4c",
-    "title": "GS-IV Concept: Ethics in Today's News | UPSC Prelims | 12 December 2026 #Shorts",
-    "status": "done",
-    "video": "DDs55uo1vjc",
-    "url": "https://youtu.be/DDs55uo1vjc",
-    "via": "own",
-    "uploaded": "2026-12-13T05:45+05:30",
-    "scheduled": "2026-12-13T13:34:00+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-13T05:45+05:30"
-   }
-  ],
+  "started": "2026-12-13T05:46+05:30",
+  "phase": "staging",
+  "items": 3,
+  "done": [],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
-  "finished": "2026-12-13T05:46+05:30",
   "updated": "2026-12-13T05:46+05:30"
  },
  "check": {
