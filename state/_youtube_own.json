@@ -4,15 +4,46 @@
  "run": {
   "date": "2026-12-13",
   "started": "2026-12-13T06:12+05:30",
-  "phase": "processing",
+  "phase": "finished",
   "items": 2,
-  "done": [],
+  "done": [
+   {
+    "file": "12_December_2026",
+    "id": "pa1312-yo-8q",
+    "title": "Subramania Bharati – 3-level UPSC Prelims MCQs | GS-I | 12 December 2026 #Shorts",
+    "status": "done",
+    "video": "-n2eXn9yYbg",
+    "url": "https://youtu.be/-n2eXn9yYbg",
+    "via": "own",
+    "uploaded": "2026-12-13T06:12+05:30",
+    "thumb": "set",
+    "scheduled": "2026-12-13T20:10:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-13T06:12+05:30"
+   },
+   {
+    "file": "12_December_2026",
+    "id": "pa1312-yo-8a",
+    "title": "GS-I MCQ Answers Explained (3 levels): Subramania Bharati | UPSC Prelims | 12 December 202",
+    "status": "done",
+    "video": "ejWT12a5tI4",
+    "url": "https://youtu.be/ejWT12a5tI4",
+    "via": "own",
+    "uploaded": "2026-12-13T06:12+05:30",
+    "scheduled": "2026-12-13T21:10:00+05:30",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-13T06:12+05:30"
+   }
+  ],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
-  "updated": "2026-12-13T06:12+05:30"
+  "finished": "2026-12-13T06:13+05:30",
+  "updated": "2026-12-13T06:13+05:30"
  },
  "check": {
   "date": "2026-12-13",
