@@ -14712,14 +14712,13 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "65f212684736765cc00b310f34e19353",
-    "why": [
+    "why": [],
+    "checked": "2026-12-13T20:10+05:30",
+    "reviewed": "T5 miss: medium model (Hindi pass) hears 'बोर्वेल्स और टॉबिवेल्स' at 49.9s = 'Borewells and tubewells'.",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Borewells\" – heard \"wells\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T20:09+05:30",
-    "names": [
-     "Borewells"
     ]
    }
   },
