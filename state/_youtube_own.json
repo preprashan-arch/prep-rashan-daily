@@ -3,32 +3,18 @@
  "links": {},
  "run": {
   "date": "2026-12-13",
-  "started": "2026-12-13T06:55+05:30",
+  "started": "2026-12-13T12:50+05:30",
   "phase": "finished",
-  "items": 1,
-  "done": [
-   {
-    "file": "12_December_2026",
-    "id": "pa1312-yo-2c",
-    "title": "GS-III Concept: Digital Forest Governance | UPSC Prelims | 12 December 2026 #Shorts",
-    "status": "done",
-    "video": "dhP5ZExIxKs",
-    "url": "https://youtu.be/dhP5ZExIxKs",
-    "via": "own",
-    "uploaded": "2026-12-13T06:55+05:30",
-    "scheduled": "2026-12-13T09:38:00+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-13T06:55+05:30"
-   }
-  ],
+  "items": 0,
+  "done": [],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
-  "mode": "morning",
-  "finished": "2026-12-13T06:56+05:30",
-  "updated": "2026-12-13T06:56+05:30"
+  "mode": "midday",
+  "finished": "2026-12-13T12:50+05:30",
+  "note": "nothing to upload today",
+  "updated": "2026-12-13T12:50+05:30"
  },
  "check": {
   "date": "2026-12-13",
