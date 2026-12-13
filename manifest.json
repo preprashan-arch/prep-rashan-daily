@@ -17935,20 +17935,15 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "19d8311ae61ca2c1130a58d0e7277eea",
-    "why": [
+    "why": [],
+    "checked": "2026-12-13T20:17+05:30",
+    "reviewed": "T5 misses: medium model on the re-cut clip hears 'Columbia and LSE or Barrister, Grey Inn' (68-71s), 'Kalaram Temple' (75.6s, 117.8s), 'Yaani Mains me Ambedkar' (138.3s); 'Gray'/'Grey' same sound.",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Barrister\" – heard \"answer\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Columbia\" – heard \"ambitkar\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Gray\" – heard \"legacy\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T20:09+05:30",
-    "names": [
-     "Barrister",
-     "Columbia",
-     "Gray",
-     "Mains",
-     "Temple"
     ]
    }
   },
