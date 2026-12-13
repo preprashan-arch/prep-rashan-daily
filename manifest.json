@@ -15246,16 +15246,14 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
-    "md5": "3aa87d74c6a2b565e839c8406bff3e90",
-    "why": [
+    "result": "PASS",
+    "md5": "afea503175433b674807fb020adc57f0",
+    "why": [],
+    "checked": "2026-12-13T20:10+05:30",
+    "reviewed": "T5 misses: medium hears 'legal aid center' (8.4s; Centre = same word, US spelling) and 'public reports or feedback' (58.7s).",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Centre\" – heard \"center\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Feedback\" – heard \"each\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T20:09+05:30",
-    "names": [
-     "Centre",
-     "Feedback"
     ]
    }
   },
