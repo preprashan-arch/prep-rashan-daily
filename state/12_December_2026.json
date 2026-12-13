@@ -2034,14 +2034,16 @@
    "error": null
   },
   "wk1412-yo-7a": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-14T05:01+05:30",
    "id": "800UaXwNshs",
    "url": "https://youtu.be/800UaXwNshs",
    "uploaded": "2026-12-14T05:01+05:30",
    "scheduled": "2026-12-14T19:03:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "wk1412-yo-7c": {
    "status": "done",
