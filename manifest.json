@@ -1655,7 +1655,13 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/12_December_2026/pa1312-in-8q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "14e0a6b3846df47308d90e6b1009790e",
+    "why": [],
+    "checked": "2026-12-13T06:11+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -1718,7 +1724,13 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "14e0a6b3846df47308d90e6b1009790e",
+    "why": [],
+    "checked": "2026-12-13T06:11+05:30"
+   }
   },
   {
    "day": 1,
@@ -4354,7 +4366,13 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "79d6c54bdb124d06d93f8704900d1940",
+    "why": [],
+    "checked": "2026-12-13T06:11+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -9530,7 +9548,13 @@
    "cover": "pa1312-in-8a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/12_December_2026/pa1312-in-8a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: Subramania Bharati\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Subramania Bharati | 12 December 2026\nThe questions went live at 8 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 9:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS1",
-   "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (b) Only two\n🏆 The UPSC Expert: (d) I-IV-II-III"
+   "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (b) Only two\n🏆 The UPSC Expert: (d) I-IV-II-III",
+   "sync": {
+    "result": "PASS",
+    "md5": "81d5521614eff8b47b179ede42bb5482",
+    "why": [],
+    "checked": "2026-12-13T06:11+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -9582,7 +9606,28 @@
    "cover": "pa1312-in-8c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/12_December_2026/pa1312-in-8c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: Subramania Bharati\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Subramania Bharati | 12 December 2026\nThe concept behind the 8 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 3.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS1",
-   "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan"
+   "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
+   "sync": {
+    "result": "FAIL",
+    "md5": "8f3120aba85e6681a5161042f66772ba",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"British\" – heard \"bharati\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Congress\" – heard \"figures\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Dies\" – heard \"is\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T06:11+05:30",
+    "names": [
+     "British",
+     "Congress",
+     "Dies",
+     "French",
+     "Home",
+     "Mains",
+     "Minister",
+     "Moves",
+     "Prime"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -9706,7 +9751,13 @@
    ],
    "caption": "✅ GS-I MCQ answers explained – all 3 levels: Subramania Bharati\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Subramania Bharati | 12 December 2026\nThe questions went live at 8 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 9:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (b) Only two\n🏆 The UPSC Expert: (d) I-IV-II-III",
-   "title": "GS-I | MCQs Explained (3 levels) – Subramania Bharati | 12 December 2026"
+   "title": "GS-I | MCQs Explained (3 levels) – Subramania Bharati | 12 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "81d5521614eff8b47b179ede42bb5482",
+    "why": [],
+    "checked": "2026-12-13T06:11+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -9757,7 +9808,28 @@
    ],
    "caption": "💡 The concept behind the GS-I MCQ: Subramania Bharati\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Subramania Bharati | 12 December 2026\nThe concept behind the 8 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 3.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
-   "title": "GS-I | Concept – Subramania Bharati | 12 December 2026"
+   "title": "GS-I | Concept – Subramania Bharati | 12 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "8f3120aba85e6681a5161042f66772ba",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"British\" – heard \"bharati\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Congress\" – heard \"figures\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Dies\" – heard \"is\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T06:11+05:30",
+    "names": [
+     "British",
+     "Congress",
+     "Dies",
+     "French",
+     "Home",
+     "Mains",
+     "Minister",
+     "Moves",
+     "Prime"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -9923,7 +9995,13 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "4da2d0e66cac8e49a44a44e88cc6d251",
+    "why": [],
+    "checked": "2026-12-13T06:11+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -9993,7 +10071,27 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "f90c3f53c125ca979a2eb64357d6ebdd",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"British\" – heard \"bharati\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Congress\" – heard \"figures\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Dies\" – heard \"is\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T06:11+05:30",
+    "names": [
+     "British",
+     "Congress",
+     "Dies",
+     "French",
+     "Home",
+     "Minister",
+     "Moves",
+     "Prime"
+    ]
+   }
   }
  ],
  "extras": [
