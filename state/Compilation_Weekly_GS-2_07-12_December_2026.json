@@ -19,11 +19,16 @@
    "time": "2026-12-13T13:31+05:30"
   },
   "c2-yo-27": {
-   "status": "uploading",
-   "note": "MD order #68 – weekly uploaded Sunday private with Monday publishAt",
+   "status": "done",
+   "note": "MD order #68 – uploaded Sun private, Monday publishAt",
    "tries": 0,
-   "time": "2026-12-13T13:31+05:30"
+   "time": "2026-12-13T13:35+05:30",
+   "id": "bmkz61Ojiog",
+   "url": "https://youtu.be/bmkz61Ojiog",
+   "scheduled": "2026-12-14T06:00+05:30"
   }
  },
- "links": {}
+ "links": {
+  "YT_CON": "https://youtu.be/bmkz61Ojiog"
+ }
 }
