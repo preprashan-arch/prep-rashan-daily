@@ -18496,16 +18496,14 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
-    "md5": "7996f425b0b761e7bcc694e261c05bfd",
-    "why": [
+    "result": "PASS",
+    "md5": "7c61378bd7416db99f3061cc8e3040ff",
+    "why": [],
+    "checked": "2026-12-13T20:11+05:30",
+    "reviewed": "T5 misses: medium hears 'Automobile and Defence Figures' (30.9s) and 'PLI Part 2 ... Illustration, Fast Growth, Slow Jobs' (50.3s).",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Figures\" – heard \"garments\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Illustration\" – heard \"industrial\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T20:09+05:30",
-    "names": [
-     "Figures",
-     "Illustration"
     ]
    }
   }
