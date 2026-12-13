@@ -385,9 +385,14 @@
    "tries": 0
   },
   "pa1312-yo-7a": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-13T06:04+05:30"
+   "time": "2026-12-13T06:04+05:30",
+   "id": "ot41D6LujqA",
+   "url": "https://youtu.be/ot41D6LujqA",
+   "uploaded": "2026-12-13T06:04+05:30",
+   "scheduled": "2026-12-13T19:01:00+05:30",
+   "lang": "hi"
   }
  },
  "links": {
