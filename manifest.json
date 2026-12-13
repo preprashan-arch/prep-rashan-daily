@@ -16311,14 +16311,13 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "12f5e9e162ffd8790e478db7241df6c5",
-    "why": [
-     "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
+    "why": [],
     "checked": "2026-12-13T20:23+05:30",
-    "names": [
-     "Previous"
+    "reviewed": "T5 false: 'Previous' is not in this clip – clip ends 4691.44s in digital silence (-180 dB 4691.25-4692.0s); the line 'अब इसी विषय के PYQ और FQ। Previous year…' is heard from 4691.64s, 'Previous' ~4694.5s, after the cut (caption cue start 4691.14 is early).",
+    "fails_before": [
+     "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ]
    }
   },
