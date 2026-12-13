@@ -198,14 +198,25 @@
    "error": null
   },
   "pa1312-yo-3q": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-13T05:31+05:30"
+   "time": "2026-12-13T05:31+05:30",
+   "id": "7ufDw0v9RXs",
+   "url": "https://youtu.be/7ufDw0v9RXs",
+   "uploaded": "2026-12-13T05:31+05:30",
+   "thumb": "set",
+   "scheduled": "2026-12-13T10:03:00+05:30",
+   "lang": "hi"
   },
   "pa1312-yo-3a": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-13T05:31+05:30"
+   "time": "2026-12-13T05:31+05:30",
+   "id": "vLYQ6QsayKc",
+   "url": "https://youtu.be/vLYQ6QsayKc",
+   "uploaded": "2026-12-13T05:31+05:30",
+   "scheduled": "2026-12-13T11:01:00+05:30",
+   "lang": "hi"
   }
  },
  "links": {
