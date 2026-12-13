@@ -590,6 +590,14 @@
    "poll": 2298,
    "tries": 0,
    "time": "2026-12-13T08:02+05:30"
+  },
+  "pa1312-te-2q3": {
+   "status": "done",
+   "id": 2299,
+   "url": "https://t.me/Prep_Rashan/2299",
+   "poll": 2300,
+   "tries": 0,
+   "time": "2026-12-13T08:03+05:30"
   }
  },
  "links": {
