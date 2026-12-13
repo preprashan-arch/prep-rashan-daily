@@ -15914,10 +15914,15 @@
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-IV MCQ: Ethics in Today's News\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV Concept – Ethics in Today's News | Weekly revision – 10 December 2026\nThe concept behind the 12 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 41.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS4",
    "next_tag": "Next Question Tests your Knowledge on India–Canada relations at 2 PM",
    "sync": {
-    "result": "PASS",
-    "md5": "7bf37892812ffadca77439478d58ef33",
-    "why": [],
-    "checked": "2026-12-13T20:09+05:30"
+    "result": "FAIL",
+    "md5": "c2727f890f34d18f74c9708bdb6e0b14",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T20:23+05:30",
+    "names": [
+     "Previous"
+    ]
    }
   },
   {
@@ -16043,10 +16048,15 @@
    "next_tag": "Next Question Tests your Knowledge on India–Canada relations at 2 PM",
    "title": "GS-IV | Concept – Ethics in Today's News | Weekly revision – 10 December 2026",
    "sync": {
-    "result": "PASS",
-    "md5": "7bf37892812ffadca77439478d58ef33",
-    "why": [],
-    "checked": "2026-12-13T20:09+05:30"
+    "result": "FAIL",
+    "md5": "c2727f890f34d18f74c9708bdb6e0b14",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T20:23+05:30",
+    "names": [
+     "Previous"
+    ]
    }
   },
   {
@@ -16303,10 +16313,15 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "PASS",
-    "md5": "56e3f57b3f511406743673758730d77a",
-    "why": [],
-    "checked": "2026-12-13T20:09+05:30"
+    "result": "FAIL",
+    "md5": "12f5e9e162ffd8790e478db7241df6c5",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T20:23+05:30",
+    "names": [
+     "Previous"
+    ]
    }
   },
   {
