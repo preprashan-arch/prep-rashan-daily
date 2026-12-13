@@ -19,10 +19,13 @@
    "scheduled": "2026-12-14T06:00+05:30"
   },
   "c3-yo-27": {
-   "status": "uploading",
-   "note": "MD order #68 – weekly uploaded Sunday private with Monday publishAt",
+   "status": "done",
+   "note": "MD order #68 – uploaded Sun private, Monday publishAt",
    "tries": 0,
-   "time": "2026-12-13T13:31+05:30"
+   "time": "2026-12-13T13:38+05:30",
+   "id": "ndj7b7uJ_qQ",
+   "url": "https://youtu.be/ndj7b7uJ_qQ",
+   "scheduled": "2026-12-14T06:00+05:30"
   },
   "c3-yo-28": {
    "status": "uploading",
@@ -33,6 +36,7 @@
  },
  "links": {
   "YT_PPT_2": "https://youtu.be/RfEWgprfFi8",
-  "YT_PPT": "https://youtu.be/52TtL63bERk"
+  "YT_PPT": "https://youtu.be/52TtL63bERk",
+  "YT_MCQ": "https://youtu.be/ndj7b7uJ_qQ"
  }
 }
