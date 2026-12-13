@@ -7084,16 +7084,14 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "b838986192cc3e650ab4b9289419d9e4",
-    "why": [
+    "why": [],
+    "checked": "2026-12-13T05:36+05:30",
+    "reviewed": "listened (large-v3-turbo): 'Union Territories की legislature से पूछना ज़रूरी नहीं' heard whole at 121 s ('यूनियन टेरिटरीज'); 'Previous' is not in this clip by design – the clip ends at 23:06.6 of the PPT video, the next slide's line 'Previous year and possible questions' starts at 23:07.2 (the check",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Territories\" – heard \"territory\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T05:29+05:30",
-    "names": [
-     "Previous",
-     "Territories"
     ]
    }
   },
