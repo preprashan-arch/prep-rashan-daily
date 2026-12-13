@@ -14629,14 +14629,13 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "b0af18da25167f38f37fdaa6fcb2312a",
-    "why": [
+    "why": [],
+    "checked": "2026-12-13T20:10+05:30",
+    "reviewed": "T5 miss: medium model hears 'Ground water is more than 60%' (18.2s) and Hindi 'ग्रांड वौर्टर' – Groundwater spoken as two words; small model kept only 'ground'.",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Groundwater\" – heard \"ground\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T18:01+05:30",
-    "names": [
-     "Groundwater"
     ]
    }
   },
