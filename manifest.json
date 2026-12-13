@@ -6175,16 +6175,14 @@
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-III MCQ: Digital Forest Governance\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – Digital Forest Governance | 12 December 2026\nThe concept behind the 8 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 21.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS3",
    "next_tag": "Next Question Tests your Knowledge on Renaming of States – Paschimbanga at 10 AM",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "c2e2f7ed969f17dbe8c996cd5b955346",
-    "why": [
+    "why": [],
+    "checked": "2026-12-13T06:52+05:30",
+    "reviewed": "Listened in full (large-v3-turbo en): script \"Wild Life Protection Act 1972\" (srt 00:35:17) heard at 105.1-116.6 s as \"Wildlife Protection Act 1972\" in both files – same spoken words, one-word vs two-word spelling; speech-recognition miss only.",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Life\" – heard \"wildlife\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Wild\" – heard \"id\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T06:49+05:30",
-    "names": [
-     "Life",
-     "Wild"
     ]
    }
   },
@@ -6369,16 +6367,14 @@
    "next_tag": "Next Question Tests your Knowledge on Renaming of States – Paschimbanga at 10 AM",
    "title": "GS-III | Concept – Digital Forest Governance | 12 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "c2e2f7ed969f17dbe8c996cd5b955346",
-    "why": [
+    "why": [],
+    "checked": "2026-12-13T06:52+05:30",
+    "reviewed": "Listened in full (large-v3-turbo en): script \"Wild Life Protection Act 1972\" (srt 00:35:17) heard at 105.1-116.6 s as \"Wildlife Protection Act 1972\" in both files – same spoken words, one-word vs two-word spelling; speech-recognition miss only.",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Life\" – heard \"wildlife\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Wild\" – heard \"id\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T06:49+05:30",
-    "names": [
-     "Life",
-     "Wild"
     ]
    }
   },
