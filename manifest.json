@@ -14301,14 +14301,13 @@
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-III MCQ: Drought and Groundwater\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – Drought and Groundwater | Weekly revision – 7 December 2026\nThe concept behind the 6 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 25.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS3",
    "next_tag": "Next Question Tests your Knowledge on Ethics in today's news at 8 AM",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "e1cd14a4f7f6393dcb010fc45afdd056",
-    "why": [
+    "why": [],
+    "checked": "2026-12-13T20:10+05:30",
+    "reviewed": "T5 miss: medium model (Hindi pass) hears 'बोर्वेल्स और टॉबिवेल्स' at 49.9s = 'Borewells and tubewells'.",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Borewells\" – heard \"wells\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T20:09+05:30",
-    "names": [
-     "Borewells"
     ]
    }
   },
@@ -14439,14 +14438,13 @@
    "next_tag": "Next Question Tests your Knowledge on Ethics in today's news at 8 AM",
    "title": "GS-III | Concept – Drought and Groundwater | Weekly revision – 7 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "e1cd14a4f7f6393dcb010fc45afdd056",
-    "why": [
+    "why": [],
+    "checked": "2026-12-13T20:10+05:30",
+    "reviewed": "T5 miss: medium model (Hindi pass) hears 'बोर्वेल्स और टॉबिवेल्स' at 49.9s = 'Borewells and tubewells'.",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Borewells\" – heard \"wells\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T20:09+05:30",
-    "names": [
-     "Borewells"
     ]
    }
   },
