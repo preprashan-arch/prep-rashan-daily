@@ -14288,7 +14288,18 @@
    "cover": "wk1412-in-1c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/12_December_2026/wk1412-in-1c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-III MCQ: Drought and Groundwater\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – Drought and Groundwater | Weekly revision – 7 December 2026\nThe concept behind the 6 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 25.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS3",
-   "next_tag": "Next Question Tests your Knowledge on Ethics in today's news at 8 AM"
+   "next_tag": "Next Question Tests your Knowledge on Ethics in today's news at 8 AM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "e1cd14a4f7f6393dcb010fc45afdd056",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Borewells\" – heard \"wells\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T20:09+05:30",
+    "names": [
+     "Borewells"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -14416,7 +14427,18 @@
    ],
    "caption": "💡 The concept behind the GS-III MCQ: Drought and Groundwater\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – Drought and Groundwater | Weekly revision – 7 December 2026\nThe concept behind the 6 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 25.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Ethics in today's news at 8 AM",
-   "title": "GS-III | Concept – Drought and Groundwater | Weekly revision – 7 December 2026"
+   "title": "GS-III | Concept – Drought and Groundwater | Weekly revision – 7 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "e1cd14a4f7f6393dcb010fc45afdd056",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Borewells\" – heard \"wells\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T20:09+05:30",
+    "names": [
+     "Borewells"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -14675,7 +14697,18 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "65f212684736765cc00b310f34e19353",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Borewells\" – heard \"wells\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T20:09+05:30",
+    "names": [
+     "Borewells"
+    ]
+   }
   },
   {
    "platform": "instagram",
@@ -14800,7 +14833,20 @@
    "cover": "wk1412-in-2c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/12_December_2026/wk1412-in-2c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-IV MCQ: Ethics in Today's News\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV Concept – Ethics in Today's News | Weekly revision – 9 December 2026\nThe concept behind the 8 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 38.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS4",
-   "next_tag": "Next Question Tests your Knowledge on Peace20 and India's diplomacy at 10 AM"
+   "next_tag": "Next Question Tests your Knowledge on Peace20 and India's diplomacy at 10 AM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "076b96806d0acba7af324b70db303bce",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Centre\" – heard \"center\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Feedback\" – heard \"each\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T20:09+05:30",
+    "names": [
+     "Centre",
+     "Feedback"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -14923,7 +14969,20 @@
    ],
    "caption": "💡 The concept behind the GS-IV MCQ: Ethics in Today's News\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV Concept – Ethics in Today's News | Weekly revision – 9 December 2026\nThe concept behind the 8 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 38.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Peace20 and India's diplomacy at 10 AM",
-   "title": "GS-IV | Concept – Ethics in Today's News | Weekly revision – 9 December 2026"
+   "title": "GS-IV | Concept – Ethics in Today's News | Weekly revision – 9 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "076b96806d0acba7af324b70db303bce",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Centre\" – heard \"center\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Feedback\" – heard \"each\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T20:09+05:30",
+    "names": [
+     "Centre",
+     "Feedback"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -15177,7 +15236,20 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "3aa87d74c6a2b565e839c8406bff3e90",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Centre\" – heard \"center\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Feedback\" – heard \"each\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T20:09+05:30",
+    "names": [
+     "Centre",
+     "Feedback"
+    ]
+   }
   },
   {
    "platform": "instagram",
@@ -15302,7 +15374,18 @@
    "cover": "wk1412-in-3c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/12_December_2026/wk1412-in-3c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-II MCQ: Peace20\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – Peace20 | Weekly revision – 9 December 2026\nThe concept behind the 10 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 10.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS2",
-   "next_tag": "Next Question Tests your Knowledge on Ethics in today's news at 12 PM"
+   "next_tag": "Next Question Tests your Knowledge on Ethics in today's news at 12 PM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "d2be0957fe788beb1dfd5382a77355a6",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Mains\" – heard \"mainz\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T20:09+05:30",
+    "names": [
+     "Mains"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -15425,7 +15508,18 @@
    ],
    "caption": "💡 The concept behind the GS-II MCQ: Peace20\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – Peace20 | Weekly revision – 9 December 2026\nThe concept behind the 10 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 10.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Ethics in today's news at 12 PM",
-   "title": "GS-II | Concept – Peace20 | Weekly revision – 9 December 2026"
+   "title": "GS-II | Concept – Peace20 | Weekly revision – 9 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "d2be0957fe788beb1dfd5382a77355a6",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Mains\" – heard \"mainz\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T20:09+05:30",
+    "names": [
+     "Mains"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -15679,7 +15773,18 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "d179215d3f114ad758938cb254a3981b",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Mains\" – heard \"mainz\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T20:09+05:30",
+    "names": [
+     "Mains"
+    ]
+   }
   },
   {
    "platform": "instagram",
@@ -15804,7 +15909,13 @@
    "cover": "wk1412-in-4c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/12_December_2026/wk1412-in-4c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-IV MCQ: Ethics in Today's News\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV Concept – Ethics in Today's News | Weekly revision – 10 December 2026\nThe concept behind the 12 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 41.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS4",
-   "next_tag": "Next Question Tests your Knowledge on India–Canada relations at 2 PM"
+   "next_tag": "Next Question Tests your Knowledge on India–Canada relations at 2 PM",
+   "sync": {
+    "result": "PASS",
+    "md5": "7bf37892812ffadca77439478d58ef33",
+    "why": [],
+    "checked": "2026-12-13T20:09+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -15927,7 +16038,13 @@
    ],
    "caption": "💡 The concept behind the GS-IV MCQ: Ethics in Today's News\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV Concept – Ethics in Today's News | Weekly revision – 10 December 2026\nThe concept behind the 12 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 41.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on India–Canada relations at 2 PM",
-   "title": "GS-IV | Concept – Ethics in Today's News | Weekly revision – 10 December 2026"
+   "title": "GS-IV | Concept – Ethics in Today's News | Weekly revision – 10 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "7bf37892812ffadca77439478d58ef33",
+    "why": [],
+    "checked": "2026-12-13T20:09+05:30"
+   }
   },
   {
    "kind": "photo",
@@ -16181,7 +16298,13 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "56e3f57b3f511406743673758730d77a",
+    "why": [],
+    "checked": "2026-12-13T20:09+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -16306,7 +16429,18 @@
    "cover": "wk1412-in-5c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/12_December_2026/wk1412-in-5c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-II MCQ: India–Canada Ties\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – India–Canada Ties | Weekly revision – 11 December 2026\nThe concept behind the 2 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 14.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS2",
-   "next_tag": "Next Question Tests your Knowledge on Eritrea at 4 PM"
+   "next_tag": "Next Question Tests your Knowledge on Eritrea at 4 PM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "31b12160340883ee8a77ac5f79401ef0",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Cepa\" – heard \"sipa\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T20:09+05:30",
+    "names": [
+     "Cepa"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -16429,7 +16563,18 @@
    ],
    "caption": "💡 The concept behind the GS-II MCQ: India–Canada Ties\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – India–Canada Ties | Weekly revision – 11 December 2026\nThe concept behind the 2 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 14.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Eritrea at 4 PM",
-   "title": "GS-II | Concept – India–Canada Ties | Weekly revision – 11 December 2026"
+   "title": "GS-II | Concept – India–Canada Ties | Weekly revision – 11 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "31b12160340883ee8a77ac5f79401ef0",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Cepa\" – heard \"sipa\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T20:09+05:30",
+    "names": [
+     "Cepa"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -16683,7 +16828,18 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "0304fbc691f93e292f62903b9a55d36e",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Cepa\" – heard \"sipa\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T20:09+05:30",
+    "names": [
+     "Cepa"
+    ]
+   }
   },
   {
    "platform": "instagram",
@@ -16814,7 +16970,20 @@
    "cover": "wk1412-in-6c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/12_December_2026/wk1412-in-6c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: Eritrea on the Map\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Eritrea on the Map | Weekly revision – 12 December 2026\nThe concept behind the 4 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 9.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS1",
-   "next_tag": "Next Question Tests your Knowledge on Dr. B. R. Ambedkar at 6 PM"
+   "next_tag": "Next Question Tests your Knowledge on Dr. B. R. Ambedkar at 6 PM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "37caf37072d664c7ed622bfe5a2c6da0",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Gulf\" – heard \"angle\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Highlands\" – heard \"land\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T20:09+05:30",
+    "names": [
+     "Gulf",
+     "Highlands"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -16943,7 +17112,20 @@
    ],
    "caption": "💡 The concept behind the GS-I MCQ: Eritrea on the Map\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Eritrea on the Map | Weekly revision – 12 December 2026\nThe concept behind the 4 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 9.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Dr. B. R. Ambedkar at 6 PM",
-   "title": "GS-I | Concept – Eritrea on the Map | Weekly revision – 12 December 2026"
+   "title": "GS-I | Concept – Eritrea on the Map | Weekly revision – 12 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "37caf37072d664c7ed622bfe5a2c6da0",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Gulf\" – heard \"angle\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Highlands\" – heard \"land\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T20:09+05:30",
+    "names": [
+     "Gulf",
+     "Highlands"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -17203,7 +17385,20 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "61b6d4b7035bb454950d21dd9e8e64db",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Gulf\" – heard \"angle\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Highlands\" – heard \"land\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T20:09+05:30",
+    "names": [
+     "Gulf",
+     "Highlands"
+    ]
+   }
   },
   {
    "platform": "instagram",
@@ -17346,7 +17541,7 @@
      "T5 ROBOTIC – name heard wrongly: \"Columbia\" – heard \"ambitkar\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Gray\" – heard \"legacy\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-13T18:28+05:30",
+    "checked": "2026-12-13T20:09+05:30",
     "names": [
      "Barrister",
      "Columbia",
@@ -17495,7 +17690,7 @@
      "T5 ROBOTIC – name heard wrongly: \"Columbia\" – heard \"ambitkar\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Gray\" – heard \"legacy\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-13T18:28+05:30",
+    "checked": "2026-12-13T20:09+05:30",
     "names": [
      "Barrister",
      "Columbia",
@@ -17775,7 +17970,7 @@
      "T5 ROBOTIC – name heard wrongly: \"Columbia\" – heard \"ambitkar\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Gray\" – heard \"legacy\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-13T18:28+05:30",
+    "checked": "2026-12-13T20:09+05:30",
     "names": [
      "Barrister",
      "Columbia",
@@ -17913,7 +18108,20 @@
    "cover": "wk1412-in-8c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/12_December_2026/wk1412-in-8c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-III MCQ: 7.9% Growth, Slow Jobs\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – 7.9% Growth, Slow Jobs | Weekly revision – 10 December 2026\nThe concept behind the 8 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 31.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS3",
-   "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan"
+   "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
+   "sync": {
+    "result": "FAIL",
+    "md5": "daa6ad1498a764869fbcbbe1f40604ae",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Figures\" – heard \"garments\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Illustration\" – heard \"industrial\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T20:09+05:30",
+    "names": [
+     "Figures",
+     "Illustration"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -18041,7 +18249,20 @@
    ],
    "caption": "💡 The concept behind the GS-III MCQ: 7.9% Growth, Slow Jobs\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – 7.9% Growth, Slow Jobs | Weekly revision – 10 December 2026\nThe concept behind the 8 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 31.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
-   "title": "GS-III | Concept – 7.9% Growth, Slow Jobs | Weekly revision – 10 December 2026"
+   "title": "GS-III | Concept – 7.9% Growth, Slow Jobs | Weekly revision – 10 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "daa6ad1498a764869fbcbbe1f40604ae",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Figures\" – heard \"garments\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Illustration\" – heard \"industrial\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T20:09+05:30",
+    "names": [
+     "Figures",
+     "Illustration"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -18295,7 +18516,20 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "7996f425b0b761e7bcc694e261c05bfd",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Figures\" – heard \"garments\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Illustration\" – heard \"industrial\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-13T20:09+05:30",
+    "names": [
+     "Figures",
+     "Illustration"
+    ]
+   }
   }
  ],
  "extras": [
