@@ -965,7 +965,9 @@
    "url": "https://www.facebook.com/122107782309531280/posts/122117292501531280",
    "at": "2026-12-13T13:42:29+05:30",
    "tries": 0,
-   "time": "2026-12-13T13:42+05:30"
+   "time": "2026-12-13T13:42+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa1312-fa-4c": {
    "status": "done",
