@@ -17296,15 +17296,14 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "7e3244cdb8a8f3f16e0515ae2bcf2e87",
-    "why": [
+    "why": [],
+    "checked": "2026-12-13T20:11+05:30",
+    "reviewed": "T2+T5 false: clip audio at the span-2 join is <= -47 dB for 28.10-28.40s (no fragment); source 'Question' onset 657.80s is after the cut 657.79s. Medium hears 'from India to Europe' (2.3s).",
+    "fails_before": [
      "T2 a spoken word is cut at the clip end (657.8s): \"Question\"",
      "T5 ROBOTIC – name heard wrongly: \"Europe\" – heard \"eritrea\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T18:01+05:30",
-    "names": [
-     "Europe"
     ]
    }
   },
