@@ -18026,14 +18026,13 @@
    "caption": "UPSC Current Affairs | ✅ GS-III MCQ answers explained – all 3 levels: Growth, jobs and Textile PLI\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – Growth, jobs and Textile PLI | Weekly revision – 10 December 2026\nThe questions went live at 8 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 9:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS3",
    "answer": "✅ The Concept: (c) Technical textiles\n🎯 The UPSC Prep-Check: (a) I only\n🏆 The UPSC Expert: (b) Only two",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "65cfac17c25f52ae70b2744095b5e96d",
-    "why": [
+    "why": [],
+    "checked": "2026-12-13T20:11+05:30",
+    "reviewed": "T5 miss: medium hears 'only statement 1. The scheme includes MMF apparel' (16.4s); the YouTube copy of this clip passed.",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Scheme\" – heard \"statement\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T18:01+05:30",
-    "names": [
-     "Scheme"
     ]
    }
   },
@@ -18166,14 +18165,13 @@
    "answer": "✅ The Concept: (c) Technical textiles\n🎯 The UPSC Prep-Check: (a) I only\n🏆 The UPSC Expert: (b) Only two",
    "title": "GS-III | MCQs Explained (3 levels) – Growth, jobs and Textile PLI | Weekly revision – 10 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "65cfac17c25f52ae70b2744095b5e96d",
-    "why": [
+    "why": [],
+    "checked": "2026-12-13T20:11+05:30",
+    "reviewed": "T5 miss: medium hears 'only statement 1. The scheme includes MMF apparel' (16.4s); the YouTube copy of this clip passed.",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Scheme\" – heard \"statement\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-13T18:01+05:30",
-    "names": [
-     "Scheme"
     ]
    }
   },
