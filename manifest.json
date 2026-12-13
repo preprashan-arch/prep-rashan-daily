@@ -1,0 +1,89 @@
+{
+ "date": "Weekly Revision Mains Answer Writing – 7–12 December 2026",
+ "file": "Compilation_Weekly_Mains_07-12_December_2026",
+ "base": "2026-12-13",
+ "kind": "compilation",
+ "compilation": "Weekly_07-12_December_2026",
+ "paper": "Mains Answer Writing",
+ "yt_titles": {
+  "YT_MAINS": "Weekly Revision | Mains Answer Writing – Rashan | 7–12 December 2026 | UPSC-Rashan"
+ },
+ "posts": [
+  {
+   "platform": "telegram",
+   "kind": "pdf",
+   "key": "comp",
+   "what": "Weekly Revision Mains Answer Writing – Mains Answer Writing PDF",
+   "caption": "Telegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\n✍️ <b>Weekly Revision – Mains Answer Writing – Rashan | 7–12 December 2026</b>\nQuestions + sample answers\n40 UPSC Mains questions of the period – each with the decoding, a sample answer within the word limit and 'What UPSC CSE Mains Examiner looks for'\n\n▶️ The week's Mains decoding videos in one: {YT_MAINS}\n\n🔥 Like, Share & Subscribe – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n📸 Daily MCQ Reels on Instagram: https://www.instagram.com/prep_rashan/\n\n📌 UPSC-Rashan (A Unit of Prep-Rashan Tutorial)\n#UPSCMains #AnswerWriting #UPSCRashan #PrepRashan #WeeklyRevision",
+   "media": [
+    "01_UPSC-Rashan_Weekly_Revision_Mains_Answer_Writing_7-12_December_2026.pdf"
+   ],
+   "urls": [
+    {
+     "urls": [
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/Compilation_Weekly_Mains_07-12_December_2026/01_UPSC-Rashan_Weekly_Revision_Mains_Answer_Writing_7-12_December_2026.pdf"
+     ],
+     "md5": "7c6ad0d6454bd4ba4d52e8c613a93ff5",
+     "size": 805705,
+     "name": "01_UPSC-Rashan_Weekly_Revision_Mains_Answer_Writing_7-12_December_2026.pdf"
+    }
+   ],
+   "day": 0,
+   "slot": 13,
+   "id": "cm-te-01",
+   "paper": "Mains Answer Writing",
+   "needs_links": true,
+   "deck": "comp"
+  },
+  {
+   "platform": "youtube",
+   "kind": "video",
+   "kind_yt": "comp",
+   "link_key": "YT_MAINS",
+   "playlist": "Weekly Compilations – Prep-Rashan UPSC",
+   "comp_group": "1335",
+   "deck": "ppt",
+   "what": "Weekly Revision Mains Answer Writing – 02_UPSC-Rashan_Weekly_Revision_Mains_Answer_Writing_7-12_December_2026_Video.mp4 video (YouTube)",
+   "title": "Weekly Revision | Mains Answer Writing – Rashan | 7–12 December 2026 | UPSC-Rashan",
+   "description": "Telegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\n🔥 Like, Share & Subscribe – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n📸 Daily MCQ Reels on Instagram: https://www.instagram.com/prep_rashan/\n\nWeekly Revision – Mains Answer Writing – Rashan – 7–12 December 2026.\nEach day's voted top-6 UPSC Mains questions decoded – the demand of the question, a sample answer within the word limit and 'What UPSC CSE Mains Examiner looks for' – oldest first.\n📥 The questions + sample answers PDF is on our Telegram channel: https://t.me/Prep_Rashan\n\n📥 Daily Current Affairs – Rashan, GS-1 to GS-4 in one PDF: {TG_CDCA}\n📌 UPSC-Rashan (A Unit of Prep-Rashan Tutorial)\n\n#UPSC #UPSCRashan #PrepRashan #WeeklyRevision",
+   "tags": [
+    "UPSC",
+    "UPSC current affairs",
+    "weekly current affairs",
+    "current affairs in Hindi",
+    "UPSC Prelims",
+    "UPSC Mains",
+    "IAS",
+    "civil services",
+    "UPSC-Rashan",
+    "Prep-Rashan",
+    "Daily Current Affairs Rashan",
+    "GSM",
+    "UPSC compilation"
+   ],
+   "categoryId": "27",
+   "privacyStatus": "public",
+   "media": [
+    "02_UPSC-Rashan_Weekly_Revision_Mains_Answer_Writing_7-12_December_2026_Video.mp4"
+   ],
+   "urls": [
+    {
+     "urls": [
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/v/Weekly_07-12_December_2026/02_UPSC-Rashan_Weekly_Revision_Mains_Answer_Writing_7-12_December_2026_Video.mp4.part01"
+     ],
+     "md5": "b81741d875fc5fad7724b72d9e06c1f5",
+     "size": 57093773,
+     "name": "02_UPSC-Rashan_Weekly_Revision_Mains_Answer_Writing_7-12_December_2026_Video.mp4"
+    }
+   ],
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/v/Weekly_07-12_December_2026/02_UPSC-Rashan_Weekly_Revision_Mains_Answer_Writing_7-12_December_2026_Video_Thumbnail.jpg",
+   "slot": 13,
+   "day": 0,
+   "id": "cm-yo-02",
+   "paper": "Mains Answer Writing",
+   "needs_links": false
+  }
+ ],
+ "branch": "d/Compilation_Weekly_Mains_07-12_December_2026",
+ "raw": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/Compilation_Weekly_Mains_07-12_December_2026/"
+}
