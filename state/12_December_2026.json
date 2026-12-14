@@ -2830,6 +2830,14 @@
    "poll": 2496,
    "tries": 0,
    "time": "2026-12-14T18:02+05:30"
+  },
+  "wk1412-te-7q2": {
+   "status": "done",
+   "id": 2497,
+   "url": "https://t.me/Prep_Rashan/2497",
+   "poll": 2498,
+   "tries": 0,
+   "time": "2026-12-14T18:02+05:30"
   }
  },
  "links": {
