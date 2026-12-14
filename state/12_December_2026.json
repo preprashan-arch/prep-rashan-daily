@@ -2273,5 +2273,15 @@
   "YT_PPT": "https://youtu.be/j2AxLBxjCLQ",
   "YT_MCQ": "https://youtu.be/bVsgHpZ_g4w",
   "YT_EXP": "https://youtu.be/wT_C0QJI0k4"
+ },
+ "swaps": {
+  "wk1412-yo-6c": {
+   "md5": "ffb9f338de772abfdb3446d2a006b5dc",
+   "live": "9poMzTO6Ulk",
+   "live_url": "https://youtu.be/9poMzTO6Ulk",
+   "why": "re-cut: the old Short opened mid-word ('chautha' cut, '…topic, Geography'); B3 starts in the pause before 'chautha topic' – found by the MD #84 Checker 4 test, PASS stamp + STAGE_GATE PASS",
+   "marked": "2026-12-14T08:42+05:30",
+   "status": "waiting"
+  }
  }
 }
