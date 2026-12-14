@@ -2879,6 +2879,30 @@
    "time": "2026-12-14T18:06+05:30",
    "boost": "done",
    "yt_in_comment": false
+  },
+  "mains-premiere-14 December 2026": {
+   "platform": "youtube",
+   "status": "done",
+   "id": "HaKCvni06YE",
+   "url": "https://youtu.be/HaKCvni06YE",
+   "time": "2026-12-14T18:11+05:30",
+   "publish_at": "2026-12-14T20:15:00+05:30",
+   "av_check": "PASS",
+   "av_md5": "ee61076a95ba970553984c50b043eb1c",
+   "questions": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10
+   ],
+   "tries": 0,
+   "via": "own",
+   "processing": "succeeded",
+   "thumb": "set",
+   "lang": "hi",
+   "scheduled": "2026-12-14T20:15:00+05:30"
   }
  },
  "links": {
