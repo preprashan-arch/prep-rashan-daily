@@ -2626,6 +2626,15 @@
    "time": "2026-12-14T14:11+05:30",
    "boost": "done",
    "yt_in_comment": false
+  },
+  "wk1412-mains-pm-te": {
+   "status": "done",
+   "id": 2481,
+   "url": "https://t.me/Prep_Rashan/2481",
+   "poll": 2480,
+   "poll_first": true,
+   "tries": 0,
+   "time": "2026-12-14T15:02+05:30"
   }
  },
  "links": {
