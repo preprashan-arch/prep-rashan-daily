@@ -1296,7 +1296,9 @@
    "thumb": "set",
    "lang": "hi",
    "playlist": "added",
-   "tries": 0
+   "tries": 0,
+   "captions_tries": 1,
+   "captions_note": "14 Dec 13:4x: .srt not on d/30_November_2026 (404) – nothing uploaded"
   },
   "pa0112-yo-7a": {
    "platform": "youtube",
