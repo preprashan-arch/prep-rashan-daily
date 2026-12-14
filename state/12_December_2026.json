@@ -2354,6 +2354,14 @@
    "poll": 2396,
    "time": "2026-12-14T10:03+05:30",
    "tries": 0
+  },
+  "wk1412-te-3q3": {
+   "status": "done",
+   "id": 2397,
+   "url": "https://t.me/Prep_Rashan/2397",
+   "poll": 2398,
+   "time": "2026-12-14T10:04+05:30",
+   "tries": 0
   }
  },
  "links": {
