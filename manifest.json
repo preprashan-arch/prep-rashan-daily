@@ -7846,14 +7846,13 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "b18be6f85b848020a06ab65fc0b5165d",
-    "why": [
+    "why": [],
+    "checked": "2026-12-17T22:28+05:30",
+    "reviewed": "T5 ROBOTIC false alarm: \"Previous\" belongs to the NEXT slide line (\"अब इसी विषय के PYQ और FQ। Previous year and possible questions…\"), which is not part of this Concept clip. The last 30 s heard with large-v3-turbo (en + hi) end on the whole sentence \"...case studies पर सवाल बन सकता है\" then the end",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Previous\" – heard \"prelims\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-17T22:25+05:30",
-    "names": [
-     "Previous"
     ]
    }
   },
