@@ -72,14 +72,13 @@
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/16_December_2026/pa1712-in-1q_cover_B1.jpg",
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "677ab5936fd3a1148768e7d2c1a0689c",
-    "why": [
+    "why": [],
+    "checked": "2026-12-17T22:04+05:30",
+    "reviewed": "T5 ROBOTIC false alarm, heard unhinted with large-v3-turbo: Q5 option D is spoken \"D. Kauka\" at 57.6 s (Cauca is said KOW-ka - correct; the model only spells it with K). Audio identical (PCM md5 bd452e045f) in the 16:9 and 9:16 files.",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Cauca\" – heard \"caqueta\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-17T21:49+05:30",
-    "names": [
-     "Cauca"
     ]
    }
   },
@@ -146,14 +145,13 @@
    "v51": true,
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "677ab5936fd3a1148768e7d2c1a0689c",
-    "why": [
+    "why": [],
+    "checked": "2026-12-17T22:04+05:30",
+    "reviewed": "T5 ROBOTIC false alarm, heard unhinted with large-v3-turbo: Q5 option D is spoken \"D. Kauka\" at 57.6 s (Cauca is said KOW-ka - correct; the model only spells it with K). Audio identical (PCM md5 bd452e045f) in the 16:9 and 9:16 files.",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Cauca\" – heard \"caqueta\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-17T21:49+05:30",
-    "names": [
-     "Cauca"
     ]
    }
   },
