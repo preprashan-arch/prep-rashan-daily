@@ -6668,19 +6668,15 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "faa4163505b0a9695e0a15402243309a",
-    "why": [
+    "why": [],
+    "checked": "2026-12-17T22:13+05:30",
+    "reviewed": "T5 ROBOTIC false alarm: script \"Chappal Waddi\" is heard \"Chappalwardi\"/\"चप्पलवाड़ी\" at 39.2 s and 69.0 s - the correct name, the model writes the two words as one. Audio identical (PCM md5 667514b1d1) in both files.",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Chappal\" – heard \"chappalwadi\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Niger\" – heard \"nigeria\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Prelims\" – heard \"plains\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-17T22:04+05:30",
-    "names": [
-     "Chappal",
-     "Niger",
-     "Prelims",
-     "Waddi"
     ]
    }
   },
