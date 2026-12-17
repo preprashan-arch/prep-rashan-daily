@@ -8436,14 +8436,13 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "9951492bf8c581902b71bff7d31a04d0",
-    "why": [
+    "why": [],
+    "checked": "2026-12-17T22:40+05:30",
+    "reviewed": "T5 ROBOTIC false alarm, heard in 26-s chunks with large-v3-turbo: \"Trusty ship, yani holding nature in trust for others\" at 67.3 s - Trusteeship said trus-TEE-ship (correct); the model writes it as two words. Audio identical (PCM md5 1071cfdd07) in both files.",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Trusteeship\" – heard \"trust\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-17T22:38+05:30",
-    "names": [
-     "Trusteeship"
     ]
    }
   },
