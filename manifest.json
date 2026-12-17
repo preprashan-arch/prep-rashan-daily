@@ -988,7 +988,13 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/16_December_2026/pa1712-in-5q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "1a6e9b36ddcd7a9fcac7d333df7c9463",
+    "why": [],
+    "checked": "2026-12-17T22:38+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -1051,7 +1057,13 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "1a6e9b36ddcd7a9fcac7d333df7c9463",
+    "why": [],
+    "checked": "2026-12-17T22:38+05:30"
+   }
   },
   {
    "day": 1,
@@ -4070,7 +4082,13 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "855ab56e500ff0a1aa7314c751ccfe22",
+    "why": [],
+    "checked": "2026-12-17T22:38+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -7915,7 +7933,13 @@
    "cover": "pa1712-in-5a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/16_December_2026/pa1712-in-5a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-II MCQ answers explained – all 3 levels: Children and climate justice\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II MCQs Explained – Children and climate justice | 16 December 2026\nThe questions went live at 2 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 3:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS2",
-   "answer": "✅ The Concept: (b) I only\n🎯 The UPSC Prep-Check: (c) All three\n🏆 The UPSC Expert: (b) Only two"
+   "answer": "✅ The Concept: (b) I only\n🎯 The UPSC Prep-Check: (c) All three\n🏆 The UPSC Expert: (b) Only two",
+   "sync": {
+    "result": "PASS",
+    "md5": "aa2a01a8e7132f34bdd394f8ab79b18d",
+    "why": [],
+    "checked": "2026-12-17T22:38+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -7967,7 +7991,18 @@
    "cover": "pa1712-in-5c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/16_December_2026/pa1712-in-5c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-II MCQ: Climate Justice Must Start with Children's Rights\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – Climate Justice Must Start with Children's Rights | 16 December 2026\nThe concept behind the 2 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 11.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS2",
-   "next_tag": "Next Question Tests your Knowledge on Sardar Vallabhbhai Patel at 4 PM"
+   "next_tag": "Next Question Tests your Knowledge on Sardar Vallabhbhai Patel at 4 PM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "b5e783947d1586edfb7e4e271dbd92bb",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Trusteeship\" – heard \"trust\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-17T22:38+05:30",
+    "names": [
+     "Trusteeship"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -8091,7 +8126,13 @@
    ],
    "caption": "✅ GS-II MCQ answers explained – all 3 levels: Children and climate justice\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II MCQs Explained – Children and climate justice | 16 December 2026\nThe questions went live at 2 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 3:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (b) I only\n🎯 The UPSC Prep-Check: (c) All three\n🏆 The UPSC Expert: (b) Only two",
-   "title": "GS-II | MCQs Explained (3 levels) – Children and climate justice | 16 December 2026"
+   "title": "GS-II | MCQs Explained (3 levels) – Children and climate justice | 16 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "aa2a01a8e7132f34bdd394f8ab79b18d",
+    "why": [],
+    "checked": "2026-12-17T22:38+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -8142,7 +8183,18 @@
    ],
    "caption": "💡 The concept behind the GS-II MCQ: Climate Justice Must Start with Children's Rights\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – Climate Justice Must Start with Children's Rights | 16 December 2026\nThe concept behind the 2 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 11.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Sardar Vallabhbhai Patel at 4 PM",
-   "title": "GS-II | Concept – Climate Justice Must Start with Children's Rights | 16 December 2026"
+   "title": "GS-II | Concept – Climate Justice Must Start with Children's Rights | 16 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "b5e783947d1586edfb7e4e271dbd92bb",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Trusteeship\" – heard \"trust\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-17T22:38+05:30",
+    "names": [
+     "Trusteeship"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -8308,7 +8360,13 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "b2315c37713bb9be837b13d1c6455fad",
+    "why": [],
+    "checked": "2026-12-17T22:38+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -8378,7 +8436,18 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "9951492bf8c581902b71bff7d31a04d0",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Trusteeship\" – heard \"trust\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-17T22:38+05:30",
+    "names": [
+     "Trusteeship"
+    ]
+   }
   },
   {
    "platform": "instagram",
