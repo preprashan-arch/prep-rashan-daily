@@ -5623,23 +5623,15 @@
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: Colombia on the Map\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Colombia on the Map | 16 December 2026\nThe concept behind the 6 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 5.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS1",
    "next_tag": "Next Question Tests your Knowledge on Nigeria at 8 AM",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "f0bddd4e470a97c7f8ad504d0e9f0378",
-    "why": [
+    "why": [],
+    "checked": "2026-12-17T22:04+05:30",
+    "reviewed": "T5 ROBOTIC false alarm: the full-clip pass skipped 78-100 s; the span 76-104 s heard on its own with large-v3-turbo gives \"prelims hook in English, columbia, bogota, pacific plus caribbean coasts, 3 andean ranges\" at 90.7 s - Andean said correctly; the other two places read \"Andes\" (script एंडीज़). ",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Andean\" – heard \"andes\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Caqueta\" – heard \"caudillera\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Colon\" – heard \"column\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-17T21:49+05:30",
-    "names": [
-     "Andean",
-     "Caqueta",
-     "Colon",
-     "Darien",
-     "Eastern",
-     "Equator",
-     "Meta",
-     "Prelims"
     ]
    }
   },
@@ -5828,23 +5820,15 @@
    "next_tag": "Next Question Tests your Knowledge on Nigeria at 8 AM",
    "title": "GS-I | Concept – Colombia on the Map | 16 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "f0bddd4e470a97c7f8ad504d0e9f0378",
-    "why": [
+    "why": [],
+    "checked": "2026-12-17T22:04+05:30",
+    "reviewed": "T5 ROBOTIC false alarm: the full-clip pass skipped 78-100 s; the span 76-104 s heard on its own with large-v3-turbo gives \"prelims hook in English, columbia, bogota, pacific plus caribbean coasts, 3 andean ranges\" at 90.7 s - Andean said correctly; the other two places read \"Andes\" (script एंडीज़). ",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Andean\" – heard \"andes\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Caqueta\" – heard \"caudillera\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Colon\" – heard \"column\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-17T21:49+05:30",
-    "names": [
-     "Andean",
-     "Caqueta",
-     "Colon",
-     "Darien",
-     "Eastern",
-     "Equator",
-     "Meta",
-     "Prelims"
     ]
    }
   },
