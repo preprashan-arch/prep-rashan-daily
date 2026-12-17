@@ -1213,7 +1213,13 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/16_December_2026/pa1712-in-6q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "539737fa5bc26d9727195c9824a375b1",
+    "why": [],
+    "checked": "2026-12-17T22:47+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -1276,7 +1282,13 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "539737fa5bc26d9727195c9824a375b1",
+    "why": [],
+    "checked": "2026-12-17T22:47+05:30"
+   }
   },
   {
    "day": 1,
@@ -4208,7 +4220,13 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "b46dc43019190373f4346a10871b6b2f",
+    "why": [],
+    "checked": "2026-12-17T22:47+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -8505,7 +8523,18 @@
    "cover": "pa1712-in-6a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/16_December_2026/pa1712-in-6a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: Sardar Vallabhbhai Patel\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Sardar Vallabhbhai Patel | 16 December 2026\nThe questions went live at 4 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 5:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS1",
-   "answer": "✅ The Concept: (d) Asking for little at first made it easy for rulers to join quickly\n🎯 The UPSC Prep-Check: (b) II-IV-I-III\n🏆 The UPSC Expert: (d) II and IV only"
+   "answer": "✅ The Concept: (d) Asking for little at first made it easy for rulers to join quickly\n🎯 The UPSC Prep-Check: (b) II-IV-I-III\n🏆 The UPSC Expert: (d) II and IV only",
+   "sync": {
+    "result": "FAIL",
+    "md5": "8c02680ac6c282a4614328f940f7f883",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Session\" – heard \"accession\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-17T22:47+05:30",
+    "names": [
+     "Session"
+    ]
+   }
   },
   {
    "platform": "instagram",
@@ -8557,7 +8586,26 @@
    "cover": "pa1712-in-6c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/16_December_2026/pa1712-in-6c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: Sardar Vallabhbhai Patel\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Sardar Vallabhbhai Patel | 16 December 2026\nThe concept behind the 4 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 3.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS1",
-   "next_tag": "Next Question Tests your Knowledge on Azure cloud outage at 6 PM"
+   "next_tag": "Next Question Tests your Knowledge on Azure cloud outage at 6 PM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "156a21e8a263f490bcb30b23b1c7beb5",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Agreements\" – heard \"payment\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Deputy\" – heard \"death\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Home\" – heard \"former\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-17T22:47+05:30",
+    "names": [
+     "Agreements",
+     "Deputy",
+     "Home",
+     "Instrument",
+     "Minister",
+     "Prime",
+     "Session"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -8681,7 +8729,18 @@
    ],
    "caption": "✅ GS-I MCQ answers explained – all 3 levels: Sardar Vallabhbhai Patel\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Sardar Vallabhbhai Patel | 16 December 2026\nThe questions went live at 4 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 5:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (d) Asking for little at first made it easy for rulers to join quickly\n🎯 The UPSC Prep-Check: (b) II-IV-I-III\n🏆 The UPSC Expert: (d) II and IV only",
-   "title": "GS-I | MCQs Explained (3 levels) – Sardar Vallabhbhai Patel | 16 December 2026"
+   "title": "GS-I | MCQs Explained (3 levels) – Sardar Vallabhbhai Patel | 16 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "8c02680ac6c282a4614328f940f7f883",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Session\" – heard \"accession\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-17T22:47+05:30",
+    "names": [
+     "Session"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -8732,7 +8791,26 @@
    ],
    "caption": "💡 The concept behind the GS-I MCQ: Sardar Vallabhbhai Patel\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Sardar Vallabhbhai Patel | 16 December 2026\nThe concept behind the 4 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 3.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Azure cloud outage at 6 PM",
-   "title": "GS-I | Concept – Sardar Vallabhbhai Patel | 16 December 2026"
+   "title": "GS-I | Concept – Sardar Vallabhbhai Patel | 16 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "156a21e8a263f490bcb30b23b1c7beb5",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Agreements\" – heard \"payment\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Deputy\" – heard \"death\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Home\" – heard \"former\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-17T22:47+05:30",
+    "names": [
+     "Agreements",
+     "Deputy",
+     "Home",
+     "Instrument",
+     "Minister",
+     "Prime",
+     "Session"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -8898,7 +8976,18 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "3c1ec9c25423d5f0f5c88beb2905f6c2",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Session\" – heard \"accession\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-17T22:47+05:30",
+    "names": [
+     "Session"
+    ]
+   }
   },
   {
    "platform": "youtube",
@@ -8968,7 +9057,26 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "a616773ccff87bd31ab00a60c76e1862",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Agreements\" – heard \"payment\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Deputy\" – heard \"death\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Home\" – heard \"former\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-17T22:47+05:30",
+    "names": [
+     "Agreements",
+     "Deputy",
+     "Home",
+     "Instrument",
+     "Minister",
+     "Prime",
+     "Session"
+    ]
+   }
   },
   {
    "platform": "instagram",
