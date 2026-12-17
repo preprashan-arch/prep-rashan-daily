@@ -56,14 +56,16 @@
    "error": null
   },
   "d1-yo-064": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-17T22:06+05:30",
    "id": "5_kwPneH_o4",
    "url": "https://youtu.be/5_kwPneH_o4",
    "uploaded": "2026-12-17T22:06+05:30",
    "thumb": "set",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "d1-yo-065": {
    "status": "done",
