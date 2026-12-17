@@ -6014,14 +6014,13 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "9de02963663772d6f8af7f272fdd1ceb",
-    "why": [
+    "why": [],
+    "checked": "2026-12-17T22:04+05:30",
+    "reviewed": "T5 ROBOTIC false alarm, heard with large-v3-turbo: the voice says \"Kaqueta\" (Caqueta, ka-KE-ta - correct; only the spelling with K differs) and \"Kauka\" at 23.4 s. Audio identical (PCM md5 57cce9653c) in both files.",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Caqueta\" – heard \"kaqueta\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-17T21:49+05:30",
-    "names": [
-     "Caqueta"
     ]
    }
   },
