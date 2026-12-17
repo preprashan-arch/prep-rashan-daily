@@ -8994,14 +8994,13 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "3c1ec9c25423d5f0f5c88beb2905f6c2",
-    "why": [
+    "why": [],
+    "checked": "2026-12-17T23:07+05:30",
+    "reviewed": "T5 ROBOTIC false alarm, heard in 26-s chunks with large-v3-turbo: \"Bardoli 1928, Karachi Session 1931\" at 23.2 s (en) and \"कराची सेशन 1931\" (hi) - Session spoken; the full-clip pass only kept \"accession\" from a later line. Audio identical (PCM md5 f1f40813bd) in both files.",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Session\" – heard \"accession\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-17T22:47+05:30",
-    "names": [
-     "Session"
     ]
    }
   },
