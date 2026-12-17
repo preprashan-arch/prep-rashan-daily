@@ -1,0 +1,19 @@
+{
+ "note": "Laptop hand-over of the posted day ZIPs (owner, 23 Nov 2026 23:06–23:08: \"let this deletion work be permanently be",
+ "entries": [
+  {
+   "date": "2026-12-07",
+   "name": "Prep-Rashan_Day_2026-12-07.zip",
+   "size": 9883743,
+   "md5": "f5d24e10f2913a300e1328df536f9c4a",
+   "parts": [
+    "2026-12-07/Prep-Rashan_Day_2026-12-07.zip.part00"
+   ],
+   "status": "uploaded",
+   "source": "/home/claude/scratch/cfill/Gap_DAC7_2026-12-07",
+   "uploaded_at": "2026-12-18T01:49+05:30",
+   "members": "members/Prep-Rashan_Day_2026-12-07.zip.json",
+   "n_members": 3
+  }
+ ]
+}
