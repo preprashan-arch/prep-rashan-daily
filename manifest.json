@@ -6209,19 +6209,15 @@
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: Nigeria on the Map\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Nigeria on the Map | 16 December 2026\nThe concept behind the 8 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 7.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS1",
    "next_tag": "Next Question Tests your Knowledge on India–EU Free Trade Agreement at 10 AM",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "65ca8c3d9c0eda18c0cc96edd27e15c1",
-    "why": [
+    "why": [],
+    "checked": "2026-12-17T22:13+05:30",
+    "reviewed": "T5 ROBOTIC false alarm: script \"Chappal Waddi\" is heard \"Chappalwardi\"/\"चप्पलवाड़ी\" at 39.2 s and 69.0 s - the correct name, the model writes the two words as one. Audio identical (PCM md5 667514b1d1) in both files.",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Chappal\" – heard \"chappalwardi\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Niger\" – heard \"nigeria\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Prelims\" – heard \"plains\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-17T22:04+05:30",
-    "names": [
-     "Chappal",
-     "Niger",
-     "Prelims",
-     "Waddi"
     ]
    }
   },
@@ -6412,19 +6408,15 @@
    "next_tag": "Next Question Tests your Knowledge on India–EU Free Trade Agreement at 10 AM",
    "title": "GS-I | Concept – Nigeria on the Map | 16 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "65ca8c3d9c0eda18c0cc96edd27e15c1",
-    "why": [
+    "why": [],
+    "checked": "2026-12-17T22:13+05:30",
+    "reviewed": "T5 ROBOTIC false alarm: script \"Chappal Waddi\" is heard \"Chappalwardi\"/\"चप्पलवाड़ी\" at 39.2 s and 69.0 s - the correct name, the model writes the two words as one. Audio identical (PCM md5 667514b1d1) in both files.",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Chappal\" – heard \"chappalwardi\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Niger\" – heard \"nigeria\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Prelims\" – heard \"plains\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-17T22:04+05:30",
-    "names": [
-     "Chappal",
-     "Niger",
-     "Prelims",
-     "Waddi"
     ]
    }
   },
