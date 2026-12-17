@@ -80,14 +80,16 @@
    "error": null
   },
   "d2-yo-066": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-17T22:06+05:30",
    "id": "nN4I3t7ur60",
    "url": "https://youtu.be/nN4I3t7ur60",
    "uploaded": "2026-12-17T22:06+05:30",
    "thumb": "set",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "ci1712-yo-16": {
    "status": "done",
