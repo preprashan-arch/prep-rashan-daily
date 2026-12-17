@@ -9060,22 +9060,15 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "a616773ccff87bd31ab00a60c76e1862",
-    "why": [
+    "why": [],
+    "checked": "2026-12-17T23:07+05:30",
+    "reviewed": "T5 ROBOTIC false alarm: span 95-170 s heard on its own with large-v3-turbo (hi) gives \"...इंस्ट्रुमेंट अफ एक्सेशन, standstill agreements और मर्जर से यूनियन में लाए\" at 134-137 s - Agreements spoken as written; the full-clip pass heard \"payment\" (Privy purse line) instead. Audio identical (PCM md5 33",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Agreements\" – heard \"payment\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Deputy\" – heard \"death\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Home\" – heard \"former\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-17T22:47+05:30",
-    "names": [
-     "Agreements",
-     "Deputy",
-     "Home",
-     "Instrument",
-     "Minister",
-     "Prime",
-     "Session"
     ]
    }
   },
