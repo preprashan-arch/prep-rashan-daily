@@ -3129,7 +3129,13 @@
    "mains_reel": true,
    "cover": "mains_16_December_2026_am_cover.jpg",
    "ig_cover": true,
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/16_December_2026/mains_16_December_2026_am_cover.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/16_December_2026/mains_16_December_2026_am_cover.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "a7cc418a6ccc19c2871dc1cdb1481159",
+    "why": [],
+    "checked": "2026-12-17T23:31+05:30"
+   }
   },
   {
    "day": 1,
@@ -3240,7 +3246,13 @@
    "mains_reel": true,
    "cover": "mains_16_December_2026_pm_cover.jpg",
    "ig_cover": true,
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/16_December_2026/mains_16_December_2026_pm_cover.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/16_December_2026/mains_16_December_2026_pm_cover.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "aaa989e55ce563625e6928d70c2bb0e1",
+    "why": [],
+    "checked": "2026-12-17T23:31+05:30"
+   }
   },
   {
    "day": 1,
