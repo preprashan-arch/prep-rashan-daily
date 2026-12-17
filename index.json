@@ -14,6 +14,20 @@
    "uploaded_at": "2026-12-18T01:49+05:30",
    "members": "members/Prep-Rashan_Day_2026-12-07.zip.json",
    "n_members": 3
+  },
+  {
+   "date": "2026-12-09",
+   "name": "Prep-Rashan_Day_2026-12-09.zip",
+   "size": 227237,
+   "md5": "5a2535d4ff8c879a91d194aea079a432",
+   "parts": [
+    "2026-12-09/Prep-Rashan_Day_2026-12-09.zip.part00"
+   ],
+   "status": "uploaded",
+   "source": "/home/claude/scratch/cfill/Gap_DAC7_2026-12-09",
+   "uploaded_at": "2026-12-18T01:49+05:30",
+   "members": "members/Prep-Rashan_Day_2026-12-09.zip.json",
+   "n_members": 1
   }
  ]
 }
