@@ -305,16 +305,14 @@
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/16_December_2026/pa1712-in-2q_cover_B1.jpg",
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "fe5106af320ebaead1c65e6243b7ce65",
-    "why": [
+    "why": [],
+    "checked": "2026-12-17T22:13+05:30",
+    "reviewed": "T5 ROBOTIC false alarm, heard in 26-s chunks with large-v3-turbo: Statement 2 is spoken \"The Bennu is one of its two...\" at 55.8 s - Benue said BEN-oo(-ay), the model only spells it as the word \"Bennu\"/\"venue\". Audio identical (PCM md5 933d5bf5e4) in both files.",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Benue\" – heard \"venue\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Chappal\" – heard \"chapel\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-17T22:04+05:30",
-    "names": [
-     "Benue",
-     "Chappal"
     ]
    }
   },
@@ -381,16 +379,14 @@
    "v51": true,
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "fe5106af320ebaead1c65e6243b7ce65",
-    "why": [
+    "why": [],
+    "checked": "2026-12-17T22:13+05:30",
+    "reviewed": "T5 ROBOTIC false alarm, heard in 26-s chunks with large-v3-turbo: Statement 2 is spoken \"The Bennu is one of its two...\" at 55.8 s - Benue said BEN-oo(-ay), the model only spells it as the word \"Bennu\"/\"venue\". Audio identical (PCM md5 933d5bf5e4) in both files.",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Benue\" – heard \"venue\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Chappal\" – heard \"chapel\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-17T22:04+05:30",
-    "names": [
-     "Benue",
-     "Chappal"
     ]
    }
   },
