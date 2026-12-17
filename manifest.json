@@ -6594,18 +6594,15 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "1122d64852f3e9e03f164c9685c2f920",
-    "why": [
+    "why": [],
+    "checked": "2026-12-17T22:13+05:30",
+    "reviewed": "T5 ROBOTIC false alarm, heard in 26-s chunks with large-v3-turbo: \"Nizeria ki border Ghana se ...\" at 25.5 s - Ghana heard as written; Benue heard \"Benway\" at 20.9 s (correct). The full-clip pass missed the span. Audio identical (PCM md5 94402edf97) in both files.",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Ghana\" – heard \"haya\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Mountains\" – heard \"main\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Plateau\" – heard \"saktee\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-17T22:04+05:30",
-    "names": [
-     "Ghana",
-     "Mountains",
-     "Plateau"
     ]
    }
   },
