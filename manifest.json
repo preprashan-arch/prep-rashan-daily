@@ -70,7 +70,18 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/16_December_2026/pa1712-in-1q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "677ab5936fd3a1148768e7d2c1a0689c",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Cauca\" – heard \"caqueta\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-17T21:49+05:30",
+    "names": [
+     "Cauca"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -133,7 +144,18 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "677ab5936fd3a1148768e7d2c1a0689c",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Cauca\" – heard \"caqueta\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-17T21:49+05:30",
+    "names": [
+     "Cauca"
+    ]
+   }
   },
   {
    "day": 1,
@@ -3491,7 +3513,18 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "9adcf65a67274fe96e8e7af82e4c421b",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Cauca\" – heard \"caqueta\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-17T21:49+05:30",
+    "names": [
+     "Cauca"
+    ]
+   }
   },
   {
    "platform": "youtube",
@@ -5490,7 +5523,18 @@
    "cover": "pa1712-in-1a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/16_December_2026/pa1712-in-1a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: Colombia\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Colombia | 16 December 2026\nThe questions went live at 6 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 7:30 AM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS1",
-   "answer": "✅ The Concept: (b) Colombia\n🎯 The UPSC Prep-Check: (a) A-2, B-3, C-1, D-4\n🏆 The UPSC Expert: (c) Only three"
+   "answer": "✅ The Concept: (b) Colombia\n🎯 The UPSC Prep-Check: (a) A-2, B-3, C-1, D-4\n🏆 The UPSC Expert: (c) Only three",
+   "sync": {
+    "result": "FAIL",
+    "md5": "c7541429e793a68504e40b978190ef97",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Caqueta\" – heard \"kaqueta\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-17T21:49+05:30",
+    "names": [
+     "Caqueta"
+    ]
+   }
   },
   {
    "platform": "instagram",
@@ -5542,7 +5586,27 @@
    "cover": "pa1712-in-1c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/16_December_2026/pa1712-in-1c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: Colombia on the Map\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Colombia on the Map | 16 December 2026\nThe concept behind the 6 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 5.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS1",
-   "next_tag": "Next Question Tests your Knowledge on Nigeria at 8 AM"
+   "next_tag": "Next Question Tests your Knowledge on Nigeria at 8 AM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "f0bddd4e470a97c7f8ad504d0e9f0378",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Andean\" – heard \"andes\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Caqueta\" – heard \"caudillera\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Colon\" – heard \"column\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-17T21:49+05:30",
+    "names": [
+     "Andean",
+     "Caqueta",
+     "Colon",
+     "Darien",
+     "Eastern",
+     "Equator",
+     "Meta",
+     "Prelims"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -5666,7 +5730,18 @@
    ],
    "caption": "✅ GS-I MCQ answers explained – all 3 levels: Colombia\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Colombia | 16 December 2026\nThe questions went live at 6 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 7:30 AM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (b) Colombia\n🎯 The UPSC Prep-Check: (a) A-2, B-3, C-1, D-4\n🏆 The UPSC Expert: (c) Only three",
-   "title": "GS-I | MCQs Explained (3 levels) – Colombia | 16 December 2026"
+   "title": "GS-I | MCQs Explained (3 levels) – Colombia | 16 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "c7541429e793a68504e40b978190ef97",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Caqueta\" – heard \"kaqueta\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-17T21:49+05:30",
+    "names": [
+     "Caqueta"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -5717,7 +5792,27 @@
    ],
    "caption": "💡 The concept behind the GS-I MCQ: Colombia on the Map\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Colombia on the Map | 16 December 2026\nThe concept behind the 6 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 5.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Nigeria at 8 AM",
-   "title": "GS-I | Concept – Colombia on the Map | 16 December 2026"
+   "title": "GS-I | Concept – Colombia on the Map | 16 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "f0bddd4e470a97c7f8ad504d0e9f0378",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Andean\" – heard \"andes\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Caqueta\" – heard \"caudillera\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Colon\" – heard \"column\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-17T21:49+05:30",
+    "names": [
+     "Andean",
+     "Caqueta",
+     "Colon",
+     "Darien",
+     "Eastern",
+     "Equator",
+     "Meta",
+     "Prelims"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -5883,7 +5978,18 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "9de02963663772d6f8af7f272fdd1ceb",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Caqueta\" – heard \"kaqueta\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-17T21:49+05:30",
+    "names": [
+     "Caqueta"
+    ]
+   }
   },
   {
    "platform": "youtube",
@@ -5953,7 +6059,27 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "5b93dc5ee672c5f23e3c1bfcf36dc943",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Andean\" – heard \"andes\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Caqueta\" – heard \"caudillera\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Colon\" – heard \"column\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-17T21:49+05:30",
+    "names": [
+     "Andean",
+     "Caqueta",
+     "Colon",
+     "Darien",
+     "Eastern",
+     "Equator",
+     "Meta",
+     "Prelims"
+    ]
+   }
   },
   {
    "platform": "instagram",
