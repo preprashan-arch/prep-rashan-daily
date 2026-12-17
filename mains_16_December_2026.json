@@ -1,0 +1,677 @@
+{
+ "edition": "16 December 2026",
+ "file": "16_December_2026",
+ "date": "17 December 2026",
+ "vote": {
+  "am": "Which question should we decode on YouTube tonight? Comment 1, 2, 3, 4 or 5 👇",
+  "pm": "Which one should we decode tonight at 8:15 PM? Vote 6, 7, 8, 9 or 10 in the comments 👇"
+ },
+ "items": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "topic": "patel",
+   "case": false,
+   "q": "The integration of the princely States after 1947 owed as much to persuasion as to pressure. Discuss, and bring out its lasting legacy for the Indian Union.",
+   "decode": {
+    "directive": "Discuss – weigh both sides of the claim, then bring out the legacy",
+    "demands": [
+     "1. The role of persuasion in the integration",
+     "2. The role of pressure and firmness",
+     "3. The lasting legacy for the Union"
+    ],
+    "limiters": "Post-independence consolidation; the princely States; hidden demand – why the balance of the two mattered",
+    "skeleton": "Intro: the problem in 1947 → Body: (a) persuasion (b) pressure (c) legacy → Conclusion: unity with consent"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "When British paramountcy lapsed in 1947, over 560 princely States were legally free to choose their future. Their integration into the Union, led by Sardar Patel as Home Minister with V. P. Menon, was among the hardest tasks of the new State."
+    ],
+    [
+     "Persuasion",
+     "• Rulers were asked to accede only on defence, external affairs and communications, through the Instrument of Accession.\n• Standstill Agreements kept existing arrangements running while talks went on.\n• Rulers were offered privy purses, titles and a dignified place, appealing to their patriotism.\n• Most States joined before 15 August 1947 through talks alone."
+    ],
+    [
+     "Pressure",
+     "• Where talks failed, firmness followed: police action in Hyderabad in 1948, and a plebiscite in Junagadh after its ruler fled.\n• Popular movements inside the States added pressure from below.\n• Later merger pacts folded small States into larger units."
+    ],
+    [
+     "Lasting legacy",
+     "• A single political and administrative map, the base for later reorganisation of States.\n• An all-India administrative frame, with the All India Services as the 'steel frame'.\n• A model of federal unity that combined negotiation with the firm authority of the Union."
+    ],
+    [
+     "Conclusion",
+     "Persuasion did most of the work and firmness was used sparingly. That balance gave the Union both territorial unity and a measure of consent, which is why it is remembered as a feat of statesmanship."
+    ]
+   ],
+   "check": [
+    "All three demands – persuasion, pressure, legacy",
+    "Correct tools: Instrument of Accession, Standstill Agreements, privy purses",
+    "Examples: Hyderabad, Junagadh",
+    "Balanced conclusion – neither side overstated"
+   ],
+   "word_count": 213,
+   "narr": {
+    "q": "पहला question, GS paper एक से, पंद्रह marks का, दो सौ पचास words. The integration of the princely States after 1947 owed as much to persuasion as to pressure. Discuss, and bring out its lasting legacy for the Indian Union.",
+    "decode": "इस question को decode करते हैं। Directive है discuss, यानी दोनों पहलू तौलना, और फिर legacy बताना। तीन demands हैं, पहली, persuasion की भूमिका, दूसरी, pressure और firmness की भूमिका, और तीसरी, Union के लिए इसकी लंबी legacy। Hidden demand है कि दोनों का balance क्यों ज़रूरी था।",
+    "a": [
+     "Introduction में कहिए कि उन्नीस सौ सैंतालीस में British paramountcy ख़त्म हुई तो पाँच सौ साठ से ज़्यादा princely States अपना future चुनने के लिए legally free थे, और Home Minister सरदार पटेल ने वी पी मेनन के साथ इनका integration किया, जो नए State का सबसे मुश्किल काम था।",
+     "पहली sub heading, persuasion। Rulers से Instrument of Accession के ज़रिए सिर्फ़ defence, external affairs और communications पर accede करने को कहा गया। Standstill Agreements से बातचीत के दौरान पुराने arrangements चलते रहे। Privy purses, titles और सम्मान की जगह दी गई, और ज़्यादातर States पंद्रह August से पहले सिर्फ़ बातचीत से जुड़ गए।",
+     "दूसरी sub heading, pressure। जहाँ बात नहीं बनी, वहाँ firmness आई, जैसे उन्नीस सौ अड़तालीस में Hyderabad में police action, और Junagadh में ruler के भागने के बाद plebiscite। States के अंदर के जन आंदोलनों ने नीचे से दबाव बनाया, और बाद में merger pacts से छोटे States बड़ी units में मिले।",
+     "तीसरी sub heading, legacy। एक political और administrative map बना, जो बाद में States के reorganisation का base बना। All India Services, यानी steel frame, के साथ all India administrative ढाँचा बना। और negotiation और Union की firm authority को जोड़ने वाला federal unity का model मिला।",
+     "Conclusion में कहिए कि ज़्यादातर काम persuasion ने किया और firmness कम इस्तेमाल हुई, इसी balance ने territorial unity के साथ consent भी दिया, इसलिए इसे statesmanship की मिसाल माना जाता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands आईं या नहीं, Instrument of Accession, Standstill Agreements और privy purses जैसे tools सही हैं या नहीं, Hyderabad और Junagadh के examples हैं या नहीं, और conclusion balanced है या नहीं।"
+   }
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "topic": "nigeria",
+   "case": false,
+   "q": "Why do the plateaus and savanna belts of tropical Africa often turn into zones of conflict between herders and farmers? Explain with suitable examples.",
+   "decode": {
+    "directive": "Explain – give the reasons clearly, with examples",
+    "demands": [
+     "1. The physical and climatic reasons",
+     "2. The human and social reasons, with examples"
+    ],
+    "limiters": "Tropical Africa; plateaus and savanna belts; hidden demand – the link between climate stress and land use",
+    "skeleton": "Intro: the belt between desert and forest → Body: (a) physical causes (b) human causes with examples → Conclusion: shared land use"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Between the dry Sahel and the humid forests of West Africa lies a belt of savanna and plateaus. It is good both for grazing and for farming, so herders and farmers compete for the same land and water."
+    ],
+    [
+     "Physical and climatic reasons",
+     "• A long dry season pushes herders south in search of pasture and water.\n• Desertification and erratic rain in the Sahel shrink grazing land further north.\n• Plateaus with broad valleys hold the fertile, well-watered patches both groups want."
+    ],
+    [
+     "Human and social reasons",
+     "• Farms spread onto old cattle routes as population grows.\n• Land rights are often customary and unclear, so disputes have no quick settlement.\n• Differences of ethnicity and religion turn land quarrels into group violence, as in Nigeria's central Plateau State, where recent attacks killed 80 people."
+    ],
+    [
+     "Conclusion",
+     "The conflict is rooted in geography but driven by policy gaps. Mapped grazing routes, secure land titles and local peace committees can turn competition into shared use."
+    ]
+   ],
+   "check": [
+    "Both demands – physical and human causes",
+    "Correct location: the belt between the Sahel and the forests",
+    "A relevant example",
+    "A short, practical way forward"
+   ],
+   "word_count": 157,
+   "narr": {
+    "q": "दूसरा question, GS paper एक से, दस marks का, एक सौ पचास words. Why do the plateaus and savanna belts of tropical Africa often turn into zones of conflict between herders and farmers? Explain with suitable examples.",
+    "decode": "इस question को decode करते हैं। Directive है explain, यानी कारण साफ़ बताना, examples के साथ। दो demands हैं, पहली, physical और climate से जुड़े कारण, और दूसरी, human और social कारण, examples के साथ। Hidden demand है climate stress और land use का रिश्ता।",
+    "a": [
+     "Introduction में कहिए कि सूखे Sahel और West Africa के humid forests के बीच savanna और plateaus की एक पट्टी है, जो चराई और खेती, दोनों के लिए अच्छी है, इसलिए herders और farmers एक ही ज़मीन और पानी के लिए होड़ करते हैं।",
+     "पहली demand, physical कारण। लंबा dry season herders को चारे और पानी की तलाश में दक्षिण की ओर धकेलता है। Sahel में desertification और बेतरतीब बारिश से उत्तर में चराई की ज़मीन घटती है। और चौड़ी valleys वाले plateaus पर ही उपजाऊ और पानी वाले हिस्से हैं, जो दोनों को चाहिए।",
+     "दूसरी demand, human कारण। आबादी बढ़ने से खेत पुराने cattle routes तक फैल गए हैं। Land rights अक्सर customary और साफ़ नहीं होते, इसलिए झगड़े जल्दी नहीं सुलझते। और ethnicity और religion के फ़र्क ज़मीन के झगड़े को group violence में बदल देते हैं, जैसे Nigeria के बीच के Plateau State में, जहाँ हाल के हमलों में अस्सी लोग मारे गए।",
+     "Conclusion में कहिए कि conflict की जड़ geography में है, पर उसे policy की कमियाँ हवा देती हैं, और तय grazing routes, पक्के land titles और local peace committees, होड़ को साझा इस्तेमाल में बदल सकते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Physical और human, दोनों कारण आए या नहीं, Sahel और forests के बीच की पट्टी सही बताई या नहीं, example है या नहीं, और आगे का रास्ता छोटा और practical है या नहीं।"
+   }
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "eufta",
+   "case": false,
+   "q": "How far can deep trade agreements with like-minded partners strengthen India's strategic autonomy in a fragmented global economy? Analyse in the context of India's free trade agreement with the European Union.",
+   "decode": {
+    "directive": "How far / Analyse – judge the extent, break the issue into parts and weigh them",
+    "demands": [
+     "1. How such agreements strengthen strategic autonomy",
+     "2. Their limits and the hurdles that remain",
+     "3. A judgement on the extent"
+    ],
+    "limiters": "India–EU agreement; a fragmented global economy; hidden demand – autonomy means choices, not just more trade",
+    "skeleton": "Intro: the deal and the context → Body: (a) gains for autonomy (b) limits and hurdles → Conclusion: a reasoned judgement"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "India and the European Union are set to sign a free trade agreement, the largest bilateral deal for both, covering about €180 billion of trade a year. It comes as export controls and unpredictable tariffs make the world economy more fragmented."
+    ],
+    [
+     "How it strengthens autonomy",
+     "• Diversification: a large, rules-based market reduces dependence on any single partner.\n• Technology: a reformed Trade and Technology Council on AI, quantum and semiconductors, and India's entry into Horizon Europe, widen access to research.\n• Supply chains: closer links in clean energy and defence industry build resilient value chains.\n• Both sides seek a multipolar order, which leaves India more room for manoeuvre."
+    ],
+    [
+     "Limits and hurdles",
+     "• The EU's carbon border tax (CBAM) and trade defence tools may hurt Indian exporters.\n• The deal needs the European Parliament's approval; entry into force is hoped for by mid-2027.\n• No security of information agreement yet, an investment protection pact still pending, and differences over Russia."
+    ],
+    [
+     "Way forward",
+     "• Prepare exporters for carbon reporting and standards.\n• Conclude the investment and information-security pacts.\n• Keep parallel deals with other partners so that no single partner sets India's choices."
+    ],
+    [
+     "Conclusion",
+     "Deep agreements widen India's options and so support strategic autonomy, but only to the extent that India stays competitive and keeps diversifying. The deal is a strong step, not a guarantee."
+    ]
+   ],
+   "check": [
+    "A clear judgement on 'how far'",
+    "Gains and limits both covered",
+    "Specific evidence: €180 billion, TTC, Horizon Europe, CBAM",
+    "Practical way forward and balanced conclusion"
+   ],
+   "word_count": 215,
+   "narr": {
+    "q": "तीसरा question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. How far can deep trade agreements with like-minded partners strengthen India's strategic autonomy in a fragmented global economy? Analyse in the context of India's free trade agreement with the European Union.",
+    "decode": "इस question को decode करते हैं। Directive है how far और analyse, यानी हद बताना, issue को हिस्सों में तोड़कर तौलना। तीन demands हैं, पहली, ऐसे agreements strategic autonomy कैसे बढ़ाते हैं, दूसरी, उनकी limits और बचे हुए hurdles, और तीसरी, कितनी हद तक, इस पर judgement। Hidden demand है कि autonomy का मतलब ज़्यादा choices है, सिर्फ़ ज़्यादा trade नहीं।",
+    "a": [
+     "Introduction में कहिए कि India और European Union एक free trade agreement sign करने वाले हैं, जो दोनों की सबसे बड़ी bilateral deal है और साल में लगभग एक सौ अस्सी billion euro के trade को cover करती है, और ये ऐसे समय आ रही है जब export controls और अनिश्चित tariffs world economy को बाँट रहे हैं।",
+     "पहली sub heading, autonomy कैसे बढ़ती है। एक बड़ा, rules based market किसी एक partner पर dependence घटाता है। Reformed Trade and Technology Council, AI, quantum और semiconductors पर, और Horizon Europe में India का जुड़ना, research तक पहुँच बढ़ाता है। Clean energy और defence industry में मज़बूत supply chains बनती हैं, और multipolar order की चाह India को ज़्यादा जगह देती है।",
+     "दूसरी sub heading, limits। EU का carbon border tax, यानी CBAM, और trade defence tools Indian exporters को नुकसान पहुँचा सकते हैं। Deal को European Parliament का approval चाहिए, और mid दो हज़ार सत्ताईस तक लागू होने की उम्मीद है। Security of information agreement अभी नहीं है, investment protection pact बाक़ी है, और Russia पर मतभेद हैं।",
+     "तीसरी sub heading, way forward। Exporters को carbon reporting और standards के लिए तैयार कीजिए, investment और information security pacts पूरे कीजिए, और दूसरे partners के साथ भी deals रखिए, ताकि कोई एक partner India के choices तय न करे।",
+     "Conclusion में judgement दीजिए। ऐसे agreements India के options बढ़ाकर strategic autonomy को सहारा देते हैं, पर उतनी ही हद तक, जितना India competitive रहे और diversify करता रहे। ये deal एक मज़बूत कदम है, guarantee नहीं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। How far पर साफ़ judgement है या नहीं, gains और limits दोनों आए या नहीं, एक सौ अस्सी billion euro, TTC, Horizon Europe और CBAM जैसे evidence हैं या नहीं, और way forward और conclusion balanced हैं या नहीं।"
+   }
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "childclimate",
+   "case": false,
+   "q": "Children bear the heaviest burden of climate change but have the least say in climate policy. In this light, examine how the constitutional framework in India can secure intergenerational equity.",
+   "decode": {
+    "directive": "Examine – look closely at the framework and how it can be used",
+    "demands": [
+     "1. How children bear the burden (the statement)",
+     "2. How the constitutional framework can secure intergenerational equity"
+    ],
+    "limiters": "Children; climate policy; the Indian Constitution; hidden demand – rights must be turned into policy",
+    "skeleton": "Intro: the burden → Body: (a) constitutional base (b) turning it into policy → Conclusion: children in climate planning"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Heat, pollution and disasters harm children's health, nutrition and learning more than adults'. In India, children's median exposure to fine particles is 63.4 µg/m³ against a national standard of 40, yet children have no voice in climate decisions."
+    ],
+    [
+     "The constitutional base",
+     "• Article 21: the right to life has been read to include a clean and healthy environment.\n• Article 48A: a Directive Principle that asks the State to protect and improve the environment.\n• Article 51A(g): a Fundamental Duty of every citizen to safeguard nature.\n• Read together, they support intergenerational equity: the present must not use up what the future needs."
+    ],
+    [
+     "Turning it into policy",
+     "• A climate law with child-specific provisions, and child-responsive budgets.\n• Heat-safe schools and childcare centres, and faster spread of clean cooking fuel.\n• A role for children's voices in climate planning, as the human rights commission has urged."
+    ],
+    [
+     "Conclusion",
+     "The Constitution already gives the tools. Making children a named priority in climate laws and budgets would turn intergenerational equity from a principle into practice."
+    ]
+   ],
+   "check": [
+    "Both demands – the burden and the framework",
+    "Correct Articles: 21, 48A, 51A(g)",
+    "Data used correctly",
+    "Specific policy steps, not slogans"
+   ],
+   "word_count": 168,
+   "narr": {
+    "q": "चौथा question, GS paper दो से, दस marks का, एक सौ पचास words. Children bear the heaviest burden of climate change but have the least say in climate policy. In this light, examine how the constitutional framework in India can secure intergenerational equity.",
+    "decode": "इस question को decode करते हैं। Directive है examine। दो demands हैं, पहली, बच्चे climate change का बोझ कैसे उठाते हैं, और दूसरी, India का constitutional framework intergenerational equity को कैसे पक्का कर सकता है। Hidden demand है कि rights को policy में बदलना होगा।",
+    "a": [
+     "Introduction में कहिए कि heat, pollution और disasters, बड़ों से ज़्यादा बच्चों की health, nutrition और पढ़ाई को चोट पहुँचाते हैं। India में बच्चों का median PM two point five exposure तिरसठ point चार है, जबकि national standard चालीस है, फिर भी climate decisions में बच्चों की कोई आवाज़ नहीं।",
+     "पहली sub heading, constitutional base। Article इक्कीस, right to life में clean और healthy environment भी पढ़ा गया है। Article अड़तालीस A, State environment को protect और improve करेगा। Article इक्यावन A g, हर नागरिक का प्रकृति को बचाने का duty। तीनों मिलकर intergenerational equity को सहारा देते हैं, यानी आज की पीढ़ी कल की ज़रूरत ख़त्म न करे।",
+     "दूसरी sub heading, policy में बदलना। बच्चों के लिए ख़ास provisions वाला climate law, और child responsive budgets। Heat safe schools और childcare centres, और clean cooking fuel तेज़ी से। और climate planning में बच्चों की आवाज़, जैसा human rights commission ने कहा है।",
+     "Conclusion में कहिए कि Constitution में tools पहले से हैं, और climate laws और budgets में बच्चों को named priority बनाने से intergenerational equity, principle से practice बनेगी।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands आईं या नहीं, Articles इक्कीस, अड़तालीस A और इक्यावन A g सही हैं या नहीं, data सही है या नहीं, और policy steps ठोस हैं या नहीं।"
+   }
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "edrt",
+   "case": false,
+   "q": "Specialised tribunals were set up to deliver quick justice, yet many now carry heavy backlogs. Examine with reference to Debts Recovery Tribunals, and suggest how technology can help.",
+   "decode": {
+    "directive": "Examine, then suggest",
+    "demands": [
+     "1. Why the tribunals were set up and why backlogs persist",
+     "2. How technology can help"
+    ],
+    "limiters": "Debts Recovery Tribunals; hidden demand – technology alone is not enough",
+    "skeleton": "Intro: purpose of DRTs → Body: (a) the backlog problem (b) role of technology → Conclusion: tech plus capacity"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Debts Recovery Tribunals came into being through the Recovery of Debts and Bankruptcy Act, 1993, so that banks could recover large dues without the delays of civil courts. Today 39 DRTs and 5 appellate tribunals hear such cases."
+    ],
+    [
+     "Why backlogs persist",
+     "• Vacancies of presiding officers and limited staff slow hearings.\n• Repeated adjournments and appeals stretch cases for years.\n• Cases under the SARFAESI Act, 2002 add to the load.\n• Paper-based work makes filing, records and tracking slow."
+    ],
+    [
+     "How technology helps",
+     "• The upgraded e-DRT 2.0 platform allows online filing, online inspection of records and management reports.\n• Digital records cut manual work and make tracking of each case transparent.\n• Data on pending cases helps to spot bottlenecks and plan benches."
+    ],
+    [
+     "Conclusion",
+     "Technology can speed up the process, but faster recovery also needs timely appointments, limits on adjournments and steady staff. Together they can restore the purpose of these tribunals."
+    ]
+   ],
+   "check": [
+    "Both demands – the backlog and the role of technology",
+    "Correct base: RDB Act 1993, 39 DRTs, 5 DRATs",
+    "Balance – technology plus capacity",
+    "Specific suggestions"
+   ],
+   "word_count": 147,
+   "narr": {
+    "q": "पाँचवाँ question, GS paper दो से, दस marks का, एक सौ पचास words. Specialised tribunals were set up to deliver quick justice, yet many now carry heavy backlogs. Examine with reference to Debts Recovery Tribunals, and suggest how technology can help.",
+    "decode": "इस question को decode करते हैं। Directive है examine और फिर suggest। दो demands हैं, पहली, tribunals क्यों बने और backlog क्यों बना रहता है, और दूसरी, technology कैसे मदद कर सकती है। Hidden demand है कि सिर्फ़ technology काफ़ी नहीं।",
+    "a": [
+     "Introduction में कहिए कि Debts Recovery Tribunals, उन्नीस सौ तिरानवे के Recovery of Debts and Bankruptcy Act के तहत बने, ताकि banks civil courts की देरी के बिना बड़े बकाया वसूल सकें, और आज उनतालीस DRTs और पाँच appellate tribunals ऐसे cases सुनते हैं।",
+     "पहली sub heading, backlog क्यों। Presiding officers के खाली पद और कम staff से सुनवाई धीमी होती है। बार बार adjournments और appeals cases को सालों खींचते हैं। SARFAESI Act के cases भी load बढ़ाते हैं, और paper पर काम होने से filing, records और tracking धीमे हैं।",
+     "दूसरी sub heading, technology कैसे मदद करती है। नया e DRT two point zero platform, online filing, records की online inspection और management reports देता है। Digital records से manual काम घटता है और हर case की tracking transparent होती है, और pending cases का data bottlenecks पहचानकर benches की planning में मदद करता है।",
+     "Conclusion में कहिए कि technology process तेज़ कर सकती है, पर जल्दी recovery के लिए समय पर appointments, adjournments पर सीमा और स्थिर staff भी चाहिए, तभी इन tribunals का मक़सद पूरा होगा।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Backlog और technology, दोनों demands आईं या नहीं, उन्नीस सौ तिरानवे का Act, उनतालीस DRTs और पाँच DRATs सही हैं या नहीं, technology और capacity का balance है या नहीं, और suggestions ठोस हैं या नहीं।"
+   }
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "usbta",
+   "case": false,
+   "q": "The interim trade agreement between India and the United States promises predictability rather than cheaper market access. Critically examine, and suggest how India can protect its sensitive sectors while expanding exports.",
+   "decode": {
+    "directive": "Critically examine – test the claim from both sides, then suggest",
+    "demands": [
+     "1. Gains of the interim agreement",
+     "2. Its limits – why access is not cheaper",
+     "3. Measures to protect sensitive sectors and grow exports"
+    ],
+    "limiters": "India–US interim agreement; tariffs; hidden demand – certainty itself has economic value",
+    "skeleton": "Intro: what was agreed → Body: (a) gains (b) limits (c) measures → Conclusion: certainty as a base, not the goal"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "India and the United States say talks on an interim trade agreement are substantially concluded, though it is not yet signed. The proposed additional US tariff is 17%, below the 25% that was threatened but above the 10% now in force."
+    ],
+    [
+     "Gains",
+     "• Certainty: a fixed rate ends the swings of recent years, such as the 50% tariff of August 2025, and helps exporters plan.\n• Labour-intensive sectors gain: textiles and apparel, about $10 billion, and leather, footwear, gems, toys and handicrafts, about $30 billion.\n• It keeps alive the target of $500 billion of trade by 2030."
+    ],
+    [
+     "Limits",
+     "• 17% is seven points above today's 10%, so access is more certain but not cheaper.\n• The US takes about a fifth of India's goods exports, which makes India exposed.\n• Services trade, close to $90 billion out of a total $240 billion in 2025, and visa issues are still unsettled."
+    ],
+    [
+     "Measures",
+     "• Keep the safeguards for dairy, meat, poultry, maize, millets and GM foods, which protect small farmers.\n• Correct inverted duties and cut input tariffs to make exporters competitive.\n• Seek binding schedules and dispute settlement against sudden tariff moves.\n• Diversify through deals with the EU, the UK, EFTA and others, while backing the WTO."
+    ],
+    [
+     "Conclusion",
+     "Predictability is valuable in an uncertain world, but it is a base, not the goal. Real gains will come from India's own competitiveness and a wider spread of markets."
+    ]
+   ],
+   "check": [
+    "All three demands answered",
+    "Correct figures: 17%, 10%, 25%, $240 billion, $500 billion target",
+    "Both sides – gains and limits – with a judgement",
+    "Practical measures for sensitive sectors"
+   ],
+   "word_count": 229,
+   "narr": {
+    "q": "छठा question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. The interim trade agreement between India and the United States promises predictability rather than cheaper market access. Critically examine, and suggest how India can protect its sensitive sectors while expanding exports.",
+    "decode": "इस question को decode करते हैं। Directive है critically examine, यानी दावे को दोनों तरफ़ से परखना, और फिर suggest करना। तीन demands हैं, पहली, interim agreement के फ़ायदे, दूसरी, इसकी limits, यानी access सस्ता क्यों नहीं, और तीसरी, sensitive sectors को बचाते हुए exports बढ़ाने के उपाय। Hidden demand है कि certainty की भी economic value होती है।",
+    "a": [
+     "Introduction में कहिए कि India और United States के मुताबिक़ interim trade agreement की बातचीत substantially पूरी हो गई है, पर अभी sign नहीं हुआ। प्रस्तावित additional US tariff सत्रह percent है, जो धमकी वाले पच्चीस percent से कम, पर अभी लागू दस percent से ज़्यादा है।",
+     "पहली sub heading, फ़ायदे। तय rate से पिछले सालों की उठा पटक ख़त्म होती है, जैसे August दो हज़ार पच्चीस का पचास percent tariff, और exporters plan कर पाते हैं। Labour intensive sectors को फ़ायदा है, textiles और apparel में लगभग दस billion dollar, और leather, footwear, gems, toys और handicrafts में लगभग तीस billion dollar। और दो हज़ार तीस तक पाँच सौ billion dollar trade का target बना रहता है।",
+     "दूसरी sub heading, limits। सत्रह percent आज के दस percent से सात points ज़्यादा है, यानी access पक्का है पर सस्ता नहीं। US, India के goods exports का लगभग पाँचवाँ हिस्सा लेता है, इसलिए India exposed है। और services, यानी दो हज़ार पच्चीस के दो सौ चालीस billion dollar trade में से लगभग नब्बे billion, और visas के मुद्दे अभी खुले हैं।",
+     "तीसरी sub heading, measures। Dairy, meat, poultry, maize, millets और GM foods के safeguards बनाए रखिए, जो छोटे farmers को बचाते हैं। Inverted duties ठीक कीजिए और input tariffs घटाइए। अचानक tariff बदलाव के ख़िलाफ़ binding schedules और dispute settlement माँगिए। और EU, UK, EFTA और दूसरे partners से deals करते हुए WTO का साथ दीजिए।",
+     "Conclusion में कहिए कि अनिश्चित दुनिया में predictability क़ीमती है, पर ये base है, goal नहीं, असली फ़ायदा India की अपनी competitiveness और ज़्यादा markets से आएगा।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands आईं या नहीं, सत्रह, दस और पच्चीस percent और दो सौ चालीस और पाँच सौ billion dollar जैसे figures सही हैं या नहीं, gains और limits दोनों के साथ judgement है या नहीं, और sensitive sectors के लिए measures practical हैं या नहीं।"
+   }
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "azure",
+   "case": false,
+   "q": "What is concentration risk in cloud computing? Examine how far India's framework for critical information infrastructure addresses it, and suggest measures for digital resilience.",
+   "decode": {
+    "directive": "What is + Examine + suggest – define, test the framework, then give measures",
+    "demands": [
+     "1. Meaning of concentration risk in cloud computing",
+     "2. How far the present framework addresses it",
+     "3. Measures for digital resilience"
+    ],
+    "limiters": "Cloud computing; critical information infrastructure in India; hidden demand – private systems that serve the public",
+    "skeleton": "Intro: definition + recent outage → Body: (a) the risk (b) the framework and its gaps (c) measures → Conclusion: resilience by design"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Concentration risk arises when many essential services depend on a few cloud providers, so one failure stops them all together. Global cloud computing rests largely on three firms, and a recent outage at one of them grounded hundreds of flights in India."
+    ],
+    [
+     "The risk shown",
+     "• On 14 December 2026 one airline cancelled 287 of its 2,253 flights, hitting 51,264 passengers.\n• Reservation and departure control systems failed together because they shared one provider.\n• The same pattern can affect banking, payments, health and government services."
+    ],
+    [
+     "How far the framework addresses it",
+     "• Section 70 of the IT Act, 2000 lets the Government declare protected systems, such as air traffic management and railway reservation.\n• Airline booking and departure systems are not covered, though they serve the public.\n• The aviation regulator's call of 10 December 2026 for backup IT systems was only advice, not a binding rule."
+    ],
+    [
+     "Measures",
+     "• Make backups binding for essential sectors, with audited multi-cloud or in-house backup systems.\n• Bring large cloud providers under direct oversight, as financial institutions are.\n• Widen the list of protected systems, and run regular outage drills.\n• Build public computing capacity, such as a proposed national computing corporation, for the base layer."
+    ],
+    [
+     "Conclusion",
+     "Cloud brings scale and efficiency, but resilience must be designed in. Binding backups, wider protection and shared public capacity can keep one fault from stalling the economy."
+    ]
+   ],
+   "check": [
+    "All three demands – definition, framework, measures",
+    "Correct law: Section 70 of the IT Act, 2000",
+    "Evidence from the recent outage",
+    "Specific, sector-wise measures"
+   ],
+   "word_count": 222,
+   "narr": {
+    "q": "सातवाँ question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. What is concentration risk in cloud computing? Examine how far India's framework for critical information infrastructure addresses it, and suggest measures for digital resilience.",
+    "decode": "इस question को decode करते हैं। Directive है what is, examine और suggest, यानी definition, framework की परख, और फिर measures। तीन demands हैं, पहली, cloud computing में concentration risk का मतलब, दूसरी, मौजूदा framework इसे कितना संभालता है, और तीसरी, digital resilience के उपाय। Hidden demand है वो private systems जो public की सेवा करते हैं।",
+    "a": [
+     "Introduction में definition दीजिए। Concentration risk तब होता है जब बहुत सी ज़रूरी services कुछ ही cloud providers पर टिकी हों, और एक की गड़बड़ी सबको एक साथ रोक दे। दुनिया का cloud computing ज़्यादातर तीन firms पर टिका है, और हाल में उनमें से एक के outage ने India में सैकड़ों flights रोक दीं।",
+     "पहली sub heading, risk कैसे दिखा। चौदह December दो हज़ार छब्बीस को एक airline ने अपनी दो हज़ार दो सौ तिरपन में से दो सौ सत्तासी flights cancel कीं, और इक्यावन हज़ार दो सौ चौंसठ passengers पर असर पड़ा। Reservation और departure control systems एक साथ रुके, क्योंकि provider एक था। यही banking, payments, health और सरकारी services में भी हो सकता है।",
+     "दूसरी sub heading, framework कितना संभालता है। IT Act के Section सत्तर से सरकार protected systems घोषित कर सकती है, जैसे air traffic management और railway reservation। पर airline booking और departure systems इसमें नहीं हैं, जबकि वे public की सेवा करते हैं। और दस December को aviation regulator की backup IT systems वाली बात सिर्फ़ advice थी, binding rule नहीं।",
+     "तीसरी sub heading, measures। ज़रूरी sectors के लिए backups binding कीजिए, audited multi cloud या अपने backup systems के साथ। बड़े cloud providers को financial institutions की तरह सीधी निगरानी में लाइए। Protected systems की list बढ़ाइए और नियमित outage drills कीजिए। और base layer के लिए public computing capacity बनाइए, जैसे प्रस्तावित national computing corporation।",
+     "Conclusion में कहिए कि cloud से scale और efficiency आती है, पर resilience design में होनी चाहिए, और binding backups, wider protection और साझा public capacity, एक गड़बड़ी को पूरी economy रोकने से बचा सकते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Definition, framework और measures, तीनों आए या नहीं, IT Act का Section सत्तर सही है या नहीं, हाल के outage का evidence है या नहीं, और measures sector के हिसाब से ठोस हैं या नहीं।"
+   }
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "aadhaarpqc",
+   "case": false,
+   "q": "What is post-quantum cryptography? Explain why digital public infrastructure such as Aadhaar must prepare for quantum threats well before large quantum computers exist.",
+   "decode": {
+    "directive": "What is + Explain – define, then give the reasons",
+    "demands": [
+     "1. Meaning of post-quantum cryptography",
+     "2. Why preparation must start now"
+    ],
+    "limiters": "Digital public infrastructure; Aadhaar; hidden demand – data stolen today can be read later",
+    "skeleton": "Intro: definition → Body: (a) the threat (b) why act now + India's steps → Conclusion: crypto-agility"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Post-quantum cryptography means encryption methods that stay secure against both ordinary and quantum computers. They rest on hard mathematical problems and run on today's computers, without any quantum hardware."
+    ],
+    [
+     "The threat",
+     "• Large quantum computers could one day break today's public-key methods such as RSA and elliptic-curve encryption.\n• Identity, welfare and payment systems depend on that encryption for trust."
+    ],
+    [
+     "Why act now",
+     "• Data captured today can be stored and decrypted later, once quantum machines mature.\n• Migrating large systems takes years, so it must begin early.\n• The identity authority has asked agencies to adopt ML-KEM key exchange over TLS 1.3 by 15 January 2027, a preventive step, since Aadhaar encryption has not been broken.\n• This fits the National Quantum Mission and a time-bound migration advised by the national cyber agency."
+    ],
+    [
+     "Conclusion",
+     "Changing the locks before the thieves get new tools is the right course. Crypto-agility, the ability to switch algorithms quickly, should become a standard for all digital public infrastructure."
+    ]
+   ],
+   "check": [
+    "Both demands – definition and reasons",
+    "The 'store now, decrypt later' idea",
+    "Correct facts: ML-KEM, TLS 1.3, 15 January 2027",
+    "A forward-looking conclusion"
+   ],
+   "word_count": 159,
+   "narr": {
+    "q": "आठवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. What is post-quantum cryptography? Explain why digital public infrastructure such as Aadhaar must prepare for quantum threats well before large quantum computers exist.",
+    "decode": "इस question को decode करते हैं। Directive है what is और explain, यानी definition और फिर कारण। दो demands हैं, पहली, post quantum cryptography का मतलब, और दूसरी, तैयारी अभी से क्यों। Hidden demand है कि आज चुराया गया data बाद में पढ़ा जा सकता है।",
+    "a": [
+     "Introduction में कहिए कि post quantum cryptography, ऐसे encryption methods हैं जो ordinary और quantum, दोनों computers के सामने safe रहें, ये कठिन mathematical problems पर टिके हैं और आज के computers पर ही चलते हैं, किसी quantum hardware के बिना।",
+     "पहली sub heading, ख़तरा। बड़े quantum computers किसी दिन RSA और elliptic curve जैसे आज के public key methods तोड़ सकते हैं, और identity, welfare और payment systems का भरोसा इसी encryption पर टिका है।",
+     "दूसरी sub heading, अभी क्यों। आज पकड़ा गया data store करके बाद में, quantum machines आने पर, decrypt किया जा सकता है। बड़े systems बदलने में सालों लगते हैं। इसलिए identity authority ने agencies से पंद्रह January दो हज़ार सत्ताईस तक TLS one point three पर ML KEM key exchange अपनाने को कहा है, जो एक preventive कदम है, क्योंकि आधार का encryption टूटा नहीं है। ये National Quantum Mission और national cyber agency की time bound migration वाली सलाह से मेल खाता है।",
+     "Conclusion में कहिए कि चोरों के नए tools आने से पहले ताले बदलना सही रास्ता है, और crypto agility, यानी algorithms जल्दी बदल पाने की क्षमता, हर digital public infrastructure का standard बननी चाहिए।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Definition और कारण, दोनों आए या नहीं, store now decrypt later का idea है या नहीं, ML KEM, TLS one point three और पंद्रह January जैसे facts सही हैं या नहीं, और conclusion आगे की सोच वाला है या नहीं।"
+   }
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "topic": "ethics",
+   "case": false,
+   "q": "Firmness without fairness turns into coercion, and fairness without firmness turns into weakness. Explain this statement in the context of public administration, with suitable examples.",
+   "decode": {
+    "directive": "Explain – make the meaning clear, with examples",
+    "demands": [
+     "1. Meaning of the two halves of the statement",
+     "2. Their application in public administration, with examples"
+    ],
+    "limiters": "Public administration; hidden demand – how a civil servant holds both together",
+    "skeleton": "Intro: the two values → Body: (a) firmness without fairness (b) fairness without firmness (c) the balance, examples → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Firmness is the resolve to enforce rules and decisions; fairness is impartial and just treatment of all. Good administration needs both at once."
+    ],
+    [
+     "Firmness without fairness",
+     "• Rules enforced without listening or proportion become oppression, as in a harsh demolition drive with no notice."
+    ],
+    [
+     "Fairness without firmness",
+     "• Kindness without resolve lets rule-breakers go free and hurts the honest, as when encroachments are ignored out of sympathy."
+    ],
+    [
+     "Holding both",
+     "• Hear every side, give reasons, act within the law, and then implement without wavering.\n• A district officer who enforces a ban on single-use plastic after giving traders time and alternatives shows both values together.\n• The integration of the princely States is an example: patient talks with rulers, and firmness only where talks failed."
+    ],
+    [
+     "Conclusion",
+     "Fair process earns legitimacy and firm action delivers results. A civil servant who combines the two wins both trust and compliance."
+    ]
+   ],
+   "check": [
+    "Both halves explained",
+    "Relevant administrative examples",
+    "The balance shown, not just stated",
+    "Short, value-based conclusion"
+   ],
+   "word_count": 143,
+   "narr": {
+    "q": "नौवाँ question, GS paper चार से, दस marks का, एक सौ पचास words. Firmness without fairness turns into coercion, and fairness without firmness turns into weakness. Explain this statement in the context of public administration, with suitable examples.",
+    "decode": "इस question को decode करते हैं। Directive है explain, examples के साथ। दो demands हैं, पहली, statement के दोनों हिस्सों का मतलब, और दूसरी, public administration में इनका इस्तेमाल, examples के साथ। Hidden demand है कि एक civil servant दोनों को साथ कैसे रखे।",
+    "a": [
+     "Introduction में कहिए कि firmness, rules और decisions लागू करने का दृढ़ इरादा है, और fairness, सबके साथ निष्पक्ष और न्यायपूर्ण बर्ताव, और अच्छे administration को दोनों एक साथ चाहिए।",
+     "पहला हिस्सा, fairness के बिना firmness। बिना सुने और बिना proportion के लागू किए गए rules ज़ुल्म बन जाते हैं, जैसे बिना notice के कठोर demolition drive।",
+     "दूसरा हिस्सा, firmness के बिना fairness। दृढ़ता के बिना नरमी, नियम तोड़ने वालों को छोड़ देती है और ईमानदार लोगों को नुकसान पहुँचाती है, जैसे हमदर्दी में encroachments को नज़रअंदाज़ करना।",
+     "अब balance। हर पक्ष को सुनिए, कारण बताइए, law के भीतर रहिए, और फिर बिना डगमगाए लागू कीजिए। जैसे एक district officer, traders को समय और विकल्प देकर single use plastic पर ban लागू करे, तो दोनों values साथ दिखती हैं। Princely States का integration एक example है, rulers से धैर्य से बातचीत, और firmness सिर्फ़ वहाँ जहाँ बात नहीं बनी।",
+     "Conclusion में कहिए कि fair process से legitimacy मिलती है और firm action से results, और जो civil servant दोनों को जोड़ता है, उसे trust और compliance, दोनों मिलते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों हिस्से explain हुए या नहीं, administration के relevant examples हैं या नहीं, balance दिखाया गया है या सिर्फ़ कहा गया है, और conclusion छोटा और values पर आधारित है या नहीं।"
+   }
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "topic": "ethics_case",
+   "case": true,
+   "q": "Ravi is the chief technology officer of a private airline. Two weeks ago the aviation regulator advised airlines to keep backup IT systems. Ravi's team proposed a backup costing ₹40 crore, but the management deferred it to protect the quarter's profits, overruling his written warning. Today an outage at the airline's cloud provider has stalled check-in across the country; thousands of passengers, including elderly and sick travellers, are stranded at airports. The communications head wants a statement that blames only the cloud provider. A board member asks Ravi to tell the regulator that the backup was 'under procurement'. Social media is filling with angry posts, and the regulator has asked for a report by evening. Ravi's own team, working through the night, waits for his direction, and he fears that speaking the truth may cost him his job.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate Ravi's options and suggest the course of action he should take, with reasons.",
+   "decode": {
+    "directive": "Case study – (a) issues and stakeholders, (b) options and a reasoned course of action",
+    "demands": [
+     "(a) Ethical issues and stakeholders",
+     "(b) Options with merits and demerits, and the chosen course"
+    ],
+    "limiters": "Ravi's role as technology head; a public-facing service; pressure to mislead the regulator",
+    "skeleton": "Dilemma → (a) issues + stakeholders → options → chosen course → long-term measures → values"
+   },
+   "answer": [
+    [
+     "The dilemma",
+     "Ravi must help stranded passengers now and remain truthful to the regulator, even though his employer wants the failure hidden."
+    ],
+    [
+     "(a) Ethical issues and stakeholders",
+     "• Honesty and integrity versus loyalty to the employer.\n• Profit placed above passenger safety and comfort.\n• Shifting blame to the cloud provider, which is only part of the truth.\n• Stakeholders: passengers and their families, Ravi and his team, the management and board, the cloud provider, the regulator and the public."
+    ],
+    [
+     "Options",
+     "• Follow the board: keeps his job for now, but it is a lie to a regulator and may break the law.\n• Stay silent: avoids conflict, but lets a false account stand.\n• Tell the truth through proper channels and focus on relief: honest and lawful, though it may cost him his job."
+    ],
+    [
+     "Course of action",
+     "• First restore service: switch to manual check-in, give food, water and seats on other flights, and help elderly and sick passengers first.\n• Refuse to give a false statement; record his advice and the decision in writing.\n• Brief the management that the regulator must get the facts, and give them himself if asked.\n• Propose that the deferred backup be approved at once."
+    ],
+    [
+     "Long-term measures and values",
+     "• Backups as a board-level duty, regular outage drills and an internal channel for raising safety concerns.\n• Values shown: integrity, courage, responsibility towards passengers, and accountability."
+    ]
+   ],
+   "check": [
+    "Both parts (a) and (b) answered",
+    "All stakeholders named",
+    "Options with merits and demerits",
+    "A clear, lawful, practical course of action with values"
+   ],
+   "word_count": 221,
+   "narr": {
+    "q": "दसवाँ question, GS paper चार से, case study, बीस marks का, दो सौ पचास words. Ravi is the chief technology officer of a private airline. Two weeks ago the aviation regulator advised airlines to keep backup IT systems. Ravi's team proposed a backup costing ₹40 crore, but the management deferred it to protect the quarter's profits, overruling his written warning. Today an outage at the airline's cloud provider has stalled check-in across the country; thousands of passengers, including elderly and sick travellers, are stranded at airports. The communications head wants a statement that blames only the cloud provider. A board member asks Ravi to tell the regulator that the backup was 'under procurement'. Social media is filling with angry posts, and the regulator has asked for a report by evening. Ravi's own team, working through the night, waits for his direction, and he fears that speaking the truth may cost him his job.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate Ravi's options and suggest the course of action he should take, with reasons.",
+    "decode": "इस case को decode करते हैं। ये case study है, यानी part a में ethical issues और stakeholders, और part b में options तौलकर reasons के साथ course of action देना है। Limiters हैं, technology head के रूप में रवि की भूमिका, public से जुड़ी सेवा, और regulator को गुमराह करने का दबाव।",
+    "a": [
+     "पहले dilemma एक line में लिखिए। रवि को अभी फँसे passengers की मदद करनी है, और regulator के सामने सच्चा रहना है, जबकि उसका employer नाकामी छिपाना चाहता है।",
+     "Part a, ethical issues। Honesty और integrity बनाम employer के प्रति loyalty। Passengers की safety और सुविधा से ऊपर profit। और पूरा दोष cloud provider पर डालना, जो सच का सिर्फ़ एक हिस्सा है। Stakeholders हैं, passengers और उनके परिवार, रवि और उसकी team, management और board, cloud provider, regulator और जनता।",
+     "अब options। Board की बात मानना, अभी job बचेगी, पर regulator से झूठ है और law भी टूट सकता है। चुप रहना, टकराव से बचाता है, पर ग़लत कहानी खड़ी रहने देता है। Proper channels से सच बताना और relief पर ध्यान देना, honest और lawful है, भले job ख़तरे में पड़े।",
+     "Part b, course of action। पहले service बहाल कीजिए, manual check in, खाना, पानी और दूसरी flights में seats, और बुज़ुर्ग और बीमार passengers को पहले मदद। झूठा statement देने से मना कीजिए, और अपनी सलाह और फ़ैसला लिखित में record कीजिए। Management को बताइए कि regulator को facts मिलने चाहिए, और पूछे जाने पर ख़ुद दीजिए। और टाला गया backup तुरंत approve करने का प्रस्ताव रखिए।",
+     "आख़िर में long term measures और values। Backups को board level की ज़िम्मेदारी बनाना, नियमित outage drills, और safety की चिंता उठाने के लिए internal channel। और values, यानी integrity, courage, passengers के प्रति responsibility और accountability।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Part a और part b, दोनों आए या नहीं, सारे stakeholders हैं या नहीं, options के merits और demerits हैं या नहीं, और course of action साफ़, lawful और practical है या नहीं।"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "q": "The integration of the princely States after 1947 owed as much to persuasion as to pressure. Discuss, and bring out its lasting legacy for the Indian Union.",
+   "case": false,
+   "topic": "patel"
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "q": "Why do the plateaus and savanna belts of tropical Africa often turn into zones of conflict between herders and farmers? Explain with suitable examples.",
+   "case": false,
+   "topic": "nigeria"
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "How far can deep trade agreements with like-minded partners strengthen India's strategic autonomy in a fragmented global economy? Analyse in the context of India's free trade agreement with the European Union.",
+   "case": false,
+   "topic": "eufta"
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "Children bear the heaviest burden of climate change but have the least say in climate policy. In this light, examine how the constitutional framework in India can secure intergenerational equity.",
+   "case": false,
+   "topic": "childclimate"
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "Specialised tribunals were set up to deliver quick justice, yet many now carry heavy backlogs. Examine with reference to Debts Recovery Tribunals, and suggest how technology can help.",
+   "case": false,
+   "topic": "edrt"
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "The interim trade agreement between India and the United States promises predictability rather than cheaper market access. Critically examine, and suggest how India can protect its sensitive sectors while expanding exports.",
+   "case": false,
+   "topic": "usbta"
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "What is concentration risk in cloud computing? Examine how far India's framework for critical information infrastructure addresses it, and suggest measures for digital resilience.",
+   "case": false,
+   "topic": "azure"
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "What is post-quantum cryptography? Explain why digital public infrastructure such as Aadhaar must prepare for quantum threats well before large quantum computers exist.",
+   "case": false,
+   "topic": "aadhaarpqc"
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "q": "Firmness without fairness turns into coercion, and fairness without firmness turns into weakness. Explain this statement in the context of public administration, with suitable examples.",
+   "case": false,
+   "topic": "ethics"
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "q": "Ravi is the chief technology officer of a private airline. Two weeks ago the aviation regulator advised airlines to keep backup IT systems. Ravi's team proposed a backup costing ₹40 crore, but the management deferred it to protect the quarter's profits, overruling his written warning. Today an outage at the airline's cloud provider has stalled check-in across the country; thousands of passengers, including elderly and sick travellers, are stranded at airports. The communications head wants a statement that blames only the cloud provider. A board member asks Ravi to tell the regulator that the backup was 'under procurement'. Social media is filling with angry posts, and the regulator has asked for a report by evening. Ravi's own team, working through the night, waits for his direction, and he fears that speaking the truth may cost him his job.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate Ravi's options and suggest the course of action he should take, with reasons.",
+   "case": true,
+   "topic": "ethics_case"
+  }
+ ]
+}
