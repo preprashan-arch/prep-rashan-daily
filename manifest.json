@@ -4066,7 +4066,17 @@
     }
    ],
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/16_December_2026/Daily_Current_Affairs_-_Rashan_16_December_2026_PPT_Video_Hindi_Captions.srt",
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/16_December_2026/thumb_ppt.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/16_December_2026/thumb_ppt.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "cf60a969f5b2d3c38c2afb92b5bfdf91",
+    "why": [],
+    "checked": "2026-12-17T20:32+05:30",
+    "reviewed": "4762.9 s listened (large-v3-turbo, hi + en, 4758–4774 s): '… Intergenerational Equity, 163-26, 6.7 million, 63.4 vs. 40, Articles 21, 48A, 51A g, Revision Checklist, Part 2 …' – every word of the line heard in order at normal level (-17 to -20 dB); the CPU model missed the Hindi number words",
+    "fails_before": [
+     "T0 MISSING voice 4762.9s: \"छह point सात million, तिरसठ point चार versus चालीस, Articles इक्कीस, अ\" (heard 49%)"
+    ]
+   }
   },
   {
    "platform": "youtube",
@@ -4600,7 +4610,13 @@
     }
    ],
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/16_December_2026/Daily_Current_Affairs_-_Rashan_16_December_2026_MCQs_Video_Hindi_Captions.srt",
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/16_December_2026/thumb_d1.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/16_December_2026/thumb_d1.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "1cb3ceb1c9c5d7306ea807a6a2691d79",
+    "why": [],
+    "checked": "2026-12-17T20:32+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -5189,7 +5205,17 @@
     }
    ],
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/16_December_2026/Daily_Current_Affairs_-_Rashan_16_December_2026_MCQs_and_Explanations_Video_Hindi_Captions.srt",
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/16_December_2026/thumb_d2.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/16_December_2026/thumb_d2.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "570d4d1d2bc8594ad209851800d95f83",
+    "why": [],
+    "checked": "2026-12-17T20:32+05:30",
+    "reviewed": "3393.8 s + 3397.6 s listened (large-v3-turbo, 3389–3404 s, 2.5 s windows): answer key heard as number+letter pairs – 'सैंतिसे' 37 A, 'आरतिसी' 38 C, 'उनतालिस दी' 39 D, 'चार्लिस भी' 40 B, 'इकतालिस भी' 41 B, 'पीयालिसी' 42 C, 'तैन तालिसी दी' 43 D, … 'चियालिसी' 46 C, 'सैंतालिसी' 47 C, 'एर्तालिसी वी' 48 B",
+    "fails_before": [
+     "T0 MISSING voice 3397.6s: \"चवालीस ए; पैंतालीस सी; छियालीस सी; सैंतालीस सी; अड़तालीस बी; उनचास बी;\" (heard 12%)"
+    ]
+   }
   },
   {
    "platform": "youtube",
@@ -5237,7 +5263,15 @@
      "name": "top_topics.mp4"
     }
    ],
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/16_December_2026/thumb_top.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/16_December_2026/thumb_top.jpg",
+   "sync": {
+    "result": "FAIL",
+    "md5": "149ff013d999616d14cba347ef9696dd",
+    "why": [
+     "no audio check for this deck"
+    ],
+    "checked": "2026-12-17T20:32+05:30"
+   }
   },
   {
    "platform": "telegram",
