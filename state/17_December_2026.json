@@ -1317,7 +1317,9 @@
    "id": "1161433636608822",
    "url": "https://www.facebook.com/reel/1161433636608822/",
    "tries": 0,
-   "time": "2026-12-18T20:03+05:30"
+   "time": "2026-12-18T20:03+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   }
  },
  "links": {
