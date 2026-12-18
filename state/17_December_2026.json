@@ -507,6 +507,43 @@
    "lang": "hi",
    "processing": "succeeded",
    "error": null
+  },
+  "pa1812-te-2a": {
+   "status": "done",
+   "id": 2621,
+   "url": "https://t.me/Prep_Rashan/2621",
+   "tries": 0,
+   "time": "2026-12-18T12:49+05:30"
+  },
+  "v51-mains-am-te": {
+   "status": "done",
+   "id": 2622,
+   "url": "https://t.me/Prep_Rashan/2622",
+   "poll": 2623,
+   "tries": 0,
+   "time": "2026-12-18T12:49+05:30"
+  },
+  "v51-mains-am-fa": {
+   "status": "done",
+   "id": "1465479556641770_122118319971531280",
+   "photo_id": "122118319935531280",
+   "url": "https://www.facebook.com/122107782309531280/posts/122118319971531280",
+   "tries": 0,
+   "time": "2026-12-18T12:49+05:30"
+  },
+  "pa1812-fa-2a": {
+   "status": "done",
+   "id": "1569791359540587",
+   "url": "https://www.facebook.com/reel/1569791359540587/",
+   "tries": 0,
+   "time": "2026-12-18T12:49+05:30"
+  },
+  "pa1812-in-2a": {
+   "status": "done",
+   "id": "18124849762978485",
+   "url": "https://www.instagram.com/reel/DhFMwpEBViG/",
+   "tries": 0,
+   "time": "2026-12-18T12:49+05:30"
   }
  },
  "links": {
