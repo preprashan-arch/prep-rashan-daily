@@ -1664,13 +1664,10 @@
    "preban": true,
    "recut": "18 Dec 2026 BUILD: Q31 start moved to the pause before 'Question number 31' (clip opened on Q30's last option) / Q33 end moved past 'concession से बाहर है' (word cut)",
    "sync": {
-    "result": "FAIL",
-    "md5": "efb1277c0ebe0e8b6d2192dc1d579aa7",
-    "why": [
-     "T2 Q31: the clip does not open with \"Question number 31\" (heard: \"1. 2 and 4 only\")",
-     "T3 highlights vs voice off by up to 2.6s inside the clip"
-    ],
-    "checked": "2026-12-18T13:50+05:30"
+    "result": "PASS",
+    "md5": "e394ebcd09c612169cf89aca7399767f",
+    "why": [],
+    "checked": "2026-12-18T13:58+05:30"
    }
   },
   {
@@ -1737,13 +1734,10 @@
    "preban": true,
    "recut": "18 Dec 2026 BUILD: Q31 start moved to the pause before 'Question number 31' (clip opened on Q30's last option) / Q33 end moved past 'concession से बाहर है' (word cut)",
    "sync": {
-    "result": "FAIL",
-    "md5": "efb1277c0ebe0e8b6d2192dc1d579aa7",
-    "why": [
-     "T2 Q31: the clip does not open with \"Question number 31\" (heard: \"1. 2 and 4 only\")",
-     "T3 highlights vs voice off by up to 2.6s inside the clip"
-    ],
-    "checked": "2026-12-18T13:50+05:30"
+    "result": "PASS",
+    "md5": "e394ebcd09c612169cf89aca7399767f",
+    "why": [],
+    "checked": "2026-12-18T13:58+05:30"
    }
   },
   {
@@ -4576,13 +4570,10 @@
    "preban": true,
    "recut": "18 Dec 2026 BUILD: Q31 start moved to the pause before 'Question number 31' (clip opened on Q30's last option) / Q33 end moved past 'concession से बाहर है' (word cut)",
    "sync": {
-    "result": "FAIL",
-    "md5": "1d763c41593a9c617dccd488cb590b00",
-    "why": [
-     "T2 Q31: the clip does not open with \"Question number 31\" (heard: \"1. 2 and 4 only\")",
-     "T3 highlights vs voice off by up to 2.6s inside the clip"
-    ],
-    "checked": "2026-12-18T13:50+05:30"
+    "result": "PASS",
+    "md5": "8e2f76c131f8ee95bcbe808b37be4c44",
+    "why": [],
+    "checked": "2026-12-18T13:58+05:30"
    }
   },
   {
@@ -9803,13 +9794,10 @@
    "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (a) II and III only\n🏆 The UPSC Expert: (b) There are two correct statements, that are statements I and III.",
    "recut": "18 Dec 2026 BUILD: Q31 start moved to the pause before 'Question number 31' (clip opened on Q30's last option) / Q33 end moved past 'concession से बाहर है' (word cut)",
    "sync": {
-    "result": "FAIL",
-    "md5": "5f760b8fc2fc4e51bfe85979e8b8939b",
-    "why": [
-     "T2 a spoken word is cut at the clip end (2195.3s): \"Concession\"",
-     "T2 Q33: the clip ends 0.2s before the voice finishes \"े sensitive farm products concessions से बाहर हैं।\""
-    ],
-    "checked": "2026-12-18T13:50+05:30"
+    "result": "PASS",
+    "md5": "b98925103fc660d8a349da99a8d73b1e",
+    "why": [],
+    "checked": "2026-12-18T13:58+05:30"
    }
   },
   {
@@ -9995,13 +9983,10 @@
    "title": "GS-III | MCQs Explained (3 levels) – India–US interim trade agreement | 17 December 2026",
    "recut": "18 Dec 2026 BUILD: Q31 start moved to the pause before 'Question number 31' (clip opened on Q30's last option) / Q33 end moved past 'concession से बाहर है' (word cut)",
    "sync": {
-    "result": "FAIL",
-    "md5": "5f760b8fc2fc4e51bfe85979e8b8939b",
-    "why": [
-     "T2 a spoken word is cut at the clip end (2195.3s): \"Concession\"",
-     "T2 Q33: the clip ends 0.2s before the voice finishes \"े sensitive farm products concessions से बाहर हैं।\""
-    ],
-    "checked": "2026-12-18T13:50+05:30"
+    "result": "PASS",
+    "md5": "b98925103fc660d8a349da99a8d73b1e",
+    "why": [],
+    "checked": "2026-12-18T13:58+05:30"
    }
   },
   {
@@ -10228,13 +10213,10 @@
    ],
    "recut": "18 Dec 2026 BUILD: Q31 start moved to the pause before 'Question number 31' (clip opened on Q30's last option) / Q33 end moved past 'concession से बाहर है' (word cut)",
    "sync": {
-    "result": "FAIL",
-    "md5": "df140110fc8082db501b713a3ed526f5",
-    "why": [
-     "T2 a spoken word is cut at the clip end (2195.3s): \"Concession\"",
-     "T2 Q33: the clip ends 0.2s before the voice finishes \"े sensitive farm products concessions से बाहर हैं।\""
-    ],
-    "checked": "2026-12-18T13:50+05:30"
+    "result": "PASS",
+    "md5": "07e6fd71457049fb730b97487ba80054",
+    "why": [],
+    "checked": "2026-12-18T13:58+05:30"
    }
   },
   {
