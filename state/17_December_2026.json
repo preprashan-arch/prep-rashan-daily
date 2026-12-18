@@ -380,6 +380,87 @@
    "lang": "hi",
    "processing": "succeeded",
    "error": null
+  },
+  "pa1812-te-2q1": {
+   "status": "done",
+   "id": 2613,
+   "url": "https://t.me/Prep_Rashan/2613",
+   "poll": 2614,
+   "tries": 0,
+   "time": "2026-12-18T12:41+05:30"
+  },
+  "pa1812-te-2q2": {
+   "status": "done",
+   "id": 2615,
+   "url": "https://t.me/Prep_Rashan/2615",
+   "poll": 2616,
+   "tries": 0,
+   "time": "2026-12-18T12:41+05:30"
+  },
+  "pa1812-te-2q3": {
+   "status": "done",
+   "id": 2617,
+   "url": "https://t.me/Prep_Rashan/2617",
+   "poll": 2618,
+   "tries": 0,
+   "time": "2026-12-18T12:41+05:30"
+  },
+  "pa1812-fa-1a": {
+   "status": "done",
+   "id": "1110782755261575",
+   "url": "https://www.facebook.com/reel/1110782755261575/",
+   "tries": 0,
+   "time": "2026-12-18T12:41+05:30"
+  },
+  "pa1812-fa-1c": {
+   "status": "done",
+   "id": "4271054803187954",
+   "url": "https://www.facebook.com/reel/4271054803187954/",
+   "tries": 0,
+   "time": "2026-12-18T12:41+05:30"
+  },
+  "pa1812-fa-2q": {
+   "status": "done",
+   "id": "1854678465878437",
+   "url": "https://www.facebook.com/reel/1854678465878437/",
+   "tries": 0,
+   "time": "2026-12-18T12:41+05:30"
+  },
+  "v51-08-fs": {
+   "status": "done",
+   "id": "2218306538757103",
+   "url": null,
+   "tries": 0,
+   "time": "2026-12-18T12:41+05:30"
+  },
+  "pa1812-in-1a": {
+   "status": "done",
+   "id": "18043677392854191",
+   "url": "https://www.instagram.com/reel/DhFKSszhbAs/",
+   "tries": 0,
+   "time": "2026-12-18T12:41+05:30"
+  },
+  "pa1812-in-1c": {
+   "status": "done",
+   "id": "18020424437754710",
+   "url": "https://www.instagram.com/reel/DhFKXV0KcEx/",
+   "tries": 0,
+   "time": "2026-12-18T12:41+05:30"
+  },
+  "pa1812-in-2q": {
+   "status": "done",
+   "id": "17907510513674647",
+   "url": "https://www.instagram.com/reel/DhFKcjDvRHg/",
+   "note": "recorded from the live permalink",
+   "tries": 0,
+   "time": "2026-12-18T12:41+05:30"
+  },
+  "v51-08-is": {
+   "status": "done",
+   "id": "17885087115631912",
+   "url": "https://www.instagram.com/stories/prep_rashan/4054695231382125222",
+   "tries": 0,
+   "time": "2026-12-18T12:41+05:30"
   }
  },
  "links": {
