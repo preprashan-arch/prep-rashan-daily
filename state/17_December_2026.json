@@ -543,7 +543,9 @@
    "id": "1569791359540587",
    "url": "https://www.facebook.com/reel/1569791359540587/",
    "tries": 0,
-   "time": "2026-12-18T12:49+05:30"
+   "time": "2026-12-18T12:49+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa1812-in-2a": {
    "status": "done",
