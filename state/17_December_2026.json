@@ -557,7 +557,7 @@
    "time": "2026-12-18T12:49+05:30"
   },
   "pa1812-yo-6q": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-18T12:51+05:30",
    "id": "3b3i_3SuBvg",
@@ -565,17 +565,21 @@
    "uploaded": "2026-12-18T12:51+05:30",
    "thumb": "set",
    "scheduled": "2026-12-18T16:03:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "pa1812-yo-6c": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-18T12:51+05:30",
    "id": "xpnNacnxtFg",
    "url": "https://youtu.be/xpnNacnxtFg",
    "uploaded": "2026-12-18T12:51+05:30",
    "scheduled": "2026-12-18T17:39:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   }
  },
  "links": {
