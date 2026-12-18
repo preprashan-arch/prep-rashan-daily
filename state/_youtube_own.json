@@ -3,46 +3,16 @@
  "links": {},
  "run": {
   "date": "2026-12-18",
-  "started": "2026-12-18T12:45+05:30",
-  "phase": "finished",
+  "started": "2026-12-18T12:51+05:30",
+  "phase": "staging",
   "items": 2,
-  "done": [
-   {
-    "file": "17_December_2026",
-    "id": "pa1812-yo-5a",
-    "title": "GS-II MCQ Answers (3 levels): Private higher education | 17 December 2026 #Shorts",
-    "status": "done",
-    "video": "SHIDzAQCnKA",
-    "url": "https://youtu.be/SHIDzAQCnKA",
-    "via": "own",
-    "uploaded": "2026-12-18T12:45+05:30",
-    "scheduled": "2026-12-18T15:01:00+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-18T12:45+05:30"
-   },
-   {
-    "file": "17_December_2026",
-    "id": "pa1812-yo-5c",
-    "title": "GS-II Concept: Private Higher Education | UPSC Prelims | 17 December 2026 #Shorts",
-    "status": "done",
-    "video": "DU2KeYWipmk",
-    "url": "https://youtu.be/DU2KeYWipmk",
-    "via": "own",
-    "uploaded": "2026-12-18T12:45+05:30",
-    "scheduled": "2026-12-18T15:31:00+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-18T12:45+05:30"
-   }
-  ],
+  "done": [],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
-  "mode": "morning",
-  "finished": "2026-12-18T12:46+05:30",
-  "updated": "2026-12-18T12:46+05:30"
+  "mode": "midday",
+  "updated": "2026-12-18T12:51+05:30"
  },
  "check": {
   "date": "2026-12-18",
