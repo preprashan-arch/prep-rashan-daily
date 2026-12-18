@@ -220,9 +220,15 @@
    "yt_in_comment": false
   },
   "d2-yo-068": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-18T12:16+05:30"
+   "time": "2026-12-18T12:16+05:30",
+   "id": "kX7sC-7szt8",
+   "url": "https://youtu.be/kX7sC-7szt8",
+   "uploaded": "2026-12-18T12:16+05:30",
+   "thumb": "set",
+   "scheduled": "2026-12-18T20:55+05:30",
+   "lang": "hi"
   },
   "pa1812-yo-1q": {
    "status": "uploading",
@@ -247,6 +253,7 @@
  },
  "links": {
   "YT_PPT": "https://youtu.be/PjM4jlP0gGs",
-  "YT_MCQ": "https://youtu.be/lIomPjyRfZg"
+  "YT_MCQ": "https://youtu.be/lIomPjyRfZg",
+  "YT_EXP": "https://youtu.be/kX7sC-7szt8"
  }
 }
