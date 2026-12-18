@@ -75,7 +75,7 @@
     "result": "PASS",
     "md5": "4719e728d3618777b9e1b4047438b41d",
     "why": [],
-    "checked": "2026-12-18T12:03+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -144,7 +144,7 @@
     "result": "PASS",
     "md5": "4719e728d3618777b9e1b4047438b41d",
     "why": [],
-    "checked": "2026-12-18T12:03+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -533,7 +533,7 @@
     "result": "PASS",
     "md5": "7e86f1402a0f8e4476a47f4f534a0443",
     "why": [],
-    "checked": "2026-12-18T12:20+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -602,7 +602,7 @@
     "result": "PASS",
     "md5": "7e86f1402a0f8e4476a47f4f534a0443",
     "why": [],
-    "checked": "2026-12-18T12:20+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -991,7 +991,7 @@
     "result": "PASS",
     "md5": "a50b40daa8f845b641f9439feadd6993",
     "why": [],
-    "checked": "2026-12-18T12:35+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -1060,7 +1060,7 @@
     "result": "PASS",
     "md5": "a50b40daa8f845b641f9439feadd6993",
     "why": [],
-    "checked": "2026-12-18T12:35+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -1216,7 +1216,7 @@
     "result": "PASS",
     "md5": "3f7b1d43b463c7ed4dabd66796dd98af",
     "why": [],
-    "checked": "2026-12-18T12:47+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -1285,7 +1285,7 @@
     "result": "PASS",
     "md5": "3f7b1d43b463c7ed4dabd66796dd98af",
     "why": [],
-    "checked": "2026-12-18T12:47+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -1441,7 +1441,7 @@
     "result": "PASS",
     "md5": "61470a43b42021760a566c9099c6e8cd",
     "why": [],
-    "checked": "2026-12-18T12:58+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -1510,7 +1510,7 @@
     "result": "PASS",
     "md5": "61470a43b42021760a566c9099c6e8cd",
     "why": [],
-    "checked": "2026-12-18T12:58+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -1664,10 +1664,13 @@
    "preban": true,
    "recut": "18 Dec 2026 BUILD: Q31 start moved to the pause before 'Question number 31' (clip opened on Q30's last option) / Q33 end moved past 'concession से बाहर है' (word cut)",
    "sync": {
-    "result": "PASS",
-    "md5": "e394ebcd09c612169cf89aca7399767f",
-    "why": [],
-    "checked": "2026-12-18T13:26+05:30"
+    "result": "FAIL",
+    "md5": "efb1277c0ebe0e8b6d2192dc1d579aa7",
+    "why": [
+     "T2 Q31: the clip does not open with \"Question number 31\" (heard: \"1. 2 and 4 only\")",
+     "T3 highlights vs voice off by up to 2.6s inside the clip"
+    ],
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -1734,10 +1737,13 @@
    "preban": true,
    "recut": "18 Dec 2026 BUILD: Q31 start moved to the pause before 'Question number 31' (clip opened on Q30's last option) / Q33 end moved past 'concession से बाहर है' (word cut)",
    "sync": {
-    "result": "PASS",
-    "md5": "e394ebcd09c612169cf89aca7399767f",
-    "why": [],
-    "checked": "2026-12-18T13:26+05:30"
+    "result": "FAIL",
+    "md5": "efb1277c0ebe0e8b6d2192dc1d579aa7",
+    "why": [
+     "T2 Q31: the clip does not open with \"Question number 31\" (heard: \"1. 2 and 4 only\")",
+     "T3 highlights vs voice off by up to 2.6s inside the clip"
+    ],
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -2450,7 +2456,7 @@
     "result": "PASS",
     "md5": "406969a9c25bf63437403499ea82992b",
     "why": [],
-    "checked": "2026-12-18T11:54+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -3194,7 +3200,7 @@
     "result": "PASS",
     "md5": "bb0e5af422a772b295fa6489aa4266fc",
     "why": [],
-    "checked": "2026-12-18T13:45+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -3311,7 +3317,7 @@
     "result": "PASS",
     "md5": "8cba0214a50f398732343ac8a6c7e086",
     "why": [],
-    "checked": "2026-12-18T13:45+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -3682,7 +3688,7 @@
     "result": "PASS",
     "md5": "515e9a332d17fd46e5c203abd90e4931",
     "why": [],
-    "checked": "2026-12-18T12:03+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -3938,7 +3944,7 @@
     "result": "PASS",
     "md5": "74f6ec61fbdd001cde94a4177e797f08",
     "why": [],
-    "checked": "2026-12-18T12:20+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -4194,7 +4200,7 @@
     "result": "PASS",
     "md5": "5fbc3023cee9a5aa3122154726133df5",
     "why": [],
-    "checked": "2026-12-18T12:35+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -4320,7 +4326,7 @@
     "result": "PASS",
     "md5": "1a410bc0e08c725cf6d0b31c3b03b5de",
     "why": [],
-    "checked": "2026-12-18T12:47+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -4446,7 +4452,7 @@
     "result": "PASS",
     "md5": "07f1fd03e57e364a4dc631e7ac8fabd6",
     "why": [],
-    "checked": "2026-12-18T12:58+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -4570,10 +4576,13 @@
    "preban": true,
    "recut": "18 Dec 2026 BUILD: Q31 start moved to the pause before 'Question number 31' (clip opened on Q30's last option) / Q33 end moved past 'concession से बाहर है' (word cut)",
    "sync": {
-    "result": "PASS",
-    "md5": "8e2f76c131f8ee95bcbe808b37be4c44",
-    "why": [],
-    "checked": "2026-12-18T13:26+05:30"
+    "result": "FAIL",
+    "md5": "1d763c41593a9c617dccd488cb590b00",
+    "why": [
+     "T2 Q31: the clip does not open with \"Question number 31\" (heard: \"1. 2 and 4 only\")",
+     "T3 highlights vs voice off by up to 2.6s inside the clip"
+    ],
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -6396,7 +6405,7 @@
     "result": "PASS",
     "md5": "cdbbd939f12969fd68ce15c663a50af3",
     "why": [],
-    "checked": "2026-12-18T12:14+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -6587,7 +6596,7 @@
     "result": "PASS",
     "md5": "cdbbd939f12969fd68ce15c663a50af3",
     "why": [],
-    "checked": "2026-12-18T12:14+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -6836,10 +6845,19 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "PASS",
+    "result": "FAIL",
     "md5": "0b890064e20ed1a1c3ef7e307d3b12ae",
-    "why": [],
-    "checked": "2026-12-18T12:14+05:30"
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Himalayan\" – heard \"mapley\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Peninsular\" – heard \"pending\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Perspective\" – heard \"cooperative\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-18T13:50+05:30",
+    "names": [
+     "Himalayan",
+     "Peninsular",
+     "Perspective"
+    ]
    }
   },
   {
@@ -6968,7 +6986,7 @@
     "result": "PASS",
     "md5": "d5736497e88ea9f24b9a506a828f1634",
     "why": [],
-    "checked": "2026-12-18T12:20+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -7159,7 +7177,7 @@
     "result": "PASS",
     "md5": "d5736497e88ea9f24b9a506a828f1634",
     "why": [],
-    "checked": "2026-12-18T12:20+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -7411,7 +7429,7 @@
     "result": "PASS",
     "md5": "c31a1f58cf210a5ef6e920698a0fe4f5",
     "why": [],
-    "checked": "2026-12-18T12:20+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -8715,7 +8733,7 @@
     "result": "PASS",
     "md5": "382021c8c6ec284ecfa900507e1f04e5",
     "why": [],
-    "checked": "2026-12-18T12:47+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -8907,7 +8925,7 @@
     "result": "PASS",
     "md5": "382021c8c6ec284ecfa900507e1f04e5",
     "why": [],
-    "checked": "2026-12-18T12:47+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -9160,7 +9178,7 @@
     "result": "PASS",
     "md5": "1fd0755fd49a1984ac36f3132aac65b3",
     "why": [],
-    "checked": "2026-12-18T12:47+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -9227,7 +9245,7 @@
     "result": "PASS",
     "md5": "7ca82486905b9c69fc63380ab0388f3e",
     "why": [],
-    "checked": "2026-12-18T12:58+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -9285,7 +9303,7 @@
     "result": "PASS",
     "md5": "91eb4be7f6b2cdab8c6f66e6c862838f",
     "why": [],
-    "checked": "2026-12-18T12:58+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -9415,7 +9433,7 @@
     "result": "PASS",
     "md5": "7ca82486905b9c69fc63380ab0388f3e",
     "why": [],
-    "checked": "2026-12-18T12:58+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -9472,7 +9490,7 @@
     "result": "PASS",
     "md5": "91eb4be7f6b2cdab8c6f66e6c862838f",
     "why": [],
-    "checked": "2026-12-18T12:58+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -9644,7 +9662,7 @@
     "result": "PASS",
     "md5": "720022513378d6c4d6d760c270b5b479",
     "why": [],
-    "checked": "2026-12-18T12:58+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -9720,7 +9738,7 @@
     "result": "PASS",
     "md5": "161b794f1c7a8def6a46d8dd8e8754ae",
     "why": [],
-    "checked": "2026-12-18T12:58+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -9785,10 +9803,13 @@
    "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (a) II and III only\n🏆 The UPSC Expert: (b) There are two correct statements, that are statements I and III.",
    "recut": "18 Dec 2026 BUILD: Q31 start moved to the pause before 'Question number 31' (clip opened on Q30's last option) / Q33 end moved past 'concession से बाहर है' (word cut)",
    "sync": {
-    "result": "PASS",
-    "md5": "b98925103fc660d8a349da99a8d73b1e",
-    "why": [],
-    "checked": "2026-12-18T13:26+05:30"
+    "result": "FAIL",
+    "md5": "5f760b8fc2fc4e51bfe85979e8b8939b",
+    "why": [
+     "T2 a spoken word is cut at the clip end (2195.3s): \"Concession\"",
+     "T2 Q33: the clip ends 0.2s before the voice finishes \"े sensitive farm products concessions से बाहर हैं।\""
+    ],
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -9846,7 +9867,7 @@
     "result": "PASS",
     "md5": "aeae049f5917e67e91f8a9b3cb9e5897",
     "why": [],
-    "checked": "2026-12-18T13:09+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -9974,10 +9995,13 @@
    "title": "GS-III | MCQs Explained (3 levels) – India–US interim trade agreement | 17 December 2026",
    "recut": "18 Dec 2026 BUILD: Q31 start moved to the pause before 'Question number 31' (clip opened on Q30's last option) / Q33 end moved past 'concession से बाहर है' (word cut)",
    "sync": {
-    "result": "PASS",
-    "md5": "b98925103fc660d8a349da99a8d73b1e",
-    "why": [],
-    "checked": "2026-12-18T13:26+05:30"
+    "result": "FAIL",
+    "md5": "5f760b8fc2fc4e51bfe85979e8b8939b",
+    "why": [
+     "T2 a spoken word is cut at the clip end (2195.3s): \"Concession\"",
+     "T2 Q33: the clip ends 0.2s before the voice finishes \"े sensitive farm products concessions से बाहर हैं।\""
+    ],
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -10034,7 +10058,7 @@
     "result": "PASS",
     "md5": "aeae049f5917e67e91f8a9b3cb9e5897",
     "why": [],
-    "checked": "2026-12-18T13:09+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -10204,10 +10228,13 @@
    ],
    "recut": "18 Dec 2026 BUILD: Q31 start moved to the pause before 'Question number 31' (clip opened on Q30's last option) / Q33 end moved past 'concession से बाहर है' (word cut)",
    "sync": {
-    "result": "PASS",
-    "md5": "07e6fd71457049fb730b97487ba80054",
-    "why": [],
-    "checked": "2026-12-18T13:26+05:30"
+    "result": "FAIL",
+    "md5": "df140110fc8082db501b713a3ed526f5",
+    "why": [
+     "T2 a spoken word is cut at the clip end (2195.3s): \"Concession\"",
+     "T2 Q33: the clip ends 0.2s before the voice finishes \"े sensitive farm products concessions से बाहर हैं।\""
+    ],
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
@@ -10283,7 +10310,7 @@
     "result": "PASS",
     "md5": "04444d7f85b1c64e19ca0634273a29f3",
     "why": [],
-    "checked": "2026-12-18T13:09+05:30"
+    "checked": "2026-12-18T13:50+05:30"
    }
   },
   {
