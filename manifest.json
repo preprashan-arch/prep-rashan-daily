@@ -6066,20 +6066,15 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "108784279b06d1ea525f46b345df745c",
-    "why": [
+    "why": [],
+    "checked": "2026-12-18T12:14+05:30",
+    "reviewed": "T5 false alarm – listened 18 Dec 12:15 IST (large-v3-turbo, whole clip): 'Great' is spoken right – '7300 मीटर यानी Great Himalayan peaks', 'Bhutan, Thimphu, Great and Lesser Himalaya', 'Great Himalayas बर्फीले हैं'; the small T5 model wrote 'aati'",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Great\" – heard \"aati\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Himalayas\" – heard \"manas\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Lesser\" – heard \"se\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-18T12:03+05:30",
-    "names": [
-     "Great",
-     "Himalayas",
-     "Lesser",
-     "Plain",
-     "Wong"
     ]
    }
   },
