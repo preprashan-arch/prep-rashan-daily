@@ -625,6 +625,36 @@
    "url": "https://www.instagram.com/reel/DhFO48nBL3t/",
    "tries": 0,
    "time": "2026-12-18T13:07+05:30"
+  },
+  "pa1812-yo-6a": {
+   "status": "error",
+   "error": "quotaExceeded: Composio YouTube project – Video Uploads per day (429, 13:20 IST) – handed to YTOWN own API (MD order)",
+   "tries": 1,
+   "time": "2026-12-18T13:19+05:30"
+  },
+  "pa1812-yo-7q": {
+   "status": "error",
+   "error": "quotaExceeded: Composio YouTube project – Video Uploads per day (429, 13:20 IST) – handed to YTOWN own API (MD order)",
+   "tries": 1,
+   "time": "2026-12-18T13:19+05:30"
+  },
+  "pa1812-yo-7a": {
+   "status": "error",
+   "error": "quotaExceeded: Composio YouTube project – Video Uploads per day (429, 13:20 IST) – handed to YTOWN own API (MD order)",
+   "tries": 1,
+   "time": "2026-12-18T13:19+05:30"
+  },
+  "pa1812-yo-7c": {
+   "status": "error",
+   "error": "quotaExceeded: Composio YouTube project – Video Uploads per day (429, 13:20 IST) – handed to YTOWN own API (MD order)",
+   "tries": 1,
+   "time": "2026-12-18T13:19+05:30"
+  },
+  "pa1812-yo-8c": {
+   "status": "error",
+   "error": "quotaExceeded: Composio YouTube project – Video Uploads per day (429, 13:20 IST) – handed to YTOWN own API (MD order)",
+   "tries": 1,
+   "time": "2026-12-18T13:19+05:30"
   }
  },
  "links": {
