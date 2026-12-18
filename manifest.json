@@ -753,7 +753,15 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/17_December_2026/pa1812-in-4q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "724ec3410e1ea4c57ef2bedd71b635b7",
+    "why": [
+     "T2 Q57: the clip ends 0.3s before the voice finishes \"er in the fine print. तो ये थे आज के सत्तावन सवाल।\""
+    ],
+    "checked": "2026-12-18T12:27+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -816,7 +824,15 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "724ec3410e1ea4c57ef2bedd71b635b7",
+    "why": [
+     "T2 Q57: the clip ends 0.3s before the voice finishes \"er in the fine print. तो ये थे आज के सत्तावन सवाल।\""
+    ],
+    "checked": "2026-12-18T12:27+05:30"
+   }
   },
   {
    "day": 1,
@@ -3977,7 +3993,15 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "fadda4f978b90d853d93047120bc2ce0",
+    "why": [
+     "T2 Q57: the clip ends 0.3s before the voice finishes \"er in the fine print. तो ये थे आज के सत्तावन सवाल।\""
+    ],
+    "checked": "2026-12-18T12:27+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -7356,7 +7380,20 @@
    "cover": "pa1812-in-4a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/17_December_2026/pa1812-in-4a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-IV MCQ answers explained – all 3 levels: Ethics\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV MCQs Explained – Ethics | 17 December 2026\nThe questions went live at 12 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 1:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS4",
-   "answer": "✅ The Concept: (a) Stop work and act on the warning to protect the workers\n🎯 The UPSC Prep-Check: (d) Fair equality of opportunity for equal merit\n🏆 The UPSC Expert: (c) Decline, and explain why such figures can mislead"
+   "answer": "✅ The Concept: (a) Stop work and act on the warning to protect the workers\n🎯 The UPSC Prep-Check: (d) Fair equality of opportunity for equal merit\n🏆 The UPSC Expert: (c) Decline, and explain why such figures can mislead",
+   "sync": {
+    "result": "FAIL",
+    "md5": "f454a72075e762e055a316a1441d10a6",
+    "why": [
+     "T2 Q57: the clip ends 2.6s before the voice finishes \"नहीं है। ये रही answer key. एक डी; दो डी; तीन सी;\"",
+     "T3 highlights vs voice off by up to 2.3s inside the clip",
+     "T5 ROBOTIC – name heard wrongly: \"Rawls\" – heard \"rolls\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-18T12:27+05:30",
+    "names": [
+     "Rawls"
+    ]
+   }
   },
   {
    "platform": "instagram",
@@ -7408,7 +7445,18 @@
    "cover": "pa1812-in-4c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/17_December_2026/pa1812-in-4c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-IV MCQ: Ethics in Today's News\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV Concept – Ethics in Today's News | 17 December 2026\nThe concept behind the 12 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 42.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS4",
-   "next_tag": "Next Question Tests your Knowledge on Private higher education at 2 PM"
+   "next_tag": "Next Question Tests your Knowledge on Private higher education at 2 PM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "a3bfc91029b481f39706395762056143",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Rawls\" – heard \"roles\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-18T12:27+05:30",
+    "names": [
+     "Rawls"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -7532,7 +7580,20 @@
    ],
    "caption": "✅ GS-IV MCQ answers explained – all 3 levels: Ethics\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV MCQs Explained – Ethics | 17 December 2026\nThe questions went live at 12 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 1:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (a) Stop work and act on the warning to protect the workers\n🎯 The UPSC Prep-Check: (d) Fair equality of opportunity for equal merit\n🏆 The UPSC Expert: (c) Decline, and explain why such figures can mislead",
-   "title": "GS-IV | MCQs Explained (3 levels) – Ethics | 17 December 2026"
+   "title": "GS-IV | MCQs Explained (3 levels) – Ethics | 17 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "f454a72075e762e055a316a1441d10a6",
+    "why": [
+     "T2 Q57: the clip ends 2.6s before the voice finishes \"नहीं है। ये रही answer key. एक डी; दो डी; तीन सी;\"",
+     "T3 highlights vs voice off by up to 2.3s inside the clip",
+     "T5 ROBOTIC – name heard wrongly: \"Rawls\" – heard \"rolls\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-18T12:27+05:30",
+    "names": [
+     "Rawls"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -7583,7 +7644,18 @@
    ],
    "caption": "💡 The concept behind the GS-IV MCQ: Ethics in Today's News\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV Concept – Ethics in Today's News | 17 December 2026\nThe concept behind the 12 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 42.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Private higher education at 2 PM",
-   "title": "GS-IV | Concept – Ethics in Today's News | 17 December 2026"
+   "title": "GS-IV | Concept – Ethics in Today's News | 17 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "a3bfc91029b481f39706395762056143",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Rawls\" – heard \"roles\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-18T12:27+05:30",
+    "names": [
+     "Rawls"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -7749,7 +7821,20 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "a0ae2b3a07c7a8214e59c9be9cafd67c",
+    "why": [
+     "T2 Q57: the clip ends 2.6s before the voice finishes \"नहीं है। ये रही answer key. एक डी; दो डी; तीन सी;\"",
+     "T3 highlights vs voice off by up to 2.3s inside the clip",
+     "T5 ROBOTIC – name heard wrongly: \"Rawls\" – heard \"rolls\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-18T12:27+05:30",
+    "names": [
+     "Rawls"
+    ]
+   }
   },
   {
    "platform": "youtube",
@@ -7819,7 +7904,18 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "e3bc8f87e967c4d1f449cb5887155645",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Rawls\" – heard \"roles\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-18T12:27+05:30",
+    "names": [
+     "Rawls"
+    ]
+   }
   },
   {
    "platform": "instagram",
