@@ -1758,7 +1758,17 @@
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/17_December_2026/Daily_Current_Affairs_-_Rashan_17_December_2026_PPT_Video_Hindi_Captions.srt",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/17_December_2026/thumb_ppt.jpg",
    "v51": true,
-   "v51_publish": "05:30"
+   "v51_publish": "05:30",
+   "sync": {
+    "result": "PASS",
+    "md5": "8bfbb39310d433cb8f8eefa7effe3e5e",
+    "why": [],
+    "checked": "2026-12-18T11:54+05:30",
+    "reviewed": "Listened 18 Dec 07:00 IST: PPT Complete 3946–3960 s – the CBO line 'एक percent in दो हज़ार पच्चीस से छब्बीस, तीन percent … पाँच percent from दो हज़ार अठाईस से उनतीस' is spoken in full at 3951–3958 s (Hindi + English hearing), in step with the slide – recognition miss",
+    "fails_before": [
+     "T0 MISSING voice 3951.6s: \"cbo: एक percent in दो हज़ार पच्चीस से छब्बीस,\" (heard 11%)"
+    ]
+   }
   },
   {
    "platform": "youtube",
@@ -2321,7 +2331,13 @@
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/17_December_2026/Daily_Current_Affairs_-_Rashan_17_December_2026_MCQs_Video_Hindi_Captions.srt",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/17_December_2026/thumb_d1.jpg",
    "v51": true,
-   "v51_publish": "10:00"
+   "v51_publish": "10:00",
+   "sync": {
+    "result": "PASS",
+    "md5": "406969a9c25bf63437403499ea82992b",
+    "why": [],
+    "checked": "2026-12-18T11:54+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -2942,7 +2958,17 @@
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/17_December_2026/Daily_Current_Affairs_-_Rashan_17_December_2026_MCQs_and_Explanations_Video_Hindi_Captions.srt",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/17_December_2026/thumb_d2.jpg",
    "v51": true,
-   "v51_publish": "20:55"
+   "v51_publish": "20:55",
+   "sync": {
+    "result": "FAIL",
+    "md5": "2581a22eff8f5164af5dbebc2614dfd7",
+    "why": [
+     "T0 MISSING voice 1949.3s: \"और इस बार हमें वो चुनने हैं जो सही नहीं हैं। सही जवाब है ऑप्शन सी।\" (heard 14%)",
+     "T0 MISSING voice 3280.8s: \"यानी सवाल सर्वत्र offshore patrol vessel के पीछे के concept पर है,\" (heard 33%)",
+     "T0 MISSING voice 3786.3s: \"पैंतीस बी; छत्तीस बी; सैंतीस ए; अड़तीस डी; उनतालीस सी; चालीस ए। इकताली\" (heard 0%)"
+    ],
+    "checked": "2026-12-18T11:54+05:30"
+   }
   },
   {
    "platform": "telegram",
