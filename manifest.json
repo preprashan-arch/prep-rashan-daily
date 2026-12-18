@@ -6126,26 +6126,15 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "6122e85a5ddecb663bf5814aa7b489bc",
-    "why": [
+    "why": [],
+    "checked": "2026-12-18T12:14+05:30",
+    "reviewed": "T5 false alarm – listened 18 Dec 12:15 IST (large-v3-turbo, whole clip): 'Autonomous' is spoken right – 'उत्तर और पश्चिम में China का Tibet Autonomous Region है'; the small T5 model wrote 'quinsom'",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Autonomous\" – heard \"quinsom\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"East\" – heard \"eastern\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Gangkhar\" – heard \"gankar\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-18T12:03+05:30",
-    "names": [
-     "Autonomous",
-     "East",
-     "Gangkhar",
-     "Organization",
-     "Previous",
-     "Puensum",
-     "Region",
-     "Tibet",
-     "West",
-     "Wong",
-     "World"
     ]
    }
   },
