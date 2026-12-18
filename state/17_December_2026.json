@@ -832,7 +832,9 @@
    "photo_id": "122118330687531280",
    "url": "https://www.facebook.com/122107782309531280/posts/122118330729531280",
    "tries": 0,
-   "time": "2026-12-18T14:07+05:30"
+   "time": "2026-12-18T14:07+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa1812-in-3c": {
    "status": "done",
