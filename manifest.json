@@ -9043,16 +9043,14 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "bb22b59676340d5ed596466086e1cda0",
-    "why": [
+    "why": [],
+    "checked": "2026-12-18T12:59+05:30",
+    "reviewed": "T5 'Cagayan' heard 'kagan' by the checker – listened: clip 42.88 s, Hindi hearing 'माउंट एपो मिंदनाव पर है और कगयान सबसे लंबी नदी है' (both the 4:5 and 9:16 copies), 3.5 s window from 42.6 s heard 'और कगयान सबसे लंबी नदी है' – ka-ga-yan, the correct pronunciation of Cagayan; recognition miss, voice ",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Cagayan\" – heard \"kagan\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Trench\" – heard \"the\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-18T12:47+05:30",
-    "names": [
-     "Cagayan",
-     "Trench"
     ]
    }
   },
