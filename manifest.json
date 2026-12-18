@@ -1661,7 +1661,16 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/17_December_2026/pa1812-in-8q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "efb1277c0ebe0e8b6d2192dc1d579aa7",
+    "why": [
+     "T2 Q31: the clip does not open with \"Question number 31\" (heard: \"1. 2 and 4 only\")",
+     "T3 highlights vs voice off by up to 2.6s inside the clip"
+    ],
+    "checked": "2026-12-18T13:09+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -1724,7 +1733,16 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "efb1277c0ebe0e8b6d2192dc1d579aa7",
+    "why": [
+     "T2 Q31: the clip does not open with \"Question number 31\" (heard: \"1. 2 and 4 only\")",
+     "T3 highlights vs voice off by up to 2.6s inside the clip"
+    ],
+    "checked": "2026-12-18T13:09+05:30"
+   }
   },
   {
    "day": 1,
@@ -4541,7 +4559,16 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "1d763c41593a9c617dccd488cb590b00",
+    "why": [
+     "T2 Q31: the clip does not open with \"Question number 31\" (heard: \"1. 2 and 4 only\")",
+     "T3 highlights vs voice off by up to 2.6s inside the clip"
+    ],
+    "checked": "2026-12-18T13:09+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -9749,7 +9776,16 @@
    "cover": "pa1812-in-8a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/17_December_2026/pa1812-in-8a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-III MCQ answers explained – all 3 levels: India–US interim trade agreement\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – India–US interim trade agreement | 17 December 2026\nThe questions went live at 8 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 9:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS3",
-   "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (a) II and III only\n🏆 The UPSC Expert: (b) There are two correct statements, that are statements I and III."
+   "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (a) II and III only\n🏆 The UPSC Expert: (b) There are two correct statements, that are statements I and III.",
+   "sync": {
+    "result": "FAIL",
+    "md5": "5f760b8fc2fc4e51bfe85979e8b8939b",
+    "why": [
+     "T2 a spoken word is cut at the clip end (2195.3s): \"Concession\"",
+     "T2 Q33: the clip ends 0.2s before the voice finishes \"े sensitive farm products concessions से बाहर हैं।\""
+    ],
+    "checked": "2026-12-18T13:09+05:30"
+   }
   },
   {
    "platform": "instagram",
@@ -9801,7 +9837,13 @@
    "cover": "pa1812-in-8c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/17_December_2026/pa1812-in-8c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-III MCQ: India–US Interim BTA\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – India–US Interim BTA | 17 December 2026\nThe concept behind the 8 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 25.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS3",
-   "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan"
+   "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
+   "sync": {
+    "result": "PASS",
+    "md5": "aeae049f5917e67e91f8a9b3cb9e5897",
+    "why": [],
+    "checked": "2026-12-18T13:09+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -9925,7 +9967,16 @@
    ],
    "caption": "✅ GS-III MCQ answers explained – all 3 levels: India–US interim trade agreement\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – India–US interim trade agreement | 17 December 2026\nThe questions went live at 8 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 9:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (a) II and III only\n🏆 The UPSC Expert: (b) There are two correct statements, that are statements I and III.",
-   "title": "GS-III | MCQs Explained (3 levels) – India–US interim trade agreement | 17 December 2026"
+   "title": "GS-III | MCQs Explained (3 levels) – India–US interim trade agreement | 17 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "5f760b8fc2fc4e51bfe85979e8b8939b",
+    "why": [
+     "T2 a spoken word is cut at the clip end (2195.3s): \"Concession\"",
+     "T2 Q33: the clip ends 0.2s before the voice finishes \"े sensitive farm products concessions से बाहर हैं।\""
+    ],
+    "checked": "2026-12-18T13:09+05:30"
+   }
   },
   {
    "platform": "facebook",
@@ -9976,7 +10027,13 @@
    ],
    "caption": "💡 The concept behind the GS-III MCQ: India–US Interim BTA\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – India–US Interim BTA | 17 December 2026\nThe concept behind the 8 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 25.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
-   "title": "GS-III | Concept – India–US Interim BTA | 17 December 2026"
+   "title": "GS-III | Concept – India–US Interim BTA | 17 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "aeae049f5917e67e91f8a9b3cb9e5897",
+    "why": [],
+    "checked": "2026-12-18T13:09+05:30"
+   }
   },
   {
    "kind": "photo",
@@ -10142,7 +10199,16 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "df140110fc8082db501b713a3ed526f5",
+    "why": [
+     "T2 a spoken word is cut at the clip end (2195.3s): \"Concession\"",
+     "T2 Q33: the clip ends 0.2s before the voice finishes \"े sensitive farm products concessions से बाहर हैं।\""
+    ],
+    "checked": "2026-12-18T13:09+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -10212,7 +10278,13 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "04444d7f85b1c64e19ca0634273a29f3",
+    "why": [],
+    "checked": "2026-12-18T13:09+05:30"
+   }
   },
   {
    "platform": "telegram",
