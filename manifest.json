@@ -8717,7 +8717,18 @@
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/17_December_2026/pa1812-in-6c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: The Philippines on the Map\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – The Philippines on the Map | 17 December 2026\nThe concept behind the 4 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 3.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS1",
    "next_tag": "Next Question Tests your Knowledge on IBC at 10 at 6 PM",
-   "recut": "18 Dec 2026 BUILD: start moved from 80.00 s (mid 'पहला topic') to 79.57 s, the pause before it – found by the SIMPLE CHECKS test (A6)"
+   "recut": "18 Dec 2026 BUILD: start moved from 80.00 s (mid 'पहला topic') to 79.57 s, the pause before it – found by the SIMPLE CHECKS test (A6)",
+   "sync": {
+    "result": "FAIL",
+    "md5": "eb5e4ad09dbefb00e2bcc7fc857e4a35",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Strait\" – heard \"straight\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-18T15:04+05:30",
+    "names": [
+     "Strait"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -8904,7 +8915,18 @@
    "caption": "💡 The concept behind the GS-I MCQ: The Philippines on the Map\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – The Philippines on the Map | 17 December 2026\nThe concept behind the 4 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 3.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on IBC at 10 at 6 PM",
    "title": "GS-I | Concept – The Philippines on the Map | 17 December 2026",
-   "recut": "18 Dec 2026 BUILD: start moved from 80.00 s (mid 'पहला topic') to 79.57 s, the pause before it – found by the SIMPLE CHECKS test (A6)"
+   "recut": "18 Dec 2026 BUILD: start moved from 80.00 s (mid 'पहला topic') to 79.57 s, the pause before it – found by the SIMPLE CHECKS test (A6)",
+   "sync": {
+    "result": "FAIL",
+    "md5": "eb5e4ad09dbefb00e2bcc7fc857e4a35",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Strait\" – heard \"straight\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-18T15:04+05:30",
+    "names": [
+     "Strait"
+    ]
+   }
   },
   {
    "kind": "photo",
@@ -9152,7 +9174,18 @@
     "Shorts",
     "UPSC concept"
    ],
-   "recut": "18 Dec 2026 BUILD: start moved from 80.00 s (mid 'पहला topic') to 79.57 s, the pause before it – found by the SIMPLE CHECKS test (A6)"
+   "recut": "18 Dec 2026 BUILD: start moved from 80.00 s (mid 'पहला topic') to 79.57 s, the pause before it – found by the SIMPLE CHECKS test (A6)",
+   "sync": {
+    "result": "FAIL",
+    "md5": "cb74f63397c39ce4790a4463d2557ac0",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Strait\" – heard \"straight\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-18T15:04+05:30",
+    "names": [
+     "Strait"
+    ]
+   }
   },
   {
    "platform": "instagram",
