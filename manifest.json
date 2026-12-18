@@ -297,14 +297,13 @@
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/17_December_2026/pa1812-in-2q_cover_B1.jpg",
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "ad401aa8731545e875eea1c4a52c8537",
-    "why": [
+    "why": [],
+    "checked": "2026-12-18T12:19+05:30",
+    "reviewed": "T5 false alarm – listened 18 Dec 12:20 IST (large-v3-turbo, whole clip): the table heading is read 'the project, located on, and Role. Row 1: Inchampalli, Godavari …' – 'Role' spoken right (role/roll are homophones); the small T5 model wrote 'roll'",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Role\" – heard \"roll\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-18T12:14+05:30",
-    "names": [
-     "Role"
     ]
    }
   },
@@ -371,14 +370,13 @@
    "v51": true,
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "ad401aa8731545e875eea1c4a52c8537",
-    "why": [
+    "why": [],
+    "checked": "2026-12-18T12:19+05:30",
+    "reviewed": "T5 false alarm – listened 18 Dec 12:20 IST (large-v3-turbo, whole clip): the table heading is read 'the project, located on, and Role. Row 1: Inchampalli, Godavari …' – 'Role' spoken right (role/roll are homophones); the small T5 model wrote 'roll'",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Role\" – heard \"roll\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-18T12:14+05:30",
-    "names": [
-     "Role"
     ]
    }
   },
