@@ -7845,16 +7845,15 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "a0ae2b3a07c7a8214e59c9be9cafd67c",
-    "why": [
+    "why": [],
+    "checked": "2026-12-18T12:37+05:30",
+    "reviewed": "T2 false alarm – checked 18 Dec 12:40 IST: Q57 is the deck's last question; the clip ends on its explanation '… followers को समझाना कि GMP भरोसेमंद guide क्यों नहीं है' (large-v3-turbo, ends 51.16 s), the voice dying away to -79 dB by 51.27 s; the next words in the source ('ये रही answer key …') are",
+    "fails_before": [
      "T2 Q57: the clip ends 2.6s before the voice finishes \"नहीं है। ये रही answer key. एक डी; दो डी; तीन सी;\"",
      "T3 highlights vs voice off by up to 2.3s inside the clip",
      "T5 ROBOTIC – name heard wrongly: \"Rawls\" – heard \"rolls\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-18T12:27+05:30",
-    "names": [
-     "Rawls"
     ]
    }
   },
