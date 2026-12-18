@@ -771,6 +771,34 @@
    "lang": "hi",
    "processing": "succeeded",
    "error": null
+  },
+  "pa1812-te-3a": {
+   "status": "done",
+   "id": 2632,
+   "url": "https://t.me/Prep_Rashan/2632",
+   "tries": 0,
+   "time": "2026-12-18T13:47+05:30"
+  },
+  "pa1812-fa-3a": {
+   "status": "done",
+   "id": "1689606962617849",
+   "url": "https://www.facebook.com/reel/1689606962617849/",
+   "tries": 0,
+   "time": "2026-12-18T13:47+05:30"
+  },
+  "pa1812-in-3a": {
+   "status": "done",
+   "id": "18001342404018471",
+   "url": "https://www.instagram.com/reel/DhFTbQtx5A2/",
+   "tries": 0,
+   "time": "2026-12-18T13:47+05:30"
+  },
+  "v51-mains-am-in": {
+   "status": "done",
+   "id": "17927778864220459",
+   "url": "https://www.instagram.com/reel/DhFTZkxgmSV/",
+   "tries": 0,
+   "time": "2026-12-18T13:47+05:30"
   }
  },
  "links": {
