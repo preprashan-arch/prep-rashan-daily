@@ -907,5 +907,15 @@
   "YT_PPT": "https://youtu.be/PjM4jlP0gGs",
   "YT_MCQ": "https://youtu.be/lIomPjyRfZg",
   "YT_EXP": "https://youtu.be/kX7sC-7szt8"
+ },
+ "swaps": {
+  "pa1812-yo-6c": {
+   "md5": "cb74f63397c39ce4790a4463d2557ac0",
+   "live": "xpnNacnxtFg",
+   "live_url": "https://youtu.be/xpnNacnxtFg",
+   "why": "set 6 Concept Short (publishAt 17:39 IST) opened mid-word 'topic' – re-cut to start in the pause before 'पहला topic' (79.57 s); found by the SIMPLE CHECKS test (A6), BUILD 18 Dec 2026",
+   "marked": "2026-12-18T15:01+05:30",
+   "status": "waiting"
+  }
  }
 }
