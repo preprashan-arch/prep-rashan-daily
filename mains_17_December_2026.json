@@ -1,0 +1,675 @@
+{
+ "edition": "17 December 2026",
+ "file": "17_December_2026",
+ "date": "18 December 2026",
+ "vote": {
+  "am": "Which question should we decode on YouTube tonight? Comment 1, 2, 3, 4 or 5 👇",
+  "pm": "Which one should we decode tonight at 8:15 PM? Vote 6, 7, 8, 9 or 10 in the comments 👇"
+ },
+ "items": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "topic": "philippines",
+   "case": false,
+   "q": "An archipelago lying along a convergent plate margin is both gifted and endangered by its geology. Discuss with reference to the Philippines, and draw lessons for India's island territories.",
+   "decode": {
+    "directive": "Discuss – bring out both the gifts and the dangers, then the lessons",
+    "demands": [
+     "1. The geological gifts of such an archipelago",
+     "2. The hazards it faces",
+     "3. Lessons for India's island territories"
+    ],
+    "limiters": "Physical geography; plate tectonics; hidden demand – why the same process gives both wealth and risk",
+    "skeleton": "Intro: location and setting → Body: (a) gifts (b) hazards (c) lessons for India → Conclusion: live with the plate margin"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The Philippines is an archipelago of about 7,641 islands in three groups, with no land boundary. It sits where oceanic plates sink beneath the Asian margin on the Pacific 'Ring of Fire', so one set of processes shapes both its wealth and its risks."
+    ],
+    [
+     "Geological gifts",
+     "• Volcanic ash weathers into fertile soils that support dense farming.\n• Underground heat makes it a major producer of geothermal power.\n• Subduction has left deposits of metals such as copper and nickel.\n• A long, broken coastline gives rich fisheries and a strategic place between the South China Sea and the Pacific."
+    ],
+    [
+     "Hazards",
+     "• Active volcanoes such as Mayon, Taal and Pinatubo; Pinatubo's 1991 eruption was among the largest of the century.\n• Earthquakes and tsunamis from the deep Philippine Trench to the east.\n• Typhoons born over the warm western Pacific, and landslides on steep slopes.\n• Scattered islands slow down relief and rescue."
+    ],
+    [
+     "Lessons for India",
+     "• The Andaman and Nicobar Islands lie on a similar subduction margin, as the 2004 tsunami showed; Barren Island is an active volcano.\n• Low coral islands of Lakshadweep face sea-level rise.\n• India needs island-wise hazard maps, strict building codes, tsunami warning to the last village and protected coral reefs and mangroves.\n• The same position can power a blue economy and maritime security."
+    ],
+    [
+     "Conclusion",
+     "The lesson is not to fear the plate margin but to plan for it. Hazard-aware development can turn an exposed location into a lasting advantage for India's islands."
+    ]
+   ],
+   "check": [
+    "All three demands – gifts, hazards, lessons",
+    "Correct concepts: subduction, Ring of Fire, trench",
+    "Examples: Mayon, Pinatubo, Andaman and Nicobar, Lakshadweep",
+    "Balanced conclusion with a forward look"
+   ],
+   "word_count": 239,
+   "narr": {
+    "q": "पहला question, GS paper एक से, पंद्रह marks का, दो सौ पचास words. An archipelago lying along a convergent plate margin is both gifted and endangered by its geology. Discuss with reference to the Philippines, and draw lessons for India's island territories.",
+    "decode": "इस question को decode करते हैं। Directive है discuss, यानी gifts और dangers दोनों बताने हैं, और फिर lessons। तीन demands हैं, पहली, ऐसे archipelago की geological gifts, दूसरी, उसके hazards, और तीसरी, India के island territories के लिए lessons। Hidden demand है कि एक ही process wealth और risk दोनों क्यों देता है।",
+    "a": [
+     "Introduction में कहिए कि Philippines लगभग सात हज़ार छह सौ इकतालीस islands का archipelago है, तीन groups में, और इसकी कोई land boundary नहीं है। ये Pacific के Ring of Fire पर है, जहाँ oceanic plates Asian margin के नीचे धँसती हैं, इसलिए एक ही process इसकी wealth और risk दोनों तय करता है।",
+     "पहली sub heading, geological gifts। Volcanic ash से उपजाऊ मिट्टी बनती है, जिस पर घनी खेती होती है। ज़मीन के नीचे की गर्मी से ये geothermal power का बड़ा producer है। Subduction से copper और nickel जैसी धातुएँ मिलती हैं। और लंबी, कटी फटी coastline से समृद्ध fisheries और South China Sea और Pacific के बीच strategic जगह मिलती है।",
+     "दूसरी sub heading, hazards। मायोन, ताल और पिनाटुबो जैसे active volcanoes हैं, और उन्नीस सौ इक्यानवे में पिनाटुबो का विस्फोट सदी के सबसे बड़े विस्फोटों में था। पूरब की गहरी Philippine Trench से भूकंप और tsunami आते हैं। गर्म western Pacific से typhoons आते हैं, खड़ी ढलानों पर landslides होते हैं, और बिखरे islands की वजह से राहत और बचाव धीमा होता है।",
+     "तीसरी sub heading, India के लिए lessons। Andaman और Nicobar Islands भी वैसे ही subduction margin पर हैं, जैसा दो हज़ार चार की tsunami ने दिखाया, और Barren Island एक active volcano है। Lakshadweep के नीचे coral islands को sea level बढ़ने का ख़तरा है। India को island wise hazard maps, सख़्त building codes, आख़िरी गाँव तक tsunami warning और coral reefs और mangroves की रक्षा चाहिए। यही location blue economy और maritime security की ताक़त भी बन सकती है।",
+     "Conclusion में कहिए कि सबक plate margin से डरने का नहीं, उसके लिए plan करने का है। Hazard को ध्यान में रखकर किया गया development एक खुली, असुरक्षित location को India के islands के लिए लंबे फ़ायदे में बदल सकता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands, यानी gifts, hazards और lessons, आईं या नहीं, subduction, Ring of Fire और trench जैसे concepts सही हैं या नहीं, मायोन, पिनाटुबो, Andaman और Nicobar और Lakshadweep के examples हैं या नहीं, और conclusion आगे की सोच के साथ balanced है या नहीं।"
+   }
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "topic": "godcauvery",
+   "case": false,
+   "q": "Inter-basin transfer of river water is often presented as the answer to India's uneven water endowment. Examine its promise and its pitfalls with reference to the peninsular rivers.",
+   "decode": {
+    "directive": "Examine – look at the promise and the pitfalls with evidence",
+    "demands": [
+     "1. The promise of inter-basin transfer",
+     "2. Its pitfalls in the peninsula"
+    ],
+    "limiters": "Peninsular rivers; distribution of water resources; hidden demand – is the 'surplus' really surplus?",
+    "skeleton": "Intro: the National Perspective Plan → Body: (a) promise (b) pitfalls → Conclusion: transfer plus local conservation"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "India's rain and rivers are unevenly spread. The National Perspective Plan of 1980 proposed 30 links, 14 Himalayan and 16 peninsular, and the National Water Development Agency was set up in 1982 to study them."
+    ],
+    [
+     "Promise",
+     "• Moves surplus water of the Godavari and Mahanadi to the deficit Krishna, Pennar and Cauvery basins.\n• Irrigation and drinking water for rain-shadow districts, and drought-proofing.\n• Some hydropower and inland navigation, and lower flood peaks in surplus basins."
+    ],
+    [
+     "Pitfalls",
+     "• The 'surplus' is contested; upstream States want their own needs met first, so consent is slow.\n• Submergence of forests and villages, and displacement of people.\n• Less silt reaching deltas, and changed estuaries.\n• Lifting water over the Deccan plateau needs large amounts of energy.\n• Very high cost, long gestation and uncertain flows under climate change."
+    ],
+    [
+     "Conclusion",
+     "Links can help only with basin-wise science, fair water sharing agreed by all riparian States, and parallel local harvesting and efficient irrigation."
+    ]
+   ],
+   "check": [
+    "Both demands – promise and pitfalls",
+    "Evidence: 1980 Plan, 30 links, the 1982 agency",
+    "Peninsular examples named",
+    "Way forward in the conclusion"
+   ],
+   "word_count": 152,
+   "narr": {
+    "q": "दूसरा question, GS paper एक से, दस marks का, एक सौ पचास words. Inter-basin transfer of river water is often presented as the answer to India's uneven water endowment. Examine its promise and its pitfalls with reference to the peninsular rivers.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी evidence के साथ promise और pitfalls देखने हैं। दो demands हैं, पहली, inter basin transfer का promise, और दूसरी, peninsula में इसके pitfalls। Hidden demand है कि जिसे surplus कहा जाता है, क्या वो सच में surplus है।",
+    "a": [
+     "Introduction में कहिए कि India में बारिश और नदियाँ असमान रूप से फैली हैं। उन्नीस सौ अस्सी के National Perspective Plan में तीस links प्रस्तावित हुए, चौदह Himalayan और सोलह peninsular, और इनकी study के लिए उन्नीस सौ बयासी में National Water Development Agency बनी।",
+     "पहली sub heading, promise। गोदावरी और महानदी का surplus पानी कम पानी वाले कृष्णा, पेन्नार और कावेरी basins तक पहुँचता है। Rain shadow districts को सिंचाई और पीने का पानी मिलता है, और सूखे से बचाव होता है। साथ में कुछ hydropower और inland navigation भी, और surplus basins में बाढ़ की चोटियाँ कम होती हैं।",
+     "दूसरी sub heading, pitfalls। Surplus पर ही विवाद है, ऊपर के States पहले अपनी ज़रूरत पूरी करना चाहते हैं, इसलिए सहमति धीमी है। जंगल और गाँव डूबते हैं, लोग विस्थापित होते हैं। Deltas तक silt कम पहुँचती है और estuaries बदलते हैं। Deccan plateau के ऊपर पानी उठाने में बहुत ज़्यादा energy लगती है। लागत बहुत ज़्यादा है, समय लंबा है, और climate change में flows अनिश्चित हैं।",
+     "Conclusion में कहिए कि links तभी काम आएँगे जब basin wise science हो, सभी riparian States की सहमति से पानी का fair बँटवारा हो, और साथ में local water harvesting और efficient irrigation भी हो।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, promise और pitfalls, आईं या नहीं, उन्नीस सौ अस्सी का Plan, तीस links और उन्नीस सौ बयासी की agency जैसा evidence है या नहीं, peninsular examples हैं या नहीं, और conclusion में way forward है या नहीं।"
+   }
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "eufta",
+   "case": false,
+   "q": "The India–European Union Free Trade Agreement opens a vast market, but its real test lies beyond tariffs. Critically examine, and suggest measures that would help Indian exporters benefit from it.",
+   "decode": {
+    "directive": "Critically examine – weigh the gains against the non-tariff hurdles, then suggest",
+    "demands": [
+     "1. The gains the agreement offers",
+     "2. The hurdles beyond tariffs",
+     "3. Measures to help exporters benefit"
+    ],
+    "limiters": "Bilateral agreements affecting India's interests; hidden demand – a strategic as well as a trade reading",
+    "skeleton": "Intro: long negotiation, scale → Body: (a) gains (b) hurdles beyond tariffs (c) measures → Conclusion: preparation decides gains"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Talks that began in 2007, stalled in 2013 and resumed in 2022 have produced a Free Trade Agreement between India and the European Union. Together they hold about two billion people and a quarter of world output; the agreement now awaits ratification."
+    ],
+    [
+     "Gains",
+     "• About 99.5% of India's exports by value are covered, and 90.7% enter duty-free from the first day.\n• Better access for labour-intensive goods and services, and a hedge against over-reliance on one or two markets.\n• Deeper ties in supply chains, technology and clean energy, backed by a €500 million climate support package.\n• Sensitive farm products such as dairy, cereals and poultry are kept out."
+    ],
+    [
+     "Hurdles beyond tariffs",
+     "• The carbon border tax on iron, steel and aluminium can wipe out tariff gains.\n• The deforestation rule demands traceability for farm exports.\n• Extended producer responsibility and strict standards raise costs for small firms.\n• No investment protection agreement yet, and public procurement is outside the deal."
+    ],
+    [
+     "Measures",
+     "• Carbon accounting and cleaner production, linked to India's carbon credit market.\n• Testing, certification and traceability support for small exporters.\n• Mutual recognition of standards and a quick investment protection pact.\n• Export help desks in each cluster, and monitoring of safeguards."
+    ],
+    [
+     "Conclusion",
+     "The agreement opens the door, but standards and carbon rules decide who walks through it. Early preparation will turn market access into real export growth."
+    ]
+   ],
+   "check": [
+    "All three demands – gains, hurdles, measures",
+    "Data: 99.5% coverage, 90.7% duty-free",
+    "Non-tariff barriers named precisely",
+    "Specific measures and a balanced conclusion"
+   ],
+   "word_count": 223,
+   "narr": {
+    "q": "तीसरा question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. The India–European Union Free Trade Agreement opens a vast market, but its real test lies beyond tariffs. Critically examine, and suggest measures that would help Indian exporters benefit from it.",
+    "decode": "इस question को decode करते हैं। Directive है critically examine, यानी gains को non tariff hurdles के सामने तौलना, और फिर suggest करना। तीन demands हैं, पहली, agreement के gains, दूसरी, tariffs से आगे की hurdles, और तीसरी, exporters के फ़ायदे के लिए measures। Hidden demand है कि इसे trade के साथ strategic नज़र से भी पढ़िए।",
+    "a": [
+     "Introduction में कहिए कि दो हज़ार सात में शुरू हुई, दो हज़ार तेरह में रुकी और दो हज़ार बाईस में फिर शुरू हुई बातचीत से India और European Union के बीच Free Trade Agreement बना है। दोनों में लगभग दो अरब लोग और दुनिया के output का एक चौथाई हिस्सा है, और अब ये ratification का इंतज़ार कर रहा है।",
+     "पहली sub heading, gains। India के निन्यानवे point पाँच percent exports, value के हिसाब से, cover होते हैं, और नब्बे point सात percent पहले दिन से duty free जाते हैं। Labour intensive goods और services को बेहतर access मिलता है, और एक दो markets पर ज़्यादा निर्भरता से बचाव होता है। Supply chains, technology और clean energy में रिश्ते गहरे होते हैं, साथ में पाँच सौ million euro का climate support package है। और dairy, cereals और poultry जैसे sensitive farm products बाहर रखे गए हैं।",
+     "दूसरी sub heading, tariffs से आगे की hurdles। Iron, steel और aluminium पर carbon border tax tariff gains को ख़त्म कर सकता है। Deforestation rule farm exports के लिए traceability माँगता है। Extended producer responsibility और सख़्त standards छोटी firms की लागत बढ़ाते हैं। Investment protection agreement अभी नहीं है, और public procurement deal से बाहर है।",
+     "तीसरी sub heading, measures। India के carbon credit market से जुड़ा carbon accounting और साफ़ production। छोटे exporters के लिए testing, certification और traceability में मदद। Standards की mutual recognition और जल्दी investment protection pact। हर cluster में export help desks, और safeguards की निगरानी।",
+     "Conclusion में कहिए कि agreement दरवाज़ा खोलता है, लेकिन standards और carbon rules तय करते हैं कि उससे कौन आगे जाएगा। जल्दी की गई तैयारी ही market access को असली export growth में बदलेगी।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands, यानी gains, hurdles और measures, आईं या नहीं, निन्यानवे point पाँच percent coverage और नब्बे point सात percent duty free जैसा data है या नहीं, non tariff barriers सही नाम से आए या नहीं, और measures specific हैं और conclusion balanced है या नहीं।"
+   }
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "privhe",
+   "case": false,
+   "q": "Can the rapid growth of private higher education be reconciled with the constitutional commitment to equality of opportunity? Discuss, and suggest suitable measures.",
+   "decode": {
+    "directive": "Discuss – answer the direct question, then suggest",
+    "demands": [
+     "1. Whether and how the two can be reconciled",
+     "2. Suitable measures"
+    ],
+    "limiters": "Issues relating to education; welfare of vulnerable sections; hidden demand – private capacity is needed, so the answer is 'yes, with conditions'",
+    "skeleton": "Intro: private share of colleges → Body: (a) concerns (b) constitutional tools and measures → Conclusion: conditional yes"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Most colleges in India are now privately managed. They add capacity the State alone cannot fund, but high fees can shut out poor and socially disadvantaged students."
+    ],
+    [
+     "Concerns",
+     "• Fees beyond the reach of most families.\n• Weak admission of reserved categories in unaided institutions.\n• Institutions crowded in cities, leaving backward districts behind.\n• Uneven quality and commercialisation, with capitation fees and opaque admissions in some places."
+    ],
+    [
+     "Reconciling the two",
+     "• Article 15(5) allows reservation in private institutions, aided or unaided.\n• Courts allow reasonable fees but no profiteering, checked by fee committees.\n• Transparent, merit-based admission through common entrance tests.\n• Need-based scholarships and an equity fund can cover fees.\n• Approvals linked to under-served districts, and 'light but tight' regulation under NEP 2020."
+    ],
+    [
+     "Conclusion",
+     "Private growth and social justice can go together if the State regulates fees and access firmly while letting good institutions grow."
+    ]
+   ],
+   "check": [
+    "Direct answer to 'can it be reconciled'",
+    "Constitutional base: Article 15(5)",
+    "Concrete measures – scholarships, fee control, regional spread",
+    "Balanced conclusion"
+   ],
+   "word_count": 141,
+   "narr": {
+    "q": "चौथा question, GS paper दो से, दस marks का, एक सौ पचास words. Can the rapid growth of private higher education be reconciled with the constitutional commitment to equality of opportunity? Discuss, and suggest suitable measures.",
+    "decode": "इस question को decode करते हैं। Directive है discuss, यानी सीधे सवाल का जवाब देना, और फिर measures suggest करना। दो demands हैं, पहली, क्या और कैसे दोनों का मेल हो सकता है, और दूसरी, उपयुक्त measures। Hidden demand है कि private capacity ज़रूरी है, इसलिए जवाब है हाँ, लेकिन शर्तों के साथ।",
+    "a": [
+     "Introduction में कहिए कि India में ज़्यादातर colleges अब private management में हैं। ये वो capacity जोड़ते हैं जिसका ख़र्च अकेला State नहीं उठा सकता, लेकिन ऊँची fees ग़रीब और सामाजिक रूप से पिछड़े students को बाहर कर सकती है।",
+     "पहली sub heading, concerns। Fees ज़्यादातर परिवारों की पहुँच से बाहर है। Unaided institutions में reserved categories का admission कमज़ोर है। Institutions शहरों में भीड़ लगाते हैं, पिछड़े districts पीछे छूट जाते हैं। और quality असमान है, commercialisation भी है, कहीं कहीं capitation fees और अपारदर्शी admissions के साथ।",
+     "दूसरी sub heading, दोनों का मेल। Article पंद्रह, clause पाँच, private institutions में, aided हों या unaided, reservation की इजाज़त देता है। Courts reasonable fees की इजाज़त देते हैं लेकिन profiteering की नहीं, जिसे fee committees check करती हैं। Common entrance tests से पारदर्शी, merit based admission हो। Need based scholarships और equity fund fees cover कर सकते हैं। और approvals को कम सुविधा वाले districts से जोड़ा जाए, साथ में NEP दो हज़ार बीस का light but tight regulation।",
+     "Conclusion में कहिए कि अगर State fees और access को मज़बूती से regulate करे और अच्छे institutions को बढ़ने दे, तो private growth और social justice साथ चल सकते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। क्या मेल हो सकता है, इसका सीधा जवाब है या नहीं, Article पंद्रह, clause पाँच का constitutional base है या नहीं, scholarships, fee control और regional spread जैसे ठोस measures हैं या नहीं, और conclusion balanced है या नहीं।"
+   }
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "minesafety",
+   "case": false,
+   "q": "Despite a long-standing legal framework, disasters in mines continue to recur in India. Examine the gaps in mine-safety governance and suggest remedies.",
+   "decode": {
+    "directive": "Examine – find the gaps with evidence, then suggest",
+    "demands": [
+     "1. Gaps in mine-safety governance",
+     "2. Remedies"
+    ],
+    "limiters": "Government policies and their implementation; statutory bodies; hidden demand – the law exists, enforcement fails",
+    "skeleton": "Intro: framework and the toll → Body: (a) gaps (b) remedies → Conclusion: a safety culture"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Mine safety rests on the Mines Act, 1952, the Directorate General of Mines Safety, the Coal Mines Regulations, 2017 and the Occupational Safety, Health and Working Conditions Code, 2020. Yet coal mining saw about 39 fatal accidents a year in 2020 to 24."
+    ],
+    [
+     "Gaps",
+     "• Inspections are irregular and the safety regulator is stretched.\n• Lapses in ventilation and gas monitoring, such as carbon monoxide build-up.\n• Contract and migrant workers with little training.\n• Weak emergency drills and rescue readiness.\n• Illegal mining, and inquiries that end without accountability."
+    ],
+    [
+     "Remedies",
+     "• Real-time gas sensors linked to a control room.\n• More inspectors, digital inspection records and independent safety audits.\n• Certified training for every contract worker.\n• Well-equipped rescue stations and regular mock drills.\n• Time-bound inquiries with penalties on management."
+    ],
+    [
+     "Conclusion",
+     "The rules exist; what is missing is enforcement and a culture in which safety comes before output."
+    ]
+   ],
+   "check": [
+    "Both demands – gaps and remedies",
+    "Framework named correctly",
+    "Data: about 39 fatal accidents a year",
+    "Specific, practical remedies"
+   ],
+   "word_count": 141,
+   "narr": {
+    "q": "पाँचवाँ question, GS paper दो से, दस marks का, एक सौ पचास words. Despite a long-standing legal framework, disasters in mines continue to recur in India. Examine the gaps in mine-safety governance and suggest remedies.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी evidence के साथ gaps ढूँढना, और फिर remedies suggest करना। दो demands हैं, पहली, mine safety governance के gaps, और दूसरी, remedies। Hidden demand है कि law मौजूद है, enforcement fail होता है।",
+    "a": [
+     "Introduction में कहिए कि mine safety, Mines Act उन्नीस सौ बावन, Directorate General of Mines Safety, Coal Mines Regulations दो हज़ार सत्रह, और Occupational Safety, Health and Working Conditions Code दो हज़ार बीस पर टिकी है। फिर भी दो हज़ार बीस से चौबीस तक coal mining में हर साल लगभग उनतालीस जानलेवा हादसे हुए।",
+     "पहली sub heading, gaps। Inspections नियमित नहीं हैं और safety regulator पर बोझ ज़्यादा है। Ventilation और gas monitoring में चूक होती है, जैसे carbon monoxide का जमा होना। Contract और migrant workers को बहुत कम training मिलती है। Emergency drills और rescue की तैयारी कमज़ोर है। Illegal mining है, और inquiries बिना जवाबदेही के ख़त्म हो जाती हैं।",
+     "दूसरी sub heading, remedies। Control room से जुड़े real time gas sensors। ज़्यादा inspectors, digital inspection records और independent safety audits। हर contract worker के लिए certified training। अच्छे साधनों वाले rescue stations और नियमित mock drills। और management पर penalties के साथ तय समय में inquiries।",
+     "Conclusion में कहिए कि नियम मौजूद हैं, कमी enforcement की है, और ऐसी culture की जिसमें safety output से पहले आए।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, gaps और remedies, आईं या नहीं, framework सही नाम से आया या नहीं, हर साल लगभग उनतालीस हादसों का data है या नहीं, और remedies specific और practical हैं या नहीं।"
+   }
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "usbta",
+   "case": false,
+   "q": "The India–US interim Bilateral Trade Agreement trades market access for policy space in selected sectors. Critically examine its implications for the Indian economy, and suggest measures to maximise its gains.",
+   "decode": {
+    "directive": "Critically examine – gains, costs and safeguards, then suggest",
+    "demands": [
+     "1. Implications – gains and concerns – for the economy",
+     "2. Measures to maximise gains"
+    ],
+    "limiters": "Effects of trade policy on the economy; hidden demand – what India kept out, and why",
+    "skeleton": "Intro: first phase of a larger deal → Body: (a) gains (b) policy space kept (c) concerns (d) measures → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "India and the United States have substantially concluded an interim trade agreement, the first phase of a larger deal. It aims at bilateral trade of USD 500 billion by 2030; in 2025 India's goods exports to the US were about USD 104 billion."
+    ],
+    [
+     "Gains",
+     "• Exemption for more than 1,850 product categories worth about USD 16 billion.\n• Protection under the US security tariff rules for aircraft parts, generic medicines and auto parts.\n• Steadier access to a market that imports about USD 3 trillion of goods a year."
+    ],
+    [
+     "Policy space kept",
+     "• Wheat, rice, millets, dairy and genetically modified foods kept out.\n• Only quota-limited entry for items such as almonds, walnuts and apples.\n• India's data protection law retained, with no binding data-flow commitments."
+    ],
+    [
+     "Concerns",
+     "• A residual additional tariff can leave exporters behind rivals such as Vietnam and Bangladesh.\n• A stated intention to buy US goods worth USD 500 billion over five years may raise imports.\n• A rebalancing clause brings uncertainty; consistency with WTO rules must be ensured."
+    ],
+    [
+     "Measures",
+     "• Sector plans for pharma, auto parts and electronics, with testing and quality support.\n• Higher farm productivity behind the safeguards.\n• A push for services, where India already exports about USD 317 billion of digitally delivered services.\n• Diversify through the EU and other agreements."
+    ],
+    [
+     "Conclusion",
+     "Used well, the deal can steady India's largest export market while protecting farmers and data. Its gains will depend on export readiness at home."
+    ]
+   ],
+   "check": [
+    "Both demands – implications and measures",
+    "Data: USD 500 billion target, 1,850 categories",
+    "Safeguards and concerns both covered",
+    "Specific measures and a balanced conclusion"
+   ],
+   "word_count": 233,
+   "narr": {
+    "q": "छठा question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. The India–US interim Bilateral Trade Agreement trades market access for policy space in selected sectors. Critically examine its implications for the Indian economy, and suggest measures to maximise its gains.",
+    "decode": "इस question को decode करते हैं। Directive है critically examine, यानी gains, costs और safeguards तौलना, और फिर suggest करना। दो demands हैं, पहली, economy पर implications, gains और concerns दोनों, और दूसरी, gains बढ़ाने के measures। Hidden demand है कि India ने क्या बाहर रखा और क्यों।",
+    "a": [
+     "Introduction में कहिए कि India और United States ने एक interim trade agreement को substantially पूरा कर लिया है, जो एक बड़ी deal का पहला phase है। इसका लक्ष्य दो हज़ार तीस तक पाँच सौ billion dollar का bilateral trade है, और दो हज़ार पच्चीस में India के goods exports US को लगभग एक सौ चार billion dollar थे।",
+     "पहली sub heading, gains। एक हज़ार आठ सौ पचास से ज़्यादा product categories को छूट, जिनकी value लगभग सोलह billion dollar है। US के security tariff rules में aircraft parts, generic medicines और auto parts को सुरक्षा। और ऐसे market में ज़्यादा स्थिर access, जो हर साल लगभग तीन trillion dollar का सामान import करता है।",
+     "दूसरी sub heading, policy space जो बचाई गई। Wheat, rice, millets, dairy और genetically modified foods बाहर रखे गए। Almonds, walnuts और apples जैसी चीज़ों को सिर्फ़ quota तक entry। और India का data protection law बना रहा, data flow पर कोई binding commitment नहीं।",
+     "तीसरी sub heading, concerns। बचा हुआ additional tariff exporters को Vietnam और Bangladesh जैसे rivals से पीछे रख सकता है। पाँच साल में पाँच सौ billion dollar का US सामान ख़रीदने का इरादा imports बढ़ा सकता है। Rebalancing clause अनिश्चितता लाता है, और WTO rules से मेल पक्का करना होगा।",
+     "चौथी sub heading, measures। Pharma, auto parts और electronics के लिए sector plans, testing और quality support के साथ। Safeguards के पीछे farm productivity बढ़ाना। Services पर ज़ोर, जहाँ India पहले से लगभग तीन सौ सत्रह billion dollar की digitally delivered services export करता है। और EU और दूसरे agreements से diversify करना।",
+     "Conclusion में कहिए कि सही इस्तेमाल हो तो ये deal India के सबसे बड़े export market को स्थिर कर सकती है, और किसानों और data की रक्षा भी करती है। इसके gains घर की export readiness पर निर्भर करेंगे।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, implications और measures, आईं या नहीं, पाँच सौ billion dollar का target और एक हज़ार आठ सौ पचास categories जैसा data है या नहीं, safeguards और concerns दोनों हैं या नहीं, और measures specific हैं और conclusion balanced है या नहीं।"
+   }
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "ibc",
+   "case": false,
+   "q": "A decade of the Insolvency and Bankruptcy Code has transformed India's credit culture but not yet its resolution timelines. Evaluate, and suggest reforms to strengthen the Code.",
+   "decode": {
+    "directive": "Evaluate – judge achievements against shortfalls, then suggest",
+    "demands": [
+     "1. Achievements and shortfalls of the Code",
+     "2. Reforms to strengthen it"
+    ],
+    "limiters": "Indian economy – banking and resolution of stressed assets; hidden demand – behaviour change versus process delay",
+    "skeleton": "Intro: why the Code came → Body: (a) achievements (b) shortfalls (c) reforms → Conclusion: second-generation reforms"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Enacted in 2016 on the advice of the Bankruptcy Law Reforms Committee, the Code replaced a scattered regime of the 1985 sick-companies law, recovery tribunals and the 2002 securitisation law with one time-bound process."
+    ],
+    [
+     "Achievements",
+     "• Creditors in control: a committee of creditors approves a plan with 66% of the vote.\n• A 180-day process, extendable by 90 days, with an outer limit of 330 days.\n• Defaulting promoters barred from bidding, so many borrowers now settle before admission.\n• Banks' bad loans fell from about 12% in 2017 to below 2% by 2026.\n• Pre-packaged insolvency for small firms since 2021, and a trained profession of over 4,000 insolvency professionals."
+    ],
+    [
+     "Shortfalls",
+     "• Many cases cross the 330-day limit.\n• The tribunals face vacancies and heavy case loads.\n• A large share ends in liquidation, often with deep haircuts.\n• Overlap among regulators and repeated litigation slow outcomes."
+    ],
+    [
+     "Reforms",
+     "• More tribunal benches and members, with digital case handling.\n• Early-warning signals so firms enter the process while still viable.\n• Interim finance for firms under resolution.\n• Wider out-of-court and pre-packaged routes, and rules for group and cross-border insolvency.\n• Coordination among the insolvency board, RBI, SEBI and CCI."
+    ],
+    [
+     "Conclusion",
+     "The Code has changed how borrowers behave; the next decade must change how fast cases close, through capacity and second-generation reform."
+    ]
+   ],
+   "check": [
+    "Both demands – evaluation and reforms",
+    "Data: 66% vote, 330 days, bad loans 12% to below 2%",
+    "Shortfalls stated honestly",
+    "Specific reforms and a forward-looking conclusion"
+   ],
+   "word_count": 209,
+   "narr": {
+    "q": "सातवाँ question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. A decade of the Insolvency and Bankruptcy Code has transformed India's credit culture but not yet its resolution timelines. Evaluate, and suggest reforms to strengthen the Code.",
+    "decode": "इस question को decode करते हैं। Directive है evaluate, यानी achievements को shortfalls के सामने जाँचना, और फिर reforms suggest करना। दो demands हैं, पहली, Code के achievements और shortfalls, और दूसरी, इसे मज़बूत करने के reforms। Hidden demand है behaviour change बनाम process में देरी।",
+    "a": [
+     "Introduction में कहिए कि Bankruptcy Law Reforms Committee की सलाह पर दो हज़ार सोलह में बना Code, उन्नीस सौ पचासी के sick companies law, recovery tribunals और दो हज़ार दो के securitisation law वाली बिखरी व्यवस्था की जगह एक time bound process लाया।",
+     "पहली sub heading, achievements। Creditors control में हैं, committee of creditors छियासठ percent vote से plan approve करती है। एक सौ अस्सी दिन का process, नब्बे दिन बढ़ सकता है, और बाहरी सीमा तीन सौ तीस दिन। Default करने वाले promoters bid नहीं कर सकते, इसलिए कई borrowers admission से पहले ही settle कर लेते हैं। Banks के bad loans दो हज़ार सत्रह में लगभग बारह percent से गिरकर दो हज़ार छब्बीस तक दो percent से नीचे आ गए। दो हज़ार इक्कीस से छोटी firms के लिए pre packaged insolvency है, और चार हज़ार से ज़्यादा insolvency professionals का trained profession बना।",
+     "दूसरी sub heading, shortfalls। कई cases तीन सौ तीस दिन की सीमा पार कर जाते हैं। Tribunals में vacancies और भारी case load है। बड़ा हिस्सा liquidation में ख़त्म होता है, अक्सर गहरे haircuts के साथ। Regulators का overlap और बार बार की litigation नतीजों को धीमा करते हैं।",
+     "तीसरी sub heading, reforms। ज़्यादा tribunal benches और members, digital case handling के साथ। Early warning signals, ताकि firms viable रहते हुए ही process में आएँ। Resolution के दौरान firms को interim finance। Out of court और pre packaged routes का विस्तार, और group और cross border insolvency के rules। और insolvency board, RBI, SEBI और CCI के बीच coordination।",
+     "Conclusion में कहिए कि Code ने borrowers का व्यवहार बदल दिया है, अगले दशक में capacity और second generation reform से ये बदलना है कि cases कितनी जल्दी बंद होते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, evaluation और reforms, आईं या नहीं, छियासठ percent vote, तीन सौ तीस दिन और bad loans बारह से दो percent से नीचे जैसा data है या नहीं, shortfalls ईमानदारी से लिखे या नहीं, और reforms specific हैं और conclusion आगे की सोच वाला है या नहीं।"
+   }
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "livestock",
+   "case": false,
+   "q": "How can digital technologies raise the productivity of India's livestock sector? Discuss the barriers smallholders face in adopting them.",
+   "decode": {
+    "directive": "Discuss – the ways technology helps, then the barriers",
+    "demands": [
+     "1. How digital technologies raise productivity",
+     "2. Barriers for smallholders"
+    ],
+    "limiters": "Animal rearing; technology in agriculture; hidden demand – most herds are small",
+    "skeleton": "Intro: India's place in milk → Body: (a) technologies (b) barriers → Conclusion: reach through cooperatives"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "India is the largest producer of milk, at 253.81 million tonnes in 2025–26, about a quarter of world output. Yet most animals are kept in small herds with low yields."
+    ],
+    [
+     "Technologies",
+     "• A 12-digit ear-tag identity for every animal, linked to a national livestock database, for breeding and disease records.\n• Muzzle biometrics and IoT collars that spot heat and illness early.\n• AI-based advice on balanced feed.\n• Tele-veterinary care and 4,019 mobile veterinary units on a toll-free helpline.\n• Digital records that ease credit and insurance, and online markets for milk and animals."
+    ],
+    [
+     "Barriers",
+     "• Low digital skills and the cost of devices.\n• Patchy broadband in villages.\n• Unclear data ownership and privacy.\n• Few veterinary and repair services nearby.\n• Small herds make returns on technology thin."
+    ],
+    [
+     "Conclusion",
+     "Delivered through dairy cooperatives and women's self-help groups, with subsidised devices and clear data rules, these tools can lift smallholder incomes."
+    ]
+   ],
+   "check": [
+    "Both demands – technologies and barriers",
+    "Data: 253.81 million tonnes, 4,019 units",
+    "Smallholder focus kept",
+    "Practical way forward"
+   ],
+   "word_count": 145,
+   "narr": {
+    "q": "आठवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. How can digital technologies raise the productivity of India's livestock sector? Discuss the barriers smallholders face in adopting them.",
+    "decode": "इस question को decode करते हैं। Directive है discuss, यानी technology कैसे मदद करती है, और फिर barriers। दो demands हैं, पहली, digital technologies productivity कैसे बढ़ाती हैं, और दूसरी, smallholders की barriers। Hidden demand है कि ज़्यादातर herds छोटे हैं।",
+    "a": [
+     "Introduction में कहिए कि India दूध का सबसे बड़ा producer है, दो हज़ार पच्चीस छब्बीस में दो सौ तिरपन point आठ एक million tonnes, यानी दुनिया के output का लगभग एक चौथाई। फिर भी ज़्यादातर पशु छोटे herds में हैं और yield कम है।",
+     "पहली sub heading, technologies। हर पशु के लिए बारह अंकों की ear tag identity, जो national livestock database से जुड़ी है, यानी पशु आधार, breeding और disease records के लिए। Muzzle biometrics और IoT collars, जो heat और बीमारी जल्दी पकड़ते हैं। Balanced feed पर AI based सलाह। Tele veterinary care, और toll free helpline पर चार हज़ार उन्नीस mobile veterinary units। और digital records, जिनसे credit और insurance आसान होते हैं, साथ में दूध और पशुओं के online markets।",
+     "दूसरी sub heading, barriers। Digital skills कम हैं और devices महँगे हैं। गाँवों में broadband अधूरा है। Data ownership और privacy साफ़ नहीं है। पास में veterinary और repair services कम हैं। और छोटे herds में technology पर return कम मिलता है।",
+     "Conclusion में कहिए कि dairy cooperatives और महिलाओं के self help groups के ज़रिए, subsidised devices और साफ़ data rules के साथ, ये tools smallholders की आमदनी बढ़ा सकते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, technologies और barriers, आईं या नहीं, दो सौ तिरपन point आठ एक million tonnes और चार हज़ार उन्नीस units जैसा data है या नहीं, smallholder focus बना रहा या नहीं, और way forward practical है या नहीं।"
+   }
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "topic": "ethics",
+   "case": false,
+   "q": "'No production target is worth a human life.' What does this principle demand of those who manage hazardous workplaces? Illustrate with suitable examples.",
+   "decode": {
+    "directive": "Explain the demands of the principle and illustrate",
+    "demands": [
+     "1. What the principle demands of managers",
+     "2. Examples"
+    ],
+    "limiters": "Ethics in private and public organisations; hidden demand – the courage to stop work",
+    "skeleton": "Intro: meaning of the principle → Body: (a) what it demands (b) examples → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The principle places human life and dignity above output. People are ends in themselves, never mere means to a target, and the right to life under Article 21 gives this a constitutional base."
+    ],
+    [
+     "What it demands",
+     "• A duty of care: safety equipment, training and rest come before output.\n• Courage to halt work when warning signs appear, even at a cost.\n• Honesty in reporting near-misses and inspection findings.\n• Accountability for decisions, and compassion for workers' families."
+    ],
+    [
+     "Examples",
+     "• A manager who evacuates a mine at the first gas alarm protects lives over the day's tonnage.\n• The 1975 flooding of a coal mine in present-day Jharkhand, which killed 375 workers, shows the cost of ignoring warnings.\n• The 2023 rescue of 41 workers from a collapsed tunnel in Uttarakhand put lives above deadlines."
+    ],
+    [
+     "Conclusion",
+     "Targets can be recovered; lives cannot. A manager's integrity is tested exactly when output and safety pull apart."
+    ]
+   ],
+   "check": [
+    "Both demands – what it demands and examples",
+    "Values named: duty of care, courage, honesty, accountability",
+    "Real, relevant examples",
+    "Crisp conclusion"
+   ],
+   "word_count": 149,
+   "narr": {
+    "q": "नौवाँ question, GS paper चार से, दस marks का, एक सौ पचास words. 'No production target is worth a human life.' What does this principle demand of those who manage hazardous workplaces? Illustrate with suitable examples.",
+    "decode": "इस question को decode करते हैं। Directive है principle की demands समझाना और examples देना। दो demands हैं, पहली, managers से ये principle क्या माँगता है, और दूसरी, examples। Hidden demand है काम रोकने का साहस।",
+    "a": [
+     "Introduction में कहिए कि ये principle इंसान की जान और dignity को output से ऊपर रखता है। लोग अपने आप में लक्ष्य हैं, किसी target तक पहुँचने का साधन नहीं, और Article इक्कीस का right to life इसे constitutional आधार देता है।",
+     "पहली sub heading, ये क्या माँगता है। Duty of care, यानी safety equipment, training और आराम, output से पहले। Warning signs दिखते ही काम रोकने का साहस, चाहे क़ीमत चुकानी पड़े। Near misses और inspection findings की ईमानदार reporting। और फ़ैसलों की जवाबदेही, साथ में workers के परिवारों के लिए करुणा।",
+     "दूसरी sub heading, examples। जो manager पहले gas alarm पर ही mine ख़ाली करवा देता है, वो दिन के tonnage से ऊपर जानें बचाता है। उन्नीस सौ पचहत्तर में आज के Jharkhand की एक coal mine, चासनाला, में बाढ़ से तीन सौ पचहत्तर workers मरे, जो warnings को नज़रअंदाज़ करने की क़ीमत दिखाता है। और दो हज़ार तेईस में Uttarakhand में ढही tunnel से इकतालीस workers का rescue, जिसमें जानों को deadlines से ऊपर रखा गया।",
+     "Conclusion में कहिए कि targets वापस पाए जा सकते हैं, जानें नहीं। Manager की integrity की असली परीक्षा तभी होती है जब output और safety अलग दिशाओं में खिंचते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, principle क्या माँगता है और examples, आईं या नहीं, duty of care, courage, honesty और accountability जैसी values नाम से आईं या नहीं, examples असली और relevant हैं या नहीं, और conclusion crisp है या नहीं।"
+   }
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "topic": "ethics_case",
+   "case": true,
+   "q": "Arun is the safety officer of an underground coal mine run by a contractor for a public sector company. For two days the sensors have shown rising carbon monoxide in one section, and two workers complained of headaches. The inspector last visited three months ago, and the contractor's supervisor insists such readings rise briefly and settle on their own. Arun advised stopping work there, but the mine manager refused: the month's production target is short, and the contractor's payment depends on it. Most workers are migrants on daily wages who fear losing pay if work stops. The manager now asks Arun to record the readings as 'within limits' before the inspector's visit tomorrow, hinting that his contract renewal depends on cooperation. Arun's family relies on his income, and the workers' families rely on his judgement.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate Arun's options and suggest the course of action he should take, with reasons.",
+   "decode": {
+    "directive": "Case study – (a) issues and stakeholders, (b) options and a reasoned course of action",
+    "demands": [
+     "(a) Ethical issues and stakeholders",
+     "(b) Options with merits and demerits, and the chosen course"
+    ],
+    "limiters": "Arun's role as safety officer; workers' lives at stake; pressure to falsify records",
+    "skeleton": "Dilemma → (a) issues + stakeholders → options → chosen course → long-term measures → values"
+   },
+   "answer": [
+    [
+     "The dilemma",
+     "Arun must protect workers' lives and keep records truthful, though his superior wants output and a clean report, and his own job is at risk."
+    ],
+    [
+     "(a) Ethical issues and stakeholders",
+     "• Right to life versus a production target.\n• Integrity versus pressure to falsify safety records.\n• Personal interest versus professional duty.\n• Workers' livelihood versus their safety.\n• Stakeholders: the workers and their families, Arun and his family, the manager, the contractor, the public sector company, the inspector and the public."
+    ],
+    [
+     "Options",
+     "• Record the readings as 'within limits': saves his contract, but it is falsification and may cost lives.\n• Stay silent and let work continue: avoids conflict, but abandons his duty.\n• Stop work in that section, record the true readings and report: lawful and honest, though it may cost him the contract."
+    ],
+    [
+     "Course of action",
+     "• Order workers out of the affected section at once and seal it; check the ventilation.\n• Record the true readings and his written advice, and refuse any false entry.\n• Inform the company's safety head and the inspector with the data.\n• Suggest shifting workers to safe sections so that no one loses a day's pay."
+    ],
+    [
+     "Long-term measures and values",
+     "• Real-time gas monitoring visible to the regulator, protection for those who report hazards, and contracts that do not reward unsafe output.\n• Values shown: integrity, courage, compassion and accountability."
+    ]
+   ],
+   "check": [
+    "Both parts (a) and (b) answered",
+    "All stakeholders named",
+    "Options with merits and demerits",
+    "A clear, lawful, practical course of action with values"
+   ],
+   "word_count": 218,
+   "narr": {
+    "q": "दसवाँ question, GS paper चार से, case study, बीस marks का, दो सौ पचास words. Arun is the safety officer of an underground coal mine run by a contractor for a public sector company. For two days the sensors have shown rising carbon monoxide in one section, and two workers complained of headaches. The inspector last visited three months ago, and the contractor's supervisor insists such readings rise briefly and settle on their own. Arun advised stopping work there, but the mine manager refused: the month's production target is short, and the contractor's payment depends on it. Most workers are migrants on daily wages who fear losing pay if work stops. The manager now asks Arun to record the readings as 'within limits' before the inspector's visit tomorrow, hinting that his contract renewal depends on cooperation. Arun's family relies on his income, and the workers' families rely on his judgement.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate Arun's options and suggest the course of action he should take, with reasons.",
+    "decode": "इस case को decode करते हैं। ये case study है, यानी part a में ethical issues और stakeholders, और part b में options तौलकर reasons के साथ course of action देना है। Limiters हैं, safety officer के रूप में अरुण की भूमिका, workers की जान दाँव पर, और records में गड़बड़ी का दबाव।",
+    "a": [
+     "पहले dilemma एक line में लिखिए। अरुण को workers की जान बचानी है और records सच्चे रखने हैं, जबकि उसका superior output और साफ़ report चाहता है, और अरुण की अपनी नौकरी ख़तरे में है।",
+     "Part a में ethical issues लिखिए। Right to life बनाम production target। Integrity बनाम safety records में गड़बड़ी का दबाव। Personal interest बनाम professional duty। और workers की रोज़ी बनाम उनकी safety। फिर stakeholders, यानी workers और उनके परिवार, अरुण और उसका परिवार, manager, contractor, public sector company, inspector और public।",
+     "अब options। पहला, readings को within limits लिख देना, इससे contract बचता है, लेकिन ये records की जालसाज़ी है और जानें जा सकती हैं। दूसरा, चुप रहकर काम चलने देना, टकराव टलता है, लेकिन duty छूट जाती है। तीसरा, उस section में काम रोकना, सच्ची readings लिखना और report करना, ये lawful और honest है, भले contract चला जाए।",
+     "Course of action। उस section से workers को तुरंत बाहर निकालिए और उसे seal कीजिए, ventilation check कीजिए। सच्ची readings और अपनी लिखित सलाह record कीजिए, और कोई झूठी entry मत कीजिए। Company के safety head और inspector को data के साथ बताइए। और workers को safe sections में भेजने का सुझाव दीजिए, ताकि किसी की एक दिन की मज़दूरी भी न जाए।",
+     "आख़िर में long term measures और values। Regulator को दिखने वाली real time gas monitoring, hazards report करने वालों की सुरक्षा, और ऐसे contracts जो unsafe output को reward न करें। Values हैं, integrity, courage, compassion और accountability।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Part a और part b दोनों आए या नहीं, सभी stakeholders के नाम हैं या नहीं, options के merits और demerits हैं या नहीं, और values के साथ साफ़, lawful और practical course of action है या नहीं।"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "q": "An archipelago lying along a convergent plate margin is both gifted and endangered by its geology. Discuss with reference to the Philippines, and draw lessons for India's island territories.",
+   "case": false,
+   "topic": "philippines"
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "q": "Inter-basin transfer of river water is often presented as the answer to India's uneven water endowment. Examine its promise and its pitfalls with reference to the peninsular rivers.",
+   "case": false,
+   "topic": "godcauvery"
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "The India–European Union Free Trade Agreement opens a vast market, but its real test lies beyond tariffs. Critically examine, and suggest measures that would help Indian exporters benefit from it.",
+   "case": false,
+   "topic": "eufta"
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "Can the rapid growth of private higher education be reconciled with the constitutional commitment to equality of opportunity? Discuss, and suggest suitable measures.",
+   "case": false,
+   "topic": "privhe"
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "Despite a long-standing legal framework, disasters in mines continue to recur in India. Examine the gaps in mine-safety governance and suggest remedies.",
+   "case": false,
+   "topic": "minesafety"
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "The India–US interim Bilateral Trade Agreement trades market access for policy space in selected sectors. Critically examine its implications for the Indian economy, and suggest measures to maximise its gains.",
+   "case": false,
+   "topic": "usbta"
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "A decade of the Insolvency and Bankruptcy Code has transformed India's credit culture but not yet its resolution timelines. Evaluate, and suggest reforms to strengthen the Code.",
+   "case": false,
+   "topic": "ibc"
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "How can digital technologies raise the productivity of India's livestock sector? Discuss the barriers smallholders face in adopting them.",
+   "case": false,
+   "topic": "livestock"
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "q": "'No production target is worth a human life.' What does this principle demand of those who manage hazardous workplaces? Illustrate with suitable examples.",
+   "case": false,
+   "topic": "ethics"
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "q": "Arun is the safety officer of an underground coal mine run by a contractor for a public sector company. For two days the sensors have shown rising carbon monoxide in one section, and two workers complained of headaches. The inspector last visited three months ago, and the contractor's supervisor insists such readings rise briefly and settle on their own. Arun advised stopping work there, but the mine manager refused: the month's production target is short, and the contractor's payment depends on it. Most workers are migrants on daily wages who fear losing pay if work stops. The manager now asks Arun to record the readings as 'within limits' before the inspector's visit tomorrow, hinting that his contract renewal depends on cooperation. Arun's family relies on his income, and the workers' families rely on his judgement.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate Arun's options and suggest the course of action he should take, with reasons.",
+   "case": true,
+   "topic": "ethics_case"
+  }
+ ]
+}
