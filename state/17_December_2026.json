@@ -1269,7 +1269,9 @@
    "photo_id": "122118379701531280",
    "url": "https://www.facebook.com/122107782309531280/posts/122118379725531280",
    "tries": 0,
-   "time": "2026-12-18T19:31+05:30"
+   "time": "2026-12-18T19:31+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   }
  },
  "links": {
