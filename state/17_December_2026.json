@@ -164,15 +164,28 @@
    "yt_in_comment": false
   },
   "d1-yo-066": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-18T12:00+05:30"
+   "time": "2026-12-18T12:01+05:30",
+   "id": "PjM4jlP0gGs",
+   "url": "https://youtu.be/PjM4jlP0gGs",
+   "uploaded": "2026-12-18T12:00+05:30",
+   "thumb": "set",
+   "lang": "hi"
   },
   "d1-yo-067": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-18T12:00+05:30"
+   "time": "2026-12-18T12:01+05:30",
+   "id": "lIomPjyRfZg",
+   "url": "https://youtu.be/lIomPjyRfZg",
+   "uploaded": "2026-12-18T12:00+05:30",
+   "thumb": "set",
+   "lang": "hi"
   }
  },
- "links": {}
+ "links": {
+  "YT_PPT": "https://youtu.be/PjM4jlP0gGs",
+  "YT_MCQ": "https://youtu.be/lIomPjyRfZg"
+ }
 }
