@@ -164,14 +164,16 @@
    "yt_in_comment": false
   },
   "d1-yo-066": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
-   "time": "2026-12-18T12:01+05:30",
+   "time": "2026-12-18T12:00+05:30",
    "id": "PjM4jlP0gGs",
    "url": "https://youtu.be/PjM4jlP0gGs",
    "uploaded": "2026-12-18T12:00+05:30",
    "thumb": "set",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "d1-yo-067": {
    "status": "done",
