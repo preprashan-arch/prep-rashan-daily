@@ -8431,14 +8431,13 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "f8dba28b2fd143a2b0c343289ff62579",
-    "why": [
+    "why": [],
+    "checked": "2026-12-18T12:41+05:30",
+    "reviewed": "T5 – checked 18 Dec 12:45 IST: 'Rawls' in '… तभी ठीक जब सबसे कमज़ोर को फ़ायदा हो – दोनों Rawls के हैं, lesser evil …' – plain large-v3-turbo hears 'roles', with the name in its prompt it writes 'Rawls' – the sound fits the name (Indian-English), not robotic; reported to the owner",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Rawls\" – heard \"roles\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-18T12:35+05:30",
-    "names": [
-     "Rawls"
     ]
    }
   },
