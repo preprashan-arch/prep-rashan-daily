@@ -7211,12 +7211,14 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "dd79610daf0171e7b3bf3e2fa97e4b3f",
-    "why": [
+    "why": [],
+    "checked": "2026-12-18T12:26+05:30",
+    "reviewed": "T2 false alarm – checked 18 Dec 12:30 IST: the clip's last word 'gems and jewellery का नहीं' (large-v3-turbo, ends 52.70 s) dies away -23 dB → -54 dB → -81 dB by 52.75 s; the source Explanations video (same audio, match score 1.0 at 737.5 s) has exactly the same decay and silence until the next line",
+    "fails_before": [
      "T2 Q12: the clip ends 0.6s before the voice finishes \"gems and jewellery का नहीं।\""
-    ],
-    "checked": "2026-12-18T12:20+05:30"
+    ]
    }
   },
   {
