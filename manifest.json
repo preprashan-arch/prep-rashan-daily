@@ -5603,20 +5603,15 @@
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: Bhutan\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Bhutan | 17 December 2026\nThe questions went live at 6 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 7:30 AM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS1",
    "answer": "✅ The Concept: (c) The Duars Plain\n🎯 The UPSC Prep-Check: (a) Only one\n🏆 The UPSC Expert: (a) I and II only",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "678a46829c4f2171d34a750add845a1c",
-    "why": [
+    "why": [],
+    "checked": "2026-12-18T12:14+05:30",
+    "reviewed": "T5 false alarm – listened 18 Dec 12:15 IST (large-v3-turbo, whole clip): 'Great' is spoken right – '7300 मीटर यानी Great Himalayan peaks', 'Bhutan, Thimphu, Great and Lesser Himalaya', 'Great Himalayas बर्फीले हैं'; the small T5 model wrote 'aati'",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Great\" – heard \"aati\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Himalayas\" – heard \"manas\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Lesser\" – heard \"se\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-18T12:03+05:30",
-    "names": [
-     "Great",
-     "Himalayas",
-     "Lesser",
-     "Plain",
-     "Wong"
     ]
    }
   },
@@ -5819,20 +5814,15 @@
    "answer": "✅ The Concept: (c) The Duars Plain\n🎯 The UPSC Prep-Check: (a) Only one\n🏆 The UPSC Expert: (a) I and II only",
    "title": "GS-I | MCQs Explained (3 levels) – Bhutan | 17 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "678a46829c4f2171d34a750add845a1c",
-    "why": [
+    "why": [],
+    "checked": "2026-12-18T12:14+05:30",
+    "reviewed": "T5 false alarm – listened 18 Dec 12:15 IST (large-v3-turbo, whole clip): 'Great' is spoken right – '7300 मीटर यानी Great Himalayan peaks', 'Bhutan, Thimphu, Great and Lesser Himalaya', 'Great Himalayas बर्फीले हैं'; the small T5 model wrote 'aati'",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Great\" – heard \"aati\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Himalayas\" – heard \"manas\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Lesser\" – heard \"se\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-18T12:03+05:30",
-    "names": [
-     "Great",
-     "Himalayas",
-     "Lesser",
-     "Plain",
-     "Wong"
     ]
    }
   },
