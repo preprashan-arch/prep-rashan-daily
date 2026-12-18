@@ -1206,11 +1206,13 @@
    "thumb": "set",
    "lang": "hi",
    "scheduled": "2026-12-18T20:15:00+05:30",
-   "processing": "processing",
+   "processing": "succeeded",
    "tries": 0,
    "premiere": "set",
    "premiere_set_at": "2026-12-18T18:28+05:30",
-   "premiere_by": "PC (Claude in Chrome, YouTube Studio; read back 20:15)"
+   "premiere_by": "PC (Claude in Chrome, YouTube Studio; read back 20:15)",
+   "live_started": "2026-12-18T20:15:09+05:30",
+   "pdf": "https://t.me/Prep_Rashan/2681"
   },
   "live-promo-2026-12-18-te": {
    "status": "done",
