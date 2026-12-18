@@ -627,39 +627,65 @@
    "time": "2026-12-18T13:07+05:30"
   },
   "pa1812-yo-6a": {
-   "status": "uploading",
+   "status": "processing",
    "error": "quotaExceeded: Composio YouTube project – Video Uploads per day (429, 13:20 IST) – handed to YTOWN own API (MD order)",
    "tries": 1,
    "time": "2026-12-18T13:20+05:30",
-   "via": "own"
+   "via": "own",
+   "id": "nC4xLBSYthQ",
+   "url": "https://youtu.be/nC4xLBSYthQ",
+   "uploaded": "2026-12-18T13:20+05:30",
+   "scheduled": "2026-12-18T17:01:00+05:30",
+   "lang": "hi"
   },
   "pa1812-yo-7q": {
-   "status": "uploading",
+   "status": "processing",
    "error": "quotaExceeded: Composio YouTube project – Video Uploads per day (429, 13:20 IST) – handed to YTOWN own API (MD order)",
    "tries": 1,
    "time": "2026-12-18T13:20+05:30",
-   "via": "own"
+   "via": "own",
+   "id": "1IexthqnI-8",
+   "url": "https://youtu.be/1IexthqnI-8",
+   "uploaded": "2026-12-18T13:20+05:30",
+   "thumb": "set",
+   "scheduled": "2026-12-18T18:06:00+05:30",
+   "lang": "hi"
   },
   "pa1812-yo-7a": {
-   "status": "uploading",
+   "status": "processing",
    "error": "quotaExceeded: Composio YouTube project – Video Uploads per day (429, 13:20 IST) – handed to YTOWN own API (MD order)",
    "tries": 1,
    "time": "2026-12-18T13:20+05:30",
-   "via": "own"
+   "via": "own",
+   "id": "ibtefCOtO8Y",
+   "url": "https://youtu.be/ibtefCOtO8Y",
+   "uploaded": "2026-12-18T13:20+05:30",
+   "scheduled": "2026-12-18T19:07:00+05:30",
+   "lang": "hi"
   },
   "pa1812-yo-7c": {
-   "status": "uploading",
+   "status": "processing",
    "error": "quotaExceeded: Composio YouTube project – Video Uploads per day (429, 13:20 IST) – handed to YTOWN own API (MD order)",
    "tries": 1,
    "time": "2026-12-18T13:20+05:30",
-   "via": "own"
+   "via": "own",
+   "id": "i-iayvMW6cU",
+   "url": "https://youtu.be/i-iayvMW6cU",
+   "uploaded": "2026-12-18T13:20+05:30",
+   "scheduled": "2026-12-18T19:34:00+05:30",
+   "lang": "hi"
   },
   "pa1812-yo-8c": {
-   "status": "uploading",
+   "status": "processing",
    "error": "quotaExceeded: Composio YouTube project – Video Uploads per day (429, 13:20 IST) – handed to YTOWN own API (MD order)",
    "tries": 1,
    "time": "2026-12-18T13:20+05:30",
-   "via": "own"
+   "via": "own",
+   "id": "199iTLNXNV0",
+   "url": "https://youtu.be/199iTLNXNV0",
+   "uploaded": "2026-12-18T13:20+05:30",
+   "scheduled": "2026-12-18T21:33:00+05:30",
+   "lang": "hi"
   }
  },
  "links": {
