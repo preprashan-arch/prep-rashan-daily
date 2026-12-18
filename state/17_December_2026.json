@@ -885,6 +885,20 @@
    "poll": 2640,
    "tries": 0,
    "time": "2026-12-18T14:33+05:30"
+  },
+  "pa1812-te-4a": {
+   "status": "done",
+   "id": 2641,
+   "url": "https://t.me/Prep_Rashan/2641",
+   "tries": 0,
+   "time": "2026-12-18T14:45+05:30"
+  },
+  "pa1812-fa-4a": {
+   "status": "done",
+   "id": "1471365567932522",
+   "url": "https://www.facebook.com/reel/1471365567932522/",
+   "tries": 0,
+   "time": "2026-12-18T14:45+05:30"
   }
  },
  "links": {
