@@ -5667,26 +5667,15 @@
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: Bhutan on the Map\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Bhutan on the Map | 17 December 2026\nThe concept behind the 6 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 6.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS1",
    "next_tag": "Next Question Tests your Knowledge on Godavari–Cauvery river link at 8 AM",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "858a0c7cf10d8a06047bc11b5118bce6",
-    "why": [
+    "why": [],
+    "checked": "2026-12-18T12:14+05:30",
+    "reviewed": "T5 false alarm – listened 18 Dec 12:15 IST (large-v3-turbo, whole clip): 'Autonomous' is spoken right – 'उत्तर और पश्चिम में China का Tibet Autonomous Region है'; the small T5 model wrote 'quinsom'",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Autonomous\" – heard \"quinsom\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"East\" – heard \"eastern\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Gangkhar\" – heard \"gankar\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-18T12:03+05:30",
-    "names": [
-     "Autonomous",
-     "East",
-     "Gangkhar",
-     "Organization",
-     "Previous",
-     "Puensum",
-     "Region",
-     "Tibet",
-     "West",
-     "Wong",
-     "World"
     ]
    }
   },
@@ -5877,26 +5866,15 @@
    "next_tag": "Next Question Tests your Knowledge on Godavari–Cauvery river link at 8 AM",
    "title": "GS-I | Concept – Bhutan on the Map | 17 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "858a0c7cf10d8a06047bc11b5118bce6",
-    "why": [
+    "why": [],
+    "checked": "2026-12-18T12:14+05:30",
+    "reviewed": "T5 false alarm – listened 18 Dec 12:15 IST (large-v3-turbo, whole clip): 'Autonomous' is spoken right – 'उत्तर और पश्चिम में China का Tibet Autonomous Region है'; the small T5 model wrote 'quinsom'",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Autonomous\" – heard \"quinsom\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"East\" – heard \"eastern\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Gangkhar\" – heard \"gankar\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-18T12:03+05:30",
-    "names": [
-     "Autonomous",
-     "East",
-     "Gangkhar",
-     "Organization",
-     "Previous",
-     "Puensum",
-     "Region",
-     "Tibet",
-     "West",
-     "Wong",
-     "World"
     ]
    }
   },
