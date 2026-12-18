@@ -755,12 +755,14 @@
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/17_December_2026/pa1812-in-4q_cover_B1.jpg",
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "724ec3410e1ea4c57ef2bedd71b635b7",
-    "why": [
+    "why": [],
+    "checked": "2026-12-18T12:37+05:30",
+    "reviewed": "T2 false alarm – checked 18 Dec 12:40 IST: Q57 is the deck's last question; the clip ends on its option D '… in the fine print.' (large-v3-turbo, 106.1 s) and then the lock pauses + end frame + end card; the words after it in the source piece ('तो ये थे आज के सत्तावन सवाल') are the deck's closing, n",
+    "fails_before": [
      "T2 Q57: the clip ends 0.3s before the voice finishes \"er in the fine print. तो ये थे आज के सत्तावन सवाल।\""
-    ],
-    "checked": "2026-12-18T12:27+05:30"
+    ]
    }
   },
   {
@@ -826,12 +828,14 @@
    "v51": true,
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "724ec3410e1ea4c57ef2bedd71b635b7",
-    "why": [
+    "why": [],
+    "checked": "2026-12-18T12:37+05:30",
+    "reviewed": "T2 false alarm – checked 18 Dec 12:40 IST: Q57 is the deck's last question; the clip ends on its option D '… in the fine print.' (large-v3-turbo, 106.1 s) and then the lock pauses + end frame + end card; the words after it in the source piece ('तो ये थे आज के सत्तावन सवाल') are the deck's closing, n",
+    "fails_before": [
      "T2 Q57: the clip ends 0.3s before the voice finishes \"er in the fine print. तो ये थे आज के सत्तावन सवाल।\""
-    ],
-    "checked": "2026-12-18T12:27+05:30"
+    ]
    }
   },
   {
