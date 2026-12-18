@@ -3,45 +3,15 @@
  "links": {},
  "run": {
   "date": "2026-12-18",
-  "started": "2026-12-18T12:00+05:30",
-  "phase": "finished",
-  "items": 2,
-  "done": [
-   {
-    "file": "17_December_2026",
-    "id": "d1-yo-066",
-    "title": "17 December 2026 Current Affairs in Hindi: The Philippines on the Map, Galleri & more | UP",
-    "status": "done",
-    "video": "PjM4jlP0gGs",
-    "url": "https://youtu.be/PjM4jlP0gGs",
-    "via": "own",
-    "uploaded": "2026-12-18T12:00+05:30",
-    "thumb": "set",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-18T12:00+05:30"
-   },
-   {
-    "file": "17_December_2026",
-    "id": "d1-yo-067",
-    "title": "57 UPSC Prelims MCQs in Hindi: The Philippines, Bhutan & more | 17 December 2026 | UPSC-Ra",
-    "status": "done",
-    "video": "lIomPjyRfZg",
-    "url": "https://youtu.be/lIomPjyRfZg",
-    "via": "own",
-    "uploaded": "2026-12-18T12:00+05:30",
-    "thumb": "set",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-18T12:00+05:30"
-   }
-  ],
+  "started": "2026-12-18T12:16+05:30",
+  "phase": "staging",
+  "items": 5,
+  "done": [],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
-  "finished": "2026-12-18T12:16+05:30",
   "updated": "2026-12-18T12:16+05:30"
  },
  "check": {
