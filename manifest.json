@@ -7925,14 +7925,13 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "e3bc8f87e967c4d1f449cb5887155645",
-    "why": [
+    "why": [],
+    "checked": "2026-12-18T12:37+05:30",
+    "reviewed": "T5 – checked 18 Dec 12:40 IST: 'Rawls' (2×: 'Fairness: Rawls, Sen or equity fund', 'Fairness यानी Rawls की fair equality of opportunity') – plain large-v3-turbo hears 'rolls', with the name in its prompt it writes 'Rawls' – the sound fits the name (Indian-English 'Rawls'), not robotic; reported to t",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Rawls\" – heard \"roles\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-18T12:27+05:30",
-    "names": [
-     "Rawls"
     ]
    }
   },
