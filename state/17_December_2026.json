@@ -1082,6 +1082,13 @@
    "poll": 2660,
    "tries": 0,
    "time": "2026-12-18T16:26+05:30"
+  },
+  "mains-remind-2026-12-18": {
+   "status": "done",
+   "id": 2661,
+   "url": "https://t.me/Prep_Rashan/2661",
+   "tries": 0,
+   "time": "2026-12-18T16:30+05:30"
   }
  },
  "links": {
