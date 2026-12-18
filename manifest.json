@@ -6836,18 +6836,15 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "0b890064e20ed1a1c3ef7e307d3b12ae",
-    "why": [
+    "why": [],
+    "checked": "2026-12-18T14:04+05:30",
+    "reviewed": "T5 'Himalayan'/'Peninsular'/'Perspective' flagged on the later re-hearing (passed in the set-2 check) – decoded sound identical to pa1812-in-2c (PCM md5 54afe37f… both, in-2c PASS), full English hearing of this file: 117.2 s 'National Perspective Plan के Peninsular Component', 123.5 s '14 Himalayan ",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Himalayan\" – heard \"mapley\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Peninsular\" – heard \"pending\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Perspective\" – heard \"cooperative\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-18T13:50+05:30",
-    "names": [
-     "Himalayan",
-     "Peninsular",
-     "Perspective"
     ]
    }
   },
