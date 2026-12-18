@@ -6621,14 +6621,13 @@
     "UPSC MCQ 3 levels"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "4a429935efca8d2b0e5da137f999bb26",
-    "why": [
+    "why": [],
+    "checked": "2026-12-18T12:19+05:30",
+    "reviewed": "T5 false alarm – listened 18 Dec 12:20 IST (large-v3-turbo, whole clip): 'Himalayan' spoken right – '… Betwa priority link है, दूसरा गलत है, Himalayan component में 14 links हैं' (heard exactly, ratio 1.00); the small T5 model wrote 'hay'",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Himalayan\" – heard \"hay\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-18T12:14+05:30",
-    "names": [
-     "Himalayan"
     ]
    }
   },
