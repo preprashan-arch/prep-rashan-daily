@@ -8719,14 +8719,13 @@
    "next_tag": "Next Question Tests your Knowledge on IBC at 10 at 6 PM",
    "recut": "18 Dec 2026 BUILD: start moved from 80.00 s (mid 'पहला topic') to 79.57 s, the pause before it – found by the SIMPLE CHECKS test (A6)",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "eb5e4ad09dbefb00e2bcc7fc857e4a35",
-    "why": [
+    "why": [],
+    "checked": "2026-12-18T15:07+05:30",
+    "reviewed": "T5 false alarm (homophone): 'Strait' and 'straight' sound the same (/streIt/); the English hearing has 'Straight,' at 84.4 s of the clip, where the script reads 'Strait' (Key Terms card) – the word is spoken correctly. Re-cut clip (start 79.57 s, opens on 'पहला topic'); everything else PASS. BUILD 1",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Strait\" – heard \"straight\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-18T15:04+05:30",
-    "names": [
-     "Strait"
     ]
    }
   },
@@ -8917,14 +8916,13 @@
    "title": "GS-I | Concept – The Philippines on the Map | 17 December 2026",
    "recut": "18 Dec 2026 BUILD: start moved from 80.00 s (mid 'पहला topic') to 79.57 s, the pause before it – found by the SIMPLE CHECKS test (A6)",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "eb5e4ad09dbefb00e2bcc7fc857e4a35",
-    "why": [
+    "why": [],
+    "checked": "2026-12-18T15:07+05:30",
+    "reviewed": "T5 false alarm (homophone): 'Strait' and 'straight' sound the same (/streIt/); the English hearing has 'Straight,' at 84.4 s of the clip, where the script reads 'Strait' (Key Terms card) – the word is spoken correctly. Re-cut clip (start 79.57 s, opens on 'पहला topic'); everything else PASS. BUILD 1",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Strait\" – heard \"straight\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-18T15:04+05:30",
-    "names": [
-     "Strait"
     ]
    }
   },
