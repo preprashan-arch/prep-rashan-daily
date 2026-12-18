@@ -2960,14 +2960,16 @@
    "v51": true,
    "v51_publish": "20:55",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "2581a22eff8f5164af5dbebc2614dfd7",
-    "why": [
+    "why": [],
+    "checked": "2026-12-18T12:01+05:30",
+    "reviewed": "Listened 18 Dec 07:00–12:05 IST (faster-whisper large-v3-turbo, short windows) to every T0 line the CPU check named in this Explanations Complete video across 5 runs: 1949.3 s 'इस बार हमें वो चुनने हैं जो सही नहीं हैं, सही जवाब है option C' spoken; 2608.9 s 'AI nutrition advisory हर जानवर को feed ad",
+    "fails_before": [
      "T0 MISSING voice 1949.3s: \"और इस बार हमें वो चुनने हैं जो सही नहीं हैं। सही जवाब है ऑप्शन सी।\" (heard 14%)",
      "T0 MISSING voice 3280.8s: \"यानी सवाल सर्वत्र offshore patrol vessel के पीछे के concept पर है,\" (heard 33%)",
      "T0 MISSING voice 3786.3s: \"पैंतीस बी; छत्तीस बी; सैंतीस ए; अड़तीस डी; उनतालीस सी; चालीस ए। इकताली\" (heard 0%)"
-    ],
-    "checked": "2026-12-18T11:54+05:30"
+    ]
    }
   },
   {
