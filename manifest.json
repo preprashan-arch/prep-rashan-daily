@@ -4068,7 +4068,13 @@
     }
    ],
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/Daily_Current_Affairs_-_Rashan_18_December_2026_PPT_Video_Hindi_Captions.srt",
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/thumb_ppt.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/thumb_ppt.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "d2d19732cea2c3adf40f36ca2f0a6de1",
+    "why": [],
+    "checked": "2026-12-19T04:55+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -4602,7 +4608,13 @@
     }
    ],
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/Daily_Current_Affairs_-_Rashan_18_December_2026_MCQs_Video_Hindi_Captions.srt",
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/thumb_d1.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/thumb_d1.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "c4e51618666566fd42884f91bb9a66be",
+    "why": [],
+    "checked": "2026-12-19T04:55+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -5191,7 +5203,13 @@
     }
    ],
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/Daily_Current_Affairs_-_Rashan_18_December_2026_MCQs_and_Explanations_Video_Hindi_Captions.srt",
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/thumb_d2.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/thumb_d2.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "dbd4d4cd6df09f83ad9d6bc3588bb52e",
+    "why": [],
+    "checked": "2026-12-19T04:55+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -5239,7 +5257,15 @@
      "name": "top_topics.mp4"
     }
    ],
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/thumb_top.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/thumb_top.jpg",
+   "sync": {
+    "result": "FAIL",
+    "md5": "60d0690112f1928884feb3c55d04e76e",
+    "why": [
+     "no audio check for this deck"
+    ],
+    "checked": "2026-12-19T04:55+05:30"
+   }
   },
   {
    "platform": "telegram",
