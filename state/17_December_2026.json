@@ -700,7 +700,8 @@
    "lang": "hi",
    "processing": "succeeded",
    "replaced": "199iTLNXNV0",
-   "swap": "uploaded 2026-12-18T16:43+05:30"
+   "swap": "uploaded 2026-12-18T16:43+05:30",
+   "old_deleted": "199iTLNXNV0 deleted 2026-12-18T16:44+05:30 (swap.py – owner 1 Dec 2026 23:22)"
   },
   "pa1812-te-3q1": {
    "status": "done",
@@ -1120,9 +1121,10 @@
    "live_url": "https://youtu.be/199iTLNXNV0",
    "why": "set 8 Concept Short (publishAt 21:33 IST) ended 30 ms into the next sentence's 'यानी' – re-cut to end inside the gap after 'not binding.' (2860.12 s); found by the SIMPLE CHECKS test (A6), BUILD 18 Dec 2026",
    "marked": "2026-12-18T15:19+05:30",
-   "status": "uploaded",
+   "status": "done",
    "new": "dQpAuJkhwgo",
-   "uploaded": "2026-12-18T16:43+05:30"
+   "uploaded": "2026-12-18T16:43+05:30",
+   "deleted": "2026-12-18T16:44+05:30"
   }
  }
 }
