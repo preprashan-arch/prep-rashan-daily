@@ -8509,14 +8509,13 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "46daa25d3052be775048a223fd1bcefc",
-    "why": [
+    "why": [],
+    "checked": "2026-12-18T12:41+05:30",
+    "reviewed": "T5 false alarm – checked 18 Dec 12:45 IST: 'Mains' heard exactly by large-v3-turbo twice – 'Mains Angle, in English: Privatization of Higher Education' (131.5 s) and 'यानी Mains में higher education के privatization पर' (140.7 s); the small model wrote 'mainz' (s/z)",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Mains\" – heard \"mainz\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-18T12:35+05:30",
-    "names": [
-     "Mains"
     ]
    }
   },
