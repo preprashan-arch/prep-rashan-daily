@@ -1,0 +1,3696 @@
+1
+00:00:00,000 --> 00:00:05,297
+नमस्ते students. UPSC राशन, यानी प्रेप राशन ट्यूटोरियल की एक unit,
+
+2
+00:00:05,297 --> 00:00:08,377
+के Daily Current Affairs राशन में आपका स्वागत है।
+
+3
+00:00:08,377 --> 00:00:12,945
+ये अठारह December दो हज़ार छब्बीस के चौवन MCQs के explanations हैं,
+
+4
+00:00:12,945 --> 00:00:17,338
+हर topic पर तीन level. हर सवाल पहले वैसे ही पढ़ेंगे जैसा लिखा है,
+
+5
+00:00:17,338 --> 00:00:21,274
+फिर उसका मतलब समझेंगे, और फिर सही जवाब और उसकी key reason.
+
+6
+00:00:21,274 --> 00:00:26,216
+तो अपनी answer sheet निकालिए, और शुरू करते हैं। Question number one.
+
+7
+00:00:26,216 --> 00:00:28,690
+The Concept. You ought to answer.
+
+8
+00:00:28,690 --> 00:00:33,220
+Heavy pumping of the coastal aquifer has made much of the groundwater of the गाज़ा
+
+9
+00:00:33,220 --> 00:00:37,457
+Strip salty. Which one of the following best explains this? Option A,
+
+10
+00:00:37,457 --> 00:00:41,630
+Citrus and olive orchards add salt to the soil through their fallen leaves.
+
+11
+00:00:41,630 --> 00:00:42,557
+Option B,
+
+12
+00:00:42,557 --> 00:00:47,526
+वादी गाज़ा carries dissolved salt down from the सिनाई deserts into the wells of the
+
+13
+00:00:47,526 --> 00:00:48,850
+Strip. Option C,
+
+14
+00:00:48,850 --> 00:00:53,874
+Sandy dunes in the Strip release salt into the ground after every rain. Option D,
+
+15
+00:00:53,874 --> 00:00:57,574
+Over pumping lets seawater from the मेडिटेरेनियन move into the aquifer.
+
+16
+00:00:57,574 --> 00:01:01,337
+यानी सवाल गाज़ा पट्टी के पीछे के concept पर है,
+
+17
+00:01:01,337 --> 00:01:05,663
+और चारों options में से सबसे सही explanation चुनना है।
+
+18
+00:01:05,663 --> 00:01:07,359
+सही जवाब है ऑप्शन डी।
+
+19
+00:01:07,359 --> 00:01:11,424
+गाज़ा का coastal aquifer fresh water के दबाव से ही fresh रहता है।
+
+20
+00:01:11,424 --> 00:01:13,689
+जब pumping recharge से ज़्यादा होती है,
+
+21
+00:01:13,689 --> 00:01:17,671
+तो ये दबाव गिरता है और मेडिटेरेनियन का खारा पानी अंदर घुस आता है,
+
+22
+00:01:17,671 --> 00:01:19,849
+इसे seawater intrusion कहते हैं। Wadi,
+
+23
+00:01:19,849 --> 00:01:25,133
+sand dunes या orchards पानी को खारा नहीं करते। Question number two.
+
+24
+00:01:25,133 --> 00:01:29,595
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+25
+00:01:29,595 --> 00:01:34,372
+With reference to the गाज़ा Strip, consider the following statements: Statement one:
+
+26
+00:01:34,372 --> 00:01:38,772
+The सिनाई Peninsula of इजिप्ट lies to its north east. Statement two:
+
+27
+00:01:38,772 --> 00:01:41,876
+It shares a land boundary with जॉर्डन. Statement three:
+
+28
+00:01:41,876 --> 00:01:45,459
+Its area is about three hundred sixty five square kilometres.
+
+29
+00:01:45,459 --> 00:01:50,213
+Which of the statements given above is or are NOT correct? Option A, one.
+
+30
+00:01:50,213 --> 00:01:55,637
+two and three. Option B, two only. Option C, two and three only. Option D,
+
+31
+00:01:55,637 --> 00:01:59,386
+one and two only. यानी गाज़ा पट्टी पर तीन statements हैं,
+
+32
+00:01:59,386 --> 00:02:03,944
+और इस बार हमें वो चुनने हैं जो सही नहीं हैं। सही जवाब है ऑप्शन डी।
+
+33
+00:02:03,944 --> 00:02:08,657
+पहला और दूसरा statement गलत हैं। गाज़ा Strip के north और east में इज़राइल है,
+
+34
+00:02:08,657 --> 00:02:12,175
+और इजिप्ट का सिनाई इसके south west में है, north east में नहीं।
+
+35
+00:02:12,175 --> 00:02:17,038
+जॉर्डन की border West Bank से लगती है, गाज़ा से नहीं। तीसरा statement सही है,
+
+36
+00:02:17,038 --> 00:02:21,403
+गाज़ा का area लगभग तीन सौ पैंसठ square kilometre है। Question number three.
+
+37
+00:02:21,403 --> 00:02:25,172
+The UPSC Expert. Got it right? Challenge three friends to beat you.
+
+38
+00:02:25,172 --> 00:02:29,531
+Match List one with List two, where List one is Feature and List two is What it is:
+
+39
+00:02:29,531 --> 00:02:34,123
+A, रफ़ा. one, Offshore natural gas field. B, केरेम शालोम. two,
+
+40
+00:02:34,123 --> 00:02:38,903
+Crossing point with इजिप्ट. C, वादी गाज़ा. three, Crossing point with इज़राइल. D,
+
+41
+00:02:38,903 --> 00:02:42,503
+गाज़ा Marine. four, Seasonal stream flowing west to the मेडिटेरेनियन.
+
+42
+00:02:42,503 --> 00:02:48,041
+Select the correct answer using the code given below: Option A, A, three. B,
+
+43
+00:02:48,041 --> 00:02:53,355
+two. C, four. D, one. Option B, A, two. B,
+
+44
+00:02:53,355 --> 00:02:59,223
+three. C, four. D, one. Option C, A, two. B, three. C,
+
+45
+00:02:59,223 --> 00:03:05,016
+one. D, four. Option D, A, three.
+
+46
+00:03:05,016 --> 00:03:09,008
+B, two. C, one. D, four.
+
+47
+00:03:09,008 --> 00:03:14,790
+यानी गाज़ा पट्टी पर List one को List two से match करना है, और सही code चुनना है।
+
+48
+00:03:14,790 --> 00:03:19,915
+सही जवाब है ऑप्शन बी। रफ़ा, इजिप्ट के साथ गाज़ा का crossing point है,
+
+49
+00:03:19,915 --> 00:03:22,071
+और केरेम शालोम, इज़राइल के साथ।
+
+50
+00:03:22,071 --> 00:03:26,474
+वादी गाज़ा एक seasonal stream है जो west की ओर बहकर मेडिटेरेनियन में मिलती है,
+
+51
+00:03:26,474 --> 00:03:30,826
+और गाज़ा Marine समुद्र के अंदर का natural gas field है। रफ़ा को इजिप्ट से जोड़ लिया,
+
+52
+00:03:30,826 --> 00:03:33,047
+तो बाकी आसानी से बैठ जाते हैं।
+
+53
+00:03:35,277 --> 00:03:39,320
+Question number four. The Concept. You ought to answer.
+
+54
+00:03:39,320 --> 00:03:45,146
+Consider the following statements: Statement one: Small sand mounds, called नेबखा,
+
+55
+00:03:45,146 --> 00:03:48,750
+build up around फोग shrubs in the थार. Statement two:
+
+56
+00:03:48,750 --> 00:03:53,439
+The stems and roots of फोग trap wind blown sand and hold it in place.
+
+57
+00:03:53,439 --> 00:03:58,509
+Which one of the following is correct in respect of the above statements? Option A,
+
+58
+00:03:58,509 --> 00:04:01,299
+both Statement one and Statement two are correct,
+
+59
+00:04:01,299 --> 00:04:05,316
+and Statement two explains Statement one. Option B,
+
+60
+00:04:05,316 --> 00:04:08,228
+both Statement one and Statement two are correct,
+
+61
+00:04:08,228 --> 00:04:11,897
+but Statement two does not explain Statement one. Option C,
+
+62
+00:04:11,897 --> 00:04:15,717
+Statement one is correct but Statement two is incorrect. Option D,
+
+63
+00:04:15,717 --> 00:04:18,473
+Statement one is incorrect but Statement two is correct.
+
+64
+00:04:18,473 --> 00:04:23,006
+यानी फोग और सेवण पर दो statements हैं, देखना है कि दोनों सही हैं या नहीं,
+
+65
+00:04:23,006 --> 00:04:27,802
+और क्या दूसरा पहले को explain करता है। सही जवाब है ऑप्शन ए।
+
+66
+00:04:27,802 --> 00:04:31,783
+दोनों statements सही हैं, और दूसरा पहले को explain करता है।
+
+67
+00:04:31,783 --> 00:04:36,350
+फोग की stems और roots हवा की speed कम करके उड़ती रेत को रोक लेती हैं,
+
+68
+00:04:36,350 --> 00:04:40,679
+इसलिए हर झाड़ी के चारों ओर लगभग एक metre का रेत का mound बन जाता है,
+
+69
+00:04:40,679 --> 00:04:46,519
+जिसे नेबखा कहते हैं। यानी फोग एक sand binder है। Question number five.
+
+70
+00:04:46,519 --> 00:04:51,500
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+71
+00:04:51,500 --> 00:04:55,262
+With reference to फोग and सेवण, the fodder plants of the थार,
+
+72
+00:04:55,262 --> 00:04:58,393
+consider the following statements: Statement one:
+
+73
+00:04:58,393 --> 00:05:03,191
+The scientific name of फोग is कैलिगोनम पॉलीगोनॉइडीज़. Statement two:
+
+74
+00:05:03,191 --> 00:05:07,869
+सेवण is a perennial grass that can live up to twenty years. Statement three:
+
+75
+00:05:07,869 --> 00:05:11,560
+फोग is listed as Endangered on the IUCN Red List.
+
+76
+00:05:11,560 --> 00:05:16,725
+How many of the statements given above are correct? Option A, only one. Option B,
+
+77
+00:05:16,725 --> 00:05:20,209
+only two. Option C, all three. Option D, none.
+
+78
+00:05:20,209 --> 00:05:24,548
+यानी फोग और सेवण पर तीन statements हैं, और गिनना है कि कितने सही हैं।
+
+79
+00:05:24,548 --> 00:05:28,836
+सही जवाब है ऑप्शन सी, यानी all three। तीनों statements सही हैं।
+
+80
+00:05:28,836 --> 00:05:31,196
+फोग का scientific name कैलिगोनम पॉलीगोनॉइडीज़ है,
+
+81
+00:05:31,196 --> 00:05:36,036
+और IUCN Red List में ये Endangered है। सेवण, यानी लेसियूरस सिंडिकस,
+
+82
+00:05:36,036 --> 00:05:40,566
+एक perennial grass है जो सूखा सह लेती है और बीस साल तक जी सकती है।
+
+83
+00:05:40,566 --> 00:05:44,256
+Question number six. The UPSC Expert. Got it right?
+
+84
+00:05:44,256 --> 00:05:48,176
+Challenge three friends to beat you. Consider the following information, Plant,
+
+85
+00:05:48,176 --> 00:05:53,116
+Type and Feature or use: Row one: फोग, Shrub, Fuel wood and fodder for camels.
+
+86
+00:05:53,116 --> 00:05:56,449
+Row two: सेवण, Perennial grass,
+
+87
+00:05:56,449 --> 00:06:01,713
+Forage for livestock and wild animals. Row three: फोग, Shrub,
+
+88
+00:06:01,713 --> 00:06:06,817
+Sand mounds called नेबखा form round it. Row four:
+
+89
+00:06:06,817 --> 00:06:11,222
+सेवण, Shrub, Its flowers are eaten as food in सिंध.
+
+90
+00:06:11,222 --> 00:06:15,377
+In how many of the above rows is the information correctly matched? Option A,
+
+91
+00:06:15,377 --> 00:06:21,057
+only one. Option B, only two. Option C, only three. Option D, all four.
+
+92
+00:06:21,057 --> 00:06:24,732
+यानी फोग और सेवण पर चार rows हैं, हर row में तीन बातें,
+
+93
+00:06:24,732 --> 00:06:30,084
+और गिनना है कि कितनी rows पूरी तरह सही हैं। सही जवाब है ऑप्शन सी,
+
+94
+00:06:30,084 --> 00:06:35,572
+यानी only three। पहली तीन rows सही हैं। चौथी row दो जगह गलत है,
+
+95
+00:06:35,572 --> 00:06:40,497
+सेवण एक grass है, shrub नहीं, और जिसके फूल सिंध और राजस्थान में खाए जाते हैं,
+
+96
+00:06:40,497 --> 00:06:45,157
+वो फोग है, सेवण नहीं। फोग fuel wood और camel fodder देता है,
+
+97
+00:06:45,157 --> 00:06:50,237
+सेवण livestock का चारा है। Question number seven. The Concept.
+
+98
+00:06:50,237 --> 00:06:51,480
+You ought to answer.
+
+99
+00:06:51,480 --> 00:06:55,708
+Studies of climate linked labour migration speak of a remittance paradox.
+
+100
+00:06:55,708 --> 00:06:59,659
+Which one of the following best explains this term? Option A,
+
+101
+00:06:59,659 --> 00:07:03,995
+Remittances rise every year even though the number of migrants keeps falling.
+
+102
+00:07:03,995 --> 00:07:04,946
+Option B,
+
+103
+00:07:04,946 --> 00:07:09,096
+Families adapt to climate with remittances while still repaying loans taken to
+
+104
+00:07:09,096 --> 00:07:11,410
+migrate. Option C,
+
+105
+00:07:11,410 --> 00:07:16,279
+Countries that receive the most remittances also send the most migrants abroad.
+
+106
+00:07:16,279 --> 00:07:17,289
+Option D,
+
+107
+00:07:17,289 --> 00:07:21,866
+Remittances add to foreign exchange reserves but are left out of the balance of
+
+108
+00:07:21,866 --> 00:07:26,811
+payments altogether. यानी सवाल climate और labour migration के पीछे के concept पर है,
+
+109
+00:07:26,811 --> 00:07:32,792
+और चारों options में से सबसे सही explanation चुनना है। सही जवाब है ऑप्शन बी।
+
+110
+00:07:32,792 --> 00:07:36,896
+Remittance paradox का मतलब है कि एक ही पैसा दो तरफ़ खिंचता है।
+
+111
+00:07:36,896 --> 00:07:38,982
+परिवार remittances से flood proof घर,
+
+112
+00:07:38,982 --> 00:07:42,573
+pumps और खेती के tools लेकर climate stress से लड़ते हैं,
+
+113
+00:07:42,573 --> 00:07:47,364
+पर उसी पैसे का बड़ा हिस्सा migrate करने के लिए लिए गए loan को चुकाने में चला जाता
+
+114
+00:07:47,364 --> 00:07:51,723
+है। Remittances balance of payments के current account में गिने जाते हैं।
+
+115
+00:07:51,723 --> 00:07:54,786
+Question number eight. The UPSC Prep Check.
+
+116
+00:07:54,786 --> 00:07:57,740
+Solve this and see where your preparation stands.
+
+117
+00:07:57,740 --> 00:08:02,618
+With reference to migration and India, consider the following statements:
+
+118
+00:08:02,618 --> 00:08:03,653
+Statement one:
+
+119
+00:08:03,653 --> 00:08:07,827
+India received remittances of about one hundred fifty billion dollars in twenty
+
+120
+00:08:07,827 --> 00:08:11,786
+twenty five, roughly one sixth of the global total. Statement two:
+
+121
+00:08:11,786 --> 00:08:14,570
+The Global Compact for Safe, Orderly and Regular Migration,
+
+122
+00:08:14,570 --> 00:08:18,918
+twenty eighteen is legally binding on its signatories. Statement three:
+
+123
+00:08:18,918 --> 00:08:19,752
+The Emigration Act,
+
+124
+00:08:19,752 --> 00:08:23,962
+nineteen eighty three regulates the overseas recruitment of Indian workers.
+
+125
+00:08:23,962 --> 00:08:28,584
+Which of the statements given above is or are correct? Option A, one and three only.
+
+126
+00:08:28,584 --> 00:08:33,672
+Option B, one only. Option C, two and three only. Option D, one. two and three.
+
+127
+00:08:33,672 --> 00:08:36,570
+यानी climate और labour migration पर तीन statements हैं,
+
+128
+00:08:36,570 --> 00:08:41,507
+और सही statements का code चुनना है। सही जवाब है ऑप्शन ए।
+
+129
+00:08:41,507 --> 00:08:43,734
+पहला और तीसरा statement सही हैं।
+
+130
+00:08:43,734 --> 00:08:48,961
+India को दो हज़ार पच्चीस में लगभग एक सौ पचास point सात एक billion dollar के
+
+131
+00:08:48,961 --> 00:08:53,513
+remittances मिले, जो दुनिया के total का लगभग सोलह point तीन percent है,
+
+132
+00:08:53,513 --> 00:08:58,018
+और Emigration Act उन्नीस सौ तिरासी overseas recruitment को regulate करता है।
+
+133
+00:08:58,018 --> 00:09:02,473
+दूसरा गलत है, Global Compact for Migration legally binding नहीं है,
+
+134
+00:09:02,473 --> 00:09:08,038
+ये cooperation का framework है। Question number nine. The UPSC Expert.
+
+135
+00:09:08,038 --> 00:09:10,945
+Got it right? Challenge three friends to beat you.
+
+136
+00:09:10,945 --> 00:09:15,456
+Consider the following statements: one In नेपाल in twenty twenty three,
+
+137
+00:09:15,456 --> 00:09:20,214
+agriculture gave sixty one point two percent of employment but only twenty three
+
+138
+00:09:20,214 --> 00:09:21,701
+point one percent of GDP.
+
+139
+00:09:21,701 --> 00:09:25,932
+two Remittances were twenty six point five five percent of the GDP of नेपाल in
+
+140
+00:09:25,932 --> 00:09:27,016
+twenty twenty three.
+
+141
+00:09:27,016 --> 00:09:31,498
+three Women make up seventy three percent of the agricultural workforce of नेपाल as
+
+142
+00:09:31,498 --> 00:09:35,592
+more men migrate. Consider the following inferences: Statement one:
+
+143
+00:09:35,592 --> 00:09:39,979
+Output per worker in the farm sector of नेपाल is well below that of the rest of its
+
+144
+00:09:39,979 --> 00:09:42,324
+economy. Statement two:
+
+145
+00:09:42,324 --> 00:09:47,179
+Many नेपाली households depend heavily on money earned abroad. Statement three:
+
+146
+00:09:47,179 --> 00:09:50,500
+Climate change is the main reason why नेपाली men migrate.
+
+147
+00:09:50,500 --> 00:09:54,329
+Which of the inferences given above can be drawn from the above statements?
+
+148
+00:09:54,329 --> 00:09:59,499
+Option A, one and three only. Option B, two and three only. Option C,
+
+149
+00:09:59,499 --> 00:10:02,843
+one and two only. Option D, one. two and three.
+
+150
+00:10:02,843 --> 00:10:06,201
+यानी climate और labour migration पर कुछ statements दिए हैं,
+
+151
+00:10:06,201 --> 00:10:11,222
+और देखना है कि दिए गए तीन inferences में से कौन से सिर्फ़ इन्हीं statements से
+
+152
+00:10:11,222 --> 00:10:15,605
+निकलते हैं। सही जवाब है ऑप्शन सी। पहला inference निकलता है,
+
+153
+00:10:15,605 --> 00:10:21,146
+क्योंकि इकसठ point दो percent workers सिर्फ़ तेईस point एक percent GDP बनाते हैं,
+
+154
+00:10:21,146 --> 00:10:25,122
+यानी खेती में प्रति worker output कम है। दूसरा भी निकलता है,
+
+155
+00:10:25,122 --> 00:10:30,140
+GDP का एक चौथाई से ज़्यादा remittances से आना बताता है कि परिवार बाहर की कमाई पर
+
+156
+00:10:30,140 --> 00:10:35,869
+टिके हैं। तीसरा नहीं निकलता, statements में migration का कोई कारण दिया ही नहीं है।
+
+157
+00:10:35,869 --> 00:10:41,739
+Question number ten. The Concept. You ought to answer. Under the rule of specialty,
+
+158
+00:10:41,739 --> 00:10:45,945
+a person extradited to India can be tried only for the offences approved by the
+
+159
+00:10:45,945 --> 00:10:47,490
+country that surrendered him.
+
+160
+00:10:47,490 --> 00:10:51,684
+Which one of the following best explains the purpose of this rule? Option A,
+
+161
+00:10:51,684 --> 00:10:55,954
+It stops the requesting country from using extradition as a cover to try other
+
+162
+00:10:55,954 --> 00:10:57,293
+charges. Option B,
+
+163
+00:10:57,293 --> 00:11:01,953
+It lets the extradited person choose which court will hear the case. Option C,
+
+164
+00:11:01,953 --> 00:11:05,929
+It makes extradition possible even when the two countries have no treaty or
+
+165
+00:11:05,929 --> 00:11:08,182
+arrangement of any kind. Option D,
+
+166
+00:11:08,182 --> 00:11:12,072
+It ensures that the person is tried in both countries for the same offence.
+
+167
+00:11:12,072 --> 00:11:14,559
+यानी सवाल extradition के पीछे के concept पर है,
+
+168
+00:11:14,559 --> 00:11:19,675
+और चारों options में से सबसे सही explanation चुनना है। सही जवाब है ऑप्शन ए।
+
+169
+00:11:19,675 --> 00:11:24,099
+Rule of specialty का मकसद है कि surrender करने वाले देश की सहमति का गलत use न हो।
+
+170
+00:11:24,099 --> 00:11:28,328
+जिन charges पर उसने person को सौंपा, सिर्फ़ उन्हीं पर trial होगा,
+
+171
+00:11:28,328 --> 00:11:33,368
+custody मिलने के बाद नए charges नहीं जोड़े जा सकते। इसका court चुनने,
+
+172
+00:11:33,368 --> 00:11:38,725
+बिना treaty के extradition या दो बार trial से कोई लेना देना नहीं।
+
+173
+00:11:38,725 --> 00:11:41,982
+Question number eleven. The UPSC Prep Check.
+
+174
+00:11:41,982 --> 00:11:45,007
+Solve this and see where your preparation stands.
+
+175
+00:11:45,007 --> 00:11:49,334
+With reference to the Red Notice of INTERPOL, consider the following statements:
+
+176
+00:11:49,334 --> 00:11:50,422
+Statement one:
+
+177
+00:11:50,422 --> 00:11:54,819
+It is an international arrest warrant that every member country must enforce.
+
+178
+00:11:54,819 --> 00:11:55,970
+Statement two: In India,
+
+179
+00:11:55,970 --> 00:12:00,243
+the Central Bureau of Investigation acts as the National Central Bureau for
+
+180
+00:12:00,243 --> 00:12:01,789
+INTERPOL. Statement three:
+
+181
+00:12:01,789 --> 00:12:06,598
+A person under a Red Notice for prosecution remains only an accused, not a convict.
+
+182
+00:12:06,598 --> 00:12:12,073
+Which of the statements given above is or are correct? Option A, one. two and three.
+
+183
+00:12:12,073 --> 00:12:18,032
+Option B, one and two only. Option C, three only. Option D, two and three only.
+
+184
+00:12:18,032 --> 00:12:23,082
+यानी extradition पर तीन statements हैं, और सही statements का code चुनना है।
+
+185
+00:12:23,082 --> 00:12:27,360
+सही जवाब है ऑप्शन डी। दूसरा और तीसरा statement सही हैं।
+
+186
+00:12:27,360 --> 00:12:31,545
+India में CBI ही INTERPOL का National Central Bureau है,
+
+187
+00:12:31,545 --> 00:12:36,465
+और Red Notice वाला person अभी सिर्फ़ accused है, convict नहीं। पहला गलत है,
+
+188
+00:12:36,465 --> 00:12:39,066
+Red Notice कोई international arrest warrant नहीं,
+
+189
+00:12:39,066 --> 00:12:42,479
+ये बस person को locate करके provisional arrest की request है,
+
+190
+00:12:42,479 --> 00:12:48,098
+हर देश अपने law से तय करता है। Question number twelve. The UPSC Expert.
+
+191
+00:12:48,098 --> 00:12:52,772
+Got it right? Challenge three friends to beat you. Consider the following assertion:
+
+192
+00:12:52,772 --> 00:12:57,253
+Extradition requests made by India often fail or are delayed in foreign courts.
+
+193
+00:12:57,253 --> 00:13:00,051
+Consider the following statements: Statement one:
+
+194
+00:13:00,051 --> 00:13:03,991
+Foreign courts subject the evidence in extradition requests to rigorous judicial
+
+195
+00:13:03,991 --> 00:13:05,412
+scrutiny. Statement two:
+
+196
+00:13:05,412 --> 00:13:09,381
+Concerns over prison conditions in India are raised during extradition proceedings.
+
+197
+00:13:09,381 --> 00:13:10,321
+Statement three:
+
+198
+00:13:10,321 --> 00:13:14,278
+India has forty eight active bilateral extradition treaties with other countries.
+
+199
+00:13:14,278 --> 00:13:18,134
+Which of the statements given above is or are the basis of the above assertion?
+
+200
+00:13:18,134 --> 00:13:23,221
+Option A, two only. Option B, one and two only. Option C,
+
+201
+00:13:23,221 --> 00:13:28,043
+one and three only. Option D, one. two and three.
+
+202
+00:13:28,043 --> 00:13:30,169
+यानी extradition पर एक assertion है,
+
+203
+00:13:30,169 --> 00:13:35,216
+और देखना है कि कौन से statements उसे support करते हैं या उसका basis हैं।
+
+204
+00:13:35,216 --> 00:13:40,276
+सही जवाब है ऑप्शन बी। पहला और दूसरा statement assertion का basis हैं।
+
+205
+00:13:40,276 --> 00:13:43,978
+विदेशी courts evidence की बहुत सख़्त judicial scrutiny करते हैं,
+
+206
+00:13:43,978 --> 00:13:48,026
+और India की jails की हालत पर human rights वाली चिंता उठाई जाती है,
+
+207
+00:13:48,026 --> 00:13:51,598
+इन्हीं से requests अटकती हैं। तीसरा statement सच है,
+
+208
+00:13:51,598 --> 00:13:54,113
+India की अड़तालीस active treaties हैं,
+
+209
+00:13:54,113 --> 00:13:58,362
+पर treaties का होना requests के fail होने की वजह नहीं बताता।
+
+210
+00:13:58,362 --> 00:14:02,669
+Question number thirteen. The Concept. You ought to answer.
+
+211
+00:14:02,669 --> 00:14:06,060
+Consider the following statements: Statement one:
+
+212
+00:14:06,060 --> 00:14:10,938
+Many States see the Inter State Council as a body driven by the Union government.
+
+213
+00:14:10,938 --> 00:14:16,066
+Statement two: The Inter State Council functions under the नीति आयोग.
+
+214
+00:14:16,066 --> 00:14:20,924
+Which one of the following is correct in respect of the above statements? Option A,
+
+215
+00:14:20,924 --> 00:14:23,971
+both Statement one and Statement two are correct,
+
+216
+00:14:23,971 --> 00:14:27,649
+and Statement two explains Statement one. Option B,
+
+217
+00:14:27,649 --> 00:14:30,421
+both Statement one and Statement two are correct,
+
+218
+00:14:30,421 --> 00:14:34,154
+but Statement two does not explain Statement one. Option C,
+
+219
+00:14:34,154 --> 00:14:38,174
+Statement one is correct but Statement two is incorrect. Option D,
+
+220
+00:14:38,174 --> 00:14:40,811
+Statement one is incorrect but Statement two is correct.
+
+221
+00:14:40,811 --> 00:14:45,795
+यानी Inter State Council पर दो statements हैं, देखना है कि दोनों सही हैं या नहीं,
+
+222
+00:14:45,795 --> 00:14:51,054
+और क्या दूसरा पहले को explain करता है। सही जवाब है ऑप्शन सी। पहला statement सही है,
+
+223
+00:14:51,054 --> 00:14:56,454
+दूसरा गलत। Inter State Council Union Home Ministry के तहत आती है, नीति आयोग के नहीं।
+
+224
+00:14:56,454 --> 00:15:00,954
+और यही बात, कि Centre और States का forum एक Union ministry के अंदर बैठा है,
+
+225
+00:15:00,954 --> 00:15:05,094
+कई States को लगता है कि ये forum neutral नहीं है। Question number fourteen.
+
+226
+00:15:05,094 --> 00:15:10,227
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+227
+00:15:10,227 --> 00:15:15,060
+With reference to the Inter State Council, consider the following statements:
+
+228
+00:15:15,060 --> 00:15:19,564
+Statement one: The Constitution itself creates a permanent Inter State Council.
+
+229
+00:15:19,564 --> 00:15:20,564
+Statement two:
+
+230
+00:15:20,564 --> 00:15:25,005
+Article two hundred sixty three empowers the President to establish it in the public
+
+231
+00:15:25,005 --> 00:15:26,636
+interest. Statement three:
+
+232
+00:15:26,636 --> 00:15:30,612
+It was set up in nineteen ninety on the recommendation of the पुंछी Commission.
+
+233
+00:15:30,612 --> 00:15:36,015
+Which of the statements given above is or are correct? Option A, two only. Option B,
+
+234
+00:15:36,015 --> 00:15:40,905
+two and three only. Option C, one and two only. Option D, one. two and three.
+
+235
+00:15:40,905 --> 00:15:46,607
+यानी Inter State Council पर तीन statements हैं, और सही statements का code चुनना है।
+
+236
+00:15:46,607 --> 00:15:50,683
+सही जवाब है ऑप्शन ए। सिर्फ़ दूसरा statement सही है।
+
+237
+00:15:50,683 --> 00:15:52,929
+Constitution खुद Council नहीं बनाता,
+
+238
+00:15:52,929 --> 00:15:57,693
+Article दो सौ तिरसठ सिर्फ़ President को ये power देता है कि public interest में
+
+239
+00:15:57,693 --> 00:16:00,413
+ज़रूरत हो तो इसे बनाएँ। तीसरा भी गलत है,
+
+240
+00:16:00,413 --> 00:16:03,968
+Council उन्नीस सौ नब्बे में सरकारिया Commission की सलाह पर बनी,
+
+241
+00:16:03,968 --> 00:16:08,390
+पुंछी Commission तो दो हज़ार सात में आया। Question number fifteen.
+
+242
+00:16:08,390 --> 00:16:13,481
+The UPSC Expert. Got it right? Challenge three friends to beat you.
+
+243
+00:16:13,481 --> 00:16:18,158
+Consider the following statements about the Inter State Council and related bodies:
+
+244
+00:16:18,158 --> 00:16:19,472
+Statement one:
+
+245
+00:16:19,472 --> 00:16:23,702
+The पुंछी Commission suggested amending Article two hundred sixty three to
+
+246
+00:16:23,702 --> 00:16:26,161
+strengthen the Council. Statement two:
+
+247
+00:16:26,161 --> 00:16:30,685
+The Council has met more than twenty times since it was set up in nineteen ninety.
+
+248
+00:16:30,685 --> 00:16:31,848
+Statement three:
+
+249
+00:16:31,848 --> 00:16:36,096
+The National Development Council had an agenda similar to that of the Inter State
+
+250
+00:16:36,096 --> 00:16:36,516
+Council.
+
+251
+00:16:36,516 --> 00:16:40,521
+Which one of the following conclusions based on the above statements is correct?
+
+252
+00:16:40,521 --> 00:16:44,263
+Option A, There is only one correct statement. Option B,
+
+253
+00:16:44,263 --> 00:16:48,623
+There are two correct statements, that are statements one and three. Option C,
+
+254
+00:16:48,623 --> 00:16:52,883
+There are two correct statements, that are statements two and three. Option D,
+
+255
+00:16:52,883 --> 00:16:57,857
+All three statements are correct. यानी Inter State Council पर तीन statements हैं,
+
+256
+00:16:57,857 --> 00:17:02,354
+और सही conclusion चुनना है कि कितने और कौन से statements सही हैं।
+
+257
+00:17:02,354 --> 00:17:07,388
+सही जवाब है ऑप्शन बी। पहला और तीसरा statement सही हैं।
+
+258
+00:17:07,388 --> 00:17:12,503
+पुंछी Commission ने Council को मज़बूत करने के लिए Article दो सौ तिरसठ में बदलाव की
+
+259
+00:17:12,503 --> 00:17:17,756
+सलाह दी, और National Development Council का agenda भी कुछ ऐसा ही था। दूसरा गलत है,
+
+260
+00:17:17,756 --> 00:17:21,427
+उन्नीस सौ नब्बे से अब तक Council की सिर्फ़ ग्यारह meetings हुई हैं,
+
+261
+00:17:21,427 --> 00:17:27,376
+बीस से ज़्यादा नहीं। Question number sixteen. The Concept. You ought to answer.
+
+262
+00:17:27,376 --> 00:17:28,581
+By convention,
+
+263
+00:17:28,581 --> 00:17:33,355
+the chairperson of the Public Accounts Committee has been taken from the Opposition
+
+264
+00:17:33,355 --> 00:17:34,909
+since nineteen sixty seven.
+
+265
+00:17:34,909 --> 00:17:39,367
+Which one of the following best explains the logic of this practice? Option A,
+
+266
+00:17:39,367 --> 00:17:44,136
+The Constitution bars ruling party members from heading any committee. Option B,
+
+267
+00:17:44,136 --> 00:17:49,202
+The Opposition prepares the Union Budget and so knows the accounts best. Option C,
+
+268
+00:17:49,202 --> 00:17:51,653
+It checks how the government itself spends,
+
+269
+00:17:51,653 --> 00:17:56,473
+so an Opposition chair keeps the scrutiny independent. Option D,
+
+270
+00:17:56,473 --> 00:18:01,191
+The Leader of the Opposition is always the senior most member of the लोक सभा and so
+
+271
+00:18:01,191 --> 00:18:02,328
+heads the committee.
+
+272
+00:18:02,328 --> 00:18:06,544
+यानी सवाल Public Accounts Committee और CGHS के पीछे के concept पर है,
+
+273
+00:18:06,544 --> 00:18:10,778
+और चारों options में से सबसे सही explanation चुनना है।
+
+274
+00:18:10,778 --> 00:18:15,388
+सही जवाब है ऑप्शन सी। PAC सरकार के अपने खर्च की जाँच करती है।
+
+275
+00:18:15,388 --> 00:18:19,940
+अगर chairperson ruling side से हो, तो वो अपनी ही सरकार को judge करेगा,
+
+276
+00:18:19,940 --> 00:18:24,239
+इसलिए उन्नीस सौ सड़सठ से Opposition से chairperson लेने की convention है,
+
+277
+00:18:24,239 --> 00:18:27,971
+ताकि scrutiny independent रहे। Budget सरकार बनाती है,
+
+278
+00:18:27,971 --> 00:18:32,593
+और Constitution में ऐसा कोई rule नहीं है। Question number seventeen.
+
+279
+00:18:32,593 --> 00:18:37,330
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+280
+00:18:37,330 --> 00:18:41,669
+With reference to the Public Accounts Committee, consider the following statements:
+
+281
+00:18:41,669 --> 00:18:44,225
+Statement one: It has twenty two members,
+
+282
+00:18:44,225 --> 00:18:48,801
+fifteen from the लोक सभा and seven from the राज्य सभा. Statement two:
+
+283
+00:18:48,801 --> 00:18:53,988
+A Union minister can be elected as one of its members. Statement three:
+
+284
+00:18:53,988 --> 00:18:58,547
+Its chairperson is elected by the members of the committee from among themselves.
+
+285
+00:18:58,547 --> 00:18:59,715
+Statement four:
+
+286
+00:18:59,715 --> 00:19:03,605
+It is constituted under Article one hundred fifty one of the Constitution.
+
+287
+00:19:03,605 --> 00:19:07,657
+How many of the statements given above are correct? Option A, only one. Option B,
+
+288
+00:19:07,657 --> 00:19:12,003
+only two. Option C, only three. Option D, all four.
+
+289
+00:19:12,003 --> 00:19:15,797
+यानी Public Accounts Committee और CGHS पर चार statements हैं,
+
+290
+00:19:15,797 --> 00:19:21,397
+और गिनना है कि कितने सही हैं। सही जवाब है ऑप्शन ए, यानी only one।
+
+291
+00:19:21,397 --> 00:19:25,332
+सिर्फ़ पहला statement सही है, PAC में बाईस members होते हैं,
+
+292
+00:19:25,332 --> 00:19:30,480
+पंद्रह लोक सभा से और सात राज्य सभा से। Minister इसके member नहीं बन सकते,
+
+293
+00:19:30,480 --> 00:19:33,158
+chairperson को लोक सभा Speaker appoint करते हैं,
+
+294
+00:19:33,158 --> 00:19:37,496
+और PAC लोक सभा के Rules तीन सौ आठ और तीन सौ नौ के तहत बनती है,
+
+295
+00:19:37,496 --> 00:19:43,102
+Article एक सौ इक्यावन तो CAG की reports से जुड़ा है। Question number eighteen.
+
+296
+00:19:43,102 --> 00:19:47,571
+The UPSC Expert. Got it right? Challenge three friends to beat you.
+
+297
+00:19:47,571 --> 00:19:51,348
+With reference to the Central Government Health Scheme CGHS,
+
+298
+00:19:51,348 --> 00:19:54,131
+consider the following statements: Statement one:
+
+299
+00:19:54,131 --> 00:19:57,011
+It was started in nineteen fifty four. Statement two:
+
+300
+00:19:57,011 --> 00:20:01,204
+It is run by the Ministry of Personnel, Public Grievances and Pensions.
+
+301
+00:20:01,204 --> 00:20:02,251
+Statement three:
+
+302
+00:20:02,251 --> 00:20:06,514
+A medicine not available at the wellness centre must reach the beneficiary within
+
+303
+00:20:06,514 --> 00:20:10,362
+forty eight hours through a local authorised chemist. Statement four:
+
+304
+00:20:10,362 --> 00:20:12,931
+Members of Parliament are not eligible for it.
+
+305
+00:20:12,931 --> 00:20:17,131
+Which of the statements given above is or are NOT correct? Option A,
+
+306
+00:20:17,131 --> 00:20:22,522
+one and three only. Option B, two only. Option C, two and four only. Option D,
+
+307
+00:20:22,522 --> 00:20:27,028
+three and four only. यानी Public Accounts Committee और CGHS पर चार statements हैं,
+
+308
+00:20:27,028 --> 00:20:32,026
+और इस बार हमें वो चुनने हैं जो सही नहीं हैं। सही जवाब है ऑप्शन सी।
+
+309
+00:20:32,026 --> 00:20:34,757
+दूसरा और चौथा statement सही नहीं हैं।
+
+310
+00:20:34,757 --> 00:20:39,991
+CGHS Ministry of Health and Family Welfare चलाती है, Personnel Ministry नहीं,
+
+311
+00:20:39,991 --> 00:20:42,794
+और Members of Parliament भी इसके beneficiaries हैं।
+
+312
+00:20:42,794 --> 00:20:48,726
+उन्नीस सौ चौवन में शुरुआत और wellness centre पर न मिलने वाली दवा का local authorised
+
+313
+00:20:48,726 --> 00:20:53,253
+chemist से अड़तालीस घंटे में पहुँचना, दोनों सही हैं।
+
+314
+00:20:53,253 --> 00:20:57,952
+Question number nineteen. The Concept. You ought to answer.
+
+315
+00:20:57,952 --> 00:21:01,220
+A chargesheet has been filed and the trial is going on.
+
+316
+00:21:01,220 --> 00:21:04,823
+An applicant seeks the police case file under the RTI Act.
+
+317
+00:21:04,823 --> 00:21:09,254
+In the light of the view of the Supreme Court on Section eight, sub section one,
+
+318
+00:21:09,254 --> 00:21:10,284
+clause H,
+
+319
+00:21:10,284 --> 00:21:14,120
+which one of the following would be the most appropriate response of the Public
+
+320
+00:21:14,120 --> 00:21:16,120
+Information Officer? Option A,
+
+321
+00:21:16,120 --> 00:21:19,876
+Send the request to the trial court within forty eight hours for a decision.
+
+322
+00:21:19,876 --> 00:21:22,083
+Option B, Disclose it in full,
+
+323
+00:21:22,083 --> 00:21:26,097
+because the investigation is complete once the chargesheet has been filed in court.
+
+324
+00:21:26,097 --> 00:21:31,733
+Option C, Refuse it outright, because every pending trial is fully exempt. Option D,
+
+325
+00:21:31,733 --> 00:21:35,296
+Withhold it only if disclosure would impede the ongoing prosecution,
+
+326
+00:21:35,296 --> 00:21:41,203
+judged case by case. यानी सवाल RTI Act का Section आठ, sub section एक,
+
+327
+00:21:41,203 --> 00:21:46,969
+clause H के पीछे के concept पर है, और concept लगाकर सही जवाब निकालना है।
+
+328
+00:21:46,969 --> 00:21:52,364
+सही जवाब है ऑप्शन डी। Supreme Court ने कहा कि chargesheet file होते ही Section आठ,
+
+329
+00:21:52,364 --> 00:21:56,603
+sub section एक, clause H की exemption अपने आप ख़त्म नहीं होती,
+
+330
+00:21:56,603 --> 00:21:59,866
+पर trial pending होना भी blanket exemption नहीं है।
+
+331
+00:21:59,866 --> 00:22:04,434
+PIO को हर case में देखना है कि disclosure से prosecution में रुकावट आएगी या नहीं।
+
+332
+00:22:04,434 --> 00:22:09,492
+Accused trial court से documents माँग सकता है। Question number twenty.
+
+333
+00:22:09,492 --> 00:22:14,342
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+334
+00:22:14,342 --> 00:22:18,662
+Match List one with List two, where List one is Provision of the RTI Act,
+
+335
+00:22:18,662 --> 00:22:23,744
+two thousand five and List two is What it provides: A, Section four. one,
+
+336
+00:22:23,744 --> 00:22:27,969
+Penalty of two hundred fifty rupees a day, up to twenty five thousand rupees. B,
+
+337
+00:22:27,969 --> 00:22:33,571
+Section six, sub section two. two, Proactive disclosure by public authorities. C,
+
+338
+00:22:33,571 --> 00:22:38,763
+Section twenty. three, Applicant need not give reasons. D, Section eight,
+
+339
+00:22:38,763 --> 00:22:44,625
+sub section two. four, Disclosure where public interest outweighs the harm.
+
+340
+00:22:44,625 --> 00:22:49,785
+Select the correct answer using the code given below: Option A, A, two. B,
+
+341
+00:22:49,785 --> 00:22:54,863
+one. C, three. D, four. Option B, A, three. B,
+
+342
+00:22:54,863 --> 00:23:00,204
+two. C, one. D, four. Option C, A, two. B,
+
+343
+00:23:00,204 --> 00:23:06,100
+three. C, four. D, one. Option D, A, two. B, three. C,
+
+344
+00:23:06,100 --> 00:23:11,030
+one. D, four. यानी RTI Act का Section आठ, sub section एक,
+
+345
+00:23:11,030 --> 00:23:15,220
+clause H पर List one को List two से match करना है, और सही code चुनना है।
+
+346
+00:23:15,220 --> 00:23:18,519
+सही जवाब है ऑप्शन डी।
+
+347
+00:23:18,519 --> 00:23:22,520
+Section चार public authorities से proactive disclosure माँगता है, Section छह,
+
+348
+00:23:22,520 --> 00:23:26,960
+sub section दो कहता है कि applicant को reason नहीं देना,
+
+349
+00:23:26,960 --> 00:23:31,630
+Section बीस में दो सौ पचास रुपये रोज़ से पच्चीस हज़ार रुपये तक की penalty है,
+
+350
+00:23:31,630 --> 00:23:35,665
+और Section आठ, sub section दो public interest override है,
+
+351
+00:23:35,665 --> 00:23:40,197
+जब public interest नुकसान से बड़ा हो तो information देनी होगी।
+
+352
+00:23:40,197 --> 00:23:45,132
+Question number twenty one. The UPSC Expert. Got it right?
+
+353
+00:23:45,132 --> 00:23:49,330
+Challenge three friends to beat you. Consider the following pairs,
+
+354
+00:23:49,330 --> 00:23:54,034
+Situation under the RTI Act, two thousand five and Time limit: Pair one:
+
+355
+00:23:54,034 --> 00:23:57,528
+Ordinary request for information, thirty days. Pair two:
+
+356
+00:23:57,528 --> 00:24:01,574
+Information concerning the life or liberty of a person, forty eight hours.
+
+357
+00:24:01,574 --> 00:24:06,837
+Pair three: Request involving third party information, forty five days. Pair four:
+
+358
+00:24:06,837 --> 00:24:09,476
+Filing of a second appeal, sixty days.
+
+359
+00:24:09,476 --> 00:24:13,848
+How many of the pairs given above are correctly matched? Option A, only one.
+
+360
+00:24:13,848 --> 00:24:18,533
+Option B, only two. Option C, only three. Option D, all four.
+
+361
+00:24:18,533 --> 00:24:23,713
+यानी RTI Act का Section आठ, sub section एक, clause H पर चार pairs हैं,
+
+362
+00:24:23,713 --> 00:24:28,977
+और गिनना है कि कितने सही match हुए हैं। सही जवाब है ऑप्शन बी,
+
+363
+00:24:28,977 --> 00:24:32,341
+यानी only two। पहले दो pairs सही हैं,
+
+364
+00:24:32,341 --> 00:24:38,278
+आम request पर तीस दिन और life या liberty वाले मामले में अड़तालीस घंटे। तीसरा गलत है,
+
+365
+00:24:38,278 --> 00:24:41,628
+third party information वाली request में चालीस दिन लगते हैं,
+
+366
+00:24:41,628 --> 00:24:45,433
+पैंतालीस दिन human rights वाले मामलों के लिए हैं। चौथा भी गलत है,
+
+367
+00:24:45,433 --> 00:24:51,381
+second appeal नब्बे दिन के अंदर file होती है, साठ नहीं। Question number twenty two.
+
+368
+00:24:51,381 --> 00:24:53,608
+The Concept. You ought to answer.
+
+369
+00:24:53,608 --> 00:24:57,954
+N D U S twenty twenty five will first collect household data and then run a
+
+370
+00:24:57,954 --> 00:25:01,141
+respondent driven survey among people hit by addiction.
+
+371
+00:25:01,141 --> 00:25:05,685
+Which one of the following best explains the need for the second phase? Option A,
+
+372
+00:25:05,685 --> 00:25:09,695
+Household surveys are not allowed to record the use of alcohol in a family.
+
+373
+00:25:09,695 --> 00:25:14,594
+Option B, House to house counts often miss people with drug dependence. Option C,
+
+374
+00:25:14,594 --> 00:25:18,974
+A respondent driven survey needs no questionnaire, so it costs less. Option D,
+
+375
+00:25:18,974 --> 00:25:22,548
+The law bars household surveys from asking about substance use.
+
+376
+00:25:22,548 --> 00:25:26,971
+यानी सवाल National Drug Use Survey दो हज़ार पच्चीस के पीछे के concept पर है,
+
+377
+00:25:26,971 --> 00:25:31,062
+और चारों options में से सबसे सही explanation चुनना है।
+
+378
+00:25:31,062 --> 00:25:32,973
+सही जवाब है ऑप्शन बी।
+
+379
+00:25:32,973 --> 00:25:38,032
+Addiction से affected बहुत से लोग अपनी आदत छिपाते हैं या आम घरों में नहीं रहते,
+
+380
+00:25:38,032 --> 00:25:40,761
+इसलिए घर घर वाला survey उन्हें छोड़ देता है,
+
+381
+00:25:40,761 --> 00:25:45,234
+दूसरे phase का respondent driven survey उन्हीं के network से उन तक पहुँचता है।
+
+382
+00:25:45,234 --> 00:25:49,355
+Question number twenty three. The UPSC Prep Check.
+
+383
+00:25:49,355 --> 00:25:52,497
+Solve this and see where your preparation stands.
+
+384
+00:25:52,497 --> 00:25:56,773
+With reference to the National Drug Use Survey twenty twenty five N D U S twenty
+
+385
+00:25:56,773 --> 00:26:00,509
+twenty five, consider the following statements: Statement one:
+
+386
+00:26:00,509 --> 00:26:04,786
+Its first phase is a respondent driven survey among people hit by addiction.
+
+387
+00:26:04,786 --> 00:26:08,733
+Statement two: It is likely to begin by January twenty twenty seven.
+
+388
+00:26:08,733 --> 00:26:13,187
+Statement three: Its questionnaires will be available in eighteen Indian languages.
+
+389
+00:26:13,187 --> 00:26:14,260
+Statement four:
+
+390
+00:26:14,260 --> 00:26:18,607
+Its fieldwork in five poll bound States will begin after their Assembly elections.
+
+391
+00:26:18,607 --> 00:26:22,695
+How many of the statements given above are correct? Option A, only one. Option B,
+
+392
+00:26:22,695 --> 00:26:26,822
+only two. Option C, only three. Option D, all four.
+
+393
+00:26:26,822 --> 00:26:31,035
+यानी National Drug Use Survey दो हज़ार पच्चीस पर चार statements हैं,
+
+394
+00:26:31,035 --> 00:26:36,951
+और गिनना है कि कितने सही हैं। सही जवाब है ऑप्शन सी, यानी only three।
+
+395
+00:26:36,951 --> 00:26:41,663
+पहला statement ग़लत है, पहले phase में household data आएगा,
+
+396
+00:26:41,663 --> 00:26:45,841
+respondent driven survey दूसरा phase है, बाक़ी तीनों सही हैं,
+
+397
+00:26:45,841 --> 00:26:50,088
+January दो हज़ार सत्ताईस तक शुरुआत, अठारह Indian languages,
+
+398
+00:26:50,088 --> 00:26:54,332
+और पाँच poll bound States में fieldwork elections के बाद।
+
+399
+00:26:54,332 --> 00:26:58,729
+Question number twenty four. The UPSC Expert. Got it right?
+
+400
+00:26:58,729 --> 00:27:00,716
+Challenge three friends to beat you.
+
+401
+00:27:00,716 --> 00:27:06,016
+Consider the following statements about N D U S twenty twenty five: Statement one:
+
+402
+00:27:06,016 --> 00:27:10,072
+Its technical support comes from the Indian Council of Medical Research.
+
+403
+00:27:10,072 --> 00:27:14,721
+Statement two: It will be conducted under the Ministry of Health and Family Welfare.
+
+404
+00:27:14,721 --> 00:27:16,931
+Statement three: It will, for the first time,
+
+405
+00:27:16,931 --> 00:27:21,380
+allow targeted analysis of substance use among prison inmates and students.
+
+406
+00:27:21,380 --> 00:27:25,098
+Which one of the following conclusions based on the above statements is correct?
+
+407
+00:27:25,098 --> 00:27:29,861
+Option A, There are two correct statements, that are statements one and three.
+
+408
+00:27:29,861 --> 00:27:35,759
+Option B, There are two correct statements, that include statement two. Option C,
+
+409
+00:27:35,759 --> 00:27:40,545
+There is only one correct statement. Option D, There is no correct statement.
+
+410
+00:27:40,545 --> 00:27:45,053
+यानी National Drug Use Survey दो हज़ार पच्चीस पर तीन statements हैं,
+
+411
+00:27:45,053 --> 00:27:50,133
+और सही conclusion चुनना है कि कितने और कौन से statements सही हैं।
+
+412
+00:27:50,133 --> 00:27:53,830
+सही जवाब है ऑप्शन सी। सिर्फ़ तीसरा statement सही है,
+
+413
+00:27:53,830 --> 00:27:57,249
+survey Ministry of Social Justice and Empowerment के तहत है,
+
+414
+00:27:57,249 --> 00:28:02,143
+Health Ministry के नहीं, और technical support NDDTC, AIIMS New दिल्ली से है,
+
+415
+00:28:02,143 --> 00:28:07,812
+ICMR से नहीं, prison inmates और students का अलग analysis पहली बार होगा।
+
+416
+00:28:07,812 --> 00:28:12,148
+Question number twenty five. The Concept. You ought to answer.
+
+417
+00:28:12,148 --> 00:28:15,787
+Consider the following statements: Statement one:
+
+418
+00:28:15,787 --> 00:28:20,059
+When a company foundation both spends and judges its own CSR money,
+
+419
+00:28:20,059 --> 00:28:23,826
+the reported impact may not be reliable. Statement two: A giver,
+
+420
+00:28:23,826 --> 00:28:29,045
+implementer and evaluator from the same corporate group create a conflict of
+
+421
+00:28:29,045 --> 00:28:33,239
+interest. Which one of the following is correct in respect of the above statements?
+
+422
+00:28:33,239 --> 00:28:37,120
+Option A, both Statement one and Statement two are correct,
+
+423
+00:28:37,120 --> 00:28:40,508
+and Statement two explains Statement one. Option B,
+
+424
+00:28:40,508 --> 00:28:43,003
+both Statement one and Statement two are correct,
+
+425
+00:28:43,003 --> 00:28:46,488
+but Statement two does not explain Statement one. Option C,
+
+426
+00:28:46,488 --> 00:28:50,356
+Statement one is correct but Statement two is incorrect. Option D,
+
+427
+00:28:50,356 --> 00:28:53,212
+Statement one is incorrect but Statement two is correct.
+
+428
+00:28:53,212 --> 00:28:57,871
+यानी CSR reform पर दो statements हैं, देखना है कि दोनों सही हैं या नहीं,
+
+429
+00:28:57,871 --> 00:29:01,823
+और क्या दूसरा पहले को explain करता है। सही जवाब है ऑप्शन ए।
+
+430
+00:29:01,823 --> 00:29:06,259
+दोनों statements सही हैं और दूसरा, पहले को explain करता है, जब पैसा देने वाला,
+
+431
+00:29:06,259 --> 00:29:11,327
+काम करने वाला और नतीजे जाँचने वाला एक ही group हो, तो conflict of interest बनता है,
+
+432
+00:29:11,327 --> 00:29:15,305
+इसलिए reported impact पर भरोसा नहीं रहता। Question number twenty six.
+
+433
+00:29:15,305 --> 00:29:19,692
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+434
+00:29:19,692 --> 00:29:25,067
+With reference to Corporate Social Responsibility CSR under the Companies Act,
+
+435
+00:29:25,067 --> 00:29:29,306
+twenty thirteen, consider the following statements: Statement one:
+
+436
+00:29:29,306 --> 00:29:34,112
+CSR spending under the Act is voluntary for listed companies. Statement two:
+
+437
+00:29:34,112 --> 00:29:38,653
+A company with a net profit of five करोड़ rupees or more in the preceding financial
+
+438
+00:29:38,653 --> 00:29:40,630
+year is covered. Statement three:
+
+439
+00:29:40,630 --> 00:29:44,925
+A qualifying company must spend at least two percent of its average net profit of
+
+440
+00:29:44,925 --> 00:29:47,471
+the three immediately preceding financial years.
+
+441
+00:29:47,471 --> 00:29:53,342
+Which of the statements given above is or are correct? Option A, two only. Option B,
+
+442
+00:29:53,342 --> 00:29:58,714
+two and three only. Option C, one and three only. Option D, one. two and three.
+
+443
+00:29:58,714 --> 00:30:04,394
+यानी CSR reform पर तीन statements हैं, और सही statements का code चुनना है।
+
+444
+00:30:04,394 --> 00:30:07,244
+सही जवाब है ऑप्शन बी। CSR,
+
+445
+00:30:07,244 --> 00:30:11,491
+Section एक सौ पैंतीस के तहत qualifying companies के लिए mandatory है,
+
+446
+00:30:11,491 --> 00:30:12,624
+voluntary नहीं,
+
+447
+00:30:12,624 --> 00:30:16,834
+पाँच करोड़ रुपये या उससे ज़्यादा net profit वाली company इसमें आती है,
+
+448
+00:30:16,834 --> 00:30:21,843
+और उसे तीन साल के average net profit का कम से कम दो percent खर्च करना होता है।
+
+449
+00:30:21,843 --> 00:30:25,774
+Question number twenty seven. The UPSC Expert. Got it right?
+
+450
+00:30:25,774 --> 00:30:29,365
+Challenge three friends to beat you. Match List one with List two,
+
+451
+00:30:29,365 --> 00:30:34,125
+where List one is Proposed CSR reform and List two is Gap it aims to close: A,
+
+452
+00:30:34,125 --> 00:30:38,263
+About seventy percent of CSR money via independent bodies. one,
+
+453
+00:30:38,263 --> 00:30:43,126
+One off grants that end too soon. B, Three to five year programmes with milestones.
+
+454
+00:30:43,126 --> 00:30:48,766
+two, Impact judged only by the money spent. C, Independent impact audits. three,
+
+455
+00:30:48,766 --> 00:30:54,306
+Company foundations both spending and judging. D, National CSR Outcomes Dashboard.
+
+456
+00:30:54,306 --> 00:30:57,930
+four, Little public data on projects and results.
+
+457
+00:30:57,930 --> 00:31:03,540
+Select the correct answer using the code given below: Option A, A, three. B, one. C,
+
+458
+00:31:03,540 --> 00:31:08,384
+two. D, four. Option B, A, one. B, three. C, two. D,
+
+459
+00:31:08,384 --> 00:31:13,702
+four. Option C, A, three. B, two. C, one. D,
+
+460
+00:31:13,702 --> 00:31:18,913
+four. Option D, A, three. B, one. C, four. D, two.
+
+461
+00:31:18,913 --> 00:31:23,913
+यानी CSR reform पर List one को List two से match करना है,
+
+462
+00:31:23,913 --> 00:31:29,871
+और सही code चुनना है। सही जवाब है ऑप्शन ए। Independent bodies,
+
+463
+00:31:29,871 --> 00:31:33,872
+company की अपनी foundation के खुद को जाँचने वाली समस्या हल करती हैं,
+
+464
+00:31:33,872 --> 00:31:39,378
+multi year funding, छोटे one off grants की, impact audits, सिर्फ़ खर्च गिनने की,
+
+465
+00:31:39,378 --> 00:31:44,623
+और MCA dashboard, public data की कमी की। Question number twenty eight.
+
+466
+00:31:44,623 --> 00:31:47,509
+The Concept. You ought to answer.
+
+467
+00:31:47,509 --> 00:31:53,445
+A farmer in पंजाब grows rice and wheat year after year with heavy doses of urea.
+
+468
+00:31:53,445 --> 00:31:57,168
+An expert advises adding a pulse crop to the rotation.
+
+469
+00:31:57,168 --> 00:32:01,797
+Which one of the following best explains how this can cut the need for urea?
+
+470
+00:32:01,797 --> 00:32:03,032
+Option A,
+
+471
+00:32:03,032 --> 00:32:08,660
+Root nodule bacteria of legumes fix nitrogen from the air into the soil.
+
+472
+00:32:08,660 --> 00:32:09,790
+Option B,
+
+473
+00:32:09,790 --> 00:32:14,460
+Pulses take in nitrous oxide from the air and turn it into urea in their leaves.
+
+474
+00:32:14,460 --> 00:32:18,823
+Option C, Pulse crops draw almost no nutrients,
+
+475
+00:32:18,823 --> 00:32:24,472
+so the field simply gets a season of rest. Option D, Legumes add phosphorus,
+
+476
+00:32:24,472 --> 00:32:26,849
+which can replace nitrogen in the plant.
+
+477
+00:32:26,849 --> 00:32:31,916
+यानी सवाल nitrogen fixation और हेबर बॉश process के पीछे के concept पर है,
+
+478
+00:32:31,916 --> 00:32:37,121
+और concept लगाकर सही जवाब निकालना है। सही जवाब है ऑप्शन ए।
+
+479
+00:32:37,121 --> 00:32:42,666
+Legumes की root nodules में राइज़ोबियम bacteria हवा की nitrogen को ammonia में बदलते
+
+480
+00:32:42,666 --> 00:32:47,360
+हैं, और इसका हिस्सा मिट्टी में अगली फ़सल के लिए रहता है, इसलिए pulse crop,
+
+481
+00:32:47,360 --> 00:32:52,209
+rotation में urea की ज़रूरत घटाती है। Question number twenty nine.
+
+482
+00:32:52,209 --> 00:32:57,028
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+483
+00:32:57,028 --> 00:33:00,763
+Consider the following information, Method of nitrogen fixation,
+
+484
+00:33:00,763 --> 00:33:04,926
+How it works and Example: Row one: Biological fixation,
+
+485
+00:33:04,926 --> 00:33:10,291
+Microorganisms convert atmospheric nitrogen into ammonia, एज़ोटोबैक्टर. Row two:
+
+486
+00:33:10,291 --> 00:33:14,604
+Atmospheric fixation, Lightning converts nitrogen into nitrogen oxides,
+
+487
+00:33:14,604 --> 00:33:19,279
+Nitrates brought down by rain. Row three: Industrial fixation,
+
+488
+00:33:19,279 --> 00:33:24,440
+Nitrogen reacts with hydrogen at high temperature and pressure, हेबर बॉश process.
+
+489
+00:33:24,440 --> 00:33:28,599
+In how many of the above rows is the information correctly matched? Option A,
+
+490
+00:33:28,599 --> 00:33:33,932
+only one. Option B, only two. Option C, all three. Option D, none.
+
+491
+00:33:33,932 --> 00:33:39,173
+यानी nitrogen fixation और हेबर बॉश process पर तीन rows हैं, हर row में तीन बातें,
+
+492
+00:33:39,173 --> 00:33:44,524
+और गिनना है कि कितनी rows पूरी तरह सही हैं। सही जवाब है ऑप्शन सी,
+
+493
+00:33:44,524 --> 00:33:47,573
+यानी all three। तीनों rows सही हैं,
+
+494
+00:33:47,573 --> 00:33:51,092
+एज़ोटोबैक्टर जैसे microbes biological fixation करते हैं,
+
+495
+00:33:51,092 --> 00:33:55,103
+lightning से nitrogen oxides बनकर बारिश के साथ nitrates आते हैं,
+
+496
+00:33:55,103 --> 00:33:57,694
+और हेबर बॉश में nitrogen और hydrogen,
+
+497
+00:33:57,694 --> 00:34:02,945
+ऊँचे temperature और pressure पर ammonia बनाते हैं। Question number thirty.
+
+498
+00:34:02,945 --> 00:34:07,600
+The UPSC Expert. Got it right? Challenge three friends to beat you.
+
+499
+00:34:07,600 --> 00:34:09,439
+Consider the following statements:
+
+500
+00:34:09,439 --> 00:34:13,512
+one World population rose from one point six six billion to eight point one six
+
+501
+00:34:13,512 --> 00:34:18,667
+billion between nineteen hundred and twenty twenty four. two Over the same period,
+
+502
+00:34:18,667 --> 00:34:23,636
+the world urban share rose from sixteen point two percent to fifty seven point six
+
+503
+00:34:23,636 --> 00:34:27,057
+percent. three Industrial nitrogen fixation raised crop yields,
+
+504
+00:34:27,057 --> 00:34:31,628
+and the farm surpluses supported both population growth and the movement of people
+
+505
+00:34:31,628 --> 00:34:35,077
+to cities. Consider the following inferences: Statement one:
+
+506
+00:34:35,077 --> 00:34:39,736
+Farm surpluses helped free people to move from villages to cities. Statement two:
+
+507
+00:34:39,736 --> 00:34:43,578
+Countries using more fertiliser became more urban. Statement three:
+
+508
+00:34:43,578 --> 00:34:47,915
+A shock to the supply of nitrogen fertilisers today could threaten food security.
+
+509
+00:34:47,915 --> 00:34:51,543
+Which of the inferences given above can be drawn from the above statements?
+
+510
+00:34:51,543 --> 00:34:57,147
+Option A, one only. Option B, two and three only. Option C, one and three only.
+
+511
+00:34:57,147 --> 00:34:59,100
+Option D, one. two and three.
+
+512
+00:34:59,100 --> 00:35:03,524
+यानी nitrogen fixation और हेबर बॉश process पर कुछ statements दिए हैं,
+
+513
+00:35:03,524 --> 00:35:08,731
+और देखना है कि दिए गए तीन inferences में से कौन से सिर्फ़ इन्हीं statements से
+
+514
+00:35:08,731 --> 00:35:14,255
+निकलते हैं। सही जवाब है ऑप्शन सी। पहला और तीसरा inference निकलता है,
+
+515
+00:35:14,255 --> 00:35:16,413
+surplus से लोग शहरों की तरफ़ गए,
+
+516
+00:35:16,413 --> 00:35:21,879
+और आज food इतना fertiliser पर टिका है कि supply का झटका food security को ख़तरे में
+
+517
+00:35:21,879 --> 00:35:27,406
+डाल सकता है, दूसरा नहीं निकलता, data world का है, देशों की तुलना नहीं।
+
+518
+00:35:27,406 --> 00:35:31,318
+Question number thirty one. The Concept. You ought to answer.
+
+519
+00:35:31,318 --> 00:35:34,466
+Consider the following statements: Statement one:
+
+520
+00:35:34,466 --> 00:35:39,676
+A farmer in a drought prone district who also keeps dairy animals is less exposed to
+
+521
+00:35:39,676 --> 00:35:42,576
+a single failed crop season. Statement two:
+
+522
+00:35:42,576 --> 00:35:47,454
+Milk sold every day gives a farm household cash between two crop harvests.
+
+523
+00:35:47,454 --> 00:35:53,242
+Which of the statements given above is or are correct? Option A, one only. Option B,
+
+524
+00:35:53,242 --> 00:35:58,661
+two only. Option C, Neither one nor two. Option D, Both one and two.
+
+525
+00:35:58,661 --> 00:36:01,261
+यानी livestock और dairy sector पर दो statements हैं,
+
+526
+00:36:01,261 --> 00:36:05,991
+और सही statements का code चुनना है। सही जवाब है ऑप्शन डी।
+
+527
+00:36:05,991 --> 00:36:08,369
+दोनों statements सही हैं,
+
+528
+00:36:08,369 --> 00:36:12,608
+milk रोज़ बिकता है और crop season में एक बार पैसा देती है,
+
+529
+00:36:12,608 --> 00:36:16,440
+इसलिए बारिश fail हो तब भी livestock से income आती रहती है,
+
+530
+00:36:16,440 --> 00:36:21,829
+यही diversification है। Question number thirty two. The UPSC Prep Check.
+
+531
+00:36:21,829 --> 00:36:26,722
+Solve this and see where your preparation stands. Consider the following pairs:
+
+532
+00:36:26,722 --> 00:36:31,479
+Item and Detail. Pair one: Department of Animal Husbandry and Dairying,
+
+533
+00:36:31,479 --> 00:36:36,601
+Ministry of Agriculture and Farmers Welfare. Pair two: Veterinary colleges in India,
+
+534
+00:36:36,601 --> 00:36:41,668
+twenty twenty six, one hundred. Pair three: India per capita milk availability,
+
+535
+00:36:41,668 --> 00:36:43,767
+three hundred thirty three grams a day.
+
+536
+00:36:43,767 --> 00:36:47,811
+How many of the pairs given above are correctly matched? Option A, only one.
+
+537
+00:36:47,811 --> 00:36:52,291
+Option B, only two. Option C, all three. Option D, none.
+
+538
+00:36:52,291 --> 00:36:54,991
+यानी livestock और dairy sector पर तीन pairs हैं,
+
+539
+00:36:54,991 --> 00:36:59,784
+और गिनना है कि कितने सही match हुए हैं। सही जवाब है ऑप्शन ए,
+
+540
+00:36:59,784 --> 00:37:03,580
+यानी only one। सिर्फ़ दूसरा pair सही है,
+
+541
+00:37:03,580 --> 00:37:08,413
+veterinary colleges दो हज़ार चौदह के छत्तीस से दो हज़ार छब्बीस में एक सौ हुए,
+
+542
+00:37:08,413 --> 00:37:13,157
+department, Ministry of Fisheries, Animal Husbandry and Dairying के तहत है,
+
+543
+00:37:13,157 --> 00:37:16,056
+और India में रोज़ चार सौ बानवे gram milk है,
+
+544
+00:37:16,056 --> 00:37:20,950
+तीन सौ तैंतीस gram दुनिया का average है। Question number thirty three.
+
+545
+00:37:20,950 --> 00:37:25,383
+The UPSC Expert. Got it right? Challenge three friends to beat you.
+
+546
+00:37:25,383 --> 00:37:27,298
+Consider the following assertion:
+
+547
+00:37:27,298 --> 00:37:31,381
+Dairy can be a route to rural women economic empowerment in India.
+
+548
+00:37:31,381 --> 00:37:34,188
+Consider the following statements: Statement one:
+
+549
+00:37:34,188 --> 00:37:37,821
+Dairy farming lets rural women earn income and take part in cooperative
+
+550
+00:37:37,821 --> 00:37:40,368
+institutions. Statement two:
+
+551
+00:37:40,368 --> 00:37:44,745
+Women who earn from dairy gain a larger say in household financial decisions.
+
+552
+00:37:44,745 --> 00:37:49,538
+Statement three: India per capita milk availability is above the global average.
+
+553
+00:37:49,538 --> 00:37:53,664
+Which of the statements given above is or are the basis of the above assertion?
+
+554
+00:37:53,664 --> 00:37:59,230
+Option A, one and three only. Option B, one and two only. Option C,
+
+555
+00:37:59,230 --> 00:38:03,606
+two only. Option D, one. two and three.
+
+556
+00:38:03,606 --> 00:38:07,380
+यानी livestock और dairy sector पर एक assertion है,
+
+557
+00:38:07,380 --> 00:38:12,655
+और देखना है कि कौन से statements उसे support करते हैं या उसका basis हैं।
+
+558
+00:38:12,655 --> 00:38:18,065
+सही जवाब है ऑप्शन बी। पहला और दूसरा statement assertion का basis हैं, income,
+
+559
+00:38:18,065 --> 00:38:23,399
+cooperatives में जगह और पैसे के फ़ैसलों में आवाज़ ही empowerment है, तीसरा सही है,
+
+560
+00:38:23,399 --> 00:38:28,327
+पर देश की milk availability, women empowerment को explain नहीं करती।
+
+561
+00:38:28,327 --> 00:38:32,588
+Question number thirty four. The Concept. You ought to answer.
+
+562
+00:38:32,588 --> 00:38:37,789
+Quantum computers able to break today public key encryption may still be years away,
+
+563
+00:38:37,789 --> 00:38:41,735
+yet institutions are being asked to assess quantum risk now.
+
+564
+00:38:41,735 --> 00:38:45,378
+Which one of the following best explains this? Option A,
+
+565
+00:38:45,378 --> 00:38:50,359
+Encryption keys grow weaker with every passing year even when no new computers are
+
+566
+00:38:50,359 --> 00:38:55,689
+built. Option B, Quantum computers can already read all encrypted data in real time.
+
+567
+00:38:55,689 --> 00:38:56,652
+Option C,
+
+568
+00:38:56,652 --> 00:39:01,192
+Encrypted data stolen today can be stored and unlocked once such machines exist.
+
+569
+00:39:01,192 --> 00:39:03,009
+Option D,
+
+570
+00:39:03,009 --> 00:39:08,622
+Quantum risk applies to data created after quantum computers arrive and not before.
+
+571
+00:39:08,622 --> 00:39:12,670
+यानी सवाल Quantum Risk Assessment Framework के पीछे के concept पर है,
+
+572
+00:39:12,670 --> 00:39:17,048
+और चारों options में से सबसे सही explanation चुनना है।
+
+573
+00:39:17,048 --> 00:39:21,750
+सही जवाब है ऑप्शन सी। यह harvest now, decrypt later का ख़तरा है,
+
+574
+00:39:21,750 --> 00:39:27,407
+bank और identity records जैसा लंबे समय तक secret रहने वाला data आज चुराकर बाद में
+
+575
+00:39:27,407 --> 00:39:33,106
+खोला जा सकता है, इसलिए quantum resistant encryption की तैयारी अभी शुरू करनी होगी।
+
+576
+00:39:33,106 --> 00:39:36,827
+Question number thirty five. The UPSC Prep Check.
+
+577
+00:39:36,827 --> 00:39:39,912
+Solve this and see where your preparation stands.
+
+578
+00:39:39,912 --> 00:39:43,349
+With reference to the Quantum Risk Assessment Framework QRAF,
+
+579
+00:39:43,349 --> 00:39:46,464
+consider the following statements: Statement one:
+
+580
+00:39:46,464 --> 00:39:50,650
+It initially covers the power and healthcare sectors. Statement two:
+
+581
+00:39:50,650 --> 00:39:54,086
+It has been developed by नीति आयोग with the National Quantum Mission,
+
+582
+00:39:54,086 --> 00:39:58,064
+the Department of Science and Technology and the Data Security Council of India.
+
+583
+00:39:58,064 --> 00:40:02,368
+Statement three: It scores applications on eighteen parameters,
+
+584
+00:40:02,368 --> 00:40:07,635
+from zero to one hundred. Which of the statements given above is or are NOT correct?
+
+585
+00:40:07,635 --> 00:40:12,911
+Option A, one only. Option B, two only. Option C, one and three only. Option D,
+
+586
+00:40:12,911 --> 00:40:17,809
+two and three only. यानी Quantum Risk Assessment Framework पर तीन statements हैं,
+
+587
+00:40:17,809 --> 00:40:22,182
+और इस बार हमें वो चुनने हैं जो सही नहीं हैं। सही जवाब है ऑप्शन ए।
+
+588
+00:40:22,182 --> 00:40:26,926
+सिर्फ़ पहला statement सही नहीं है, QRAF की शुरुआत finance और telecom से है,
+
+589
+00:40:26,926 --> 00:40:30,924
+power और healthcare बाद में जुड़ सकते हैं, नीति आयोग ने इसे NQM,
+
+590
+00:40:30,924 --> 00:40:33,492
+DST और DSCI के साथ बनाया,
+
+591
+00:40:33,492 --> 00:40:38,568
+और अठारह parameters पर शून्य से एक सौ तक score मिलता है। Question number thirty six.
+
+592
+00:40:38,568 --> 00:40:42,504
+The UPSC Expert. Got it right? Challenge three friends to beat you.
+
+593
+00:40:42,504 --> 00:40:44,546
+Match List one with List two,
+
+594
+00:40:44,546 --> 00:40:49,711
+where List one is QRAF element and List two is What it does: A,
+
+595
+00:40:49,711 --> 00:40:55,609
+QRA S. one, Treats a missing answer as the worst case until verified. B, QRA C.
+
+596
+00:40:55,609 --> 00:41:00,278
+two, Ranks systems from immediate action to routine monitoring.
+
+597
+00:41:00,278 --> 00:41:04,243
+C, Conservative evidence rule. three,
+
+598
+00:41:04,243 --> 00:41:10,111
+First level simple assessment of applications and networks. D, Four priority tiers.
+
+599
+00:41:10,111 --> 00:41:12,978
+four, Second level detailed assessment of core infrastructure.
+
+600
+00:41:12,978 --> 00:41:18,756
+Select the correct answer using the code given below: Option A, A, three. B,
+
+601
+00:41:18,756 --> 00:41:24,418
+four. C, two. D, one. Option B, A, four.
+
+602
+00:41:24,418 --> 00:41:30,258
+B, three. C, one. D, two. Option C, A, three.
+
+603
+00:41:30,258 --> 00:41:35,765
+B, four. C, one. D, two. Option D, A, one. B,
+
+604
+00:41:35,765 --> 00:41:38,338
+four. C, three. D, two.
+
+605
+00:41:38,338 --> 00:41:42,718
+यानी Quantum Risk Assessment Framework पर List one को List two से match करना है,
+
+606
+00:41:42,718 --> 00:41:48,318
+और सही code चुनना है। सही जवाब है ऑप्शन सी। QRA S पहला,
+
+607
+00:41:48,318 --> 00:41:53,170
+simple assessment है, QRA C core infrastructure का detailed assessment है,
+
+608
+00:41:53,170 --> 00:41:58,452
+conservative evidence rule, unknown को worst case मानता है, और चार priority tiers,
+
+609
+00:41:58,452 --> 00:42:02,978
+systems को immediate action से routine monitoring तक rank करते हैं।
+
+610
+00:42:02,978 --> 00:42:07,428
+Question number thirty seven. The Concept. You ought to answer.
+
+611
+00:42:07,428 --> 00:42:10,726
+Consider the following statements: Statement one:
+
+612
+00:42:10,726 --> 00:42:15,434
+Generative AI can make cyber attacks on banks faster and larger in scale.
+
+613
+00:42:15,434 --> 00:42:20,312
+Statement two: Cyber निधिनेत्र twenty twenty six was held in thirteen batches.
+
+614
+00:42:20,312 --> 00:42:24,973
+Which one of the following is correct in respect of the above statements? Option A,
+
+615
+00:42:24,973 --> 00:42:26,988
+both Statement one and Statement two are correct,
+
+616
+00:42:26,988 --> 00:42:30,498
+and Statement two explains Statement one. Option B,
+
+617
+00:42:30,498 --> 00:42:32,508
+both Statement one and Statement two are correct,
+
+618
+00:42:32,508 --> 00:42:36,253
+but Statement two does not explain Statement one. Option C,
+
+619
+00:42:36,253 --> 00:42:39,888
+Statement one is correct but Statement two is incorrect. Option D,
+
+620
+00:42:39,888 --> 00:42:42,379
+Statement one is incorrect but Statement two is correct.
+
+621
+00:42:42,379 --> 00:42:47,160
+यानी Cyber निधिनेत्र drill पर दो statements हैं, देखना है कि दोनों सही हैं या नहीं,
+
+622
+00:42:47,160 --> 00:42:52,076
+और क्या दूसरा पहले को explain करता है। सही जवाब है ऑप्शन बी।
+
+623
+00:42:52,076 --> 00:42:57,322
+दोनों statements सही हैं, लेकिन दूसरा, पहले को explain नहीं करता,
+
+624
+00:42:57,322 --> 00:42:59,834
+AI attacker का काम automate करता है,
+
+625
+00:42:59,834 --> 00:43:03,074
+जैसे phishing messages लिखना और कमज़ोरियाँ ढूँढना,
+
+626
+00:43:03,074 --> 00:43:08,481
+इसलिए attacks तेज़ और बड़े होते हैं, drill के तेरह batches इसकी वजह नहीं हैं।
+
+627
+00:43:08,481 --> 00:43:11,744
+Question number thirty eight. The UPSC Prep Check.
+
+628
+00:43:11,744 --> 00:43:14,807
+Solve this and see where your preparation stands.
+
+629
+00:43:14,807 --> 00:43:17,857
+With reference to Cyber निधिनेत्र twenty twenty six,
+
+630
+00:43:17,857 --> 00:43:20,918
+consider the following statements: Statement one:
+
+631
+00:43:20,918 --> 00:43:25,152
+It was conducted by the Indian Computer Emergency Response Team CERT In.
+
+632
+00:43:25,152 --> 00:43:27,416
+Statement two: It was meant for the banking,
+
+633
+00:43:27,416 --> 00:43:31,152
+financial services and insurance sector. Statement three:
+
+634
+00:43:31,152 --> 00:43:35,387
+It was held under the directions of the Ministry of Finance. Statement four:
+
+635
+00:43:35,387 --> 00:43:38,724
+Its core theme was AI driven cyber threats.
+
+636
+00:43:38,724 --> 00:43:43,127
+How many of the statements given above are correct? Option A, only one. Option B,
+
+637
+00:43:43,127 --> 00:43:47,828
+only two. Option C, only three. Option D, all four.
+
+638
+00:43:47,828 --> 00:43:52,962
+यानी Cyber निधिनेत्र drill पर चार statements हैं, और गिनना है कि कितने सही हैं।
+
+639
+00:43:52,962 --> 00:43:58,168
+सही जवाब है ऑप्शन डी, यानी all four। चारों statements सही हैं,
+
+640
+00:43:58,168 --> 00:44:03,610
+CERT In ने BFSI sector के लिए यह drill Ministry of Finance के directions पर करवाई,
+
+641
+00:44:03,610 --> 00:44:07,307
+RBI, SEBI, IRDAI और NABARD के support से,
+
+642
+00:44:07,307 --> 00:44:12,541
+और इसकी theme AI driven cyber threats थी। Question number thirty nine.
+
+643
+00:44:12,541 --> 00:44:16,901
+The UPSC Expert. Got it right? Challenge three friends to beat you.
+
+644
+00:44:16,901 --> 00:44:20,741
+With reference to India cyber security set up for the financial sector,
+
+645
+00:44:20,741 --> 00:44:23,749
+consider the following statements: Statement one:
+
+646
+00:44:23,749 --> 00:44:28,145
+CERT In is the national nodal agency for responding to cyber security incidents.
+
+647
+00:44:28,145 --> 00:44:33,470
+Statement two: IRDAI and NABARD supported Cyber निधिनेत्र twenty twenty six.
+
+648
+00:44:33,470 --> 00:44:34,519
+Statement three:
+
+649
+00:44:34,519 --> 00:44:38,898
+Post quantum cryptography means encrypting bank data with quantum computers.
+
+650
+00:44:38,898 --> 00:44:39,960
+Statement four:
+
+651
+00:44:39,960 --> 00:44:44,092
+Crypto agility means keeping one encryption method unchanged for as long as
+
+652
+00:44:44,092 --> 00:44:48,657
+possible. Which of the statements given above is or are NOT correct? Option A,
+
+653
+00:44:48,657 --> 00:44:52,752
+one and two only. Option B, two and four only. Option C, one.
+
+654
+00:44:52,752 --> 00:44:58,042
+three and four only. Option D, three and four only.
+
+655
+00:44:58,042 --> 00:45:01,274
+यानी Cyber निधिनेत्र drill पर चार statements हैं,
+
+656
+00:45:01,274 --> 00:45:06,330
+और इस बार हमें वो चुनने हैं जो सही नहीं हैं। सही जवाब है ऑप्शन डी।
+
+657
+00:45:06,330 --> 00:45:09,081
+तीसरा और चौथा statement सही नहीं हैं,
+
+658
+00:45:09,081 --> 00:45:15,008
+post quantum cryptography ऐसी नई encryption है जो आम computers चलाते हैं पर quantum
+
+659
+00:45:15,008 --> 00:45:16,793
+computers तोड़ नहीं पाते,
+
+660
+00:45:16,793 --> 00:45:21,672
+और crypto agility का मतलब encryption method जल्दी बदल पाना है।
+
+661
+00:45:21,672 --> 00:45:25,601
+Question number forty. The Concept. You ought to answer.
+
+662
+00:45:25,601 --> 00:45:29,356
+An oil tanker leaks crude oil in rough seas off the coast.
+
+663
+00:45:29,356 --> 00:45:34,173
+A pollution control vessel must stay exactly beside the slick while its side arms
+
+664
+00:45:34,173 --> 00:45:38,684
+collect the oil. Which one of the following features helps it most to do this?
+
+665
+00:45:38,684 --> 00:45:43,658
+Option A, More than seventy percent indigenous content in the ship design and build.
+
+666
+00:45:43,658 --> 00:45:48,358
+Option B, An oil fingerprinting machine that traces where a slick came from.
+
+667
+00:45:48,358 --> 00:45:53,695
+Option C, A pollution control laboratory to test oil and water samples on board.
+
+668
+00:45:53,695 --> 00:45:56,826
+Option D, Dynamic positioning,
+
+669
+00:45:56,826 --> 00:45:59,760
+which holds the ship in place with its thrusters.
+
+670
+00:45:59,760 --> 00:46:04,654
+यानी सवाल समुद्र प्रचेत pollution control vessel के पीछे के concept पर है,
+
+671
+00:46:04,654 --> 00:46:10,259
+और concept लगाकर सही जवाब निकालना है। सही जवाब है ऑप्शन डी।
+
+672
+00:46:10,259 --> 00:46:15,782
+Oil समेटते समय ship को हवा और लहरों के बीच slick के बगल में टिके रहना होता है,
+
+673
+00:46:15,782 --> 00:46:20,263
+dynamic positioning अपने thrusters से ship को एक जगह रोके रखता है,
+
+674
+00:46:20,263 --> 00:46:25,796
+fingerprinting और lab सिर्फ़ oil की जाँच करते हैं। Question number forty one.
+
+675
+00:46:25,796 --> 00:46:31,021
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+676
+00:46:31,021 --> 00:46:36,171
+With reference to समुद्र प्रचेत, consider the following statements: Statement one:
+
+677
+00:46:36,171 --> 00:46:40,016
+It is the Indian Coast Guard second indigenous Pollution Control Vessel.
+
+678
+00:46:40,016 --> 00:46:44,894
+Statement two: It was built by कोचीन Shipyard Limited. Statement three:
+
+679
+00:46:44,894 --> 00:46:47,895
+It will be based at मुंबई to cover the western coast.
+
+680
+00:46:47,895 --> 00:46:52,896
+Which of the statements given above is or are correct? Option A, one and two only.
+
+681
+00:46:52,896 --> 00:46:57,695
+Option B, one only. Option C, two and three only. Option D, one.
+
+682
+00:46:57,695 --> 00:46:59,785
+two and three.
+
+683
+00:46:59,785 --> 00:47:03,711
+यानी समुद्र प्रचेत pollution control vessel पर तीन statements हैं,
+
+684
+00:47:03,711 --> 00:47:08,678
+और सही statements का code चुनना है। सही जवाब है ऑप्शन बी।
+
+685
+00:47:08,678 --> 00:47:10,669
+सिर्फ़ पहला statement सही है,
+
+686
+00:47:10,669 --> 00:47:14,336
+यह Coast Guard का दूसरा indigenous Pollution Control Vessel है,
+
+687
+00:47:14,336 --> 00:47:19,757
+इसे गोवा Shipyard Limited ने बनाया, कोचीन Shipyard ने नहीं, और यह चेन्नई में रहेगा,
+
+688
+00:47:19,757 --> 00:47:24,544
+eastern coast के लिए, मुंबई में नहीं। Question number forty two.
+
+689
+00:47:24,544 --> 00:47:28,644
+The UPSC Expert. Got it right? Challenge three friends to beat you.
+
+690
+00:47:28,644 --> 00:47:30,449
+Consider the following assertion:
+
+691
+00:47:30,449 --> 00:47:34,699
+समुद्र प्रचेत adds to India self reliance in marine pollution response.
+
+692
+00:47:34,699 --> 00:47:37,443
+Consider the following statements: Statement one:
+
+693
+00:47:37,443 --> 00:47:40,796
+It was designed and built entirely in India. Statement two:
+
+694
+00:47:40,796 --> 00:47:44,547
+It has more than seventy percent indigenous content. Statement three:
+
+695
+00:47:44,547 --> 00:47:48,176
+It carries a gyro stabilised standoff active chemical detector.
+
+696
+00:47:48,176 --> 00:47:51,702
+Which of the statements given above support or supports the above assertion?
+
+697
+00:47:51,702 --> 00:47:56,787
+Option A, one and two only. Option B, one only. Option C,
+
+698
+00:47:56,787 --> 00:48:00,416
+two and three only. Option D, one. two and three.
+
+699
+00:48:00,416 --> 00:48:04,477
+यानी समुद्र प्रचेत pollution control vessel पर एक assertion है,
+
+700
+00:48:04,477 --> 00:48:09,738
+और देखना है कि कौन से statements उसे support करते हैं या उसका basis हैं।
+
+701
+00:48:09,738 --> 00:48:14,983
+सही जवाब है ऑप्शन ए। पहला और दूसरा statement assertion को support करते हैं,
+
+702
+00:48:14,983 --> 00:48:16,647
+India में design और build,
+
+703
+00:48:16,647 --> 00:48:21,700
+और सत्तर percent से ज़्यादा indigenous content ही self reliance है, तीसरा सही है,
+
+704
+00:48:21,700 --> 00:48:26,602
+पर chemical detector capability दिखाता है, ship कहाँ बना यह नहीं।
+
+705
+00:48:26,602 --> 00:48:30,752
+Question number forty three. The Concept. You ought to answer.
+
+706
+00:48:30,752 --> 00:48:35,838
+NHAI is fixing sensors with pre set trigger levels on critical Reinforced Earth
+
+707
+00:48:35,838 --> 00:48:37,577
+walls of National Highways.
+
+708
+00:48:37,577 --> 00:48:41,859
+Which one of the following best explains how this can lower the lifetime cost of
+
+709
+00:48:41,859 --> 00:48:47,375
+such walls? Option A, Sensors make the walls stronger, so no repair is ever needed.
+
+710
+00:48:47,375 --> 00:48:52,767
+Option B, Hidden movement is caught early, so small repairs replace big failures.
+
+711
+00:48:52,767 --> 00:48:57,284
+Option C, Sensors let the walls be built with less soil and reinforcement.
+
+712
+00:48:57,284 --> 00:48:59,157
+Option D,
+
+713
+00:48:59,157 --> 00:49:03,448
+Trigger levels move the cost of repairs from NHAI to road users.
+
+714
+00:49:03,448 --> 00:49:07,906
+यानी सवाल NHAI का structural health monitoring के पीछे के concept पर है,
+
+715
+00:49:07,906 --> 00:49:12,119
+और चारों options में से सबसे सही explanation चुनना है।
+
+716
+00:49:12,119 --> 00:49:17,948
+सही जवाब है ऑप्शन बी। Reinforced soil wall के अंदर का नुकसान, जैसे panel का झुकना,
+
+717
+00:49:17,948 --> 00:49:22,514
+bulging या reinforcement pull out, पहले ज़मीन के नीचे शुरू होता है।
+
+718
+00:49:22,514 --> 00:49:26,159
+Sensors और trigger levels इसे छोटा रहते ही पकड़ लेते हैं,
+
+719
+00:49:26,159 --> 00:49:29,936
+तो repair सस्ता होता है और traffic पहले से manage हो जाता है,
+
+720
+00:49:29,936 --> 00:49:35,142
+यानी maintenance reactive से predictive बनती है। Question number forty four.
+
+721
+00:49:35,142 --> 00:49:40,030
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+722
+00:49:40,030 --> 00:49:42,262
+Match List one with List two,
+
+723
+00:49:42,262 --> 00:49:47,923
+where List one is Part of NHAI Structural Health Monitoring set up and List two is
+
+724
+00:49:47,923 --> 00:49:53,381
+What it does: A, Prism target. one, Measures angular rotation of a wall. B,
+
+725
+00:49:53,381 --> 00:49:59,268
+Tilt meter. two, Links far off sensors at low power. C, Vibrating wire crack meter.
+
+726
+00:49:59,268 --> 00:50:04,842
+three, Tracks movement in three dimensions. D, LoRaWAN gateway. four,
+
+727
+00:50:04,842 --> 00:50:09,583
+Tracks cracks. Select the correct answer using the code given below:
+
+728
+00:50:09,583 --> 00:50:15,114
+Option A, A, three. B, one. C, two. D,
+
+729
+00:50:15,114 --> 00:50:20,792
+four. Option B, A, one. B, three. C, four.
+
+730
+00:50:20,792 --> 00:50:26,492
+D, two. Option C, A, three. B, one. C,
+
+731
+00:50:26,492 --> 00:50:32,032
+four. D, two. Option D, A, three. B, four. C,
+
+732
+00:50:32,032 --> 00:50:34,062
+one. D, two.
+
+733
+00:50:34,062 --> 00:50:39,217
+यानी NHAI का structural health monitoring पर List one को List two से match करना है,
+
+734
+00:50:39,217 --> 00:50:42,679
+और सही code चुनना है। सही जवाब है ऑप्शन सी।
+
+735
+00:50:42,679 --> 00:50:46,028
+Prism target एक reflector है जिसकी position track होती है,
+
+736
+00:50:46,028 --> 00:50:50,993
+तो यह तीनों dimensions में movement दिखाता है। Tilt meter angular rotation नापता है,
+
+737
+00:50:50,993 --> 00:50:54,185
+vibrating wire crack meter cracks नापता है,
+
+738
+00:50:54,185 --> 00:51:00,169
+और लोरावैन gateway दूर के sensors की readings कम power पर लंबी दूरी तक पहुँचाता है।
+
+739
+00:51:00,169 --> 00:51:05,280
+Question number forty five. The UPSC Expert. Got it right?
+
+740
+00:51:05,280 --> 00:51:07,133
+Challenge three friends to beat you.
+
+741
+00:51:07,133 --> 00:51:11,459
+With reference to NHAI Structural Health Monitoring initiative,
+
+742
+00:51:11,459 --> 00:51:14,144
+consider the following statements: Statement one:
+
+743
+00:51:14,144 --> 00:51:17,894
+Sensors are to be installed within ninety days of the Appointed Date,
+
+744
+00:51:17,894 --> 00:51:21,289
+followed by twenty four months of active monitoring. Statement two:
+
+745
+00:51:21,289 --> 00:51:24,133
+Its early warning system has three trigger levels: Alert Green,
+
+746
+00:51:24,133 --> 00:51:26,727
+Action Amber and Critical Red. Statement three:
+
+747
+00:51:26,727 --> 00:51:31,342
+Its readings go to a cloud dashboard that sends SMS and e mail alerts when
+
+748
+00:51:31,342 --> 00:51:34,673
+deformation crosses permissible limits. Statement four:
+
+749
+00:51:34,673 --> 00:51:39,176
+Its sensors are meant for walls at flyover approaches and high embankment sections.
+
+750
+00:51:39,176 --> 00:51:43,653
+How many of the statements given above are correct? Option A, only one. Option B,
+
+751
+00:51:43,653 --> 00:51:46,813
+only two. Option C, only three. Option D, all four.
+
+752
+00:51:46,813 --> 00:51:51,359
+यानी NHAI का structural health monitoring पर चार statements हैं,
+
+753
+00:51:51,359 --> 00:51:56,189
+और गिनना है कि कितने सही हैं। सही जवाब है ऑप्शन डी,
+
+754
+00:51:56,189 --> 00:51:59,241
+यानी all four। चारों statements सही हैं।
+
+755
+00:51:59,241 --> 00:52:05,022
+Sensors Appointed Date के नब्बे दिनों में लगते हैं और फिर चौबीस महीने monitoring
+
+756
+00:52:05,022 --> 00:52:08,958
+चलती है, alert के तीन levels Green, Amber और Red हैं,
+
+757
+00:52:08,958 --> 00:52:12,648
+cloud dashboard limit पार होने पर SMS और email भेजता है,
+
+758
+00:52:12,648 --> 00:52:18,547
+और ये RE और RS walls flyover approaches और high embankments पर होती हैं।
+
+759
+00:52:18,547 --> 00:52:23,206
+Question number forty six. The Concept. You ought to answer.
+
+760
+00:52:23,206 --> 00:52:25,219
+Consider the following assertion:
+
+761
+00:52:25,219 --> 00:52:29,137
+A national climate finance taxonomy can help curb greenwashing.
+
+762
+00:52:29,137 --> 00:52:32,063
+Consider the following statements: Statement one:
+
+763
+00:52:32,063 --> 00:52:35,425
+It sets common criteria for what counts as climate aligned,
+
+764
+00:52:35,425 --> 00:52:38,501
+so that green claims can be compared. Statement two:
+
+765
+00:52:38,501 --> 00:52:43,003
+It encourages independent verification of claims that an activity cuts emissions
+
+766
+00:52:43,003 --> 00:52:44,678
+intensity. Statement three:
+
+767
+00:52:44,678 --> 00:52:48,748
+It gives grants directly to the projects that score highest on climate benefit.
+
+768
+00:52:48,748 --> 00:52:52,607
+Which of the statements given above support or supports the above assertion?
+
+769
+00:52:52,607 --> 00:52:57,981
+Option A, one. two and three. Option B, one only. Option C, two and three only.
+
+770
+00:52:57,981 --> 00:53:01,151
+Option D, one and two only.
+
+771
+00:53:01,151 --> 00:53:05,064
+यानी India की Climate Finance Taxonomy पर एक assertion है,
+
+772
+00:53:05,064 --> 00:53:10,583
+और देखना है कि कौन से statements उसे support करते हैं या उसका basis हैं।
+
+773
+00:53:10,583 --> 00:53:15,929
+सही जवाब है ऑप्शन डी। पहला और दूसरा statement assertion को support करते हैं,
+
+774
+00:53:15,929 --> 00:53:20,385
+common criteria से हर green claim एक ही पैमाने पर परखा जा सकता है,
+
+775
+00:53:20,385 --> 00:53:24,978
+और Tier दो के claims का independent verification झूठे दावे मुश्किल बनाता है।
+
+776
+00:53:24,978 --> 00:53:30,595
+तीसरा गलत है, taxonomy खुद कोई funding नहीं देती। Question number forty seven.
+
+777
+00:53:30,595 --> 00:53:35,638
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+778
+00:53:35,638 --> 00:53:40,539
+With reference to India Climate Finance Taxonomy, consider the following statements:
+
+779
+00:53:40,539 --> 00:53:45,266
+Statement one: Its framework was released by the Department of Economic Affairs,
+
+780
+00:53:45,266 --> 00:53:47,784
+Ministry of Finance. Statement two:
+
+781
+00:53:47,784 --> 00:53:51,724
+It is mandatory for banks and listed companies from the date of its release.
+
+782
+00:53:51,724 --> 00:53:52,717
+Statement three:
+
+783
+00:53:52,717 --> 00:53:57,178
+An Inter Ministerial Committee headed by the Chief Economic Adviser oversees it.
+
+784
+00:53:57,178 --> 00:54:02,134
+Which of the statements given above is or are correct? Option A,
+
+785
+00:54:02,134 --> 00:54:07,691
+one and two only. Option B, one and three only. Option C, two and three only.
+
+786
+00:54:07,691 --> 00:54:09,728
+Option D, one. two and three.
+
+787
+00:54:09,728 --> 00:54:13,618
+यानी India की Climate Finance Taxonomy पर तीन statements हैं,
+
+788
+00:54:13,618 --> 00:54:18,730
+और सही statements का code चुनना है। सही जवाब है ऑप्शन बी।
+
+789
+00:54:18,730 --> 00:54:21,127
+पहला और तीसरा statement सही हैं,
+
+790
+00:54:21,127 --> 00:54:24,164
+framework Department of Economic Affairs ने जारी किया,
+
+791
+00:54:24,164 --> 00:54:29,064
+और इसे Chief Economic Adviser की chairmanship वाली Inter Ministerial Committee देखती
+
+792
+00:54:29,064 --> 00:54:34,828
+है। दूसरा गलत है, यह taxonomy voluntary और evolving है, mandatory नहीं।
+
+793
+00:54:34,828 --> 00:54:38,906
+Question number forty eight. The UPSC Expert. Got it right?
+
+794
+00:54:38,906 --> 00:54:42,750
+Challenge three friends to beat you. Consider the following statements:
+
+795
+00:54:42,750 --> 00:54:43,607
+Statement one:
+
+796
+00:54:43,607 --> 00:54:48,274
+India Climate Finance Taxonomy has a Transition supportive category for some
+
+797
+00:54:48,274 --> 00:54:51,831
+activities in iron and steel and cement. Statement two:
+
+798
+00:54:51,831 --> 00:54:54,717
+For some processes in these hard to abate sectors,
+
+799
+00:54:54,717 --> 00:55:00,361
+viable low emission alternatives do not yet exist in India. Statement three:
+
+800
+00:55:00,361 --> 00:55:05,097
+The taxonomy limits eligibility to activities that remove more carbon than they
+
+801
+00:55:05,097 --> 00:55:09,158
+emit. Which one of the following is correct in respect of the above statements?
+
+802
+00:55:09,158 --> 00:55:12,648
+Option A, both Statement two and Statement three are correct,
+
+803
+00:55:12,648 --> 00:55:15,805
+and both of them explain Statement one. Option B,
+
+804
+00:55:15,805 --> 00:55:18,042
+both Statement two and Statement three are correct,
+
+805
+00:55:18,042 --> 00:55:21,577
+but only one of them explains Statement one. Option C,
+
+806
+00:55:21,577 --> 00:55:25,700
+only one of Statements two and three is correct, and that explains Statement one.
+
+807
+00:55:25,700 --> 00:55:28,982
+Option D, neither Statement two nor Statement three is correct.
+
+808
+00:55:28,982 --> 00:55:32,362
+यानी India की Climate Finance Taxonomy पर तीन statements हैं,
+
+809
+00:55:32,362 --> 00:55:38,048
+और देखना है कि Statement two और three में से कौन सही है और Statement one को explain
+
+810
+00:55:38,048 --> 00:55:40,573
+करता है। सही जवाब है ऑप्शन सी।
+
+811
+00:55:40,573 --> 00:55:44,561
+Statement two सही है और Statement one को explain करता है,
+
+812
+00:55:44,561 --> 00:55:49,716
+Transition supportive category उन्हीं efficiency gains के लिए है जहाँ India में अभी
+
+813
+00:55:49,716 --> 00:55:54,066
+low emission विकल्प नहीं है, जैसे steel और cement के कुछ processes।
+
+814
+00:55:54,066 --> 00:55:56,456
+Statement three गलत है,
+
+815
+00:55:56,456 --> 00:56:01,488
+emissions intensity घटाने वाली activities भी Tier दो में आती हैं।
+
+816
+00:56:01,488 --> 00:56:05,368
+Question number forty nine. The Concept. You ought to answer.
+
+817
+00:56:05,368 --> 00:56:09,054
+Identify the technology on the basis of the following features: one.
+
+818
+00:56:09,054 --> 00:56:12,790
+It is a virtual copy of a physical facility. two.
+
+819
+00:56:12,790 --> 00:56:16,505
+Live data keeps it in step with the facility. three.
+
+820
+00:56:16,505 --> 00:56:21,713
+Changes can be tried on it first and the results fed back to run the facility.
+
+821
+00:56:21,713 --> 00:56:26,806
+Option A, Digital twin. Option B, Digital shadow. Option C,
+
+822
+00:56:26,806 --> 00:56:30,735
+Digital model. Option D, Virtual reality headset.
+
+823
+00:56:30,735 --> 00:56:36,701
+यानी दिए गए clues से पहचानना है कि बात किसकी हो रही है, और सही नाम चुनना है।
+
+824
+00:56:36,701 --> 00:56:41,009
+सही जवाब है ऑप्शन ए। तीनों features digital twin के हैं,
+
+825
+00:56:41,009 --> 00:56:46,939
+यह असली system के साथ live data से in step रहता है और नतीजे वापस भी भेज सकता है।
+
+826
+00:56:46,939 --> 00:56:49,251
+Digital model में live link नहीं होता,
+
+827
+00:56:49,251 --> 00:56:52,917
+और digital shadow में data ज़्यादातर एक ही direction में आता है,
+
+828
+00:56:52,917 --> 00:56:57,131
+वह सिर्फ़ monitoring करता है। Question number fifty.
+
+829
+00:56:57,131 --> 00:56:59,041
+The UPSC Prep Check.
+
+830
+00:56:59,041 --> 00:57:03,237
+Solve this and see where your preparation stands.
+
+831
+00:57:03,237 --> 00:57:06,241
+Consider the following information, Virtual representation,
+
+832
+00:57:06,241 --> 00:57:11,741
+Data exchange and Main function: Row one: Digital model, Automated and continuous,
+
+833
+00:57:11,741 --> 00:57:17,623
+Design and visualisation. Row two: Digital shadow, Integrated and two way,
+
+834
+00:57:17,623 --> 00:57:22,082
+Simulation and optimisation. Row three: Digital twin, Integrated,
+
+835
+00:57:22,082 --> 00:57:26,056
+potentially two way, Simulation, prediction and optimisation.
+
+836
+00:57:26,056 --> 00:57:30,401
+In how many of the above rows is the information correctly matched? Option A,
+
+837
+00:57:30,401 --> 00:57:36,073
+only one. Option B, only two. Option C, all three. Option D, none.
+
+838
+00:57:36,073 --> 00:57:40,001
+यानी digital twin technology पर तीन rows हैं, हर row में तीन बातें,
+
+839
+00:57:40,001 --> 00:57:45,570
+और गिनना है कि कितनी rows पूरी तरह सही हैं। सही जवाब है ऑप्शन ए,
+
+840
+00:57:45,570 --> 00:57:48,841
+यानी only one। सिर्फ़ तीसरी row सही है।
+
+841
+00:57:48,841 --> 00:57:53,401
+Digital model में data exchange आमतौर पर manual होता है, continuous नहीं,
+
+842
+00:57:53,401 --> 00:57:57,196
+और digital shadow में data automated पर ज़्यादातर one way होता है,
+
+843
+00:57:57,196 --> 00:58:00,945
+उसका काम monitoring है, simulation और optimisation नहीं।
+
+844
+00:58:00,945 --> 00:58:06,710
+Question number fifty one. The UPSC Expert. Got it right?
+
+845
+00:58:06,710 --> 00:58:10,713
+Challenge three friends to beat you. Consider the following statements:
+
+846
+00:58:10,713 --> 00:58:16,711
+one In a dense AI data centre, power, cooling and computing are tightly coupled.
+
+847
+00:58:16,711 --> 00:58:21,316
+two A digital twin of the facility can simulate a change in one component and show
+
+848
+00:58:21,316 --> 00:58:23,393
+its effect across the whole facility.
+
+849
+00:58:23,393 --> 00:58:27,467
+three Large configurations can be tested virtually before capital is committed.
+
+850
+00:58:27,467 --> 00:58:30,287
+Consider the following inferences: Statement one:
+
+851
+00:58:30,287 --> 00:58:34,461
+A cooling upgrade tried on the twin can show its effect on the power load before it
+
+852
+00:58:34,461 --> 00:58:37,063
+is installed. Statement two: Once a twin is built,
+
+853
+00:58:37,063 --> 00:58:40,663
+the facility no longer needs physical sensors. Statement three:
+
+854
+00:58:40,663 --> 00:58:43,245
+A twin can lower the risk of costly design mistakes.
+
+855
+00:58:43,245 --> 00:58:46,781
+Which of the inferences given above can be drawn from the above statements?
+
+856
+00:58:46,781 --> 00:58:52,746
+Option A, one and three only. Option B, one only. Option C, two and three only.
+
+857
+00:58:52,746 --> 00:58:55,192
+Option D, one. two and three.
+
+858
+00:58:55,192 --> 00:58:59,245
+यानी digital twin technology पर कुछ statements दिए हैं,
+
+859
+00:58:59,245 --> 00:59:04,620
+और देखना है कि दिए गए तीन inferences में से कौन से सिर्फ़ इन्हीं statements से
+
+860
+00:59:04,620 --> 00:59:08,678
+निकलते हैं। सही जवाब है ऑप्शन ए। पहला inference निकलता है,
+
+861
+00:59:08,678 --> 00:59:13,432
+क्योंकि systems आपस में जुड़े हैं और twin पूरे facility पर असर दिखाता है।
+
+862
+00:59:13,432 --> 00:59:14,837
+तीसरा भी निकलता है,
+
+863
+00:59:14,837 --> 00:59:19,105
+क्योंकि पैसा लगाने से पहले virtual testing महँगी गलतियों का risk घटाती है।
+
+864
+00:59:19,105 --> 00:59:23,815
+दूसरा नहीं निकलता, twin live sensor data से ही in step रहता है।
+
+865
+00:59:23,815 --> 00:59:28,248
+Question number fifty two. The Concept. You ought to answer.
+
+866
+00:59:28,248 --> 00:59:32,437
+A company CSR foundation is run by the company own executives,
+
+867
+00:59:32,437 --> 00:59:36,840
+who also choose and pay the agency that evaluates the foundation projects.
+
+868
+00:59:36,840 --> 00:59:41,066
+Which step best addresses the ethical weakness here? Option A,
+
+869
+00:59:41,066 --> 00:59:46,039
+Raise the foundation CSR spending by a large amount every year. Option B,
+
+870
+00:59:46,039 --> 00:59:50,997
+Publish the names and qualifications of the foundation trustees each year. Option C,
+
+871
+00:59:50,997 --> 00:59:56,372
+Have outcomes evaluated by a body independent of the company. Option D,
+
+872
+00:59:56,372 --> 01:00:00,260
+Choose projects that bring the company the most good press coverage.
+
+873
+01:00:00,260 --> 01:00:02,196
+यानी एक situation दी है,
+
+874
+01:00:02,196 --> 01:00:06,769
+और चारों options में से सबसे सही ethical रास्ता चुनना है।
+
+875
+01:00:06,769 --> 01:00:10,289
+सही जवाब है ऑप्शन सी। यहाँ conflict of interest है, देने वाला,
+
+876
+01:00:10,289 --> 01:00:15,388
+implement करने वाला और evaluate करने वाला एक ही corporate family से हैं।
+
+877
+01:00:15,388 --> 01:00:19,525
+ज़्यादा पैसा या trustees के नाम छापना यह conflict नहीं हटाता,
+
+878
+01:00:19,525 --> 01:00:23,923
+outcomes का independent evaluation ही accountability लौटाता है।
+
+879
+01:00:23,923 --> 01:00:27,734
+Question number fifty three. The UPSC Prep Check.
+
+880
+01:00:27,734 --> 01:00:30,727
+Solve this and see where your preparation stands.
+
+881
+01:00:30,727 --> 01:00:35,783
+A police officer briefs the media about a person named in an INTERPOL Red Notice
+
+882
+01:00:35,783 --> 01:00:40,458
+requested by India. A reporter keeps calling the person a convicted fugitive.
+
+883
+01:00:40,458 --> 01:00:45,240
+What should guide the officer reply? Option A, Agree with the reporter,
+
+884
+01:00:45,240 --> 01:00:50,252
+since INTERPOL issues a Red Notice after a person guilt is proved. Option B,
+
+885
+01:00:50,252 --> 01:00:55,706
+Refuse to say anything at all about the case or the person to the media. Option C,
+
+886
+01:00:55,706 --> 01:01:00,523
+Share the person family details and home address to help the search. Option D,
+
+887
+01:01:00,523 --> 01:01:04,837
+Say the person is an accused and that guilt is for a court to decide.
+
+888
+01:01:04,837 --> 01:01:06,624
+यानी एक situation दी है,
+
+889
+01:01:06,624 --> 01:01:11,101
+और चारों options में से सबसे सही ethical रास्ता चुनना है।
+
+890
+01:01:11,101 --> 01:01:12,797
+सही जवाब है ऑप्शन डी।
+
+891
+01:01:12,797 --> 01:01:17,265
+Red Notice सिर्फ़ member countries से wanted व्यक्ति को ढूँढने और provisional arrest
+
+892
+01:01:17,265 --> 01:01:21,121
+की request है, यह arrest warrant नहीं और guilt साबित नहीं करता।
+
+893
+01:01:21,121 --> 01:01:24,082
+Prosecution के लिए wanted व्यक्ति accused ही रहता है,
+
+894
+01:01:24,082 --> 01:01:28,679
+इसलिए officer को साफ़ कहना चाहिए कि guilt court तय करेगा।
+
+895
+01:01:28,679 --> 01:01:32,715
+Question number fifty four. The UPSC Expert. Got it right?
+
+896
+01:01:32,715 --> 01:01:34,595
+Challenge three friends to beat you.
+
+897
+01:01:34,595 --> 01:01:39,597
+As District Collector you find that agents are charging poor families huge fees for
+
+898
+01:01:39,597 --> 01:01:43,293
+jobs abroad, and many borrow at high interest or sell land to pay.
+
+899
+01:01:43,293 --> 01:01:46,357
+Which course is the most ethical? Option A,
+
+900
+01:01:46,357 --> 01:01:50,689
+Stop all overseas migration from the district until every illegal agent has been
+
+901
+01:01:50,689 --> 01:01:52,612
+traced and punished. Option B,
+
+902
+01:01:52,612 --> 01:01:57,358
+Act against illegal agents and set up a safe migration help desk and fair loan
+
+903
+01:01:57,358 --> 01:01:58,652
+support. Option C,
+
+904
+01:01:58,652 --> 01:02:02,496
+Treat it as a private matter between the families and the agents they chose.
+
+905
+01:02:02,496 --> 01:02:05,589
+Option D, Publish the names of families who borrowed heavily,
+
+906
+01:02:05,589 --> 01:02:08,412
+to warn other villagers. यानी एक situation दी है,
+
+907
+01:02:08,412 --> 01:02:13,152
+और चारों options में से सबसे सही ethical रास्ता चुनना है। सही जवाब है ऑप्शन बी।
+
+908
+01:02:13,152 --> 01:02:17,482
+Migration choice हो, मजबूरी नहीं, और उसका ख़र्च गरीब परिवारों पर न पड़े।
+
+909
+01:02:17,482 --> 01:02:19,852
+Illegal agents पर action परिवारों को बचाता है,
+
+910
+01:02:19,852 --> 01:02:24,241
+और help desk व fair loan उनकी आज़ादी बनाए रखते हैं। Ban paternalistic है,
+
+911
+01:02:24,241 --> 01:02:28,511
+चुप रहना duty of care से चूक है, और नाम छापना dignity के ख़िलाफ़ है।
+
+912
+01:02:28,511 --> 01:02:35,579
+ये रही answer key.
+
+913
+01:02:35,579 --> 01:02:41,053
+एक डी; दो डी; तीन बी; चार ए; पाँच सी; छह सी;
+
+914
+01:02:41,053 --> 01:02:45,608
+सात बी; आठ ए; नौ सी; दस ए। ग्यारह डी; बारह बी;
+
+915
+01:02:45,608 --> 01:02:51,494
+तेरह सी; चौदह ए; पंद्रह बी; सोलह सी; सत्रह ए; अठारह सी; उन्नीस डी; बीस डी।
+
+916
+01:02:51,494 --> 01:02:51,894
+इक्कीस बी; बाईस बी; तेईस सी; चौबीस सी; पच्चीस ए; छब्बीस बी; सत्ताईस ए; अट्ठाईस ए;
+
+917
+01:02:51,894 --> 01:02:56,110
+उनतीस सी; तीस सी। इकतीस डी; बत्तीस ए; तैंतीस बी;
+
+918
+01:02:56,110 --> 01:03:00,866
+चौंतीस सी; पैंतीस ए; छत्तीस सी; सैंतीस बी; अड़तीस डी; उनतालीस डी; चालीस डी।
+
+919
+01:03:00,866 --> 01:03:03,782
+इकतालीस बी; बयालीस ए; तैंतालीस बी; चवालीस सी; पैंतालीस डी; छियालीस डी; सैंतालीस बी;
+
+920
+01:03:03,782 --> 01:03:08,222
+अड़तालीस सी; उनचास ए; पचास ए। इक्यावन ए; बावन सी; तिरपन डी;
+
+921
+01:03:08,222 --> 01:03:14,899
+चौवन बी।
+
+922
+01:03:14,899 --> 01:03:20,399
+अपना score गिनिए, और जो सवाल गलत हुए, उनके elimination tricks PDF में दोबारा पढ़िए।
+
+923
+01:03:20,399 --> 01:03:26,099
+UPSC राशन के साथ बने रहिए। आज की PDF टेलीग्राम पर free मिलेगी, link description में।
+
+924
+01:03:26,099 --> 01:03:26,860
+Thank you.
+
