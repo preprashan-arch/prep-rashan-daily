@@ -8616,16 +8616,14 @@
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: The Philippines\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – The Philippines | 17 December 2026\nThe questions went live at 4 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 5:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS1",
    "answer": "✅ The Concept: (d) It lies on the Ring of Fire, where plates meet\n🎯 The UPSC Prep-Check: (d) A-2, B-4, C-1, D-3\n🏆 The UPSC Expert: (c) I and III only",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "552dd3d89615c41828a49482f0fd4e31",
-    "why": [
+    "why": [],
+    "checked": "2026-12-18T12:59+05:30",
+    "reviewed": "T5 'Cagayan' heard 'kagan' by the checker – listened: clip 42.88 s, Hindi hearing 'माउंट एपो मिंदनाव पर है और कगयान सबसे लंबी नदी है' (both the 4:5 and 9:16 copies), 3.5 s window from 42.6 s heard 'और कगयान सबसे लंबी नदी है' – ka-ga-yan, the correct pronunciation of Cagayan; recognition miss, voice ",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Cagayan\" – heard \"kagan\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Trench\" – heard \"the\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-18T12:47+05:30",
-    "names": [
-     "Cagayan",
-     "Trench"
     ]
    }
   },
@@ -8811,16 +8809,14 @@
    "answer": "✅ The Concept: (d) It lies on the Ring of Fire, where plates meet\n🎯 The UPSC Prep-Check: (d) A-2, B-4, C-1, D-3\n🏆 The UPSC Expert: (c) I and III only",
    "title": "GS-I | MCQs Explained (3 levels) – The Philippines | 17 December 2026",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "552dd3d89615c41828a49482f0fd4e31",
-    "why": [
+    "why": [],
+    "checked": "2026-12-18T12:59+05:30",
+    "reviewed": "T5 'Cagayan' heard 'kagan' by the checker – listened: clip 42.88 s, Hindi hearing 'माउंट एपो मिंदनाव पर है और कगयान सबसे लंबी नदी है' (both the 4:5 and 9:16 copies), 3.5 s window from 42.6 s heard 'और कगयान सबसे लंबी नदी है' – ka-ga-yan, the correct pronunciation of Cagayan; recognition miss, voice ",
+    "fails_before": [
      "T5 ROBOTIC – name heard wrongly: \"Cagayan\" – heard \"kagan\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
      "T5 ROBOTIC – name heard wrongly: \"Trench\" – heard \"the\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
-    ],
-    "checked": "2026-12-18T12:47+05:30",
-    "names": [
-     "Cagayan",
-     "Trench"
     ]
    }
   },
