@@ -1209,7 +1209,14 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-6q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "7c4eb62f86db220d09f77ab965f58fbf",
+    "why": [],
+    "checked": "2026-12-19T06:44+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "facebook",
@@ -1272,7 +1279,14 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "7c4eb62f86db220d09f77ab965f58fbf",
+    "why": [],
+    "checked": "2026-12-19T06:44+05:30",
+    "checker": "simple"
+   }
   },
   {
    "day": 1,
@@ -4207,7 +4221,14 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "6c26f2f0e19bb5867dc87ee163f9b0e8",
+    "why": [],
+    "checked": "2026-12-19T06:44+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "youtube",
@@ -8442,7 +8463,14 @@
    "cover": "pa1912-in-6a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-6a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: Phog and sewan\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Phog and sewan | 18 December 2026\nThe questions went live at 4 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 5:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS1",
-   "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (c) All three\n🏆 The UPSC Expert: (c) Only three"
+   "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (c) All three\n🏆 The UPSC Expert: (c) Only three",
+   "sync": {
+    "result": "PASS",
+    "md5": "0755d3fb497316babdd159f3dcc4b29a",
+    "why": [],
+    "checked": "2026-12-19T06:44+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "instagram",
@@ -8499,7 +8527,7 @@
     "result": "PASS",
     "md5": "429cc80e0b7962606ab3e09e018785e0",
     "why": [],
-    "checked": "2026-12-19T05:54+05:30",
+    "checked": "2026-12-19T06:44+05:30",
     "checker": "simple"
    }
   },
@@ -8625,7 +8653,14 @@
    ],
    "caption": "✅ GS-I MCQ answers explained – all 3 levels: Phog and sewan\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Phog and sewan | 18 December 2026\nThe questions went live at 4 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 5:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (c) All three\n🏆 The UPSC Expert: (c) Only three",
-   "title": "GS-I | MCQs Explained (3 levels) – Phog and sewan | 18 December 2026"
+   "title": "GS-I | MCQs Explained (3 levels) – Phog and sewan | 18 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "0755d3fb497316babdd159f3dcc4b29a",
+    "why": [],
+    "checked": "2026-12-19T06:44+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "facebook",
@@ -8681,7 +8716,7 @@
     "result": "PASS",
     "md5": "429cc80e0b7962606ab3e09e018785e0",
     "why": [],
-    "checked": "2026-12-19T05:54+05:30",
+    "checked": "2026-12-19T06:44+05:30",
     "checker": "simple"
    }
   },
@@ -8849,7 +8884,14 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "82ffc7d759c83afba8d145e43ecd1ee0",
+    "why": [],
+    "checked": "2026-12-19T06:44+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "youtube",
@@ -8924,7 +8966,7 @@
     "result": "PASS",
     "md5": "6b8fbeb296346de4045ecb95b52fb496",
     "why": [],
-    "checked": "2026-12-19T05:54+05:30",
+    "checked": "2026-12-19T06:44+05:30",
     "checker": "simple"
    }
   },
