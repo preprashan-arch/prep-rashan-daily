@@ -1602,6 +1602,21 @@
    "tries": 0,
    "time": "2026-12-19T21:39+05:30",
    "boost": "done"
+  },
+  "day-zip-2026-12-19": {
+   "status": "done",
+   "parts": [
+    "Prep-Rashan_Posting_Pack_19_December_2026_Part-1.zip",
+    "Prep-Rashan_Posting_Pack_19_December_2026_Part-2.zip"
+   ],
+   "md5": [
+    "ffc490bddcd76270ff38132340901087",
+    "78d676eb7cf7c4517224cceeab0829bd"
+   ],
+   "sent": "2026-12-19T22:03+05:30",
+   "handover": "uploaded",
+   "tries": 0,
+   "time": "2026-12-19T22:03+05:30"
   }
  },
  "links": {
