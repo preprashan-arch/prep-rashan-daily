@@ -301,7 +301,16 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-2q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "fa73ce1071f079e74df186dc280b7ade",
+    "why": [
+     "A6 span 1 ends inside the sound (1342.70s) – no pause there"
+    ],
+    "checked": "2026-12-19T05:50+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "facebook",
@@ -364,7 +373,16 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "fa73ce1071f079e74df186dc280b7ade",
+    "why": [
+     "A6 span 1 ends inside the sound (1342.70s) – no pause there"
+    ],
+    "checked": "2026-12-19T05:50+05:30",
+    "checker": "simple"
+   }
   },
   {
    "day": 1,
@@ -3631,7 +3649,16 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "77c65bbe12d0442b268ef43e51023785",
+    "why": [
+     "A6 span 1 ends inside the sound (1342.70s) – no pause there"
+    ],
+    "checked": "2026-12-19T05:50+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "youtube",
@@ -6082,7 +6109,14 @@
    "cover": "pa1912-in-2a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-2a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-III MCQ answers explained – all 3 levels: Nitrogen fixation and Haber–Bosch\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – Nitrogen fixation and Haber–Bosch | 18 December 2026\nThe questions went live at 8 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 9:30 AM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS3",
-   "answer": "✅ The Concept: (a) Root-nodule bacteria of legumes fix nitrogen from the air into the soil\n🎯 The UPSC Prep-Check: (c) All three\n🏆 The UPSC Expert: (c) I and III only"
+   "answer": "✅ The Concept: (a) Root-nodule bacteria of legumes fix nitrogen from the air into the soil\n🎯 The UPSC Prep-Check: (c) All three\n🏆 The UPSC Expert: (c) I and III only",
+   "sync": {
+    "result": "PASS",
+    "md5": "d79e2380d28736f14e644d277808eb2f",
+    "why": [],
+    "checked": "2026-12-19T05:50+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "instagram",
@@ -6134,7 +6168,16 @@
    "cover": "pa1912-in-2c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-2c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-III MCQ: Haber–Bosch and Food Security\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – Haber–Bosch and Food Security | 18 December 2026\nThe concept behind the 8 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 25.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS3",
-   "next_tag": "Next Question Tests your Knowledge on Extradition at 10 AM"
+   "next_tag": "Next Question Tests your Knowledge on Extradition at 10 AM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "0baae3de338b3838d21f5631aa59310f",
+    "why": [
+     "C4 span 1 starts inside a sentence (2714.7s, in \"दसवाँ topic,\")"
+    ],
+    "checked": "2026-12-19T05:50+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "facebook",
@@ -6258,7 +6301,14 @@
    ],
    "caption": "✅ GS-III MCQ answers explained – all 3 levels: Nitrogen fixation and Haber–Bosch\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – Nitrogen fixation and Haber–Bosch | 18 December 2026\nThe questions went live at 8 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 9:30 AM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (a) Root-nodule bacteria of legumes fix nitrogen from the air into the soil\n🎯 The UPSC Prep-Check: (c) All three\n🏆 The UPSC Expert: (c) I and III only",
-   "title": "GS-III | MCQs Explained (3 levels) – Nitrogen fixation and Haber–Bosch | 18 December 2026"
+   "title": "GS-III | MCQs Explained (3 levels) – Nitrogen fixation and Haber–Bosch | 18 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "d79e2380d28736f14e644d277808eb2f",
+    "why": [],
+    "checked": "2026-12-19T05:50+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "facebook",
@@ -6309,7 +6359,16 @@
    ],
    "caption": "💡 The concept behind the GS-III MCQ: Haber–Bosch and Food Security\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – Haber–Bosch and Food Security | 18 December 2026\nThe concept behind the 8 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 25.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Extradition at 10 AM",
-   "title": "GS-III | Concept – Haber–Bosch and Food Security | 18 December 2026"
+   "title": "GS-III | Concept – Haber–Bosch and Food Security | 18 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "0baae3de338b3838d21f5631aa59310f",
+    "why": [
+     "C4 span 1 starts inside a sentence (2714.7s, in \"दसवाँ topic,\")"
+    ],
+    "checked": "2026-12-19T05:50+05:30",
+    "checker": "simple"
+   }
   },
   {
    "kind": "photo",
@@ -6475,7 +6534,14 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "9a6d4a0d8a8a74c045935f45bc2399f8",
+    "why": [],
+    "checked": "2026-12-19T05:50+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "youtube",
@@ -6545,7 +6611,16 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "645aba48800ac26f8621056b27dd8aae",
+    "why": [
+     "C4 span 1 starts inside a sentence (2714.7s, in \"दसवाँ topic,\")"
+    ],
+    "checked": "2026-12-19T05:50+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "instagram",
