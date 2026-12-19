@@ -1179,7 +1179,9 @@
    "id": "1757511665943570",
    "url": "https://www.facebook.com/reel/1757511665943570/",
    "tries": 0,
-   "time": "2026-12-19T16:06+05:30"
+   "time": "2026-12-19T16:06+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   }
  },
  "links": {
