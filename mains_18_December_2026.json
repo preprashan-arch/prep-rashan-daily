@@ -1,0 +1,665 @@
+{
+ "edition": "18 December 2026",
+ "file": "18_December_2026",
+ "date": "19 December 2026",
+ "vote": {
+  "am": "Which question should we decode on YouTube tonight? Comment 1, 2, 3, 4 or 5 👇",
+  "pm": "Which one should we decode tonight at 8:15 PM? Vote 6, 7, 8, 9 or 10 in the comments 👇"
+ },
+ "items": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "topic": "migration",
+   "case": false,
+   "q": "Climate stress is increasingly turning labour migration into a household survival strategy in rural South Asia. Discuss, and examine how the out-migration of men reshapes the roles of the women who stay behind.",
+   "decode": {
+    "directive": "Discuss the climate–migration link, then examine the effect on women",
+    "demands": [
+     "1. How climate stress turns migration into a survival strategy",
+     "2. How men's out-migration reshapes women's roles"
+    ],
+    "limiters": "Rural South Asia; population and migration, role of women; hidden demand – is it adaptation or distress?",
+    "skeleton": "Intro: migration as adaptation → Body: (a) climate stress and migration (b) roles of women left behind → Conclusion: migration by choice, not compulsion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Migration is the temporary or permanent movement of people within a country or across borders. As droughts, floods, erratic rain and salinity erode farm incomes, many rural households now send one member away for wages – migration as adaptation."
+    ],
+    [
+     "Climate stress and migration",
+     "• Sudden shocks (floods, storms, heat) displace people at once; slow ones (drought, sea-level rise, salinisation) wear livelihoods down.\n• Bangladesh saw climate-related disasters double between 1966 and 2022.\n• In Nepal, agriculture gave 61.2% of jobs in 2023 but only 23.1% of GDP, while remittances equalled 26.55% of GDP.\n• Remittances fund flood-proof houses, pumps and schooling.\n• Yet migration is often paid for with loans, recruitment fees or sale of assets, so families adapt while still repaying debt – the remittance paradox."
+    ],
+    [
+     "Roles of the women left behind",
+     "• Feminisation of agriculture: women form 73% of Nepal's farm workforce and take on ploughing, marketing and hiring of labour.\n• More say in household spending and village bodies for some.\n• But a double burden of farm work and unpaid care for children and the elderly.\n• Weak land titles, little credit and few extension services limit their gains.\n• Risk of isolation and of debt pressure when remittances are delayed."
+    ],
+    [
+     "Conclusion",
+     "Migration should be a choice, not a compulsion. Local adaptation, land and credit rights for women, portable social protection and fair recruitment can turn it into a path of empowerment rather than distress."
+    ]
+   ],
+   "check": [
+    "Both demands – climate–migration link and women's roles",
+    "Evidence: Bangladesh disasters, Nepal's farm jobs, GDP and remittance shares",
+    "Both empowerment and burden shown",
+    "Forward-looking conclusion"
+   ],
+   "word_count": 231,
+   "narr": {
+    "q": "पहला question, GS paper एक से, पंद्रह marks का, दो सौ पचास words. Climate stress is increasingly turning labour migration into a household survival strategy in rural South Asia. Discuss, and examine how the out-migration of men reshapes the roles of the women who stay behind.",
+    "decode": "इस question को decode करते हैं। पहले discuss करना है कि climate stress migration को survival strategy कैसे बना रहा है, फिर examine करना है कि पुरुषों के बाहर जाने से पीछे रह गई महिलाओं की भूमिका कैसे बदलती है। दो demands हैं। Hidden demand है कि ये adaptation है या distress।",
+    "a": [
+     "Introduction में कहिए कि migration लोगों का देश के अंदर या borders के पार, temporary या permanent movement है। जब सूखा, बाढ़, अनियमित बारिश और salinity खेती की कमाई घटाते हैं, तो कई ग्रामीण परिवार एक सदस्य को मज़दूरी के लिए बाहर भेजते हैं, यानी migration as adaptation।",
+     "पहली sub heading, climate stress और migration। बाढ़, तूफ़ान और heat जैसे अचानक झटके लोगों को तुरंत उजाड़ते हैं, और सूखा, sea level rise और salinisation धीरे धीरे रोज़ी को खोखला करते हैं। बांग्लादेश में उन्नीस सौ छियासठ से दो हज़ार बाईस के बीच climate से जुड़ी आपदाएँ दोगुनी हुईं। नेपाल में दो हज़ार तेईस में खेती ने इकसठ point दो percent jobs दीं, लेकिन GDP में सिर्फ़ तेईस point एक percent हिस्सा, जबकि remittances GDP के छब्बीस point पचपन percent के बराबर थे। Remittances से बाढ़ से बचने वाले घर, pumps और पढ़ाई का ख़र्च चलता है। लेकिन migration अक्सर loans, recruitment fees या assets बेचकर होता है, इसलिए परिवार adapt भी करते हैं और क़र्ज़ भी चुकाते रहते हैं, यही remittance paradox है।",
+     "दूसरी sub heading, पीछे रह गई महिलाओं की भूमिका। खेती का feminisation होता है, नेपाल की farm workforce में तिहत्तर percent महिलाएँ हैं, और वो जुताई, बिक्री और मज़दूर रखने तक का काम सँभालती हैं। कुछ को घर के ख़र्च और गाँव की संस्थाओं में ज़्यादा आवाज़ मिलती है। लेकिन खेत का काम और बच्चों और बुज़ुर्गों की unpaid care, दोनों का double burden भी आता है। ज़मीन पर कमज़ोर हक़, कम credit और कम extension services उनके फ़ायदे सीमित करते हैं। और remittance देर से आए तो अकेलापन और क़र्ज़ का दबाव भी।",
+     "Conclusion में कहिए कि migration मजबूरी नहीं, choice होना चाहिए। Local adaptation, महिलाओं के लिए ज़मीन और credit के हक़, portable social protection और fair recruitment से इसे distress की जगह empowerment का रास्ता बनाया जा सकता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी climate और migration का link और महिलाओं की भूमिका, आईं या नहीं, बांग्लादेश की आपदाएँ, नेपाल की farm jobs, GDP और remittance के shares जैसा evidence है या नहीं, empowerment और burden दोनों दिखे या नहीं, और conclusion आगे की सोच वाला है या नहीं।"
+   }
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "topic": "phog",
+   "case": false,
+   "q": "How do native shrubs and grasses check desertification in hot arid regions? Explain with examples from the Thar Desert.",
+   "decode": {
+    "directive": "Explain – show how they work, with examples",
+    "demands": [
+     "1. How native shrubs and grasses check desertification",
+     "2. Examples from the Thar"
+    ],
+    "limiters": "Hot arid regions; distribution of natural resources (flora); hidden demand – why native, not imported, species",
+    "skeleton": "Intro: desertification and native cover → Body: (a) how they help (b) Thar examples → Conclusion: protect and restore"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Desertification is land degradation in arid, semi-arid and dry sub-humid areas. In hot deserts, native perennial plants adapted to scant rain and shifting sand are the first defence."
+    ],
+    [
+     "How they check desertification",
+     "• Roots and stems trap and bind blowing sand, slowing dune movement and wind erosion.\n• Mounds that build up around shrubs hold moisture and organic matter.\n• Their shade and litter help other plants to grow.\n• Perennial grass cover protects the soil through long droughts."
+    ],
+    [
+     "Examples from the Thar",
+     "• Phog, a shrub of sandy soils and dunes, gathers sand mounds of about a metre, called nebkhas; it gives fuelwood and camel fodder but is endangered on the IUCN Red List.\n• Sewan, a perennial grass of western Rajasthan, tolerates drought, lives up to 20 years and gives soil cover and forage."
+    ],
+    [
+     "Conclusion",
+     "Protecting such species from overgrazing and fuelwood cutting, and using them in shelterbelts and pasture restoration, is a low-cost way to hold back the desert."
+    ]
+   ],
+   "check": [
+    "Both demands – the mechanism and Thar examples",
+    "Correct terms: desertification, nebkha, perennial cover",
+    "Phog and sewan named with facts",
+    "Practical conclusion"
+   ],
+   "word_count": 157,
+   "narr": {
+    "q": "दूसरा question, GS paper एक से, दस marks का, एक सौ पचास words. How do native shrubs and grasses check desertification in hot arid regions? Explain with examples from the Thar Desert.",
+    "decode": "इस question को decode करते हैं। Directive है explain, यानी examples के साथ दिखाना है कि ये कैसे काम करते हैं। दो demands हैं, पहली, native shrubs और grasses desertification को कैसे रोकते हैं, और दूसरी, थार desert से examples। Hidden demand है कि native species ही क्यों।",
+    "a": [
+     "Introduction में कहिए कि desertification arid, semi arid और dry sub humid इलाक़ों में ज़मीन का degradation है। गर्म रेगिस्तानों में कम बारिश और खिसकती रेत के आदी native perennial पौधे बचाव की पहली line हैं।",
+     "पहली sub heading, ये desertification को कैसे रोकते हैं। इनकी जड़ें और तने उड़ती रेत को पकड़कर बाँधते हैं, जिससे dunes का खिसकना और wind erosion धीमा होता है। झाड़ियों के चारों तरफ़ बनने वाले टीले नमी और organic matter रोकते हैं। इनकी छाया और पत्तियाँ दूसरे पौधों के उगने की जगह बनाती हैं। और perennial घास लंबे सूखे में भी मिट्टी की सतह को ढककर रखती है, जिससे मिट्टी उड़ने से बचती है और ज़मीन बंजर नहीं होती।",
+     "दूसरी sub heading, थार के examples। फोग, रेतीली मिट्टी और dunes की झाड़ी है, और इसके चारों ओर लगभग एक metre के रेत के टीले बनते हैं, जिन्हें नेबखा कहते हैं, जो रेत को बाँधते हैं। ये ईंधन की लकड़ी और ऊँटों का चारा देता है, लेकिन IUCN Red List में endangered है। सेवण, पश्चिमी राजस्थान की perennial घास, सूखा सह लेती है, बीस साल तक जीती है, और मिट्टी को ढकने के साथ चारा भी देती है।",
+     "Conclusion में कहिए कि ऐसी species को overgrazing और लकड़ी की कटाई से बचाना, और उन्हें shelterbelts और चारागाह की बहाली में लगाना, रेगिस्तान को रोकने का एक सस्ता तरीक़ा है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी mechanism और थार के examples, आईं या नहीं, desertification, नेबखा और perennial cover जैसे terms सही हैं या नहीं, फोग और सेवण तथ्यों के साथ आए या नहीं, और conclusion practical है या नहीं।"
+   }
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "isc",
+   "case": false,
+   "q": "The Inter-State Council was meant to be a standing forum of cooperative federalism, yet it has met only rarely. Examine the reasons for its marginal role, and suggest how it can be made effective.",
+   "decode": {
+    "directive": "Examine the reasons with evidence, then suggest measures",
+    "demands": [
+     "1. Reasons for the Council's marginal role",
+     "2. Measures to make it effective"
+    ],
+    "limiters": "Article 263; Centre–State and inter-State relations; hidden demand – why such a forum is needed now",
+    "skeleton": "Intro: Article 263 and the 1990 Council → Body: (a) reasons (b) why it is needed now (c) measures → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Article 263 lets the President set up a council to inquire into and advise on disputes and subjects of common interest between States and the Union. On the Sarkaria Commission's advice, the Inter-State Council was set up in 1990, chaired by the Prime Minister, with all Chief Ministers as members."
+    ],
+    [
+     "Reasons for its marginal role",
+     "• It has met only 11 times in 36 years, and its last full meeting was about a decade ago.\n• It is purely advisory, and the Union decides when it meets.\n• Its secretariat sits in the Union Home Ministry, so States see it as a Union body.\n• Overlapping forums – earlier the National Development Council, now the NITI Aayog Governing Council, the GST Council and the Finance Commission – have taken away its space."
+    ],
+    [
+     "Why it is needed now",
+     "• States now lead much public spending and reform.\n• Competing tax concessions to attract investment can drain State finances.\n• Air pollution, river water and inter-State migration need joint answers.\n• No regular forum exists to share best practices across States."
+    ],
+    [
+     "Measures",
+     "• Revisit the Punchhi Commission's advice (2007 Commission) to amend Article 263 and give the Council more authority and credibility.\n• An independent, permanent secretariat with its own staff.\n• A fixed calendar of meetings and a standing committee that prepares the agenda with States.\n• Time-bound follow-up of its recommendations, reported to Parliament."
+    ],
+    [
+     "Conclusion",
+     "A regular, autonomous Council can turn friction into consensus and make cooperative federalism a working practice rather than a slogan."
+    ]
+   ],
+   "check": [
+    "Both demands – reasons and measures",
+    "Evidence: Article 263, Sarkaria, 1990, 11 meetings, Punchhi",
+    "Present-day need shown",
+    "Balanced conclusion"
+   ],
+   "word_count": 242,
+   "narr": {
+    "q": "तीसरा question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. The Inter-State Council was meant to be a standing forum of cooperative federalism, yet it has met only rarely. Examine the reasons for its marginal role, and suggest how it can be made effective.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी evidence के साथ कारण देखने हैं, फिर suggest करना है। दो demands हैं, पहली, Council की सीमित भूमिका के कारण, और दूसरी, इसे effective बनाने के उपाय। Hidden demand है कि आज ऐसे forum की ज़रूरत क्यों है।",
+    "a": [
+     "Introduction में कहिए कि Article दो सौ तिरसठ President को एक council बनाने देता है, जो States और Union के बीच disputes और common interest के विषयों पर जाँच करे और सलाह दे। सरकारिया Commission की सलाह पर उन्नीस सौ नब्बे में Inter State Council बनी, जिसके chairman Prime Minister हैं और सभी Chief Ministers सदस्य।",
+     "पहली sub heading, सीमित भूमिका के कारण। छत्तीस सालों में ये सिर्फ़ ग्यारह बार मिली है, और इसकी आख़िरी पूरी meeting लगभग एक दशक पहले हुई। ये सिर्फ़ advisory है, और meeting कब हो, ये Union तय करता है। इसका secretariat Union Home Ministry में है, इसलिए States इसे Union की body मानते हैं। और overlapping forums, पहले National Development Council, अब NITI Aayog की Governing Council, GST Council और Finance Commission, ने इसकी जगह ले ली है।",
+     "दूसरी sub heading, आज इसकी ज़रूरत क्यों। अब public spending और reforms का बड़ा हिस्सा States चला रहे हैं। Investment खींचने के लिए tax छूट की होड़ States के finances को खोखला कर सकती है। Air pollution, नदियों का पानी और inter State migration जैसे मुद्दों के लिए साझा हल चाहिए। और States के बीच best practices बाँटने का कोई नियमित forum नहीं है।",
+     "तीसरी sub heading, उपाय। पुंछी Commission की सलाह पर फिर से विचार हो, जो दो हज़ार सात में बना था, कि Article दो सौ तिरसठ में संशोधन करके Council को ज़्यादा authority और credibility दी जाए। अपने staff के साथ एक independent, permanent secretariat हो। Meetings का तय calendar हो, और एक standing committee States के साथ मिलकर agenda बनाए। और इसकी recommendations पर समय सीमा में action हो, जिसकी report Parliament को दी जाए।",
+     "Conclusion में कहिए कि एक नियमित और autonomous Council टकराव को सहमति में बदल सकती है, और cooperative federalism को नारे की जगह असली कामकाज बना सकती है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, कारण और उपाय, आईं या नहीं, Article दो सौ तिरसठ, सरकारिया, उन्नीस सौ नब्बे, ग्यारह meetings और पुंछी जैसा evidence है या नहीं, आज की ज़रूरत दिखी या नहीं, और conclusion balanced है या नहीं।"
+   }
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "rti",
+   "case": false,
+   "q": "Transparency and a fair trial are both essential to the rule of law. How does the Right to Information Act, 2005 reconcile the two when the information sought relates to a criminal prosecution?",
+   "decode": {
+    "directive": "How – explain the mechanism that balances the two",
+    "demands": [
+     "1. The exemption that protects prosecution",
+     "2. The safeguards that keep transparency alive"
+    ],
+    "limiters": "RTI Act, 2005; criminal prosecution; hidden demand – the exemption is not a blanket bar",
+    "skeleton": "Intro: Article 19(1)(a), a right with limits → Body: (a) the exemption (b) the safeguards → Conclusion: a harm test"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The right to information flows from Article 19(1)(a), but it is not absolute. The Act balances openness with other public interests, including the justice process."
+    ],
+    [
+     "The exemption",
+     "• Section 8(1)(h) allows information to be withheld if it would impede investigation, apprehension or prosecution of offenders.\n• Ruling in Union of India v. Prabodh Saxena (2026), the apex court said that filing a chargesheet does not by itself end the exemption, as prosecution is covered on its own.\n• But a pending trial alone does not justify a blanket denial; the likely harm must be shown in each case."
+    ],
+    [
+     "The safeguards",
+     "• Section 8(2): information may be disclosed where public interest outweighs the harm.\n• Section 19(5): the officer who denies information must justify the denial.\n• The accused can still get the documents through the trial court.\n• Reasoned orders and appeals check misuse."
+    ],
+    [
+     "Conclusion",
+     "A case-by-case harm test, not a blanket bar, lets transparency and a fair trial strengthen each other."
+    ]
+   ],
+   "check": [
+    "Both demands – the exemption and the safeguards",
+    "Evidence: Article 19(1)(a), Section 8(1)(h), 8(2), 19(5), the 2026 judgment",
+    "Balance shown",
+    "Crisp conclusion"
+   ],
+   "word_count": 162,
+   "narr": {
+    "q": "चौथा question, GS paper दो से, दस marks का, एक सौ पचास words. Transparency and a fair trial are both essential to the rule of law. How does the Right to Information Act, 2005 reconcile the two when the information sought relates to a criminal prosecution?",
+    "decode": "इस question को decode करते हैं। Directive है how, यानी वो mechanism समझाना है जो दोनों के बीच balance बनाता है। दो demands हैं, पहली, prosecution को बचाने वाली exemption, और दूसरी, transparency को ज़िंदा रखने वाले safeguards। Hidden demand है कि exemption blanket bar नहीं है।",
+    "a": [
+     "Introduction में कहिए कि right to information, Article उन्नीस, clause एक, sub clause a से निकलता है, लेकिन ये absolute नहीं है। Act openness को दूसरे public interests के साथ balance करता है, justice process भी उनमें शामिल है।",
+     "पहली sub heading, exemption। Section आठ, sub section एक, clause h के तहत वो information रोकी जा सकती है जो investigation, apprehension या prosecution में रुकावट डाले। Union of India बनाम प्रबोध सक्सेना, दो हज़ार छब्बीस, में apex court ने कहा कि chargesheet file होने के साथ exemption अपने आप ख़त्म नहीं होती, क्योंकि ये prosecution को अलग से cover करती है। लेकिन सिर्फ़ trial pending होना blanket denial का आधार नहीं है, हर case में संभावित नुक़सान दिखाना होगा।",
+     "दूसरी sub heading, safeguards। Section आठ, sub section दो के तहत, जहाँ public interest नुक़सान से भारी हो, वहाँ information दी जा सकती है। Section उन्नीस, sub section पाँच के तहत, information रोकने वाले officer को denial justify करना होता है। Accused trial court के ज़रिए documents फिर भी पा सकता है। और reasoned orders और appeals misuse को रोकते हैं।",
+     "Conclusion में कहिए कि blanket bar नहीं, बल्कि case by case harm test से transparency और fair trial एक दूसरे को मज़बूत करते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, exemption और safeguards, आईं या नहीं, Article उन्नीस, section आठ, sub section एक, clause h, section आठ, sub section दो, section उन्नीस, sub section पाँच और दो हज़ार छब्बीस के judgment जैसा evidence है या नहीं, balance दिखा या नहीं, और conclusion crisp है या नहीं।"
+   }
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "extradition",
+   "case": false,
+   "q": "Why does India often find it difficult to bring back fugitive offenders from abroad? Suggest measures to improve the success of its extradition requests.",
+   "decode": {
+    "directive": "Direct question – give the reasons, then suggest measures",
+    "demands": [
+     "1. Why extradition is difficult",
+     "2. Measures to improve success"
+    ],
+    "limiters": "Bilateral agreements and international cooperation; hidden demand – what foreign courts look for",
+    "skeleton": "Intro: the legal framework → Body: (a) difficulties (b) measures → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Extradition is the formal transfer of an accused or convicted person from one country to another. India works under the Extradition Act, 1962, with 48 bilateral treaties and 12 arrangements; the Ministry of External Affairs is the central authority."
+    ],
+    [
+     "Why it is difficult",
+     "• Without a treaty, the other country's own laws decide.\n• The offence must be punishable in both countries, and trial is limited to the offences approved.\n• Foreign courts test evidence strictly and weigh prison conditions.\n• A Red Notice is not an arrest warrant; diplomacy and politics slow cases."
+    ],
+    [
+     "Measures",
+     "• Stronger forensics and evidence that meet foreign judicial standards.\n• Better prisons and credible assurances on detention.\n• More treaties, and use of multilateral conventions under Section 3(4).\n• Letters Rogatory for evidence abroad, and provisional arrest requests.\n• Close coordination of the MEA, the CBI (INTERPOL's national bureau) and investigators."
+    ],
+    [
+     "Conclusion",
+     "Fugitives can be brought back when strong evidence, humane prisons and active diplomacy go together."
+    ]
+   ],
+   "check": [
+    "Both demands – difficulties and measures",
+    "Evidence: 1962 Act, 48 treaties, Section 3(4), Red Notice, Letters Rogatory",
+    "Legal and diplomatic angles",
+    "Crisp conclusion"
+   ],
+   "word_count": 156,
+   "narr": {
+    "q": "पाँचवाँ question, GS paper दो से, दस marks का, एक सौ पचास words. Why does India often find it difficult to bring back fugitive offenders from abroad? Suggest measures to improve the success of its extradition requests.",
+    "decode": "इस question को decode करते हैं। ये direct question है, यानी पहले कारण देने हैं, फिर उपाय। दो demands हैं, पहली, extradition मुश्किल क्यों है, और दूसरी, सफलता बढ़ाने के उपाय। Hidden demand है कि विदेशी courts क्या देखती हैं।",
+    "a": [
+     "Introduction में कहिए कि extradition किसी accused या convicted व्यक्ति को एक देश से दूसरे देश को औपचारिक रूप से सौंपना है। India, Extradition Act, उन्नीस सौ बासठ के तहत काम करता है, अड़तालीस bilateral treaties और बारह arrangements के साथ, और Ministry of External Affairs इसकी central authority है।",
+     "पहली sub heading, ये मुश्किल क्यों है। Treaty न हो तो दूसरे देश का अपना क़ानून तय करता है। Offence दोनों देशों में सज़ा योग्य होना चाहिए, और trial सिर्फ़ मंज़ूर किए गए offences तक सीमित रहता है। विदेशी courts evidence को सख़्ती से परखती हैं और jails की हालत भी देखती हैं। और Red Notice arrest warrant नहीं है, diplomacy और politics cases को धीमा करते हैं।",
+     "दूसरी sub heading, उपाय। मज़बूत forensics और ऐसा evidence जो विदेशी judicial standards पर खरा उतरे। बेहतर jails और detention पर भरोसेमंद assurances। ज़्यादा treaties, और section तीन, sub section चार के तहत multilateral conventions का इस्तेमाल। विदेश में evidence जुटाने के लिए Letters Rogatory, और provisional arrest की requests। और MEA, CBI, जो INTERPOL का national bureau है, और investigators के बीच क़रीबी तालमेल।",
+     "Conclusion में कहिए कि भगोड़ों को तभी वापस लाया जा सकता है जब मज़बूत evidence, मानवीय jails और सक्रिय diplomacy साथ चलें।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, मुश्किलें और उपाय, आईं या नहीं, उन्नीस सौ बासठ का Act, अड़तालीस treaties, section तीन, sub section चार, Red Notice और Letters Rogatory जैसा evidence है या नहीं, legal और diplomatic angles हैं या नहीं, और conclusion crisp है या नहीं।"
+   }
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "taxonomy",
+   "case": false,
+   "q": "What is a climate finance taxonomy? Explain the key features of India's Climate Finance Taxonomy, and examine how far it can mobilise capital for the low-carbon transition without opening the door to greenwashing.",
+   "decode": {
+    "directive": "Define, explain the features, then examine its reach and limits",
+    "demands": [
+     "1. Meaning of a climate finance taxonomy",
+     "2. Key features of India's taxonomy",
+     "3. How far it can mobilise capital without greenwashing"
+    ],
+    "limiters": "India's framework of December 2026; mobilisation of resources, environment; hidden demand – credibility of the labels",
+    "skeleton": "Intro: definition → Body: (a) features (b) promise (c) limits and safeguards → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "A climate finance taxonomy is a common classification that tells investors which activities count as climate-aligned. In December 2026 the Department of Economic Affairs, Ministry of Finance, released the framework of India's Climate Finance Taxonomy after consulting on a May 2025 draft."
+    ],
+    [
+     "Key features",
+     "• Voluntary and evolving; it classifies activities but does not award funds or certify projects.\n• Two baskets, three categories: climate-supportive Tier 1 (avoids or removes emissions, or builds resilience), Tier 2 (cuts emission intensity on a disclosed pathway) and transition-supportive (efficiency gains where no viable low-emission option exists yet).\n• Adaptation first, and a 'do no significant harm' test.\n• Sectoral annexes for power, mobility, buildings, agriculture, water, steel and cement; lighter norms for MSMEs.\n• An Inter-Ministerial Committee under the Chief Economic Adviser oversees it."
+    ],
+    [
+     "How far it can mobilise capital",
+     "• A trusted label lowers search costs for banks, bond markets and foreign investors.\n• It includes hard-to-abate industry, which a strict 'green only' list would leave out.\n• The need is huge: NITI Aayog estimates $22.7 trillion for mitigation sectors by 2070."
+    ],
+    [
+     "Limits and safeguards",
+     "• Transition and Tier 2 labels can be stretched, inviting greenwashing.\n• Being voluntary, uptake may be slow.\n• Safeguards: independent verification of Tier 2 claims, public disclosure and regular review."
+    ],
+    [
+     "Conclusion",
+     "Backed by verification and disclosure, the taxonomy can steer capital to India's Net Zero 2070 goal while keeping development needs in view."
+    ]
+   ],
+   "check": [
+    "All three demands – meaning, features, reach and limits",
+    "Evidence: DEA, May 2025 draft, Tier 1, Tier 2, transition, DNSH, $22.7 trillion",
+    "Balanced view of greenwashing risk",
+    "Forward-looking conclusion"
+   ],
+   "word_count": 227,
+   "narr": {
+    "q": "छठा question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. What is a climate finance taxonomy? Explain the key features of India's Climate Finance Taxonomy, and examine how far it can mobilise capital for the low-carbon transition without opening the door to greenwashing.",
+    "decode": "इस question को decode करते हैं। पहले define करना है, फिर features explain करने हैं, और फिर examine करना है कि ये कितना capital जुटा सकती है, greenwashing के बिना। तीन demands हैं। Hidden demand है labels की credibility।",
+    "a": [
+     "Introduction में कहिए कि climate finance taxonomy एक common classification है, जो investors को बताती है कि कौन सी activities climate aligned मानी जाएँगी। दिसंबर दो हज़ार छब्बीस में Ministry of Finance के Department of Economic Affairs ने India की Climate Finance Taxonomy का framework जारी किया, मई दो हज़ार पच्चीस के draft पर consultation के बाद।",
+     "पहली sub heading, key features। ये voluntary है और समय के साथ बदलेगी, ये activities को classify करती है, लेकिन funds नहीं देती और projects को certify नहीं करती। दो baskets और तीन categories हैं, climate supportive Tier one, जो emissions टालती या हटाती है या resilience बनाती है, Tier two, जो disclosed pathway पर emission intensity घटाती है, और transition supportive, यानी efficiency gains जहाँ अभी कोई viable low emission option नहीं है। Adaptation first है, और do no significant harm का test। Power, mobility, buildings, agriculture, water, steel और cement के लिए sectoral annexes हैं, और MSMEs के लिए हल्के norms। Chief Economic Adviser के तहत एक Inter Ministerial Committee इसकी निगरानी करती है।",
+     "दूसरी sub heading, ये कितना capital जुटा सकती है। भरोसेमंद label से banks, bond markets और foreign investors की खोज की लागत घटती है। इसमें hard to abate industry भी शामिल है, जो सिर्फ़ green वाली सख़्त list में छूट जाती। और ज़रूरत बहुत बड़ी है, NITI Aayog के अनुमान से दो हज़ार सत्तर तक mitigation sectors के लिए बाईस point सात trillion dollar चाहिए।",
+     "तीसरी sub heading, सीमाएँ और safeguards। Transition और Tier two के labels को खींचा जा सकता है, जिससे greenwashing का ख़तरा है। Voluntary होने से अपनाने की रफ़्तार धीमी हो सकती है। Safeguards हैं, Tier two claims का independent verification, public disclosure और नियमित review।",
+     "Conclusion में कहिए कि verification और disclosure के साथ ये taxonomy, development की ज़रूरतों को ध्यान में रखते हुए, capital को India के Net Zero दो हज़ार सत्तर के लक्ष्य की ओर मोड़ सकती है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands, यानी meaning, features, और reach और limits, आईं या नहीं, DEA, मई दो हज़ार पच्चीस का draft, Tier one, Tier two, transition, DNSH और बाईस point सात trillion dollar जैसा evidence है या नहीं, greenwashing के ख़तरे पर balanced view है या नहीं, और conclusion आगे की सोच वाला है या नहीं।"
+   }
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "nitrogen",
+   "case": false,
+   "q": "The Haber–Bosch process made modern food security possible but left behind a costly nitrogen legacy. Examine this statement with reference to fertiliser use in India, and suggest measures to improve nitrogen-use efficiency.",
+   "decode": {
+    "directive": "Examine the statement – both sides with evidence – then suggest measures",
+    "demands": [
+     "1. How Haber–Bosch enabled food security",
+     "2. The nitrogen legacy in India",
+     "3. Measures for nitrogen-use efficiency"
+    ],
+    "limiters": "Fertiliser use in India; hidden demand – the price distortion behind overuse",
+    "skeleton": "Intro: the process → Body: (a) the gift (b) the legacy in India (c) measures → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Nitrogen makes up 78% of the air, but plants can use it only once it is fixed as ammonia or nitrate. The Haber–Bosch process, developed by Fritz Haber in 1909 and scaled up by Carl Bosch in 1913, makes ammonia from nitrogen and hydrogen at high temperature and pressure over an iron catalyst."
+    ],
+    [
+     "The gift",
+     "• Cheap nitrogen fertiliser lifted yields far beyond what biological fixation allowed.\n• Between 1900 and 2024 the world's people rose from 1.66 billion to 8.16 billion, and the urban share went from 16.2% to 57.6%.\n• In India, urea with high-yielding seeds and irrigation drove the Green Revolution."
+    ],
+    [
+     "The legacy in India",
+     "• Urea is priced far below phosphatic and potassic fertilisers, so farmers overuse it and soil nutrients go out of balance.\n• Use is heaviest in the rice–wheat belt of Punjab, Haryana and western Uttar Pradesh.\n• Losses cause soil acidity, nitrate in groundwater, eutrophication, nitrous oxide emissions and ammonia that forms PM2.5.\n• Imports of fertiliser and natural gas, and a heavy subsidy bill."
+    ],
+    [
+     "Measures",
+     "• The 4R approach – right source, rate, time and place – with Soil Health Cards.\n• Neem-coated urea, and PM-PRANAM incentives for States that cut chemical use.\n• Gradual price reform so all nutrients are priced in balance.\n• Pulses and legumes in rotation, organic manure and natural farming.\n• Precision tools and green ammonia under the National Green Hydrogen Mission."
+    ],
+    [
+     "Conclusion",
+     "The goal now is not more nitrogen but more crop per unit of nitrogen, so that food security and a healthy environment go together."
+    ]
+   ],
+   "check": [
+    "All three demands – gift, legacy, measures",
+    "Evidence: 1909, 1913, 78%, population and urban figures, rice–wheat belt",
+    "Price distortion explained",
+    "Practical measures and conclusion"
+   ],
+   "word_count": 252,
+   "narr": {
+    "q": "सातवाँ question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. The Haber–Bosch process made modern food security possible but left behind a costly nitrogen legacy. Examine this statement with reference to fertiliser use in India, and suggest measures to improve nitrogen-use efficiency.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी statement के दोनों पहलू evidence के साथ देखने हैं, फिर उपाय। तीन demands हैं, पहली, Haber Bosch ने food security कैसे दी, दूसरी, India में nitrogen की विरासत, और तीसरी, nitrogen use efficiency के उपाय। Hidden demand है overuse के पीछे की price distortion।",
+    "a": [
+     "Introduction में कहिए कि हवा का अठहत्तर percent हिस्सा nitrogen है, लेकिन पौधे इसे तभी ले पाते हैं जब ये ammonia या nitrate के रूप में fix हो। Haber Bosch process, जिसे Fritz Haber ने उन्नीस सौ नौ में बनाया और Carl Bosch ने उन्नीस सौ तेरह में बड़े पैमाने पर चलाया, iron catalyst पर ऊँचे temperature और pressure में nitrogen और hydrogen से ammonia बनाता है।",
+     "पहली sub heading, ये देन। सस्ते nitrogen fertiliser ने पैदावार को biological fixation की सीमा से बहुत आगे पहुँचाया। उन्नीस सौ से दो हज़ार चौबीस के बीच दुनिया की आबादी एक point छियासठ billion से आठ point सोलह billion हुई, और शहरी हिस्सा सोलह point दो percent से सत्तावन point छह percent। India में high yielding बीजों और सिंचाई के साथ urea ने Green Revolution को आगे बढ़ाया।",
+     "दूसरी sub heading, India में विरासत। Urea की क़ीमत phosphatic और potassic fertilisers से बहुत कम है, इसलिए किसान इसका ज़्यादा इस्तेमाल करते हैं और मिट्टी के nutrients का balance बिगड़ता है। सबसे ज़्यादा इस्तेमाल पंजाब, हरियाणा और पश्चिमी उत्तर प्रदेश की rice wheat belt में है। Losses से मिट्टी में acidity, groundwater में nitrate, eutrophication, nitrous oxide emissions और PM two point five बनाने वाली ammonia आती है। साथ में fertiliser और natural gas का import और भारी subsidy bill।",
+     "तीसरी sub heading, उपाय। चार R approach, यानी right source, rate, time और place, Soil Health Cards के साथ। Neem coated urea, और PM प्रणाम के तहत chemical इस्तेमाल घटाने वाले States को incentives। धीरे धीरे price reform, ताकि सभी nutrients की क़ीमत balance में हो। Rotation में दालें और legumes, organic manure और natural farming। और precision tools, साथ में National Green Hydrogen Mission के तहत green ammonia।",
+     "Conclusion में कहिए कि अब लक्ष्य ज़्यादा nitrogen नहीं, बल्कि nitrogen की हर unit से ज़्यादा फ़सल है, ताकि food security और स्वस्थ पर्यावरण साथ चलें।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands, यानी देन, विरासत और उपाय, आईं या नहीं, उन्नीस सौ नौ, उन्नीस सौ तेरह, अठहत्तर percent, आबादी और शहरी हिस्से के figures और rice wheat belt जैसा evidence है या नहीं, price distortion समझाई गई या नहीं, और उपाय और conclusion practical हैं या नहीं।"
+   }
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "shm",
+   "case": false,
+   "q": "Sensor-based structural health monitoring is being introduced on India's National Highways. Explain how it works, and how digital twins can take such monitoring from early warning to prediction.",
+   "decode": {
+    "directive": "Explain the working, then the role of digital twins",
+    "demands": [
+     "1. How highway structural health monitoring works",
+     "2. How digital twins move it from warning to prediction"
+    ],
+    "limiters": "Infrastructure – roads; science and technology in everyday life; hidden demand – reactive to predictive maintenance",
+    "skeleton": "Intro: reactive to predictive → Body: (a) working (b) digital twins → Conclusion with challenges"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Highway assets are usually repaired after they fail. The National Highways Authority of India's structural health monitoring aims to make maintenance preventive and predictive."
+    ],
+    [
+     "How it works",
+     "• Sensors on critical reinforced earth and reinforced soil walls at flyover approaches and high embankments: prism targets for 3D movement, tilt meters and crack meters.\n• IoT gateways send data to a round-the-clock cloud dashboard.\n• An early warning system with three levels – alert (green), action (amber) and critical (red) – sends SMS and e-mail alerts.\n• Rolled out in five zones within 90 days, then monitored for 24 months."
+    ],
+    [
+     "Role of digital twins",
+     "• A digital twin is a virtual copy kept in step with the real structure, unlike a static model or a one-way digital shadow.\n• Fed by the sensors, it can simulate loads, rain and settlement, forecast wear and test repairs before they are made."
+    ],
+    [
+     "Conclusion",
+     "Cost, data security and skilled staff are hurdles, but together these tools can make highways safer and extend their life."
+    ]
+   ],
+   "check": [
+    "Both demands – working and digital twins",
+    "Evidence: RE/RS walls, sensors, three alert levels, five zones, 90 days, 24 months",
+    "Distinction from model and shadow",
+    "Challenges in the conclusion"
+   ],
+   "word_count": 162,
+   "narr": {
+    "q": "आठवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. Sensor-based structural health monitoring is being introduced on India's National Highways. Explain how it works, and how digital twins can take such monitoring from early warning to prediction.",
+    "decode": "इस question को decode करते हैं। Directive है explain, यानी पहले working समझानी है, फिर digital twins की भूमिका। दो demands हैं, पहली, highway structural health monitoring कैसे काम करती है, और दूसरी, digital twins इसे warning से prediction तक कैसे ले जाते हैं। Hidden demand है reactive से predictive maintenance।",
+    "a": [
+     "Introduction में कहिए कि highway assets की मरम्मत आम तौर पर उनके fail होने के बाद होती है। National Highways Authority of India की structural health monitoring का मक़सद maintenance को preventive और predictive बनाना है।",
+     "पहली sub heading, ये कैसे काम करती है। Flyover approaches और ऊँचे embankments की critical reinforced earth और reinforced soil walls पर sensors लगते हैं, three D movement के लिए prism targets, tilt meters और crack meters। IoT gateways data को चौबीसों घंटे चलने वाले cloud dashboard तक भेजते हैं। तीन levels वाला early warning system है, alert यानी green, action यानी amber, और critical यानी red, जो SMS और e-mail alerts भेजता है। ये पाँच zones में नब्बे दिनों में लगेगा, फिर चौबीस महीने monitoring होगी।",
+     "दूसरी sub heading, digital twins की भूमिका। Digital twin असली structure की virtual copy है, जो उसके साथ लगातार sync रहती है, static model या one way digital shadow से अलग। Sensors के data से ये loads, बारिश और धँसाव का simulation कर सकता है, घिसाव का अनुमान लगा सकता है, और मरम्मत को करने से पहले test कर सकता है।",
+     "Conclusion में कहिए कि cost, data security और skilled staff चुनौतियाँ हैं, लेकिन ये tools मिलकर highways को ज़्यादा सुरक्षित बना सकते हैं और उनकी उम्र बढ़ा सकते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, working और digital twins, आईं या नहीं, RE और RS walls, sensors, तीन alert levels, पाँच zones, नब्बे दिन और चौबीस महीने जैसा evidence है या नहीं, model और shadow से फ़र्क़ बताया या नहीं, और conclusion में चुनौतियाँ हैं या नहीं।"
+   }
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "topic": "ethics",
+   "case": false,
+   "q": "When the giver, the implementer and the judge of a programme are the same, accountability becomes a formality. Explain with reference to conflict of interest in public and corporate life.",
+   "decode": {
+    "directive": "Explain the statement with examples from public and corporate life",
+    "demands": [
+     "1. Why combining these roles weakens accountability",
+     "2. Examples and safeguards from public and corporate life"
+    ],
+    "limiters": "Conflict of interest; probity; hidden demand – separation of roles as a safeguard",
+    "skeleton": "Intro: define conflict of interest → Body: (a) why accountability weakens (b) examples and safeguards → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "A conflict of interest arises when a personal or institutional interest can sway an official judgement. No one should be a judge in their own cause, a basic rule of natural justice."
+    ],
+    [
+     "Why accountability weakens",
+     "• Self-evaluation tends to report spending, not results.\n• Failures stay hidden, since the evaluator gains from good news.\n• Beneficiaries have no independent voice.\n• Public trust erodes even when intentions are good."
+    ],
+    [
+     "Examples and safeguards",
+     "• Corporate social responsibility: when a company's own foundation funds, runs and evaluates projects, independent impact audits and public outcome data restore credibility.\n• Public finance: the Comptroller and Auditor General, independent of the executive, audits spending, and Parliament's Public Accounts Committee examines the reports.\n• Judges and officials step aside from cases in which they have an interest."
+    ],
+    [
+     "Conclusion",
+     "Separating the roles of giver, doer and judge, with transparency, turns accountability from a ritual into a real check."
+    ]
+   ],
+   "check": [
+    "Both demands – the reason and the examples",
+    "Values: integrity, objectivity, transparency",
+    "Public and corporate examples",
+    "Crisp conclusion"
+   ],
+   "word_count": 145,
+   "narr": {
+    "q": "नौवाँ question, GS paper चार से, दस marks का, एक सौ पचास words. When the giver, the implementer and the judge of a programme are the same, accountability becomes a formality. Explain with reference to conflict of interest in public and corporate life.",
+    "decode": "इस question को decode करते हैं। Directive है explain, यानी public और corporate life के examples के साथ statement समझाना है। दो demands हैं, पहली, इन roles के एक होने से accountability कमज़ोर क्यों होती है, और दूसरी, examples और safeguards। Hidden demand है roles का अलगाव, एक safeguard के रूप में।",
+    "a": [
+     "Introduction में कहिए कि conflict of interest तब होता है जब कोई निजी या संस्थागत हित किसी official फ़ैसले को प्रभावित कर सकता है। कोई अपने ही मामले में judge न बने, ये natural justice का बुनियादी नियम है।",
+     "पहली sub heading, accountability कमज़ोर क्यों होती है। ख़ुद का evaluation ख़र्च दिखाता है, नतीजे नहीं। नाकामियाँ छिपी रहती हैं, क्योंकि evaluator को अच्छी ख़बर से फ़ायदा है। Beneficiaries की कोई independent आवाज़ नहीं होती। और नीयत अच्छी हो, तब भी public का भरोसा घटता है।",
+     "दूसरी sub heading, examples और safeguards। Corporate social responsibility में, जब company की अपनी foundation ही projects को fund करे, चलाए और evaluate करे, तो independent impact audits और public outcome data से credibility लौटती है। Public finance में Comptroller and Auditor General, executive से independent रहकर ख़र्च का audit करता है, और Parliament की Public Accounts Committee उन reports की जाँच करती है। और judges और officials उन cases से अलग हो जाते हैं जिनमें उनका हित हो।",
+     "Conclusion में कहिए कि देने वाले, करने वाले और परखने वाले के roles अलग करके, transparency के साथ, accountability को रस्म से असली जाँच में बदला जा सकता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, कारण और examples, आईं या नहीं, integrity, objectivity और transparency जैसी values हैं या नहीं, public और corporate दोनों examples हैं या नहीं, और conclusion crisp है या नहीं।"
+   }
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "topic": "ethics_case",
+   "case": true,
+   "q": "You are the Protector of Emigrants for a region that sends many workers to West Asia after years of failed rains. Checking complaints, you find that a registered recruiting agency has charged workers far more than the fee the law allows; most paid through loans against their small plots of land, and some sold their cattle. Forty of them are to fly next week to jobs on construction sites. Suspending the agency now would delay their jobs and swell their debts, and several workers plead with you to let them go. The agency's owner is close to an influential local leader, who calls to suggest you 'look into it after the workers leave'. Your senior advises you to avoid trouble, as the matter could reach the media and delay other approvals pending in your office.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate the options available to you and suggest the course of action you should take, with reasons.",
+   "decode": {
+    "directive": "Case study – (a) issues and stakeholders, (b) options and a reasoned course of action",
+    "demands": [
+     "(a) Ethical issues and stakeholders",
+     "(b) Options with merits and demerits, and the chosen course"
+    ],
+    "limiters": "Your role as Protector of Emigrants; workers' debts and jobs at stake; political pressure to delay action",
+    "skeleton": "Dilemma → (a) issues + stakeholders → options → chosen course → long-term measures → values"
+   },
+   "answer": [
+    [
+     "The dilemma",
+     "The law must be enforced against exploitation, but acting at once may hurt the very workers it protects, while political pressure urges delay."
+    ],
+    [
+     "(a) Ethical issues and stakeholders",
+     "• Rule of law versus short-term relief for the workers.\n• Integrity versus political pressure and a senior's advice.\n• The workers' dignity and freedom from debt bondage versus their immediate need for jobs.\n• Stakeholders: the workers and their families, the agency, the local leader, your senior, the foreign employers, the government and other jobseekers."
+    ],
+    [
+     "Options",
+     "• Wait until the workers leave: avoids hardship now, but rewards the illegal fee and yields to pressure.\n• Suspend the agency at once: firm, but strands the workers.\n• Act against the agency now while protecting the workers' departure: lawful and humane, though harder to manage."
+    ],
+    [
+     "Course of action",
+     "• Record statements and verify the fees; begin action against the agency under the emigration law.\n• Check each employment contract on the eMigrate portal and let genuine departures go ahead under supervision.\n• Order a refund of the excess fees and tie the agency's case to it.\n• Inform the senior in writing about the leader's call; link the workers to bank credit and insurance under the Pravasi Bharatiya Bima Yojana."
+    ],
+    [
+     "Long-term measures and values",
+     "• Published fee limits, a helpline for jobseekers and fair-recruitment clauses in labour agreements.\n• Values: integrity, courage, compassion and impartiality."
+    ]
+   ],
+   "check": [
+    "Both parts (a) and (b) answered",
+    "All stakeholders named",
+    "Options with merits and demerits",
+    "A lawful, humane and practical course of action with values"
+   ],
+   "word_count": 221,
+   "narr": {
+    "q": "दसवाँ question, GS paper चार से, case study, बीस marks का, दो सौ पचास words. You are the Protector of Emigrants for a region that sends many workers to West Asia after years of failed rains. Checking complaints, you find that a registered recruiting agency has charged workers far more than the fee the law allows; most paid through loans against their small plots of land, and some sold their cattle. Forty of them are to fly next week to jobs on construction sites. Suspending the agency now would delay their jobs and swell their debts, and several workers plead with you to let them go. The agency's owner is close to an influential local leader, who calls to suggest you 'look into it after the workers leave'. Your senior advises you to avoid trouble, as the matter could reach the media and delay other approvals pending in your office.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate the options available to you and suggest the course of action you should take, with reasons.",
+    "decode": "इस case को decode करते हैं। ये case study है, यानी part a में ethical issues और stakeholders, और part b में options तौलकर reasons के साथ course of action देना है। Limiters हैं, Protector of Emigrants के रूप में आपकी भूमिका, workers के क़र्ज़ और नौकरियाँ दाँव पर, और action टालने का political दबाव।",
+    "a": [
+     "पहले dilemma एक line में लिखिए। Exploitation के ख़िलाफ़ क़ानून लागू करना है, लेकिन तुरंत action उन्हीं workers को नुक़सान पहुँचा सकता है जिन्हें क़ानून बचाता है, और political दबाव टालने को कह रहा है।",
+     "Part a में ethical issues लिखिए। Rule of law बनाम workers के लिए फ़ौरी राहत। Integrity बनाम political दबाव और senior की सलाह। Workers की dignity और debt bondage से आज़ादी बनाम नौकरी की तुरंत ज़रूरत। फिर stakeholders, यानी workers और उनके परिवार, agency, local leader, आपके senior, विदेशी employers, सरकार और दूसरे jobseekers।",
+     "अब options। पहला, workers के जाने तक रुकना, अभी की तकलीफ़ टलती है, लेकिन illegal fee को इनाम मिलता है और दबाव के आगे झुकना होता है। दूसरा, agency को तुरंत suspend करना, सख़्त है, लेकिन workers अटक जाते हैं। तीसरा, workers का जाना सुरक्षित रखते हुए agency पर अभी action, ये lawful और humane है, भले सँभालना मुश्किल हो।",
+     "Course of action। बयान record कीजिए और fees की जाँच कीजिए, emigration law के तहत agency पर action शुरू कीजिए। हर employment contract को eMigrate portal पर check कीजिए और असली departures को निगरानी में होने दीजिए। ज़्यादा ली गई fees की वापसी का आदेश दीजिए और agency के case को उससे जोड़िए। Leader के call के बारे में senior को लिखित में बताइए, और workers को bank credit और प्रवासी भारतीय बीमा योजना के insurance से जोड़िए।",
+     "आख़िर में long term measures और values। Fee की सीमाएँ public हों, jobseekers के लिए helpline हो, और labour agreements में fair recruitment की शर्तें हों। Values हैं, integrity, courage, compassion और impartiality।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Part a और part b दोनों आए या नहीं, सभी stakeholders के नाम हैं या नहीं, options के merits और demerits हैं या नहीं, और values के साथ lawful, humane और practical course of action है या नहीं।"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "q": "Climate stress is increasingly turning labour migration into a household survival strategy in rural South Asia. Discuss, and examine how the out-migration of men reshapes the roles of the women who stay behind.",
+   "case": false,
+   "topic": "migration"
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "q": "How do native shrubs and grasses check desertification in hot arid regions? Explain with examples from the Thar Desert.",
+   "case": false,
+   "topic": "phog"
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "The Inter-State Council was meant to be a standing forum of cooperative federalism, yet it has met only rarely. Examine the reasons for its marginal role, and suggest how it can be made effective.",
+   "case": false,
+   "topic": "isc"
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "Transparency and a fair trial are both essential to the rule of law. How does the Right to Information Act, 2005 reconcile the two when the information sought relates to a criminal prosecution?",
+   "case": false,
+   "topic": "rti"
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "Why does India often find it difficult to bring back fugitive offenders from abroad? Suggest measures to improve the success of its extradition requests.",
+   "case": false,
+   "topic": "extradition"
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "What is a climate finance taxonomy? Explain the key features of India's Climate Finance Taxonomy, and examine how far it can mobilise capital for the low-carbon transition without opening the door to greenwashing.",
+   "case": false,
+   "topic": "taxonomy"
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "The Haber–Bosch process made modern food security possible but left behind a costly nitrogen legacy. Examine this statement with reference to fertiliser use in India, and suggest measures to improve nitrogen-use efficiency.",
+   "case": false,
+   "topic": "nitrogen"
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "Sensor-based structural health monitoring is being introduced on India's National Highways. Explain how it works, and how digital twins can take such monitoring from early warning to prediction.",
+   "case": false,
+   "topic": "shm"
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "q": "When the giver, the implementer and the judge of a programme are the same, accountability becomes a formality. Explain with reference to conflict of interest in public and corporate life.",
+   "case": false,
+   "topic": "ethics"
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "q": "You are the Protector of Emigrants for a region that sends many workers to West Asia after years of failed rains. Checking complaints, you find that a registered recruiting agency has charged workers far more than the fee the law allows; most paid through loans against their small plots of land, and some sold their cattle. Forty of them are to fly next week to jobs on construction sites. Suspending the agency now would delay their jobs and swell their debts, and several workers plead with you to let them go. The agency's owner is close to an influential local leader, who calls to suggest you 'look into it after the workers leave'. Your senior advises you to avoid trouble, as the matter could reach the media and delay other approvals pending in your office.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate the options available to you and suggest the course of action you should take, with reasons.",
+   "case": true,
+   "topic": "ethics_case"
+  }
+ ]
+}
