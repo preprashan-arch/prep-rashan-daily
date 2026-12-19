@@ -6753,13 +6753,14 @@
     "UPSC concept"
    ],
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "645aba48800ac26f8621056b27dd8aae",
-    "why": [
+    "why": [],
+    "checked": "2026-12-19T06:49+05:30",
+    "reviewed": "Clause-time estimate miss, verified 19 Dec 2026 06:5x IST: the clip starts in a 1.43 s source pause (2713.52-2714.95 s, A6 measure), voice begins 0.27 s after the cut; hearing the clip's first 6 s gives 'दसवाँ topic, Agriculture, fertiliser …' whole – the clause is complete, nothing cut.",
+    "fails_before": [
      "C4 span 1 starts inside a sentence (2714.7s, in \"दसवाँ topic,\")"
-    ],
-    "checked": "2026-12-19T06:46+05:30",
-    "checker": "simple"
+    ]
    }
   },
   {
