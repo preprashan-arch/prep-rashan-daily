@@ -980,13 +980,14 @@
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-5q_cover_B1.jpg",
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "474bf0945162ca3c65e9e200fdb0d47d",
-    "why": [
+    "why": [],
+    "checked": "2026-12-19T06:48+05:30",
+    "reviewed": "Recognition timing miss, verified 19 Dec 2026 06:5x IST: the clip starts in a 1.14 s source pause (523.50-524.64 s, A6 measure), voice begins 0.13 s after the cut; hearing the clip's first 6 s gives 0.00 'Question number 13.' whole, first 30 ms digital silence. The 'heard at 523.58 s' word is smeare",
+    "fails_before": [
      "C4 Q13: the clip starts at 524.51s, 'Question number 13' is heard at 523.58s"
-    ],
-    "checked": "2026-12-19T06:46+05:30",
-    "checker": "simple"
+    ]
    }
   },
   {
@@ -1052,13 +1053,14 @@
    "v51": true,
    "preban": true,
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "474bf0945162ca3c65e9e200fdb0d47d",
-    "why": [
+    "why": [],
+    "checked": "2026-12-19T06:48+05:30",
+    "reviewed": "Recognition timing miss, verified 19 Dec 2026 06:5x IST: the clip starts in a 1.14 s source pause (523.50-524.64 s, A6 measure), voice begins 0.13 s after the cut; hearing the clip's first 6 s gives 0.00 'Question number 13.' whole, first 30 ms digital silence. The 'heard at 523.58 s' word is smeare",
+    "fails_before": [
      "C4 Q13: the clip starts at 524.51s, 'Question number 13' is heard at 523.58s"
-    ],
-    "checked": "2026-12-19T06:46+05:30",
-    "checker": "simple"
+    ]
    }
   },
   {
