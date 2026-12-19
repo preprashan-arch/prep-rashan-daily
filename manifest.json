@@ -43,11 +43,11 @@
    "q_spans": [
     [
      0.03,
-     34.19
+     35.29
     ],
     [
      34.19,
-     75.99
+     76.7
     ],
     [
      75.99,
@@ -63,23 +63,14 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/set_1912_1q_Q7-Q9_in_S_V_B1.mp4"
      ],
-     "md5": "edb27a91d745e77d8a1c737361de6d96",
-     "size": 5790305,
+     "md5": "668d7cc0796bce8e3e17e0a301c262aa",
+     "size": 5791780,
      "name": "set_1912_1q_Q7-Q9_in_S_V_B1.mp4"
     }
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-1q_cover_B1.jpg",
-   "preban": true,
-   "sync": {
-    "result": "FAIL",
-    "md5": "edb27a91d745e77d8a1c737361de6d96",
-    "why": [
-     "A6 question 2/3 join inside the sound (338.49s) – no pause there"
-    ],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "preban": true
   },
   {
    "platform": "facebook",
@@ -116,11 +107,11 @@
    "q_spans": [
     [
      0.03,
-     34.19
+     35.29
     ],
     [
      34.19,
-     75.99
+     76.7
     ],
     [
      75.99,
@@ -136,22 +127,13 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/set_1912_1q_Q7-Q9_in_S_V_B1.mp4"
      ],
-     "md5": "edb27a91d745e77d8a1c737361de6d96",
-     "size": 5790305,
+     "md5": "668d7cc0796bce8e3e17e0a301c262aa",
+     "size": 5791780,
      "name": "set_1912_1q_Q7-Q9_in_S_V_B1.mp4"
     }
    ],
    "v51": true,
-   "preban": true,
-   "sync": {
-    "result": "FAIL",
-    "md5": "edb27a91d745e77d8a1c737361de6d96",
-    "why": [
-     "A6 question 2/3 join inside the sound (338.49s) – no pause there"
-    ],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "preban": true
   },
   {
    "day": 1,
@@ -247,10 +229,10 @@
    "media": [
     "set_1912_2q_Q28-Q30_in_S_V_B1.mp4"
    ],
-   "length": 145.9,
+   "length": 146.8,
    "clip_at": [
     1200.33,
-    1342.7
+    1343.62
    ],
    "kind": "clip",
    "tag": "pair",
@@ -274,15 +256,15 @@
    "q_spans": [
     [
      0.03,
-     40.37
+     39.71
     ],
     [
      40.37,
-     83.36
+     82.62
     ],
     [
      83.36,
-     142.37
+     143.29
     ]
    ],
    "day": 1,
@@ -294,23 +276,14 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/set_1912_2q_Q28-Q30_in_S_V_B1.mp4"
      ],
-     "md5": "fa73ce1071f079e74df186dc280b7ade",
-     "size": 6167938,
+     "md5": "6d996d7c013fa640c44970056632fa15",
+     "size": 6226923,
      "name": "set_1912_2q_Q28-Q30_in_S_V_B1.mp4"
     }
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-2q_cover_B1.jpg",
-   "preban": true,
-   "sync": {
-    "result": "FAIL",
-    "md5": "fa73ce1071f079e74df186dc280b7ade",
-    "why": [
-     "A6 span 1 ends inside the sound (1342.70s) – no pause there"
-    ],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "preban": true
   },
   {
    "platform": "facebook",
@@ -320,10 +293,10 @@
    "media": [
     "set_1912_2q_Q28-Q30_in_S_V_B1.mp4"
    ],
-   "length": 145.9,
+   "length": 146.8,
    "clip_at": [
     1200.33,
-    1342.7
+    1343.62
    ],
    "kind": "clip",
    "tag": "pair",
@@ -347,15 +320,15 @@
    "q_spans": [
     [
      0.03,
-     40.37
+     39.71
     ],
     [
      40.37,
-     83.36
+     82.62
     ],
     [
      83.36,
-     142.37
+     143.29
     ]
    ],
    "day": 1,
@@ -367,22 +340,13 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/set_1912_2q_Q28-Q30_in_S_V_B1.mp4"
      ],
-     "md5": "fa73ce1071f079e74df186dc280b7ade",
-     "size": 6167938,
+     "md5": "6d996d7c013fa640c44970056632fa15",
+     "size": 6226923,
      "name": "set_1912_2q_Q28-Q30_in_S_V_B1.mp4"
     }
    ],
    "v51": true,
-   "preban": true,
-   "sync": {
-    "result": "FAIL",
-    "md5": "fa73ce1071f079e74df186dc280b7ade",
-    "why": [
-     "A6 span 1 ends inside the sound (1342.70s) – no pause there"
-    ],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "preban": true
   },
   {
    "day": 1,
@@ -505,11 +469,11 @@
    "q_spans": [
     [
      0.05,
-     39.77
+     39.11
     ],
     [
      39.77,
-     82.93
+     82.22
     ],
     [
      82.93,
@@ -525,21 +489,14 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/set_1912_3q_Q10-Q12_in_S_V_B1.mp4"
      ],
-     "md5": "9fc8a7c1e2c07f477e3544618f0664d6",
-     "size": 5477545,
+     "md5": "cace5e4ea90c9b550efd00343b3e8a3b",
+     "size": 5479346,
      "name": "set_1912_3q_Q10-Q12_in_S_V_B1.mp4"
     }
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-3q_cover_B1.jpg",
-   "preban": true,
-   "sync": {
-    "result": "PASS",
-    "md5": "9fc8a7c1e2c07f477e3544618f0664d6",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "preban": true
   },
   {
    "platform": "facebook",
@@ -576,11 +533,11 @@
    "q_spans": [
     [
      0.05,
-     39.77
+     39.11
     ],
     [
      39.77,
-     82.93
+     82.22
     ],
     [
      82.93,
@@ -596,20 +553,13 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/set_1912_3q_Q10-Q12_in_S_V_B1.mp4"
      ],
-     "md5": "9fc8a7c1e2c07f477e3544618f0664d6",
-     "size": 5477545,
+     "md5": "cace5e4ea90c9b550efd00343b3e8a3b",
+     "size": 5479346,
      "name": "set_1912_3q_Q10-Q12_in_S_V_B1.mp4"
     }
    ],
    "v51": true,
-   "preban": true,
-   "sync": {
-    "result": "PASS",
-    "md5": "9fc8a7c1e2c07f477e3544618f0664d6",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "preban": true
   },
   {
    "day": 1,
@@ -732,11 +682,11 @@
    "q_spans": [
     [
      0.03,
-     34.28
+     33.63
     ],
     [
      34.28,
-     77.55
+     76.84
     ],
     [
      77.55,
@@ -752,21 +702,14 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/set_1912_4q_Q52-Q54_in_S_V_B1.mp4"
      ],
-     "md5": "645800ee323efa0b5f4be9e862fb6b68",
-     "size": 5016014,
+     "md5": "e9df276aca861a8142f54d8edbab73a8",
+     "size": 5010665,
      "name": "set_1912_4q_Q52-Q54_in_S_V_B1.mp4"
     }
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-4q_cover_B1.jpg",
-   "preban": true,
-   "sync": {
-    "result": "PASS",
-    "md5": "645800ee323efa0b5f4be9e862fb6b68",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "preban": true
   },
   {
    "platform": "facebook",
@@ -803,11 +746,11 @@
    "q_spans": [
     [
      0.03,
-     34.28
+     33.63
     ],
     [
      34.28,
-     77.55
+     76.84
     ],
     [
      77.55,
@@ -823,20 +766,13 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/set_1912_4q_Q52-Q54_in_S_V_B1.mp4"
      ],
-     "md5": "645800ee323efa0b5f4be9e862fb6b68",
-     "size": 5016014,
+     "md5": "e9df276aca861a8142f54d8edbab73a8",
+     "size": 5010665,
      "name": "set_1912_4q_Q52-Q54_in_S_V_B1.mp4"
     }
    ],
    "v51": true,
-   "preban": true,
-   "sync": {
-    "result": "PASS",
-    "md5": "645800ee323efa0b5f4be9e862fb6b68",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "preban": true
   },
   {
    "day": 1,
@@ -959,11 +895,11 @@
    "q_spans": [
     [
      0.03,
-     42.21
+     41.46
     ],
     [
      42.21,
-     79.61
+     80.53
     ],
     [
      79.61,
@@ -979,24 +915,14 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/set_1912_5q_Q13-Q15_in_S_V_B1.mp4"
      ],
-     "md5": "8efe546917601a5cb9608e09064b8e21",
-     "size": 5487790,
+     "md5": "474bf0945162ca3c65e9e200fdb0d47d",
+     "size": 5481201,
      "name": "set_1912_5q_Q13-Q15_in_S_V_B1.mp4"
     }
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-5q_cover_B1.jpg",
-   "preban": true,
-   "sync": {
-    "result": "FAIL",
-    "md5": "8efe546917601a5cb9608e09064b8e21",
-    "why": [
-     "A6 question 2/3 join 0.02s before the voice (604.12s) – the 30-ms fade-in reaches the voice",
-     "C4 Q13: the clip starts at 524.51s, 'Question number 13' is heard at 523.58s"
-    ],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "preban": true
   },
   {
    "platform": "facebook",
@@ -1033,11 +959,11 @@
    "q_spans": [
     [
      0.03,
-     42.21
+     41.46
     ],
     [
      42.21,
-     79.61
+     80.53
     ],
     [
      79.61,
@@ -1053,23 +979,13 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/set_1912_5q_Q13-Q15_in_S_V_B1.mp4"
      ],
-     "md5": "8efe546917601a5cb9608e09064b8e21",
-     "size": 5487790,
+     "md5": "474bf0945162ca3c65e9e200fdb0d47d",
+     "size": 5481201,
      "name": "set_1912_5q_Q13-Q15_in_S_V_B1.mp4"
     }
    ],
    "v51": true,
-   "preban": true,
-   "sync": {
-    "result": "FAIL",
-    "md5": "8efe546917601a5cb9608e09064b8e21",
-    "why": [
-     "A6 question 2/3 join 0.02s before the voice (604.12s) – the 30-ms fade-in reaches the voice",
-     "C4 Q13: the clip starts at 524.51s, 'Question number 13' is heard at 523.58s"
-    ],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "preban": true
   },
   {
    "day": 1,
@@ -1192,11 +1108,11 @@
    "q_spans": [
     [
      0.03,
-     43.98
+     43.34
     ],
     [
      43.98,
-     77.21
+     76.54
     ],
     [
      77.21,
@@ -1212,21 +1128,14 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/set_1912_6q_Q4-Q6_in_S_V_B1.mp4"
      ],
-     "md5": "d133fa7124eff802fa63f2218712966c",
-     "size": 4986312,
+     "md5": "7c4eb62f86db220d09f77ab965f58fbf",
+     "size": 4987565,
      "name": "set_1912_6q_Q4-Q6_in_S_V_B1.mp4"
     }
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-6q_cover_B1.jpg",
-   "preban": true,
-   "sync": {
-    "result": "PASS",
-    "md5": "d133fa7124eff802fa63f2218712966c",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "preban": true
   },
   {
    "platform": "facebook",
@@ -1263,11 +1172,11 @@
    "q_spans": [
     [
      0.03,
-     43.98
+     43.34
     ],
     [
      43.98,
-     77.21
+     76.54
     ],
     [
      77.21,
@@ -1283,20 +1192,13 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/set_1912_6q_Q4-Q6_in_S_V_B1.mp4"
      ],
-     "md5": "d133fa7124eff802fa63f2218712966c",
-     "size": 4986312,
+     "md5": "7c4eb62f86db220d09f77ab965f58fbf",
+     "size": 4987565,
      "name": "set_1912_6q_Q4-Q6_in_S_V_B1.mp4"
     }
    ],
    "v51": true,
-   "preban": true,
-   "sync": {
-    "result": "PASS",
-    "md5": "d133fa7124eff802fa63f2218712966c",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "preban": true
   },
   {
    "day": 1,
@@ -1419,11 +1321,11 @@
    "q_spans": [
     [
      0.03,
-     35.01
+     34.32
     ],
     [
      35.01,
-     69.94
+     69.25
     ],
     [
      69.94,
@@ -1439,23 +1341,14 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/set_1912_7q_Q1-Q3_in_S_V_B1.mp4"
      ],
-     "md5": "d24a85988d4fbced255802bc785cd7ab",
-     "size": 4647384,
+     "md5": "6ba67de66cb553dabdf6feb2e78f36b2",
+     "size": 4649635,
      "name": "set_1912_7q_Q1-Q3_in_S_V_B1.mp4"
     }
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-7q_cover_B1.jpg",
-   "preban": true,
-   "sync": {
-    "result": "FAIL",
-    "md5": "d24a85988d4fbced255802bc785cd7ab",
-    "why": [
-     "C4 Q1: the clip starts at 31.83s, 'Question number 1' is heard at 31.44s"
-    ],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "preban": true
   },
   {
    "platform": "facebook",
@@ -1492,11 +1385,11 @@
    "q_spans": [
     [
      0.03,
-     35.01
+     34.32
     ],
     [
      35.01,
-     69.94
+     69.25
     ],
     [
      69.94,
@@ -1512,22 +1405,13 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/set_1912_7q_Q1-Q3_in_S_V_B1.mp4"
      ],
-     "md5": "d24a85988d4fbced255802bc785cd7ab",
-     "size": 4647384,
+     "md5": "6ba67de66cb553dabdf6feb2e78f36b2",
+     "size": 4649635,
      "name": "set_1912_7q_Q1-Q3_in_S_V_B1.mp4"
     }
    ],
    "v51": true,
-   "preban": true,
-   "sync": {
-    "result": "FAIL",
-    "md5": "d24a85988d4fbced255802bc785cd7ab",
-    "why": [
-     "C4 Q1: the clip starts at 31.83s, 'Question number 1' is heard at 31.44s"
-    ],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "preban": true
   },
   {
    "day": 1,
@@ -1650,11 +1534,11 @@
    "q_spans": [
     [
      0.02,
-     44.11
+     43.47
     ],
     [
      44.11,
-     89.19
+     88.5
     ],
     [
      89.19,
@@ -1670,21 +1554,14 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/set_1912_8q_Q25-Q27_in_S_V_B1.mp4"
      ],
-     "md5": "8b0f215a58e8a9a432ab4ff2952362f1",
-     "size": 6396064,
+     "md5": "d8210207e342e6546a05a8cf743b12fe",
+     "size": 6396062,
      "name": "set_1912_8q_Q25-Q27_in_S_V_B1.mp4"
     }
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-8q_cover_B1.jpg",
-   "preban": true,
-   "sync": {
-    "result": "PASS",
-    "md5": "8b0f215a58e8a9a432ab4ff2952362f1",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "preban": true
   },
   {
    "platform": "facebook",
@@ -1721,11 +1598,11 @@
    "q_spans": [
     [
      0.02,
-     44.11
+     43.47
     ],
     [
      44.11,
-     89.19
+     88.5
     ],
     [
      89.19,
@@ -1741,20 +1618,13 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/set_1912_8q_Q25-Q27_in_S_V_B1.mp4"
      ],
-     "md5": "8b0f215a58e8a9a432ab4ff2952362f1",
-     "size": 6396064,
+     "md5": "d8210207e342e6546a05a8cf743b12fe",
+     "size": 6396062,
      "name": "set_1912_8q_Q25-Q27_in_S_V_B1.mp4"
     }
    ],
    "v51": true,
-   "preban": true,
-   "sync": {
-    "result": "PASS",
-    "md5": "8b0f215a58e8a9a432ab4ff2952362f1",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "preban": true
   },
   {
    "day": 1,
@@ -3585,11 +3455,11 @@
    "q_spans": [
     [
      0.03,
-     34.19
+     35.29
     ],
     [
      34.19,
-     75.99
+     76.7
     ],
     [
      75.99,
@@ -3604,8 +3474,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-1q_yt_B1.mp4"
      ],
-     "md5": "bc965f95db140e1d4dfb9773e492d963",
-     "size": 5802915,
+     "md5": "f950cc86aa15879c20b03cebf4cd4237",
+     "size": 5804024,
      "name": "pa1912-in-1q_yt_B1.mp4"
     }
    ],
@@ -3626,16 +3496,7 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true,
-   "sync": {
-    "result": "FAIL",
-    "md5": "bc965f95db140e1d4dfb9773e492d963",
-    "why": [
-     "A6 question 2/3 join inside the sound (338.49s) – no pause there"
-    ],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "preban": true
   },
   {
    "platform": "youtube",
@@ -3687,10 +3548,10 @@
    "media": [
     "pa1912-in-2q_yt_B1.mp4"
    ],
-   "length": 145.9,
+   "length": 146.8,
    "clip_at": [
     1200.33,
-    1342.7
+    1343.62
    ],
    "kind": "clip",
    "tag": "pair",
@@ -3714,15 +3575,15 @@
    "q_spans": [
     [
      0.03,
-     40.37
+     39.71
     ],
     [
      40.37,
-     83.36
+     82.62
     ],
     [
      83.36,
-     142.37
+     143.29
     ]
    ],
    "day": 1,
@@ -3733,8 +3594,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-2q_yt_B1.mp4"
      ],
-     "md5": "77c65bbe12d0442b268ef43e51023785",
-     "size": 6182435,
+     "md5": "e7f111b01881783b7fca9c14a5e5d2dd",
+     "size": 6237700,
      "name": "pa1912-in-2q_yt_B1.mp4"
     }
    ],
@@ -3755,16 +3616,7 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true,
-   "sync": {
-    "result": "FAIL",
-    "md5": "77c65bbe12d0442b268ef43e51023785",
-    "why": [
-     "A6 span 1 ends inside the sound (1342.70s) – no pause there"
-    ],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "preban": true
   },
   {
    "platform": "youtube",
@@ -3843,11 +3695,11 @@
    "q_spans": [
     [
      0.05,
-     39.77
+     39.11
     ],
     [
      39.77,
-     82.93
+     82.22
     ],
     [
      82.93,
@@ -3862,8 +3714,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-3q_yt_B1.mp4"
      ],
-     "md5": "253c48dee258602374e61a4fa19a9c52",
-     "size": 5487047,
+     "md5": "730ba619e9b0dc37e91aa254c91bfd5b",
+     "size": 5488994,
      "name": "pa1912-in-3q_yt_B1.mp4"
     }
    ],
@@ -3884,14 +3736,7 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true,
-   "sync": {
-    "result": "PASS",
-    "md5": "253c48dee258602374e61a4fa19a9c52",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "preban": true
   },
   {
    "platform": "youtube",
@@ -3970,11 +3815,11 @@
    "q_spans": [
     [
      0.03,
-     34.28
+     33.63
     ],
     [
      34.28,
-     77.55
+     76.84
     ],
     [
      77.55,
@@ -3989,8 +3834,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-4q_yt_B1.mp4"
      ],
-     "md5": "75211153f3669c317dc60f5416c187a4",
-     "size": 5023224,
+     "md5": "c8ca24649939aca0f8ff01657d1765d5",
+     "size": 5017961,
      "name": "pa1912-in-4q_yt_B1.mp4"
     }
    ],
@@ -4011,14 +3856,7 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true,
-   "sync": {
-    "result": "PASS",
-    "md5": "75211153f3669c317dc60f5416c187a4",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "preban": true
   },
   {
    "platform": "youtube",
@@ -4097,11 +3935,11 @@
    "q_spans": [
     [
      0.03,
-     42.21
+     41.46
     ],
     [
      42.21,
-     79.61
+     80.53
     ],
     [
      79.61,
@@ -4116,8 +3954,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-5q_yt_B1.mp4"
      ],
-     "md5": "8357a2b3f0c30b776d21ceb84fc95713",
-     "size": 5499478,
+     "md5": "1a4bce516d2059ac796936afefdee4bb",
+     "size": 5492651,
      "name": "pa1912-in-5q_yt_B1.mp4"
     }
    ],
@@ -4138,17 +3976,7 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true,
-   "sync": {
-    "result": "FAIL",
-    "md5": "8357a2b3f0c30b776d21ceb84fc95713",
-    "why": [
-     "A6 question 2/3 join 0.02s before the voice (604.12s) – the 30-ms fade-in reaches the voice",
-     "C4 Q13: the clip starts at 524.51s, 'Question number 13' is heard at 523.58s"
-    ],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "preban": true
   },
   {
    "platform": "youtube",
@@ -4227,11 +4055,11 @@
    "q_spans": [
     [
      0.03,
-     43.98
+     43.34
     ],
     [
      43.98,
-     77.21
+     76.54
     ],
     [
      77.21,
@@ -4246,8 +4074,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-6q_yt_B1.mp4"
      ],
-     "md5": "3f941011e0a5b4cd91e49694a4d660eb",
-     "size": 4990277,
+     "md5": "6c26f2f0e19bb5867dc87ee163f9b0e8",
+     "size": 4991696,
      "name": "pa1912-in-6q_yt_B1.mp4"
     }
    ],
@@ -4268,14 +4096,7 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true,
-   "sync": {
-    "result": "PASS",
-    "md5": "3f941011e0a5b4cd91e49694a4d660eb",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "preban": true
   },
   {
    "platform": "youtube",
@@ -4354,11 +4175,11 @@
    "q_spans": [
     [
      0.03,
-     35.01
+     34.32
     ],
     [
      35.01,
-     69.94
+     69.25
     ],
     [
      69.94,
@@ -4373,8 +4194,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-7q_yt_B1.mp4"
      ],
-     "md5": "27a3959d376578f72489a842026a1e22",
-     "size": 4659226,
+     "md5": "ed7578c06afa44488f4a5d34ba08586d",
+     "size": 4661653,
      "name": "pa1912-in-7q_yt_B1.mp4"
     }
    ],
@@ -4395,16 +4216,7 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true,
-   "sync": {
-    "result": "FAIL",
-    "md5": "27a3959d376578f72489a842026a1e22",
-    "why": [
-     "C4 Q1: the clip starts at 31.83s, 'Question number 1' is heard at 31.44s"
-    ],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "preban": true
   },
   {
    "platform": "youtube",
@@ -4483,11 +4295,11 @@
    "q_spans": [
     [
      0.02,
-     44.11
+     43.47
     ],
     [
      44.11,
-     89.19
+     88.5
     ],
     [
      89.19,
@@ -4502,8 +4314,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-8q_yt_B1.mp4"
      ],
-     "md5": "d8fd5d875bd470da261ea70880e213cb",
-     "size": 6405728,
+     "md5": "325b12ea98464dc3d05799257d0cac15",
+     "size": 6405422,
      "name": "pa1912-in-8q_yt_B1.mp4"
     }
    ],
@@ -4524,14 +4336,7 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true,
-   "sync": {
-    "result": "PASS",
-    "md5": "d8fd5d875bd470da261ea70880e213cb",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "preban": true
   },
   {
    "platform": "youtube",
@@ -5659,19 +5464,19 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 7,
-   "length": 72.2,
+   "length": 72.0,
    "clip_at": [
     [
      450.86,
-     471.08
+     471.07
     ],
     [
      519.4,
-     544.5
+     544.38
     ],
     [
      611.9,
-     635.23
+     635.14
     ]
    ],
    "media": [
@@ -5682,22 +5487,15 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-1a_B1.mp4"
      ],
-     "md5": "fe389433afc91bf00cc95f336f16d76b",
-     "size": 2641519,
+     "md5": "b6a077fcbf8c7a2b0d2158d6a90041b2",
+     "size": 2602506,
      "name": "pa1912-in-1a_B1.mp4"
     }
    ],
    "cover": "pa1912-in-1a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-1a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: Migration in a changing world\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Migration in a changing world | 18 December 2026\nThe questions went live at 6 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 7:30 AM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS1",
-   "answer": "✅ The Concept: (b) Families adapt to climate with remittances while still repaying loans taken to migrate\n🎯 The UPSC Prep-Check: (a) I and III only\n🏆 The UPSC Expert: (c) I and II only",
-   "sync": {
-    "result": "PASS",
-    "md5": "fe389433afc91bf00cc95f336f16d76b",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "answer": "✅ The Concept: (b) Families adapt to climate with remittances while still repaying loans taken to migrate\n🎯 The UPSC Prep-Check: (a) I and III only\n🏆 The UPSC Expert: (c) I and II only"
   },
   {
    "platform": "instagram",
@@ -5726,12 +5524,12 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 7.5,
-   "length": 173.2,
+   "length": 129.1,
    "page": 7,
    "summary": "Inference I follows – 61.2% of workers produce only 23.1% of output. Inference II follows – remittances over a quarter of GDP show a heavy reliance on earnings abroad.",
    "clip_at": [
     578.98,
-    740.66
+    696.53
    ],
    "media": [
     "pa1912-in-1c_B1.mp4"
@@ -5741,24 +5539,15 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-1c_B1.mp4"
      ],
-     "md5": "dae494bee3e2b1ed0197c9ccd64ee81d",
-     "size": 6546169,
+     "md5": "2db2133b58ba21c77d356d4f976aa110",
+     "size": 4927179,
      "name": "pa1912-in-1c_B1.mp4"
     }
    ],
    "cover": "pa1912-in-1c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-1c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: International Migrants Day\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – International Migrants Day | 18 December 2026\nThe concept behind the 6 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 7.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS1",
-   "next_tag": "Next Question Tests your Knowledge on Nitrogen fixation and Haber–Bosch at 8 AM",
-   "sync": {
-    "result": "FAIL",
-    "md5": "dae494bee3e2b1ed0197c9ccd64ee81d",
-    "why": [
-     "A6 span 1 ends inside the sound (740.66s) – no pause there"
-    ],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "next_tag": "Next Question Tests your Knowledge on Nitrogen fixation and Haber–Bosch at 8 AM"
   },
   {
    "platform": "facebook",
@@ -5795,11 +5584,11 @@
    "q_spans": [
     [
      0.03,
-     34.19
+     35.29
     ],
     [
      34.19,
-     75.99
+     76.7
     ],
     [
      75.99,
@@ -5852,19 +5641,19 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 7,
-   "length": 72.2,
+   "length": 72.0,
    "clip_at": [
     [
      450.86,
-     471.08
+     471.07
     ],
     [
      519.4,
-     544.5
+     544.38
     ],
     [
      611.9,
-     635.23
+     635.14
     ]
    ],
    "media": [
@@ -5875,21 +5664,14 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-1a_B1.mp4"
      ],
-     "md5": "fe389433afc91bf00cc95f336f16d76b",
-     "size": 2641519,
+     "md5": "b6a077fcbf8c7a2b0d2158d6a90041b2",
+     "size": 2602506,
      "name": "pa1912-in-1a_B1.mp4"
     }
    ],
    "caption": "✅ GS-I MCQ answers explained – all 3 levels: Migration in a changing world\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Migration in a changing world | 18 December 2026\nThe questions went live at 6 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 7:30 AM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (b) Families adapt to climate with remittances while still repaying loans taken to migrate\n🎯 The UPSC Prep-Check: (a) I and III only\n🏆 The UPSC Expert: (c) I and II only",
-   "title": "GS-I | MCQs Explained (3 levels) – Migration in a changing world | 18 December 2026",
-   "sync": {
-    "result": "PASS",
-    "md5": "fe389433afc91bf00cc95f336f16d76b",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "title": "GS-I | MCQs Explained (3 levels) – Migration in a changing world | 18 December 2026"
   },
   {
    "platform": "facebook",
@@ -5918,12 +5700,12 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 7.5,
-   "length": 173.2,
+   "length": 129.1,
    "page": 7,
    "summary": "Inference I follows – 61.2% of workers produce only 23.1% of output. Inference II follows – remittances over a quarter of GDP show a heavy reliance on earnings abroad.",
    "clip_at": [
     578.98,
-    740.66
+    696.53
    ],
    "media": [
     "pa1912-in-1c_B1.mp4"
@@ -5933,23 +5715,14 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-1c_B1.mp4"
      ],
-     "md5": "dae494bee3e2b1ed0197c9ccd64ee81d",
-     "size": 6546169,
+     "md5": "2db2133b58ba21c77d356d4f976aa110",
+     "size": 4927179,
      "name": "pa1912-in-1c_B1.mp4"
     }
    ],
    "caption": "💡 The concept behind the GS-I MCQ: International Migrants Day\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – International Migrants Day | 18 December 2026\nThe concept behind the 6 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 7.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Nitrogen fixation and Haber–Bosch at 8 AM",
-   "title": "GS-I | Concept – International Migrants Day | 18 December 2026",
-   "sync": {
-    "result": "FAIL",
-    "md5": "dae494bee3e2b1ed0197c9ccd64ee81d",
-    "why": [
-     "A6 span 1 ends inside the sound (740.66s) – no pause there"
-    ],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "title": "GS-I | Concept – International Migrants Day | 18 December 2026"
   },
   {
    "kind": "photo",
@@ -6066,19 +5839,19 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 7,
-   "length": 72.2,
+   "length": 72.0,
    "clip_at": [
     [
      450.86,
-     471.08
+     471.07
     ],
     [
      519.4,
-     544.5
+     544.38
     ],
     [
      611.9,
-     635.23
+     635.14
     ]
    ],
    "media": [
@@ -6089,8 +5862,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-1a_yt_B1_916.mp4"
      ],
-     "md5": "6fc07354077264f05ce384461455da1a",
-     "size": 2802400,
+     "md5": "36db8bd05eb0079dc7e7470f6379cd54",
+     "size": 2757725,
      "name": "pa1912-in-1a_yt_B1_916.mp4"
     }
    ],
@@ -6115,14 +5888,7 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ],
-   "sync": {
-    "result": "PASS",
-    "md5": "6fc07354077264f05ce384461455da1a",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   ]
   },
   {
    "platform": "youtube",
@@ -6151,12 +5917,12 @@
    "tag": "concept",
    "deck": "ppt",
    "slot": 7.5,
-   "length": 173.2,
+   "length": 129.1,
    "page": 7,
    "summary": "Inference I follows – 61.2% of workers produce only 23.1% of output. Inference II follows – remittances over a quarter of GDP show a heavy reliance on earnings abroad.",
    "clip_at": [
     578.98,
-    740.66
+    696.53
    ],
    "media": [
     "pa1912-in-1c_yt_B1_916.mp4"
@@ -6166,8 +5932,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-1c_yt_B1_916.mp4"
      ],
-     "md5": "cc8bbccc5ea1425199dbf627c3c026a4",
-     "size": 6858354,
+     "md5": "a8fad22599c35ed281db85441a847750",
+     "size": 5178550,
      "name": "pa1912-in-1c_yt_B1_916.mp4"
     }
    ],
@@ -6192,16 +5958,7 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ],
-   "sync": {
-    "result": "FAIL",
-    "md5": "cc8bbccc5ea1425199dbf627c3c026a4",
-    "why": [
-     "A6 span 1 ends inside the sound (740.66s) – no pause there"
-    ],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   ]
   },
   {
    "platform": "instagram",
@@ -6231,19 +5988,19 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 9,
-   "length": 53.7,
+   "length": 53.6,
    "clip_at": [
     [
      1955.11,
-     1969.85
+     1969.83
     ],
     [
      2022.73,
-     2040.8
+     2040.79
     ],
     [
      2109.44,
-     2126.76
+     2126.67
     ]
    ],
    "media": [
@@ -6254,22 +6011,15 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-2a_B1.mp4"
      ],
-     "md5": "d79e2380d28736f14e644d277808eb2f",
-     "size": 1882253,
+     "md5": "9bbe463bb5302286f44730bb9d8c5459",
+     "size": 1859663,
      "name": "pa1912-in-2a_B1.mp4"
     }
    ],
    "cover": "pa1912-in-2a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-2a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-III MCQ answers explained – all 3 levels: Nitrogen fixation and Haber–Bosch\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – Nitrogen fixation and Haber–Bosch | 18 December 2026\nThe questions went live at 8 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 9:30 AM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS3",
-   "answer": "✅ The Concept: (a) Root-nodule bacteria of legumes fix nitrogen from the air into the soil\n🎯 The UPSC Prep-Check: (c) All three\n🏆 The UPSC Expert: (c) I and III only",
-   "sync": {
-    "result": "PASS",
-    "md5": "d79e2380d28736f14e644d277808eb2f",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "answer": "✅ The Concept: (a) Root-nodule bacteria of legumes fix nitrogen from the air into the soil\n🎯 The UPSC Prep-Check: (c) All three\n🏆 The UPSC Expert: (c) I and III only"
   },
   {
    "platform": "instagram",
@@ -6340,10 +6090,10 @@
    "media": [
     "conceptimg_10.png"
    ],
-   "length": 145.9,
+   "length": 146.8,
    "clip_at": [
     1200.33,
-    1342.7
+    1343.62
    ],
    "kind": "photo",
    "tag": "pair",
@@ -6367,15 +6117,15 @@
    "q_spans": [
     [
      0.03,
-     40.37
+     39.71
     ],
     [
      40.37,
-     83.36
+     82.62
     ],
     [
      83.36,
-     142.37
+     143.29
     ]
    ],
    "day": 1,
@@ -6424,19 +6174,19 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 9,
-   "length": 53.7,
+   "length": 53.6,
    "clip_at": [
     [
      1955.11,
-     1969.85
+     1969.83
     ],
     [
      2022.73,
-     2040.8
+     2040.79
     ],
     [
      2109.44,
-     2126.76
+     2126.67
     ]
    ],
    "media": [
@@ -6447,21 +6197,14 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-2a_B1.mp4"
      ],
-     "md5": "d79e2380d28736f14e644d277808eb2f",
-     "size": 1882253,
+     "md5": "9bbe463bb5302286f44730bb9d8c5459",
+     "size": 1859663,
      "name": "pa1912-in-2a_B1.mp4"
     }
    ],
    "caption": "✅ GS-III MCQ answers explained – all 3 levels: Nitrogen fixation and Haber–Bosch\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – Nitrogen fixation and Haber–Bosch | 18 December 2026\nThe questions went live at 8 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 9:30 AM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (a) Root-nodule bacteria of legumes fix nitrogen from the air into the soil\n🎯 The UPSC Prep-Check: (c) All three\n🏆 The UPSC Expert: (c) I and III only",
-   "title": "GS-III | MCQs Explained (3 levels) – Nitrogen fixation and Haber–Bosch | 18 December 2026",
-   "sync": {
-    "result": "PASS",
-    "md5": "d79e2380d28736f14e644d277808eb2f",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "title": "GS-III | MCQs Explained (3 levels) – Nitrogen fixation and Haber–Bosch | 18 December 2026"
   },
   {
    "platform": "facebook",
@@ -6638,19 +6381,19 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 9,
-   "length": 53.7,
+   "length": 53.6,
    "clip_at": [
     [
      1955.11,
-     1969.85
+     1969.83
     ],
     [
      2022.73,
-     2040.8
+     2040.79
     ],
     [
      2109.44,
-     2126.76
+     2126.67
     ]
    ],
    "media": [
@@ -6661,8 +6404,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-2a_yt_B1_916.mp4"
      ],
-     "md5": "9a6d4a0d8a8a74c045935f45bc2399f8",
-     "size": 2049344,
+     "md5": "43c714bc2724a0516647be9e07262059",
+     "size": 2026822,
      "name": "pa1912-in-2a_yt_B1_916.mp4"
     }
    ],
@@ -6687,14 +6430,7 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ],
-   "sync": {
-    "result": "PASS",
-    "md5": "9a6d4a0d8a8a74c045935f45bc2399f8",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   ]
   },
   {
    "platform": "youtube",
@@ -6803,19 +6539,19 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 11,
-   "length": 67.9,
+   "length": 67.8,
    "clip_at": [
     [
      678.02,
-     698.06
+     698.04
     ],
     [
      743.05,
-     764.78
+     764.69
     ],
     [
      815.19,
-     837.72
+     837.69
     ]
    ],
    "media": [
@@ -6826,22 +6562,15 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-3a_B1.mp4"
      ],
-     "md5": "9d23bbb6bb8d95eac78a24c4cd2a5abc",
-     "size": 2320292,
+     "md5": "3f7b4162ad81e5ce71553a8d77e356d1",
+     "size": 2319055,
      "name": "pa1912-in-3a_B1.mp4"
     }
    ],
    "cover": "pa1912-in-3a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-3a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-II MCQ answers explained – all 3 levels: Extradition\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II MCQs Explained – Extradition | 18 December 2026\nThe questions went live at 10 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 11:30 AM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS2",
-   "answer": "✅ The Concept: (a) It stops the requesting country from using extradition as a cover to try other charges\n🎯 The UPSC Prep-Check: (d) II and III only\n🏆 The UPSC Expert: (b) I and II only",
-   "sync": {
-    "result": "PASS",
-    "md5": "9d23bbb6bb8d95eac78a24c4cd2a5abc",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "answer": "✅ The Concept: (a) It stops the requesting country from using extradition as a cover to try other charges\n🎯 The UPSC Prep-Check: (d) II and III only\n🏆 The UPSC Expert: (b) I and II only"
   },
   {
    "platform": "instagram",
@@ -6937,11 +6666,11 @@
    "q_spans": [
     [
      0.05,
-     39.77
+     39.11
     ],
     [
      39.77,
-     82.93
+     82.22
     ],
     [
      82.93,
@@ -6994,19 +6723,19 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 11,
-   "length": 67.9,
+   "length": 67.8,
    "clip_at": [
     [
      678.02,
-     698.06
+     698.04
     ],
     [
      743.05,
-     764.78
+     764.69
     ],
     [
      815.19,
-     837.72
+     837.69
     ]
    ],
    "media": [
@@ -7017,21 +6746,14 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-3a_B1.mp4"
      ],
-     "md5": "9d23bbb6bb8d95eac78a24c4cd2a5abc",
-     "size": 2320292,
+     "md5": "3f7b4162ad81e5ce71553a8d77e356d1",
+     "size": 2319055,
      "name": "pa1912-in-3a_B1.mp4"
     }
    ],
    "caption": "✅ GS-II MCQ answers explained – all 3 levels: Extradition\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II MCQs Explained – Extradition | 18 December 2026\nThe questions went live at 10 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 11:30 AM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (a) It stops the requesting country from using extradition as a cover to try other charges\n🎯 The UPSC Prep-Check: (d) II and III only\n🏆 The UPSC Expert: (b) I and II only",
-   "title": "GS-II | MCQs Explained (3 levels) – Extradition | 18 December 2026",
-   "sync": {
-    "result": "PASS",
-    "md5": "9d23bbb6bb8d95eac78a24c4cd2a5abc",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "title": "GS-II | MCQs Explained (3 levels) – Extradition | 18 December 2026"
   },
   {
    "platform": "facebook",
@@ -7206,19 +6928,19 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 11,
-   "length": 67.9,
+   "length": 67.8,
    "clip_at": [
     [
      678.02,
-     698.06
+     698.04
     ],
     [
      743.05,
-     764.78
+     764.69
     ],
     [
      815.19,
-     837.72
+     837.69
     ]
    ],
    "media": [
@@ -7229,8 +6951,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-3a_yt_B1_916.mp4"
      ],
-     "md5": "5f7ceeebae91300edfc63b997492ef42",
-     "size": 2482592,
+     "md5": "11807674c3565cdbda56c9a57e35a19a",
+     "size": 2480572,
      "name": "pa1912-in-3a_yt_B1_916.mp4"
     }
    ],
@@ -7255,14 +6977,7 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ],
-   "sync": {
-    "result": "PASS",
-    "md5": "5f7ceeebae91300edfc63b997492ef42",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   ]
   },
   {
    "platform": "youtube",
@@ -7369,15 +7084,15 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 13,
-   "length": 53.3,
+   "length": 53.2,
    "clip_at": [
     [
      3606.74,
-     3623.28
+     3623.18
     ],
     [
      3671.07,
-     3688.01
+     3687.99
     ],
     [
      3731.86,
@@ -7392,22 +7107,15 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-4a_B1.mp4"
      ],
-     "md5": "ab181a2394f88c3d25049860cee9a889",
-     "size": 1870741,
+     "md5": "dade9a25c54ad0f35240ce71ff3e7f3a",
+     "size": 1866907,
      "name": "pa1912-in-4a_B1.mp4"
     }
    ],
    "cover": "pa1912-in-4a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-4a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-IV MCQ answers explained – all 3 levels: Ethics\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV MCQs Explained – Ethics | 18 December 2026\nThe questions went live at 12 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 1:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS4",
-   "answer": "✅ The Concept: (c) Have outcomes evaluated by a body independent of the company\n🎯 The UPSC Prep-Check: (d) Say the person is an accused and that guilt is for a court to decide\n🏆 The UPSC Expert: (b) Act against illegal agents and set up a safe-migration help desk and fair-loan support",
-   "sync": {
-    "result": "PASS",
-    "md5": "ab181a2394f88c3d25049860cee9a889",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "answer": "✅ The Concept: (c) Have outcomes evaluated by a body independent of the company\n🎯 The UPSC Prep-Check: (d) Say the person is an accused and that guilt is for a court to decide\n🏆 The UPSC Expert: (b) Act against illegal agents and set up a safe-migration help desk and fair-loan support"
   },
   {
    "platform": "instagram",
@@ -7503,11 +7211,11 @@
    "q_spans": [
     [
      0.03,
-     34.28
+     33.63
     ],
     [
      34.28,
-     77.55
+     76.84
     ],
     [
      77.55,
@@ -7560,15 +7268,15 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 13,
-   "length": 53.3,
+   "length": 53.2,
    "clip_at": [
     [
      3606.74,
-     3623.28
+     3623.18
     ],
     [
      3671.07,
-     3688.01
+     3687.99
     ],
     [
      3731.86,
@@ -7583,21 +7291,14 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-4a_B1.mp4"
      ],
-     "md5": "ab181a2394f88c3d25049860cee9a889",
-     "size": 1870741,
+     "md5": "dade9a25c54ad0f35240ce71ff3e7f3a",
+     "size": 1866907,
      "name": "pa1912-in-4a_B1.mp4"
     }
    ],
    "caption": "✅ GS-IV MCQ answers explained – all 3 levels: Ethics\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV MCQs Explained – Ethics | 18 December 2026\nThe questions went live at 12 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 1:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (c) Have outcomes evaluated by a body independent of the company\n🎯 The UPSC Prep-Check: (d) Say the person is an accused and that guilt is for a court to decide\n🏆 The UPSC Expert: (b) Act against illegal agents and set up a safe-migration help desk and fair-loan support",
-   "title": "GS-IV | MCQs Explained (3 levels) – Ethics | 18 December 2026",
-   "sync": {
-    "result": "PASS",
-    "md5": "ab181a2394f88c3d25049860cee9a889",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "title": "GS-IV | MCQs Explained (3 levels) – Ethics | 18 December 2026"
   },
   {
    "platform": "facebook",
@@ -7772,15 +7473,15 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 13,
-   "length": 53.3,
+   "length": 53.2,
    "clip_at": [
     [
      3606.74,
-     3623.28
+     3623.18
     ],
     [
      3671.07,
-     3688.01
+     3687.99
     ],
     [
      3731.86,
@@ -7795,8 +7496,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-4a_yt_B1_916.mp4"
      ],
-     "md5": "0b95804b87dc37e348a3accba9577fb1",
-     "size": 1984109,
+     "md5": "0dcd4fa26e92fed6809de7f0e3b71f25",
+     "size": 1982048,
      "name": "pa1912-in-4a_yt_B1_916.mp4"
     }
    ],
@@ -7821,14 +7522,7 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ],
-   "sync": {
-    "result": "PASS",
-    "md5": "0b95804b87dc37e348a3accba9577fb1",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   ]
   },
   {
    "platform": "youtube",
@@ -7935,19 +7629,19 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 15,
-   "length": 59.0,
+   "length": 59.1,
    "clip_at": [
     [
      888.1,
-     903.94
+     904.09
     ],
     [
      946.57,
-     966.32
+     966.3
     ],
     [
      1023.04,
-     1042.91
+     1042.84
     ]
    ],
    "media": [
@@ -7958,22 +7652,15 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-5a_B1.mp4"
      ],
-     "md5": "6145a17272f1fdd44857dd2612a5b4b6",
-     "size": 1997596,
+     "md5": "a77724192c12b3addb33abb464998fed",
+     "size": 1981637,
      "name": "pa1912-in-5a_B1.mp4"
     }
    ],
    "cover": "pa1912-in-5a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-5a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-II MCQ answers explained – all 3 levels: Inter-State Council\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II MCQs Explained – Inter-State Council | 18 December 2026\nThe questions went live at 2 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 3:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS2",
-   "answer": "✅ The Concept: (c) Statement-I is correct but Statement-II is incorrect\n🎯 The UPSC Prep-Check: (a) II only\n🏆 The UPSC Expert: (b) There are two correct statements, that are statements I and III.",
-   "sync": {
-    "result": "PASS",
-    "md5": "6145a17272f1fdd44857dd2612a5b4b6",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "answer": "✅ The Concept: (c) Statement-I is correct but Statement-II is incorrect\n🎯 The UPSC Prep-Check: (a) II only\n🏆 The UPSC Expert: (b) There are two correct statements, that are statements I and III."
   },
   {
    "platform": "instagram",
@@ -8069,11 +7756,11 @@
    "q_spans": [
     [
      0.03,
-     42.21
+     41.46
     ],
     [
      42.21,
-     79.61
+     80.53
     ],
     [
      79.61,
@@ -8126,19 +7813,19 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 15,
-   "length": 59.0,
+   "length": 59.1,
    "clip_at": [
     [
      888.1,
-     903.94
+     904.09
     ],
     [
      946.57,
-     966.32
+     966.3
     ],
     [
      1023.04,
-     1042.91
+     1042.84
     ]
    ],
    "media": [
@@ -8149,21 +7836,14 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-5a_B1.mp4"
      ],
-     "md5": "6145a17272f1fdd44857dd2612a5b4b6",
-     "size": 1997596,
+     "md5": "a77724192c12b3addb33abb464998fed",
+     "size": 1981637,
      "name": "pa1912-in-5a_B1.mp4"
     }
    ],
    "caption": "✅ GS-II MCQ answers explained – all 3 levels: Inter-State Council\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II MCQs Explained – Inter-State Council | 18 December 2026\nThe questions went live at 2 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 3:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (c) Statement-I is correct but Statement-II is incorrect\n🎯 The UPSC Prep-Check: (a) II only\n🏆 The UPSC Expert: (b) There are two correct statements, that are statements I and III.",
-   "title": "GS-II | MCQs Explained (3 levels) – Inter-State Council | 18 December 2026",
-   "sync": {
-    "result": "PASS",
-    "md5": "6145a17272f1fdd44857dd2612a5b4b6",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "title": "GS-II | MCQs Explained (3 levels) – Inter-State Council | 18 December 2026"
   },
   {
    "platform": "facebook",
@@ -8338,19 +8018,19 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 15,
-   "length": 59.0,
+   "length": 59.1,
    "clip_at": [
     [
      888.1,
-     903.94
+     904.09
     ],
     [
      946.57,
-     966.32
+     966.3
     ],
     [
      1023.04,
-     1042.91
+     1042.84
     ]
    ],
    "media": [
@@ -8361,8 +8041,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-5a_yt_B1_916.mp4"
      ],
-     "md5": "448f8a3270415b31de1bd2736c25df75",
-     "size": 2233488,
+     "md5": "67b088c0b8b41e2a4c21c53ab06c4e56",
+     "size": 2213423,
      "name": "pa1912-in-5a_yt_B1_916.mp4"
     }
    ],
@@ -8387,14 +8067,7 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ],
-   "sync": {
-    "result": "PASS",
-    "md5": "448f8a3270415b31de1bd2736c25df75",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   ]
   },
   {
    "platform": "youtube",
@@ -8501,19 +8174,19 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 17,
-   "length": 56.7,
+   "length": 56.8,
    "clip_at": [
     [
      266.03,
-     284.37
+     284.36
     ],
     [
      324.55,
-     340.57
+     340.77
     ],
     [
      388.34,
-     407.09
+     407.0
     ]
    ],
    "media": [
@@ -8524,24 +8197,15 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-6a_B1.mp4"
      ],
-     "md5": "c87d9ef2ae3609275ba8b88bec603de1",
-     "size": 1998797,
+     "md5": "0755d3fb497316babdd159f3dcc4b29a",
+     "size": 1986863,
      "name": "pa1912-in-6a_B1.mp4"
     }
    ],
    "cover": "pa1912-in-6a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-6a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: Phog and sewan\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Phog and sewan | 18 December 2026\nThe questions went live at 4 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 5:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS1",
-   "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (c) All three\n🏆 The UPSC Expert: (c) Only three",
-   "sync": {
-    "result": "FAIL",
-    "md5": "c87d9ef2ae3609275ba8b88bec603de1",
-    "why": [
-     "A6 span 2 ends inside the sound (340.57s) – no pause there"
-    ],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (c) All three\n🏆 The UPSC Expert: (c) Only three"
   },
   {
    "platform": "instagram",
@@ -8637,11 +8301,11 @@
    "q_spans": [
     [
      0.03,
-     43.98
+     43.34
     ],
     [
      43.98,
-     77.21
+     76.54
     ],
     [
      77.21,
@@ -8694,19 +8358,19 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 17,
-   "length": 56.7,
+   "length": 56.8,
    "clip_at": [
     [
      266.03,
-     284.37
+     284.36
     ],
     [
      324.55,
-     340.57
+     340.77
     ],
     [
      388.34,
-     407.09
+     407.0
     ]
    ],
    "media": [
@@ -8717,23 +8381,14 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-6a_B1.mp4"
      ],
-     "md5": "c87d9ef2ae3609275ba8b88bec603de1",
-     "size": 1998797,
+     "md5": "0755d3fb497316babdd159f3dcc4b29a",
+     "size": 1986863,
      "name": "pa1912-in-6a_B1.mp4"
     }
    ],
    "caption": "✅ GS-I MCQ answers explained – all 3 levels: Phog and sewan\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Phog and sewan | 18 December 2026\nThe questions went live at 4 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 5:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (c) All three\n🏆 The UPSC Expert: (c) Only three",
-   "title": "GS-I | MCQs Explained (3 levels) – Phog and sewan | 18 December 2026",
-   "sync": {
-    "result": "FAIL",
-    "md5": "c87d9ef2ae3609275ba8b88bec603de1",
-    "why": [
-     "A6 span 2 ends inside the sound (340.57s) – no pause there"
-    ],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "title": "GS-I | MCQs Explained (3 levels) – Phog and sewan | 18 December 2026"
   },
   {
    "platform": "facebook",
@@ -8908,19 +8563,19 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 17,
-   "length": 56.7,
+   "length": 56.8,
    "clip_at": [
     [
      266.03,
-     284.37
+     284.36
     ],
     [
      324.55,
-     340.57
+     340.77
     ],
     [
      388.34,
-     407.09
+     407.0
     ]
    ],
    "media": [
@@ -8931,8 +8586,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-6a_yt_B1_916.mp4"
      ],
-     "md5": "756aff3f9d0414d4413aaaf94a54b3a3",
-     "size": 2100242,
+     "md5": "82ffc7d759c83afba8d145e43ecd1ee0",
+     "size": 2089508,
      "name": "pa1912-in-6a_yt_B1_916.mp4"
     }
    ],
@@ -8957,16 +8612,7 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ],
-   "sync": {
-    "result": "FAIL",
-    "md5": "756aff3f9d0414d4413aaaf94a54b3a3",
-    "why": [
-     "A6 span 2 ends inside the sound (340.57s) – no pause there"
-    ],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   ]
   },
   {
    "platform": "youtube",
@@ -9073,19 +8719,19 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 19,
-   "length": 59.2,
+   "length": 59.6,
    "clip_at": [
     [
      65.63,
-     83.17
+     83.15
     ],
     [
      122.16,
-     139.89
+     140.23
     ],
     [
      194.76,
-     215.17
+     215.15
     ]
    ],
    "media": [
@@ -9096,24 +8742,15 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-7a_B1.mp4"
      ],
-     "md5": "3a123295228201aaae121207e1b39544",
-     "size": 2164786,
+     "md5": "557de47644bc3aa8d911c2249bbb2752",
+     "size": 2184078,
      "name": "pa1912-in-7a_B1.mp4"
     }
    ],
    "cover": "pa1912-in-7a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-7a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: The Gaza Strip\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – The Gaza Strip | 18 December 2026\nThe questions went live at 6 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 7:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS1",
-   "answer": "✅ The Concept: (d) Over-pumping lets seawater from the Mediterranean move into the aquifer\n🎯 The UPSC Prep-Check: (d) I and II only\n🏆 The UPSC Expert: (b) A-2, B-3, C-4, D-1",
-   "sync": {
-    "result": "FAIL",
-    "md5": "3a123295228201aaae121207e1b39544",
-    "why": [
-     "A6 span 2 ends inside the sound (139.89s) – no pause there"
-    ],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "answer": "✅ The Concept: (d) Over-pumping lets seawater from the Mediterranean move into the aquifer\n🎯 The UPSC Prep-Check: (d) I and II only\n🏆 The UPSC Expert: (b) A-2, B-3, C-4, D-1"
   },
   {
    "platform": "instagram",
@@ -9209,11 +8846,11 @@
    "q_spans": [
     [
      0.03,
-     35.01
+     34.32
     ],
     [
      35.01,
-     69.94
+     69.25
     ],
     [
      69.94,
@@ -9266,19 +8903,19 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 19,
-   "length": 59.2,
+   "length": 59.6,
    "clip_at": [
     [
      65.63,
-     83.17
+     83.15
     ],
     [
      122.16,
-     139.89
+     140.23
     ],
     [
      194.76,
-     215.17
+     215.15
     ]
    ],
    "media": [
@@ -9289,23 +8926,14 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-7a_B1.mp4"
      ],
-     "md5": "3a123295228201aaae121207e1b39544",
-     "size": 2164786,
+     "md5": "557de47644bc3aa8d911c2249bbb2752",
+     "size": 2184078,
      "name": "pa1912-in-7a_B1.mp4"
     }
    ],
    "caption": "✅ GS-I MCQ answers explained – all 3 levels: The Gaza Strip\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – The Gaza Strip | 18 December 2026\nThe questions went live at 6 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 7:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (d) Over-pumping lets seawater from the Mediterranean move into the aquifer\n🎯 The UPSC Prep-Check: (d) I and II only\n🏆 The UPSC Expert: (b) A-2, B-3, C-4, D-1",
-   "title": "GS-I | MCQs Explained (3 levels) – The Gaza Strip | 18 December 2026",
-   "sync": {
-    "result": "FAIL",
-    "md5": "3a123295228201aaae121207e1b39544",
-    "why": [
-     "A6 span 2 ends inside the sound (139.89s) – no pause there"
-    ],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "title": "GS-I | MCQs Explained (3 levels) – The Gaza Strip | 18 December 2026"
   },
   {
    "platform": "facebook",
@@ -9480,19 +9108,19 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 19,
-   "length": 59.2,
+   "length": 59.6,
    "clip_at": [
     [
      65.63,
-     83.17
+     83.15
     ],
     [
      122.16,
-     139.89
+     140.23
     ],
     [
      194.76,
-     215.17
+     215.15
     ]
    ],
    "media": [
@@ -9503,8 +9131,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-7a_yt_B1_916.mp4"
      ],
-     "md5": "b691e3196bddb6d9f4ca859a81624959",
-     "size": 2319971,
+     "md5": "9c9d1ff1d8ee26a3eaf2b372159c0b90",
+     "size": 2337566,
      "name": "pa1912-in-7a_yt_B1_916.mp4"
     }
    ],
@@ -9529,16 +9157,7 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ],
-   "sync": {
-    "result": "FAIL",
-    "md5": "b691e3196bddb6d9f4ca859a81624959",
-    "why": [
-     "A6 span 2 ends inside the sound (139.89s) – no pause there"
-    ],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   ]
   },
   {
    "platform": "youtube",
@@ -9645,19 +9264,19 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 21,
-   "length": 50.3,
+   "length": 50.1,
    "clip_at": [
     [
      1740.29,
-     1753.93
+     1753.81
     ],
     [
      1804.36,
-     1821.53
+     1821.49
     ],
     [
      1886.53,
-     1902.48
+     1902.44
     ]
    ],
    "media": [
@@ -9668,22 +9287,15 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-8a_B1.mp4"
      ],
-     "md5": "c86ab50a6fc77af88d87295bc6724849",
-     "size": 1822152,
+     "md5": "3cd3ebc8df8643b97d59eac11bdef007",
+     "size": 1822168,
      "name": "pa1912-in-8a_B1.mp4"
     }
    ],
    "cover": "pa1912-in-8a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-8a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-III MCQ answers explained – all 3 levels: Corporate Social Responsibility reform\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – Corporate Social Responsibility reform | 18 December 2026\nThe questions went live at 8 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 9:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS3",
-   "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (b) II and III only\n🏆 The UPSC Expert: (a) A-3, B-1, C-2, D-4",
-   "sync": {
-    "result": "PASS",
-    "md5": "c86ab50a6fc77af88d87295bc6724849",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (b) II and III only\n🏆 The UPSC Expert: (a) A-3, B-1, C-2, D-4"
   },
   {
    "platform": "instagram",
@@ -9779,11 +9391,11 @@
    "q_spans": [
     [
      0.02,
-     44.11
+     43.47
     ],
     [
      44.11,
-     89.19
+     88.5
     ],
     [
      89.19,
@@ -9836,19 +9448,19 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 21,
-   "length": 50.3,
+   "length": 50.1,
    "clip_at": [
     [
      1740.29,
-     1753.93
+     1753.81
     ],
     [
      1804.36,
-     1821.53
+     1821.49
     ],
     [
      1886.53,
-     1902.48
+     1902.44
     ]
    ],
    "media": [
@@ -9859,21 +9471,14 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-8a_B1.mp4"
      ],
-     "md5": "c86ab50a6fc77af88d87295bc6724849",
-     "size": 1822152,
+     "md5": "3cd3ebc8df8643b97d59eac11bdef007",
+     "size": 1822168,
      "name": "pa1912-in-8a_B1.mp4"
     }
    ],
    "caption": "✅ GS-III MCQ answers explained – all 3 levels: Corporate Social Responsibility reform\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – Corporate Social Responsibility reform | 18 December 2026\nThe questions went live at 8 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 9:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (b) II and III only\n🏆 The UPSC Expert: (a) A-3, B-1, C-2, D-4",
-   "title": "GS-III | MCQs Explained (3 levels) – Corporate Social Responsibility reform | 18 December 2026",
-   "sync": {
-    "result": "PASS",
-    "md5": "c86ab50a6fc77af88d87295bc6724849",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   "title": "GS-III | MCQs Explained (3 levels) – Corporate Social Responsibility reform | 18 December 2026"
   },
   {
    "platform": "facebook",
@@ -10048,19 +9653,19 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 21,
-   "length": 50.3,
+   "length": 50.1,
    "clip_at": [
     [
      1740.29,
-     1753.93
+     1753.81
     ],
     [
      1804.36,
-     1821.53
+     1821.49
     ],
     [
      1886.53,
-     1902.48
+     1902.44
     ]
    ],
    "media": [
@@ -10071,8 +9676,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-8a_yt_B1_916.mp4"
      ],
-     "md5": "194dd845636f3c9e631ed042ce09adc3",
-     "size": 1974034,
+     "md5": "b3f393df18392739d4a0078ca54c0603",
+     "size": 1964796,
      "name": "pa1912-in-8a_yt_B1_916.mp4"
     }
    ],
@@ -10097,14 +9702,7 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ],
-   "sync": {
-    "result": "PASS",
-    "md5": "194dd845636f3c9e631ed042ce09adc3",
-    "why": [],
-    "checked": "2026-12-19T05:54+05:30",
-    "checker": "simple"
-   }
+   ]
   },
   {
    "platform": "youtube",
@@ -10413,6 +10011,14 @@
  "branch": "d/18_December_2026",
  "raw": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/",
  "v51_removed": [
+  "ci1912-yo-06",
+  "ci1912-yo-08",
+  "ci1912-yo-10",
+  "ci1912-yo-12",
+  "ci1912-yo-14",
+  "ci1912-yo-16",
+  "ci1912-yo-18",
+  "ci1912-yo-20",
   "d1-fa-000",
   "d1-fa-001",
   "d1-fa-005",
@@ -10494,10 +10100,114 @@
   "d2-yo-057",
   "d2-yo-060",
   "d2-yo-063",
+  "pa1912-fa-1a",
+  "pa1912-fa-1c",
+  "pa1912-fa-1p",
+  "pa1912-fa-2a",
+  "pa1912-fa-2c",
+  "pa1912-fa-2p",
+  "pa1912-fa-3a",
+  "pa1912-fa-3c",
+  "pa1912-fa-3p",
+  "pa1912-fa-4a",
+  "pa1912-fa-4c",
+  "pa1912-fa-4p",
+  "pa1912-fa-5a",
+  "pa1912-fa-5c",
+  "pa1912-fa-5p",
+  "pa1912-fa-6a",
+  "pa1912-fa-6c",
+  "pa1912-fa-6p",
+  "pa1912-fa-7a",
+  "pa1912-fa-7c",
+  "pa1912-fa-7p",
+  "pa1912-fa-8a",
+  "pa1912-fa-8c",
+  "pa1912-fa-8p",
+  "pa1912-in-1a",
+  "pa1912-in-1c",
+  "pa1912-in-2a",
+  "pa1912-in-2c",
+  "pa1912-in-3a",
+  "pa1912-in-3c",
+  "pa1912-in-4a",
+  "pa1912-in-4c",
+  "pa1912-in-5a",
+  "pa1912-in-5c",
+  "pa1912-in-6a",
+  "pa1912-in-6c",
+  "pa1912-in-7a",
+  "pa1912-in-7c",
+  "pa1912-in-8a",
+  "pa1912-in-8c",
+  "pa1912-te-1a",
+  "pa1912-te-1c",
+  "pa1912-te-1q1",
+  "pa1912-te-1q2",
+  "pa1912-te-1q3",
+  "pa1912-te-2a",
+  "pa1912-te-2c",
+  "pa1912-te-2q1",
+  "pa1912-te-2q2",
+  "pa1912-te-2q3",
+  "pa1912-te-3a",
+  "pa1912-te-3c",
+  "pa1912-te-3q1",
+  "pa1912-te-3q2",
+  "pa1912-te-3q3",
+  "pa1912-te-4a",
+  "pa1912-te-4c",
+  "pa1912-te-4q1",
+  "pa1912-te-4q2",
+  "pa1912-te-4q3",
+  "pa1912-te-5a",
+  "pa1912-te-5c",
+  "pa1912-te-5q1",
+  "pa1912-te-5q2",
+  "pa1912-te-5q3",
+  "pa1912-te-6a",
+  "pa1912-te-6c",
+  "pa1912-te-6q1",
+  "pa1912-te-6q2",
+  "pa1912-te-6q3",
+  "pa1912-te-7a",
+  "pa1912-te-7c",
+  "pa1912-te-7q1",
+  "pa1912-te-7q2",
+  "pa1912-te-7q3",
+  "pa1912-te-8a",
+  "pa1912-te-8c",
+  "pa1912-te-8q1",
+  "pa1912-te-8q2",
+  "pa1912-te-8q3",
+  "pa1912-yo-1a",
+  "pa1912-yo-1c",
+  "pa1912-yo-1q",
+  "pa1912-yo-2a",
+  "pa1912-yo-2c",
+  "pa1912-yo-2q",
+  "pa1912-yo-3a",
+  "pa1912-yo-3c",
+  "pa1912-yo-3q",
+  "pa1912-yo-4a",
+  "pa1912-yo-4c",
+  "pa1912-yo-4q",
+  "pa1912-yo-5a",
+  "pa1912-yo-5c",
+  "pa1912-yo-5q",
+  "pa1912-yo-6a",
+  "pa1912-yo-6c",
+  "pa1912-yo-6q",
+  "pa1912-yo-7a",
+  "pa1912-yo-7c",
+  "pa1912-yo-7q",
+  "pa1912-yo-8a",
+  "pa1912-yo-8c",
+  "pa1912-yo-8q",
   "pp-te-1812"
  ],
  "v51": {
   "morning": "2026-12-19",
-  "staged": "2026-12-19T00:00"
+  "staged": "2026-12-19T00:54"
  }
 }
