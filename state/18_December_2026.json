@@ -1230,6 +1230,20 @@
    "time": "2026-12-19T17:31+05:30",
    "boost": "done",
    "yt_in_comment": false
+  },
+  "pa1912-in-6c": {
+   "status": "done",
+   "id": "18150734980607787",
+   "url": "https://www.instagram.com/reel/DhISFYaTB-E/",
+   "tries": 0,
+   "time": "2026-12-19T17:33+05:30"
+  },
+  "pa1912-fa-6c": {
+   "status": "done",
+   "id": "1574481088035812",
+   "url": "https://www.facebook.com/reel/1574481088035812/",
+   "tries": 0,
+   "time": "2026-12-19T17:33+05:30"
   }
  },
  "links": {
