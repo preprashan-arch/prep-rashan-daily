@@ -1436,7 +1436,16 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-7q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "6ba67de66cb553dabdf6feb2e78f36b2",
+    "why": [
+     "C4 Q1: the clip starts at 31.83s, 'Question number 1' is heard at 31.44s"
+    ],
+    "checked": "2026-12-19T06:44+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "facebook",
@@ -1499,7 +1508,16 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "6ba67de66cb553dabdf6feb2e78f36b2",
+    "why": [
+     "C4 Q1: the clip starts at 31.83s, 'Question number 1' is heard at 31.44s"
+    ],
+    "checked": "2026-12-19T06:44+05:30",
+    "checker": "simple"
+   }
   },
   {
    "day": 1,
@@ -4348,7 +4366,16 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "ed7578c06afa44488f4a5d34ba08586d",
+    "why": [
+     "C4 Q1: the clip starts at 31.83s, 'Question number 1' is heard at 31.44s"
+    ],
+    "checked": "2026-12-19T06:44+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "youtube",
@@ -9029,7 +9056,14 @@
    "cover": "pa1912-in-7a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-7a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: The Gaza Strip\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – The Gaza Strip | 18 December 2026\nThe questions went live at 6 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 7:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS1",
-   "answer": "✅ The Concept: (d) Over-pumping lets seawater from the Mediterranean move into the aquifer\n🎯 The UPSC Prep-Check: (d) I and II only\n🏆 The UPSC Expert: (b) A-2, B-3, C-4, D-1"
+   "answer": "✅ The Concept: (d) Over-pumping lets seawater from the Mediterranean move into the aquifer\n🎯 The UPSC Prep-Check: (d) I and II only\n🏆 The UPSC Expert: (b) A-2, B-3, C-4, D-1",
+   "sync": {
+    "result": "PASS",
+    "md5": "557de47644bc3aa8d911c2249bbb2752",
+    "why": [],
+    "checked": "2026-12-19T06:44+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "instagram",
@@ -9086,7 +9120,7 @@
     "result": "PASS",
     "md5": "145529a769f95ab22a7acf9f720b8bad",
     "why": [],
-    "checked": "2026-12-19T05:54+05:30",
+    "checked": "2026-12-19T06:44+05:30",
     "checker": "simple"
    }
   },
@@ -9212,7 +9246,14 @@
    ],
    "caption": "✅ GS-I MCQ answers explained – all 3 levels: The Gaza Strip\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – The Gaza Strip | 18 December 2026\nThe questions went live at 6 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 7:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (d) Over-pumping lets seawater from the Mediterranean move into the aquifer\n🎯 The UPSC Prep-Check: (d) I and II only\n🏆 The UPSC Expert: (b) A-2, B-3, C-4, D-1",
-   "title": "GS-I | MCQs Explained (3 levels) – The Gaza Strip | 18 December 2026"
+   "title": "GS-I | MCQs Explained (3 levels) – The Gaza Strip | 18 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "557de47644bc3aa8d911c2249bbb2752",
+    "why": [],
+    "checked": "2026-12-19T06:44+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "facebook",
@@ -9268,7 +9309,7 @@
     "result": "PASS",
     "md5": "145529a769f95ab22a7acf9f720b8bad",
     "why": [],
-    "checked": "2026-12-19T05:54+05:30",
+    "checked": "2026-12-19T06:44+05:30",
     "checker": "simple"
    }
   },
@@ -9436,7 +9477,14 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "9c9d1ff1d8ee26a3eaf2b372159c0b90",
+    "why": [],
+    "checked": "2026-12-19T06:44+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "youtube",
@@ -9511,7 +9559,7 @@
     "result": "PASS",
     "md5": "0f6a5e1f7624a7c1b8e5ea7225c45f38",
     "why": [],
-    "checked": "2026-12-19T05:54+05:30",
+    "checked": "2026-12-19T06:44+05:30",
     "checker": "simple"
    }
   },
