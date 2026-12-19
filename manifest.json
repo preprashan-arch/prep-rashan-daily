@@ -1446,7 +1446,16 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-7q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "d24a85988d4fbced255802bc785cd7ab",
+    "why": [
+     "C4 Q1: the clip starts at 31.83s, 'Question number 1' is heard at 31.44s"
+    ],
+    "checked": "2026-12-19T05:51+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "facebook",
@@ -1509,7 +1518,16 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "d24a85988d4fbced255802bc785cd7ab",
+    "why": [
+     "C4 Q1: the clip starts at 31.83s, 'Question number 1' is heard at 31.44s"
+    ],
+    "checked": "2026-12-19T05:51+05:30",
+    "checker": "simple"
+   }
   },
   {
    "day": 1,
@@ -4351,7 +4369,16 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "27a3959d376578f72489a842026a1e22",
+    "why": [
+     "C4 Q1: the clip starts at 31.83s, 'Question number 1' is heard at 31.44s"
+    ],
+    "checked": "2026-12-19T05:51+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "youtube",
@@ -9044,7 +9071,16 @@
    "cover": "pa1912-in-7a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-7a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: The Gaza Strip\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – The Gaza Strip | 18 December 2026\nThe questions went live at 6 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 7:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS1",
-   "answer": "✅ The Concept: (d) Over-pumping lets seawater from the Mediterranean move into the aquifer\n🎯 The UPSC Prep-Check: (d) I and II only\n🏆 The UPSC Expert: (b) A-2, B-3, C-4, D-1"
+   "answer": "✅ The Concept: (d) Over-pumping lets seawater from the Mediterranean move into the aquifer\n🎯 The UPSC Prep-Check: (d) I and II only\n🏆 The UPSC Expert: (b) A-2, B-3, C-4, D-1",
+   "sync": {
+    "result": "FAIL",
+    "md5": "3a123295228201aaae121207e1b39544",
+    "why": [
+     "A6 span 2 ends inside the sound (139.89s) – no pause there"
+    ],
+    "checked": "2026-12-19T05:51+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "instagram",
@@ -9096,7 +9132,14 @@
    "cover": "pa1912-in-7c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-7c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: The Gaza Strip on the Map\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – The Gaza Strip on the Map | 18 December 2026\nThe concept behind the 6 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 3.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS1",
-   "next_tag": "Next Question Tests your Knowledge on Corporate Social Responsibility reform at 8 PM"
+   "next_tag": "Next Question Tests your Knowledge on Corporate Social Responsibility reform at 8 PM",
+   "sync": {
+    "result": "PASS",
+    "md5": "145529a769f95ab22a7acf9f720b8bad",
+    "why": [],
+    "checked": "2026-12-19T05:51+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "facebook",
@@ -9220,7 +9263,16 @@
    ],
    "caption": "✅ GS-I MCQ answers explained – all 3 levels: The Gaza Strip\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – The Gaza Strip | 18 December 2026\nThe questions went live at 6 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 7:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (d) Over-pumping lets seawater from the Mediterranean move into the aquifer\n🎯 The UPSC Prep-Check: (d) I and II only\n🏆 The UPSC Expert: (b) A-2, B-3, C-4, D-1",
-   "title": "GS-I | MCQs Explained (3 levels) – The Gaza Strip | 18 December 2026"
+   "title": "GS-I | MCQs Explained (3 levels) – The Gaza Strip | 18 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "3a123295228201aaae121207e1b39544",
+    "why": [
+     "A6 span 2 ends inside the sound (139.89s) – no pause there"
+    ],
+    "checked": "2026-12-19T05:51+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "facebook",
@@ -9271,7 +9323,14 @@
    ],
    "caption": "💡 The concept behind the GS-I MCQ: The Gaza Strip on the Map\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – The Gaza Strip on the Map | 18 December 2026\nThe concept behind the 6 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 3.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Corporate Social Responsibility reform at 8 PM",
-   "title": "GS-I | Concept – The Gaza Strip on the Map | 18 December 2026"
+   "title": "GS-I | Concept – The Gaza Strip on the Map | 18 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "145529a769f95ab22a7acf9f720b8bad",
+    "why": [],
+    "checked": "2026-12-19T05:51+05:30",
+    "checker": "simple"
+   }
   },
   {
    "kind": "photo",
@@ -9437,7 +9496,16 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "b691e3196bddb6d9f4ca859a81624959",
+    "why": [
+     "A6 span 2 ends inside the sound (139.89s) – no pause there"
+    ],
+    "checked": "2026-12-19T05:51+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "youtube",
@@ -9507,7 +9575,14 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "0f6a5e1f7624a7c1b8e5ea7225c45f38",
+    "why": [],
+    "checked": "2026-12-19T05:51+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "instagram",
