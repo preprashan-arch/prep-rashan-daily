@@ -751,7 +751,14 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-4q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "e9df276aca861a8142f54d8edbab73a8",
+    "why": [],
+    "checked": "2026-12-19T06:43+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "facebook",
@@ -814,7 +821,14 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "e9df276aca861a8142f54d8edbab73a8",
+    "why": [],
+    "checked": "2026-12-19T06:43+05:30",
+    "checker": "simple"
+   }
   },
   {
    "day": 1,
@@ -3919,7 +3933,14 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "c8ca24649939aca0f8ff01657d1765d5",
+    "why": [],
+    "checked": "2026-12-19T06:43+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "youtube",
@@ -7262,7 +7283,14 @@
    "cover": "pa1912-in-4a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-4a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-IV MCQ answers explained – all 3 levels: Ethics\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV MCQs Explained – Ethics | 18 December 2026\nThe questions went live at 12 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 1:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS4",
-   "answer": "✅ The Concept: (c) Have outcomes evaluated by a body independent of the company\n🎯 The UPSC Prep-Check: (d) Say the person is an accused and that guilt is for a court to decide\n🏆 The UPSC Expert: (b) Act against illegal agents and set up a safe-migration help desk and fair-loan support"
+   "answer": "✅ The Concept: (c) Have outcomes evaluated by a body independent of the company\n🎯 The UPSC Prep-Check: (d) Say the person is an accused and that guilt is for a court to decide\n🏆 The UPSC Expert: (b) Act against illegal agents and set up a safe-migration help desk and fair-loan support",
+   "sync": {
+    "result": "PASS",
+    "md5": "dade9a25c54ad0f35240ce71ff3e7f3a",
+    "why": [],
+    "checked": "2026-12-19T06:43+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "instagram",
@@ -7319,7 +7347,7 @@
     "result": "PASS",
     "md5": "62f0d9e6889b206d48704783874e8073",
     "why": [],
-    "checked": "2026-12-19T05:54+05:30",
+    "checked": "2026-12-19T06:43+05:30",
     "checker": "simple"
    }
   },
@@ -7445,7 +7473,14 @@
    ],
    "caption": "✅ GS-IV MCQ answers explained – all 3 levels: Ethics\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV MCQs Explained – Ethics | 18 December 2026\nThe questions went live at 12 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 1:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (c) Have outcomes evaluated by a body independent of the company\n🎯 The UPSC Prep-Check: (d) Say the person is an accused and that guilt is for a court to decide\n🏆 The UPSC Expert: (b) Act against illegal agents and set up a safe-migration help desk and fair-loan support",
-   "title": "GS-IV | MCQs Explained (3 levels) – Ethics | 18 December 2026"
+   "title": "GS-IV | MCQs Explained (3 levels) – Ethics | 18 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "dade9a25c54ad0f35240ce71ff3e7f3a",
+    "why": [],
+    "checked": "2026-12-19T06:43+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "facebook",
@@ -7501,7 +7536,7 @@
     "result": "PASS",
     "md5": "62f0d9e6889b206d48704783874e8073",
     "why": [],
-    "checked": "2026-12-19T05:54+05:30",
+    "checked": "2026-12-19T06:43+05:30",
     "checker": "simple"
    }
   },
@@ -7669,7 +7704,14 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "0dcd4fa26e92fed6809de7f0e3b71f25",
+    "why": [],
+    "checked": "2026-12-19T06:43+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "youtube",
@@ -7744,7 +7786,7 @@
     "result": "PASS",
     "md5": "4fd2399f31776b13ac821741c1397206",
     "why": [],
-    "checked": "2026-12-19T05:54+05:30",
+    "checked": "2026-12-19T06:43+05:30",
     "checker": "simple"
    }
   },
