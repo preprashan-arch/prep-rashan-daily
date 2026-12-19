@@ -70,7 +70,16 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-1q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "edb27a91d745e77d8a1c737361de6d96",
+    "why": [
+     "A6 question 2/3 join inside the sound (338.49s) – no pause there"
+    ],
+    "checked": "2026-12-19T05:49+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "facebook",
@@ -133,7 +142,16 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "edb27a91d745e77d8a1c737361de6d96",
+    "why": [
+     "A6 question 2/3 join inside the sound (338.49s) – no pause there"
+    ],
+    "checked": "2026-12-19T05:49+05:30",
+    "checker": "simple"
+   }
   },
   {
    "day": 1,
@@ -3484,7 +3502,16 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "FAIL",
+    "md5": "bc965f95db140e1d4dfb9773e492d963",
+    "why": [
+     "A6 question 2/3 join inside the sound (338.49s) – no pause there"
+    ],
+    "checked": "2026-12-19T05:49+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "youtube",
@@ -5483,7 +5510,14 @@
    "cover": "pa1912-in-1a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-1a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: Migration in a changing world\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Migration in a changing world | 18 December 2026\nThe questions went live at 6 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 7:30 AM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS1",
-   "answer": "✅ The Concept: (b) Families adapt to climate with remittances while still repaying loans taken to migrate\n🎯 The UPSC Prep-Check: (a) I and III only\n🏆 The UPSC Expert: (c) I and II only"
+   "answer": "✅ The Concept: (b) Families adapt to climate with remittances while still repaying loans taken to migrate\n🎯 The UPSC Prep-Check: (a) I and III only\n🏆 The UPSC Expert: (c) I and II only",
+   "sync": {
+    "result": "PASS",
+    "md5": "fe389433afc91bf00cc95f336f16d76b",
+    "why": [],
+    "checked": "2026-12-19T05:49+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "instagram",
@@ -5535,7 +5569,16 @@
    "cover": "pa1912-in-1c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/18_December_2026/pa1912-in-1c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: International Migrants Day\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – International Migrants Day | 18 December 2026\nThe concept behind the 6 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 7.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS1",
-   "next_tag": "Next Question Tests your Knowledge on Nitrogen fixation and Haber–Bosch at 8 AM"
+   "next_tag": "Next Question Tests your Knowledge on Nitrogen fixation and Haber–Bosch at 8 AM",
+   "sync": {
+    "result": "FAIL",
+    "md5": "dae494bee3e2b1ed0197c9ccd64ee81d",
+    "why": [
+     "A6 span 1 ends inside the sound (740.66s) – no pause there"
+    ],
+    "checked": "2026-12-19T05:49+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "facebook",
@@ -5659,7 +5702,14 @@
    ],
    "caption": "✅ GS-I MCQ answers explained – all 3 levels: Migration in a changing world\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Migration in a changing world | 18 December 2026\nThe questions went live at 6 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 7:30 AM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (b) Families adapt to climate with remittances while still repaying loans taken to migrate\n🎯 The UPSC Prep-Check: (a) I and III only\n🏆 The UPSC Expert: (c) I and II only",
-   "title": "GS-I | MCQs Explained (3 levels) – Migration in a changing world | 18 December 2026"
+   "title": "GS-I | MCQs Explained (3 levels) – Migration in a changing world | 18 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "fe389433afc91bf00cc95f336f16d76b",
+    "why": [],
+    "checked": "2026-12-19T05:49+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "facebook",
@@ -5710,7 +5760,16 @@
    ],
    "caption": "💡 The concept behind the GS-I MCQ: International Migrants Day\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – International Migrants Day | 18 December 2026\nThe concept behind the 6 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 7.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Nitrogen fixation and Haber–Bosch at 8 AM",
-   "title": "GS-I | Concept – International Migrants Day | 18 December 2026"
+   "title": "GS-I | Concept – International Migrants Day | 18 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "dae494bee3e2b1ed0197c9ccd64ee81d",
+    "why": [
+     "A6 span 1 ends inside the sound (740.66s) – no pause there"
+    ],
+    "checked": "2026-12-19T05:49+05:30",
+    "checker": "simple"
+   }
   },
   {
    "kind": "photo",
@@ -5876,7 +5935,14 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "6fc07354077264f05ce384461455da1a",
+    "why": [],
+    "checked": "2026-12-19T05:49+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "youtube",
@@ -5946,7 +6012,16 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "cc8bbccc5ea1425199dbf627c3c026a4",
+    "why": [
+     "A6 span 1 ends inside the sound (740.66s) – no pause there"
+    ],
+    "checked": "2026-12-19T05:49+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "instagram",
