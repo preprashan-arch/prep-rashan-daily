@@ -1302,6 +1302,58 @@
    "time": "2026-12-19T18:11+05:30",
    "boost": "done",
    "yt_in_comment": false
+  },
+  "mains-premiere-19 December 2026": {
+   "platform": "youtube",
+   "status": "done",
+   "id": "wZ5jLdgzvKs",
+   "url": "https://youtu.be/wZ5jLdgzvKs",
+   "time": "2026-12-19T18:17+05:30",
+   "publish_at": "2026-12-19T20:15:00+05:30",
+   "av_check": "PASS",
+   "av_md5": "3ab73f5e216edd9abdfe4da08f50c34d",
+   "questions": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    9
+   ],
+   "via": "composio",
+   "thumb": "set",
+   "lang": "hi",
+   "scheduled": "2026-12-19T20:15:00+05:30",
+   "processing": "processing",
+   "tries": 0
+  },
+  "live-promo-2026-12-19-te": {
+   "status": "done",
+   "id": 2758,
+   "url": "https://t.me/Prep_Rashan/2758",
+   "time": "2026-12-19T18:18+05:30",
+   "tries": 0
+  },
+  "live-promo-2026-12-19-fa": {
+   "status": "done",
+   "id": "1465479556641770_122118587721531280",
+   "url": "https://www.facebook.com/122107782309531280/posts/122118587721531280",
+   "time": "2026-12-19T18:19+05:30",
+   "tries": 0
+  },
+  "live-promo-2026-12-19-fs": {
+   "status": "done",
+   "id": "1503433321765049",
+   "url": null,
+   "time": "2026-12-19T18:19+05:30",
+   "tries": 0
+  },
+  "live-promo-2026-12-19-is": {
+   "status": "done",
+   "id": "17928786810224785",
+   "url": null,
+   "time": "2026-12-19T18:21+05:30",
+   "tries": 0
   }
  },
  "links": {
