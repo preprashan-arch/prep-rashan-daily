@@ -2,48 +2,17 @@
  "posts": {},
  "links": {},
  "run": {
-  "date": "2026-12-18",
-  "started": "2026-12-18T13:45+05:30",
-  "phase": "finished",
-  "items": 2,
-  "done": [
-   {
-    "file": "17_December_2026",
-    "id": "pa1812-yo-8q",
-    "title": "India–US interim trade agreement – 3-level UPSC Prelims MCQs | GS-III | 17 December 2026 #",
-    "status": "done",
-    "video": "nJ3Qo2HiSNE",
-    "url": "https://youtu.be/nJ3Qo2HiSNE",
-    "via": "own",
-    "uploaded": "2026-12-18T13:45+05:30",
-    "thumb": "set",
-    "scheduled": "2026-12-18T20:09:00+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-18T13:45+05:30"
-   },
-   {
-    "file": "17_December_2026",
-    "id": "pa1812-yo-8a",
-    "title": "GS-III MCQ Answers (3 levels): India–US interim trade agreement | 17 December 2026 #Shorts",
-    "status": "done",
-    "video": "97EG5ElTYgc",
-    "url": "https://youtu.be/97EG5ElTYgc",
-    "via": "own",
-    "uploaded": "2026-12-18T13:45+05:30",
-    "scheduled": "2026-12-18T21:06:00+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-18T13:45+05:30"
-   }
-  ],
+  "date": "2026-12-19",
+  "started": "2026-12-19T06:00+05:30",
+  "phase": "staging",
+  "items": 27,
+  "done": [],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
-  "mode": "midday",
-  "finished": "2026-12-18T13:46+05:30",
-  "updated": "2026-12-18T13:46+05:30"
+  "mode": "morning",
+  "updated": "2026-12-19T06:00+05:30"
  },
  "check": {
   "date": "2026-12-19",
