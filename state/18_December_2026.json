@@ -1325,7 +1325,10 @@
    "lang": "hi",
    "scheduled": "2026-12-19T20:15:00+05:30",
    "processing": "processing",
-   "tries": 0
+   "tries": 0,
+   "premiere": "set",
+   "premiere_set_at": "2026-12-19T18:35+05:30",
+   "premiere_by": "PC (Claude in Chrome, YouTube Studio; read back Premiere 19 Dec 20:15)"
   },
   "live-promo-2026-12-19-te": {
    "status": "done",
