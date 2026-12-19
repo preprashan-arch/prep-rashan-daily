@@ -640,7 +640,9 @@
    "id": "3059163464416733",
    "url": "https://www.facebook.com/reel/3059163464416733/",
    "tries": 0,
-   "time": "2026-12-19T09:03+05:30"
+   "time": "2026-12-19T09:03+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "v51-mains-am-fa": {
    "status": "done",
