@@ -1,0 +1,13 @@
+{
+ "result": "FAIL",
+ "md5": "097c545c0f14460b8b40a98f19a3b2f4",
+ "why": [
+  "A6 start 1: source gap 0.19s at a known sentence end (1342.61s) – the clip is not padded to 0.25s of silence there (clip has 0.14s at 0.00s)"
+ ],
+ "checked": "2026-12-21T00:26+05:30",
+ "checker": "simple",
+ "ids": [
+  "wk2112-yo-1q"
+ ],
+ "name": "wk2112-in-1q_yt_B1.mp4"
+}
