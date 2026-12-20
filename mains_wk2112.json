@@ -1,0 +1,715 @@
+{
+ "edition": "Week 16 Dec–18 Dec 2026",
+ "file": "wk2112",
+ "date": "21 December 2026",
+ "kind": "weekly",
+ "items": [
+  {
+   "n": 1,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "extradition",
+   "case": false,
+   "q": "Why does India often find it difficult to bring back fugitive offenders from abroad? Suggest measures to improve the success of its extradition requests.",
+   "decode": {
+    "directive": "Direct question – give the reasons, then suggest measures",
+    "demands": [
+     "1. Why extradition is difficult",
+     "2. Measures to improve success"
+    ],
+    "limiters": "Bilateral agreements and international cooperation; hidden demand – what foreign courts look for",
+    "skeleton": "Intro: the legal framework → Body: (a) difficulties (b) measures → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Extradition is the formal transfer of an accused or convicted person from one country to another. India works under the Extradition Act, 1962, with 48 bilateral treaties and 12 arrangements; the Ministry of External Affairs is the central authority."
+    ],
+    [
+     "Why it is difficult",
+     "• Without a treaty, the other country's own laws decide.\n• The offence must be punishable in both countries, and trial is limited to the offences approved.\n• Foreign courts test evidence strictly and weigh prison conditions.\n• A Red Notice is not an arrest warrant; diplomacy and politics slow cases."
+    ],
+    [
+     "Measures",
+     "• Stronger forensics and evidence that meet foreign judicial standards.\n• Better prisons and credible assurances on detention.\n• More treaties, and use of multilateral conventions under Section 3(4).\n• Letters Rogatory for evidence abroad, and provisional arrest requests.\n• Close coordination of the MEA, the CBI (INTERPOL's national bureau) and investigators."
+    ],
+    [
+     "Conclusion",
+     "Fugitives can be brought back when strong evidence, humane prisons and active diplomacy go together."
+    ]
+   ],
+   "check": [
+    "Both demands – difficulties and measures",
+    "Evidence: 1962 Act, 48 treaties, Section 3(4), Red Notice, Letters Rogatory",
+    "Legal and diplomatic angles",
+    "Crisp conclusion"
+   ],
+   "word_count": 156,
+   "narr": {
+    "q": "पहला question, GS paper दो से, दस marks का, एक सौ पचास words. Why does India often find it difficult to bring back fugitive offenders from abroad? Suggest measures to improve the success of its extradition requests.",
+    "decode": "इस question को decode करते हैं। ये direct question है, यानी पहले कारण देने हैं, फिर उपाय। दो demands हैं, पहली, extradition मुश्किल क्यों है, और दूसरी, सफलता बढ़ाने के उपाय। Hidden demand है कि विदेशी courts क्या देखती हैं।",
+    "a": [
+     "Introduction में कहिए कि extradition किसी accused या convicted व्यक्ति को एक देश से दूसरे देश को औपचारिक रूप से सौंपना है। India, Extradition Act, उन्नीस सौ बासठ के तहत काम करता है, अड़तालीस bilateral treaties और बारह arrangements के साथ, और Ministry of External Affairs इसकी central authority है।",
+     "पहली sub heading, ये मुश्किल क्यों है। Treaty न हो तो दूसरे देश का अपना क़ानून तय करता है। Offence दोनों देशों में सज़ा योग्य होना चाहिए, और trial सिर्फ़ मंज़ूर किए गए offences तक सीमित रहता है। विदेशी courts evidence को सख़्ती से परखती हैं और jails की हालत भी देखती हैं। और Red Notice arrest warrant नहीं है, diplomacy और politics cases को धीमा करते हैं।",
+     "दूसरी sub heading, उपाय। मज़बूत forensics और ऐसा evidence जो विदेशी judicial standards पर खरा उतरे। बेहतर jails और detention पर भरोसेमंद assurances। ज़्यादा treaties, और section तीन, sub section चार के तहत multilateral conventions का इस्तेमाल। विदेश में evidence जुटाने के लिए Letters Rogatory, और provisional arrest की requests। और MEA, CBI, जो INTERPOL का national bureau है, और investigators के बीच क़रीबी तालमेल।",
+     "Conclusion में कहिए कि भगोड़ों को तभी वापस लाया जा सकता है जब मज़बूत evidence, मानवीय jails और सक्रिय diplomacy साथ चलें।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, मुश्किलें और उपाय, आईं या नहीं, उन्नीस सौ बासठ का Act, अड़तालीस treaties, section तीन, sub section चार, Red Notice और Letters Rogatory जैसा evidence है या नहीं, legal और diplomatic angles हैं या नहीं, और conclusion crisp है या नहीं।"
+   },
+   "src": {
+    "file": "18_December_2026",
+    "n": 5
+   }
+  },
+  {
+   "n": 2,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "minesafety",
+   "case": false,
+   "q": "Despite a long-standing legal framework, disasters in mines continue to recur in India. Examine the gaps in mine-safety governance and suggest remedies.",
+   "decode": {
+    "directive": "Examine – find the gaps with evidence, then suggest",
+    "demands": [
+     "1. Gaps in mine-safety governance",
+     "2. Remedies"
+    ],
+    "limiters": "Government policies and their implementation; statutory bodies; hidden demand – the law exists, enforcement fails",
+    "skeleton": "Intro: framework and the toll → Body: (a) gaps (b) remedies → Conclusion: a safety culture"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Mine safety rests on the Mines Act, 1952, the Directorate General of Mines Safety, the Coal Mines Regulations, 2017 and the Occupational Safety, Health and Working Conditions Code, 2020. Yet coal mining saw about 39 fatal accidents a year in 2020 to 24."
+    ],
+    [
+     "Gaps",
+     "• Inspections are irregular and the safety regulator is stretched.\n• Lapses in ventilation and gas monitoring, such as carbon monoxide build-up.\n• Contract and migrant workers with little training.\n• Weak emergency drills and rescue readiness.\n• Illegal mining, and inquiries that end without accountability."
+    ],
+    [
+     "Remedies",
+     "• Real-time gas sensors linked to a control room.\n• More inspectors, digital inspection records and independent safety audits.\n• Certified training for every contract worker.\n• Well-equipped rescue stations and regular mock drills.\n• Time-bound inquiries with penalties on management."
+    ],
+    [
+     "Conclusion",
+     "The rules exist; what is missing is enforcement and a culture in which safety comes before output."
+    ]
+   ],
+   "check": [
+    "Both demands – gaps and remedies",
+    "Framework named correctly",
+    "Data: about 39 fatal accidents a year",
+    "Specific, practical remedies"
+   ],
+   "word_count": 141,
+   "narr": {
+    "q": "दूसरा question, GS paper दो से, दस marks का, एक सौ पचास words. Despite a long-standing legal framework, disasters in mines continue to recur in India. Examine the gaps in mine-safety governance and suggest remedies.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी evidence के साथ gaps ढूँढना, और फिर remedies suggest करना। दो demands हैं, पहली, mine safety governance के gaps, और दूसरी, remedies। Hidden demand है कि law मौजूद है, enforcement fail होता है।",
+    "a": [
+     "Introduction में कहिए कि mine safety, Mines Act उन्नीस सौ बावन, Directorate General of Mines Safety, Coal Mines Regulations दो हज़ार सत्रह, और Occupational Safety, Health and Working Conditions Code दो हज़ार बीस पर टिकी है। फिर भी दो हज़ार बीस से चौबीस तक coal mining में हर साल लगभग उनतालीस जानलेवा हादसे हुए।",
+     "पहली sub heading, gaps। Inspections नियमित नहीं हैं और safety regulator पर बोझ ज़्यादा है। Ventilation और gas monitoring में चूक होती है, जैसे carbon monoxide का जमा होना। Contract और migrant workers को बहुत कम training मिलती है। Emergency drills और rescue की तैयारी कमज़ोर है। Illegal mining है, और inquiries बिना जवाबदेही के ख़त्म हो जाती हैं।",
+     "दूसरी sub heading, remedies। Control room से जुड़े real time gas sensors। ज़्यादा inspectors, digital inspection records और independent safety audits। हर contract worker के लिए certified training। अच्छे साधनों वाले rescue stations और नियमित mock drills। और management पर penalties के साथ तय समय में inquiries।",
+     "Conclusion में कहिए कि नियम मौजूद हैं, कमी enforcement की है, और ऐसी culture की जिसमें safety output से पहले आए।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, gaps और remedies, आईं या नहीं, framework सही नाम से आया या नहीं, हर साल लगभग उनतालीस हादसों का data है या नहीं, और remedies specific और practical हैं या नहीं।"
+   },
+   "src": {
+    "file": "17_December_2026",
+    "n": 5
+   }
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "edrt",
+   "case": false,
+   "q": "Specialised tribunals were set up to deliver quick justice, yet many now carry heavy backlogs. Examine with reference to Debts Recovery Tribunals, and suggest how technology can help.",
+   "decode": {
+    "directive": "Examine, then suggest",
+    "demands": [
+     "1. Why the tribunals were set up and why backlogs persist",
+     "2. How technology can help"
+    ],
+    "limiters": "Debts Recovery Tribunals; hidden demand – technology alone is not enough",
+    "skeleton": "Intro: purpose of DRTs → Body: (a) the backlog problem (b) role of technology → Conclusion: tech plus capacity"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Debts Recovery Tribunals came into being through the Recovery of Debts and Bankruptcy Act, 1993, so that banks could recover large dues without the delays of civil courts. Today 39 DRTs and 5 appellate tribunals hear such cases."
+    ],
+    [
+     "Why backlogs persist",
+     "• Vacancies of presiding officers and limited staff slow hearings.\n• Repeated adjournments and appeals stretch cases for years.\n• Cases under the SARFAESI Act, 2002 add to the load.\n• Paper-based work makes filing, records and tracking slow."
+    ],
+    [
+     "How technology helps",
+     "• The upgraded e-DRT 2.0 platform allows online filing, online inspection of records and management reports.\n• Digital records cut manual work and make tracking of each case transparent.\n• Data on pending cases helps to spot bottlenecks and plan benches."
+    ],
+    [
+     "Conclusion",
+     "Technology can speed up the process, but faster recovery also needs timely appointments, limits on adjournments and steady staff. Together they can restore the purpose of these tribunals."
+    ]
+   ],
+   "check": [
+    "Both demands – the backlog and the role of technology",
+    "Correct base: RDB Act 1993, 39 DRTs, 5 DRATs",
+    "Balance – technology plus capacity",
+    "Specific suggestions"
+   ],
+   "word_count": 147,
+   "narr": {
+    "q": "तीसरा question, GS paper दो से, दस marks का, एक सौ पचास words. Specialised tribunals were set up to deliver quick justice, yet many now carry heavy backlogs. Examine with reference to Debts Recovery Tribunals, and suggest how technology can help.",
+    "decode": "इस question को decode करते हैं। Directive है examine और फिर suggest। दो demands हैं, पहली, tribunals क्यों बने और backlog क्यों बना रहता है, और दूसरी, technology कैसे मदद कर सकती है। Hidden demand है कि सिर्फ़ technology काफ़ी नहीं।",
+    "a": [
+     "Introduction में कहिए कि Debts Recovery Tribunals, उन्नीस सौ तिरानवे के Recovery of Debts and Bankruptcy Act के तहत बने, ताकि banks civil courts की देरी के बिना बड़े बकाया वसूल सकें, और आज उनतालीस DRTs और पाँच appellate tribunals ऐसे cases सुनते हैं।",
+     "पहली sub heading, backlog क्यों। Presiding officers के खाली पद और कम staff से सुनवाई धीमी होती है। बार बार adjournments और appeals cases को सालों खींचते हैं। SARFAESI Act के cases भी load बढ़ाते हैं, और paper पर काम होने से filing, records और tracking धीमे हैं।",
+     "दूसरी sub heading, technology कैसे मदद करती है। नया e DRT two point zero platform, online filing, records की online inspection और management reports देता है। Digital records से manual काम घटता है और हर case की tracking transparent होती है, और pending cases का data bottlenecks पहचानकर benches की planning में मदद करता है।",
+     "Conclusion में कहिए कि technology process तेज़ कर सकती है, पर जल्दी recovery के लिए समय पर appointments, adjournments पर सीमा और स्थिर staff भी चाहिए, तभी इन tribunals का मक़सद पूरा होगा।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Backlog और technology, दोनों demands आईं या नहीं, उन्नीस सौ तिरानवे का Act, उनतालीस DRTs और पाँच DRATs सही हैं या नहीं, technology और capacity का balance है या नहीं, और suggestions ठोस हैं या नहीं।"
+   },
+   "src": {
+    "file": "16_December_2026",
+    "n": 5
+   }
+  },
+  {
+   "n": 4,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "nitrogen",
+   "case": false,
+   "q": "The Haber–Bosch process made modern food security possible but left behind a costly nitrogen legacy. Examine this statement with reference to fertiliser use in India, and suggest measures to improve nitrogen-use efficiency.",
+   "decode": {
+    "directive": "Examine the statement – both sides with evidence – then suggest measures",
+    "demands": [
+     "1. How Haber–Bosch enabled food security",
+     "2. The nitrogen legacy in India",
+     "3. Measures for nitrogen-use efficiency"
+    ],
+    "limiters": "Fertiliser use in India; hidden demand – the price distortion behind overuse",
+    "skeleton": "Intro: the process → Body: (a) the gift (b) the legacy in India (c) measures → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Nitrogen makes up 78% of the air, but plants can use it only once it is fixed as ammonia or nitrate. The Haber–Bosch process, developed by Fritz Haber in 1909 and scaled up by Carl Bosch in 1913, makes ammonia from nitrogen and hydrogen at high temperature and pressure over an iron catalyst."
+    ],
+    [
+     "The gift",
+     "• Cheap nitrogen fertiliser lifted yields far beyond what biological fixation allowed.\n• Between 1900 and 2024 the world's people rose from 1.66 billion to 8.16 billion, and the urban share went from 16.2% to 57.6%.\n• In India, urea with high-yielding seeds and irrigation drove the Green Revolution."
+    ],
+    [
+     "The legacy in India",
+     "• Urea is priced far below phosphatic and potassic fertilisers, so farmers overuse it and soil nutrients go out of balance.\n• Use is heaviest in the rice–wheat belt of Punjab, Haryana and western Uttar Pradesh.\n• Losses cause soil acidity, nitrate in groundwater, eutrophication, nitrous oxide emissions and ammonia that forms PM2.5.\n• Imports of fertiliser and natural gas, and a heavy subsidy bill."
+    ],
+    [
+     "Measures",
+     "• The 4R approach – right source, rate, time and place – with Soil Health Cards.\n• Neem-coated urea, and PM-PRANAM incentives for States that cut chemical use.\n• Gradual price reform so all nutrients are priced in balance.\n• Pulses and legumes in rotation, organic manure and natural farming.\n• Precision tools and green ammonia under the National Green Hydrogen Mission."
+    ],
+    [
+     "Conclusion",
+     "The goal now is not more nitrogen but more crop per unit of nitrogen, so that food security and a healthy environment go together."
+    ]
+   ],
+   "check": [
+    "All three demands – gift, legacy, measures",
+    "Evidence: 1909, 1913, 78%, population and urban figures, rice–wheat belt",
+    "Price distortion explained",
+    "Practical measures and conclusion"
+   ],
+   "word_count": 252,
+   "narr": {
+    "q": "चौथा question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. The Haber–Bosch process made modern food security possible but left behind a costly nitrogen legacy. Examine this statement with reference to fertiliser use in India, and suggest measures to improve nitrogen-use efficiency.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी statement के दोनों पहलू evidence के साथ देखने हैं, फिर उपाय। तीन demands हैं, पहली, Haber Bosch ने food security कैसे दी, दूसरी, India में nitrogen की विरासत, और तीसरी, nitrogen use efficiency के उपाय। Hidden demand है overuse के पीछे की price distortion।",
+    "a": [
+     "Introduction में कहिए कि हवा का अठहत्तर percent हिस्सा nitrogen है, लेकिन पौधे इसे तभी ले पाते हैं जब ये ammonia या nitrate के रूप में fix हो। Haber Bosch process, जिसे Fritz Haber ने उन्नीस सौ नौ में बनाया और Carl Bosch ने उन्नीस सौ तेरह में बड़े पैमाने पर चलाया, iron catalyst पर ऊँचे temperature और pressure में nitrogen और hydrogen से ammonia बनाता है।",
+     "पहली sub heading, ये देन। सस्ते nitrogen fertiliser ने पैदावार को biological fixation की सीमा से बहुत आगे पहुँचाया। उन्नीस सौ से दो हज़ार चौबीस के बीच दुनिया की आबादी एक point छियासठ billion से आठ point सोलह billion हुई, और शहरी हिस्सा सोलह point दो percent से सत्तावन point छह percent। India में high yielding बीजों और सिंचाई के साथ urea ने Green Revolution को आगे बढ़ाया।",
+     "दूसरी sub heading, India में विरासत। Urea की क़ीमत phosphatic और potassic fertilisers से बहुत कम है, इसलिए किसान इसका ज़्यादा इस्तेमाल करते हैं और मिट्टी के nutrients का balance बिगड़ता है। सबसे ज़्यादा इस्तेमाल पंजाब, हरियाणा और पश्चिमी उत्तर प्रदेश की rice wheat belt में है। Losses से मिट्टी में acidity, groundwater में nitrate, eutrophication, nitrous oxide emissions और PM two point five बनाने वाली ammonia आती है। साथ में fertiliser और natural gas का import और भारी subsidy bill।",
+     "तीसरी sub heading, उपाय। चार R approach, यानी right source, rate, time और place, Soil Health Cards के साथ। Neem coated urea, और PM प्रणाम के तहत chemical इस्तेमाल घटाने वाले States को incentives। धीरे धीरे price reform, ताकि सभी nutrients की क़ीमत balance में हो। Rotation में दालें और legumes, organic manure और natural farming। और precision tools, साथ में National Green Hydrogen Mission के तहत green ammonia।",
+     "Conclusion में कहिए कि अब लक्ष्य ज़्यादा nitrogen नहीं, बल्कि nitrogen की हर unit से ज़्यादा फ़सल है, ताकि food security और स्वस्थ पर्यावरण साथ चलें।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands, यानी देन, विरासत और उपाय, आईं या नहीं, उन्नीस सौ नौ, उन्नीस सौ तेरह, अठहत्तर percent, आबादी और शहरी हिस्से के figures और rice wheat belt जैसा evidence है या नहीं, price distortion समझाई गई या नहीं, और उपाय और conclusion practical हैं या नहीं।"
+   },
+   "src": {
+    "file": "18_December_2026",
+    "n": 7
+   }
+  },
+  {
+   "n": 5,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "shm",
+   "case": false,
+   "q": "Sensor-based structural health monitoring is being introduced on India's National Highways. Explain how it works, and how digital twins can take such monitoring from early warning to prediction.",
+   "decode": {
+    "directive": "Explain the working, then the role of digital twins",
+    "demands": [
+     "1. How highway structural health monitoring works",
+     "2. How digital twins move it from warning to prediction"
+    ],
+    "limiters": "Infrastructure – roads; science and technology in everyday life; hidden demand – reactive to predictive maintenance",
+    "skeleton": "Intro: reactive to predictive → Body: (a) working (b) digital twins → Conclusion with challenges"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Highway assets are usually repaired after they fail. The National Highways Authority of India's structural health monitoring aims to make maintenance preventive and predictive."
+    ],
+    [
+     "How it works",
+     "• Sensors on critical reinforced earth and reinforced soil walls at flyover approaches and high embankments: prism targets for 3D movement, tilt meters and crack meters.\n• IoT gateways send data to a round-the-clock cloud dashboard.\n• An early warning system with three levels – alert (green), action (amber) and critical (red) – sends SMS and e-mail alerts.\n• Rolled out in five zones within 90 days, then monitored for 24 months."
+    ],
+    [
+     "Role of digital twins",
+     "• A digital twin is a virtual copy kept in step with the real structure, unlike a static model or a one-way digital shadow.\n• Fed by the sensors, it can simulate loads, rain and settlement, forecast wear and test repairs before they are made."
+    ],
+    [
+     "Conclusion",
+     "Cost, data security and skilled staff are hurdles, but together these tools can make highways safer and extend their life."
+    ]
+   ],
+   "check": [
+    "Both demands – working and digital twins",
+    "Evidence: RE/RS walls, sensors, three alert levels, five zones, 90 days, 24 months",
+    "Distinction from model and shadow",
+    "Challenges in the conclusion"
+   ],
+   "word_count": 162,
+   "narr": {
+    "q": "पाँचवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. Sensor-based structural health monitoring is being introduced on India's National Highways. Explain how it works, and how digital twins can take such monitoring from early warning to prediction.",
+    "decode": "इस question को decode करते हैं। Directive है explain, यानी पहले working समझानी है, फिर digital twins की भूमिका। दो demands हैं, पहली, highway structural health monitoring कैसे काम करती है, और दूसरी, digital twins इसे warning से prediction तक कैसे ले जाते हैं। Hidden demand है reactive से predictive maintenance।",
+    "a": [
+     "Introduction में कहिए कि highway assets की मरम्मत आम तौर पर उनके fail होने के बाद होती है। National Highways Authority of India की structural health monitoring का मक़सद maintenance को preventive और predictive बनाना है।",
+     "पहली sub heading, ये कैसे काम करती है। Flyover approaches और ऊँचे embankments की critical reinforced earth और reinforced soil walls पर sensors लगते हैं, three D movement के लिए prism targets, tilt meters और crack meters। IoT gateways data को चौबीसों घंटे चलने वाले cloud dashboard तक भेजते हैं। तीन levels वाला early warning system है, alert यानी green, action यानी amber, और critical यानी red, जो SMS और e-mail alerts भेजता है। ये पाँच zones में नब्बे दिनों में लगेगा, फिर चौबीस महीने monitoring होगी।",
+     "दूसरी sub heading, digital twins की भूमिका। Digital twin असली structure की virtual copy है, जो उसके साथ लगातार sync रहती है, static model या one way digital shadow से अलग। Sensors के data से ये loads, बारिश और धँसाव का simulation कर सकता है, घिसाव का अनुमान लगा सकता है, और मरम्मत को करने से पहले test कर सकता है।",
+     "Conclusion में कहिए कि cost, data security और skilled staff चुनौतियाँ हैं, लेकिन ये tools मिलकर highways को ज़्यादा सुरक्षित बना सकते हैं और उनकी उम्र बढ़ा सकते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, working और digital twins, आईं या नहीं, RE और RS walls, sensors, तीन alert levels, पाँच zones, नब्बे दिन और चौबीस महीने जैसा evidence है या नहीं, model और shadow से फ़र्क़ बताया या नहीं, और conclusion में चुनौतियाँ हैं या नहीं।"
+   },
+   "src": {
+    "file": "18_December_2026",
+    "n": 8
+   }
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "ibc",
+   "case": false,
+   "q": "A decade of the Insolvency and Bankruptcy Code has transformed India's credit culture but not yet its resolution timelines. Evaluate, and suggest reforms to strengthen the Code.",
+   "decode": {
+    "directive": "Evaluate – judge achievements against shortfalls, then suggest",
+    "demands": [
+     "1. Achievements and shortfalls of the Code",
+     "2. Reforms to strengthen it"
+    ],
+    "limiters": "Indian economy – banking and resolution of stressed assets; hidden demand – behaviour change versus process delay",
+    "skeleton": "Intro: why the Code came → Body: (a) achievements (b) shortfalls (c) reforms → Conclusion: second-generation reforms"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Enacted in 2016 on the advice of the Bankruptcy Law Reforms Committee, the Code replaced a scattered regime of the 1985 sick-companies law, recovery tribunals and the 2002 securitisation law with one time-bound process."
+    ],
+    [
+     "Achievements",
+     "• Creditors in control: a committee of creditors approves a plan with 66% of the vote.\n• A 180-day process, extendable by 90 days, with an outer limit of 330 days.\n• Defaulting promoters barred from bidding, so many borrowers now settle before admission.\n• Banks' bad loans fell from about 12% in 2017 to below 2% by 2026.\n• Pre-packaged insolvency for small firms since 2021, and a trained profession of over 4,000 insolvency professionals."
+    ],
+    [
+     "Shortfalls",
+     "• Many cases cross the 330-day limit.\n• The tribunals face vacancies and heavy case loads.\n• A large share ends in liquidation, often with deep haircuts.\n• Overlap among regulators and repeated litigation slow outcomes."
+    ],
+    [
+     "Reforms",
+     "• More tribunal benches and members, with digital case handling.\n• Early-warning signals so firms enter the process while still viable.\n• Interim finance for firms under resolution.\n• Wider out-of-court and pre-packaged routes, and rules for group and cross-border insolvency.\n• Coordination among the insolvency board, RBI, SEBI and CCI."
+    ],
+    [
+     "Conclusion",
+     "The Code has changed how borrowers behave; the next decade must change how fast cases close, through capacity and second-generation reform."
+    ]
+   ],
+   "check": [
+    "Both demands – evaluation and reforms",
+    "Data: 66% vote, 330 days, bad loans 12% to below 2%",
+    "Shortfalls stated honestly",
+    "Specific reforms and a forward-looking conclusion"
+   ],
+   "word_count": 209,
+   "narr": {
+    "q": "छठा question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. A decade of the Insolvency and Bankruptcy Code has transformed India's credit culture but not yet its resolution timelines. Evaluate, and suggest reforms to strengthen the Code.",
+    "decode": "इस question को decode करते हैं। Directive है evaluate, यानी achievements को shortfalls के सामने जाँचना, और फिर reforms suggest करना। दो demands हैं, पहली, Code के achievements और shortfalls, और दूसरी, इसे मज़बूत करने के reforms। Hidden demand है behaviour change बनाम process में देरी।",
+    "a": [
+     "Introduction में कहिए कि Bankruptcy Law Reforms Committee की सलाह पर दो हज़ार सोलह में बना Code, उन्नीस सौ पचासी के sick companies law, recovery tribunals और दो हज़ार दो के securitisation law वाली बिखरी व्यवस्था की जगह एक time bound process लाया।",
+     "पहली sub heading, achievements। Creditors control में हैं, committee of creditors छियासठ percent vote से plan approve करती है। एक सौ अस्सी दिन का process, नब्बे दिन बढ़ सकता है, और बाहरी सीमा तीन सौ तीस दिन। Default करने वाले promoters bid नहीं कर सकते, इसलिए कई borrowers admission से पहले ही settle कर लेते हैं। Banks के bad loans दो हज़ार सत्रह में लगभग बारह percent से गिरकर दो हज़ार छब्बीस तक दो percent से नीचे आ गए। दो हज़ार इक्कीस से छोटी firms के लिए pre packaged insolvency है, और चार हज़ार से ज़्यादा insolvency professionals का trained profession बना।",
+     "दूसरी sub heading, shortfalls। कई cases तीन सौ तीस दिन की सीमा पार कर जाते हैं। Tribunals में vacancies और भारी case load है। बड़ा हिस्सा liquidation में ख़त्म होता है, अक्सर गहरे haircuts के साथ। Regulators का overlap और बार बार की litigation नतीजों को धीमा करते हैं।",
+     "तीसरी sub heading, reforms। ज़्यादा tribunal benches और members, digital case handling के साथ। Early warning signals, ताकि firms viable रहते हुए ही process में आएँ। Resolution के दौरान firms को interim finance। Out of court और pre packaged routes का विस्तार, और group और cross border insolvency के rules। और insolvency board, RBI, SEBI और CCI के बीच coordination।",
+     "Conclusion में कहिए कि Code ने borrowers का व्यवहार बदल दिया है, अगले दशक में capacity और second generation reform से ये बदलना है कि cases कितनी जल्दी बंद होते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, evaluation और reforms, आईं या नहीं, छियासठ percent vote, तीन सौ तीस दिन और bad loans बारह से दो percent से नीचे जैसा data है या नहीं, shortfalls ईमानदारी से लिखे या नहीं, और reforms specific हैं और conclusion आगे की सोच वाला है या नहीं।"
+   },
+   "src": {
+    "file": "17_December_2026",
+    "n": 7
+   }
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "livestock",
+   "case": false,
+   "q": "How can digital technologies raise the productivity of India's livestock sector? Discuss the barriers smallholders face in adopting them.",
+   "decode": {
+    "directive": "Discuss – the ways technology helps, then the barriers",
+    "demands": [
+     "1. How digital technologies raise productivity",
+     "2. Barriers for smallholders"
+    ],
+    "limiters": "Animal rearing; technology in agriculture; hidden demand – most herds are small",
+    "skeleton": "Intro: India's place in milk → Body: (a) technologies (b) barriers → Conclusion: reach through cooperatives"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "India is the largest producer of milk, at 253.81 million tonnes in 2025–26, about a quarter of world output. Yet most animals are kept in small herds with low yields."
+    ],
+    [
+     "Technologies",
+     "• A 12-digit ear-tag identity for every animal, linked to a national livestock database, for breeding and disease records.\n• Muzzle biometrics and IoT collars that spot heat and illness early.\n• AI-based advice on balanced feed.\n• Tele-veterinary care and 4,019 mobile veterinary units on a toll-free helpline.\n• Digital records that ease credit and insurance, and online markets for milk and animals."
+    ],
+    [
+     "Barriers",
+     "• Low digital skills and the cost of devices.\n• Patchy broadband in villages.\n• Unclear data ownership and privacy.\n• Few veterinary and repair services nearby.\n• Small herds make returns on technology thin."
+    ],
+    [
+     "Conclusion",
+     "Delivered through dairy cooperatives and women's self-help groups, with subsidised devices and clear data rules, these tools can lift smallholder incomes."
+    ]
+   ],
+   "check": [
+    "Both demands – technologies and barriers",
+    "Data: 253.81 million tonnes, 4,019 units",
+    "Smallholder focus kept",
+    "Practical way forward"
+   ],
+   "word_count": 145,
+   "narr": {
+    "q": "सातवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. How can digital technologies raise the productivity of India's livestock sector? Discuss the barriers smallholders face in adopting them.",
+    "decode": "इस question को decode करते हैं। Directive है discuss, यानी technology कैसे मदद करती है, और फिर barriers। दो demands हैं, पहली, digital technologies productivity कैसे बढ़ाती हैं, और दूसरी, smallholders की barriers। Hidden demand है कि ज़्यादातर herds छोटे हैं।",
+    "a": [
+     "Introduction में कहिए कि India दूध का सबसे बड़ा producer है, दो हज़ार पच्चीस छब्बीस में दो सौ तिरपन point आठ एक million tonnes, यानी दुनिया के output का लगभग एक चौथाई। फिर भी ज़्यादातर पशु छोटे herds में हैं और yield कम है।",
+     "पहली sub heading, technologies। हर पशु के लिए बारह अंकों की ear tag identity, जो national livestock database से जुड़ी है, यानी पशु आधार, breeding और disease records के लिए। Muzzle biometrics और IoT collars, जो heat और बीमारी जल्दी पकड़ते हैं। Balanced feed पर AI based सलाह। Tele veterinary care, और toll free helpline पर चार हज़ार उन्नीस mobile veterinary units। और digital records, जिनसे credit और insurance आसान होते हैं, साथ में दूध और पशुओं के online markets।",
+     "दूसरी sub heading, barriers। Digital skills कम हैं और devices महँगे हैं। गाँवों में broadband अधूरा है। Data ownership और privacy साफ़ नहीं है। पास में veterinary और repair services कम हैं। और छोटे herds में technology पर return कम मिलता है।",
+     "Conclusion में कहिए कि dairy cooperatives और महिलाओं के self help groups के ज़रिए, subsidised devices और साफ़ data rules के साथ, ये tools smallholders की आमदनी बढ़ा सकते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, technologies और barriers, आईं या नहीं, दो सौ तिरपन point आठ एक million tonnes और चार हज़ार उन्नीस units जैसा data है या नहीं, smallholder focus बना रहा या नहीं, और way forward practical है या नहीं।"
+   },
+   "src": {
+    "file": "17_December_2026",
+    "n": 8
+   }
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "azure",
+   "case": false,
+   "q": "What is concentration risk in cloud computing? Examine how far India's framework for critical information infrastructure addresses it, and suggest measures for digital resilience.",
+   "decode": {
+    "directive": "What is + Examine + suggest – define, test the framework, then give measures",
+    "demands": [
+     "1. Meaning of concentration risk in cloud computing",
+     "2. How far the present framework addresses it",
+     "3. Measures for digital resilience"
+    ],
+    "limiters": "Cloud computing; critical information infrastructure in India; hidden demand – private systems that serve the public",
+    "skeleton": "Intro: definition + recent outage → Body: (a) the risk (b) the framework and its gaps (c) measures → Conclusion: resilience by design"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Concentration risk arises when many essential services depend on a few cloud providers, so one failure stops them all together. Global cloud computing rests largely on three firms, and a recent outage at one of them grounded hundreds of flights in India."
+    ],
+    [
+     "The risk shown",
+     "• On 14 December 2026 one airline cancelled 287 of its 2,253 flights, hitting 51,264 passengers.\n• Reservation and departure control systems failed together because they shared one provider.\n• The same pattern can affect banking, payments, health and government services."
+    ],
+    [
+     "How far the framework addresses it",
+     "• Section 70 of the IT Act, 2000 lets the Government declare protected systems, such as air traffic management and railway reservation.\n• Airline booking and departure systems are not covered, though they serve the public.\n• The aviation regulator's call of 10 December 2026 for backup IT systems was only advice, not a binding rule."
+    ],
+    [
+     "Measures",
+     "• Make backups binding for essential sectors, with audited multi-cloud or in-house backup systems.\n• Bring large cloud providers under direct oversight, as financial institutions are.\n• Widen the list of protected systems, and run regular outage drills.\n• Build public computing capacity, such as a proposed national computing corporation, for the base layer."
+    ],
+    [
+     "Conclusion",
+     "Cloud brings scale and efficiency, but resilience must be designed in. Binding backups, wider protection and shared public capacity can keep one fault from stalling the economy."
+    ]
+   ],
+   "check": [
+    "All three demands – definition, framework, measures",
+    "Correct law: Section 70 of the IT Act, 2000",
+    "Evidence from the recent outage",
+    "Specific, sector-wise measures"
+   ],
+   "word_count": 222,
+   "narr": {
+    "q": "आठवाँ question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. What is concentration risk in cloud computing? Examine how far India's framework for critical information infrastructure addresses it, and suggest measures for digital resilience.",
+    "decode": "इस question को decode करते हैं। Directive है what is, examine और suggest, यानी definition, framework की परख, और फिर measures। तीन demands हैं, पहली, cloud computing में concentration risk का मतलब, दूसरी, मौजूदा framework इसे कितना संभालता है, और तीसरी, digital resilience के उपाय। Hidden demand है वो private systems जो public की सेवा करते हैं।",
+    "a": [
+     "Introduction में definition दीजिए। Concentration risk तब होता है जब बहुत सी ज़रूरी services कुछ ही cloud providers पर टिकी हों, और एक की गड़बड़ी सबको एक साथ रोक दे। दुनिया का cloud computing ज़्यादातर तीन firms पर टिका है, और हाल में उनमें से एक के outage ने India में सैकड़ों flights रोक दीं।",
+     "पहली sub heading, risk कैसे दिखा। चौदह December दो हज़ार छब्बीस को एक airline ने अपनी दो हज़ार दो सौ तिरपन में से दो सौ सत्तासी flights cancel कीं, और इक्यावन हज़ार दो सौ चौंसठ passengers पर असर पड़ा। Reservation और departure control systems एक साथ रुके, क्योंकि provider एक था। यही banking, payments, health और सरकारी services में भी हो सकता है।",
+     "दूसरी sub heading, framework कितना संभालता है। IT Act के Section सत्तर से सरकार protected systems घोषित कर सकती है, जैसे air traffic management और railway reservation। पर airline booking और departure systems इसमें नहीं हैं, जबकि वे public की सेवा करते हैं। और दस December को aviation regulator की backup IT systems वाली बात सिर्फ़ advice थी, binding rule नहीं।",
+     "तीसरी sub heading, measures। ज़रूरी sectors के लिए backups binding कीजिए, audited multi cloud या अपने backup systems के साथ। बड़े cloud providers को financial institutions की तरह सीधी निगरानी में लाइए। Protected systems की list बढ़ाइए और नियमित outage drills कीजिए। और base layer के लिए public computing capacity बनाइए, जैसे प्रस्तावित national computing corporation।",
+     "Conclusion में कहिए कि cloud से scale और efficiency आती है, पर resilience design में होनी चाहिए, और binding backups, wider protection और साझा public capacity, एक गड़बड़ी को पूरी economy रोकने से बचा सकते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Definition, framework और measures, तीनों आए या नहीं, IT Act का Section सत्तर सही है या नहीं, हाल के outage का evidence है या नहीं, और measures sector के हिसाब से ठोस हैं या नहीं।"
+   },
+   "src": {
+    "file": "16_December_2026",
+    "n": 7
+   }
+  },
+  {
+   "n": 9,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "aadhaarpqc",
+   "case": false,
+   "q": "What is post-quantum cryptography? Explain why digital public infrastructure such as Aadhaar must prepare for quantum threats well before large quantum computers exist.",
+   "decode": {
+    "directive": "What is + Explain – define, then give the reasons",
+    "demands": [
+     "1. Meaning of post-quantum cryptography",
+     "2. Why preparation must start now"
+    ],
+    "limiters": "Digital public infrastructure; Aadhaar; hidden demand – data stolen today can be read later",
+    "skeleton": "Intro: definition → Body: (a) the threat (b) why act now + India's steps → Conclusion: crypto-agility"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Post-quantum cryptography means encryption methods that stay secure against both ordinary and quantum computers. They rest on hard mathematical problems and run on today's computers, without any quantum hardware."
+    ],
+    [
+     "The threat",
+     "• Large quantum computers could one day break today's public-key methods such as RSA and elliptic-curve encryption.\n• Identity, welfare and payment systems depend on that encryption for trust."
+    ],
+    [
+     "Why act now",
+     "• Data captured today can be stored and decrypted later, once quantum machines mature.\n• Migrating large systems takes years, so it must begin early.\n• The identity authority has asked agencies to adopt ML-KEM key exchange over TLS 1.3 by 15 January 2027, a preventive step, since Aadhaar encryption has not been broken.\n• This fits the National Quantum Mission and a time-bound migration advised by the national cyber agency."
+    ],
+    [
+     "Conclusion",
+     "Changing the locks before the thieves get new tools is the right course. Crypto-agility, the ability to switch algorithms quickly, should become a standard for all digital public infrastructure."
+    ]
+   ],
+   "check": [
+    "Both demands – definition and reasons",
+    "The 'store now, decrypt later' idea",
+    "Correct facts: ML-KEM, TLS 1.3, 15 January 2027",
+    "A forward-looking conclusion"
+   ],
+   "word_count": 159,
+   "narr": {
+    "q": "नौवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. What is post-quantum cryptography? Explain why digital public infrastructure such as Aadhaar must prepare for quantum threats well before large quantum computers exist.",
+    "decode": "इस question को decode करते हैं। Directive है what is और explain, यानी definition और फिर कारण। दो demands हैं, पहली, post quantum cryptography का मतलब, और दूसरी, तैयारी अभी से क्यों। Hidden demand है कि आज चुराया गया data बाद में पढ़ा जा सकता है।",
+    "a": [
+     "Introduction में कहिए कि post quantum cryptography, ऐसे encryption methods हैं जो ordinary और quantum, दोनों computers के सामने safe रहें, ये कठिन mathematical problems पर टिके हैं और आज के computers पर ही चलते हैं, किसी quantum hardware के बिना।",
+     "पहली sub heading, ख़तरा। बड़े quantum computers किसी दिन RSA और elliptic curve जैसे आज के public key methods तोड़ सकते हैं, और identity, welfare और payment systems का भरोसा इसी encryption पर टिका है।",
+     "दूसरी sub heading, अभी क्यों। आज पकड़ा गया data store करके बाद में, quantum machines आने पर, decrypt किया जा सकता है। बड़े systems बदलने में सालों लगते हैं। इसलिए identity authority ने agencies से पंद्रह January दो हज़ार सत्ताईस तक TLS one point three पर ML KEM key exchange अपनाने को कहा है, जो एक preventive कदम है, क्योंकि आधार का encryption टूटा नहीं है। ये National Quantum Mission और national cyber agency की time bound migration वाली सलाह से मेल खाता है।",
+     "Conclusion में कहिए कि चोरों के नए tools आने से पहले ताले बदलना सही रास्ता है, और crypto agility, यानी algorithms जल्दी बदल पाने की क्षमता, हर digital public infrastructure का standard बननी चाहिए।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Definition और कारण, दोनों आए या नहीं, store now decrypt later का idea है या नहीं, ML KEM, TLS one point three और पंद्रह January जैसे facts सही हैं या नहीं, और conclusion आगे की सोच वाला है या नहीं।"
+   },
+   "src": {
+    "file": "16_December_2026",
+    "n": 8
+   }
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "topic": "ethics_case",
+   "case": true,
+   "q": "You are the Protector of Emigrants for a region that sends many workers to West Asia after years of failed rains. Checking complaints, you find that a registered recruiting agency has charged workers far more than the fee the law allows; most paid through loans against their small plots of land, and some sold their cattle. Forty of them are to fly next week to jobs on construction sites. Suspending the agency now would delay their jobs and swell their debts, and several workers plead with you to let them go. The agency's owner is close to an influential local leader, who calls to suggest you 'look into it after the workers leave'. Your senior advises you to avoid trouble, as the matter could reach the media and delay other approvals pending in your office.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate the options available to you and suggest the course of action you should take, with reasons.",
+   "decode": {
+    "directive": "Case study – (a) issues and stakeholders, (b) options and a reasoned course of action",
+    "demands": [
+     "(a) Ethical issues and stakeholders",
+     "(b) Options with merits and demerits, and the chosen course"
+    ],
+    "limiters": "Your role as Protector of Emigrants; workers' debts and jobs at stake; political pressure to delay action",
+    "skeleton": "Dilemma → (a) issues + stakeholders → options → chosen course → long-term measures → values"
+   },
+   "answer": [
+    [
+     "The dilemma",
+     "The law must be enforced against exploitation, but acting at once may hurt the very workers it protects, while political pressure urges delay."
+    ],
+    [
+     "(a) Ethical issues and stakeholders",
+     "• Rule of law versus short-term relief for the workers.\n• Integrity versus political pressure and a senior's advice.\n• The workers' dignity and freedom from debt bondage versus their immediate need for jobs.\n• Stakeholders: the workers and their families, the agency, the local leader, your senior, the foreign employers, the government and other jobseekers."
+    ],
+    [
+     "Options",
+     "• Wait until the workers leave: avoids hardship now, but rewards the illegal fee and yields to pressure.\n• Suspend the agency at once: firm, but strands the workers.\n• Act against the agency now while protecting the workers' departure: lawful and humane, though harder to manage."
+    ],
+    [
+     "Course of action",
+     "• Record statements and verify the fees; begin action against the agency under the emigration law.\n• Check each employment contract on the eMigrate portal and let genuine departures go ahead under supervision.\n• Order a refund of the excess fees and tie the agency's case to it.\n• Inform the senior in writing about the leader's call; link the workers to bank credit and insurance under the Pravasi Bharatiya Bima Yojana."
+    ],
+    [
+     "Long-term measures and values",
+     "• Published fee limits, a helpline for jobseekers and fair-recruitment clauses in labour agreements.\n• Values: integrity, courage, compassion and impartiality."
+    ]
+   ],
+   "check": [
+    "Both parts (a) and (b) answered",
+    "All stakeholders named",
+    "Options with merits and demerits",
+    "A lawful, humane and practical course of action with values"
+   ],
+   "word_count": 221,
+   "narr": {
+    "q": "दसवाँ question, GS paper चार से, case study, बीस marks का, दो सौ पचास words. You are the Protector of Emigrants for a region that sends many workers to West Asia after years of failed rains. Checking complaints, you find that a registered recruiting agency has charged workers far more than the fee the law allows; most paid through loans against their small plots of land, and some sold their cattle. Forty of them are to fly next week to jobs on construction sites. Suspending the agency now would delay their jobs and swell their debts, and several workers plead with you to let them go. The agency's owner is close to an influential local leader, who calls to suggest you 'look into it after the workers leave'. Your senior advises you to avoid trouble, as the matter could reach the media and delay other approvals pending in your office.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate the options available to you and suggest the course of action you should take, with reasons.",
+    "decode": "इस case को decode करते हैं। ये case study है, यानी part a में ethical issues और stakeholders, और part b में options तौलकर reasons के साथ course of action देना है। Limiters हैं, Protector of Emigrants के रूप में आपकी भूमिका, workers के क़र्ज़ और नौकरियाँ दाँव पर, और action टालने का political दबाव।",
+    "a": [
+     "पहले dilemma एक line में लिखिए। Exploitation के ख़िलाफ़ क़ानून लागू करना है, लेकिन तुरंत action उन्हीं workers को नुक़सान पहुँचा सकता है जिन्हें क़ानून बचाता है, और political दबाव टालने को कह रहा है।",
+     "Part a में ethical issues लिखिए। Rule of law बनाम workers के लिए फ़ौरी राहत। Integrity बनाम political दबाव और senior की सलाह। Workers की dignity और debt bondage से आज़ादी बनाम नौकरी की तुरंत ज़रूरत। फिर stakeholders, यानी workers और उनके परिवार, agency, local leader, आपके senior, विदेशी employers, सरकार और दूसरे jobseekers।",
+     "अब options। पहला, workers के जाने तक रुकना, अभी की तकलीफ़ टलती है, लेकिन illegal fee को इनाम मिलता है और दबाव के आगे झुकना होता है। दूसरा, agency को तुरंत suspend करना, सख़्त है, लेकिन workers अटक जाते हैं। तीसरा, workers का जाना सुरक्षित रखते हुए agency पर अभी action, ये lawful और humane है, भले सँभालना मुश्किल हो।",
+     "Course of action। बयान record कीजिए और fees की जाँच कीजिए, emigration law के तहत agency पर action शुरू कीजिए। हर employment contract को eMigrate portal पर check कीजिए और असली departures को निगरानी में होने दीजिए। ज़्यादा ली गई fees की वापसी का आदेश दीजिए और agency के case को उससे जोड़िए। Leader के call के बारे में senior को लिखित में बताइए, और workers को bank credit और प्रवासी भारतीय बीमा योजना के insurance से जोड़िए।",
+     "आख़िर में long term measures और values। Fee की सीमाएँ public हों, jobseekers के लिए helpline हो, और labour agreements में fair recruitment की शर्तें हों। Values हैं, integrity, courage, compassion और impartiality।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Part a और part b दोनों आए या नहीं, सभी stakeholders के नाम हैं या नहीं, options के merits और demerits हैं या नहीं, और values के साथ lawful, humane और practical course of action है या नहीं।"
+   },
+   "src": {
+    "file": "18_December_2026",
+    "n": 10
+   }
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "Why does India often find it difficult to bring back fugitive offenders from abroad? Suggest measures to improve the success of its extradition requests.",
+   "case": false,
+   "topic": "extradition"
+  },
+  {
+   "n": 2,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "Despite a long-standing legal framework, disasters in mines continue to recur in India. Examine the gaps in mine-safety governance and suggest remedies.",
+   "case": false,
+   "topic": "minesafety"
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "Specialised tribunals were set up to deliver quick justice, yet many now carry heavy backlogs. Examine with reference to Debts Recovery Tribunals, and suggest how technology can help.",
+   "case": false,
+   "topic": "edrt"
+  },
+  {
+   "n": 4,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "The Haber–Bosch process made modern food security possible but left behind a costly nitrogen legacy. Examine this statement with reference to fertiliser use in India, and suggest measures to improve nitrogen-use efficiency.",
+   "case": false,
+   "topic": "nitrogen"
+  },
+  {
+   "n": 5,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "Sensor-based structural health monitoring is being introduced on India's National Highways. Explain how it works, and how digital twins can take such monitoring from early warning to prediction.",
+   "case": false,
+   "topic": "shm"
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "A decade of the Insolvency and Bankruptcy Code has transformed India's credit culture but not yet its resolution timelines. Evaluate, and suggest reforms to strengthen the Code.",
+   "case": false,
+   "topic": "ibc"
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "How can digital technologies raise the productivity of India's livestock sector? Discuss the barriers smallholders face in adopting them.",
+   "case": false,
+   "topic": "livestock"
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "What is concentration risk in cloud computing? Examine how far India's framework for critical information infrastructure addresses it, and suggest measures for digital resilience.",
+   "case": false,
+   "topic": "azure"
+  },
+  {
+   "n": 9,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "What is post-quantum cryptography? Explain why digital public infrastructure such as Aadhaar must prepare for quantum threats well before large quantum computers exist.",
+   "case": false,
+   "topic": "aadhaarpqc"
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "q": "You are the Protector of Emigrants for a region that sends many workers to West Asia after years of failed rains. Checking complaints, you find that a registered recruiting agency has charged workers far more than the fee the law allows; most paid through loans against their small plots of land, and some sold their cattle. Forty of them are to fly next week to jobs on construction sites. Suspending the agency now would delay their jobs and swell their debts, and several workers plead with you to let them go. The agency's owner is close to an influential local leader, who calls to suggest you 'look into it after the workers leave'. Your senior advises you to avoid trouble, as the matter could reach the media and delay other approvals pending in your office.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate the options available to you and suggest the course of action you should take, with reasons.",
+   "case": true,
+   "topic": "ethics_case"
+  }
+ ],
+ "vote": {
+  "am": "Which question should we decode on YouTube tonight? Comment 1, 2, 3, 4 or 5 👇",
+  "pm": "Which one should we decode tonight at 8:15 PM? Vote 6, 7, 8, 9 or 10 in the comments 👇"
+ },
+ "slots": [
+  9,
+  15
+ ],
+ "src_editions": [
+  "16_December_2026",
+  "17_December_2026",
+  "18_December_2026"
+ ]
+}
