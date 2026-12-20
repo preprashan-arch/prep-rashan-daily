@@ -1617,6 +1617,14 @@
    "handover": "uploaded",
    "tries": 0,
    "time": "2026-12-19T22:03+05:30"
+  },
+  "day-zip-2026-12-20": {
+   "status": "done",
+   "file": "Prep-Rashan_Posting_Pack_20_December_2026.zip",
+   "md5": "36a7af29d4d5c931548190a7eab36c1f",
+   "note": "0 posts – no edition; ZIP = posting list + record + growth Word files; sent 21:44, handed over",
+   "tries": 0,
+   "time": "2026-12-20T21:45+05:30"
   }
  },
  "links": {
