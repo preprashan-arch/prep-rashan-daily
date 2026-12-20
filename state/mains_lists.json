@@ -52,5 +52,57 @@
    "11_December_2026",
    "12_December_2026"
   ]
+ },
+ "wk2112": {
+  "kind": "weekly",
+  "date": "21 December 2026",
+  "label": "Week 16 Dec–18 Dec 2026",
+  "src": [
+   {
+    "file": "18_December_2026",
+    "n": 5
+   },
+   {
+    "file": "17_December_2026",
+    "n": 5
+   },
+   {
+    "file": "16_December_2026",
+    "n": 5
+   },
+   {
+    "file": "18_December_2026",
+    "n": 7
+   },
+   {
+    "file": "18_December_2026",
+    "n": 8
+   },
+   {
+    "file": "17_December_2026",
+    "n": 7
+   },
+   {
+    "file": "17_December_2026",
+    "n": 8
+   },
+   {
+    "file": "16_December_2026",
+    "n": 7
+   },
+   {
+    "file": "16_December_2026",
+    "n": 8
+   },
+   {
+    "file": "18_December_2026",
+    "n": 10
+   }
+  ],
+  "eds": [
+   "16_December_2026",
+   "17_December_2026",
+   "18_December_2026"
+  ]
  }
 }
