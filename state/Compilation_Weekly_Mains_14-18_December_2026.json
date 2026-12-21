@@ -1,13 +1,19 @@
 {
  "posts": {
   "cm-yo-02": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-21T18:15+05:30"
+   "time": "2026-12-21T18:17+05:30",
+   "id": "rGTXFzHPY3s",
+   "url": "https://youtu.be/rGTXFzHPY3s",
+   "uploaded": "2026-12-21T18:16+05:30",
+   "thumb": "set",
+   "lang": "hi"
   }
  },
  "links": {
   "TG_CDCA": "https://t.me/Prep_Rashan/2841",
-  "TG_CMCQ": "https://t.me/Prep_Rashan/2842"
+  "TG_CMCQ": "https://t.me/Prep_Rashan/2842",
+  "YT_MAINS": "https://youtu.be/rGTXFzHPY3s"
  }
 }
