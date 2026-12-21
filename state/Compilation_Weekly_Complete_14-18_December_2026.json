@@ -1,0 +1,22 @@
+{
+ "posts": {
+  "cc-te-01": {
+   "status": "done",
+   "id": 2841,
+   "url": "https://t.me/Prep_Rashan/2841",
+   "tries": 0,
+   "time": "2026-12-21T18:16+05:30"
+  },
+  "cc-te-02": {
+   "status": "done",
+   "id": 2842,
+   "url": "https://t.me/Prep_Rashan/2842",
+   "tries": 0,
+   "time": "2026-12-21T18:16+05:30"
+  }
+ },
+ "links": {
+  "TG_CDCA": "https://t.me/Prep_Rashan/2841",
+  "TG_CMCQ": "https://t.me/Prep_Rashan/2842"
+ }
+}
