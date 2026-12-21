@@ -2744,6 +2744,46 @@
    "tries": 0,
    "time": "2026-12-21T17:35+05:30",
    "boost": "done"
+  },
+  "wk2112-te-7q1": {
+   "status": "done",
+   "id": 2835,
+   "url": "https://t.me/Prep_Rashan/2835",
+   "poll": 2836,
+   "tries": 0,
+   "time": "2026-12-21T18:03+05:30"
+  },
+  "wk2112-te-7q2": {
+   "status": "done",
+   "id": 2837,
+   "url": "https://t.me/Prep_Rashan/2837",
+   "poll": 2838,
+   "tries": 0,
+   "time": "2026-12-21T18:03+05:30"
+  },
+  "wk2112-te-7q3": {
+   "status": "done",
+   "id": 2839,
+   "url": "https://t.me/Prep_Rashan/2839",
+   "poll": 2840,
+   "tries": 0,
+   "time": "2026-12-21T18:03+05:30"
+  },
+  "wk2112-18-is": {
+   "status": "done",
+   "id": "17924864331533103",
+   "url": "https://www.instagram.com/stories/prep_rashan/4057035608338845857",
+   "source": null,
+   "tries": 0,
+   "time": "2026-12-21T18:03+05:30"
+  },
+  "wk2112-18-fs": {
+   "status": "done",
+   "id": "4177269499244787",
+   "url": null,
+   "raw": "{\"data\": {\"id\": null, \"post_id\": \"4177269499244787\", \"success\": true}, \"error\": null, \"log_id\": \"log_VkkMfNRhAfaz\", \"result_type\": \"completed\"}",
+   "tries": 0,
+   "time": "2026-12-21T18:03+05:30"
   }
  },
  "links": {
