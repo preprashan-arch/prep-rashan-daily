@@ -2701,7 +2701,9 @@
    "url": "https://www.facebook.com/reel/1993532508276488/",
    "raw": "{\"data\": {\"id\": \"1993532508276488\"}, \"error\": null, \"log_id\": \"log_OgEhTwdH89W5\", \"result_type\": \"completed\"}",
    "tries": 0,
-   "time": "2026-12-21T17:05+05:30"
+   "time": "2026-12-21T17:05+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   }
  },
  "links": {
