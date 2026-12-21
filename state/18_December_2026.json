@@ -2784,6 +2784,14 @@
    "raw": "{\"data\": {\"id\": null, \"post_id\": \"4177269499244787\", \"success\": true}, \"error\": null, \"log_id\": \"log_VkkMfNRhAfaz\", \"result_type\": \"completed\"}",
    "tries": 0,
    "time": "2026-12-21T18:03+05:30"
+  },
+  "wk2112-fa-7q": {
+   "status": "done",
+   "id": "2397335704141620",
+   "url": "https://www.facebook.com/reel/2397335704141620/",
+   "raw": "{\"data\": {\"id\": \"2397335704141620\"}, \"error\": null, \"log_id\": \"log_UWENQpVZGyou\", \"result_type\": \"completed\"}",
+   "tries": 0,
+   "time": "2026-12-21T18:08+05:30"
   }
  },
  "links": {
