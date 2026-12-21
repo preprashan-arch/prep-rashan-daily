@@ -2986,6 +2986,44 @@
    "url": "https://t.me/Prep_Rashan/2914",
    "tries": 0,
    "time": "2026-12-21T20:15+05:30"
+  },
+  "wk2112-answers-te": {
+   "status": "done",
+   "id": 2915,
+   "url": "https://t.me/Prep_Rashan/2915",
+   "tries": 0,
+   "time": "2026-12-21T21:03+05:30"
+  },
+  "wk2112-te-8a": {
+   "status": "done",
+   "id": 2916,
+   "url": "https://t.me/Prep_Rashan/2916",
+   "tries": 0,
+   "time": "2026-12-21T21:03+05:30"
+  },
+  "wk2112-answers-fa": {
+   "status": "done",
+   "id": "1465479556641770_122118996753531280",
+   "photo_id": "122118996723531280",
+   "url": "https://www.facebook.com/122107782309531280/posts/122118996753531280",
+   "raw": "{\"data\": {\"id\": \"122118996723531280\", \"post_id\": \"1465479556641770_122118996753531280\"}, \"error\": null, \"log_id\": \"log_LbjwDQaTBDoN\", \"result_type\": \"completed\"}",
+   "tries": 0,
+   "time": "2026-12-21T21:03+05:30"
+  },
+  "wk2112-fa-8a": {
+   "status": "done",
+   "id": "1223451873688565",
+   "url": "https://www.facebook.com/reel/1223451873688565/",
+   "raw": "{\"data\": {\"id\": \"1223451873688565\"}, \"error\": null, \"log_id\": \"log_I8F1iReVBjSy\", \"result_type\": \"completed\"}",
+   "tries": 0,
+   "time": "2026-12-21T21:03+05:30"
+  },
+  "wk2112-answers-in": {
+   "status": "done",
+   "id": "18001931550116700",
+   "url": "https://www.instagram.com/p/DhNzvCflJf4/",
+   "tries": 0,
+   "time": "2026-12-21T21:03+05:30"
   }
  },
  "links": {
