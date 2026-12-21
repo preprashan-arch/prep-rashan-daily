@@ -2901,6 +2901,21 @@
    "url": "https://t.me/Prep_Rashan/2907",
    "tries": 0,
    "time": "2026-12-21T19:32+05:30"
+  },
+  "wk2112-in-7c": {
+   "status": "done",
+   "id": "18213377704370815",
+   "url": "https://www.instagram.com/reel/DhNppRahsE_/",
+   "tries": 0,
+   "time": "2026-12-21T19:35+05:30"
+  },
+  "wk2112-fa-7c": {
+   "status": "done",
+   "id": "1593682939372327",
+   "url": "https://www.facebook.com/reel/1593682939372327/",
+   "raw": "{\"data\": {\"id\": \"1593682939372327\"}, \"error\": null, \"log_id\": \"log_XsTzw8A2gNJX\", \"result_type\": \"completed\"}",
+   "tries": 0,
+   "time": "2026-12-21T19:35+05:30"
   }
  },
  "links": {
