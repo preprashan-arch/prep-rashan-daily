@@ -2075,7 +2075,9 @@
    "url": "https://www.facebook.com/reel/1117460794640835/",
    "raw": "{\"data\": {\"id\": \"1117460794640835\"}, \"error\": null, \"log_id\": \"log_GbvfXF_P5Wk-\", \"result_type\": \"completed\"}",
    "tries": 0,
-   "time": "2026-12-21T06:10+05:30"
+   "time": "2026-12-21T06:10+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   }
  },
  "links": {
