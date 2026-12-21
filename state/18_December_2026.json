@@ -2828,6 +2828,39 @@
    "owner_rule": "no reply in 30 min after 18:14 send - uploaded because every Mains check passed (owner 21 Dec ~18:05)",
    "tries": 0,
    "time": "2026-12-21T18:47+05:30"
+  },
+  "mains-live-te-21 December 2026": {
+   "platform": "telegram",
+   "status": "done",
+   "id": 2868,
+   "url": "https://t.me/Prep_Rashan/2868",
+   "tries": 0,
+   "time": "2026-12-21T18:49+05:30"
+  },
+  "mains-live-fa-21 December 2026": {
+   "platform": "facebook",
+   "status": "done",
+   "id": "1465479556641770_122118972747531280",
+   "photo_id": "122118972723531280",
+   "url": "https://www.facebook.com/122107782309531280/posts/122118972747531280",
+   "tries": 0,
+   "time": "2026-12-21T18:49+05:30"
+  },
+  "mains-live-fs-21 December 2026": {
+   "platform": "facebook",
+   "status": "done",
+   "id": "1731064365306980",
+   "url": null,
+   "tries": 0,
+   "time": "2026-12-21T18:49+05:30"
+  },
+  "mains-live-is-21 December 2026": {
+   "platform": "instagram",
+   "status": "done",
+   "id": "18115704203523018",
+   "url": "https://www.instagram.com/stories/prep_rashan/4057058991591728507",
+   "tries": 0,
+   "time": "2026-12-21T18:49+05:30"
   }
  },
  "links": {
