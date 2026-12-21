@@ -2861,6 +2861,21 @@
    "url": "https://www.instagram.com/stories/prep_rashan/4057058991591728507",
    "tries": 0,
    "time": "2026-12-21T18:49+05:30"
+  },
+  "wk2112-te-7a": {
+   "status": "done",
+   "id": 2882,
+   "url": "https://t.me/Prep_Rashan/2882",
+   "tries": 0,
+   "time": "2026-12-21T19:03+05:30"
+  },
+  "wk2112-fa-7a": {
+   "status": "done",
+   "id": "1187723540619745",
+   "url": "https://www.facebook.com/reel/1187723540619745/",
+   "raw": "{\"data\": {\"id\": \"1187723540619745\"}, \"error\": null, \"log_id\": \"log_WSvFyAfMpMtr\", \"result_type\": \"completed\"}",
+   "tries": 0,
+   "time": "2026-12-21T19:03+05:30"
   }
  },
  "links": {
