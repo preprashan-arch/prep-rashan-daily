@@ -2660,7 +2660,9 @@
    "id": "3604521830395329",
    "url": "https://www.facebook.com/reel/3604521830395329/",
    "tries": 0,
-   "time": "2026-12-21T16:03+05:30"
+   "time": "2026-12-21T16:03+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "wk2112-16-is": {
    "status": "done",
