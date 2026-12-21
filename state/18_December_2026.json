@@ -2190,6 +2190,36 @@
    "time": "2026-12-21T08:10+05:30",
    "boost": "done",
    "yt_in_comment": false
+  },
+  "wk2112-mains-am-te": {
+   "status": "done",
+   "id": 2792,
+   "url": "https://t.me/Prep_Rashan/2792",
+   "poll": 2793,
+   "tries": 0,
+   "time": "2026-12-21T09:03+05:30"
+  },
+  "wk2112-te-2a": {
+   "status": "done",
+   "id": 2794,
+   "url": "https://t.me/Prep_Rashan/2794",
+   "tries": 0,
+   "time": "2026-12-21T09:03+05:30"
+  },
+  "wk2112-mains-am-in": {
+   "status": "done",
+   "id": "18115095686353392",
+   "url": "https://www.instagram.com/reel/DhMhUNzvdWV/",
+   "tries": 0,
+   "time": "2026-12-21T09:03+05:30"
+  },
+  "wk2112-mains-am-fa": {
+   "status": "done",
+   "id": "1465479556641770_122118881925531280",
+   "photo_id": "122118881901531280",
+   "url": "https://www.facebook.com/122107782309531280/posts/122118881925531280",
+   "tries": 0,
+   "time": "2026-12-21T09:03+05:30"
   }
  },
  "links": {
