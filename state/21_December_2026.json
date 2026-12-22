@@ -499,7 +499,9 @@
    "url": "https://www.facebook.com/reel/1234666269518605/",
    "raw": "{\"data\": {\"id\": \"1234666269518605\"}, \"error\": null, \"log_id\": \"log_U_1kJYZDJxqq\", \"result_type\": \"completed\"}",
    "tries": 0,
-   "time": "2026-12-22T09:13+05:30"
+   "time": "2026-12-22T09:13+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   }
  },
  "links": {
