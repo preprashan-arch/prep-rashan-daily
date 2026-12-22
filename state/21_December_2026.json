@@ -1429,6 +1429,29 @@
    "time": "2026-12-22T19:10+05:30",
    "boost": "done",
    "yt_in_comment": false
+  },
+  "pa2212-te-7c": {
+   "status": "done",
+   "id": 2993,
+   "url": "https://t.me/Prep_Rashan/2993",
+   "tries": 0,
+   "time": "2026-12-22T19:32+05:30"
+  },
+  "v51-18-ti": {
+   "status": "done",
+   "id": 2994,
+   "url": "https://t.me/Prep_Rashan/2994",
+   "tries": 0,
+   "time": "2026-12-22T19:32+05:30"
+  },
+  "pa2212-fa-7p": {
+   "status": "done",
+   "id": "1465479556641770_122119188831531280",
+   "photo_id": "122119188813531280",
+   "url": "https://www.facebook.com/122107782309531280/posts/122119188831531280",
+   "raw": "{\"data\": {\"id\": \"122119188813531280\", \"post_id\": \"1465479556641770_122119188831531280\"}, \"error\": null, \"log_id\": \"log_pxwfc0xzoJSh\", \"result_type\": \"completed\"}",
+   "tries": 0,
+   "time": "2026-12-22T19:32+05:30"
   }
  },
  "links": {
