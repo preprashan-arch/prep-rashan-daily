@@ -1602,6 +1602,14 @@
    "url": "https://t.me/Prep_Rashan/3007",
    "tries": 0,
    "time": "2026-12-22T21:07+05:30"
+  },
+  "pa2212-fa-8a": {
+   "status": "done",
+   "id": "1692730919028766",
+   "url": "https://www.facebook.com/reel/1692730919028766/",
+   "raw": "{\"data\": {\"id\": \"1692730919028766\"}, \"error\": null, \"log_id\": \"log_jpxhhRObgAfJ\", \"result_type\": \"completed\"}",
+   "tries": 0,
+   "time": "2026-12-22T21:11+05:30"
   }
  },
  "links": {
