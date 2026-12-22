@@ -1647,6 +1647,21 @@
    "source": "pa2212-in-1q",
    "tries": 0,
    "time": "2026-12-22T21:31+05:30"
+  },
+  "pa2212-in-8c": {
+   "status": "done",
+   "id": "18045650873892785",
+   "url": "https://www.instagram.com/reel/DhQcllWh2Q-/",
+   "tries": 0,
+   "time": "2026-12-22T21:39+05:30"
+  },
+  "pa2212-fa-8c": {
+   "status": "done",
+   "id": "999648106342126",
+   "url": "https://www.facebook.com/reel/999648106342126/",
+   "raw": "{\"data\": {\"id\": \"999648106342126\"}, \"error\": null, \"log_id\": \"log_bcnWOTK8XlMG\", \"result_type\": \"completed\"}",
+   "tries": 0,
+   "time": "2026-12-22T21:39+05:30"
   }
  },
  "links": {
