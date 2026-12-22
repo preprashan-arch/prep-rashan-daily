@@ -1511,6 +1511,21 @@
    "raw": "{\"data\": {\"id\": null, \"post_id\": \"1870340097444374\", \"success\": true}, \"error\": null, \"log_id\": \"log_SRX_2RUJwsbO\", \"result_type\": \"completed\"}",
    "tries": 0,
    "time": "2026-12-22T20:04+05:30"
+  },
+  "pa2212-in-8q": {
+   "status": "done",
+   "id": "18041381012851429",
+   "url": "https://www.instagram.com/reel/DhQSdKiIKK-/",
+   "tries": 0,
+   "time": "2026-12-22T20:10+05:30"
+  },
+  "pa2212-fa-8q": {
+   "status": "done",
+   "id": "1861411691842012",
+   "url": "https://www.facebook.com/reel/1861411691842012/",
+   "raw": "{\"data\": {\"id\": \"1861411691842012\"}, \"error\": null, \"log_id\": \"log_N67bRX1M8CaW\", \"result_type\": \"completed\"}",
+   "tries": 0,
+   "time": "2026-12-22T20:10+05:30"
   }
  },
  "links": {
