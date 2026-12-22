@@ -1105,7 +1105,9 @@
    "url": "https://www.facebook.com/reel/1567261305451615/",
    "raw": "{\"data\": {\"id\": \"1567261305451615\"}, \"error\": null, \"log_id\": \"log_FlfUL9zPzBCM\", \"result_type\": \"completed\"}",
    "tries": 0,
-   "time": "2026-12-22T15:05+05:30"
+   "time": "2026-12-22T15:05+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   }
  },
  "links": {
