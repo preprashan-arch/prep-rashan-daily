@@ -1345,6 +1345,31 @@
    "time": "2026-12-22T18:06+05:30",
    "boost": "done",
    "yt_in_comment": false
+  },
+  "mains-premiere-22 December 2026": {
+   "platform": "youtube",
+   "status": "done",
+   "id": "qPqrk5oR774",
+   "url": "https://youtu.be/qPqrk5oR774",
+   "publish_at": "2026-12-22T20:15:00+05:30",
+   "av_check": "PASS",
+   "av_md5": "1b45294bc2040b6229e4f40444fc98a0",
+   "questions": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    9
+   ],
+   "via": "composio",
+   "thumb": "set",
+   "lang": "hi",
+   "scheduled": "2026-12-22T20:15:00+05:30",
+   "owner_rule": "no reply in 30 min after the 17:44 send - uploaded (owner 21 Nov 2026 19:13)",
+   "time": "2026-12-22T18:17+05:30",
+   "processing": "processing (18:18)",
+   "tries": 0
   }
  },
  "links": {
