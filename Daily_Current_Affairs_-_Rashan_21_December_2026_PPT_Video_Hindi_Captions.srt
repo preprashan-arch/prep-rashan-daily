@@ -1,0 +1,5040 @@
+1
+00:00:00,000 --> 00:00:05,226
+नमस्ते students. UPSC राशन, यानी प्रेप राशन ट्यूटोरियल की एक unit,
+
+2
+00:00:05,226 --> 00:00:08,187
+के Daily Current Affairs राशन में आपका स्वागत है।
+
+3
+00:00:08,187 --> 00:00:13,134
+आज की date है इक्कीस December दो हज़ार छब्बीस। आज हम अठारह topics cover करेंगे,
+
+4
+00:00:13,134 --> 00:00:18,149
+चारों GS papers से। हर topic के बाद उसी विषय के PYQ और FQ आएँगे,
+
+5
+00:00:18,149 --> 00:00:21,262
+और हर topic के साथ Prelims hook और Mains angle भी।
+
+6
+00:00:21,262 --> 00:00:25,181
+आज population policy और इथियोपिया की mapping से लेकर House of Lords,
+
+7
+00:00:25,181 --> 00:00:28,238
+Semicon two point O और चिल्का Lake तक बहुत कुछ है,
+
+8
+00:00:28,238 --> 00:00:33,281
+तो ध्यान से सुनिए और साथ में notes बनाते चलिए। तो चलिए शुरू करते हैं।
+
+9
+00:00:33,281 --> 00:00:37,670
+पहले आज का plan देख लेते हैं। GS Paper एक में तीन topics हैं:
+
+10
+00:00:37,670 --> 00:00:43,103
+population policies और two child norm, इथियोपिया की mapping, और सुकापाइका River।
+
+11
+00:00:43,103 --> 00:00:48,314
+GS Paper दो में चार topics हैं: House of Lords का reform, Parliament के sessions,
+
+12
+00:00:48,314 --> 00:00:52,667
+VB G RAM G, और autism के लिए stem cell therapy पर Supreme Court।
+
+13
+00:00:52,667 --> 00:00:58,127
+GS Paper तीन में दस topics हैं: Indian agriculture, rainwater harvesting,
+
+14
+00:00:58,127 --> 00:01:02,927
+exports और exporters, drones और counter drone security, Semicon two point O,
+
+15
+00:01:02,927 --> 00:01:07,206
+HTT forty अंकुर trainer aircraft, चिल्का Lake, Little Stint, MERS,
+
+16
+00:01:07,206 --> 00:01:12,764
+और National Board for Wildlife। और GS Paper चार में आज की news से values।
+
+17
+00:01:12,764 --> 00:01:18,606
+चलिए शुरू करते हैं GS Paper एक से, यानी history, culture, society और geography।
+
+18
+00:01:18,606 --> 00:01:23,396
+इस section में तीन topics हैं। पहला topic, Indian Society,
+
+19
+00:01:23,396 --> 00:01:28,342
+population and associated issues: Two Child Norm Before a Larger Bench:
+
+20
+00:01:28,342 --> 00:01:31,318
+From Population Control to Rights and Choice।
+
+21
+00:01:31,318 --> 00:01:36,475
+मंगला भीमराव इंगले versus The Additional Commissioner, अमरावती Division,
+
+22
+00:01:36,475 --> 00:01:41,096
+दो हज़ार छब्बीस में Supreme Court ने कहा कि India का Total Fertility Rate,
+
+23
+00:01:41,096 --> 00:01:45,832
+जो दो हज़ार तीन में लगभग तीन point शून्य था, अब एक point नौ रह गया है,
+
+24
+00:01:45,832 --> 00:01:48,509
+यानी replacement level दो point एक से नीचे,
+
+25
+00:01:48,509 --> 00:01:51,838
+और इसलिए Court ने two child norm वाले अपने पुराने फ़ैसले,
+
+26
+00:01:51,838 --> 00:01:57,218
+जावेद versus State of हरियाणा, दो हज़ार तीन, को एक larger Bench के पास भेज दिया है।
+
+27
+00:01:57,218 --> 00:02:02,998
+Figures देखिए। एक point नौ, यानी India TFR now। दो point एक, यानी replacement level।
+
+28
+00:02:02,998 --> 00:02:06,518
+तीन point शून्य, यानी TFR around दो हज़ार तीन। उन्नीस सौ बावन,
+
+29
+00:02:06,518 --> 00:02:09,978
+यानी family planning programme। Illustration में:
+
+30
+00:02:09,978 --> 00:02:15,687
+From population control to population and development। इसमें हैं: उन्नीस सौ बावन;
+
+31
+00:02:15,687 --> 00:02:20,890
+National Family Planning Programme; उन्नीस सौ पचहत्तर से सतहत्तर; Emergency drive,
+
+32
+00:02:20,890 --> 00:02:26,297
+coercion backfires; उन्नीस सौ चौरानवे; ICPD, rights, choice,
+
+33
+00:02:26,297 --> 00:02:31,997
+quality of care; दो हज़ार तीन; जावेद, two child norm upheld; दो हज़ार छब्बीस;
+
+34
+00:02:31,997 --> 00:02:36,519
+Referred to a larger Bench; TFR एक point नौ। नीचे Replacement level:
+
+35
+00:02:36,519 --> 00:02:42,280
+TFR दो point एक, India is now below it at about एक point नौ। Key terms: Fertility,
+
+36
+00:02:42,280 --> 00:02:47,130
+यानी the number of births in a population। Coercive, यानी using force or penalties।
+
+37
+00:02:47,130 --> 00:02:52,270
+Stabilisation, यानी reaching a steady population size। अब चार cards। पहला card,
+
+38
+00:02:52,270 --> 00:02:56,950
+the case: जावेद दो हज़ार तीन upheld norm, इंगले दो हज़ार छब्बीस, larger Bench,
+
+39
+00:02:56,950 --> 00:03:01,650
+और Not struck down। दूसरा card, the numbers: TFR तीन point शून्य से एक point नौ,
+
+40
+00:03:01,650 --> 00:03:07,230
+Replacement दो point एक, और Ageing ahead। तीसरा card, the risks: Anti poor,
+
+41
+00:03:07,230 --> 00:03:12,470
+anti women, Adverse sex ratio, और Coercion backfires। चौथा card, the shift:
+
+42
+00:03:12,470 --> 00:03:16,884
+ICPD उन्नीस सौ चौरानवे, Rights and choice, और Quality of care।
+
+43
+00:03:16,884 --> 00:03:19,526
+Prelims hook, in English:
+
+44
+00:03:19,526 --> 00:03:23,124
+TFR three point zero two thousand three to one point nine;
+
+45
+00:03:23,124 --> 00:03:25,069
+replacement two point one;
+
+46
+00:03:25,069 --> 00:03:28,952
+जावेद two thousand three sent to larger Bench twenty twenty six;
+
+47
+00:03:28,952 --> 00:03:34,127
+National Family Planning Programme nineteen fifty two; ICPD nineteen ninety four.
+
+48
+00:03:34,127 --> 00:03:37,253
+यानी जावेद versus State of हरियाणा,
+
+49
+00:03:37,253 --> 00:03:41,989
+दो हज़ार तीन में Supreme Court ने दो से ज़्यादा बच्चों वाले लोगों को पंचायत posts से
+
+50
+00:03:41,989 --> 00:03:44,357
+disqualify करने वाले कानून को सही माना था,
+
+51
+00:03:44,357 --> 00:03:49,221
+दो हज़ार छब्बीस के मंगला भीमराव इंगले case में Court ने कहा कि अब demographic हालात
+
+52
+00:03:49,221 --> 00:03:53,348
+बदल गए हैं, TFR लगभग तीन point शून्य से गिरकर एक point नौ पर है,
+
+53
+00:03:53,348 --> 00:03:58,272
+जबकि replacement level दो point एक है, Court ने जावेद को larger Bench के पास भेजा,
+
+54
+00:03:58,272 --> 00:04:00,878
+लेकिन सारे two child laws को रद्द नहीं किया,
+
+55
+00:04:00,878 --> 00:04:04,709
+India ने उन्नीस सौ बावन में National Family Planning Programme शुरू किया, Emergency,
+
+56
+00:04:04,709 --> 00:04:07,805
+उन्नीस सौ पचहत्तर से उन्नीस सौ सतहत्तर,
+
+57
+00:04:07,805 --> 00:04:11,720
+के दौरान family planning की ज़बरदस्ती ने इसे बहुत unpopular बना दिया,
+
+58
+00:04:11,720 --> 00:04:16,107
+चीन की one child policy, उन्नीस सौ उन्यासी से उन्नीस सौ अस्सी, से sex ratio बिगड़ा,
+
+59
+00:04:16,107 --> 00:04:21,402
+और उन्नीस सौ चौरानवे के ICPD ने दुनिया का focus population control से हटाकर
+
+60
+00:04:21,402 --> 00:04:25,910
+population and development पर रखा। Mains angle, in English:
+
+61
+00:04:25,910 --> 00:04:28,953
+Below replacement fertility and the two child norm,
+
+62
+00:04:28,953 --> 00:04:32,773
+why India population policy must move from coercion to rights,
+
+63
+00:04:32,773 --> 00:04:34,672
+choice and quality of care.
+
+64
+00:04:34,672 --> 00:04:39,196
+यानी Mains में यह सवाल बन सकता है कि जब fertility replacement level से नीचे आ चुकी
+
+65
+00:04:39,196 --> 00:04:43,045
+है, तो two child norm जैसे coercive कदमों की जगह rights,
+
+66
+00:04:43,045 --> 00:04:47,700
+choice और quality of care पर टिकी population policy क्यों ज़रूरी है।
+
+67
+00:04:47,700 --> 00:04:53,332
+अब इसी विषय के PYQ और FQ। Previous year and possible questions. PYQ,
+
+68
+00:04:53,332 --> 00:04:59,110
+Prelims, in English: No direct PYQ, nearest: UPSC CSE Prelims twenty eleven:
+
+69
+00:04:59,110 --> 00:05:04,097
+India is regarded as a country with Demographic Dividend. This is due to, option A,
+
+70
+00:05:04,097 --> 00:05:08,785
+Its high population in the age group below fifteen years, option B,
+
+71
+00:05:08,785 --> 00:05:14,296
+Its high population in the age group of fifteen to sixty four years, option C,
+
+72
+00:05:14,296 --> 00:05:18,914
+Its high population in the age group above sixty five years, option D,
+
+73
+00:05:18,914 --> 00:05:23,791
+Its high total population. PYQ, Mains, in English:
+
+74
+00:05:23,791 --> 00:05:29,631
+No direct PYQ, nearest: UPSC CSE Mains twenty fifteen, GS I:
+
+75
+00:05:29,631 --> 00:05:34,586
+Critically examine whether growing population is the cause of poverty OR poverty is
+
+76
+00:05:34,586 --> 00:05:38,831
+the main cause of population increase in India. FQ, Prelims, in English:
+
+77
+00:05:38,831 --> 00:05:43,289
+With reference to India population, consider the following statements: one.
+
+78
+00:05:43,289 --> 00:05:48,534
+India Total Fertility Rate is now below the replacement level of two point one. two.
+
+79
+00:05:48,534 --> 00:05:52,852
+In twenty twenty six the Supreme Court struck down all two child laws for local
+
+80
+00:05:52,852 --> 00:05:53,850
+bodies. three.
+
+81
+00:05:53,850 --> 00:05:58,041
+The ICPD of nineteen ninety four shifted the focus from population control to
+
+82
+00:05:58,041 --> 00:06:01,848
+population and development. Which of the statements given above are correct?
+
+83
+00:06:01,848 --> 00:06:06,356
+option A, one and two only, option B, two and three only, option C,
+
+84
+00:06:06,356 --> 00:06:11,731
+one and three only, option D, one, two and three. Ans: c. FQ, Mains, in English:
+
+85
+00:06:11,731 --> 00:06:14,924
+With India fertility now below the replacement level,
+
+86
+00:06:14,924 --> 00:06:19,805
+do coercive measures such as the two child norm still have a place in population
+
+87
+00:06:19,805 --> 00:06:23,512
+policy? Discuss in the light of a rights based approach.
+
+88
+00:06:23,512 --> 00:06:28,944
+Answer in two hundred fifty words, fifteen marks दूसरा topic,
+
+89
+00:06:28,944 --> 00:06:32,770
+World Geography, places in the news: इथियोपिया on the Map:
+
+90
+00:06:32,770 --> 00:06:36,398
+Horn of अफ़्रीका Highland Giant Gets an Executive Presidency।
+
+91
+00:06:36,398 --> 00:06:39,242
+इथियोपिया ने constitutional amendments approve किए हैं,
+
+92
+00:06:39,242 --> 00:06:43,370
+जिनसे Prime Minister का पद ख़त्म होकर एक Executive Presidency बनेगी,
+
+93
+00:06:43,370 --> 00:06:47,760
+Prime Minister अबी अहमद के April दो हज़ार सत्ताईस में President बनने की उम्मीद है,
+
+94
+00:06:47,760 --> 00:06:51,656
+और दोबारा चुने गए तो वे दो हज़ार उनतालीस तक पद पर रह सकते हैं।
+
+95
+00:06:51,656 --> 00:06:57,272
+तो आज map पर इथियोपिया। Figures देखिए। उन्नीस सौ तिरानवे, यानी landlocked since। दो,
+
+96
+00:06:57,272 --> 00:07:01,276
+यानी most populous in अफ़्रीका। छह, यानी neighbouring countries।
+
+97
+00:07:01,276 --> 00:07:05,992
+April दो हज़ार सत्ताईस, यानी executive Presidency due। Illustration में: इथियोपिया:
+
+98
+00:07:05,992 --> 00:07:10,369
+a landlocked highland in the Horn of अफ़्रीका। इसमें हैं: इथियोपिया; इरिट्रिया,
+
+99
+00:07:10,369 --> 00:07:15,752
+north; जिबूती, main sea gateway; Highlands, रास दाशेन; अफ़ार triple junction,
+
+100
+00:07:15,752 --> 00:07:20,709
+एर्टा आले; Blue Nile from Lake ताना; GERD on the Blue Nile। नीचे Capital:
+
+101
+00:07:20,709 --> 00:07:24,891
+अदीस अबाबा, headquarters of the African Union। Key terms: Landlocked,
+
+102
+00:07:24,891 --> 00:07:27,621
+यानी with no coastline of its own। Triple junction,
+
+103
+00:07:27,621 --> 00:07:32,189
+यानी where three plate boundaries meet। Headwaters, यानी the source area of a river।
+
+104
+00:07:32,189 --> 00:07:37,109
+अब चार cards। पहला card, place: Horn of अफ़्रीका, Capital अदीस अबाबा,
+
+105
+00:07:37,109 --> 00:07:42,469
+और Landlocked since उन्नीस सौ तिरानवे। दूसरा card, land: इथियोपियन Highlands,
+
+106
+00:07:42,469 --> 00:07:47,889
+रास दाशेन, और अफ़ार triple junction। तीसरा card, water: Blue Nile, Lake ताना, ओमो,
+
+107
+00:07:47,889 --> 00:07:51,969
+Lake तुर्काना, और GERD dispute। चौथा card, now: PM office abolished,
+
+108
+00:07:51,969 --> 00:07:57,289
+Executive Presidency, और AU, BRICS, IGAD। Prelims hook, in English: Ethiopia:
+
+109
+00:07:57,289 --> 00:08:02,405
+landlocked since nineteen ninety three; AU HQ; Ras Dashen;
+
+110
+00:08:02,405 --> 00:08:08,149
+Afar triple junction; Blue Nile, Lake Tana; Omo, Turkana; GERD.
+
+111
+00:08:08,149 --> 00:08:11,069
+यानी इथियोपिया, Horn of अफ़्रीका में है,
+
+112
+00:08:11,069 --> 00:08:14,860
+इसकी capital अदीस अबाबा है और currency इथियोपियन Birr,
+
+113
+00:08:14,860 --> 00:08:18,670
+उन्नीस सौ तिरानवे में इरिट्रिया की आज़ादी के बाद से यह landlocked है,
+
+114
+00:08:18,670 --> 00:08:23,409
+नाइजीरिया के बाद अफ़्रीका का दूसरा सबसे ज़्यादा आबादी वाला देश है, यह African Union,
+
+115
+00:08:23,409 --> 00:08:27,869
+BRICS और IGAD का member है, और अदीस अबाबा में African Union का headquarters है,
+
+116
+00:08:27,869 --> 00:08:32,669
+इसके पड़ोसी हैं, उत्तर में इरिट्रिया, north east में जिबूती, पूरब में सोमालिया,
+
+117
+00:08:32,669 --> 00:08:35,894
+दक्षिण में केन्या, और पश्चिम में South सूडान और सूडान,
+
+118
+00:08:35,894 --> 00:08:40,949
+इथियोपियन Highlands को Roof of अफ़्रीका कहते हैं और रास दाशेन सबसे ऊँची चोटी है,
+
+119
+00:08:40,949 --> 00:08:44,189
+यहाँ Great Rift Valley है, अफ़ार Depression एक tectonic triple junction है,
+
+120
+00:08:44,189 --> 00:08:48,289
+दानाकिल Depression और एर्टा आले volcano भी यहीं हैं, Blue Nile,
+
+121
+00:08:48,289 --> 00:08:51,849
+Lake ताना से निकलती है, ओमो नदी Lake तुर्काना में गिरती है,
+
+122
+00:08:51,849 --> 00:08:57,051
+Blue Nile पर GERD dam है, और समुद्र तक पहुँच जिबूती और बरबेरा के रास्ते है,
+
+123
+00:08:57,051 --> 00:09:01,603
+जबकि Bab el Mandeb, Red Sea को Gulf of Aden से जोड़ता है।
+
+124
+00:09:01,603 --> 00:09:06,643
+Mains angle, in English: A landlocked giant at the Nile headwaters,
+
+125
+00:09:06,643 --> 00:09:11,510
+how Ethiopia geography and new Executive Presidency shape Horn of Africa politics
+
+126
+00:09:11,510 --> 00:09:12,712
+and India interests.
+
+127
+00:09:12,712 --> 00:09:17,804
+यानी Mains में यह सवाल बन सकता है कि landlocked होना और Blue Nile के headwaters पर
+
+128
+00:09:17,804 --> 00:09:21,666
+control, Horn of अफ़्रीका में इथियोपिया के रिश्तों को कैसे shape करते हैं,
+
+129
+00:09:21,666 --> 00:09:25,010
+और India के interests पर इसका क्या असर है।
+
+130
+00:09:25,010 --> 00:09:30,177
+अब इसी विषय के PYQ और FQ। Previous year and possible questions.
+
+131
+00:09:30,177 --> 00:09:34,243
+PYQ, Prelims, in English: No direct PYQ, nearest:
+
+132
+00:09:34,243 --> 00:09:37,224
+UPSC CSE Prelims twenty twenty two:
+
+133
+00:09:37,224 --> 00:09:41,260
+Consider the following pairs Region often mentioned in the news, Country: one.
+
+134
+00:09:41,260 --> 00:09:47,123
+Anatolia, Turkey two. Amhara, Ethiopia three. Cabo Delgado, Spain four. Catalonia,
+
+135
+00:09:47,123 --> 00:09:52,463
+Italy. How many pairs given above are correctly matched? Ans: only two pairs. PYQ,
+
+136
+00:09:52,463 --> 00:09:58,323
+Mains, in English: No direct PYQ, nearest: UPSC CSE Mains twenty fourteen, GS I:
+
+137
+00:09:58,323 --> 00:10:02,496
+Why are the world fold mountain systems located along the margins of continents?
+
+138
+00:10:02,496 --> 00:10:07,628
+Bring out the association between the global distribution of Fold Mountains and the
+
+139
+00:10:07,628 --> 00:10:13,317
+earthquakes and volcanoes. FQ, Prelims, in English: With reference to Ethiopia,
+
+140
+00:10:13,317 --> 00:10:15,940
+consider the following statements: one.
+
+141
+00:10:15,940 --> 00:10:20,539
+It became landlocked after the independence of Eritrea in nineteen ninety three.
+
+142
+00:10:20,539 --> 00:10:24,227
+two. The Blue Nile rises from Lake Tana. three.
+
+143
+00:10:24,227 --> 00:10:26,644
+The Omo river drains into Lake Victoria.
+
+144
+00:10:26,644 --> 00:10:30,716
+Which of the statements given above are correct? option A, one and two only,
+
+145
+00:10:30,716 --> 00:10:35,516
+option B, two and three only, option C, one and three only, option D, one,
+
+146
+00:10:35,516 --> 00:10:39,196
+two and three. Ans: a. FQ, Mains, in English:
+
+147
+00:10:39,196 --> 00:10:43,441
+How do its landlocked position and its control of the Blue Nile headwaters shape
+
+148
+00:10:43,441 --> 00:10:46,416
+Ethiopia relations in the Horn of Africa? Discuss.
+
+149
+00:10:46,416 --> 00:10:51,288
+Answer in one hundred fifty words, ten marks तीसरा topic,
+
+150
+00:10:51,288 --> 00:10:56,401
+Indian Geography, rivers and water resources: सुकापाइका Flows Again:
+
+151
+00:10:56,401 --> 00:11:01,448
+An ओडिशा River Revived After Seven Decades। ओडिशा की सुकापाइका नदी,
+
+152
+00:11:01,448 --> 00:11:07,281
+लगभग सात दशकों के बाद, community की मेहनत से फिर से बहने लगी है। Figures देखिए।
+
+153
+00:11:07,281 --> 00:11:11,628
+सत्ताईस point पाँच kilometre, यानी length of the river। उन्नीस सौ बावन,
+
+154
+00:11:11,628 --> 00:11:16,428
+यानी mouth blocked। दो हज़ार उन्नीस, यानी बचाओ अभियान began। दो हज़ार बाईस,
+
+155
+00:11:16,428 --> 00:11:21,284
+यानी NGT direction। Illustration में: How the सुकापाइका was closed and revived।
+
+156
+00:11:21,284 --> 00:11:26,108
+इसमें हैं: उन्नीस सौ बावन; Mouth blocked near अयातपुर; उन्नीस सौ सत्तावन;
+
+157
+00:11:26,108 --> 00:11:31,668
+हीराकुद Dam controls floods; दो हज़ार उन्नीस; सुकापाइका बचाओ अभियान; दो हज़ार बाईस;
+
+158
+00:11:31,668 --> 00:11:36,848
+NGT directs ओडिशा to act; Now; Flowing after seven decades। नीचे The river:
+
+159
+00:11:36,848 --> 00:11:42,068
+महानदी system, कटक district, about सत्ताईस point पाँच kilometre। Key terms: Mouth,
+
+160
+00:11:42,068 --> 00:11:45,008
+यानी where a channel leaves or joins a river। Encroachment,
+
+161
+00:11:45,008 --> 00:11:47,988
+यानी taking over land that is not one own। Restoration,
+
+162
+00:11:47,988 --> 00:11:52,851
+यानी bringing back a natural state। अब चार cards। पहला card, river:
+
+163
+00:11:52,851 --> 00:11:58,234
+महानदी system, अयातपुर, कटक, और About सत्ताईस point पाँच kilometre।
+
+164
+00:11:58,234 --> 00:12:03,006
+दूसरा card, closed: Mouth blocked उन्नीस सौ बावन,
+
+165
+00:12:03,006 --> 00:12:08,082
+तालडंडा canals, और Weeds, encroachment। तीसरा card, revived:
+
+166
+00:12:08,082 --> 00:12:13,715
+अभियान दो हज़ार उन्नीस, NGT दो हज़ार बाईस, और Flowing again। चौथा card,
+
+167
+00:12:13,715 --> 00:12:19,163
+lessons: Review old fixes, People और law, और Living rivers। Prelims hook,
+
+168
+00:12:19,163 --> 00:12:23,265
+in English: सुकापाइका: महानदी system, अयातपुर in कटक,
+
+169
+00:12:23,265 --> 00:12:27,467
+about twenty seven point five kilometres; mouth blocked nineteen fifty two;
+
+170
+00:12:27,467 --> 00:12:32,714
+हीराकुद nineteen fifty seven; अभियान twenty nineteen; NGT twenty twenty two.
+
+171
+00:12:32,714 --> 00:12:36,966
+यानी सुकापाइका नदी महानदी river system का हिस्सा है,
+
+172
+00:12:36,966 --> 00:12:42,194
+यह कटक district के अयातपुर गाँव के पास से निकलती है और लगभग सत्ताईस point पाँच
+
+173
+00:12:42,194 --> 00:12:43,400
+kilometre लंबी है,
+
+174
+00:12:43,400 --> 00:12:48,005
+उन्नीस सौ बावन में ओडिशा सरकार ने अयातपुर के पास इसका मुहाना बंद कर दिया,
+
+175
+00:12:48,005 --> 00:12:52,151
+ताकि आसपास के गाँव बाढ़ से बचें और तालडंडा Canal System को मदद मिले,
+
+176
+00:12:52,151 --> 00:12:55,981
+उन्नीस सौ सत्तावन में महानदी पर ऊपर की ओर हीराकुद Dam बना,
+
+177
+00:12:55,981 --> 00:13:00,448
+जिसने flood control का काम सँभाल लिया, फिर भी सुकापाइका का मुहाना बंद रहा,
+
+178
+00:13:00,448 --> 00:13:03,515
+और नदी weeds और खेती के encroachment से भर गई,
+
+179
+00:13:03,515 --> 00:13:06,199
+दो हज़ार उन्नीस में सुकापाइका बचाओ अभियान शुरू हुआ,
+
+180
+00:13:06,199 --> 00:13:10,738
+दो हज़ार बाईस में NGT ने ओडिशा सरकार को action लेने का निर्देश दिया,
+
+181
+00:13:10,738 --> 00:13:15,580
+और अब लगभग सत्तर साल बाद नदी फिर से बह रही है। Mains angle, in English:
+
+182
+00:13:15,580 --> 00:13:17,938
+Reviving a river shut for seventy years,
+
+183
+00:13:17,938 --> 00:13:20,726
+what the सुकापाइका teaches about community action,
+
+184
+00:13:20,726 --> 00:13:23,817
+legal pressure and correcting outdated engineering.
+
+185
+00:13:23,817 --> 00:13:29,926
+यानी Mains में यह सवाल बन सकता है कि सत्तर साल बंद रही एक नदी को फिर से ज़िंदा करने
+
+186
+00:13:29,926 --> 00:13:31,472
+में community action,
+
+187
+00:13:31,472 --> 00:13:36,757
+legal pressure और पुराने engineering फ़ैसलों के review की क्या भूमिका होती है।
+
+188
+00:13:36,757 --> 00:13:42,717
+अब इसी विषय के PYQ और FQ। Previous year and possible questions. PYQ, Prelims,
+
+189
+00:13:42,717 --> 00:13:47,668
+in English: No direct PYQ, nearest: UPSC CSE Prelims twenty twenty one:
+
+190
+00:13:47,668 --> 00:13:53,123
+Consider the following rivers: one. ब्राह्मणी two. नागावली three. सुवर्णरेखा four.
+
+191
+00:13:53,123 --> 00:13:58,308
+वंशधारा. Which of the above rise from the Eastern Ghats? option A, one and two,
+
+192
+00:13:58,308 --> 00:14:03,237
+option B, two and four, option C, three and four, option D, one and three. PYQ,
+
+193
+00:14:03,237 --> 00:14:08,477
+Mains, in English: No direct PYQ, nearest: UPSC CSE Mains twenty twenty, GS I:
+
+194
+00:14:08,477 --> 00:14:12,581
+The interlinking of rivers can provide viable solutions to the multi dimensional
+
+195
+00:14:12,581 --> 00:14:16,177
+inter related problems of droughts, floods, and interrupted navigation.
+
+196
+00:14:16,177 --> 00:14:21,769
+Critically examine. FQ, Prelims, in English: With reference to the सुकापाइका River,
+
+197
+00:14:21,769 --> 00:14:24,326
+consider the following statements: one.
+
+198
+00:14:24,326 --> 00:14:29,581
+It rises near अयातपुर village in कटक district of ओडिशा. two.
+
+199
+00:14:29,581 --> 00:14:33,117
+Its mouth was blocked in nineteen fifty two. three.
+
+200
+00:14:33,117 --> 00:14:37,477
+It regained its flow after an order of the Supreme Court in twenty nineteen.
+
+201
+00:14:37,477 --> 00:14:42,243
+Which of the statements given above are correct? option A, one and two only,
+
+202
+00:14:42,243 --> 00:14:47,306
+option B, two and three only, option C, one and three only, option D, one,
+
+203
+00:14:47,306 --> 00:14:51,687
+two and three. Ans: a. FQ, Mains, in English:
+
+204
+00:14:51,687 --> 00:14:55,924
+The revival of the सुकापाइका shows that river restoration needs both community
+
+205
+00:14:55,924 --> 00:15:00,126
+action and institutional support. Discuss with reference to the rivers of India.
+
+206
+00:15:00,126 --> 00:15:05,165
+Answer in one hundred fifty words, ten marks अब GS Paper दो,
+
+207
+00:15:05,165 --> 00:15:09,899
+यानी polity, governance, social justice और international relations।
+
+208
+00:15:09,899 --> 00:15:13,891
+यहाँ चार topics हैं। चौथा topic, Polity,
+
+209
+00:15:13,891 --> 00:15:16,345
+comparison with other constitutions:
+
+210
+00:15:16,345 --> 00:15:21,320
+House of Lords to Become a Senate of the Nations and Regions: Lessons for राज्य सभा।
+
+211
+00:15:21,320 --> 00:15:26,617
+British Prime Minister ने प्रस्ताव रखा है कि बिना चुनाव वाले House of Lords की जगह
+
+212
+00:15:26,617 --> 00:15:30,493
+एक indirectly elected Senate of the Nations and Regions बने,
+
+213
+00:15:30,493 --> 00:15:35,248
+और दस साल के reform plan के तहत इसके members कम से कम आधे कर दिए जाएँ।
+
+214
+00:15:35,248 --> 00:15:40,503
+Figures देखिए। लगभग आठ सौ, यानी members of the Lords now। लगभग चार सौ,
+
+215
+00:15:40,503 --> 00:15:45,280
+यानी proposed strength। दो सौ पचास, यानी राज्य सभा maximum। चौदह days,
+
+216
+00:15:45,280 --> 00:15:50,687
+यानी राज्य सभा delay on Money Bills। Illustration में: राज्य सभा and House of Lords।
+
+217
+00:15:50,687 --> 00:15:55,739
+इसमें हैं: राज्य सभा; Mostly indirectly elected; Maximum दो सौ पचास;
+
+218
+00:15:55,739 --> 00:16:00,899
+बारह nominated; Money Bill delay: चौदह days; House of Lords; Mostly appointed;
+
+219
+00:16:00,899 --> 00:16:05,820
+life peers; No statutory limit; Money Bill delay: one month। नीचे UK plan:
+
+220
+00:16:05,820 --> 00:16:10,101
+Senate of the Nations and Regions, indirectly elected, about चार सौ members।
+
+221
+00:16:10,101 --> 00:16:14,314
+Key terms: Bicameral, यानी A legislature with two Houses। Life peer,
+
+222
+00:16:14,314 --> 00:16:18,480
+यानी A member of the Lords appointed for life। Uncodified,
+
+223
+00:16:18,480 --> 00:16:24,119
+यानी not written in a single document। अब चार cards। पहला card,
+
+224
+00:16:24,119 --> 00:16:27,837
+uk plan: Senate of Nations and Regions, Indirectly elected,
+
+225
+00:16:27,837 --> 00:16:33,357
+और आठ सौ से about चार सौ। दूसरा card, राज्यसभा: Max दो सौ पचास,
+
+226
+00:16:33,357 --> 00:16:38,560
+बारह nominated, Six year terms, और Vice President chairs। तीसरा card, lords now:
+
+227
+00:16:38,560 --> 00:16:44,046
+Mainly appointed, Life peers, और Lord Speaker। चौथा card, lessons: Federal voice,
+
+228
+00:16:44,046 --> 00:16:47,577
+Committees, और No Money Bill misuse। Prelims hook, in English: UK:
+
+229
+00:16:47,577 --> 00:16:51,451
+Senate of Nations and Regions, about eight hundred to about four hundred;
+
+230
+00:16:51,451 --> 00:16:55,377
+राज्यसभा maximum two hundred fifty, twelve nominated Article eighty;
+
+231
+00:16:55,377 --> 00:16:59,998
+Money Bill fourteen days versus one month. यानी नई Senate के members,
+
+232
+00:16:59,998 --> 00:17:04,604
+general elections में parties के vote share के आधार पर party list से आएँगे,
+
+233
+00:17:04,604 --> 00:17:10,458
+यानी indirect election, संख्या लगभग आठ सौ से घटकर लगभग चार सौ या उससे कम होगी,
+
+234
+00:17:10,458 --> 00:17:14,524
+और House of Commons की supremacy बनी रहेगी, अब India से तुलना करें,
+
+235
+00:17:14,524 --> 00:17:17,904
+राज्य सभा में ज़्यादा से ज़्यादा दो सौ पचास members हो सकते हैं,
+
+236
+00:17:17,904 --> 00:17:21,446
+Article अस्सी के तहत बारह members President nominate करते हैं,
+
+237
+00:17:21,446 --> 00:17:25,380
+members का term छह साल का है, और Vice President इसके chairman हैं,
+
+238
+00:17:25,380 --> 00:17:29,727
+Money Bill को राज्य सभा सिर्फ़ चौदह दिन रोक सकती है, जबकि House of Lords एक महीना,
+
+239
+00:17:29,727 --> 00:17:32,427
+House of Lords के ज़्यादातर members appointed होते हैं,
+
+240
+00:17:32,427 --> 00:17:36,687
+life peers ज़िंदगी भर member रहते हैं, और इसे Lord Speaker chair करते हैं।
+
+241
+00:17:36,687 --> 00:17:40,286
+Mains angle, in English: Second chambers under review,
+
+242
+00:17:40,286 --> 00:17:45,223
+what the House of Lords reform teaches India about the राज्यसभा federal role,
+
+243
+00:17:45,223 --> 00:17:46,942
+expertise and scrutiny.
+
+244
+00:17:46,942 --> 00:17:51,781
+यानी Mains में यह सवाल बन सकता है कि House of Lords का reform,
+
+245
+00:17:51,781 --> 00:17:53,876
+राज्य सभा की federal भूमिका,
+
+246
+00:17:53,876 --> 00:17:58,275
+expertise और scrutiny के लिए India को क्या सबक देता है।
+
+247
+00:17:58,275 --> 00:18:04,200
+अब इसी विषय के PYQ और FQ। Previous year and possible questions. PYQ,
+
+248
+00:18:04,200 --> 00:18:07,322
+Prelims, in English: No direct PYQ, nearest:
+
+249
+00:18:07,322 --> 00:18:12,641
+UPSC CSE Prelims twenty fifteen: Consider the following statements: one.
+
+250
+00:18:12,641 --> 00:18:17,507
+The राज्यसभा has no power either to reject or to amend a Money Bill. two.
+
+251
+00:18:17,507 --> 00:18:21,050
+The राज्यसभा cannot vote on the Demands for Grants. three.
+
+252
+00:18:21,050 --> 00:18:24,203
+The राज्यसभा cannot discuss the Annual Financial Statement.
+
+253
+00:18:24,203 --> 00:18:29,678
+Which of the statements given above is or are correct? option A, one only, option B,
+
+254
+00:18:29,678 --> 00:18:35,642
+one and two only, option C, two and three only, option D, one, two and three. PYQ,
+
+255
+00:18:35,642 --> 00:18:38,742
+Mains, in English: No direct PYQ, nearest:
+
+256
+00:18:38,742 --> 00:18:42,262
+UPSC CSE Mains twenty twenty one, GS II:
+
+257
+00:18:42,262 --> 00:18:46,545
+Analyse the distinguishing features of the notion of Equality in the Constitutions
+
+258
+00:18:46,545 --> 00:18:51,695
+of the USA and India. FQ, Prelims, in English: Consider the following statements:
+
+259
+00:18:51,695 --> 00:18:57,632
+one. The राज्यसभा can delay a Money Bill for a maximum of fourteen days. two.
+
+260
+00:18:57,632 --> 00:19:02,591
+The House of Lords has a statutory upper limit of two hundred fifty members. three.
+
+261
+00:19:02,591 --> 00:19:05,763
+The Vice President of India presides over the राज्यसभा.
+
+262
+00:19:05,763 --> 00:19:10,193
+Which of the statements given above are correct? option A, one and two only,
+
+263
+00:19:10,193 --> 00:19:15,063
+option B, two and three only, option C, one and three only, option D, one,
+
+264
+00:19:15,063 --> 00:19:19,013
+two and three. Ans: c. FQ, Mains, in English:
+
+265
+00:19:19,013 --> 00:19:23,102
+Compare the composition and powers of the राज्यसभा with those of the House of Lords.
+
+266
+00:19:23,102 --> 00:19:27,205
+What lessons does the proposed reform of the House of Lords hold for India bicameral
+
+267
+00:19:27,205 --> 00:19:32,913
+Parliament? Answer in two hundred fifty words, fifteen marks पाँचवाँ topic,
+
+268
+00:19:32,913 --> 00:19:38,465
+Polity, Parliament: Winter Session दो हज़ार छब्बीस: Seven Sittings in Ten Days,
+
+269
+00:19:38,465 --> 00:19:40,535
+How Parliament Sessions Work।
+
+270
+00:19:40,535 --> 00:19:45,305
+Parliament का Winter Session इक्कीस December दो हज़ार छब्बीस को शुरू हुआ है और तीस
+
+271
+00:19:45,305 --> 00:19:49,773
+December दो हज़ार छब्बीस को ख़त्म होना है, यानी दस दिनों में सात sittings।
+
+272
+00:19:49,773 --> 00:19:54,813
+Figures देखिए। सात, यानी sittings this Winter Session। दस,
+
+273
+00:19:54,813 --> 00:20:00,754
+यानी days of the session। छह months, यानी maximum gap, cannot reach it। तीन,
+
+274
+00:20:00,754 --> 00:20:05,927
+यानी usual sessions a year। Illustration में: Parliament year: three usual sessions।
+
+275
+00:20:05,927 --> 00:20:10,403
+इसमें हैं: Budget, February to May; Monsoon, July to August; Winter,
+
+276
+00:20:10,403 --> 00:20:15,956
+November to December; Article पचासी; Gap under six months; President summons।
+
+277
+00:20:15,956 --> 00:20:19,283
+नीचे Winter session दो हज़ार छब्बीस: इक्कीस to तीस December,
+
+278
+00:20:19,283 --> 00:20:24,563
+seven sittings in ten days। Key terms: Summon, यानी call a House to meet। Sitting,
+
+279
+00:20:24,563 --> 00:20:27,823
+यानी A day on which a House meets। Sine die,
+
+280
+00:20:27,823 --> 00:20:32,283
+यानी without fixing a day to meet again। अब चार cards। पहला card, rules:
+
+281
+00:20:32,283 --> 00:20:37,543
+Article पचासी, President summons, और Gap under six months। दूसरा card, sessions:
+
+282
+00:20:37,543 --> 00:20:42,123
+Budget, February to May, Monsoon, July to August, और Winter, November to December।
+
+283
+00:20:42,123 --> 00:20:47,703
+तीसरा card, open: No fixed number, No minimum days, और Special Session।
+
+284
+00:20:47,703 --> 00:20:53,370
+चौथा card, concern: Short sessions, Less scrutiny, और Minimum days needed।
+
+285
+00:20:53,370 --> 00:20:58,451
+Prelims hook, in English: Article eighty five; gap under six months;
+
+286
+00:20:58,451 --> 00:21:03,745
+Budget February, May, Monsoon July, August, Winter November, December;
+
+287
+00:21:03,745 --> 00:21:07,381
+twenty twenty six Winter: seven sittings, twenty one to thirty December.
+
+288
+00:21:07,381 --> 00:21:12,928
+यानी Article पचासी, Parliament के summoning, prorogation और dissolution से जुड़ा है,
+
+289
+00:21:12,928 --> 00:21:17,423
+President, Union Council of Ministers की सलाह पर हर House को summon करते हैं,
+
+290
+00:21:17,423 --> 00:21:20,775
+दो sessions के बीच का gap छह महीने तक नहीं पहुँच सकता,
+
+291
+00:21:20,775 --> 00:21:23,840
+इसलिए Parliament साल में कम से कम दो बार मिलती है,
+
+292
+00:21:23,840 --> 00:21:27,996
+Constitution में sessions की कोई fixed संख्या या minimum sitting days तय नहीं हैं,
+
+293
+00:21:27,996 --> 00:21:31,665
+आम तौर पर तीन sessions होते हैं, सबसे लंबा Budget Session,
+
+294
+00:21:31,665 --> 00:21:36,301
+जो February में शुरू होकर May तक चलता है, फिर July और August में Monsoon Session,
+
+295
+00:21:36,301 --> 00:21:39,852
+और साल के आख़िर में, November और December में, Winter Session,
+
+296
+00:21:39,852 --> 00:21:43,890
+इस साल का Winter Session इक्कीस से तीस December है, सात sittings के साथ,
+
+297
+00:21:43,890 --> 00:21:49,626
+और recess का मतलब है prorogation और नए session के बीच का समय। Mains angle,
+
+298
+00:21:49,626 --> 00:21:52,540
+in English: Fewer sitting days, weaker scrutiny,
+
+299
+00:21:52,540 --> 00:21:56,454
+why the number and length of Parliament sessions matter for executive
+
+300
+00:21:56,454 --> 00:21:57,305
+accountability.
+
+301
+00:21:57,305 --> 00:22:01,679
+यानी Mains में यह सवाल बन सकता है कि Parliament की कम sittings executive की
+
+302
+00:22:01,679 --> 00:22:03,953
+accountability को कैसे कमज़ोर करती हैं,
+
+303
+00:22:03,953 --> 00:22:07,834
+और क्या साल में minimum sitting days तय होने चाहिए।
+
+304
+00:22:07,834 --> 00:22:13,215
+अब इसी विषय के PYQ और FQ। Previous year and possible questions. PYQ,
+
+305
+00:22:13,215 --> 00:22:18,980
+Prelims, in English: No direct PYQ, nearest: UPSC CSE Prelims twenty fourteen:
+
+306
+00:22:18,980 --> 00:22:22,468
+Which one of the following Schedules of the Constitution of India contains
+
+307
+00:22:22,468 --> 00:22:26,760
+provisions regarding anti defection? option A, Second Schedule, option B,
+
+308
+00:22:26,760 --> 00:22:32,595
+Fifth Schedule, option C, Eighth Schedule, option D, Tenth Schedule. PYQ, Mains,
+
+309
+00:22:32,595 --> 00:22:37,615
+in English: No direct PYQ, nearest: UPSC CSE Mains twenty nineteen, GS II:
+
+310
+00:22:37,615 --> 00:22:40,935
+Individual Parliamentarian role as the national lawmaker is on a decline,
+
+311
+00:22:40,935 --> 00:22:45,075
+which in turn, has adversely impacted the quality of debates and their outcome.
+
+312
+00:22:45,075 --> 00:22:48,449
+Discuss. FQ, Prelims, in English:
+
+313
+00:22:48,449 --> 00:22:51,316
+With reference to the sessions of the Parliament of India,
+
+314
+00:22:51,316 --> 00:22:53,874
+consider the following statements: one.
+
+315
+00:22:53,874 --> 00:22:57,559
+The gap between two sessions cannot reach six months. two.
+
+316
+00:22:57,559 --> 00:23:00,998
+The Constitution fixes three sessions in a year. three.
+
+317
+00:23:00,998 --> 00:23:05,111
+The President summons each House on the advice of the Union Council of Ministers.
+
+318
+00:23:05,111 --> 00:23:09,580
+Which of the statements given above are correct? option A, one and two only,
+
+319
+00:23:09,580 --> 00:23:14,543
+option B, two and three only, option C, one and three only, option D, one,
+
+320
+00:23:14,543 --> 00:23:18,703
+two and three. Ans: c. FQ, Mains, in English:
+
+321
+00:23:18,703 --> 00:23:22,663
+The Constitution sets no minimum number of sitting days for Parliament. Should it?
+
+322
+00:23:22,663 --> 00:23:26,300
+Examine with reference to the role of Parliament in holding the executive to
+
+323
+00:23:26,300 --> 00:23:30,816
+account. Answer in one hundred fifty words, ten marks छठा topic, Governance,
+
+324
+00:23:30,816 --> 00:23:34,524
+welfare schemes and rural employment: V B G RAM G:
+
+325
+00:23:34,524 --> 00:23:38,476
+पच्चीस Days of Work Against a Guarantee of एक सौ पच्चीस।
+
+326
+00:23:38,476 --> 00:23:44,364
+NREGA संघर्ष मोर्चा की एक report कहती है कि V B G RAM G में एक July दो हज़ार छब्बीस
+
+327
+00:23:44,364 --> 00:23:48,692
+से अब तक households को औसतन सिर्फ़ पच्चीस दिन का काम मिला है,
+
+328
+00:23:48,692 --> 00:23:54,422
+जबकि कानून में एक सौ पच्चीस दिन की guarantee है। V B G RAM G आज फिर से topic में है।
+
+329
+00:23:54,422 --> 00:23:56,937
+What we know till now: V B G RAM G,
+
+330
+00:23:56,937 --> 00:24:00,883
+the विकसित भारत Guarantee for रोज़गार and आजीविका Mission ग्रामीण,
+
+331
+00:24:00,883 --> 00:24:05,302
+is the rural jobs scheme under the V B G RAM G Act, दो हज़ार पच्चीस,
+
+332
+00:24:05,302 --> 00:24:07,396
+which replaced MGNREGA, दो हज़ार पाँच.
+
+333
+00:24:07,396 --> 00:24:11,947
+It is a Centrally Sponsored Scheme of the Ministry of Rural Development that
+
+334
+00:24:11,947 --> 00:24:16,437
+guarantees एक सौ पच्चीस days of unskilled manual work a year to every rural
+
+335
+00:24:16,437 --> 00:24:18,805
+household. The new fact or update:
+
+336
+00:24:18,805 --> 00:24:24,195
+A report of the NREGA संघर्ष मोर्चा finds that since the scheme began on एक July दो
+
+337
+00:24:24,195 --> 00:24:25,039
+हज़ार छब्बीस,
+
+338
+00:24:25,039 --> 00:24:30,130
+households have got only पच्चीस days of work on average against the एक सौ पच्चीस day
+
+339
+00:24:30,130 --> 00:24:30,736
+guarantee.
+
+340
+00:24:30,736 --> 00:24:35,093
+Its funds and workers are also being used to help farmers build farm ponds for
+
+341
+00:24:35,093 --> 00:24:39,489
+rainwater harvesting. Figures देखिए। एक सौ पच्चीस days,
+
+342
+00:24:39,489 --> 00:24:44,983
+यानी work guaranteed a year। पच्चीस days, यानी average work so far।
+
+343
+00:24:44,983 --> 00:24:48,446
+पंद्रह days, यानी to give work, or allowance।
+
+344
+00:24:48,446 --> 00:24:52,332
+पचानवे हज़ार छह सौ बानवे point तीन एक करोड़ रुपये,
+
+345
+00:24:52,332 --> 00:24:58,021
+यानी Central allocation दो हज़ार छब्बीस से सत्ताईस। Illustration में: V B G RAM G:
+
+346
+00:24:58,021 --> 00:25:02,783
+the promise and the delivery। इसमें हैं: The guarantee; एक सौ पच्चीस days a year;
+
+347
+00:25:02,783 --> 00:25:08,683
+Work within पंद्रह days; Allowance if no work; The delivery; पच्चीस days on average;
+
+348
+00:25:08,683 --> 00:25:12,923
+Since एक July दो हज़ार छब्बीस; Social audits half yearly। नीचे Funding:
+
+349
+00:25:12,923 --> 00:25:15,983
+नब्बे is to दस for North Eastern and Himalayan States;
+
+350
+00:25:15,983 --> 00:25:19,463
+साठ is to चालीस for other States। Key terms: Muster roll,
+
+351
+00:25:19,463 --> 00:25:22,763
+यानी attendance list of workers at a work site। DBT,
+
+352
+00:25:22,763 --> 00:25:27,083
+यानी direct Benefit Transfer into bank accounts। Statutory, यानी set by law।
+
+353
+00:25:27,083 --> 00:25:32,149
+अब चार cards। पहला card, law: V B G RAM G Act,
+
+354
+00:25:32,149 --> 00:25:35,525
+दो हज़ार पच्चीस, Replaced MGNREGA,
+
+355
+00:25:35,525 --> 00:25:40,392
+और From एक July दो हज़ार छब्बीस। दूसरा card, rights:
+
+356
+00:25:40,392 --> 00:25:45,177
+एक सौ पच्चीस days a year, Work in पंद्रह days, और Unemployment allowance।
+
+357
+00:25:45,177 --> 00:25:48,443
+तीसरा card, money: नब्बे is to दस North Eastern and Himalayan,
+
+358
+00:25:48,443 --> 00:25:53,857
+साठ is to चालीस other States, और एक सौ percent U Ts, no legislature। चौथा card, gap:
+
+359
+00:25:53,857 --> 00:25:58,197
+पच्चीस days average, Social audits, और Farm ponds। Prelims hook, in English:
+
+360
+00:25:58,197 --> 00:26:01,128
+V B G RAM G: one hundred twenty five days guaranteed,
+
+361
+00:26:01,128 --> 00:26:05,206
+twenty five days average so far; work in fifteen days; sixty day farm pause;
+
+362
+00:26:05,206 --> 00:26:07,498
+ninety is to ten or sixty is to forty.
+
+363
+00:26:07,498 --> 00:26:12,553
+यानी V B G RAM G का पूरा नाम है विकसित भारत Guarantee for रोज़गार and आजीविका
+
+364
+00:26:12,553 --> 00:26:17,541
+Mission, ग्रामीण, यह V B G RAM G Act दो हज़ार पच्चीस के तहत है,
+
+365
+00:26:17,541 --> 00:26:23,430
+जिसने MGNREGA दो हज़ार पाँच की जगह ली और यह एक July दो हज़ार छब्बीस से लागू है,
+
+366
+00:26:23,430 --> 00:26:27,041
+यह Ministry of Rural Development की Centrally Sponsored Scheme है,
+
+367
+00:26:27,041 --> 00:26:31,763
+हर rural household को साल में एक सौ पच्चीस दिन का unskilled manual काम मिलता है,
+
+368
+00:26:31,763 --> 00:26:36,087
+काम माँगने के पंद्रह दिन में काम न मिले तो State government unemployment allowance
+
+369
+00:26:36,087 --> 00:26:40,184
+देती है, peak sowing और harvesting season में साठ दिन तक काम रोका जा सकता है,
+
+370
+00:26:40,184 --> 00:26:44,994
+funding pattern North Eastern और Himalayan States और जम्मू और कश्मीर के लिए नब्बे और
+
+371
+00:26:44,994 --> 00:26:47,640
+दस है, बाक़ी States के लिए साठ और चालीस,
+
+372
+00:26:47,640 --> 00:26:50,783
+और बिना legislature वाले U Ts के लिए एक सौ percent Centre,
+
+373
+00:26:50,783 --> 00:26:57,167
+दो हज़ार छब्बीस सत्ताईस का Central allocation पचानवे हज़ार छह सौ बानवे point तीन एक
+
+374
+00:26:57,167 --> 00:27:02,832
+करोड़ रुपये है, और अब तक औसत काम सिर्फ़ पच्चीस दिन रहा है। Mains angle,
+
+375
+00:27:02,832 --> 00:27:07,486
+in English: A guarantee of one hundred twenty five days, delivery of twenty five,
+
+376
+00:27:07,486 --> 00:27:08,703
+how funding design,
+
+377
+00:27:08,703 --> 00:27:13,490
+State capacity and demand led planning decide whether a work guarantee works.
+
+378
+00:27:13,490 --> 00:27:18,467
+यानी Mains में यह सवाल बन सकता है कि एक सौ पच्चीस दिन की guarantee और पच्चीस दिन की
+
+379
+00:27:18,467 --> 00:27:21,770
+delivery के बीच का अंतर क्यों है, और funding design,
+
+380
+00:27:21,770 --> 00:27:26,688
+State capacity और demand based planning से work guarantee को कैसे मज़बूत किया जाए।
+
+381
+00:27:26,688 --> 00:27:32,354
+अब इसी विषय के PYQ और FQ। Previous year and possible questions. PYQ, Prelims,
+
+382
+00:27:32,354 --> 00:27:37,294
+in English: No direct PYQ, nearest: UPSC CSE Prelims twenty seventeen:
+
+383
+00:27:37,294 --> 00:27:42,237
+What is the aim of the programme Unnat भारत अभियान? option A,
+
+384
+00:27:42,237 --> 00:27:46,451
+Achieving one hundred percent literacy by promoting collaboration between voluntary
+
+385
+00:27:46,451 --> 00:27:51,127
+organisations and the government education system and local communities, option B,
+
+386
+00:27:51,127 --> 00:27:54,616
+Connecting institutions of higher education with local communities to address
+
+387
+00:27:54,616 --> 00:27:58,095
+development challenges through appropriate technologies, option C,
+
+388
+00:27:58,095 --> 00:28:01,943
+Strengthening India scientific research institutions in order to make India a
+
+389
+00:28:01,943 --> 00:28:04,650
+scientific and technological power, option D,
+
+390
+00:28:04,650 --> 00:28:08,560
+Developing human capital to allocate special funds for health care and education of
+
+391
+00:28:08,560 --> 00:28:09,549
+rural and urban poor,
+
+392
+00:28:09,549 --> 00:28:13,929
+and organising skill development programmes and vocational training for them. PYQ,
+
+393
+00:28:13,929 --> 00:28:17,548
+Mains, in English: No direct PYQ, nearest:
+
+394
+00:28:17,548 --> 00:28:20,829
+UPSC CSE Mains twenty seventeen, GS II:
+
+395
+00:28:20,829 --> 00:28:25,117
+Hunger and Poverty are the biggest challenges for good governance in India still
+
+396
+00:28:25,117 --> 00:28:29,452
+today. Evaluate how far successive governments have progressed in dealing with these
+
+397
+00:28:29,452 --> 00:28:35,288
+humongous problems. Suggest measures for improvement. FQ, Prelims, in English:
+
+398
+00:28:35,288 --> 00:28:40,110
+With reference to V B G RAM G, consider the following statements: one.
+
+399
+00:28:40,110 --> 00:28:44,893
+It guarantees one hundred twenty five days of unskilled manual work a year to every
+
+400
+00:28:44,893 --> 00:28:49,841
+rural household. two. Its unemployment allowance is paid by the Central Government.
+
+401
+00:28:49,841 --> 00:28:50,525
+three.
+
+402
+00:28:50,525 --> 00:28:55,220
+works can be paused for up to sixty days in peak sowing and harvesting seasons.
+
+403
+00:28:55,220 --> 00:28:59,528
+Which of the statements given above are correct? option A, one and two only,
+
+404
+00:28:59,528 --> 00:29:04,408
+option B, two and three only, option C, one and three only, option D, one,
+
+405
+00:29:04,408 --> 00:29:08,762
+two and three. Ans: c. FQ, Mains, in English:
+
+406
+00:29:08,762 --> 00:29:12,068
+A legal guarantee of work is only as strong as its delivery.
+
+407
+00:29:12,068 --> 00:29:16,795
+Examine the design of V B G RAM G in the light of reports of low average days of
+
+408
+00:29:16,795 --> 00:29:22,445
+employment. Answer in one hundred fifty words, ten marks सातवाँ topic,
+
+409
+00:29:22,445 --> 00:29:25,985
+Governance, health, regulation and the courts:
+
+410
+00:29:25,985 --> 00:29:31,743
+Supreme Court on Stem Cell Therapy for Autism: No Unproven Treatment Outside Trials।
+
+411
+00:29:31,743 --> 00:29:37,188
+यश Charitable Trust versus Union of India की सुनवाई में Supreme Court ने Centre से
+
+412
+00:29:37,188 --> 00:29:40,506
+पूछा है कि autism, यानी Autism Spectrum Disorder,
+
+413
+00:29:40,506 --> 00:29:43,043
+के लिए प्रस्तावित stem cell trials में age limits,
+
+414
+00:29:43,043 --> 00:29:48,304
+eligibility और treatment की अवधि का scientific आधार क्या है। Figures देखिए।
+
+415
+00:29:48,304 --> 00:29:53,161
+तीस January दो हज़ार छब्बीस, यानी Supreme Court ruling। उन्नीस सौ चालीस,
+
+416
+00:29:53,161 --> 00:29:58,351
+यानी drugs and Cosmetics Act। दो हज़ार उन्नीस, यानी clinical Trials Rules।
+
+417
+00:29:58,351 --> 00:30:02,343
+March दो हज़ार छब्बीस, यानी NSRC set up। Illustration में:
+
+418
+00:30:02,343 --> 00:30:07,115
+Stem cell therapy for autism: what the Court allows। इसमें हैं: Not allowed;
+
+419
+00:30:07,115 --> 00:30:11,843
+Routine or paid use; Outside approved trials; Consent is no excuse;
+
+420
+00:30:11,843 --> 00:30:16,619
+The lawful route; Authorised clinical trials; NSRC and CDSCO approval;
+
+421
+00:30:16,619 --> 00:30:21,817
+ABDM registration, records। नीचे Supreme court, तीस january दो हज़ार छब्बीस:
+
+422
+00:30:21,817 --> 00:30:26,763
+Evidence first, dignity and safety under Article इक्कीस। Key terms: Efficacy,
+
+423
+00:30:26,763 --> 00:30:30,556
+यानी whether a treatment actually works। Regenerative medicine,
+
+424
+00:30:30,556 --> 00:30:35,577
+यानी repairing tissues with cells। Misconduct, यानी breaking professional rules।
+
+425
+00:30:35,577 --> 00:30:41,287
+अब चार cards। पहला card, ruling: No unproven therapy, Only in trials,
+
+426
+00:30:41,287 --> 00:30:47,012
+और Misconduct if offered। दूसरा card, law: Drugs and Cosmetics Act उन्नीस सौ चालीस,
+
+427
+00:30:47,012 --> 00:30:52,695
+NDCT Rules दो हज़ार उन्नीस, और Guidelines दो हज़ार सत्रह। तीसरा card, regulators:
+
+428
+00:30:52,695 --> 00:30:58,680
+NSRC, minimal, CDSCO, more, और ABDM registry। चौथा card,
+
+429
+00:30:58,680 --> 00:31:03,683
+values: Evidence first, Informed consent, और Article इक्कीस। Prelims hook,
+
+430
+00:31:03,683 --> 00:31:06,935
+in English: Supreme Court thirty January twenty twenty six:
+
+431
+00:31:06,935 --> 00:31:10,411
+no unproven stem cell therapy for autism outside trials;
+
+432
+00:31:10,411 --> 00:31:15,130
+NSRC March twenty twenty six; CDSCO; ABDM registry.
+
+433
+00:31:15,130 --> 00:31:20,682
+यानी तीस January दो हज़ार छब्बीस को Supreme Court ने कहा कि autism के लिए unproven
+
+434
+00:31:20,682 --> 00:31:24,202
+stem cell therapy का routine या commercial इस्तेमाल,
+
+435
+00:31:24,202 --> 00:31:27,367
+authorised clinical trials के बाहर, नहीं हो सकता,
+
+436
+00:31:27,367 --> 00:31:30,859
+क्योंकि इसकी safety और efficacy का कोई credible evidence नहीं है,
+
+437
+00:31:30,859 --> 00:31:34,009
+यह फ़ैसला Drugs and Cosmetics Act उन्नीस सौ चालीस,
+
+438
+00:31:34,009 --> 00:31:38,783
+New Drugs and Clinical Trials Rules दो हज़ार उन्नीस और National Guidelines for Stem
+
+439
+00:31:38,783 --> 00:31:43,681
+Cell Research दो हज़ार सत्रह पर टिका है, March दो हज़ार छब्बीस में बनी NSRC,
+
+440
+00:31:43,681 --> 00:31:46,550
+minimally manipulated stem cells की research देखती है,
+
+441
+00:31:46,550 --> 00:31:50,270
+more than minimally manipulated cells के लिए CDSCO की approval चाहिए,
+
+442
+00:31:50,270 --> 00:31:55,622
+facilities को ABDM Health Facility Registry में register होना होगा और patients को
+
+443
+00:31:55,622 --> 00:31:59,850
+ABHA I Ds से जोड़ना होगा, लेकिन registration का मतलब therapy की approval नहीं है,
+
+444
+00:31:59,850 --> 00:32:04,495
+patient या parent की consent भी unproven treatment को सही नहीं ठहरा सकती,
+
+445
+00:32:04,495 --> 00:32:10,059
+और यह सब Article इक्कीस के right to health से जुड़ा है। Mains angle,
+
+446
+00:32:10,059 --> 00:32:12,363
+in English: Hope versus evidence,
+
+447
+00:32:12,363 --> 00:32:15,691
+how the Supreme Court stem cell ruling balances patient choice,
+
+448
+00:32:15,691 --> 00:32:18,713
+medical ethics and regulation under Article twenty one.
+
+449
+00:32:18,713 --> 00:32:23,949
+यानी Mains में यह सवाल बन सकता है कि क्या patient या parent की consent किसी unproven
+
+450
+00:32:23,949 --> 00:32:28,784
+treatment को सही ठहरा सकती है, और Supreme Court ने Article इक्कीस के तहत choice,
+
+451
+00:32:28,784 --> 00:32:32,819
+medical ethics और regulation के बीच balance कैसे बनाया।
+
+452
+00:32:32,819 --> 00:32:38,264
+अब इसी विषय के PYQ और FQ। Previous year and possible questions. PYQ,
+
+453
+00:32:38,264 --> 00:32:44,130
+Prelims, in English: No direct PYQ, nearest: UPSC CSE Prelims twenty nineteen:
+
+454
+00:32:44,130 --> 00:32:48,508
+Consider the following statements: one. According to the Indian Patents Act,
+
+455
+00:32:48,508 --> 00:32:53,404
+a biological process to create a seed can be patented in India. two. In India,
+
+456
+00:32:53,404 --> 00:32:56,445
+there is no Intellectual Property Appellate Board. three.
+
+457
+00:32:56,445 --> 00:32:59,378
+Plant varieties are not eligible to be patented in India.
+
+458
+00:32:59,378 --> 00:33:05,322
+Which of the statements given above is or are correct? option A, one and three only,
+
+459
+00:33:05,322 --> 00:33:11,194
+option B, two and three only, option C, three only, option D, one, two and three.
+
+460
+00:33:11,194 --> 00:33:15,859
+PYQ, Mains, in English: No direct PYQ, nearest:
+
+461
+00:33:15,859 --> 00:33:19,654
+UPSC CSE Mains twenty fifteen, GS II:
+
+462
+00:33:19,654 --> 00:33:23,851
+The Public health system has limitations in providing universal health coverage.
+
+463
+00:33:23,851 --> 00:33:26,819
+Do you think that the private sector can help in bridging the gap?
+
+464
+00:33:26,819 --> 00:33:31,550
+What other viable alternatives do you suggest? FQ, Prelims, in English:
+
+465
+00:33:31,550 --> 00:33:35,388
+With reference to stem cell therapy in India, consider the following statements:
+
+466
+00:33:35,388 --> 00:33:40,497
+one. Research with more than minimally manipulated stem cells needs CDSCO approval.
+
+467
+00:33:40,497 --> 00:33:41,050
+two.
+
+468
+00:33:41,050 --> 00:33:45,520
+Registration of a facility on the ABDM Health Facility Registry amounts to approval
+
+469
+00:33:45,520 --> 00:33:47,220
+of its stem cell therapy. three.
+
+470
+00:33:47,220 --> 00:33:52,119
+The Supreme Court has barred the commercial use of unproven stem cell therapy for
+
+471
+00:33:52,119 --> 00:33:56,640
+autism outside authorised trials. Which of the statements given above are correct?
+
+472
+00:33:56,640 --> 00:34:02,233
+option A, one and two only, option B, two and three only, option C,
+
+473
+00:34:02,233 --> 00:34:07,580
+one and three only, option D, one, two and three. Ans: c. FQ,
+
+474
+00:34:07,580 --> 00:34:09,040
+Mains, in English:
+
+475
+00:34:09,040 --> 00:34:13,392
+Can a patient or parent consent justify an unproven medical treatment?
+
+476
+00:34:13,392 --> 00:34:18,011
+Examine in the light of the Supreme Court ruling on stem cell therapy for autism.
+
+477
+00:34:18,011 --> 00:34:23,215
+Answer in one hundred fifty words, ten marks अब GS Paper तीन,
+
+478
+00:34:23,215 --> 00:34:27,717
+यानी economy, science and technology, environment और security।
+
+479
+00:34:27,717 --> 00:34:33,073
+इस section में दस topics हैं। आठवाँ topic, Economy, agriculture,
+
+480
+00:34:33,073 --> 00:34:38,697
+food security and climate: Indian Agriculture: From Food Deficit to Climate Risk।
+
+481
+00:34:38,697 --> 00:34:39,979
+Indian agriculture,
+
+482
+00:34:39,979 --> 00:34:44,396
+food deficit से निकलकर दुनिया का बड़ा producer और exporter बन गया है,
+
+483
+00:34:44,396 --> 00:34:46,660
+लेकिन low productivity, छोटे खेत,
+
+484
+00:34:46,660 --> 00:34:52,140
+कमज़ोर markets और climate risk आज भी किसान की income को रोक रहे हैं। Figures देखिए।
+
+485
+00:34:52,140 --> 00:34:56,057
+सत्रह point नौ चार percent, यानी share of GVA, दो हज़ार चौबीस पच्चीस।
+
+486
+00:34:56,057 --> 00:35:01,020
+बयालीस percent, यानी share of workforce। तिरसठ percent,
+
+487
+00:35:01,020 --> 00:35:05,835
+यानी cultivated land rainfed। नवासी point चार percent,
+
+488
+00:35:05,835 --> 00:35:11,433
+यानी smallholder farm households। Illustration में: Indian agriculture: big output,
+
+489
+00:35:11,433 --> 00:35:17,133
+small incomes। इसमें हैं: Achieved; Cereals self sufficient, उन्नीस सौ चौहत्तर;
+
+490
+00:35:17,133 --> 00:35:21,660
+First in pulses; Agri exports छियालीस point चार चार billion dollar;
+
+491
+00:35:21,660 --> 00:35:26,346
+एक सौ पचानवे million hectares; Stuck; सत्रह point नौ चार percent of GVA,
+
+492
+00:35:26,346 --> 00:35:30,632
+बयालीस percent of jobs; तिरसठ percent of land rainfed;
+
+493
+00:35:30,632 --> 00:35:35,409
+पंद्रह से बीस percent of retail price; नवासी point चार percent smallholders।
+
+494
+00:35:35,409 --> 00:35:40,119
+नीचे Climate risk: Rainfed rice yields may fall सैंतालीस percent by दो हज़ार अस्सी।
+
+495
+00:35:40,119 --> 00:35:43,989
+Key terms: GVA, jobs gap, यानी सत्रह point नौ चार percent of GVA,
+
+496
+00:35:43,989 --> 00:35:49,673
+बयालीस percent of jobs। Rainfed, यानी तिरसठ percent of cultivated land। PDMC,
+
+497
+00:35:49,673 --> 00:35:54,046
+यानी drip and sprinkler support। अब चार cards। पहला card, achieved:
+
+498
+00:35:54,046 --> 00:35:59,002
+Self sufficiency in cereals, उन्नीस सौ चौहत्तर, First in pulses,
+
+499
+00:35:59,002 --> 00:36:04,436
+और छियालीस point चार चार billion dollar exports। दूसरा card, stuck:
+
+500
+00:36:04,436 --> 00:36:09,421
+Small farms, पंद्रह से बीस percent of retail price, और Few markets।
+
+501
+00:36:09,421 --> 00:36:15,366
+तीसरा card, climate: Growth चार point सात percent to एक point चार percent, El Nino:
+
+502
+00:36:15,366 --> 00:36:17,743
+rice down चार point छह percent,
+
+503
+00:36:17,743 --> 00:36:23,149
+और Rainfed rice down सैंतालीस percent by दो हज़ार अस्सी। चौथा card, way ahead:
+
+504
+00:36:23,149 --> 00:36:28,334
+Micro irrigation, Weather advice, credit, और Women farmers। Prelims hook,
+
+505
+00:36:28,334 --> 00:36:32,215
+in English: Indian farming: seventeen point nine four percent of GVA,
+
+506
+00:36:32,215 --> 00:36:35,226
+forty two percent of workers; sixty three percent rainfed;
+
+507
+00:36:35,226 --> 00:36:38,407
+farmers get fifteen to twenty percent of retail price;
+
+508
+00:36:38,407 --> 00:36:41,555
+growth four point seven percent to one point four percent.
+
+509
+00:36:41,555 --> 00:36:46,852
+यानी dwarf wheat varieties के साथ wheat output उन्नीस सौ पैंसठ के लगभग बारह point
+
+510
+00:36:46,852 --> 00:36:51,888
+तीन million tonnes से उन्नीस सौ सत्तर में बीस point एक million tonnes हो गया,
+
+511
+00:36:51,888 --> 00:36:55,536
+उन्नीस सौ चौहत्तर तक India सभी cereals में self sufficient हो गया,
+
+512
+00:36:55,536 --> 00:36:58,358
+आज India pulses में दुनिया में पहले नंबर पर है,
+
+513
+00:36:58,358 --> 00:37:01,811
+लगभग एक सौ पचानवे million hectare ज़मीन पर खेती होती है,
+
+514
+00:37:01,811 --> 00:37:06,497
+दो हज़ार चौबीस पच्चीस में agriculture और allied sectors का GVA में हिस्सा लगभग सत्रह
+
+515
+00:37:06,497 --> 00:37:10,650
+point नौ चार percent था, लेकिन workforce का लगभग बयालीस percent इसी में है,
+
+516
+00:37:10,650 --> 00:37:12,925
+यानी प्रति worker productivity कम है,
+
+517
+00:37:12,925 --> 00:37:16,075
+livestock का GVA में हिस्सा पाँच point पाँच percent है,
+
+518
+00:37:16,075 --> 00:37:19,381
+smallholders लगभग नवासी point चार percent farm households हैं,
+
+519
+00:37:19,381 --> 00:37:22,925
+किसान को retail price का सिर्फ़ पंद्रह से बीस percent मिलता है,
+
+520
+00:37:22,925 --> 00:37:25,291
+तिरसठ percent cultivated land rainfed है,
+
+521
+00:37:25,291 --> 00:37:30,995
+farm growth दो हज़ार बाईस तेईस के चार point सात percent से गिरकर दो हज़ार तेईस चौबीस
+
+522
+00:37:30,995 --> 00:37:33,100
+में एक point चार percent रह गई,
+
+523
+00:37:33,100 --> 00:37:38,288
+El Nino की वजह से दो हज़ार छब्बीस सत्ताईस में rice output चार point छह percent घट
+
+524
+00:37:38,288 --> 00:37:38,800
+सकता है,
+
+525
+00:37:38,800 --> 00:37:44,505
+और rainfed rice की yield दो हज़ार पचास तक बीस percent और दो हज़ार अस्सी तक सैंतालीस
+
+526
+00:37:44,505 --> 00:37:47,300
+percent गिर सकती है। Mains angle, in English:
+
+527
+00:37:47,300 --> 00:37:51,920
+Why food self sufficiency has not meant farmer prosperity, productivity,
+
+528
+00:37:51,920 --> 00:37:55,000
+markets and climate resilience as the next agenda.
+
+529
+00:37:55,000 --> 00:38:00,040
+यानी Mains में यह सवाल बन सकता है कि food self sufficiency के बाद भी किसान की income
+
+530
+00:38:00,040 --> 00:38:01,950
+क्यों नहीं बढ़ी, और productivity,
+
+531
+00:38:01,950 --> 00:38:06,962
+markets और climate resilience से Indian agriculture को कैसे आगे ले जाया जाए।
+
+532
+00:38:06,962 --> 00:38:12,582
+अब इसी विषय के PYQ और FQ। Previous year and possible questions.
+
+533
+00:38:12,582 --> 00:38:17,117
+PYQ, Prelims, in English: No direct PYQ, nearest:
+
+534
+00:38:17,117 --> 00:38:22,363
+UPSC CSE Prelims twenty twenty: Consider the following statements: one.
+
+535
+00:38:22,363 --> 00:38:25,694
+In the case of all cereals, pulses and oil seeds,
+
+536
+00:38:25,694 --> 00:38:30,805
+the procurement at Minimum Support Price MSP is unlimited in any State or UT of
+
+537
+00:38:30,805 --> 00:38:34,211
+India. two. In the case of cereals and pulses,
+
+538
+00:38:34,211 --> 00:38:39,393
+the MSP is fixed in any State or UT at a level to which the market price will never
+
+539
+00:38:39,393 --> 00:38:44,231
+rise. Which of the statements given above is or are correct? option A, one only,
+
+540
+00:38:44,231 --> 00:38:49,686
+option B, two only, option C, Both one and two, option D, Neither one nor two.
+
+541
+00:38:49,686 --> 00:38:55,230
+PYQ, Mains, in English: No direct PYQ, nearest: UPSC CSE Mains twenty twenty,
+
+542
+00:38:55,230 --> 00:38:55,871
+GS III:
+
+543
+00:38:55,871 --> 00:39:00,130
+What are the major factors responsible for making the rice wheat system a success?
+
+544
+00:39:00,130 --> 00:39:04,531
+In spite of this success how has this system become bane in India? FQ, Prelims,
+
+545
+00:39:04,531 --> 00:39:08,442
+in English: With reference to Indian agriculture, consider the following statements:
+
+546
+00:39:08,442 --> 00:39:13,131
+one. About sixty three percent of India cultivated land is rainfed. two.
+
+547
+00:39:13,131 --> 00:39:17,517
+Agriculture and allied sectors give a larger share of the workforce than of Gross
+
+548
+00:39:17,517 --> 00:39:18,751
+Value Added. three.
+
+549
+00:39:18,751 --> 00:39:23,524
+The crops sector share in agricultural output rose between twenty fourteen fifteen
+
+550
+00:39:23,524 --> 00:39:29,331
+and twenty twenty two twenty three. Which of the statements given above are correct?
+
+551
+00:39:29,331 --> 00:39:34,198
+option A, one and two only, option B, two and three only, option C,
+
+552
+00:39:34,198 --> 00:39:40,182
+one and three only, option D, one, two and three. Ans: a. FQ, Mains, in English:
+
+553
+00:39:40,182 --> 00:39:43,136
+India has achieved food self sufficiency,
+
+554
+00:39:43,136 --> 00:39:47,783
+yet its farmers remain among the least productive and most climate exposed.
+
+555
+00:39:47,783 --> 00:39:52,208
+Examine the reasons and suggest measures to make Indian agriculture more productive
+
+556
+00:39:52,208 --> 00:39:58,016
+and climate resilient. Answer in one hundred fifty words, ten marks नौवाँ topic,
+
+557
+00:39:58,016 --> 00:40:02,913
+Economy and environment, water conservation and drought: Rainwater Harvesting:
+
+558
+00:40:02,913 --> 00:40:05,737
+Catching the Monsoon Before It Reaches the Sea।
+
+559
+00:40:05,737 --> 00:40:09,826
+इस monsoon में तेरह percent की कमी और बारिश का असमान बँटवारा,
+
+560
+00:40:09,826 --> 00:40:13,892
+इसकी वजह से छह States ने कई districts को drought hit घोषित किया है,
+
+561
+00:40:13,892 --> 00:40:17,864
+और ख़रीफ़ foodgrain output लगभग सात million tonnes घट सकता है,
+
+562
+00:40:17,864 --> 00:40:22,702
+इसलिए rainwater harvesting फिर से चर्चा में है। Figures देखिए। तेरह percent,
+
+563
+00:40:22,702 --> 00:40:26,633
+यानी Monsoon deficit this year। एक सौ बीस cm,
+
+564
+00:40:26,633 --> 00:40:31,737
+यानी India yearly precipitation। Over पचहत्तर percent, यानी falls June,
+
+565
+00:40:31,737 --> 00:40:37,337
+September। सोलह point छह million, यानी structures built। Illustration में:
+
+566
+00:40:37,337 --> 00:40:40,977
+Rainwater: why plenty of rain still means drought। इसमें हैं:
+
+567
+00:40:40,977 --> 00:40:44,857
+About एक सौ बीस cm a year; More than the world एक सौ cm;
+
+568
+00:40:44,857 --> 00:40:49,760
+Over पचहत्तर percent in चार months; June to September; Little storage;
+
+569
+00:40:49,760 --> 00:40:55,511
+Much of it runs to the sea; Harvest and recharge; Ponds, check dams, recharge pits।
+
+570
+00:40:55,511 --> 00:41:00,917
+नीचे NRAA slogan: खेत का पानी खेत में, और गाँव का पानी गाँव में। Key terms:
+
+571
+00:41:00,917 --> 00:41:06,857
+Recharge, यानी rain sent into aquifers। Check dam, यानी slows a stream to soak।
+
+572
+00:41:06,857 --> 00:41:12,557
+NRAA slogan, यानी farm water stays on the farm। अब चार cards। पहला card, rain:
+
+573
+00:41:12,557 --> 00:41:15,897
+About एक सौ बीस cm a year, Above global एक सौ cm,
+
+574
+00:41:15,897 --> 00:41:21,598
+और Over पचहत्तर percent in चार months। दूसरा card, shortfall: तेरह percent deficit,
+
+575
+00:41:21,598 --> 00:41:27,358
+Six States drought hit, और ख़रीफ़ down सात million tonnes। तीसरा card, gaps:
+
+576
+00:41:27,358 --> 00:41:33,193
+Poor design, upkeep, State subject, Central funds, और Laxity after दो हज़ार पंद्रह।
+
+577
+00:41:33,193 --> 00:41:39,153
+चौथा card, fix: More storage, Recharge pits, और खेत का पानी खेत में। Prelims hook,
+
+578
+00:41:39,153 --> 00:41:44,187
+in English: Rain: about one hundred twenty cm vs world one hundred cm,
+
+579
+00:41:44,187 --> 00:41:47,725
+seventy five percent in four months; thirteen percent deficit,
+
+580
+00:41:47,725 --> 00:41:51,777
+six States drought hit; sixteen point six million structures built.
+
+581
+00:41:51,777 --> 00:41:57,157
+यानी India में साल भर की precipitation लगभग एक सौ बीस cm है, जो global average,
+
+582
+00:41:57,157 --> 00:41:59,710
+लगभग एक सौ cm, से ज़्यादा है,
+
+583
+00:41:59,710 --> 00:42:04,117
+फिर भी इसका पचहत्तर percent से ज़्यादा हिस्सा सिर्फ़ चार महीनों, June से September,
+
+584
+00:42:04,117 --> 00:42:09,057
+में गिरता है, और storage कम होने से बहुत सा पानी समुद्र में बह जाता है, महाराष्ट्र,
+
+585
+00:42:09,057 --> 00:42:10,957
+कर्नाटक, गुजरात, आंध्र प्रदेश,
+
+586
+00:42:10,957 --> 00:42:14,402
+तेलंगाना और राजस्थान ने districts को drought hit घोषित किया है,
+
+587
+00:42:14,402 --> 00:42:19,308
+यह तेरह percent की कमी अठारह सौ तिहत्तर से अब तक के पच्चीस droughts में से हर एक से
+
+588
+00:42:19,308 --> 00:42:19,663
+कम है,
+
+589
+00:42:19,663 --> 00:42:24,772
+दो हज़ार पंद्रह में यह कमी चौदह percent थी और उन्नीस सौ सत्तासी और दो हज़ार दो में
+
+590
+00:42:24,772 --> 00:42:27,417
+उन्नीस percent से ज़्यादा, जल शक्ति अभियान,
+
+591
+00:42:27,417 --> 00:42:32,545
+जल संचय January Bhagidari और PMKSY के तहत सोलह point छह million से ज़्यादा
+
+592
+00:42:32,545 --> 00:42:34,797
+structures बने हैं, फिर भी poor design,
+
+593
+00:42:34,797 --> 00:42:39,017
+poor maintenance और Centre State coordination की कमी से drought proofing अधूरी है,
+
+594
+00:42:39,017 --> 00:42:43,815
+क्योंकि पानी और ज़मीन State subjects हैं, और National Rainfed Area Authority,
+
+595
+00:42:43,815 --> 00:42:49,003
+दो हज़ार छह का slogan है, खेत का पानी खेत में, और गाँव का पानी गाँव में।
+
+596
+00:42:49,003 --> 00:42:54,126
+Mains angle, in English: Drought as a failure of storage and upkeep,
+
+597
+00:42:54,126 --> 00:42:57,998
+not of rain alone, how harvesting, recharge and Centre,
+
+598
+00:42:57,998 --> 00:43:00,401
+State coordination can drought proof India.
+
+599
+00:43:00,401 --> 00:43:05,463
+यानी Mains में यह सवाल बन सकता है कि India का drought सिर्फ़ बारिश की कमी नहीं,
+
+600
+00:43:05,463 --> 00:43:09,383
+बल्कि पानी को रोक न पाने की नाकामी है, और rainwater harvesting,
+
+601
+00:43:09,383 --> 00:43:14,843
+groundwater recharge और Centre State coordination से drought proofing कैसे हो।
+
+602
+00:43:14,843 --> 00:43:20,383
+अब इसी विषय के PYQ और FQ। Previous year and possible questions. PYQ,
+
+603
+00:43:20,383 --> 00:43:25,925
+Prelims, in English: No direct PYQ, nearest: UPSC CSE Prelims twenty twenty one:
+
+604
+00:43:25,925 --> 00:43:30,149
+Which one of the following ancient towns is well known for its elaborate system of
+
+605
+00:43:30,149 --> 00:43:34,425
+water harvesting and management by building a series of dams and channelizing water
+
+606
+00:43:34,425 --> 00:43:40,363
+into connected reservoirs? option A, धोलावीरा, option B, Kalibangan, option C,
+
+607
+00:43:40,363 --> 00:43:45,896
+राखीगढ़ी, option D, Ropar. PYQ, Mains, in English:
+
+608
+00:43:45,896 --> 00:43:51,647
+No direct PYQ, nearest: UPSC CSE Mains twenty twenty, GS I:
+
+609
+00:43:51,647 --> 00:43:56,089
+The interlinking of rivers can provide viable solutions to the multi dimensional
+
+610
+00:43:56,089 --> 00:44:00,323
+inter related problems of droughts, floods, and interrupted navigation.
+
+611
+00:44:00,323 --> 00:44:04,000
+Critically examine. FQ, Prelims, in English:
+
+612
+00:44:04,000 --> 00:44:07,174
+With reference to rainfall and water conservation in India,
+
+613
+00:44:07,174 --> 00:44:09,570
+consider the following statements: one.
+
+614
+00:44:09,570 --> 00:44:13,160
+India annual precipitation is lower than the global average. two.
+
+615
+00:44:13,160 --> 00:44:16,187
+More than three fourths of India annual precipitation falls in the June,
+
+616
+00:44:16,187 --> 00:44:20,906
+September period. three. Water is a State subject under the Constitution of India.
+
+617
+00:44:20,906 --> 00:44:24,727
+Which of the statements given above are correct? option A, one and two only,
+
+618
+00:44:24,727 --> 00:44:29,047
+option B, two and three only, option C, one and three only, option D, one,
+
+619
+00:44:29,047 --> 00:44:33,467
+two and three. Ans: b. FQ, Mains, in English:
+
+620
+00:44:33,467 --> 00:44:38,253
+India drought problem is less a shortage of rain than a failure to hold it.
+
+621
+00:44:38,253 --> 00:44:41,513
+Discuss with reference to rainwater harvesting,
+
+622
+00:44:41,513 --> 00:44:44,761
+and suggest measures for drought proofing the country.
+
+623
+00:44:44,761 --> 00:44:50,734
+Answer in one hundred fifty words, ten marks दसवाँ topic, Economy,
+
+624
+00:44:50,734 --> 00:44:56,277
+external sector, trade and manufacturing: India Export Gap: Too Few Exporters,
+
+625
+00:44:56,277 --> 00:44:57,546
+Not Too Few Deals।
+
+626
+00:44:57,546 --> 00:45:02,469
+January दो हज़ार पच्चीस से पहले India लगभग पंद्रह trade agreements कर चुका था,
+
+627
+00:45:02,469 --> 00:45:06,522
+उसके बाद EU, UK, ओमान और न्यूज़ीलैंड के साथ deals हुईं,
+
+628
+00:45:06,522 --> 00:45:09,147
+और US और कनाडा के साथ बात चल रही है,
+
+629
+00:45:09,147 --> 00:45:14,127
+लेकिन tariffs घटने का फ़ायदा तभी मिलेगा जब India के पास सही quality और scale पर माल
+
+630
+00:45:14,127 --> 00:45:19,418
+बनाने वाले काफ़ी exporters हों। Figures देखिए। आठ सौ तिरसठ point एक billion dollar,
+
+631
+00:45:19,418 --> 00:45:24,426
+यानी record exports, financial year दो हज़ार पच्चीस छब्बीस। लगभग बीस percent,
+
+632
+00:45:24,426 --> 00:45:29,413
+यानी exports as share of GDP। लगभग तीस percent, यानी global average।
+
+633
+00:45:29,413 --> 00:45:34,093
+पंद्रह से सोलह percent, यानी manufacturing in GDP। Illustration में: India exports:
+
+634
+00:45:34,093 --> 00:45:39,832
+deals are not enough। इसमें हैं: Trade deals; EU, UK,
+
+635
+00:45:39,832 --> 00:45:45,666
+ओमान, न्यूज़ीलैंड; Small factory base; Manufacturing पंद्रह से सोलह percent of GDP;
+
+636
+00:45:45,666 --> 00:45:50,943
+Few exporters; Most firms sell at home; Exports लगभग बीस percent of GDP;
+
+637
+00:45:50,943 --> 00:45:56,426
+World average लगभग तीस percent। नीचे Record financial year दो हज़ार पच्चीस छब्बीस:
+
+638
+00:45:56,426 --> 00:45:58,432
+आठ सौ तिरसठ point एक billion dollar:
+
+639
+00:45:58,432 --> 00:46:03,967
+goods चार सौ इकतालीस point आठ और services चार सौ इक्कीस point तीन। Key terms:
+
+640
+00:46:03,967 --> 00:46:07,692
+Trade deficit, यानी imports above exports। Exports या GDP,
+
+641
+00:46:07,692 --> 00:46:12,257
+यानी India लगभग बीस percent, world लगभग तीस percent। Supply chain,
+
+642
+00:46:12,257 --> 00:46:16,252
+यानी made in stages abroad। अब चार cards। पहला card, deals:
+
+643
+00:46:16,252 --> 00:46:21,039
+About पंद्रह before दो हज़ार पच्चीस, EU, UK, ओमान, न्यूज़ीलैंड, और US,
+
+644
+00:46:21,039 --> 00:46:24,336
+कनाडा in progress। दूसरा card, exports:
+
+645
+00:46:24,336 --> 00:46:27,257
+आठ सौ तिरसठ point एक billion dollar total,
+
+646
+00:46:27,257 --> 00:46:30,226
+Goods चार सौ इकतालीस point आठ billion dollar,
+
+647
+00:46:30,226 --> 00:46:35,346
+और Services चार सौ इक्कीस point तीन billion dollar। तीसरा card, gaps:
+
+648
+00:46:35,346 --> 00:46:39,760
+Small factory base, Firms sell at home, और Quality, supply chains।
+
+649
+00:46:39,760 --> 00:46:45,080
+चौथा card, fix: Invest in manufacturing, Cheap finance, land,
+
+650
+00:46:45,080 --> 00:46:49,175
+और More export firms। Prelims hook, in English:
+
+651
+00:46:49,175 --> 00:46:53,769
+Exports eight hundred sixty three point one billion dollar financial year twenty
+
+652
+00:46:53,769 --> 00:46:55,090
+twenty five twenty six,
+
+653
+00:46:55,090 --> 00:46:59,533
+but only about twenty percent of GDP vs thirty percent globally;
+
+654
+00:46:59,533 --> 00:47:03,782
+manufacturing fifteen to sixteen percent of GDP; few exporters.
+
+655
+00:47:03,782 --> 00:47:10,311
+यानी financial year दो हज़ार पच्चीस छब्बीस में India के exports record आठ सौ तिरसठ
+
+656
+00:47:10,311 --> 00:47:12,540
+point एक billion dollar रहे,
+
+657
+00:47:12,540 --> 00:47:17,650
+इसमें merchandise exports चार सौ इकतालीस point आठ billion dollar और services exports
+
+658
+00:47:17,650 --> 00:47:20,205
+चार सौ इक्कीस point तीन billion dollar थे,
+
+659
+00:47:20,205 --> 00:47:23,367
+India के exports GDP का लगभग बीस percent हैं,
+
+660
+00:47:23,367 --> 00:47:26,882
+जबकि global average लगभग तीस percent है, manufacturing,
+
+661
+00:47:26,882 --> 00:47:29,461
+GDP का सिर्फ़ पंद्रह से सोलह percent है,
+
+662
+00:47:29,461 --> 00:47:33,648
+जबकि चीन में पिछले चालीस साल से यह लगभग चालीस percent रहा है,
+
+663
+00:47:33,648 --> 00:47:37,433
+ज़्यादातर Indian manufacturers घरेलू market में ही बेचना पसंद करते हैं,
+
+664
+00:47:37,433 --> 00:47:40,712
+quality कई बार international standards से नीचे रहती है,
+
+665
+00:47:40,712 --> 00:47:45,422
+और global supply chains से India का जुड़ाव कमज़ोर है, चीन ने सस्ते finance और land,
+
+666
+00:47:45,422 --> 00:47:47,644
+tax concessions, export rebates,
+
+667
+00:47:47,644 --> 00:47:52,343
+managed currency और तेज़ competition से अपने exporters खड़े किए। Mains angle,
+
+668
+00:47:52,343 --> 00:47:57,726
+in English: Why India needs exporters more than agreements, manufacturing depth,
+
+669
+00:47:57,726 --> 00:48:00,977
+firm scale, quality and supply chain integration.
+
+670
+00:48:00,977 --> 00:48:07,161
+यानी Mains में यह सवाल बन सकता है कि सिर्फ़ trade agreements से exports क्यों नहीं
+
+671
+00:48:07,161 --> 00:48:09,469
+बढ़ते, और manufacturing investment,
+
+672
+00:48:09,469 --> 00:48:15,266
+quality और supply chain integration से India ज़्यादा competitive exporters कैसे
+
+673
+00:48:15,266 --> 00:48:20,713
+बनाए। अब इसी विषय के PYQ और FQ। Previous year and possible questions.
+
+674
+00:48:20,713 --> 00:48:24,822
+PYQ, Prelims, in English: No direct PYQ, nearest:
+
+675
+00:48:24,822 --> 00:48:29,756
+UPSC CSE Prelims twenty fourteen: With reference to Balance of Payments,
+
+676
+00:48:29,756 --> 00:48:34,089
+which of the following constitutes or constitute the Current Account? one.
+
+677
+00:48:34,089 --> 00:48:38,890
+Balance of trade two. Foreign assets three. Balance of invisibles four.
+
+678
+00:48:38,890 --> 00:48:43,020
+Special Drawing Rights. Select the correct answer using the code given below,
+
+679
+00:48:43,020 --> 00:48:48,097
+option A, one only, option B, two and three, option C, one and three, option D, one,
+
+680
+00:48:48,097 --> 00:48:54,096
+two and four. PYQ, Mains, in English: No direct PYQ,
+
+681
+00:48:54,096 --> 00:48:58,952
+nearest: UPSC CSE Mains twenty twenty five, GS III:
+
+682
+00:48:58,952 --> 00:49:03,196
+What are the challenges before the Indian economy when the world is moving away from
+
+683
+00:49:03,196 --> 00:49:06,481
+free trade and multilateralism to protectionism and bilateralism?
+
+684
+00:49:06,481 --> 00:49:10,192
+How can these challenges be met? FQ, Prelims, in English:
+
+685
+00:49:10,192 --> 00:49:14,457
+With reference to India exports in financial year twenty twenty five twenty six,
+
+686
+00:49:14,457 --> 00:49:16,892
+consider the following statements: one.
+
+687
+00:49:16,892 --> 00:49:20,892
+Total exports crossed eight hundred fifty billion dollar. two.
+
+688
+00:49:20,892 --> 00:49:24,552
+Services exports were larger than merchandise exports. three.
+
+689
+00:49:24,552 --> 00:49:27,180
+Exports were about thirty percent of India GDP.
+
+690
+00:49:27,180 --> 00:49:31,852
+How many of the statements given above are correct? option A, Only one, option B,
+
+691
+00:49:31,852 --> 00:49:37,804
+Only two, option C, All three, option D, None. Ans: a. FQ, Mains,
+
+692
+00:49:37,804 --> 00:49:42,834
+in English: Trade agreements open doors, but only exporters can walk through them.
+
+693
+00:49:42,834 --> 00:49:45,162
+In the light of this statement,
+
+694
+00:49:45,162 --> 00:49:50,381
+examine why India export base remains narrow and suggest measures to create globally
+
+695
+00:49:50,381 --> 00:49:55,681
+competitive exporters. Answer in one hundred fifty words, ten marks
+
+696
+00:49:55,681 --> 00:50:00,350
+ग्यारहवाँ topic, Internal security, emerging technology and terrorism:
+
+697
+00:50:00,350 --> 00:50:04,236
+Drones in Asymmetric Warfare: Building India Counter Drone Shield।
+
+698
+00:50:04,236 --> 00:50:08,981
+Modern conflicts में unmanned aerial vehicles, यानी drones, का इस्तेमाल बढ़ रहा है,
+
+699
+00:50:08,981 --> 00:50:14,065
+और जम्मू और कश्मीर में asymmetric और proxy warfare में इनके misuse का ख़तरा है,
+
+700
+00:50:14,065 --> 00:50:18,819
+इसलिए India को technology पर टिका counter terrorism framework चाहिए। Figures देखिए।
+
+701
+00:50:18,819 --> 00:50:23,274
+पाँच सौ करोड़ रुपये, यानी NMDTH initial funding। IIT कानपुर,
+
+702
+00:50:23,274 --> 00:50:27,633
+यानी home of NMDTH। दो हज़ार इक्कीस, यानी Drone Rules। प्रहार,
+
+703
+00:50:27,633 --> 00:50:31,074
+यानी counter terror policy, दो हज़ार छब्बीस। Illustration में:
+
+704
+00:50:31,074 --> 00:50:36,590
+Drones in asymmetric warfare: threat and response। इसमें हैं: The threat;
+
+705
+00:50:36,590 --> 00:50:41,244
+Cheap, easy to get; Cross border terror; Drugs and arms;
+
+706
+00:50:41,244 --> 00:50:46,788
+Critical sites at risk; India response; NMDTH: पाँच सौ करोड़ रुपये;
+
+707
+00:50:46,788 --> 00:50:52,137
+प्रहार दो हज़ार छब्बीस; Drone Rules दो हज़ार इक्कीस; I DEX start ups।
+
+708
+00:50:52,137 --> 00:50:57,528
+नीचे The gap: Many agencies need one counter drone doctrine। Key terms: Asymmetric,
+
+709
+00:50:57,528 --> 00:51:02,928
+यानी weak side, unusual means। Counter drone, यानी detect, track, stop। Dual use,
+
+710
+00:51:02,928 --> 00:51:08,668
+यानी farm drone or weapon। अब चार cards। पहला card, why drones: Cheap, accessible,
+
+711
+00:51:08,668 --> 00:51:14,068
+Hard to regulate, और Weaker side gains। दूसरा card, threats: Cross border terror,
+
+712
+00:51:14,068 --> 00:51:19,948
+Drugs and arms, और Critical sites। तीसरा card, response: NMDTH पाँच सौ करोड़ रुपये,
+
+713
+00:51:19,948 --> 00:51:25,228
+प्रहार दो हज़ार छब्बीस, और Drone Rules, Digital Sky। चौथा card, next: One doctrine,
+
+714
+00:51:25,228 --> 00:51:29,547
+Indigenous R and D, और Agencies together। Prelims hook, in English:
+
+715
+00:51:29,547 --> 00:51:35,325
+Drones arm the weaker side: NMDTH at IIT कानपुर five hundred करोड़ rupees,
+
+716
+00:51:35,325 --> 00:51:40,111
+प्रहार twenty twenty six, Drone Rules twenty twenty one, Digital Sky, I DEX.
+
+717
+00:51:40,111 --> 00:51:42,918
+यानी asymmetric warfare में कमज़ोर पक्ष,
+
+718
+00:51:42,918 --> 00:51:46,654
+ताक़तवर पक्ष के ख़िलाफ़ unconventional तरीक़े अपनाता है,
+
+719
+00:51:46,654 --> 00:51:51,027
+और proxy warfare में कोई बाहरी ताक़त non state groups को support करती है,
+
+720
+00:51:51,027 --> 00:51:55,787
+drones सस्ते हैं, आसानी से मिल जाते हैं और इन्हें regulate करना मुश्किल है,
+
+721
+00:51:55,787 --> 00:51:59,638
+इनसे cross border terrorism, narcotics और illegal goods की smuggling,
+
+722
+00:51:59,638 --> 00:52:02,191
+और critical infrastructure पर ख़तरा बढ़ता है,
+
+723
+00:52:02,191 --> 00:52:06,161
+नागोर्नो काराबाख़ और Ukraine ने unmanned technology की ताक़त दिखाई है,
+
+724
+00:52:06,161 --> 00:52:10,074
+India ने December दो हज़ार छब्बीस में IIT कानपुर में National Military Drone
+
+725
+00:52:10,074 --> 00:52:15,504
+Technology Hub, यानी NMDTH, बनाया है, जिसकी initial funding पाँच सौ करोड़ रुपये है,
+
+726
+00:52:15,504 --> 00:52:17,067
+प्रहार दो हज़ार छब्बीस,
+
+727
+00:52:17,067 --> 00:52:21,544
+देश की पहली ऐसी national counter terror policy है जो हर पहलू को कवर करती है,
+
+728
+00:52:21,544 --> 00:52:25,551
+civilian drones के लिए Drone Rules दो हज़ार इक्कीस और Digital Sky platform हैं,
+
+729
+00:52:25,551 --> 00:52:30,445
+और I DEX, start ups और industry को defence से जोड़ता है, challenges हैं,
+
+730
+00:52:30,445 --> 00:52:34,956
+तेज़ी से बदलती technology, ज़्यादा cost, imported components,
+
+731
+00:52:34,956 --> 00:52:40,860
+कई agencies के बीच coordination, और specialists की कमी। Mains angle, in English:
+
+732
+00:52:40,860 --> 00:52:46,554
+Drones and proxy war in जम्मू और कश्मीर, why India needs one counter drone doctrine,
+
+733
+00:52:46,554 --> 00:52:49,438
+indigenous technology and agencies working together.
+
+734
+00:52:49,438 --> 00:52:54,692
+यानी Mains में यह सवाल बन सकता है कि drones ने non state actors को हवा में ताक़त
+
+735
+00:52:54,692 --> 00:52:58,175
+कैसे दी है, और India एक integrated counter drone doctrine,
+
+736
+00:52:58,175 --> 00:53:02,329
+indigenous technology और agencies के coordination से इसका जवाब कैसे दे।
+
+737
+00:53:02,329 --> 00:53:08,060
+अब इसी विषय के PYQ और FQ। Previous year and possible questions. PYQ, Prelims,
+
+738
+00:53:08,060 --> 00:53:12,680
+in English: No direct PYQ, nearest: UPSC CSE Prelims twenty twenty:
+
+739
+00:53:12,680 --> 00:53:14,440
+With the present state of development,
+
+740
+00:53:14,440 --> 00:53:17,640
+Artificial Intelligence can effectively do which of the following? one.
+
+741
+00:53:17,640 --> 00:53:20,820
+Bring down electricity consumption in industrial units two.
+
+742
+00:53:20,820 --> 00:53:26,189
+Create meaningful short stories and songs three. Disease diagnosis four.
+
+743
+00:53:26,189 --> 00:53:31,034
+Text to Speech Conversion five. Wireless transmission of electrical energy.
+
+744
+00:53:31,034 --> 00:53:35,754
+Select the correct answer using the code given below: option A, one, two,
+
+745
+00:53:35,754 --> 00:53:40,294
+three and five only, option B, one, three and four only, option C, two,
+
+746
+00:53:40,294 --> 00:53:45,194
+four and five only, option D, one, two, three, four and five. PYQ, Mains,
+
+747
+00:53:45,194 --> 00:53:51,054
+in English: No direct PYQ, nearest: UPSC CSE Mains twenty fifteen, GS III:
+
+748
+00:53:51,054 --> 00:53:54,874
+Analyze internal security threats and transborder crimes along Myanmar,
+
+749
+00:53:54,874 --> 00:53:58,503
+Bangladesh and Pakistan borders including Line of Control LoC.
+
+750
+00:53:58,503 --> 00:54:03,434
+Also discuss the role played by various security forces in this regard. FQ, Prelims,
+
+751
+00:54:03,434 --> 00:54:08,074
+in English: Consider the following pairs Initiative : Purpose: one. Digital Sky :
+
+752
+00:54:08,074 --> 00:54:12,341
+Digital airspace management for civilian drones two. प्रहार twenty twenty six :
+
+753
+00:54:12,341 --> 00:54:15,894
+National counter terrorism policy and strategy three. I DEX :
+
+754
+00:54:15,894 --> 00:54:20,513
+Licensing of drone pilots. How many of the pairs given above are correctly matched?
+
+755
+00:54:20,513 --> 00:54:26,470
+option A, Only one, option B, Only two, option C, All three, option D,
+
+756
+00:54:26,470 --> 00:54:31,005
+None. Ans: b. FQ, Mains, in English:
+
+757
+00:54:31,005 --> 00:54:34,549
+Cheap drones have given non state actors an air arm.
+
+758
+00:54:34,549 --> 00:54:39,308
+Discuss the security challenges drones pose in India border areas and suggest an
+
+759
+00:54:39,308 --> 00:54:44,831
+integrated counter drone strategy. Answer in one hundred fifty words, ten marks
+
+760
+00:54:44,831 --> 00:54:49,180
+बारहवाँ topic, Science and technology, semiconductors and industrial policy:
+
+761
+00:54:49,180 --> 00:54:53,066
+Semicon two point O: Design Pillar Opens for Indian Chip Makers।
+
+762
+00:54:53,066 --> 00:54:57,490
+Union Minister for Electronics and Information Technology ने Semicon two point O के
+
+763
+00:54:57,490 --> 00:55:01,727
+Design Pillar, यानी Pillar one, को उसके application portal के साथ launch किया है।
+
+764
+00:55:01,727 --> 00:55:05,385
+Semiconductor sector आज फिर से news में है। What we know till now:
+
+765
+00:55:05,385 --> 00:55:07,487
+The India Semiconductor Mission ISM,
+
+766
+00:55:07,487 --> 00:55:10,806
+under the Ministry of Electronics and Information Technology मेइटी,
+
+767
+00:55:10,806 --> 00:55:14,904
+runs India push for a chip ecosystem, design, fabrication and packaging.
+
+768
+00:55:14,904 --> 00:55:20,414
+Semicon two point O एक लाख सत्ताईस हज़ार पाँच सौ करोड़ रुपये builds on the first
+
+769
+00:55:20,414 --> 00:55:24,893
+phase: from design services for others to Indian chip products and manufacturing.
+
+770
+00:55:24,893 --> 00:55:26,699
+The new fact or update:
+
+771
+00:55:26,699 --> 00:55:30,716
+The Design Pillar Pillar one of Semicon two point O has been launched with its
+
+772
+00:55:30,716 --> 00:55:34,465
+application portal. It brings co investment with venture capital funds,
+
+773
+00:55:34,465 --> 00:55:37,404
+milestone based upfront funding in place of reimbursement,
+
+774
+00:55:37,404 --> 00:55:41,791
+and opens to firms owned by Overseas Citizens of India, OCI. Targets:
+
+775
+00:55:41,791 --> 00:55:43,626
+दो सौ companies in chip design;
+
+776
+00:55:43,626 --> 00:55:47,689
+India share of the global chip design workforce from about बीस percent to चालीस
+
+777
+00:55:47,689 --> 00:55:49,078
+percent by दो हज़ार बत्तीस;
+
+778
+00:55:49,078 --> 00:55:53,932
+one Indian design firm in the world top five by दो हज़ार सैंतीस. Figures देखिए।
+
+779
+00:55:53,932 --> 00:55:58,664
+एक लाख सत्ताईस हज़ार पाँच सौ करोड़ रुपये, यानी Semicon two point O outlay। दो सौ,
+
+780
+00:55:58,664 --> 00:56:01,672
+यानी companies in chip design। बीस to चालीस percent,
+
+781
+00:56:01,672 --> 00:56:05,991
+यानी design workforce share by दो हज़ार बत्तीस। Top five,
+
+782
+00:56:05,991 --> 00:56:10,858
+यानी one Indian firm by दो हज़ार सैंतीस। Illustration में:
+
+783
+00:56:10,858 --> 00:56:16,131
+Semicon two point O Design Pillar: what it offers। इसमें हैं: Design Pillar;
+
+784
+00:56:16,131 --> 00:56:21,290
+Co investment with VC funds; Upfront, milestone based funds; Start ups,
+
+785
+00:56:21,290 --> 00:56:27,060
+MSMEs, OCI firms; Incentive on deployment; Strategic chips, state buying;
+
+786
+00:56:27,060 --> 00:56:31,470
+चालीस percent of design workforce by दो हज़ार बत्तीस। नीचे Outlay:
+
+787
+00:56:31,470 --> 00:56:37,203
+एक लाख सत्ताईस हज़ार पाँच सौ करोड़ रुपये; मेइटी nodal, ISM implements। Key terms:
+
+788
+00:56:37,203 --> 00:56:41,548
+Design Pillar, यानी pillar एक of Semicon two point O। Co investment,
+
+789
+00:56:41,548 --> 00:56:45,961
+यानी state invests beside VCs। Upfront funding, यानी paid at milestones।
+
+790
+00:56:45,961 --> 00:56:51,680
+अब चार cards। पहला card, scheme: Cabinet, पंद्रह July दो हज़ार छब्बीस, मेइटी;
+
+791
+00:56:51,680 --> 00:56:56,108
+ISM implements, और एक लाख सत्ताईस हज़ार पाँच सौ करोड़ रुपये। दूसरा card,
+
+792
+00:56:56,108 --> 00:56:59,488
+design pillar: Co investment with VCs, Upfront, milestone based,
+
+793
+00:56:59,488 --> 00:57:04,698
+और Open to OCI owned firms। तीसरा card, targets: दो सौ companies,
+
+794
+00:57:04,698 --> 00:57:09,297
+चालीस percent of design workforce, और Top five by दो हज़ार सैंतीस।
+
+795
+00:57:09,297 --> 00:57:14,411
+चौथा card, why: Strategic chips, IP stays in India,
+
+796
+00:57:14,411 --> 00:57:19,706
+और Less dependence। Prelims hook, in English: Semicon two point O Design Pillar:
+
+797
+00:57:19,706 --> 00:57:25,495
+VC co investment, upfront milestone funds, OCI eligible; two hundred firms;
+
+798
+00:57:25,495 --> 00:57:28,539
+forty percent design workforce by twenty thirty two.
+
+799
+00:57:28,539 --> 00:57:34,420
+यानी Semicon two point O को Union Cabinet ने पंद्रह July दो हज़ार छब्बीस को approve
+
+800
+00:57:34,420 --> 00:57:38,610
+किया था, इसका outlay एक लाख सत्ताईस हज़ार पाँच सौ करोड़ रुपये है,
+
+801
+00:57:38,610 --> 00:57:42,935
+nodal ministry मेइटी है और India Semiconductor Mission, यानी ISM,
+
+802
+00:57:42,935 --> 00:57:44,418
+इसे implement करता है,
+
+803
+00:57:44,418 --> 00:57:48,923
+इसका मक़सद India को सिर्फ़ दूसरों के लिए design services देने वाले hub से अपने chip
+
+804
+00:57:48,923 --> 00:57:51,528
+products और manufacturing वाले hub में बदलना है,
+
+805
+00:57:51,528 --> 00:57:55,413
+Design Pillar में सरकार venture capital funds के साथ co investment करेगी,
+
+806
+00:57:55,413 --> 00:58:00,039
+reimbursement की जगह milestone based upfront funding मिलेगी, start ups, MSMEs,
+
+807
+00:58:00,039 --> 00:58:03,398
+Indian companies और OCI owned companies भी eligible हैं,
+
+808
+00:58:03,398 --> 00:58:05,219
+commercial deployment पर incentives मिलेंगे,
+
+809
+00:58:05,219 --> 00:58:09,379
+और strategic chips को government procurement का support मिलेगा, targets हैं,
+
+810
+00:58:09,379 --> 00:58:11,299
+दो सौ companies को chip design में लाना,
+
+811
+00:58:11,299 --> 00:58:16,366
+global chip design workforce में India का हिस्सा लगभग बीस percent से दो हज़ार बत्तीस
+
+812
+00:58:16,366 --> 00:58:17,694
+तक चालीस percent करना,
+
+813
+00:58:17,694 --> 00:58:22,782
+और दो हज़ार सैंतीस तक दुनिया की top five chip design companies में कम से कम एक
+
+814
+00:58:22,782 --> 00:58:25,980
+Indian company। Mains angle, in English:
+
+815
+00:58:25,980 --> 00:58:28,476
+From design services to Indian chip products,
+
+816
+00:58:28,476 --> 00:58:32,923
+how Semicon two point O design incentives can build self reliance in strategic
+
+817
+00:58:32,923 --> 00:58:33,664
+technologies.
+
+818
+00:58:33,664 --> 00:58:38,517
+यानी Mains में यह सवाल बन सकता है कि दुनिया के बहुत से chip designers India में होने
+
+819
+00:58:38,517 --> 00:58:41,060
+के बावजूद Indian chip products कम क्यों हैं,
+
+820
+00:58:41,060 --> 00:58:43,811
+और Semicon two point O का Design Pillar defence,
+
+821
+00:58:43,811 --> 00:58:48,371
+AI और critical technologies में self reliance कैसे बढ़ा सकता है।
+
+822
+00:58:48,371 --> 00:58:53,629
+अब इसी विषय के PYQ और FQ। Previous year and possible questions.
+
+823
+00:58:53,629 --> 00:58:58,465
+PYQ, Prelims, in English: No direct PYQ, nearest:
+
+824
+00:58:58,465 --> 00:59:03,988
+UPSC CSE Prelims twenty eighteen: With reference to solar power production in India,
+
+825
+00:59:03,988 --> 00:59:06,692
+consider the following statements: one.
+
+826
+00:59:06,692 --> 00:59:11,465
+India is the third largest in the world in the manufacture of silicon wafers used in
+
+827
+00:59:11,465 --> 00:59:13,020
+photovoltaic units. two.
+
+828
+00:59:13,020 --> 00:59:16,971
+The solar power tariffs are determined by the Solar Energy Corporation of India.
+
+829
+00:59:16,971 --> 00:59:22,789
+Which of the statements given above is or are correct? option A, one only,
+
+830
+00:59:22,789 --> 00:59:28,111
+option B, two only, option C, Both one and two, option D,
+
+831
+00:59:28,111 --> 00:59:34,011
+Neither one nor two. PYQ, Mains, in English: No direct PYQ, nearest:
+
+832
+00:59:34,011 --> 00:59:38,241
+UPSC CSE Mains twenty fourteen, GS III: In a globalized world,
+
+833
+00:59:38,241 --> 00:59:42,041
+Intellectual Property Rights assume significance and are a source of litigation.
+
+834
+00:59:42,041 --> 00:59:47,721
+Broadly distinguish between the terms, Copyrights, Patents and Trade Secrets. FQ,
+
+835
+00:59:47,721 --> 00:59:52,341
+Prelims, in English: With reference to the Design Pillar of Semicon two point O,
+
+836
+00:59:52,341 --> 00:59:54,881
+consider the following statements: one.
+
+837
+00:59:54,881 --> 00:59:59,601
+It replaces reimbursement with milestone based upfront financial assistance. two.
+
+838
+00:59:59,601 --> 01:00:04,421
+Companies owned by Overseas Citizens of India are not eligible for it. three.
+
+839
+01:00:04,421 --> 01:00:07,731
+It includes government co investment alongside venture capital funds.
+
+840
+01:00:07,731 --> 01:00:12,623
+Which of the statements given above are correct? option A, one and two only,
+
+841
+01:00:12,623 --> 01:00:18,507
+option B, two and three only, option C, one and three only, option D,
+
+842
+01:00:18,507 --> 01:00:23,110
+one, two and three. Ans: c. FQ, Mains, in English:
+
+843
+01:00:23,110 --> 01:00:27,928
+India has a large share of the world chip designers but few Indian chip products.
+
+844
+01:00:27,928 --> 01:00:31,266
+Discuss how Semicon two point O seeks to change this,
+
+845
+01:00:31,266 --> 01:00:36,855
+and the challenges it may face. Answer in one hundred fifty words, ten marks
+
+846
+01:00:36,855 --> 01:00:42,187
+तेरहवाँ topic, Security, defence technology and indigenisation: HTT forty अंकुर:
+
+847
+01:00:42,187 --> 01:00:46,156
+IAF Home Built Basic Trainer Joins Service। Indian Air Force,
+
+848
+01:00:46,156 --> 01:00:50,176
+बाईस December दो हज़ार छब्बीस को तमिलनाडु के Air Force Station ताम्बरम में
+
+849
+01:00:50,176 --> 01:00:53,923
+indigenous HTT forty basic trainer aircraft को induct करने जा रही है,
+
+850
+01:00:53,923 --> 01:00:58,616
+इसका नाम है अंकुर। Figures देखिए। छह हज़ार आठ सौ अट्ठाईस करोड़ रुपये,
+
+851
+01:00:58,616 --> 01:01:02,350
+यानी contract for सत्तर aircraft। चार सौ पचास kilometres per hour,
+
+852
+01:01:02,350 --> 01:01:06,867
+यानी maximum speed। लगभग छप्पन percent, यानी indigenous content now।
+
+853
+01:01:06,867 --> 01:01:11,920
+March दो हज़ार तीस, यानी all सत्तर delivered। Illustration में: HTT forty अंकुर:
+
+854
+01:01:11,920 --> 01:01:16,643
+the IAF first stage trainer। इसमें हैं: Turboprop, two seats;
+
+855
+01:01:16,643 --> 01:01:22,078
+Stage one pilot training; HAL: बेंगलुरु, नासिक; Zero zero ejection seats;
+
+856
+01:01:22,078 --> 01:01:27,348
+सत्तर for छह हज़ार आठ सौ अट्ठाईस करोड़ रुपये; About छप्पन percent Indian content।
+
+857
+01:01:27,348 --> 01:01:33,313
+नीचे Replaces: HPT बत्तीस दीपक; all सत्तर by March दो हज़ार तीस। Key terms: BTA,
+
+858
+01:01:33,313 --> 01:01:37,869
+यानी first aircraft of a trainee। Turboprop, यानी turbine turns a propeller।
+
+859
+01:01:37,869 --> 01:01:43,150
+Zero zero seat, यानी ejects at zero height, speed। अब चार cards। पहला card,
+
+860
+01:01:43,150 --> 01:01:48,650
+role: Stage one training, Tandem seats, और Replaces HPT बत्तीस। दूसरा card, order:
+
+861
+01:01:48,650 --> 01:01:52,810
+सत्तर aircraft, छह हज़ार आठ सौ अट्ठाईस करोड़ रुपये, दो हज़ार तेईस,
+
+862
+01:01:52,810 --> 01:01:56,150
+और All by March दो हज़ार तीस। तीसरा card, features:
+
+863
+01:01:56,150 --> 01:02:01,830
+T P E तीन सौ इकतीस बारह B turboprop, Zero zero seats, और Hot refuelling।
+
+864
+01:02:01,830 --> 01:02:07,222
+चौथा card, self reliance: About छप्पन percent Indian, Aim above साठ percent, और HAL,
+
+865
+01:02:07,222 --> 01:02:12,695
+MSMEs। Prelims hook, in English: HTT forty अंकुर:
+
+866
+01:02:12,695 --> 01:02:16,336
+HAL turboprop trainer; replaces HPT thirty two;
+
+867
+01:02:16,336 --> 01:02:20,045
+seventy for six thousand eight hundred twenty eight करोड़ rupees;
+
+868
+01:02:20,045 --> 01:02:24,061
+about fifty six percent Indian; all by March twenty thirty.
+
+869
+01:02:24,061 --> 01:02:29,525
+यानी HTT forty एक tandem seat, turboprop Basic Trainer Aircraft है,
+
+870
+01:02:29,525 --> 01:02:32,456
+जिस पर trainee pilots Stage one training करते हैं,
+
+871
+01:02:32,456 --> 01:02:38,150
+इसे हिंदुस्तान Aeronautics Limited, यानी HAL, ने बेंगलुरु और नासिक में बनाया है,
+
+872
+01:02:38,150 --> 01:02:40,909
+यह retired HPT बत्तीस दीपक की जगह लेगा,
+
+873
+01:02:40,909 --> 01:02:45,642
+Ministry of Defence ने March दो हज़ार तेईस में सत्तर aircraft के लिए छह हज़ार आठ सौ
+
+874
+01:02:45,642 --> 01:02:47,923
+अट्ठाईस करोड़ रुपये का contract किया था,
+
+875
+01:02:47,923 --> 01:02:52,023
+इसमें Honeywell का TPE तीन सौ इकतीस बारह B turboprop engine है,
+
+876
+01:02:52,023 --> 01:02:57,159
+maximum speed चार सौ पचास kilometres per hour, service ceiling छह हज़ार metresetre,
+
+877
+01:02:57,159 --> 01:03:00,929
+range लगभग एक हज़ार kilometre और endurance तीन घंटे से ज़्यादा है,
+
+878
+01:03:00,929 --> 01:03:05,903
+इसमें glass cockpit, bubble canopy, zero zero ejection seats और hot refuelling है,
+
+879
+01:03:05,903 --> 01:03:10,602
+zero zero seat का मतलब है कि pilot zero height और zero speed पर भी safely eject कर
+
+880
+01:03:10,602 --> 01:03:12,761
+सकता है, indigenous content लगभग छप्पन percent है,
+
+881
+01:03:12,761 --> 01:03:15,733
+जिसे साठ percent से ऊपर ले जाना है,
+
+882
+01:03:15,733 --> 01:03:20,358
+पहले तीन aircraft September दो हज़ार छब्बीस में मिले, और सभी सत्तर,
+
+883
+01:03:20,358 --> 01:03:24,830
+March दो हज़ार तीस तक मिलेंगे। Mains angle, in English:
+
+884
+01:03:24,830 --> 01:03:27,471
+Indigenous trainer aircraft and the IAF,
+
+885
+01:03:27,471 --> 01:03:31,354
+why basic training capacity and defence self reliance go together.
+
+886
+01:03:31,354 --> 01:03:36,490
+यानी Mains में यह सवाल बन सकता है कि HTT forty जैसे indigenous trainer aircraft,
+
+887
+01:03:36,490 --> 01:03:40,652
+Air Force की pilot training और defence manufacturing में आत्मनिर्भरता,
+
+888
+01:03:40,652 --> 01:03:45,998
+दोनों के लिए क्यों ज़रूरी हैं। अब इसी विषय के PYQ और FQ।
+
+889
+01:03:45,998 --> 01:03:51,983
+Previous year and possible questions. PYQ, Prelims, in English: No direct PYQ,
+
+890
+01:03:51,983 --> 01:03:55,353
+nearest: UPSC CSE Prelims twenty sixteen:
+
+891
+01:03:55,353 --> 01:03:59,121
+Which one of the following is the best description of INS Astradharini,
+
+892
+01:03:59,121 --> 01:04:03,998
+that was in the news recently? option A, Amphibious warfare ship, option B,
+
+893
+01:04:03,998 --> 01:04:09,050
+Nuclear powered submarine, option C, Torpedo launch and recovery vessel, option D,
+
+894
+01:04:09,050 --> 01:04:14,294
+Nuclear powered aircraft carrier. PYQ, Mains, in English:
+
+895
+01:04:14,294 --> 01:04:20,278
+No direct PYQ, nearest: UPSC CSE Mains twenty fourteen, GS III:
+
+896
+01:04:20,278 --> 01:04:24,849
+Normally countries shift from agriculture to industry and then later to services,
+
+897
+01:04:24,849 --> 01:04:28,154
+but India shifted directly from agriculture to services.
+
+898
+01:04:28,154 --> 01:04:32,105
+What are the reasons for the huge growth of services vis a vis industry in the
+
+899
+01:04:32,105 --> 01:04:36,829
+country? Can India become a developed country without a strong industrial base? FQ,
+
+900
+01:04:36,829 --> 01:04:40,226
+Prelims, in English: With reference to the HTT forty अंकुर,
+
+901
+01:04:40,226 --> 01:04:42,712
+consider the following statements: one.
+
+902
+01:04:42,712 --> 01:04:47,236
+It is a turboprop basic trainer aircraft built by हिंदुस्तान Aeronautics Limited.
+
+903
+01:04:47,236 --> 01:04:50,700
+two. It replaces the HPT thirty two दीपक. three.
+
+904
+01:04:50,700 --> 01:04:54,443
+All seventy aircraft ordered were delivered by September twenty twenty six.
+
+905
+01:04:54,443 --> 01:04:58,684
+Which of the statements given above are correct? option A, one and two only,
+
+906
+01:04:58,684 --> 01:05:04,038
+option B, two and three only, option C, one and three only, option D, one,
+
+907
+01:05:04,038 --> 01:05:09,409
+two and three. Ans: a. FQ, Mains,
+
+908
+01:05:09,409 --> 01:05:10,409
+in English:
+
+909
+01:05:10,409 --> 01:05:15,120
+Discuss the significance of indigenous trainer aircraft such as the HTT forty for
+
+910
+01:05:15,120 --> 01:05:19,947
+the Indian Air Force pilot training and for self reliance in defence manufacturing.
+
+911
+01:05:19,947 --> 01:05:25,277
+Answer in one hundred fifty words, ten marks चौदहवाँ topic, Environment,
+
+912
+01:05:25,277 --> 01:05:27,897
+wetlands and biodiversity: चिल्का Lake:
+
+913
+01:05:27,897 --> 01:05:31,817
+A एक हज़ार पाँच सौ तिहत्तर रुपये करोड़ Plan to Let the Sea Back In।
+
+914
+01:05:31,817 --> 01:05:36,103
+ओडिशा सरकार ने चिल्का Lake को फिर से ज़िंदा करने के लिए पंद्रह सौ तिहत्तर point दो
+
+915
+01:05:36,103 --> 01:05:38,873
+पाँच करोड़ रुपये का पाँच साल का plan approve किया है,
+
+916
+01:05:38,873 --> 01:05:44,003
+यह IIT मद्रास के technical assessment पर बना है, और इसका मक़सद lake की ecology,
+
+917
+01:05:44,003 --> 01:05:46,969
+fisheries और tourism को सुधारना है। Figures देखिए।
+
+918
+01:05:46,969 --> 01:05:50,925
+पंद्रह सौ तिहत्तर point दो पाँच करोड़ रुपये, यानी five year revival plan।
+
+919
+01:05:50,925 --> 01:05:55,597
+आठ सौ नौ to छह सौ छियालीस square kilometre, यानी water spread,
+
+920
+01:05:55,597 --> 01:05:58,921
+दो हज़ार अठारह to दो हज़ार पच्चीस। आठ लाख tonnes, यानी silt every year।
+
+921
+01:05:58,921 --> 01:06:01,424
+उन्नीस सौ इक्यासी, यानी became a Ramsar site।
+
+922
+01:06:01,424 --> 01:06:04,938
+Photo में चिल्का Lake का sea mouth दिख रहा है,
+
+923
+01:06:04,938 --> 01:06:10,671
+यानी वो जगह जहाँ यह lagoon एक पतली रेतीली पट्टी के बीच से Bay of बंगाल से मिलता है।
+
+924
+01:06:10,671 --> 01:06:14,939
+इसी रास्ते से समुद्र का पानी अंदर आता है। Key terms: Lagoon,
+
+925
+01:06:14,939 --> 01:06:17,984
+यानी coastal water behind a sand bar। Montreux Record,
+
+926
+01:06:17,984 --> 01:06:22,646
+यानी Ramsar list of sites in trouble। Sea mouth, यानी where the tide enters।
+
+927
+01:06:22,646 --> 01:06:27,909
+अब चार cards। पहला card, place: पुरी, खोर्धा, गंजाम, Brackish lagoon,
+
+928
+01:06:27,909 --> 01:06:31,810
+और Bay of बंगाल link। दूसरा card, life: Irrawaddy dolphins,
+
+929
+01:06:31,810 --> 01:06:37,004
+About दो सौ पच्चीस fish species, और Flyway birds। तीसरा card, threats: Silt,
+
+930
+01:06:37,004 --> 01:06:41,249
+shrinking water, Choked sea mouth, और Freshwater weeds। चौथा card, plan:
+
+931
+01:06:41,249 --> 01:06:45,936
+पाँच सौ metre sea mouth, Dredging, तीन सौ बहत्तर करोड़ रुपये, और Battery boats।
+
+932
+01:06:45,936 --> 01:06:48,892
+Prelims hook, in English: चिल्का:
+
+933
+01:06:48,892 --> 01:06:53,105
+one thousand five hundred seventy three point two five करोड़ rupees plan;
+
+934
+01:06:53,105 --> 01:06:57,541
+Ramsar nineteen eighty one; Montreux nineteen ninety three to two thousand two;
+
+935
+01:06:57,541 --> 01:07:00,807
+eight hundred nine to six hundred forty six square kilometres;
+
+936
+01:07:00,807 --> 01:07:06,278
+new five hundred metres sea mouth at सिपाकुडा. यानी चिल्का, ओडिशा के coast पर पुरी,
+
+937
+01:07:06,278 --> 01:07:10,133
+खोर्धा और गंजाम districts में फैला एक shallow brackish water lagoon है,
+
+938
+01:07:10,133 --> 01:07:14,857
+यह एशिया का सबसे बड़ा brackish water lagoon और दुनिया का दूसरा सबसे बड़ा coastal
+
+939
+01:07:14,857 --> 01:07:18,451
+lagoon है, एक sand barrier इसे Bay of बंगाल से अलग करता है,
+
+940
+01:07:18,451 --> 01:07:22,024
+उन्नीस सौ इक्यासी में यह India की पहली Ramsar sites में शामिल हुआ,
+
+941
+01:07:22,024 --> 01:07:26,371
+उन्नीस सौ तिरानवे में ecology बिगड़ने पर Montreux Record में गया और दो हज़ार दो में
+
+942
+01:07:26,371 --> 01:07:30,319
+restoration के बाद उससे बाहर आया, इसे चिल्का Development Authority देखती है,
+
+943
+01:07:30,319 --> 01:07:33,992
+यहाँ नलबन bird sanctuary है, endangered Irrawaddy dolphins हैं,
+
+944
+01:07:33,992 --> 01:07:38,651
+लगभग दो सौ पच्चीस fish species हैं और दो लाख से ज़्यादा मछुआरों की रोज़ी इससे जुड़ी
+
+945
+01:07:38,820 --> 01:07:43,339
+पर दो हज़ार अठारह से दो हज़ार पच्चीस के बीच water spread लगभग आठ सौ नौ से घटकर छह सौ
+
+946
+01:07:43,339 --> 01:07:47,515
+छियालीस square kilometre रह गया, हर साल लगभग आठ लाख tonnes silt आती है,
+
+947
+01:07:47,515 --> 01:07:51,499
+इसलिए plan में सिपाकुडा पर पाँच सौ metre का नया sea mouth है,
+
+948
+01:07:51,499 --> 01:07:54,753
+dredging के लिए तीन सौ बहत्तर करोड़ रुपये,
+
+949
+01:07:54,753 --> 01:07:59,136
+fisheries के लिए पाँच सौ करोड़ रुपये और tourism के लिए तीन सौ करोड़ रुपये हैं,
+
+950
+01:07:59,136 --> 01:08:03,734
+और diesel boats की जगह battery वाली boats आएँगी। Mains angle, in English:
+
+951
+01:08:03,734 --> 01:08:07,893
+Reviving a coastal lagoon means restoring its link with the sea, how science,
+
+952
+01:08:07,893 --> 01:08:12,304
+money and local communities can together save the ecology and livelihoods of चिल्का.
+
+953
+01:08:12,304 --> 01:08:16,820
+यानी Mains में यह सवाल बन सकता है कि एक coastal lagoon को बचाने के लिए समुद्र से
+
+954
+01:08:16,820 --> 01:08:19,913
+उसका रास्ता फिर से खोलना क्यों ज़रूरी है, और science,
+
+955
+01:08:19,913 --> 01:08:24,554
+पैसा और local communities मिलकर चिल्का की ecology और livelihoods को कैसे बचा सकते
+
+956
+01:08:24,554 --> 01:08:30,173
+हैं। अब इसी विषय के PYQ और FQ। Previous year and possible questions. PYQ, Prelims,
+
+957
+01:08:30,173 --> 01:08:33,073
+in English: UPSC CSE Prelims twenty fourteen:
+
+958
+01:08:33,073 --> 01:08:36,507
+If a wetland of international importance is brought under the Montreux Record,
+
+959
+01:08:36,507 --> 01:08:41,625
+what does it imply? option A, Changes in ecological character have occurred,
+
+960
+01:08:41,625 --> 01:08:45,745
+are occurring or are likely to occur in the wetland as a result of human
+
+961
+01:08:45,745 --> 01:08:47,413
+interference, option B,
+
+962
+01:08:47,413 --> 01:08:51,561
+The country in which the wetland is located should enact a law to prohibit any human
+
+963
+01:08:51,561 --> 01:08:55,536
+activity within five kilometres from the edge of the wetland, option C,
+
+964
+01:08:55,536 --> 01:08:59,193
+The survival of the wetland depends on the cultural practices and traditions of
+
+965
+01:08:59,193 --> 01:09:02,851
+certain communities living in its vicinity and therefore the cultural diversity
+
+966
+01:09:02,851 --> 01:09:05,375
+therein should not be destroyed, option D,
+
+967
+01:09:05,375 --> 01:09:09,638
+It is given the status of World Heritage Site. PYQ, Mains, in English:
+
+968
+01:09:09,638 --> 01:09:14,389
+No direct PYQ, nearest: UPSC CSE Mains twenty eighteen, GS III:
+
+969
+01:09:14,389 --> 01:09:18,632
+How does biodiversity vary in India? How is the Biological Diversity Act,
+
+970
+01:09:18,632 --> 01:09:24,254
+two thousand two helpful in conservation of flora and fauna? FQ, Prelims,
+
+971
+01:09:24,254 --> 01:09:29,483
+in English: With reference to चिल्का Lake, consider the following statements: one.
+
+972
+01:09:29,483 --> 01:09:33,476
+It was among the first Ramsar sites of India. two.
+
+973
+01:09:33,476 --> 01:09:37,585
+Its water spread has shrunk in recent years. three.
+
+974
+01:09:37,585 --> 01:09:40,656
+It is a freshwater lake fed only by rainfall.
+
+975
+01:09:40,656 --> 01:09:44,696
+Which of the statements given above are correct? option A, one and two only,
+
+976
+01:09:44,696 --> 01:09:48,836
+option B, two and three only, option C, one and three only, option D, one,
+
+977
+01:09:48,836 --> 01:09:52,196
+two and three. Ans: a. FQ, Mains, in English:
+
+978
+01:09:52,196 --> 01:09:56,386
+Restoring the tidal link with the sea is central to reviving a coastal lagoon.
+
+979
+01:09:56,386 --> 01:10:01,626
+Discuss with reference to चिल्का Lake. Answer in one hundred fifty words, ten marks
+
+980
+01:10:01,626 --> 01:10:06,311
+पंद्रहवाँ topic, Environment, biodiversity and migratory birds: Little Stint:
+
+981
+01:10:06,311 --> 01:10:11,383
+A पच्चीस Gram Bird That Crosses Continents। Little Stint, यानी Calidris minuta,
+
+982
+01:10:11,383 --> 01:10:13,661
+एक बहुत छोटा migratory shorebird है,
+
+983
+01:10:13,661 --> 01:10:18,882
+और एक नई किताब में इसकी लंबी migration और इसके wetlands पर बढ़ते ख़तरों की बात की गई
+
+984
+01:10:18,882 --> 01:10:24,729
+है। Figures देखिए। About पच्चीस g, यानी body weight। Arctic, यानी breeding ground।
+
+985
+01:10:24,729 --> 01:10:30,167
+CAF, यानी its flyway to India। Least Concern, यानी IUCN status।
+
+986
+01:10:30,167 --> 01:10:34,628
+Photo में एक salt pan वाले wetland के किनारे Little Stints,
+
+987
+01:10:34,628 --> 01:10:40,095
+यानी छोटे भूरे shorebirds, कीचड़ और उथले पानी में दाना चुगते दिख रहे हैं। Key terms:
+
+988
+01:10:40,095 --> 01:10:45,667
+Flyway, यानी A bird migration route। Stopover, यानी rest and refuel wetland। Wader,
+
+989
+01:10:45,667 --> 01:10:50,847
+यानी bird of mud and shallows। अब चार cards। पहला card, bird: Tiny shorebird,
+
+990
+01:10:50,847 --> 01:10:55,987
+Family Scolopacidae, और About पच्चीस grams। दूसरा card, route: Arctic, Siberia,
+
+991
+01:10:55,987 --> 01:11:01,107
+Central Asian Flyway, और रामेश्वरम in winter। तीसरा card, skills: Sun and stars,
+
+992
+01:11:01,107 --> 01:11:05,791
+Magnetic field, और Fat reserves। चौथा card, threats: Wetland loss, Pollution,
+
+993
+01:11:05,791 --> 01:11:09,607
+hunting, और Invasive species। Prelims hook, in English: Little Stint:
+
+994
+01:11:09,607 --> 01:11:14,207
+about twenty five g; Scolopacidae; Arctic to India on the Central Asian Flyway;
+
+995
+01:11:14,207 --> 01:11:16,136
+रामेश्वरम; Least Concern.
+
+996
+01:11:16,136 --> 01:11:21,504
+यानी Little Stint India आने वाले सबसे छोटे migratory shorebirds में से एक है,
+
+997
+01:11:21,504 --> 01:11:26,278
+इसका वज़न लगभग पच्चीस grams है, यह Scolopacidae family का पक्षी है,
+
+998
+01:11:26,278 --> 01:11:31,265
+यानी sandpiper family, तमिल में इसे कोळु उल्लन कहते हैं, यह Arctic में,
+
+999
+01:11:31,265 --> 01:11:36,136
+Siberia समेत, breed करता है और सर्दियों में West और South एशिया आता है,
+
+1000
+01:11:36,136 --> 01:11:41,300
+Central Asian Flyway से, तमिलनाडु का रामेश्वरम इसका एक अहम wintering site है,
+
+1001
+01:11:41,300 --> 01:11:45,227
+यह sun, stars और Earth के magnetic field से रास्ता पहचानता है,
+
+1002
+01:11:45,227 --> 01:11:49,881
+उड़ान से पहले fat जमा करता है, और IUCN Red List में यह Least Concern है।
+
+1003
+01:11:49,881 --> 01:11:54,798
+Mains angle, in English: A twenty five gram bird links wetlands across continents,
+
+1004
+01:11:54,798 --> 01:11:58,821
+why protecting stopover wetlands along the Central Asian Flyway needs cooperation
+
+1005
+01:11:58,821 --> 01:11:59,616
+among countries.
+
+1006
+01:11:59,616 --> 01:12:04,839
+यानी Mains में यह सवाल बन सकता है कि पच्चीस grams का एक पक्षी कई continents के
+
+1007
+01:12:04,839 --> 01:12:06,647
+wetlands को कैसे जोड़ता है,
+
+1008
+01:12:06,647 --> 01:12:12,142
+और Central Asian Flyway पर stopover wetlands बचाने के लिए देशों के बीच cooperation
+
+1009
+01:12:12,142 --> 01:12:16,090
+क्यों ज़रूरी है। अब इसी विषय के PYQ और FQ।
+
+1010
+01:12:16,090 --> 01:12:21,490
+Previous year and possible questions. PYQ, Prelims, in English:
+
+1011
+01:12:21,490 --> 01:12:26,125
+No direct PYQ, nearest: UPSC CSE Prelims twenty nineteen:
+
+1012
+01:12:26,125 --> 01:12:28,883
+Consider the following statements: one.
+
+1013
+01:12:28,883 --> 01:12:32,363
+Asiatic lion is naturally found in India only. two.
+
+1014
+01:12:32,363 --> 01:12:36,035
+Double humped camel is naturally found in India only. three.
+
+1015
+01:12:36,035 --> 01:12:39,227
+One horned rhinoceros is naturally found in India only.
+
+1016
+01:12:39,227 --> 01:12:44,673
+Which of the statements given above is or are correct? option A, one only, option B,
+
+1017
+01:12:44,673 --> 01:12:49,810
+two only, option C, one and three only, option D, one, two and three. PYQ,
+
+1018
+01:12:49,810 --> 01:12:55,470
+Mains, in English: No direct PYQ, nearest: UPSC CSE Mains twenty eighteen,
+
+1019
+01:12:55,470 --> 01:13:00,663
+GS III: How does biodiversity vary in India? How is the Biological Diversity Act,
+
+1020
+01:13:00,663 --> 01:13:05,391
+two thousand two helpful in conservation of flora and fauna? FQ, Prelims,
+
+1021
+01:13:05,391 --> 01:13:08,886
+in English: With reference to the Little Stint Calidris minuta,
+
+1022
+01:13:08,886 --> 01:13:14,134
+consider the following statements: one. It is a resident bird of the Western Ghats.
+
+1023
+01:13:14,134 --> 01:13:17,211
+two. It breeds in the Arctic. three.
+
+1024
+01:13:17,211 --> 01:13:20,688
+It reaches India along the Central Asian Flyway.
+
+1025
+01:13:20,688 --> 01:13:25,072
+Which of the statements given above are correct? option A, one and two only,
+
+1026
+01:13:25,072 --> 01:13:30,883
+option B, two and three only, option C, one and three only, option D, one,
+
+1027
+01:13:30,883 --> 01:13:35,771
+two and three. Ans: b. FQ, Mains, in English:
+
+1028
+01:13:35,771 --> 01:13:39,564
+Migratory birds tie together the health of wetlands in many countries.
+
+1029
+01:13:39,564 --> 01:13:42,128
+Discuss the need for flyway level cooperation,
+
+1030
+01:13:42,128 --> 01:13:46,561
+with reference to the Central Asian Flyway. Answer in one hundred fifty words,
+
+1031
+01:13:46,561 --> 01:13:52,343
+ten marks सोलहवाँ topic, Science and Technology, health and diseases:
+
+1032
+01:13:52,343 --> 01:13:56,421
+MERS: The Camel Linked Coronavirus Is Back in the News।
+
+1033
+01:13:56,421 --> 01:14:00,528
+चीन ने अपने north western region शिनजियांग में Middle East Respiratory Syndrome,
+
+1034
+01:14:00,528 --> 01:14:03,391
+यानी MERS, के तीन cases report किए हैं,
+
+1035
+01:14:03,391 --> 01:14:08,070
+दो हज़ार पंद्रह के बाद चीन से यह पहली बार है। Figures देखिए। तीन,
+
+1036
+01:14:08,070 --> 01:14:13,580
+यानी cases in शिनजियांग। दो हज़ार पंद्रह, यानी चीन last reported cases before these।
+
+1037
+01:14:13,580 --> 01:14:18,718
+दो हज़ार बारह, यानी MERS first identified। शून्य, यानी approved vaccines।
+
+1038
+01:14:18,718 --> 01:14:23,918
+Illustration में: MERS: from animals to people। इसमें हैं: Bats,
+
+1039
+01:14:23,918 --> 01:14:28,723
+then camels; Where the virus is thought to begin; MERS CoV;
+
+1040
+01:14:28,723 --> 01:14:32,425
+A coronavirus in dromedary camels; People infected;
+
+1041
+01:14:32,425 --> 01:14:37,785
+Through contact or raw camel milk; Care for symptoms; No approved vaccine yet।
+
+1042
+01:14:37,785 --> 01:14:42,959
+नीचे Key idea: Watch animals and people together, One Health। Key terms:
+
+1043
+01:14:42,959 --> 01:14:46,978
+Zoonosis, यानी animal to human disease। MERS CoV,
+
+1044
+01:14:46,978 --> 01:14:52,646
+यानी camel linked coronavirus। One Health, यानी people, animals, environment।
+
+1045
+01:14:52,646 --> 01:14:58,438
+अब चार cards। पहला card, cause: MERS CoV, A coronavirus, और RNA virus।
+
+1046
+01:14:58,438 --> 01:15:03,398
+दूसरा card, source: Bats, then camels, Dromedary camels, और Raw camel milk।
+
+1047
+01:15:03,398 --> 01:15:08,996
+तीसरा card, illness: Fever, cough, Breathlessness, और Pneumonia if severe।
+
+1048
+01:15:08,996 --> 01:15:13,818
+चौथा card, safety: No vaccine yet, Care for symptoms, और Cook, pasteurise।
+
+1049
+01:15:13,818 --> 01:15:19,175
+Prelims hook, in English: MERS: a coronavirus; caught from camels;
+
+1050
+01:15:19,175 --> 01:15:24,453
+first found in twenty twelve; three cases in Xinjiang, first since twenty fifteen;
+
+1051
+01:15:24,453 --> 01:15:25,561
+no vaccine.
+
+1052
+01:15:25,561 --> 01:15:31,158
+यानी MERS एक zoonotic viral बीमारी है जो साँस के system पर असर करती है,
+
+1053
+01:15:31,158 --> 01:15:35,803
+यह MERS CoV नाम के coronavirus से होती है, जो Coronaviridae family का है,
+
+1054
+01:15:35,803 --> 01:15:39,829
+यह पहली बार दो हज़ार बारह में सऊदी अरब और जॉर्डन में पहचानी गई,
+
+1055
+01:15:39,829 --> 01:15:43,286
+माना जाता है कि यह virus bats से शुरू होकर camels तक पहुँचा,
+
+1056
+01:15:43,286 --> 01:15:46,847
+इंसानों में यह infected dromedary camels के सीधे contact से,
+
+1057
+01:15:46,847 --> 01:15:49,339
+या कच्चे camel milk जैसे products से आता है,
+
+1058
+01:15:49,339 --> 01:15:52,901
+एक इंसान से दूसरे में इसका फैलना limited है, इसमें fever,
+
+1059
+01:15:52,901 --> 01:15:54,675
+cough और साँस फूलना होता है,
+
+1060
+01:15:54,675 --> 01:15:58,786
+severe cases में pneumonia और lungs या दूसरे organs fail हो सकते हैं,
+
+1061
+01:15:58,786 --> 01:16:03,121
+और अभी इसकी कोई approved vaccine या ख़ास दवा नहीं है। Mains angle, in English:
+
+1062
+01:16:03,121 --> 01:16:07,717
+Spillovers such as MERS show why disease surveillance must watch animals and people
+
+1063
+01:16:07,717 --> 01:16:09,761
+together, the case for a One Health approach.
+
+1064
+01:16:09,761 --> 01:16:15,363
+यानी Mains में यह सवाल बन सकता है कि MERS जैसे spillovers से बचने के लिए disease
+
+1065
+01:16:15,363 --> 01:16:20,531
+surveillance में इंसानों और जानवरों, दोनों पर एक साथ नज़र क्यों रखनी चाहिए,
+
+1066
+01:16:20,531 --> 01:16:25,987
+यानी One Health approach। अब इसी विषय के PYQ और FQ।
+
+1067
+01:16:25,987 --> 01:16:31,812
+Previous year and possible questions. PYQ, Prelims, in English: No direct PYQ,
+
+1068
+01:16:31,812 --> 01:16:37,588
+nearest: UPSC CSE Prelims twenty seventeen: Consider the following statements:
+
+1069
+01:16:37,588 --> 01:16:39,578
+one. In tropical regions,
+
+1070
+01:16:39,578 --> 01:16:44,414
+Zika virus disease is transmitted by the same mosquito that transmits dengue. two.
+
+1071
+01:16:44,414 --> 01:16:47,205
+Sexual transmission of Zika virus disease is possible.
+
+1072
+01:16:47,205 --> 01:16:52,523
+Which of the statements given above is or are correct? option A, one only, option B,
+
+1073
+01:16:52,523 --> 01:16:58,303
+two only, option C, Both one and two, option D, Neither one nor two. PYQ, Mains,
+
+1074
+01:16:58,303 --> 01:17:04,283
+in English: No direct PYQ, nearest: UPSC CSE Mains twenty twenty two, GS III:
+
+1075
+01:17:04,283 --> 01:17:08,383
+What is the basic principle behind vaccine development? How do vaccines work?
+
+1076
+01:17:08,383 --> 01:17:13,049
+What approaches were adopted by the Indian vaccine manufacturers to produce COVID
+
+1077
+01:17:13,049 --> 01:17:16,592
+nineteen vaccines? FQ, Prelims, in English:
+
+1078
+01:17:16,592 --> 01:17:21,724
+Consider the following statements about Middle East Respiratory Syndrome MERS: one.
+
+1079
+01:17:21,724 --> 01:17:24,505
+It is caused by a coronavirus. two.
+
+1080
+01:17:24,505 --> 01:17:29,109
+Dromedary camels are a known source of human infection. three.
+
+1081
+01:17:29,109 --> 01:17:31,760
+An approved vaccine is available for humans.
+
+1082
+01:17:31,760 --> 01:17:36,273
+Which of the statements given above are correct? option A, one and two only,
+
+1083
+01:17:36,273 --> 01:17:41,365
+option B, two and three only, option C, one and three only, option D, one,
+
+1084
+01:17:41,365 --> 01:17:46,665
+two and three. Ans: a. FQ, Mains, in English: What is a zoonotic disease?
+
+1085
+01:17:46,665 --> 01:17:50,571
+Explain how a One Health approach can help India prepare for animal to human
+
+1086
+01:17:50,571 --> 01:17:55,384
+spillovers such as MERS. Answer in one hundred fifty words, ten marks
+
+1087
+01:17:55,384 --> 01:18:00,782
+सत्रहवाँ topic, Environment, wildlife conservation: Mobile Towers in Tiger Cores:
+
+1088
+01:18:00,782 --> 01:18:03,428
+Wildlife Board asks NTCA for Rules।
+
+1089
+01:18:03,428 --> 01:18:07,655
+National Board for Wildlife की Standing Committee, यानी SC NBWL,
+
+1090
+01:18:07,655 --> 01:18:11,265
+ने National Tiger Conservation Authority, यानी NTCA,
+
+1091
+01:18:11,265 --> 01:18:15,950
+से कहा है कि tiger reserves के core areas और दूसरे ecologically sensitive इलाक़ों
+
+1092
+01:18:15,950 --> 01:18:20,345
+में mobile towers और communication infrastructure लगाने के लिए comprehensive
+
+1093
+01:18:20,345 --> 01:18:25,891
+guidelines बनाए। Figures देखिए। पाँच A, यानी NBWL in the Act। पाँच B,
+
+1094
+01:18:25,891 --> 01:18:30,360
+यानी its Standing Committee। अड़तीस L, यानी NTCA,
+
+1095
+01:18:30,360 --> 01:18:35,644
+set up दो हज़ार छह। उन्नीस सौ तिहत्तर, यानी Project Tiger began। Illustration में:
+
+1096
+01:18:35,644 --> 01:18:40,087
+Who decides for tiger reserves। इसमें हैं: NBWL पाँच A;
+
+1097
+01:18:40,087 --> 01:18:42,944
+Chaired by the Prime Minister; Its committee पाँच B;
+
+1098
+01:18:42,944 --> 01:18:46,544
+Appraises projects in protected areas; NTCA अड़तीस L;
+
+1099
+01:18:46,544 --> 01:18:51,151
+Asked to frame tower guidelines; Zones अड़तीस V; Core strict, buffer regulated।
+
+1100
+01:18:51,151 --> 01:18:56,164
+नीचे The task: Allow needed links without harming the core habitat। Key terms: NBWL,
+
+1101
+01:18:56,164 --> 01:19:01,624
+यानी PM led wildlife board। NTCA, यानी Tiger authority, Section अड़तीस L। Core area,
+
+1102
+01:19:01,624 --> 01:19:06,524
+यानी Critical tiger habitat। अब चार cards। पहला card, NBWL: Section पाँच A,
+
+1103
+01:19:06,524 --> 01:19:11,324
+Prime Minister chairs, और Wildlife policy। दूसरा card, SC NBWL: Section पाँच B,
+
+1104
+01:19:11,324 --> 01:19:16,721
+Forest minister chairs, और Appraises projects। तीसरा card, NTCA: Section अड़तीस L,
+
+1105
+01:19:16,721 --> 01:19:22,694
+Set up in दो हज़ार छह, और Project Tiger oversight। चौथा card, zones: Core,
+
+1106
+01:19:22,694 --> 01:19:28,443
+strict, Buffer, regulated, और Section अड़तीस V। Prelims hook,
+
+1107
+01:19:28,443 --> 01:19:33,816
+in English: NBWL: Section five A, PM chairs; Standing Committee five B;
+
+1108
+01:19:33,816 --> 01:19:38,748
+NTCA thirty eight L two thousand six; core and buffer under thirty eight V;
+
+1109
+01:19:38,748 --> 01:19:41,360
+towers need rules. यानी NBWL,
+
+1110
+01:19:41,360 --> 01:19:45,763
+Wildlife Protection Act उन्नीस सौ बहत्तर के Section पाँच A के तहत बना है,
+
+1111
+01:19:45,763 --> 01:19:50,136
+जो दो हज़ार दो के amendment से जुड़ा, इसके chairperson Prime Minister हैं,
+
+1112
+01:19:50,136 --> 01:19:53,021
+इसकी Standing Committee Section पाँच B के तहत है,
+
+1113
+01:19:53,021 --> 01:19:56,263
+जिसके chairperson forests के Union minister हैं, NTCA,
+
+1114
+01:19:56,263 --> 01:19:58,840
+दो हज़ार छह में Section अड़तीस L के तहत बनी,
+
+1115
+01:19:58,840 --> 01:20:03,386
+और यह उन्नीस सौ तिहत्तर में शुरू हुए Project Tiger को statutory backing देती है,
+
+1116
+01:20:03,386 --> 01:20:07,341
+Section अड़तीस V के तहत tiger reserve के दो हिस्से होते हैं, core,
+
+1117
+01:20:07,341 --> 01:20:11,760
+जिसे critical tiger habitat भी कहते हैं, और buffer, core में सख़्त protection है,
+
+1118
+01:20:11,760 --> 01:20:16,609
+और buffer में rules के साथ लोगों की रोज़ी चलती है। Mains angle, in English:
+
+1119
+01:20:16,609 --> 01:20:18,893
+Connectivity versus conservation,
+
+1120
+01:20:18,893 --> 01:20:22,982
+how tiger reserves can allow essential communication links without breaking the
+
+1121
+01:20:22,982 --> 01:20:24,742
+protection of their core habitats.
+
+1122
+01:20:24,742 --> 01:20:29,670
+यानी Mains में connectivity बनाम conservation पर सवाल बन सकता है,
+
+1123
+01:20:29,670 --> 01:20:32,761
+कि tiger reserves ज़रूरी communication links कैसे दें,
+
+1124
+01:20:32,761 --> 01:20:36,557
+पर अपने core habitat की protection कमज़ोर न करें।
+
+1125
+01:20:36,557 --> 01:20:41,947
+अब इसी विषय के PYQ और FQ। Previous year and possible questions.
+
+1126
+01:20:41,947 --> 01:20:46,719
+PYQ, Prelims, in English: No direct PYQ, nearest:
+
+1127
+01:20:46,719 --> 01:20:49,910
+UPSC CSE Prelims twenty twenty two:
+
+1128
+01:20:49,910 --> 01:20:52,923
+With reference to Indian laws about wildlife protection,
+
+1129
+01:20:52,923 --> 01:20:55,513
+consider the following statements: one.
+
+1130
+01:20:55,513 --> 01:20:59,330
+Wild animals are the sole property of the government. two.
+
+1131
+01:20:59,330 --> 01:21:01,609
+When a wild animal is declared protected,
+
+1132
+01:21:01,609 --> 01:21:06,186
+such animal is entitled for equal protection whether it is found in protected areas
+
+1133
+01:21:06,186 --> 01:21:07,709
+or outside. three.
+
+1134
+01:21:07,709 --> 01:21:11,731
+Apprehension of a protected wild animal becoming a danger to human life is
+
+1135
+01:21:11,731 --> 01:21:14,176
+sufficient ground for its capture or killing.
+
+1136
+01:21:14,176 --> 01:21:18,422
+Which of the statements given above is or are correct? option A, one and two,
+
+1137
+01:21:18,422 --> 01:21:24,359
+option B, two only, option C, one and three only, option D, three only. PYQ,
+
+1138
+01:21:24,359 --> 01:21:28,567
+Mains, in English: No direct PYQ, nearest:
+
+1139
+01:21:28,567 --> 01:21:32,642
+UPSC CSE Mains twenty fifteen, GS IV:
+
+1140
+01:21:32,642 --> 01:21:36,616
+What is meant by environmental ethics? Why is it important to study?
+
+1141
+01:21:36,616 --> 01:21:42,108
+Discuss any one environmental issue from the viewpoint of environmental ethics. FQ,
+
+1142
+01:21:42,108 --> 01:21:45,518
+Prelims, in English: With reference to tiger reserves in India,
+
+1143
+01:21:45,518 --> 01:21:47,609
+consider the following statements: one.
+
+1144
+01:21:47,609 --> 01:21:52,155
+The core area of a tiger reserve is also called the critical tiger habitat. two.
+
+1145
+01:21:52,155 --> 01:21:56,499
+The National Board for Wildlife is chaired by the Union Environment Minister. three.
+
+1146
+01:21:56,499 --> 01:21:59,955
+The National Tiger Conservation Authority is a statutory body.
+
+1147
+01:21:59,955 --> 01:22:04,026
+Which of the statements given above are correct? option A, one and two only,
+
+1148
+01:22:04,026 --> 01:22:08,326
+option B, two and three only, option C, one and three only, option D, one,
+
+1149
+01:22:08,326 --> 01:22:12,629
+two and three. Ans: c. FQ, Mains, in English:
+
+1150
+01:22:12,629 --> 01:22:17,117
+How can essential infrastructure such as mobile towers be allowed near tiger
+
+1151
+01:22:17,117 --> 01:22:20,652
+habitats without weakening their protection? Discuss.
+
+1152
+01:22:20,652 --> 01:22:26,143
+Answer in one hundred fifty words, ten marks और अब GS Paper चार,
+
+1153
+01:22:26,143 --> 01:22:31,224
+यानी ethics, integrity और aptitude। आज की news से values।
+
+1154
+01:22:31,224 --> 01:22:36,723
+अठारहवाँ topic, Ethics, values in today news: Ethics in Today News:
+
+1155
+01:22:36,723 --> 01:22:40,924
+Evidence, Choice, Stewardship and Accountability। आज की news,
+
+1156
+01:22:40,924 --> 01:22:45,418
+यानी autism के लिए unproven stem cell therapy पर Supreme Court का रुख़,
+
+1157
+01:22:45,418 --> 01:22:47,630
+two child norm पर Court की नई नज़र,
+
+1158
+01:22:47,630 --> 01:22:51,328
+चिल्का Lake और सुकापाइका River को फिर से ज़िंदा करने की कोशिश,
+
+1159
+01:22:51,328 --> 01:22:56,409
+और सिर्फ़ सात sittings वाला Winter Session, चार values पर टिकी है, evidence, choice,
+
+1160
+01:22:56,409 --> 01:23:00,188
+stewardship और accountability। Figures देखिए। एक point नौ,
+
+1161
+01:23:00,188 --> 01:23:04,972
+यानी India fertility rate, below दो point एक। तीस January दो हज़ार छब्बीस,
+
+1162
+01:23:04,972 --> 01:23:08,504
+यानी stem cell ruling। एक हज़ार पाँच सौ तिहत्तर करोड़ रुपये,
+
+1163
+01:23:08,504 --> 01:23:12,244
+यानी चिल्का revival plan। सात, यानी sittings in the Winter Session।
+
+1164
+01:23:12,244 --> 01:23:16,876
+Illustration में: Ethics in today news। इसमें हैं: Evidence, the stem cell ruling;
+
+1165
+01:23:16,876 --> 01:23:21,828
+Choice, population policy; Stewardship, water and wetlands; Accountability,
+
+1166
+01:23:21,828 --> 01:23:25,731
+Parliament time। नीचे Common thread: Power,
+
+1167
+01:23:25,731 --> 01:23:31,304
+trust and nature held for others। Key terms: Informed consent, यानी A knowing yes,
+
+1168
+01:23:31,304 --> 01:23:36,381
+within limits। Reproductive autonomy, यानी free choice on children। Stewardship,
+
+1169
+01:23:36,381 --> 01:23:41,316
+यानी nature held in trust। अब चार cards। पहला card, evidence: Proof before practice,
+
+1170
+01:23:41,316 --> 01:23:45,671
+Consent has limits, और No market in false hope। दूसरा card, choice: Rights,
+
+1171
+01:23:45,671 --> 01:23:50,651
+not targets, ICPD उन्नीस सौ चौरानवे, और No coercion। तीसरा card, stewardship:
+
+1172
+01:23:50,651 --> 01:23:55,131
+Nature in trust, Future generations, और Community care। चौथा card, accountability:
+
+1173
+01:23:55,131 --> 01:23:59,631
+Answerable power, Debate and scrutiny, और Time for Parliament। Prelims hook,
+
+1174
+01:23:59,631 --> 01:24:02,991
+in English: Ethics today: evidence before hope; choice, not coercion;
+
+1175
+01:24:02,991 --> 01:24:07,905
+nature held in trust; Parliament time is accountability. यानी evidence,
+
+1176
+01:24:07,905 --> 01:24:12,723
+जैसे Court ने autism के लिए unproven stem cell therapy के routine या commercial
+
+1177
+01:24:12,723 --> 01:24:15,651
+इस्तेमाल को authorised trials के बाहर ग़लत माना,
+
+1178
+01:24:15,651 --> 01:24:20,671
+क्योंकि parents की consent भी किसी unproven treatment को सही नहीं बना सकती, choice,
+
+1179
+01:24:20,671 --> 01:24:25,914
+यानी India का fertility rate दो हज़ार तीन के लगभग तीन से घटकर एक point नौ रह गया है,
+
+1180
+01:24:25,914 --> 01:24:28,459
+replacement level दो point एक से नीचे,
+
+1181
+01:24:28,459 --> 01:24:32,337
+और two child norm वाले फ़ैसले को larger Bench के पास भेजा गया है,
+
+1182
+01:24:32,337 --> 01:24:36,319
+ICPD उन्नीस सौ चौरानवे की सीख यही है कि rights और choice,
+
+1183
+01:24:36,319 --> 01:24:39,144
+coercion से बेहतर काम करते हैं, stewardship,
+
+1184
+01:24:39,144 --> 01:24:43,750
+यानी चिल्का के लिए एक हज़ार पाँच सौ तिहत्तर करोड़ रुपये का plan और community की
+
+1185
+01:24:43,750 --> 01:24:48,357
+मेहनत से सुकापाइका River का फिर से बहना, nature आने वाली generations की अमानत है,
+
+1186
+01:24:48,357 --> 01:24:52,570
+और accountability, यानी सात sittings वाला Winter Session, क्योंकि debate,
+
+1187
+01:24:52,570 --> 01:24:56,916
+questions और committees से ही executive लोगों के सामने accountable होता है।
+
+1188
+01:24:56,916 --> 01:25:01,164
+Mains angle, in English: Evidence, choice,
+
+1189
+01:25:01,164 --> 01:25:06,066
+stewardship and accountability as values for medicine, population policy,
+
+1190
+01:25:06,066 --> 01:25:10,841
+the environment and public institutions. यानी Mains में evidence, choice,
+
+1191
+01:25:10,841 --> 01:25:14,788
+stewardship और accountability को medicine, population policy,
+
+1192
+01:25:14,788 --> 01:25:20,744
+environment और public institutions की values मानकर case studies पर सवाल बन सकता है।
+
+1193
+01:25:20,744 --> 01:25:26,276
+अब इसी विषय के PYQ और FQ। Previous year and possible questions. PYQ,
+
+1194
+01:25:26,276 --> 01:25:31,376
+Prelims, in English: No direct PYQ, nearest: UPSC CSE Mains twenty fourteen,
+
+1195
+01:25:31,376 --> 01:25:35,597
+GS IV: What does accountability mean in the context of public service?
+
+1196
+01:25:35,597 --> 01:25:39,811
+What measures can be adopted to ensure individual and collective accountability of
+
+1197
+01:25:39,811 --> 01:25:43,496
+public servants?. PYQ, Mains, in English: No direct PYQ, nearest:
+
+1198
+01:25:43,496 --> 01:25:46,486
+UPSC CSE Mains twenty nineteen, GS IV:
+
+1199
+01:25:46,486 --> 01:25:48,809
+What do you understand by probity in governance?
+
+1200
+01:25:48,809 --> 01:25:50,876
+Based on your understanding of the term,
+
+1201
+01:25:50,876 --> 01:25:56,095
+suggest measures for ensuring probity in government. FQ, Prelims, in English:
+
+1202
+01:25:56,095 --> 01:26:01,116
+A clinic offers parents an unproven stem cell therapy for their autistic child and
+
+1203
+01:26:01,116 --> 01:26:04,117
+points to the consent form signed by the parents.
+
+1204
+01:26:04,117 --> 01:26:09,812
+Which ethical principle does this most directly violate? option A, Non maleficence,
+
+1205
+01:26:09,812 --> 01:26:15,779
+option B, Political neutrality, option C, Tolerance, option D, Anonymity.
+
+1206
+01:26:15,779 --> 01:26:17,893
+Ans: a. FQ, Mains, in English:
+
+1207
+01:26:17,893 --> 01:26:21,877
+Consent cannot turn an unproven treatment into an ethical one.
+
+1208
+01:26:21,877 --> 01:26:26,392
+Discuss with reference to medical ethics and the protection of vulnerable patients.
+
+1209
+01:26:26,392 --> 01:26:31,401
+Answer in one hundred fifty words, ten marks अब revision checklist, part एक।
+
+1210
+01:26:31,401 --> 01:26:36,098
+TFR एक point नौ, replacement level दो point एक, जावेद दो हज़ार तीन,
+
+1211
+01:26:36,098 --> 01:26:39,513
+मंगला भीमराव इंगले दो हज़ार छब्बीस, larger Bench,
+
+1212
+01:26:39,513 --> 01:26:43,282
+National Family Planning Programme उन्नीस सौ बावन, Emergency,
+
+1213
+01:26:43,282 --> 01:26:48,173
+ICPD उन्नीस सौ चौरानवे। इथियोपिया, अदीस अबाबा, Birr,
+
+1214
+01:26:48,173 --> 01:26:53,713
+landlocked उन्नीस सौ तिरानवे से, African Union, BRICS, IGAD,
+
+1215
+01:26:53,713 --> 01:26:59,117
+रास दाशेन, अफ़ार triple junction, Blue Nile, Lake ताना, ओमो, GERD,
+
+1216
+01:26:59,117 --> 01:27:03,994
+Bab el Mandeb। सुकापाइका, महानदी system, अयातपुर, कटक,
+
+1217
+01:27:03,994 --> 01:27:09,205
+सत्ताईस point पाँच kilometre, उन्नीस सौ बावन में मुहाना बंद, तालडंडा Canal,
+
+1218
+01:27:09,205 --> 01:27:14,346
+हीराकुद उन्नीस सौ सत्तावन, अभियान दो हज़ार उन्नीस, NGT दो हज़ार बाईस।
+
+1219
+01:27:14,346 --> 01:27:18,196
+Senate of the Nations and Regions, आठ सौ से चार सौ, party list,
+
+1220
+01:27:18,196 --> 01:27:21,862
+राज्य सभा दो सौ पचास, Article अस्सी में बारह nominated,
+
+1221
+01:27:21,862 --> 01:27:26,857
+Money Bill चौदह दिन और एक महीना। Article पचासी, President summon करते हैं,
+
+1222
+01:27:26,857 --> 01:27:31,737
+gap छह महीने से कम, Budget, Monsoon, Winter Session, इक्कीस से तीस December,
+
+1223
+01:27:31,737 --> 01:27:37,477
+सात sittings। Revision checklist, part दो। V B G RAM G Act दो हज़ार पच्चीस,
+
+1224
+01:27:37,477 --> 01:27:42,377
+MGNREGA की जगह, एक सौ पच्चीस दिन, औसत पच्चीस दिन, पंद्रह दिन,
+
+1225
+01:27:42,377 --> 01:27:48,328
+unemployment allowance, साठ दिन, नब्बे और दस, साठ और चालीस। यश Charitable Trust,
+
+1226
+01:27:48,328 --> 01:27:51,978
+तीस January दो हज़ार छब्बीस, trials के बाहर नहीं,
+
+1227
+01:27:51,978 --> 01:27:56,543
+D and C Act उन्नीस सौ चालीस, NDCT Rules दो हज़ार उन्नीस,
+
+1228
+01:27:56,543 --> 01:28:01,944
+NSRC March दो हज़ार छब्बीस, CDSCO, ABDM, Article इक्कीस।
+
+1229
+01:28:01,944 --> 01:28:06,977
+GVA सत्रह point नौ चार percent, workforce बयालीस percent,
+
+1230
+01:28:06,977 --> 01:28:11,507
+तिरसठ percent rainfed, smallholders नवासी point चार percent,
+
+1231
+01:28:11,507 --> 01:28:16,864
+retail price का पंद्रह से बीस percent, growth चार point सात से एक point चार percent।
+
+1232
+01:28:16,864 --> 01:28:22,264
+Deficit तेरह percent, छह States drought hit, एक सौ बीस बनाम एक सौ cm,
+
+1233
+01:28:22,264 --> 01:28:26,769
+June से September पचहत्तर percent, सोलह point छह million structures,
+
+1234
+01:28:26,769 --> 01:28:31,744
+NRAA दो हज़ार छह slogan। Exports आठ सौ तिरसठ point एक billion dollar,
+
+1235
+01:28:31,744 --> 01:28:36,345
+goods चार सौ इकतालीस point आठ, services चार सौ इक्कीस point तीन,
+
+1236
+01:28:36,345 --> 01:28:39,384
+GDP का बीस percent बनाम दुनिया तीस percent,
+
+1237
+01:28:39,384 --> 01:28:44,880
+manufacturing पंद्रह से सोलह percent। Revision checklist, part तीन।
+
+1238
+01:28:44,880 --> 01:28:50,664
+Asymmetric और proxy warfare, NMDTH IIT कानपुर पाँच सौ करोड़ रुपये,
+
+1239
+01:28:50,664 --> 01:28:56,149
+प्रहार दो हज़ार छब्बीस, Drone Rules दो हज़ार इक्कीस, Digital Sky, I DEX।
+
+1240
+01:28:56,149 --> 01:29:00,959
+Semicon two point O, पंद्रह July दो हज़ार छब्बीस, मेइटी और ISM,
+
+1241
+01:29:00,959 --> 01:29:05,574
+VC co investment, upfront funding, OCI eligible, दो सौ companies,
+
+1242
+01:29:05,574 --> 01:29:10,729
+दो हज़ार बत्तीस तक चालीस percent। HTT forty अंकुर, HAL,
+
+1243
+01:29:10,729 --> 01:29:13,639
+turboprop, HPT बत्तीस दीपक की जगह,
+
+1244
+01:29:13,639 --> 01:29:19,507
+सत्तर aircraft छह हज़ार आठ सौ अट्ठाईस करोड़ रुपये, लगभग छप्पन percent indigenous,
+
+1245
+01:29:19,507 --> 01:29:21,861
+March दो हज़ार तीस। चिल्का Lake,
+
+1246
+01:29:21,861 --> 01:29:26,725
+पंद्रह सौ तिहत्तर point दो पाँच करोड़ रुपये का plan, IIT मद्रास,
+
+1247
+01:29:26,725 --> 01:29:28,418
+Ramsar उन्नीस सौ इक्यासी,
+
+1248
+01:29:28,418 --> 01:29:32,769
+Montreux Record उन्नीस सौ तिरानवे से दो हज़ार दो,
+
+1249
+01:29:32,769 --> 01:29:36,816
+आठ सौ नौ से छह सौ छियालीस square kilometre, सिपाकुडा पर नया sea mouth।
+
+1250
+01:29:36,816 --> 01:29:42,432
+Revision checklist, part चार। Little Stint, लगभग पच्चीस grams, Scolopacidae,
+
+1251
+01:29:42,432 --> 01:29:47,578
+Arctic से Central Asian Flyway, रामेश्वरम, Least Concern। MERS,
+
+1252
+01:29:47,578 --> 01:29:52,275
+coronavirus, dromedary camels, दो हज़ार बारह, शिनजियांग में तीन cases,
+
+1253
+01:29:52,275 --> 01:29:57,329
+कोई vaccine नहीं। NBWL Section पाँच A, Standing Committee पाँच B,
+
+1254
+01:29:57,329 --> 01:30:01,615
+NTCA अड़तीस L और दो हज़ार छह, core और buffer Section अड़तीस V,
+
+1255
+01:30:01,615 --> 01:30:05,875
+Project Tiger उन्नीस सौ तिहत्तर। और ethics, evidence, choice,
+
+1256
+01:30:05,875 --> 01:30:10,247
+stewardship और accountability। तो आज के लिए इतना ही।
+
+1257
+01:30:10,247 --> 01:30:12,791
+आज रात prelims hooks revise कीजिए,
+
+1258
+01:30:12,791 --> 01:30:17,477
+और किसी एक Mains angle पर डेढ़ सौ words में answer लिखने की कोशिश कीजिए।
+
+1259
+01:30:17,477 --> 01:30:23,416
+UPSC राशन के साथ बने रहिए। आज की PDF टेलीग्राम पर free मिलेगी,
+
+1260
+01:30:23,416 --> 01:30:26,903
+link description में। Thank you, और कल फिर मिलते हैं।
+

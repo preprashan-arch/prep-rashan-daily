@@ -1,0 +1,3672 @@
+1
+00:00:00,000 --> 00:00:05,110
+नमस्ते students. UPSC राशन, यानी प्रेप राशन ट्यूटोरियल की एक unit,
+
+2
+00:00:05,110 --> 00:00:08,140
+के Daily Current Affairs राशन में आपका स्वागत है।
+
+3
+00:00:08,140 --> 00:00:12,847
+ये इक्कीस December दो हज़ार छब्बीस के चौवन MCQs के explanations हैं,
+
+4
+00:00:12,847 --> 00:00:17,312
+हर topic पर तीन level. हर सवाल पहले वैसे ही पढ़ेंगे जैसा लिखा है,
+
+5
+00:00:17,312 --> 00:00:21,463
+फिर उसका मतलब समझेंगे, और फिर सही जवाब और उसकी key reason.
+
+6
+00:00:21,463 --> 00:00:26,462
+तो अपनी answer sheet निकालिए, और शुरू करते हैं। Question number one.
+
+7
+00:00:26,462 --> 00:00:28,988
+The Concept. You ought to answer.
+
+8
+00:00:28,988 --> 00:00:33,141
+The replacement level of fertility is taken as about two point one children per
+
+9
+00:00:33,141 --> 00:00:39,113
+woman, not exactly two. Which one of the following best explains this? Option A,
+
+10
+00:00:39,113 --> 00:00:43,678
+Migration abroad takes away a part of each generation before its members are old
+
+11
+00:00:43,678 --> 00:00:46,119
+enough to have children. Option B,
+
+12
+00:00:46,119 --> 00:00:50,592
+Each couple must be replaced by two children and the State adds a margin for
+
+13
+00:00:50,592 --> 00:00:53,630
+planning errors. Option C, Women now marry later,
+
+14
+00:00:53,630 --> 00:00:57,537
+so each generation needs extra births to catch up. Option D,
+
+15
+00:00:57,537 --> 00:01:01,154
+Some children die young, and slightly more boys than girls are born.
+
+16
+00:01:01,154 --> 00:01:06,514
+यानी सवाल population policy और two child norm के पीछे के concept पर है,
+
+17
+00:01:06,514 --> 00:01:10,876
+और चारों options में से सबसे सही explanation चुनना है।
+
+18
+00:01:10,876 --> 00:01:13,454
+सही जवाब है ऑप्शन डी। दो बच्चे,
+
+19
+00:01:13,454 --> 00:01:18,663
+दो parents को तभी पूरा replace करते जब हर बच्चा बड़ा होकर ख़ुद parent बने और आधे
+
+20
+00:01:18,663 --> 00:01:22,621
+births लड़कियों के हों। लेकिन कुछ बच्चे कम उम्र में गुज़र जाते हैं,
+
+21
+00:01:22,621 --> 00:01:24,969
+और लड़कों का जन्म थोड़ा ज़्यादा होता है।
+
+22
+00:01:24,969 --> 00:01:28,429
+इसलिए replacement level लगभग दो point एक माना जाता है।
+
+23
+00:01:28,429 --> 00:01:33,454
+India का TFR अब लगभग एक point नौ है, यानी इससे नीचे।
+
+24
+00:01:33,454 --> 00:01:36,345
+Question number two. The UPSC Prep Check.
+
+25
+00:01:36,345 --> 00:01:39,589
+Solve this and see where your preparation stands.
+
+26
+00:01:39,589 --> 00:01:42,625
+With reference to the Supreme Court and the two child norm,
+
+27
+00:01:42,625 --> 00:01:45,583
+consider the following statements: Statement one:
+
+28
+00:01:45,583 --> 00:01:48,753
+In जावेद versus State of हरियाणा two thousand three,
+
+29
+00:01:48,753 --> 00:01:53,004
+the Court upheld the bar on पंचायत posts for persons with more than two children.
+
+30
+00:01:53,004 --> 00:01:55,292
+Statement two: In twenty twenty six,
+
+31
+00:01:55,292 --> 00:01:58,953
+the Court struck down the two child laws that apply to local bodies.
+
+32
+00:01:58,953 --> 00:02:00,930
+Statement three:
+
+33
+00:02:00,930 --> 00:02:05,918
+The twenty twenty six ruling noted that the Total Fertility Rate of India had fallen
+
+34
+00:02:05,918 --> 00:02:08,412
+to the replacement level of two point one.
+
+35
+00:02:08,412 --> 00:02:13,629
+Which of the statements given above is or are correct? Option A, two only.
+
+36
+00:02:13,629 --> 00:02:18,707
+Option B, one and three only. Option C, one only. Option D, one.
+
+37
+00:02:18,707 --> 00:02:23,452
+two and three. यानी population policy और two child norm पर तीन statements हैं,
+
+38
+00:02:23,452 --> 00:02:28,279
+और सही statements का code चुनना है। सही जवाब है ऑप्शन सी।
+
+39
+00:02:28,279 --> 00:02:31,340
+सिर्फ़ पहला statement सही है, जावेद case,
+
+40
+00:02:31,340 --> 00:02:36,919
+दो हज़ार तीन में Supreme Court ने पंचायत posts के लिए two child disqualification को
+
+41
+00:02:36,919 --> 00:02:38,892
+सही माना था। दूसरा गलत है,
+
+42
+00:02:38,892 --> 00:02:44,409
+दो हज़ार छब्बीस में Court ने जावेद को larger Bench के पास भेजा, कानून रद्द नहीं किए।
+
+43
+00:02:44,409 --> 00:02:47,661
+तीसरा भी गलत है, TFR लगभग एक point नौ है,
+
+44
+00:02:47,661 --> 00:02:52,816
+यानी replacement level दो point एक से नीचे, दो point एक पर नहीं।
+
+45
+00:02:52,816 --> 00:02:56,705
+Question number three. The UPSC Expert. Got it right?
+
+46
+00:02:56,705 --> 00:03:01,946
+Challenge three friends to beat you. Arrange the following in chronological order:
+
+47
+00:03:01,946 --> 00:03:07,320
+Item one: Family planning drive during the Emergency in India. Item two:
+
+48
+00:03:07,320 --> 00:03:12,188
+International Conference on Population and Development ICPD. Item three:
+
+49
+00:03:12,188 --> 00:03:16,305
+Launch of the National Family Planning Programme of India. Item four:
+
+50
+00:03:16,305 --> 00:03:21,131
+The one child policy of China. Select the correct answer using the code given below:
+
+51
+00:03:21,131 --> 00:03:26,655
+Option A, three. one. two. four. Option B, three. four. one. two.
+
+52
+00:03:26,655 --> 00:03:32,195
+Option C, one. three. four. two. Option D, three. one. four. two.
+
+53
+00:03:32,195 --> 00:03:38,260
+यानी population policy और two child norm से जुड़ी चार बातों को समय के क्रम में लगाना
+
+54
+00:03:38,260 --> 00:03:40,428
+है। सही जवाब है ऑप्शन डी।
+
+55
+00:03:40,428 --> 00:03:45,091
+सबसे पहले उन्नीस सौ बावन में India का National Family Planning Programme आया,
+
+56
+00:03:45,091 --> 00:03:50,214
+फिर Emergency, उन्नीस सौ पचहत्तर से उन्नीस सौ सतहत्तर, का family planning drive,
+
+57
+00:03:50,214 --> 00:03:54,167
+फिर चीन की one child policy, उन्नीस सौ उन्यासी से उन्नीस सौ अस्सी,
+
+58
+00:03:54,167 --> 00:03:56,983
+और आख़िर में उन्नीस सौ चौरानवे का ICPD,
+
+59
+00:03:56,983 --> 00:04:01,401
+जिसने focus population control से हटाकर population and development पर रखा।
+
+60
+00:04:01,401 --> 00:04:05,293
+Question number four. The Concept. You ought to answer.
+
+61
+00:04:05,293 --> 00:04:09,774
+The अफ़ार Depression of इथियोपिया is described as a tectonic triple junction.
+
+62
+00:04:09,774 --> 00:04:14,101
+Which one of the following best explains this? Option A, The borders of इथियोपिया,
+
+63
+00:04:14,101 --> 00:04:17,869
+इरिट्रिया and जिबूती meet at one point there. Option B,
+
+64
+00:04:17,869 --> 00:04:22,016
+Three large rivers of इथियोपिया rise there and flow out in three directions.
+
+65
+00:04:22,016 --> 00:04:26,512
+Option C, Three rift zones meet there as the crust pulls apart in three directions.
+
+66
+00:04:26,512 --> 00:04:30,349
+Option D, Three plates collide there and push up the इथियोपियन Highlands.
+
+67
+00:04:30,349 --> 00:04:32,901
+यानी सवाल इथियोपिया के पीछे के concept पर है,
+
+68
+00:04:32,901 --> 00:04:38,437
+और चारों options में से सबसे सही explanation चुनना है। सही जवाब है ऑप्शन सी।
+
+69
+00:04:38,437 --> 00:04:42,359
+अफ़ार triple junction पर तीन rift zones मिलते हैं, Red Sea rift,
+
+70
+00:04:42,359 --> 00:04:47,403
+Gulf of Aden rift और East African Rift। यहाँ plates एक दूसरे से दूर हट रही हैं,
+
+71
+00:04:47,403 --> 00:04:51,417
+टकरा नहीं रहीं। इसीलिए यह इलाक़ा नीचा, गर्म और volcanic है,
+
+72
+00:04:51,417 --> 00:04:56,528
+जैसे दानाकिल Depression और एर्टा आले। Question number five.
+
+73
+00:04:56,528 --> 00:05:02,195
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+74
+00:05:02,195 --> 00:05:07,248
+Consider the following pairs, Feature in इथियोपिया and Description: Pair one:
+
+75
+00:05:07,248 --> 00:05:11,883
+रास दाशेन, Highest peak of इथियोपिया. Pair two: एर्टा आले,
+
+76
+00:05:11,883 --> 00:05:17,554
+Extinct volcanic cone. Pair three: Lake ताना, Source of the White Nile. Pair four:
+
+77
+00:05:17,554 --> 00:05:20,045
+ओमो, River that drains into Lake ताना.
+
+78
+00:05:20,045 --> 00:05:24,604
+How many of the pairs given above are correctly matched? Option A, only one.
+
+79
+00:05:24,604 --> 00:05:29,271
+Option B, only two. Option C, only three. Option D, all four.
+
+80
+00:05:29,271 --> 00:05:34,336
+यानी इथियोपिया पर चार pairs हैं, और गिनना है कि कितने सही match हुए हैं।
+
+81
+00:05:34,336 --> 00:05:39,713
+सही जवाब है ऑप्शन ए, यानी only one। सिर्फ़ पहला pair सही है, रास दाशेन,
+
+82
+00:05:39,713 --> 00:05:43,426
+इथियोपिया की सबसे ऊँची चोटी है। एर्टा आले extinct नहीं,
+
+83
+00:05:43,426 --> 00:05:47,553
+बल्कि एक active shield volcano है। Lake ताना, White Nile का नहीं,
+
+84
+00:05:47,553 --> 00:05:53,217
+Blue Nile का source है। और ओमो नदी Lake ताना में नहीं, Lake तुर्काना में गिरती है।
+
+85
+00:05:53,217 --> 00:05:57,003
+Question number six. The UPSC Expert. Got it right?
+
+86
+00:05:57,003 --> 00:06:01,194
+Challenge three friends to beat you. With reference to इथियोपिया,
+
+87
+00:06:01,194 --> 00:06:04,225
+consider the following statements: Statement one:
+
+88
+00:06:04,225 --> 00:06:08,566
+It became landlocked only after the independence of इरिट्रिया in nineteen ninety
+
+89
+00:06:08,566 --> 00:06:13,616
+three. Statement two: It is the most populous country in Africa. Statement three:
+
+90
+00:06:13,616 --> 00:06:17,919
+अदीस अबाबा hosts the headquarters of the African Union. Statement four:
+
+91
+00:06:17,919 --> 00:06:21,694
+जिबूती is its main maritime trade gateway. Statement five:
+
+92
+00:06:21,694 --> 00:06:25,369
+The Bab el Mandeb strait joins the Red Sea with the Persian Gulf.
+
+93
+00:06:25,369 --> 00:06:29,807
+Which of the statements given above is or are NOT correct? Option A,
+
+94
+00:06:29,807 --> 00:06:35,532
+two and five only. Option B, two only. Option C, two. four and five only. Option D,
+
+95
+00:06:35,532 --> 00:06:39,372
+one. two and five only. यानी इथियोपिया पर पाँच statements हैं,
+
+96
+00:06:39,372 --> 00:06:45,076
+और इस बार हमें वो चुनने हैं जो सही नहीं हैं। सही जवाब है ऑप्शन ए।
+
+97
+00:06:45,076 --> 00:06:50,295
+दूसरा और पाँचवाँ statement गलत हैं। इथियोपिया, अफ़्रीका का सबसे बड़ा नहीं,
+
+98
+00:06:50,295 --> 00:06:55,757
+बल्कि नाइजीरिया के बाद दूसरा सबसे ज़्यादा आबादी वाला देश है। और Bab el Mandeb,
+
+99
+00:06:55,757 --> 00:06:59,735
+Red Sea को Persian Gulf से नहीं, Gulf of Aden से जोड़ता है।
+
+100
+00:06:59,735 --> 00:07:04,606
+बाक़ी तीनों सही हैं, उन्नीस सौ तिरानवे से landlocked,
+
+101
+00:07:04,606 --> 00:07:09,689
+अदीस अबाबा में African Union, और जिबूती मुख्य sea gateway।
+
+102
+00:07:09,689 --> 00:07:13,177
+Question number seven. The Concept. You ought to answer.
+
+103
+00:07:13,177 --> 00:07:15,927
+Consider the following statements: Statement one:
+
+104
+00:07:15,927 --> 00:07:20,686
+The हीराकुद Dam made the nineteen fifty two blocking of the mouth of the सुकापाइका
+
+105
+00:07:20,686 --> 00:07:23,479
+unnecessary as a flood measure. Statement two:
+
+106
+00:07:23,479 --> 00:07:27,462
+The हीराकुद Dam was built upstream on the महानदी for flood control.
+
+107
+00:07:27,462 --> 00:07:31,708
+Which one of the following is correct in respect of the above statements? Option A,
+
+108
+00:07:31,708 --> 00:07:34,268
+both Statement one and Statement two are correct,
+
+109
+00:07:34,268 --> 00:07:37,241
+and Statement two explains Statement one. Option B,
+
+110
+00:07:37,241 --> 00:07:39,497
+both Statement one and Statement two are correct,
+
+111
+00:07:39,497 --> 00:07:42,695
+but Statement two does not explain Statement one. Option C,
+
+112
+00:07:42,695 --> 00:07:46,504
+Statement one is correct but Statement two is incorrect. Option D,
+
+113
+00:07:46,504 --> 00:07:49,203
+Statement one is incorrect but Statement two is correct.
+
+114
+00:07:49,203 --> 00:07:54,333
+यानी सुकापाइका नदी पर दो statements हैं, देखना है कि दोनों सही हैं या नहीं,
+
+115
+00:07:54,333 --> 00:07:58,477
+और क्या दूसरा पहले को explain करता है। सही जवाब है ऑप्शन ए।
+
+116
+00:07:58,477 --> 00:08:02,248
+दोनों statements सही हैं, और दूसरा पहले को explain करता है।
+
+117
+00:08:02,248 --> 00:08:06,978
+उन्नीस सौ बावन में सुकापाइका का मुहाना बाढ़ से बचाव के लिए भी बंद किया गया था।
+
+118
+00:08:06,978 --> 00:08:11,854
+जब उन्नीस सौ सत्तावन में ऊपर की ओर महानदी पर हीराकुद Dam ने flood control सँभाल
+
+119
+00:08:11,854 --> 00:08:16,442
+लिया, तो वह block बाढ़ के लिए ज़रूरी नहीं रहा, फिर भी मुहाना दशकों तक बंद रहा।
+
+120
+00:08:16,442 --> 00:08:19,084
+Question number eight. The UPSC Prep Check.
+
+121
+00:08:19,084 --> 00:08:21,423
+Solve this and see where your preparation stands.
+
+122
+00:08:21,423 --> 00:08:26,175
+With reference to the सुकापाइका River of ओडिशा, consider the following statements:
+
+123
+00:08:26,175 --> 00:08:30,883
+Statement one: It rises near अयातपुर village in कटक district. Statement two:
+
+124
+00:08:30,883 --> 00:08:34,791
+It is about seventy two point five kilometres long. Statement three:
+
+125
+00:08:34,791 --> 00:08:37,610
+Its mouth was blocked in nineteen fifty two,
+
+126
+00:08:37,610 --> 00:08:41,178
+partly to help the तालडंडा Canal System. Statement four:
+
+127
+00:08:41,178 --> 00:08:46,457
+The सुकापाइका बचाओ अभियान began after a direction of the NGT in twenty twenty two.
+
+128
+00:08:46,457 --> 00:08:52,337
+How many of the statements given above are correct? Option A, only one. Option B,
+
+129
+00:08:52,337 --> 00:08:56,578
+only two. Option C, only three. Option D, all four.
+
+130
+00:08:56,578 --> 00:09:01,861
+यानी सुकापाइका नदी पर चार statements हैं, और गिनना है कि कितने सही हैं।
+
+131
+00:09:01,861 --> 00:09:07,418
+सही जवाब है ऑप्शन बी, यानी only two। पहला और तीसरा statement सही हैं।
+
+132
+00:09:07,418 --> 00:09:11,926
+दूसरा गलत है, नदी लगभग सत्ताईस point पाँच kilometre लंबी है,
+
+133
+00:09:11,926 --> 00:09:15,081
+बहत्तर point पाँच नहीं। चौथा भी गलत है,
+
+134
+00:09:15,081 --> 00:09:20,786
+सुकापाइका बचाओ अभियान दो हज़ार उन्नीस में शुरू हुआ था, और NGT का निर्देश उसके बाद,
+
+135
+00:09:20,786 --> 00:09:26,618
+दो हज़ार बाईस में आया। Question number nine. The UPSC Expert. Got it right?
+
+136
+00:09:26,618 --> 00:09:30,168
+Challenge three friends to beat you. Consider the following assertion:
+
+137
+00:09:30,168 --> 00:09:34,242
+The revival of the सुकापाइका shows that a river can be restored when action by the
+
+138
+00:09:34,242 --> 00:09:37,673
+people is backed by legal pressure. Consider the following statements:
+
+139
+00:09:37,673 --> 00:09:42,700
+Statement one: The सुकापाइका बचाओ अभियान began in twenty nineteen. Statement two:
+
+140
+00:09:42,700 --> 00:09:46,494
+The हीराकुद Dam was built upstream on the महानदी in nineteen fifty seven.
+
+141
+00:09:46,494 --> 00:09:48,360
+Statement three:
+
+142
+00:09:48,360 --> 00:09:52,594
+The NGT directed the ओडिशा government to act in twenty twenty two.
+
+143
+00:09:52,594 --> 00:09:57,302
+Which of the statements given above is or are the basis of the above assertion?
+
+144
+00:09:57,302 --> 00:10:02,202
+Option A, one only. Option B, one and three only. Option C,
+
+145
+00:10:02,202 --> 00:10:06,038
+two and three only. Option D, one. two and three.
+
+146
+00:10:06,038 --> 00:10:08,532
+यानी सुकापाइका नदी पर एक assertion है,
+
+147
+00:10:08,532 --> 00:10:13,888
+और देखना है कि कौन से statements उसे support करते हैं या उसका basis हैं।
+
+148
+00:10:13,888 --> 00:10:17,641
+सही जवाब है ऑप्शन बी। Assertion दो बातें कहता है,
+
+149
+00:10:17,641 --> 00:10:20,842
+लोगों का action और legal pressure। पहला statement,
+
+150
+00:10:20,842 --> 00:10:25,620
+दो हज़ार उन्नीस का सुकापाइका बचाओ अभियान, लोगों का action है, और तीसरा,
+
+151
+00:10:25,620 --> 00:10:30,858
+दो हज़ार बाईस में NGT का निर्देश, legal pressure है। दूसरा statement सही है,
+
+152
+00:10:30,858 --> 00:10:34,486
+लेकिन हीराकुद Dam यह बताता है कि block बेकार क्यों हुआ,
+
+153
+00:10:34,486 --> 00:10:39,445
+यह नहीं कि नदी कैसे revive हुई। Question number ten. The Concept.
+
+154
+00:10:39,445 --> 00:10:44,634
+You ought to answer. In parliamentary democracies such as India and the UK,
+
+155
+00:10:44,634 --> 00:10:48,758
+the upper House has weaker powers over Money Bills than the lower House.
+
+156
+00:10:48,758 --> 00:10:53,244
+Which one of the following best explains this? Option A,
+
+157
+00:10:53,244 --> 00:10:56,600
+The government depends on the confidence of the elected lower House,
+
+158
+00:10:56,600 --> 00:10:58,906
+which grants money. Option B,
+
+159
+00:10:58,906 --> 00:11:03,839
+Members of the upper House are not allowed to have expertise in finance. Option C,
+
+160
+00:11:03,839 --> 00:11:07,576
+Every member of the upper House, in India as well as in the UK,
+
+161
+00:11:07,576 --> 00:11:10,519
+is nominated rather than elected. Option D,
+
+162
+00:11:10,519 --> 00:11:14,451
+Written constitutions forbid upper Houses from debating taxes at all.
+
+163
+00:11:14,451 --> 00:11:19,158
+यानी सवाल House of Lords का reform और राज्य सभा के पीछे के concept पर है,
+
+164
+00:11:19,158 --> 00:11:24,668
+और चारों options में से सबसे सही explanation चुनना है। सही जवाब है ऑप्शन ए।
+
+165
+00:11:24,668 --> 00:11:29,500
+Parliamentary system में सरकार उसी House के confidence पर टिकी होती है जो सीधे चुना
+
+166
+00:11:29,500 --> 00:11:34,336
+जाता है, और पैसे पर control इसी confidence का मूल है। इसलिए राज्य सभा,
+
+167
+00:11:34,336 --> 00:11:38,545
+Money Bill को सिर्फ़ चौदह दिन और House of Lords एक महीना रोक सकते हैं।
+
+168
+00:11:38,545 --> 00:11:43,820
+Upper Houses पैसे पर बहस करते हैं, और राज्य सभा ज़्यादातर elected है।
+
+169
+00:11:43,820 --> 00:11:47,091
+Question number eleven. The UPSC Prep Check.
+
+170
+00:11:47,091 --> 00:11:50,839
+Solve this and see where your preparation stands.
+
+171
+00:11:50,839 --> 00:11:56,124
+Consider the following information, Feature, राज्य सभा and House of Lords: Row one:
+
+172
+00:11:56,124 --> 00:12:01,560
+Maximum strength, two hundred fifty members, No statutory upper limit. Row two:
+
+173
+00:12:01,560 --> 00:12:06,039
+Presiding officer, Vice President of India, Lord Speaker. Row three:
+
+174
+00:12:06,039 --> 00:12:11,031
+Delay on a Money Bill, fourteen days, One month. Row four: Tenure of members,
+
+175
+00:12:11,031 --> 00:12:13,982
+Six years, Generally for life for life peers.
+
+176
+00:12:13,982 --> 00:12:17,851
+In how many of the above rows is the information correctly matched? Option A,
+
+177
+00:12:17,851 --> 00:12:23,151
+only one. Option B, only two. Option C, only three. Option D, all four.
+
+178
+00:12:23,151 --> 00:12:28,191
+यानी House of Lords का reform और राज्य सभा पर चार rows हैं, हर row में तीन बातें,
+
+179
+00:12:28,191 --> 00:12:33,752
+और गिनना है कि कितनी rows पूरी तरह सही हैं। सही जवाब है ऑप्शन डी,
+
+180
+00:12:33,752 --> 00:12:36,766
+यानी all four। चारों rows सही हैं।
+
+181
+00:12:36,766 --> 00:12:42,521
+राज्य सभा में ज़्यादा से ज़्यादा दो सौ पचास members, chairman Vice President,
+
+182
+00:12:42,521 --> 00:12:45,402
+Money Bill पर चौदह दिन और छह साल का term,
+
+183
+00:12:45,402 --> 00:12:50,319
+जबकि House of Lords में कोई statutory limit नहीं, Lord Speaker chair करते हैं,
+
+184
+00:12:50,319 --> 00:12:55,417
+Money Bill पर एक महीना, और life peers ज़िंदगी भर member रहते हैं।
+
+185
+00:12:55,417 --> 00:12:59,517
+Question number twelve. The UPSC Expert. Got it right?
+
+186
+00:12:59,517 --> 00:13:01,567
+Challenge three friends to beat you.
+
+187
+00:13:01,567 --> 00:13:05,776
+Consider the following statements about the proposed reform of the UK House of
+
+188
+00:13:05,776 --> 00:13:07,256
+Lords: Statement one:
+
+189
+00:13:07,256 --> 00:13:11,843
+The new chamber would be directly elected by the voters of each nation and region.
+
+190
+00:13:11,843 --> 00:13:12,831
+Statement two:
+
+191
+00:13:12,831 --> 00:13:17,068
+Its membership would fall from about eight hundred to around four hundred or fewer.
+
+192
+00:13:17,068 --> 00:13:21,227
+Statement three: It is meant to keep the supremacy of the House of Commons.
+
+193
+00:13:21,227 --> 00:13:24,913
+Which one of the following conclusions based on the above statements is correct?
+
+194
+00:13:24,913 --> 00:13:28,511
+Option A, There is only one correct statement. Option B,
+
+195
+00:13:28,511 --> 00:13:33,180
+There are two correct statements, that include statement two. Option C,
+
+196
+00:13:33,180 --> 00:13:37,685
+All three statements are correct. Option D, There are two correct statements,
+
+197
+00:13:37,685 --> 00:13:39,801
+that are statements one and three.
+
+198
+00:13:39,801 --> 00:13:44,165
+यानी House of Lords का reform और राज्य सभा पर तीन statements हैं,
+
+199
+00:13:44,165 --> 00:13:49,058
+और सही conclusion चुनना है कि कितने और कौन से statements सही हैं।
+
+200
+00:13:49,058 --> 00:13:53,558
+सही जवाब है ऑप्शन बी। दूसरा और तीसरा statement सही हैं,
+
+201
+00:13:53,558 --> 00:13:58,164
+members लगभग आठ सौ से घटकर लगभग चार सौ या उससे कम होंगे,
+
+202
+00:13:58,164 --> 00:14:03,045
+और House of Commons की supremacy बनी रहेगी। पहला गलत है, नई Senate directly नहीं,
+
+203
+00:14:03,045 --> 00:14:04,881
+बल्कि indirectly elected होगी,
+
+204
+00:14:04,881 --> 00:14:09,077
+parties अपने vote share के हिसाब से party list से members भेजेंगी।
+
+205
+00:14:09,077 --> 00:14:13,264
+Question number thirteen. The Concept. You ought to answer.
+
+206
+00:14:13,264 --> 00:14:17,671
+The Constitution of India does not allow the gap between two sessions of Parliament
+
+207
+00:14:17,671 --> 00:14:18,732
+to reach six months.
+
+208
+00:14:18,732 --> 00:14:23,648
+Which one of the following best explains the purpose of this rule? Option A,
+
+209
+00:14:23,648 --> 00:14:27,941
+It fixes the number of sessions at exactly three in a year. Option B,
+
+210
+00:14:27,941 --> 00:14:33,351
+It makes sure the government faces Parliament at regular intervals. Option C,
+
+211
+00:14:33,351 --> 00:14:37,213
+It makes every session last at least six months. Option D,
+
+212
+00:14:37,213 --> 00:14:41,694
+It allows the President to dissolve the राज्य सभा once six months pass without a
+
+213
+00:14:41,694 --> 00:14:45,511
+sitting. यानी सवाल Parliament के sessions के पीछे के concept पर है,
+
+214
+00:14:45,511 --> 00:14:49,986
+और चारों options में से सबसे सही explanation चुनना है।
+
+215
+00:14:49,986 --> 00:14:51,726
+सही जवाब है ऑप्शन बी।
+
+216
+00:14:51,726 --> 00:14:56,593
+छह महीने की limit से Parliament को साल में कम से कम दो बार मिलना पड़ता है,
+
+217
+00:14:56,593 --> 00:15:01,159
+ताकि सरकार लंबे समय तक सवालों, debates और votes से बच न सके।
+
+218
+00:15:01,159 --> 00:15:05,485
+Constitution न तीन sessions तय करता है, न session की कोई minimum length,
+
+219
+00:15:05,485 --> 00:15:10,062
+और राज्य सभा एक permanent House है, जो कभी dissolve नहीं होती।
+
+220
+00:15:10,062 --> 00:15:13,086
+Question number fourteen. The UPSC Prep Check.
+
+221
+00:15:13,086 --> 00:15:16,437
+Solve this and see where your preparation stands.
+
+222
+00:15:16,437 --> 00:15:19,442
+With reference to the sessions of the Parliament of India,
+
+223
+00:15:19,442 --> 00:15:22,345
+consider the following statements: Statement one:
+
+224
+00:15:22,345 --> 00:15:26,923
+The President summons each House on the advice of the Union Council of Ministers.
+
+225
+00:15:26,923 --> 00:15:31,527
+Statement two: The Constitution fixes a minimum number of sitting days in a year.
+
+226
+00:15:31,527 --> 00:15:36,419
+Statement three: The Budget Session is usually the longest session.
+
+227
+00:15:36,419 --> 00:15:41,264
+Statement four: A Special Session is separately defined in the Constitution.
+
+228
+00:15:41,264 --> 00:15:46,488
+Which of the statements given above is or are NOT correct? Option A, one.
+
+229
+00:15:46,488 --> 00:15:52,001
+two and four only. Option B, two only. Option C, four only. Option D,
+
+230
+00:15:52,001 --> 00:15:56,155
+two and four only. यानी Parliament के sessions पर चार statements हैं,
+
+231
+00:15:56,155 --> 00:16:01,458
+और इस बार हमें वो चुनने हैं जो सही नहीं हैं। सही जवाब है ऑप्शन डी।
+
+232
+00:16:01,458 --> 00:16:06,748
+दूसरा और चौथा statement गलत हैं। Constitution में न minimum sitting days तय हैं,
+
+233
+00:16:06,748 --> 00:16:11,467
+न Special Session को अलग से define किया गया है। पहला सही है, President,
+
+234
+00:16:11,467 --> 00:16:15,262
+Union Council of Ministers की सलाह पर हर House को summon करते हैं,
+
+235
+00:16:15,262 --> 00:16:20,346
+और तीसरा भी सही है, Budget Session आम तौर पर सबसे लंबा होता है।
+
+236
+00:16:20,346 --> 00:16:23,835
+Question number fifteen. The UPSC Expert. Got it right?
+
+237
+00:16:23,835 --> 00:16:25,696
+Challenge three friends to beat you.
+
+238
+00:16:25,696 --> 00:16:30,567
+Consider the following statements about the Winter Session of twenty twenty six:
+
+239
+00:16:30,567 --> 00:16:35,182
+one It began on twenty one December twenty twenty six and is to end on thirty
+
+240
+00:16:35,182 --> 00:16:39,646
+December twenty twenty six. two It has seven sittings in these ten days.
+
+241
+00:16:39,646 --> 00:16:44,174
+three The Constitution requires only that the gap between two sessions does not
+
+242
+00:16:44,174 --> 00:16:47,886
+reach six months. Consider the following inferences: Statement one:
+
+243
+00:16:47,886 --> 00:16:52,196
+The Houses will not sit on three of the ten days of the session. Statement two:
+
+244
+00:16:52,196 --> 00:16:56,601
+A session with only seven sittings does not by itself break the constitutional rule
+
+245
+00:16:56,601 --> 00:16:58,270
+on sessions. Statement three:
+
+246
+00:16:58,270 --> 00:17:02,358
+This Winter Session will pass fewer Bills than the Monsoon Session of twenty twenty
+
+247
+00:17:02,358 --> 00:17:06,281
+six. Which of the inferences given above can be drawn from the above statements?
+
+248
+00:17:06,281 --> 00:17:11,107
+Option A, two and three only. Option B, one only. Option C,
+
+249
+00:17:11,107 --> 00:17:14,821
+one and two only. Option D, one. two and three.
+
+250
+00:17:14,821 --> 00:17:18,864
+यानी Parliament के sessions पर कुछ statements दिए हैं,
+
+251
+00:17:18,864 --> 00:17:24,225
+और देखना है कि दिए गए तीन inferences में से कौन से सिर्फ़ इन्हीं statements से
+
+252
+00:17:24,225 --> 00:17:30,025
+निकलते हैं। सही जवाब है ऑप्शन सी। पहला inference सही है, दस दिन और सात sittings,
+
+253
+00:17:30,025 --> 00:17:33,751
+यानी तीन दिन sitting नहीं होगी। दूसरा भी सही है,
+
+254
+00:17:33,751 --> 00:17:37,099
+क्योंकि बताया गया rule सिर्फ़ sessions के बीच के gap का है,
+
+255
+00:17:37,099 --> 00:17:40,830
+sittings की संख्या का नहीं। तीसरा inference नहीं निकलता,
+
+256
+00:17:40,830 --> 00:17:45,248
+किसी भी session में पास हुए Bills के बारे में कुछ नहीं कहा गया।
+
+257
+00:17:45,248 --> 00:17:49,397
+Question number sixteen. The Concept. You ought to answer.
+
+258
+00:17:49,397 --> 00:17:54,120
+Consider the following statements: Statement one: Under V B G RAM G,
+
+259
+00:17:54,120 --> 00:17:58,540
+the State government pays an unemployment allowance if work is not given within
+
+260
+00:17:58,540 --> 00:18:02,866
+fifteen days of an application. Statement two: Under V B G RAM G,
+
+261
+00:18:02,866 --> 00:18:07,579
+the Centre fixes normative State wise allocations and any spending beyond them is
+
+262
+00:18:07,579 --> 00:18:08,743
+borne by the States.
+
+263
+00:18:08,743 --> 00:18:13,854
+Which one of the following is correct in respect of the above statements? Option A,
+
+264
+00:18:13,854 --> 00:18:17,091
+both Statement one and Statement two are correct,
+
+265
+00:18:17,091 --> 00:18:20,733
+and Statement two explains Statement one. Option B,
+
+266
+00:18:20,733 --> 00:18:23,829
+both Statement one and Statement two are correct,
+
+267
+00:18:23,829 --> 00:18:27,539
+but Statement two does not explain Statement one. Option C,
+
+268
+00:18:27,539 --> 00:18:31,664
+Statement one is correct but Statement two is incorrect. Option D,
+
+269
+00:18:31,664 --> 00:18:34,668
+Statement one is incorrect but Statement two is correct.
+
+270
+00:18:34,668 --> 00:18:39,790
+यानी V B G RAM G पर दो statements हैं, देखना है कि दोनों सही हैं या नहीं,
+
+271
+00:18:39,790 --> 00:18:44,562
+और क्या दूसरा पहले को explain करता है। सही जवाब है ऑप्शन बी।
+
+272
+00:18:44,562 --> 00:18:48,545
+दोनों statements सही हैं, लेकिन दूसरा पहले को explain नहीं करता।
+
+273
+00:18:48,545 --> 00:18:52,559
+Unemployment allowance इसलिए है ताकि काम की guarantee लागू हो सके,
+
+274
+00:18:52,559 --> 00:18:58,325
+समय पर काम न देने पर State को कीमत चुकानी पड़े। Normative allocation एक अलग rule है,
+
+275
+00:18:58,325 --> 00:19:03,563
+जो बताता है कि Centre का पैसा कैसे बँटेगा। Question number seventeen.
+
+276
+00:19:03,563 --> 00:19:08,053
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+277
+00:19:08,053 --> 00:19:13,632
+With reference to the विकसित भारत Guarantee for रोज़गार and आजीविका Mission ग्रामीण,
+
+278
+00:19:13,632 --> 00:19:16,943
+consider the following statements: Statement one:
+
+279
+00:19:16,943 --> 00:19:21,600
+It is run under an Act of twenty twenty five that replaced MGNREGA,
+
+280
+00:19:21,600 --> 00:19:23,992
+two thousand five. Statement two:
+
+281
+00:19:23,992 --> 00:19:28,336
+It provides for one hundred days of unskilled manual work a year per rural
+
+282
+00:19:28,336 --> 00:19:33,353
+household. Statement three: Its nodal ministry is the Ministry of पंचायती राज.
+
+283
+00:19:33,353 --> 00:19:34,479
+Statement four:
+
+284
+00:19:34,479 --> 00:19:39,453
+Works can be paused for up to ninety days during peak sowing and harvesting seasons.
+
+285
+00:19:39,453 --> 00:19:44,733
+How many of the statements given above are correct? Option A, only one. Option B,
+
+286
+00:19:44,733 --> 00:19:48,873
+only two. Option C, only three. Option D, all four.
+
+287
+00:19:48,873 --> 00:19:51,953
+यानी V B G RAM G पर चार statements हैं,
+
+288
+00:19:51,953 --> 00:19:56,661
+और गिनना है कि कितने सही हैं। सही जवाब है ऑप्शन ए,
+
+289
+00:19:56,661 --> 00:20:01,688
+यानी only one। सिर्फ़ पहला statement सही है, दो हज़ार पच्चीस का Act,
+
+290
+00:20:01,688 --> 00:20:06,696
+MGNREGA दो हज़ार पाँच की जगह आया। दूसरा गलत है, guarantee एक सौ नहीं,
+
+291
+00:20:06,696 --> 00:20:10,922
+एक सौ पच्चीस दिन की है। तीसरा गलत है, nodal ministry,
+
+292
+00:20:10,922 --> 00:20:13,965
+Ministry of Rural Development है। चौथा भी गलत है,
+
+293
+00:20:13,965 --> 00:20:17,749
+peak farm season में काम नब्बे नहीं, साठ दिन तक रोका जा सकता है।
+
+294
+00:20:17,749 --> 00:20:21,621
+Question number eighteen. The UPSC Expert. Got it right?
+
+295
+00:20:21,621 --> 00:20:25,151
+Challenge three friends to beat you. Match List one with List two,
+
+296
+00:20:25,151 --> 00:20:29,667
+where List one is Provision of V B G RAM G and List two is Detail: A,
+
+297
+00:20:29,667 --> 00:20:34,075
+Funding share for North Eastern and Himalayan States. one, sixty days. B,
+
+298
+00:20:34,075 --> 00:20:38,048
+Funding share for other States and UTs with legislatures. two,
+
+299
+00:20:38,048 --> 00:20:42,718
+One fourth of the wage rate. C, Unemployment allowance for the first thirty days.
+
+300
+00:20:42,718 --> 00:20:47,585
+three, sixty is to forty. D, Pause in works during peak farm seasons. four,
+
+301
+00:20:47,585 --> 00:20:52,195
+ninety is to ten. Select the correct answer using the code given below: Option A, A,
+
+302
+00:20:52,195 --> 00:20:57,538
+four. B, three. C, two. D, one. Option B, A, three. B,
+
+303
+00:20:57,538 --> 00:21:03,465
+four. C, two. D, one. Option C, A, four. B, three. C, one.
+
+304
+00:21:03,465 --> 00:21:09,172
+D, two. Option D, A, three. B, four. C, one. D,
+
+305
+00:21:09,172 --> 00:21:10,300
+two.
+
+306
+00:21:10,300 --> 00:21:16,625
+यानी V B G RAM G पर List one को List two से match करना है,
+
+307
+00:21:16,625 --> 00:21:20,791
+और सही code चुनना है। सही जवाब है ऑप्शन ए।
+
+308
+00:21:20,791 --> 00:21:25,397
+North Eastern और Himalayan States के लिए funding नब्बे और दस है,
+
+309
+00:21:25,397 --> 00:21:29,757
+और बाक़ी States और legislature वाले UTs के लिए साठ और चालीस।
+
+310
+00:21:29,757 --> 00:21:34,941
+Unemployment allowance पहले तीस दिन wage rate का कम से कम एक चौथाई होता है, फिर आधा।
+
+311
+00:21:34,941 --> 00:21:39,881
+और peak sowing और harvesting season में काम साठ दिन तक रोका जा सकता है।
+
+312
+00:21:39,881 --> 00:21:43,770
+Question number nineteen. The Concept. You ought to answer.
+
+313
+00:21:43,770 --> 00:21:48,487
+A private clinic offers paid stem cell injections to children with autism outside
+
+314
+00:21:48,487 --> 00:21:52,330
+any authorised clinical trial, and the parents sign consent forms.
+
+315
+00:21:52,330 --> 00:21:56,411
+In the light of the ruling of the Supreme Court of thirty January twenty twenty six,
+
+316
+00:21:56,411 --> 00:21:59,521
+which one of the following would be correct? Option A,
+
+317
+00:21:59,521 --> 00:22:04,216
+The therapy is lawful if only minimally manipulated cells are used. Option B,
+
+318
+00:22:04,216 --> 00:22:08,060
+The therapy is lawful because parents may choose any treatment for their children
+
+319
+00:22:08,060 --> 00:22:10,218
+under Article twenty one. Option C,
+
+320
+00:22:10,218 --> 00:22:14,465
+The therapy becomes lawful once the clinic registers on the ABDM Health Facility
+
+321
+00:22:14,465 --> 00:22:19,773
+Registry. Option D, The consent cannot make the unproven therapy lawful;
+
+322
+00:22:19,773 --> 00:22:21,755
+offering it may be misconduct.
+
+323
+00:22:21,755 --> 00:22:25,765
+यानी सवाल autism के लिए stem cell therapy के पीछे के concept पर है,
+
+324
+00:22:25,765 --> 00:22:30,699
+और concept लगाकर सही जवाब निकालना है। सही जवाब है ऑप्शन डी।
+
+325
+00:22:30,699 --> 00:22:34,719
+Supreme Court ने कहा कि autism के लिए unproven stem cell therapy का commercial
+
+326
+00:22:34,719 --> 00:22:37,913
+इस्तेमाल, authorised trials के बाहर, नहीं हो सकता।
+
+327
+00:22:37,913 --> 00:22:40,592
+Parents की consent भी इसे lawful नहीं बनाती,
+
+328
+00:22:40,592 --> 00:22:43,888
+और ऐसी therapy देना professional misconduct हो सकता है।
+
+329
+00:22:43,888 --> 00:22:49,020
+ABDM registry में registration, approval नहीं है। Question number twenty.
+
+330
+00:22:49,020 --> 00:22:53,701
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+331
+00:22:53,701 --> 00:22:56,962
+With reference to the regulation of stem cell research in India,
+
+332
+00:22:56,962 --> 00:23:00,377
+consider the following statements: Statement one:
+
+333
+00:23:00,377 --> 00:23:04,182
+The National Stem Cell Research Regulation Committee regulates research with
+
+334
+00:23:04,182 --> 00:23:08,807
+minimally or less than minimally manipulated stem cells. Statement two:
+
+335
+00:23:08,807 --> 00:23:13,713
+Research with more than minimally manipulated stem cells must have CDSCO approval
+
+336
+00:23:13,713 --> 00:23:17,469
+under the new drug and clinical trial rules. Statement three:
+
+337
+00:23:17,469 --> 00:23:22,269
+Registration of a facility on the ABDM Health Facility Registry amounts to approval
+
+338
+00:23:22,269 --> 00:23:24,352
+of its stem cell therapy for autism.
+
+339
+00:23:24,352 --> 00:23:29,890
+Which of the statements given above is or are correct? Option A, one only. Option B,
+
+340
+00:23:29,890 --> 00:23:34,820
+one and two only. Option C, two and three only. Option D, one. two and three.
+
+341
+00:23:34,820 --> 00:23:38,133
+यानी autism के लिए stem cell therapy पर तीन statements हैं,
+
+342
+00:23:38,133 --> 00:23:42,924
+और सही statements का code चुनना है। सही जवाब है ऑप्शन बी।
+
+343
+00:23:42,924 --> 00:23:47,726
+पहला और दूसरा statement सही हैं। March दो हज़ार छब्बीस में बनी NSRC,
+
+344
+00:23:47,726 --> 00:23:51,980
+minimally या less than minimally manipulated stem cells की research देखती है,
+
+345
+00:23:51,980 --> 00:23:56,885
+और more than minimally manipulated cells के लिए CDSCO की approval ज़रूरी है।
+
+346
+00:23:56,885 --> 00:23:57,944
+तीसरा गलत है,
+
+347
+00:23:57,944 --> 00:24:02,100
+ABDM Health Facility Registry में registration सिर्फ़ records और monitoring के लिए
+
+348
+00:24:02,100 --> 00:24:07,636
+है, approval नहीं। Question number twenty one. The UPSC Expert.
+
+349
+00:24:07,636 --> 00:24:13,227
+Got it right? Challenge three friends to beat you. Consider the following assertion:
+
+350
+00:24:13,227 --> 00:24:17,623
+The ruling of the Supreme Court on stem cell therapy for autism protects the right
+
+351
+00:24:17,623 --> 00:24:21,385
+to health under Article twenty one. Consider the following statements:
+
+352
+00:24:21,385 --> 00:24:22,345
+Statement one:
+
+353
+00:24:22,345 --> 00:24:26,710
+It requires credible evidence of safety and efficacy before a therapy is offered
+
+354
+00:24:26,710 --> 00:24:28,193
+routinely. Statement two:
+
+355
+00:24:28,193 --> 00:24:32,249
+It allows children who began therapy before the deadline to continue for a while
+
+356
+00:24:32,249 --> 00:24:34,860
+under court mandated monitoring. Statement three:
+
+357
+00:24:34,860 --> 00:24:37,559
+It makes the therapy free in government hospitals.
+
+358
+00:24:37,559 --> 00:24:41,119
+Which of the statements given above support or supports the above assertion?
+
+359
+00:24:41,119 --> 00:24:46,558
+Option A, two and three only. Option B, one only. Option C, one and two only.
+
+360
+00:24:46,558 --> 00:24:48,556
+Option D, one. two and three.
+
+361
+00:24:48,556 --> 00:24:52,428
+यानी autism के लिए stem cell therapy पर एक assertion है,
+
+362
+00:24:52,428 --> 00:24:58,120
+और देखना है कि कौन से statements उसे support करते हैं या उसका basis हैं।
+
+363
+00:24:58,120 --> 00:25:03,582
+सही जवाब है ऑप्शन सी। पहला और दूसरा statement assertion को support करते हैं।
+
+364
+00:25:03,582 --> 00:25:08,763
+Safety और efficacy का evidence माँगना patients को unsafe treatment से बचाता है,
+
+365
+00:25:08,763 --> 00:25:11,215
+और जो बच्चे पहले से therapy ले रहे थे,
+
+366
+00:25:11,215 --> 00:25:15,213
+उन्हें court की monitoring में कुछ समय जारी रखने देना भी उनकी हिफ़ाज़त है।
+
+367
+00:25:15,213 --> 00:25:19,992
+तीसरा statement गलत है, ruling में ऐसी कोई बात नहीं। Question number twenty two.
+
+368
+00:25:19,992 --> 00:25:24,657
+The Concept. You ought to answer. Consider the following statements: Statement one:
+
+369
+00:25:24,657 --> 00:25:25,362
+In India,
+
+370
+00:25:25,362 --> 00:25:29,472
+the output per worker in agriculture is much lower than in the rest of the economy.
+
+371
+00:25:29,472 --> 00:25:30,385
+Statement two:
+
+372
+00:25:30,385 --> 00:25:34,408
+Agriculture and allied sectors give about seventeen point nine four percent of the
+
+373
+00:25:34,408 --> 00:25:38,284
+Gross Value Added of India but employ about forty two percent of its workforce.
+
+374
+00:25:38,284 --> 00:25:42,554
+Which one of the following is correct in respect of the above statements? Option A,
+
+375
+00:25:42,554 --> 00:25:45,512
+both Statement one and Statement two are correct,
+
+376
+00:25:45,512 --> 00:25:49,491
+and Statement two explains Statement one. Option B,
+
+377
+00:25:49,491 --> 00:25:52,194
+both Statement one and Statement two are correct,
+
+378
+00:25:52,194 --> 00:25:56,806
+but Statement two does not explain Statement one. Option C,
+
+379
+00:25:56,806 --> 00:26:01,277
+Statement one is correct but Statement two is incorrect. Option D,
+
+380
+00:26:01,277 --> 00:26:04,255
+Statement one is incorrect but Statement two is correct.
+
+381
+00:26:04,255 --> 00:26:09,267
+यानी Indian agriculture पर दो statements हैं, देखना है कि दोनों सही हैं या नहीं,
+
+382
+00:26:09,267 --> 00:26:14,215
+और क्या दूसरा पहले को explain करता है। सही जवाब है ऑप्शन ए।
+
+383
+00:26:14,215 --> 00:26:18,097
+दोनों statements सही हैं और दूसरा, पहले को explain करता है,
+
+384
+00:26:18,097 --> 00:26:21,000
+agriculture में लगभग बयालीस percent workers हैं,
+
+385
+00:26:21,000 --> 00:26:25,193
+लेकिन GVA में इसका हिस्सा सिर्फ़ लगभग सत्रह point नौ चार percent है,
+
+386
+00:26:25,193 --> 00:26:28,346
+इसलिए प्रति worker output बाक़ी economy से बहुत कम है,
+
+387
+00:26:28,346 --> 00:26:32,718
+यही low labour productivity है। Question number twenty three.
+
+388
+00:26:32,718 --> 00:26:37,868
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+389
+00:26:37,868 --> 00:26:41,885
+With reference to Indian agriculture, consider the following statements:
+
+390
+00:26:41,885 --> 00:26:47,259
+Statement one: About sixty three percent of the cultivated land of India is rainfed.
+
+391
+00:26:47,259 --> 00:26:48,299
+Statement two:
+
+392
+00:26:48,299 --> 00:26:52,526
+Smallholders make up about eighty nine point four percent of farm households.
+
+393
+00:26:52,526 --> 00:26:54,326
+Statement three:
+
+394
+00:26:54,326 --> 00:26:58,513
+The share of the crops sector in the output of agriculture fell between twenty
+
+395
+00:26:58,513 --> 00:27:02,644
+fourteen to fifteen and twenty twenty two to twenty three. Statement four:
+
+396
+00:27:02,644 --> 00:27:07,545
+Livestock contributed about five point five percent of the total Gross Value Added
+
+397
+00:27:07,545 --> 00:27:12,066
+of India. How many of the statements given above are correct? Option A, only one.
+
+398
+00:27:12,066 --> 00:27:16,944
+Option B, only two. Option C, only three. Option D, all four.
+
+399
+00:27:16,944 --> 00:27:22,367
+यानी Indian agriculture पर चार statements हैं, और गिनना है कि कितने सही हैं।
+
+400
+00:27:22,367 --> 00:27:27,272
+सही जवाब है ऑप्शन डी, यानी all four। चारों statements सही हैं,
+
+401
+00:27:27,272 --> 00:27:29,989
+तिरसठ percent cultivated land rainfed है,
+
+402
+00:27:29,989 --> 00:27:33,158
+smallholders लगभग नवासी point चार percent हैं,
+
+403
+00:27:33,158 --> 00:27:36,398
+livestock का GVA में हिस्सा पाँच point पाँच percent है,
+
+404
+00:27:36,398 --> 00:27:41,647
+और crops का हिस्सा दो हज़ार चौदह पंद्रह के इकसठ point सात पाँच percent से घटकर दो
+
+405
+00:27:41,647 --> 00:27:47,316
+हज़ार बाईस तेईस में पचपन point दो आठ percent रह गया, यानी diversification।
+
+406
+00:27:47,316 --> 00:27:51,792
+Question number twenty four. The UPSC Expert. Got it right?
+
+407
+00:27:51,792 --> 00:27:56,503
+Challenge three friends to beat you. Match List one with List two,
+
+408
+00:27:56,503 --> 00:28:01,588
+where List one is Country and List two is Farm initiative: A, India. one,
+
+409
+00:28:01,588 --> 00:28:06,142
+Solar irrigation and satellite based insurance with the World Food Programme. B,
+
+410
+00:28:06,142 --> 00:28:08,386
+बांग्लादेश. two, AgriConnect,
+
+411
+00:28:08,386 --> 00:28:13,727
+to reach nine लाख farmers and fishers by twenty thirty. C, नेपाल. three, Salt,
+
+412
+00:28:13,727 --> 00:28:19,187
+drought and flood tolerant crops with better water management. D, श्रीलंका. four,
+
+413
+00:28:19,187 --> 00:28:21,367
+Per Drop More Crop micro irrigation.
+
+414
+00:28:21,367 --> 00:28:27,047
+Select the correct answer using the code given below: Option A, A, three. B, four.
+
+415
+00:28:27,047 --> 00:28:32,747
+C, two. D, one. Option B, A, four. B, one. C, three. D,
+
+416
+00:28:32,747 --> 00:28:38,597
+two. Option C, A, two. B, three. C, one. D, four. Option D, A,
+
+417
+00:28:38,597 --> 00:28:42,507
+four. B, three. C, one. D, two.
+
+418
+00:28:42,507 --> 00:28:45,427
+यानी Indian agriculture पर List one को List two से match करना है,
+
+419
+00:28:45,427 --> 00:28:49,726
+और सही code चुनना है। सही जवाब है ऑप्शन डी।
+
+420
+00:28:49,726 --> 00:28:52,269
+India का Per Drop More Crop,
+
+421
+00:28:52,269 --> 00:28:57,026
+पचानवे point पाँच आठ लाख hectare पर micro irrigation, बांग्लादेश में salt,
+
+422
+00:28:57,026 --> 00:28:59,066
+drought और flood tolerant crops,
+
+423
+00:28:59,066 --> 00:29:04,024
+नेपाल में World Food Programme के साथ solar irrigation, और श्रीलंका का AgriConnect,
+
+424
+00:29:04,024 --> 00:29:09,692
+World Bank और IFAD की मदद से। Question number twenty five. The Concept.
+
+425
+00:29:09,692 --> 00:29:11,128
+You ought to answer.
+
+426
+00:29:11,128 --> 00:29:15,116
+India receives about one hundred twenty cm of precipitation a year,
+
+427
+00:29:15,116 --> 00:29:18,168
+more than the global average of about one hundred cm,
+
+428
+00:29:18,168 --> 00:29:23,141
+yet many regions face water stress. Which one of the following best explains this?
+
+429
+00:29:23,141 --> 00:29:28,372
+Option A, Rain in India is mostly snowfall locked in glaciers. Option B,
+
+430
+00:29:28,372 --> 00:29:33,323
+Most of the rain falls over the oceans before the monsoon reaches land. Option C,
+
+431
+00:29:33,323 --> 00:29:36,904
+Most of the rain falls in four months and, for want of storage,
+
+432
+00:29:36,904 --> 00:29:39,639
+much of it runs off to the sea. Option D,
+
+433
+00:29:39,639 --> 00:29:44,118
+Indian rivers flow inland into closed basins, so rain never reaches farms.
+
+434
+00:29:44,118 --> 00:29:48,735
+यानी सवाल rainwater harvesting के पीछे के concept पर है,
+
+435
+00:29:48,735 --> 00:29:53,184
+और चारों options में से सबसे सही explanation चुनना है।
+
+436
+00:29:53,184 --> 00:29:54,993
+सही जवाब है ऑप्शन सी।
+
+437
+00:29:54,993 --> 00:29:59,793
+पचहत्तर percent से ज़्यादा बारिश June से September के चार महीनों में गिरती है,
+
+438
+00:29:59,793 --> 00:30:00,858
+और reservoirs,
+
+439
+00:30:00,858 --> 00:30:05,271
+ponds और recharge structures कम होने से बहुत सा पानी समुद्र में बह जाता है,
+
+440
+00:30:05,271 --> 00:30:09,692
+इसलिए ज़्यादा बारिश के बावजूद बाक़ी साल पानी की कमी रहती है।
+
+441
+00:30:09,692 --> 00:30:13,259
+Question number twenty six. The UPSC Prep Check.
+
+442
+00:30:13,259 --> 00:30:16,349
+Solve this and see where your preparation stands.
+
+443
+00:30:16,349 --> 00:30:20,530
+With reference to water conservation in India, consider the following statements:
+
+444
+00:30:20,530 --> 00:30:25,625
+Statement one: Water is a subject of the Union List of the Constitution of India.
+
+445
+00:30:25,625 --> 00:30:28,553
+Statement two: The slogan खेत का पानी खेत में,
+
+446
+00:30:28,553 --> 00:30:32,856
+और गाँव का पानी गाँव में is linked with the National Rainfed Area Authority.
+
+447
+00:30:32,856 --> 00:30:35,098
+Statement three: जल शक्ति अभियान,
+
+448
+00:30:35,098 --> 00:30:39,473
+PMKSY and other schemes report over sixteen point six million water saving or
+
+449
+00:30:39,473 --> 00:30:43,870
+recharge structures. Which of the statements given above is or are correct?
+
+450
+00:30:43,870 --> 00:30:49,685
+Option A, two and three only. Option B, two only. Option C,
+
+451
+00:30:49,685 --> 00:30:53,210
+one and three only. Option D, one. two and three.
+
+452
+00:30:53,210 --> 00:30:59,172
+यानी rainwater harvesting पर तीन statements हैं, और सही statements का code चुनना है।
+
+453
+00:30:59,172 --> 00:31:03,751
+सही जवाब है ऑप्शन ए। पहला statement ग़लत है, पानी State subject है,
+
+454
+00:31:03,751 --> 00:31:08,661
+Union List का नहीं, States काम चलाते हैं और पैसा ज़्यादातर Centre से आता है,
+
+455
+00:31:08,661 --> 00:31:13,235
+दूसरा और तीसरा सही हैं, slogan National Rainfed Area Authority का है,
+
+456
+00:31:13,235 --> 00:31:16,952
+और सोलह point छह million से ज़्यादा structures बने हैं।
+
+457
+00:31:16,952 --> 00:31:21,038
+Question number twenty seven. The UPSC Expert. Got it right?
+
+458
+00:31:21,038 --> 00:31:24,807
+Challenge three friends to beat you. Consider the following statements:
+
+459
+00:31:24,807 --> 00:31:28,285
+one The monsoon deficit this year, thirteen percent,
+
+460
+00:31:28,285 --> 00:31:32,751
+is lower than in each of the twenty five droughts since eighteen seventy three.
+
+461
+00:31:32,751 --> 00:31:35,217
+two Yet six States have declared drought,
+
+462
+00:31:35,217 --> 00:31:39,196
+and ख़रीफ़ foodgrain output may fall by about seven million tonnes.
+
+463
+00:31:39,196 --> 00:31:44,063
+three Over sixteen point six million water saving structures are said to exist under
+
+464
+00:31:44,063 --> 00:31:48,416
+various schemes. Consider the following inferences: Statement one:
+
+465
+00:31:48,416 --> 00:31:52,748
+The impact of a drought depends on more than the size of the rainfall deficit.
+
+466
+00:31:52,748 --> 00:31:57,525
+Statement two: More conservation structures alone can drought proof the country.
+
+467
+00:31:57,525 --> 00:31:58,600
+Statement three:
+
+468
+00:31:58,600 --> 00:32:03,070
+The monsoon this year had the smallest deficit of any since eighteen seventy three.
+
+469
+00:32:03,070 --> 00:32:07,296
+Which of the inferences given above can be drawn from the above statements?
+
+470
+00:32:07,296 --> 00:32:12,347
+Option A, one and two only. Option B, one only. Option C,
+
+471
+00:32:12,347 --> 00:32:15,703
+two and three only. Option D, one. two and three.
+
+472
+00:32:15,703 --> 00:32:18,875
+यानी rainwater harvesting पर कुछ statements दिए हैं,
+
+473
+00:32:18,875 --> 00:32:23,513
+और देखना है कि दिए गए तीन inferences में से कौन से सिर्फ़ इन्हीं statements से
+
+474
+00:32:23,513 --> 00:32:27,726
+निकलते हैं। सही जवाब है ऑप्शन बी। सिर्फ़ पहला inference निकलता है,
+
+475
+00:32:27,726 --> 00:32:33,613
+कम deficit के बावजूद drought और output में गिरावट दिखाती है कि storage और upkeep भी
+
+476
+00:32:33,613 --> 00:32:38,749
+मायने रखते हैं, दूसरा नहीं निकलता, क्योंकि structures होने पर भी असर गंभीर है,
+
+477
+00:32:38,749 --> 00:32:44,400
+और तीसरा नहीं, deficit सिर्फ़ drought वाले सालों से कम है, हर monsoon से नहीं।
+
+478
+00:32:44,400 --> 00:32:48,726
+Question number twenty eight. The Concept. You ought to answer.
+
+479
+00:32:48,726 --> 00:32:52,556
+India has signed several new trade agreements that lower tariffs,
+
+480
+00:32:52,556 --> 00:32:57,272
+yet its exports to many partners may grow more slowly than its imports from them.
+
+481
+00:32:57,272 --> 00:33:01,040
+Which one of the following best explains this? Option A,
+
+482
+00:33:01,040 --> 00:33:05,460
+Too few Indian firms make goods of the required quality and scale to sell abroad.
+
+483
+00:33:05,460 --> 00:33:10,764
+Option B, Tariff cuts in trade agreements apply only to the exports of the partner.
+
+484
+00:33:10,764 --> 00:33:15,567
+Option C, Trade agreements ban the export of manufactured goods for ten years.
+
+485
+00:33:15,567 --> 00:33:20,331
+Option D, Indian exporters must pay the import duty of the partner in advance.
+
+486
+00:33:20,331 --> 00:33:23,752
+यानी सवाल exports और exporters के पीछे के concept पर है,
+
+487
+00:33:23,752 --> 00:33:27,922
+और चारों options में से सबसे सही explanation चुनना है।
+
+488
+00:33:27,922 --> 00:33:33,261
+सही जवाब है ऑप्शन ए। Tariff कटने से दरवाज़ा दोनों तरफ़ खुलता है,
+
+489
+00:33:33,261 --> 00:33:35,178
+partner के firms तैयार हैं,
+
+490
+00:33:35,178 --> 00:33:40,467
+लेकिन India में ऐसे firms कम हैं जो सही quality और scale पर बाहर बेच सकें,
+
+491
+00:33:40,467 --> 00:33:44,731
+manufacturing सिर्फ़ पंद्रह से सोलह percent है, इसलिए imports,
+
+492
+00:33:44,731 --> 00:33:50,166
+exports से तेज़ बढ़ सकते हैं। Question number twenty nine. The UPSC Prep Check.
+
+493
+00:33:50,166 --> 00:33:53,035
+Solve this and see where your preparation stands.
+
+494
+00:33:53,035 --> 00:33:57,930
+Consider the following information, Item, Value and Period or place: Row one:
+
+495
+00:33:57,930 --> 00:34:02,049
+Total exports of India, eight hundred sixty three point one billion US dollars,
+
+496
+00:34:02,049 --> 00:34:05,990
+FY twenty twenty five to twenty six. Row two: Merchandise exports of India,
+
+497
+00:34:05,990 --> 00:34:09,237
+four hundred twenty one point three billion US dollars,
+
+498
+00:34:09,237 --> 00:34:13,564
+FY twenty twenty five to twenty six. Row three: Exports as a share of GDP,
+
+499
+00:34:13,564 --> 00:34:17,674
+About twenty percent, India. Row four: Manufacturing as a share of GDP,
+
+500
+00:34:17,674 --> 00:34:19,099
+About forty percent, India.
+
+501
+00:34:19,099 --> 00:34:22,698
+In how many of the above rows is the information correctly matched? Option A,
+
+502
+00:34:22,698 --> 00:34:27,769
+only one. Option B, only two. Option C, only three. Option D,
+
+503
+00:34:27,769 --> 00:34:33,678
+all four. यानी exports और exporters पर चार rows हैं, हर row में तीन बातें,
+
+504
+00:34:33,678 --> 00:34:39,234
+और गिनना है कि कितनी rows पूरी तरह सही हैं। सही जवाब है ऑप्शन बी,
+
+505
+00:34:39,234 --> 00:34:44,039
+यानी only two। पहली और तीसरी row सही हैं, दूसरी ग़लत है,
+
+506
+00:34:44,039 --> 00:34:48,156
+merchandise exports चार सौ इकतालीस point आठ billion dollar थे,
+
+507
+00:34:48,156 --> 00:34:52,352
+चार सौ इक्कीस point तीन billion dollar services थे, चौथी ग़लत है,
+
+508
+00:34:52,352 --> 00:34:56,139
+India में manufacturing GDP का सिर्फ़ पंद्रह से सोलह percent है,
+
+509
+00:34:56,139 --> 00:35:01,473
+चालीस percent चीन का है। Question number thirty. The UPSC Expert.
+
+510
+00:35:01,473 --> 00:35:04,533
+Got it right? Challenge three friends to beat you.
+
+511
+00:35:04,533 --> 00:35:09,086
+Consider the following statements about the external trade of India: Statement one:
+
+512
+00:35:09,086 --> 00:35:14,019
+A trade deficit necessarily slows down a fast growing economy. Statement two:
+
+513
+00:35:14,019 --> 00:35:18,433
+The exports of India as a share of GDP are below the global average.
+
+514
+00:35:18,433 --> 00:35:19,637
+Statement three:
+
+515
+00:35:19,637 --> 00:35:23,438
+India has a trade surplus with most of its trade agreement partners.
+
+516
+00:35:23,438 --> 00:35:27,108
+Which one of the following conclusions based on the above statements is correct?
+
+517
+00:35:27,108 --> 00:35:32,505
+Option A, There are two correct statements, that are statements one and two.
+
+518
+00:35:32,505 --> 00:35:36,257
+Option B, There is only one correct statement. Option C,
+
+519
+00:35:36,257 --> 00:35:40,366
+All three statements are correct. Option D, There is no correct statement.
+
+520
+00:35:40,366 --> 00:35:43,715
+यानी exports और exporters पर तीन statements हैं,
+
+521
+00:35:43,715 --> 00:35:48,369
+और सही conclusion चुनना है कि कितने और कौन से statements सही हैं।
+
+522
+00:35:48,369 --> 00:35:52,302
+सही जवाब है ऑप्शन बी। सिर्फ़ दूसरा statement सही है,
+
+523
+00:35:52,302 --> 00:35:57,895
+India के exports GDP का लगभग बीस percent हैं, global average लगभग तीस percent है,
+
+524
+00:35:57,895 --> 00:35:59,101
+पहला ग़लत है,
+
+525
+00:35:59,101 --> 00:36:03,991
+तेज़ी से बढ़ती economy machinery और technology import करके आगे बढ़ सकती है,
+
+526
+00:36:03,991 --> 00:36:08,479
+तीसरा ग़लत है, ज़्यादातर partners के साथ trade deficit है।
+
+527
+00:36:08,479 --> 00:36:13,148
+Question number thirty one. The Concept. You ought to answer.
+
+528
+00:36:13,148 --> 00:36:17,851
+Which one of the following best explains why drones are attractive to the weaker
+
+529
+00:36:17,851 --> 00:36:20,514
+side in asymmetric warfare? Option A,
+
+530
+00:36:20,514 --> 00:36:25,923
+They can be flown only by trained air force pilots of a regular army. Option B,
+
+531
+00:36:25,923 --> 00:36:30,872
+They are cheap and easy to obtain, yet can strike or spy past costly defences.
+
+532
+00:36:30,872 --> 00:36:36,111
+Option C, International law permits their use only by non state groups.
+
+533
+00:36:36,111 --> 00:36:40,649
+Option D, They cannot be detected by any radar or sensor at present.
+
+534
+00:36:40,649 --> 00:36:44,573
+यानी सवाल drones और counter drone security के पीछे के concept पर है,
+
+535
+00:36:44,573 --> 00:36:49,855
+और चारों options में से सबसे सही explanation चुनना है। सही जवाब है ऑप्शन बी।
+
+536
+00:36:49,855 --> 00:36:54,058
+Drones सस्ते हैं, आसानी से मिलते हैं और इन्हें regulate करना मुश्किल है,
+
+537
+00:36:54,058 --> 00:36:59,376
+एक छोटा group इनसे हथियार गिरा सकता है, smuggling कर सकता है या जासूसी कर सकता है,
+
+538
+00:36:59,376 --> 00:37:04,323
+और ताक़तवर पक्ष को defence पर बहुत खर्च करना पड़ता है, यही asymmetry है।
+
+539
+00:37:04,323 --> 00:37:07,432
+Question number thirty two. The UPSC Prep Check.
+
+540
+00:37:07,432 --> 00:37:11,272
+Solve this and see where your preparation stands. Consider the following pairs,
+
+541
+00:37:11,272 --> 00:37:15,591
+Initiative and Purpose: Pair one: Innovations for Defence Excellence I DEX,
+
+542
+00:37:15,591 --> 00:37:19,251
+Regulatory framework for civilian drone operations. Pair two:
+
+543
+00:37:19,251 --> 00:37:21,981
+National Military Drone Technology Hub,
+
+544
+00:37:21,981 --> 00:37:26,716
+Indigenous drone and counter drone research at IIT कानपुर.
+
+545
+00:37:26,716 --> 00:37:30,616
+Pair three: प्रहार, twenty twenty six,
+
+546
+00:37:30,616 --> 00:37:35,416
+National counter terrorism policy and strategy. Pair four: Digital Sky,
+
+547
+00:37:35,416 --> 00:37:38,871
+Digital airspace management for civilian drone operations.
+
+548
+00:37:38,871 --> 00:37:43,169
+How many of the pairs given above are correctly matched? Option A, only one.
+
+549
+00:37:43,169 --> 00:37:48,032
+Option B, only two. Option C, only three. Option D, all four.
+
+550
+00:37:48,032 --> 00:37:51,464
+यानी drones और counter drone security पर चार pairs हैं,
+
+551
+00:37:51,464 --> 00:37:56,213
+और गिनना है कि कितने सही match हुए हैं। सही जवाब है ऑप्शन सी,
+
+552
+00:37:56,213 --> 00:38:00,082
+यानी only three। पहला pair ग़लत है, I DEX start ups,
+
+553
+00:38:00,082 --> 00:38:02,861
+industry और academia को defence से जोड़ता है,
+
+554
+00:38:02,861 --> 00:38:07,198
+civilian drones का regulatory framework Drone Rules दो हज़ार इक्कीस है,
+
+555
+00:38:07,198 --> 00:38:10,660
+बाक़ी तीनों सही हैं, NMDTH IIT कानपुर में,
+
+556
+00:38:10,660 --> 00:38:16,444
+प्रहार दो हज़ार छब्बीस counter terrorism policy, और Digital Sky airspace management।
+
+557
+00:38:16,444 --> 00:38:20,970
+Question number thirty three. The UPSC Expert. Got it right?
+
+558
+00:38:20,970 --> 00:38:24,789
+Challenge three friends to beat you. Consider the following assertion:
+
+559
+00:38:24,789 --> 00:38:28,481
+Building an effective counter drone architecture in India is difficult.
+
+560
+00:38:28,481 --> 00:38:33,738
+Consider the following statements: Statement one: The armed forces,
+
+561
+00:38:33,738 --> 00:38:38,787
+Central Armed Police Forces, State police and intelligence agencies all have a role,
+
+562
+00:38:38,787 --> 00:38:41,824
+which makes coordination hard. Statement two:
+
+563
+00:38:41,824 --> 00:38:45,884
+Many critical components and specialised technologies are still imported.
+
+564
+00:38:45,884 --> 00:38:47,012
+Statement three:
+
+565
+00:38:47,012 --> 00:38:51,395
+Drone technology is also widely used for legitimate civilian purposes such as
+
+566
+00:38:51,395 --> 00:38:51,851
+farming.
+
+567
+00:38:51,851 --> 00:38:56,154
+Which of the statements given above is or are the basis of the above assertion?
+
+568
+00:38:56,154 --> 00:39:02,001
+Option A, one only. Option B, one and two only. Option C, two and three only.
+
+569
+00:39:02,001 --> 00:39:04,341
+Option D, one. two and three.
+
+570
+00:39:04,341 --> 00:39:07,561
+यानी drones और counter drone security पर एक assertion है,
+
+571
+00:39:07,561 --> 00:39:12,654
+और देखना है कि कौन से statements उसे support करते हैं या उसका basis हैं।
+
+572
+00:39:12,654 --> 00:39:17,772
+सही जवाब है ऑप्शन डी। तीनों statements assertion का basis हैं,
+
+573
+00:39:17,772 --> 00:39:22,791
+कई agencies की वजह से coordination मुश्किल है, critical components imported हैं,
+
+574
+00:39:22,791 --> 00:39:26,084
+और drones खेती जैसे civilian कामों में भी आते हैं,
+
+575
+00:39:26,084 --> 00:39:31,339
+इसलिए इन्हें सीधे ban नहीं किया जा सकता, यही dual use dilemma है।
+
+576
+00:39:31,339 --> 00:39:35,447
+Question number thirty four. The Concept. You ought to answer.
+
+577
+00:39:35,447 --> 00:39:38,495
+Consider the following statements: Statement one:
+
+578
+00:39:38,495 --> 00:39:43,205
+Semicon two point O aims to move India beyond doing chip design services for others
+
+579
+00:39:43,205 --> 00:39:47,052
+towards its own chip products and manufacturing. Statement two:
+
+580
+00:39:47,052 --> 00:39:50,985
+India at present has no share in the global chip design workforce.
+
+581
+00:39:50,985 --> 00:39:55,542
+Which one of the following is correct in respect of the above statements? Option A,
+
+582
+00:39:55,542 --> 00:39:58,086
+both Statement one and Statement two are correct,
+
+583
+00:39:58,086 --> 00:40:01,451
+and Statement two explains Statement one. Option B,
+
+584
+00:40:01,451 --> 00:40:03,740
+both Statement one and Statement two are correct,
+
+585
+00:40:03,740 --> 00:40:07,222
+but Statement two does not explain Statement one. Option C,
+
+586
+00:40:07,222 --> 00:40:12,171
+Statement one is correct but Statement two is incorrect. Option D,
+
+587
+00:40:12,171 --> 00:40:15,492
+Statement one is incorrect but Statement two is correct.
+
+588
+00:40:15,492 --> 00:40:20,516
+यानी Semicon two point O पर दो statements हैं, देखना है कि दोनों सही हैं या नहीं,
+
+589
+00:40:20,516 --> 00:40:25,600
+और क्या दूसरा पहले को explain करता है। सही जवाब है ऑप्शन सी।
+
+590
+00:40:25,600 --> 00:40:27,149
+पहला statement सही है,
+
+591
+00:40:27,149 --> 00:40:32,209
+Semicon two point O का मक़सद design services से आगे बढ़कर Indian chip products और
+
+592
+00:40:32,209 --> 00:40:34,452
+manufacturing है, दूसरा ग़लत है,
+
+593
+00:40:34,452 --> 00:40:38,840
+global chip design workforce में India का हिस्सा पहले से लगभग बीस percent है,
+
+594
+00:40:38,840 --> 00:40:44,365
+और target दो हज़ार बत्तीस तक चालीस percent है। Question number thirty five.
+
+595
+00:40:44,365 --> 00:40:49,457
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+596
+00:40:49,457 --> 00:40:52,600
+With reference to the Design Pillar of Semicon two point O,
+
+597
+00:40:52,600 --> 00:40:55,509
+consider the following statements: Statement one:
+
+598
+00:40:55,509 --> 00:41:00,516
+It provides milestone based upfront assistance in place of the earlier reimbursement
+
+599
+00:41:00,516 --> 00:41:02,177
+mechanism. Statement two:
+
+600
+00:41:02,177 --> 00:41:06,168
+Companies owned by Overseas Citizens of India are eligible under it.
+
+601
+00:41:06,168 --> 00:41:08,144
+Statement three:
+
+602
+00:41:08,144 --> 00:41:12,952
+Its support depends on the firm first setting up a chip fabrication plant in India.
+
+603
+00:41:12,952 --> 00:41:18,253
+Which of the statements given above is or are NOT correct? Option A, one only.
+
+604
+00:41:18,253 --> 00:41:24,061
+Option B, two and three only. Option C, three only. Option D, one and three only.
+
+605
+00:41:24,061 --> 00:41:27,052
+यानी Semicon two point O पर तीन statements हैं,
+
+606
+00:41:27,052 --> 00:41:32,310
+और इस बार हमें वो चुनने हैं जो सही नहीं हैं। सही जवाब है ऑप्शन सी।
+
+607
+00:41:32,310 --> 00:41:34,507
+सिर्फ़ तीसरा statement सही नहीं है,
+
+608
+00:41:34,507 --> 00:41:37,786
+Design Pillar chip design और product development के लिए है,
+
+609
+00:41:37,786 --> 00:41:42,358
+इसमें fabrication plant की कोई शर्त नहीं है, पहला और दूसरा सही हैं,
+
+610
+00:41:42,358 --> 00:41:48,215
+milestone based upfront funding मिलती है, और OCI owned companies भी eligible हैं।
+
+611
+00:41:48,215 --> 00:41:52,624
+Question number thirty six. The UPSC Expert. Got it right?
+
+612
+00:41:52,624 --> 00:41:56,600
+Challenge three friends to beat you. Match List one with List two,
+
+613
+00:41:56,600 --> 00:42:02,036
+where List one is Feature of Semicon two point O and List two is What it means: A,
+
+614
+00:42:02,036 --> 00:42:03,983
+Co investment model. one,
+
+615
+00:42:03,983 --> 00:42:09,329
+Support given once a chip product is commercially deployed. B, Advance funding.
+
+616
+00:42:09,329 --> 00:42:15,010
+two, Priority chips for national needs, backed by government procurement.
+
+617
+00:42:15,010 --> 00:42:18,310
+C, Deployment linked incentive. three,
+
+618
+00:42:18,310 --> 00:42:24,132
+Government invests alongside venture capital funds. D, Strategic chips. four,
+
+619
+00:42:24,132 --> 00:42:27,830
+Milestone based upfront assistance instead of reimbursement.
+
+620
+00:42:27,830 --> 00:42:33,734
+Select the correct answer using the code given below: Option A, A, three. B, four.
+
+621
+00:42:33,734 --> 00:42:39,409
+C, one. D, two. Option B, A, four. B, three. C,
+
+622
+00:42:39,409 --> 00:42:45,289
+one. D, two. Option C, A, three. B, four. C, two. D,
+
+623
+00:42:45,289 --> 00:42:50,389
+one. Option D, A, one. B, four. C, three. D, two.
+
+624
+00:42:50,389 --> 00:42:54,829
+यानी Semicon two point O पर List one को List two से match करना है,
+
+625
+00:42:54,829 --> 00:42:59,379
+और सही code चुनना है। सही जवाब है ऑप्शन ए।
+
+626
+00:42:59,379 --> 00:43:03,844
+Co investment का मतलब सरकार venture capital funds के साथ invest करेगी,
+
+627
+00:43:03,844 --> 00:43:09,298
+advance funding यानी milestone based upfront मदद, deployment linked incentive,
+
+628
+00:43:09,298 --> 00:43:11,484
+product के commercial deployment पर,
+
+629
+00:43:11,484 --> 00:43:15,155
+और strategic chips को government procurement का support।
+
+630
+00:43:15,155 --> 00:43:19,510
+Question number thirty seven. The Concept. You ought to answer.
+
+631
+00:43:19,510 --> 00:43:25,150
+Air forces usually start new pilots on a turboprop basic trainer before moving them
+
+632
+00:43:25,150 --> 00:43:30,438
+to jet trainers. Which one of the following best explains this? Option A,
+
+633
+00:43:30,438 --> 00:43:35,088
+Turboprop aircraft never need refuelling during a training day. Option B,
+
+634
+00:43:35,088 --> 00:43:40,196
+Jet engines cannot be fitted with ejection seats or glass cockpits. Option C,
+
+635
+00:43:40,196 --> 00:43:44,852
+A turboprop is faster than a jet, so trainees learn high speed flying first.
+
+636
+00:43:44,852 --> 00:43:49,810
+Option D, A turboprop flies slower and handles well at low speed, giving a safer,
+
+637
+00:43:49,810 --> 00:43:51,274
+cheaper first stage.
+
+638
+00:43:51,274 --> 00:43:55,602
+यानी सवाल HTT forty अंकुर trainer aircraft के पीछे के concept पर है,
+
+639
+00:43:55,602 --> 00:44:01,498
+और चारों options में से सबसे सही explanation चुनना है। सही जवाब है ऑप्शन डी।
+
+640
+00:44:01,498 --> 00:44:04,562
+पहली training में ऐसा aircraft चाहिए जो धीमा हो,
+
+641
+00:44:04,562 --> 00:44:09,718
+low speed पर अच्छी handling दे और चलाने में सस्ता हो, turboprop यही देता है,
+
+642
+00:44:09,718 --> 00:44:15,273
+इसलिए trainee पहले basic skills safely सीखते हैं और फिर तेज़ jets पर जाते हैं।
+
+643
+00:44:15,273 --> 00:44:18,846
+Question number thirty eight. The UPSC Prep Check.
+
+644
+00:44:18,846 --> 00:44:22,236
+Solve this and see where your preparation stands.
+
+645
+00:44:22,236 --> 00:44:27,171
+With reference to the HTT forty अंकुर, consider the following statements:
+
+646
+00:44:27,171 --> 00:44:31,093
+Statement one: It is built by हिंदुस्तान Aeronautics Limited,
+
+647
+00:44:31,093 --> 00:44:35,369
+with production facilities in बेंगलुरु and नासिक. Statement two:
+
+648
+00:44:35,369 --> 00:44:38,416
+It is powered by a turbofan engine. Statement three:
+
+649
+00:44:38,416 --> 00:44:41,279
+Its indigenous content is about fifty six percent,
+
+650
+00:44:41,279 --> 00:44:43,740
+with a target of more than sixty percent.
+
+651
+00:44:43,740 --> 00:44:49,736
+Which of the statements given above is or are correct? Option A, one only. Option B,
+
+652
+00:44:49,736 --> 00:44:55,336
+one and three only. Option C, two and three only. Option D, one. two and three.
+
+653
+00:44:55,336 --> 00:44:59,056
+यानी HTT forty अंकुर trainer aircraft पर तीन statements हैं,
+
+654
+00:44:59,056 --> 00:45:04,169
+और सही statements का code चुनना है। सही जवाब है ऑप्शन बी।
+
+655
+00:45:04,169 --> 00:45:08,979
+पहला और तीसरा statement सही हैं, HAL इसे बेंगलुरु और नासिक में बनाता है,
+
+656
+00:45:08,979 --> 00:45:14,120
+और indigenous content लगभग छप्पन percent है जिसे साठ percent से ऊपर ले जाना है,
+
+657
+00:45:14,120 --> 00:45:19,652
+दूसरा ग़लत है, इसमें Honeywell का turboprop engine है, turbofan नहीं।
+
+658
+00:45:19,652 --> 00:45:24,033
+Question number thirty nine. The UPSC Expert. Got it right?
+
+659
+00:45:24,033 --> 00:45:29,058
+Challenge three friends to beat you. With reference to the HTT forty अंकुर,
+
+660
+00:45:29,058 --> 00:45:32,188
+consider the following statements: Statement one:
+
+661
+00:45:32,188 --> 00:45:37,605
+It replaces the HPT thirty two दीपक for Stage one pilot training. Statement two:
+
+662
+00:45:37,605 --> 00:45:41,707
+The Ministry of Defence signed a contract worth six thousand eight hundred twenty
+
+663
+00:45:41,707 --> 00:45:45,202
+eight करोड़ rupees for seventy aircraft in March twenty twenty three.
+
+664
+00:45:45,202 --> 00:45:48,252
+Statement three: It has zero zero ejection seats,
+
+665
+00:45:48,252 --> 00:45:53,381
+which let a pilot eject safely even at zero height and zero speed. Statement four:
+
+666
+00:45:53,381 --> 00:45:57,544
+The seventy aircraft ordered are due to be delivered by March twenty twenty seven.
+
+667
+00:45:57,544 --> 00:46:01,190
+Which of the statements given above is or are NOT correct? Option A,
+
+668
+00:46:01,190 --> 00:46:06,298
+one and three only. Option B, two and four only. Option C, four only. Option D,
+
+669
+00:46:06,298 --> 00:46:11,362
+three and four only. यानी HTT forty अंकुर trainer aircraft पर चार statements हैं,
+
+670
+00:46:11,362 --> 00:46:16,948
+और इस बार हमें वो चुनने हैं जो सही नहीं हैं। सही जवाब है ऑप्शन सी।
+
+671
+00:46:16,948 --> 00:46:20,018
+सिर्फ़ चौथा statement सही नहीं है,
+
+672
+00:46:20,018 --> 00:46:24,466
+पहले तीन aircraft September दो हज़ार छब्बीस में मिले और सभी सत्तर,
+
+673
+00:46:24,466 --> 00:46:29,763
+March दो हज़ार तीस तक मिलेंगे, दो हज़ार सत्ताईस तक नहीं, बाक़ी तीनों सही हैं,
+
+674
+00:46:29,763 --> 00:46:32,276
+यह HPT बत्तीस दीपक की जगह लेता है,
+
+675
+00:46:32,276 --> 00:46:36,604
+सत्तर aircraft का छह हज़ार आठ सौ अट्ठाईस करोड़ रुपये का contract है,
+
+676
+00:46:36,604 --> 00:46:41,897
+और zero zero ejection seats हैं। Question number forty. The Concept.
+
+677
+00:46:41,897 --> 00:46:43,340
+You ought to answer.
+
+678
+00:46:43,340 --> 00:46:48,337
+The ओडिशा plan for चिल्का Lake opens a new sea mouth to bring sea water back into
+
+679
+00:46:48,337 --> 00:46:49,016
+the lagoon.
+
+680
+00:46:49,016 --> 00:46:53,002
+Which one of the following best explains how this can also check the spread of
+
+681
+00:46:53,002 --> 00:46:54,737
+freshwater weeds? Option A,
+
+682
+00:46:54,737 --> 00:46:59,261
+Sea water carries in fish that feed on every kind of aquatic weed. Option B,
+
+683
+00:46:59,261 --> 00:47:03,576
+Tidal water lowers the water level so that the weeds dry out. Option C,
+
+684
+00:47:03,576 --> 00:47:07,568
+Saltier water does not suit weeds that need fresh water. Option D,
+
+685
+00:47:07,568 --> 00:47:11,055
+Sea water adds fresh silt that buries the weeds on the lake bed.
+
+686
+00:47:11,055 --> 00:47:15,712
+यानी सवाल चिल्का lake का revival के पीछे के concept पर है,
+
+687
+00:47:15,712 --> 00:47:20,109
+और चारों options में से सबसे सही explanation चुनना है।
+
+688
+00:47:20,109 --> 00:47:24,108
+सही जवाब है ऑप्शन सी। चिल्का एक brackish lagoon है,
+
+689
+00:47:24,108 --> 00:47:28,536
+यानी इसका salt balance tide के साथ आने वाले समुद्री पानी पर टिका है।
+
+690
+00:47:28,536 --> 00:47:33,080
+Sea mouth में silt भरने से salinity घटती है और freshwater weeds फैलते हैं।
+
+691
+00:47:33,080 --> 00:47:36,388
+नया sea mouth tidal exchange और salinity लौटाता है,
+
+692
+00:47:36,388 --> 00:47:41,028
+तो हालात इन weeds के ख़िलाफ़ हो जाते हैं। Question number forty one.
+
+693
+00:47:41,028 --> 00:47:45,524
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+694
+00:47:45,524 --> 00:47:49,935
+Consider the following information, Coastal lagoon, State and Feature: Row one:
+
+695
+00:47:49,935 --> 00:47:55,487
+चिल्का, ओडिशा, Largest brackish water lagoon in Asia. Row two: पुलिकट, केरल,
+
+696
+00:47:55,487 --> 00:47:59,755
+Second largest brackish water lagoon in India. Row three: वेम्बनाड, केरल,
+
+697
+00:47:59,755 --> 00:48:01,849
+A Ramsar site in a backwater system.
+
+698
+00:48:01,849 --> 00:48:05,769
+In how many of the above rows is the information correctly matched? Option A,
+
+699
+00:48:05,769 --> 00:48:10,708
+only one. Option B, only two. Option C, all three. Option D, none.
+
+700
+00:48:10,708 --> 00:48:15,792
+यानी चिल्का lake का revival पर तीन rows हैं, हर row में तीन बातें,
+
+701
+00:48:15,792 --> 00:48:21,263
+और गिनना है कि कितनी rows पूरी तरह सही हैं। सही जवाब है ऑप्शन बी,
+
+702
+00:48:21,263 --> 00:48:25,454
+यानी only two। पहली और तीसरी row सही हैं। चिल्का,
+
+703
+00:48:25,454 --> 00:48:29,635
+ओडिशा में एशिया का सबसे बड़ा brackish water lagoon है, और वेम्बनाड,
+
+704
+00:48:29,635 --> 00:48:34,952
+केरल के backwater system का हिस्सा और Ramsar site है। दूसरी row ग़लत है, पुलिकट,
+
+705
+00:48:34,952 --> 00:48:39,981
+India का दूसरा सबसे बड़ा brackish lagoon, आंध्र प्रदेश और तमिलनाडु की border पर है,
+
+706
+00:48:39,981 --> 00:48:45,716
+केरल में नहीं। Question number forty two. The UPSC Expert. Got it right?
+
+707
+00:48:45,716 --> 00:48:49,409
+Challenge three friends to beat you. With reference to चिल्का Lake,
+
+708
+00:48:49,409 --> 00:48:52,404
+consider the following statements: Statement one:
+
+709
+00:48:52,404 --> 00:48:56,588
+It was designated a Ramsar site in nineteen eighty one. Statement two:
+
+710
+00:48:56,588 --> 00:49:00,814
+It was placed on the Montreux Record in nineteen ninety three and removed in two
+
+711
+00:49:00,814 --> 00:49:02,532
+thousand two. Statement three:
+
+712
+00:49:02,532 --> 00:49:06,947
+Its water spread grew between twenty eighteen and twenty twenty five as more river
+
+713
+00:49:06,947 --> 00:49:12,460
+water flowed in. Statement four: It is managed by the चिल्का Development Authority.
+
+714
+00:49:12,460 --> 00:49:17,428
+How many of the statements given above are correct? Option A, only one. Option B,
+
+715
+00:49:17,428 --> 00:49:21,401
+only two. Option C, only three. Option D, all four.
+
+716
+00:49:21,401 --> 00:49:26,946
+यानी चिल्का lake का revival पर चार statements हैं, और गिनना है कि कितने सही हैं।
+
+717
+00:49:26,946 --> 00:49:32,304
+सही जवाब है ऑप्शन सी, यानी only three। तीन statements सही हैं।
+
+718
+00:49:32,304 --> 00:49:35,464
+चिल्का उन्नीस सौ इक्यासी में Ramsar site बना,
+
+719
+00:49:35,464 --> 00:49:39,305
+उन्नीस सौ तिरानवे से दो हज़ार दो तक Montreux Record में रहा,
+
+720
+00:49:39,305 --> 00:49:42,948
+और इसे चिल्का Development Authority देखती है। तीसरा ग़लत है,
+
+721
+00:49:42,948 --> 00:49:48,428
+silt जमा होने से water spread दो हज़ार अठारह के लगभग आठ सौ नौ से घटकर दो हज़ार
+
+722
+00:49:48,428 --> 00:49:53,470
+पच्चीस में छह सौ छियालीस square kilometre रह गया। Question number forty three.
+
+723
+00:49:53,470 --> 00:49:58,981
+The Concept. You ought to answer. Consider the following statements: Statement one:
+
+724
+00:49:58,981 --> 00:50:04,539
+Losing a single stopover wetland can harm a migratory shorebird across its whole
+
+725
+00:50:04,539 --> 00:50:06,777
+range. Statement two:
+
+726
+00:50:06,777 --> 00:50:11,562
+Shorebirds such as the Little Stint build fat reserves before migrating and must
+
+727
+00:50:11,562 --> 00:50:13,715
+refuel at wetlands along the flyway.
+
+728
+00:50:13,715 --> 00:50:17,656
+Which one of the following is correct in respect of the above statements? Option A,
+
+729
+00:50:17,656 --> 00:50:20,272
+both Statement one and Statement two are correct,
+
+730
+00:50:20,272 --> 00:50:23,393
+and Statement two explains Statement one. Option B,
+
+731
+00:50:23,393 --> 00:50:25,716
+both Statement one and Statement two are correct,
+
+732
+00:50:25,716 --> 00:50:29,028
+but Statement two does not explain Statement one. Option C,
+
+733
+00:50:29,028 --> 00:50:32,663
+Statement one is correct but Statement two is incorrect. Option D,
+
+734
+00:50:32,663 --> 00:50:35,393
+Statement one is incorrect but Statement two is correct.
+
+735
+00:50:35,393 --> 00:50:38,685
+यानी Little Stint और Central Asian Flyway पर दो statements हैं,
+
+736
+00:50:38,685 --> 00:50:43,558
+देखना है कि दोनों सही हैं या नहीं, और क्या दूसरा पहले को explain करता है।
+
+737
+00:50:43,558 --> 00:50:48,001
+सही जवाब है ऑप्शन ए। दोनों statements सही हैं और दूसरा,
+
+738
+00:50:48,001 --> 00:50:53,358
+पहले को explain करता है। छोटा shorebird पूरे सफ़र का fuel साथ नहीं ले जा सकता,
+
+739
+00:50:53,358 --> 00:50:57,740
+वह fat जमा करता है और रास्ते के wetlands पर फिर से fuel लेता है।
+
+740
+00:50:57,740 --> 00:51:03,067
+एक stopover खोया, तो उस पर निर्भर पक्षी सफ़र पूरा नहीं कर पाते,
+
+741
+00:51:03,067 --> 00:51:07,755
+यानी नुक़सान पूरे range में दिखता है। Question number forty four.
+
+742
+00:51:07,755 --> 00:51:12,203
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+743
+00:51:12,203 --> 00:51:14,763
+With reference to the Little Stint Calidris minuta,
+
+744
+00:51:14,763 --> 00:51:18,940
+consider the following statements: Statement one: It breeds in the Arctic,
+
+745
+00:51:18,940 --> 00:51:21,469
+including Siberia. Statement two:
+
+746
+00:51:21,469 --> 00:51:25,490
+It stays in India through the year and does not migrate. Statement three:
+
+747
+00:51:25,490 --> 00:51:28,550
+It is listed as Endangered on the IUCN Red List.
+
+748
+00:51:28,550 --> 00:51:33,953
+Which of the statements given above is or are correct? Option A, one. two and three.
+
+749
+00:51:33,953 --> 00:51:39,817
+Option B, one and two only. Option C, two and three only. Option D, one only.
+
+750
+00:51:39,817 --> 00:51:43,693
+यानी Little Stint और Central Asian Flyway पर तीन statements हैं,
+
+751
+00:51:43,693 --> 00:51:48,362
+और सही statements का code चुनना है। सही जवाब है ऑप्शन डी।
+
+752
+00:51:48,362 --> 00:51:53,957
+सिर्फ़ पहला statement सही है, Little Stint, Siberia समेत Arctic में breed करता है।
+
+753
+00:51:53,957 --> 00:51:59,440
+दूसरा ग़लत है, यह लंबी दूरी का migrant है जो India में सिर्फ़ सर्दियाँ बिताता है।
+
+754
+00:51:59,440 --> 00:52:05,341
+तीसरा भी ग़लत है, IUCN में इसका status Least Concern है।
+
+755
+00:52:05,341 --> 00:52:09,694
+Question number forty five. The UPSC Expert. Got it right?
+
+756
+00:52:09,694 --> 00:52:11,804
+Challenge three friends to beat you.
+
+757
+00:52:11,804 --> 00:52:15,680
+Consider the following statements about the Little Stint: Statement one:
+
+758
+00:52:15,680 --> 00:52:19,959
+It uses the sun, the stars and the magnetic field of the Earth to find its way.
+
+759
+00:52:19,959 --> 00:52:24,700
+Statement two: It breeds on the coast of तमिलनाडु near रामेश्वरम every winter.
+
+760
+00:52:24,700 --> 00:52:25,557
+Statement three:
+
+761
+00:52:25,557 --> 00:52:29,870
+Its migration route to India follows the East Asian Australasian Flyway.
+
+762
+00:52:29,870 --> 00:52:33,581
+Which one of the following conclusions based on the above statements is correct?
+
+763
+00:52:33,581 --> 00:52:36,740
+Option A, There is only one correct statement. Option B,
+
+764
+00:52:36,740 --> 00:52:40,676
+There are two correct statements, that include statement two. Option C,
+
+765
+00:52:40,676 --> 00:52:44,540
+There are two correct statements, that are statements one and three. Option D,
+
+766
+00:52:44,540 --> 00:52:45,880
+All three statements are correct.
+
+767
+00:52:45,880 --> 00:52:50,015
+यानी Little Stint और Central Asian Flyway पर तीन statements हैं,
+
+768
+00:52:50,015 --> 00:52:55,236
+और सही conclusion चुनना है कि कितने और कौन से statements सही हैं।
+
+769
+00:52:55,236 --> 00:53:00,715
+सही जवाब है ऑप्शन ए। सिर्फ़ पहला statement सही है, यह पक्षी sun,
+
+770
+00:53:00,715 --> 00:53:05,914
+stars और Earth के magnetic field से रास्ता पहचानता है। दूसरा ग़लत है,
+
+771
+00:53:05,914 --> 00:53:11,275
+रामेश्वरम इसका wintering site है, breeding Arctic में होती है। तीसरा भी ग़लत है,
+
+772
+00:53:11,275 --> 00:53:17,238
+यह Central Asian Flyway से India आता है। Question number forty six. The Concept.
+
+773
+00:53:17,238 --> 00:53:21,610
+You ought to answer. MERS is described as a zoonotic disease.
+
+774
+00:53:21,610 --> 00:53:25,424
+Which one of the following best explains why? Option A,
+
+775
+00:53:25,424 --> 00:53:30,756
+Its virus passes from animals, such as camels, to human beings. Option B,
+
+776
+00:53:30,756 --> 00:53:35,665
+It spreads only through contaminated drinking water in hot regions. Option C,
+
+777
+00:53:35,665 --> 00:53:40,282
+It affects animals alone and has never infected a human being. Option D,
+
+778
+00:53:40,282 --> 00:53:43,842
+It is caused by bacteria that live in desert soil and dust.
+
+779
+00:53:43,842 --> 00:53:48,619
+यानी सवाल Middle East Respiratory Syndrome, यानी MERS के पीछे के concept पर है,
+
+780
+00:53:48,619 --> 00:53:52,781
+और चारों options में से सबसे सही explanation चुनना है।
+
+781
+00:53:52,781 --> 00:53:58,589
+सही जवाब है ऑप्शन ए। Zoonotic बीमारी वो है जो जानवरों से इंसानों में आती है।
+
+782
+00:53:58,589 --> 00:54:03,421
+MERS का coronavirus माना जाता है bats से camels तक पहुँचा,
+
+783
+00:54:03,421 --> 00:54:08,802
+और लोग infected dromedary camels के contact से या कच्चे camel milk जैसे products से
+
+784
+00:54:08,802 --> 00:54:13,355
+बीमार होते हैं। यह water borne नहीं है और bacteria से नहीं होती।
+
+785
+00:54:13,355 --> 00:54:16,546
+Question number forty seven. The UPSC Prep Check.
+
+786
+00:54:16,546 --> 00:54:21,194
+Solve this and see where your preparation stands. Consider the following pairs:
+
+787
+00:54:21,194 --> 00:54:25,956
+Disease and A known source or carrier. Pair one: Nipah virus disease,
+
+788
+00:54:25,956 --> 00:54:31,006
+Aedes mosquitoes. Pair two: Middle East Respiratory Syndrome, Dromedary camels.
+
+789
+00:54:31,006 --> 00:54:34,412
+Pair three: Zika virus disease, Aedes mosquitoes.
+
+790
+00:54:34,412 --> 00:54:38,453
+How many of the pairs given above are correctly matched? Option A, only one.
+
+791
+00:54:38,453 --> 00:54:42,819
+Option B, only two. Option C, all three. Option D, none.
+
+792
+00:54:42,819 --> 00:54:46,163
+यानी Middle East Respiratory Syndrome, यानी MERS पर तीन pairs हैं,
+
+793
+00:54:46,163 --> 00:54:51,747
+और गिनना है कि कितने सही match हुए हैं। सही जवाब है ऑप्शन बी,
+
+794
+00:54:51,747 --> 00:54:55,508
+यानी only two। दूसरा और तीसरा pair सही है,
+
+795
+00:54:55,508 --> 00:55:00,929
+dromedary camels से MERS इंसानों में आता है, और Zika को Aedes mosquitoes फैलाते हैं।
+
+796
+00:55:00,929 --> 00:55:06,320
+पहला pair ग़लत है, Nipah virus के natural hosts fruit bats हैं,
+
+797
+00:55:06,320 --> 00:55:12,289
+यह mosquitoes से नहीं फैलता। Question number forty eight. The UPSC Expert.
+
+798
+00:55:12,289 --> 00:55:15,222
+Got it right? Challenge three friends to beat you.
+
+799
+00:55:15,222 --> 00:55:18,211
+With reference to Middle East Respiratory Syndrome MERS,
+
+800
+00:55:18,211 --> 00:55:23,529
+consider the following statements: Statement one: It is caused by a coronavirus.
+
+801
+00:55:23,529 --> 00:55:28,105
+Statement two: It was first identified in twenty twelve. Statement three:
+
+802
+00:55:28,105 --> 00:55:31,949
+An approved vaccine is widely used for people in camel rearing regions.
+
+803
+00:55:31,949 --> 00:55:36,042
+Statement four: It spreads easily from person to person in the community.
+
+804
+00:55:36,042 --> 00:55:40,169
+Which of the statements given above is or are NOT correct? Option A,
+
+805
+00:55:40,169 --> 00:55:45,469
+three and four only. Option B, one and two only. Option C, two and three only.
+
+806
+00:55:45,469 --> 00:55:49,229
+Option D, one and four only. यानी Middle East Respiratory Syndrome,
+
+807
+00:55:49,229 --> 00:55:54,607
+यानी MERS पर चार statements हैं, और इस बार हमें वो चुनने हैं जो सही नहीं हैं।
+
+808
+00:55:54,607 --> 00:55:58,825
+सही जवाब है ऑप्शन ए। तीसरा और चौथा statement सही नहीं हैं।
+
+809
+00:55:58,825 --> 00:56:02,033
+MERS की कोई approved vaccine या ख़ास दवा नहीं है,
+
+810
+00:56:02,033 --> 00:56:06,880
+और इंसान से इंसान में इसका फैलना limited है। पहला और दूसरा सही हैं,
+
+811
+00:56:06,880 --> 00:56:12,284
+MERS CoV एक coronavirus है, और यह बीमारी पहली बार दो हज़ार बारह में पहचानी गई।
+
+812
+00:56:12,284 --> 00:56:15,832
+Question number forty nine. The Concept. You ought to answer.
+
+813
+00:56:15,832 --> 00:56:17,634
+Consider the following assertion:
+
+814
+00:56:17,634 --> 00:56:21,696
+Mobile towers in the core area of a tiger reserve need special guidelines.
+
+815
+00:56:21,696 --> 00:56:25,225
+Consider the following statements: Statement one: The core area,
+
+816
+00:56:25,225 --> 00:56:26,665
+or critical tiger habitat,
+
+817
+00:56:26,665 --> 00:56:30,278
+is kept under strict protection for the breeding and shelter of tigers.
+
+818
+00:56:30,278 --> 00:56:31,354
+Statement two:
+
+819
+00:56:31,354 --> 00:56:34,973
+The buffer area allows regulated livelihood and development activities.
+
+820
+00:56:34,973 --> 00:56:38,420
+Statement three: Communication links can serve safety and patrolling,
+
+821
+00:56:38,420 --> 00:56:40,885
+so a total ban may not always be practical.
+
+822
+00:56:40,885 --> 00:56:45,670
+Which of the statements given above is or are the basis of the above assertion?
+
+823
+00:56:45,670 --> 00:56:50,891
+Option A, one only. Option B, one and three only. Option C, two and three only.
+
+824
+00:56:50,891 --> 00:56:52,780
+Option D, one. two and three.
+
+825
+00:56:52,780 --> 00:56:56,830
+यानी National Board for Wildlife और tiger reserves पर एक assertion है,
+
+826
+00:56:56,830 --> 00:57:01,098
+और देखना है कि कौन से statements उसे support करते हैं या उसका basis हैं।
+
+827
+00:57:01,098 --> 00:57:05,350
+सही जवाब है ऑप्शन बी। Guidelines की ज़रूरत दो बातों के मेल से आती है,
+
+828
+00:57:05,350 --> 00:57:09,462
+core एक सख़्त protected breeding और shelter area है, यानी पहला statement,
+
+829
+00:57:09,462 --> 00:57:14,592
+और फिर भी communication links की असली ज़रूरत है, यानी तीसरा। दूसरा statement सही है,
+
+830
+00:57:14,592 --> 00:57:18,272
+पर वह buffer के बारे में है, इसलिए core के rules का basis नहीं है।
+
+831
+00:57:18,272 --> 00:57:21,050
+Question number fifty. The UPSC Prep Check.
+
+832
+00:57:21,050 --> 00:57:25,000
+Solve this and see where your preparation stands. Match List one with List two,
+
+833
+00:57:25,000 --> 00:57:28,844
+where List one is Body or provision and List two is Section of the Wildlife
+
+834
+00:57:28,844 --> 00:57:32,512
+Protection Act, nineteen seventy two: A, National Board for Wildlife. one,
+
+835
+00:57:32,512 --> 00:57:36,600
+Section thirty eight L. B, Standing Committee of the National Board for Wildlife.
+
+836
+00:57:36,600 --> 00:57:41,700
+two, Section five A. C, National Tiger Conservation Authority. three,
+
+837
+00:57:41,700 --> 00:57:47,314
+Section thirty eight V. D, Core and buffer of tiger reserves. four, Section five B.
+
+838
+00:57:47,314 --> 00:57:53,221
+Select the correct answer using the code given below: Option A, A, one. B,
+
+839
+00:57:53,221 --> 00:57:58,914
+four. C, two. D, three. Option B, A, four. B, two. C, one. D, three.
+
+840
+00:57:58,914 --> 00:58:04,751
+Option C, A, two. B, four. C, three. D, one. Option D, A, two. B, four. C, one.
+
+841
+00:58:04,751 --> 00:58:05,818
+D, three.
+
+842
+00:58:05,818 --> 00:58:11,152
+यानी National Board for Wildlife और tiger reserves पर List one को List two से match
+
+843
+00:58:11,152 --> 00:58:16,033
+करना है, और सही code चुनना है। सही जवाब है ऑप्शन डी।
+
+844
+00:58:16,033 --> 00:58:19,774
+National Board for Wildlife, Section पाँच A में है और उसकी Standing Committee,
+
+845
+00:58:19,774 --> 00:58:23,254
+Section पाँच B में। National Tiger Conservation Authority,
+
+846
+00:58:23,254 --> 00:58:27,967
+Section अड़तीस L के तहत बनी, और tiger reserve के core और buffer areas,
+
+847
+00:58:27,967 --> 00:58:33,954
+Section अड़तीस V में हैं। Question number fifty one. The UPSC Expert. Got it right?
+
+848
+00:58:33,954 --> 00:58:35,781
+Challenge three friends to beat you.
+
+849
+00:58:35,781 --> 00:58:40,159
+With reference to wildlife institutions in India, consider the following statements:
+
+850
+00:58:40,159 --> 00:58:44,591
+Statement one: The National Board for Wildlife is chaired by the Prime Minister.
+
+851
+00:58:44,591 --> 00:58:46,381
+Statement two:
+
+852
+00:58:46,381 --> 00:58:50,697
+The Standing Committee of the National Board for Wildlife is chaired by the Union
+
+853
+00:58:50,697 --> 00:58:52,894
+Environment Minister. Statement three:
+
+854
+00:58:52,894 --> 00:58:56,987
+The National Tiger Conservation Authority was set up in two thousand six after an
+
+855
+00:58:56,987 --> 00:59:01,579
+amendment to the Wildlife Protection Act, nineteen seventy two. Statement four:
+
+856
+00:59:01,579 --> 00:59:06,042
+The buffer area of a tiger reserve is notified after consultation with the ग्राम सभा
+
+857
+00:59:06,042 --> 00:59:07,848
+concerned and an expert committee.
+
+858
+00:59:07,848 --> 00:59:12,671
+How many of the statements given above are correct? Option A, only one. Option B,
+
+859
+00:59:12,671 --> 00:59:16,301
+only two. Option C, only three. Option D, all four.
+
+860
+00:59:16,301 --> 00:59:19,956
+यानी National Board for Wildlife और tiger reserves पर चार statements हैं,
+
+861
+00:59:19,956 --> 00:59:25,748
+और गिनना है कि कितने सही हैं। सही जवाब है ऑप्शन डी, यानी all four।
+
+862
+00:59:25,748 --> 00:59:30,520
+चारों statements सही हैं। Board के chairperson Prime Minister हैं,
+
+863
+00:59:30,520 --> 00:59:35,279
+उसकी Standing Committee के chairperson forests और wildlife के Union minister हैं,
+
+864
+00:59:35,279 --> 00:59:38,465
+NTCA, दो हज़ार छह में बनी, और buffer area,
+
+865
+00:59:38,465 --> 00:59:43,450
+ग्राम सभा और expert committee से consultation के बाद notify होता है।
+
+866
+00:59:43,450 --> 00:59:47,717
+Question number fifty two. The Concept. You ought to answer.
+
+867
+00:59:47,717 --> 00:59:52,952
+Worried parents ask a doctor for a costly stem cell therapy for their autistic child
+
+868
+00:59:52,952 --> 00:59:57,000
+after seeing online claims, and offer to sign any consent form.
+
+869
+00:59:57,000 --> 01:00:01,492
+No authorised trial is open. What should guide the doctor? Option A,
+
+870
+01:00:01,492 --> 01:00:06,257
+Give the therapy, since the parents have freely agreed to it. Option B, Decline it,
+
+871
+01:00:06,257 --> 01:00:10,645
+explain the evidence and offer proven care. Option C, Give it at a lower fee,
+
+872
+01:00:10,645 --> 01:00:13,145
+so that the family spends less. Option D,
+
+873
+01:00:13,145 --> 01:00:18,165
+Refer the family to a clinic that gives it without asking. यानी एक situation दी है,
+
+874
+01:00:18,165 --> 01:00:22,968
+और चारों options में से सबसे सही ethical रास्ता चुनना है।
+
+875
+01:00:22,968 --> 01:00:24,652
+सही जवाब है ऑप्शन बी।
+
+876
+01:00:24,652 --> 01:00:30,878
+Consent किसी ऐसे treatment को सही नहीं बना सकती जिसे science ने safe और effective
+
+877
+01:00:30,878 --> 01:00:32,108
+साबित नहीं किया।
+
+878
+01:00:32,108 --> 01:00:36,764
+Authorised trial के बाहर doctor का फ़र्ज़ है कि नुक़सान न हो और सच बताया जाए।
+
+879
+01:00:36,764 --> 01:00:42,724
+Evidence समझाना और proven care देना, बच्चे और परेशान parents, दोनों का सम्मान है।
+
+880
+01:00:42,724 --> 01:00:46,100
+Question number fifty three. The UPSC Prep Check.
+
+881
+01:00:46,100 --> 01:00:49,138
+Solve this and see where your preparation stands.
+
+882
+01:00:49,138 --> 01:00:53,301
+A District Collector is told to meet a family planning target within a month.
+
+883
+01:00:53,301 --> 01:00:57,476
+Some officials suggest denying welfare benefits to families with more than two
+
+884
+01:00:57,476 --> 01:01:01,772
+children. Which course is the most ethical? Option A, Deny the benefits,
+
+885
+01:01:01,772 --> 01:01:04,829
+since targets must be met on time. Option B,
+
+886
+01:01:04,829 --> 01:01:09,772
+Run camps and push every family to accept surgery. Option C, Improve care,
+
+887
+01:01:09,772 --> 01:01:12,532
+counselling and choice of methods. Option D,
+
+888
+01:01:12,532 --> 01:01:17,402
+Report nothing until the deadline passes, then explain. यानी एक situation दी है,
+
+889
+01:01:17,402 --> 01:01:21,736
+और चारों options में से सबसे सही ethical रास्ता चुनना है।
+
+890
+01:01:21,736 --> 01:01:25,140
+सही जवाब है ऑप्शन सी। Penalties,
+
+891
+01:01:25,140 --> 01:01:27,934
+targets या दबाव वाले camps coercion हैं,
+
+892
+01:01:27,934 --> 01:01:33,431
+ये reproductive autonomy के ख़िलाफ़ हैं और पहले fail हो चुके हैं। ICPD का रास्ता,
+
+893
+01:01:33,431 --> 01:01:38,652
+यानी rights, care और choice, लोगों का सम्मान करता है और बेहतर काम करता है,
+
+894
+01:01:38,652 --> 01:01:44,327
+यानी अच्छी services, counselling और methods का choice। Question number fifty four.
+
+895
+01:01:44,327 --> 01:01:48,666
+The UPSC Expert. Got it right? Challenge three friends to beat you.
+
+896
+01:01:48,666 --> 01:01:52,142
+A lagoon that feeds thousands of fishers is choking with silt.
+
+897
+01:01:52,142 --> 01:01:56,538
+A tourism firm offers to fund dredging if it can build a large resort on an island
+
+898
+01:01:56,538 --> 01:02:01,342
+used by nesting birds. As the officer in charge, what is the best course? Option A,
+
+899
+01:02:01,342 --> 01:02:05,050
+Accept, since the dredging money is urgently needed. Option B,
+
+900
+01:02:05,050 --> 01:02:08,822
+Reject all private help and wait for the government budget. Option C,
+
+901
+01:02:08,822 --> 01:02:11,546
+Accept the funds but keep the resort plan quiet. Option D,
+
+902
+01:02:11,546 --> 01:02:15,993
+Seek the funds on terms that keep the island free. यानी एक situation दी है,
+
+903
+01:02:15,993 --> 01:02:20,272
+और चारों options में से सबसे सही ethical रास्ता चुनना है।
+
+904
+01:02:20,272 --> 01:02:25,401
+सही जवाब है ऑप्शन डी। Stewardship का मतलब है lagoon को मछुआरों,
+
+905
+01:02:25,401 --> 01:02:30,425
+पक्षियों और आने वाली generations के लिए बचाना। Private पैसा लिया जा सकता है,
+
+906
+01:02:30,425 --> 01:02:33,921
+पर nesting habitat की क़ीमत पर नहीं, और छिपाकर नहीं।
+
+907
+01:02:33,921 --> 01:02:36,643
+ऐसी शर्तें तय करना जो island को बचाएँ,
+
+908
+01:02:36,643 --> 01:02:41,875
+development और conservation दोनों को साथ रखता है। ये रही answer key. एक डी;
+
+909
+01:02:41,875 --> 01:02:47,191
+दो सी; तीन डी; चार सी; पाँच ए; छह ए; सात ए; आठ बी; नौ बी; दस ए।
+
+910
+01:02:47,191 --> 01:02:51,821
+ग्यारह डी; बारह बी; तेरह बी; चौदह डी; पंद्रह सी; सोलह बी; सत्रह ए; अठारह ए;
+
+911
+01:02:51,821 --> 01:02:56,041
+उन्नीस डी; बीस बी। इक्कीस सी; बाईस ए; तेईस डी; चौबीस डी; पच्चीस सी; छब्बीस ए;
+
+912
+01:02:56,041 --> 01:03:00,401
+सत्ताईस बी; अट्ठाईस ए; उनतीस बी; तीस बी। इकतीस बी; बत्तीस सी; तैंतीस डी; चौंतीस सी;
+
+913
+01:03:00,401 --> 01:03:03,621
+पैंतीस सी; छत्तीस ए; सैंतीस डी; अड़तीस बी; उनतालीस सी; चालीस सी। इकतालीस बी;
+
+914
+01:03:03,621 --> 01:03:07,661
+बयालीस सी; तैंतालीस ए; चवालीस डी; पैंतालीस ए; छियालीस ए; सैंतालीस बी; अड़तालीस ए;
+
+915
+01:03:07,661 --> 01:03:12,041
+उनचास बी; पचास डी। इक्यावन डी; बावन बी; तिरपन सी; चौवन डी। अपना score गिनिए,
+
+916
+01:03:12,041 --> 01:03:15,501
+और जो सवाल गलत हुए, उनके elimination tricks PDF में दोबारा पढ़िए।
+
+917
+01:03:15,501 --> 01:03:21,344
+UPSC राशन के साथ बने रहिए। आज की PDF टेलीग्राम पर free मिलेगी,
+
+918
+01:03:21,344 --> 01:03:23,445
+link description में। Thank you.
+
