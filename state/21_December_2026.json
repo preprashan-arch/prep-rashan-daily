@@ -39,7 +39,9 @@
    "url": "https://www.facebook.com/reel/1230090966020450/",
    "raw": "{\"data\": {\"id\": \"1230090966020450\"}, \"error\": null, \"log_id\": \"log_lFx6Ny18GUsT\", \"result_type\": \"completed\"}",
    "tries": 0,
-   "time": "2026-12-22T08:51+05:30"
+   "time": "2026-12-22T08:51+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "v51-06-is": {
    "status": "done",
