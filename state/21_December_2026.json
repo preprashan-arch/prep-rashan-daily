@@ -1370,6 +1370,39 @@
    "time": "2026-12-22T18:17+05:30",
    "processing": "processing (18:18)",
    "tries": 0
+  },
+  "mains-live-te-22 December 2026": {
+   "platform": "telegram",
+   "status": "done",
+   "id": 2991,
+   "url": "https://t.me/Prep_Rashan/2991",
+   "tries": 0,
+   "time": "2026-12-22T18:18+05:30"
+  },
+  "mains-live-fa-22 December 2026": {
+   "platform": "facebook",
+   "status": "done",
+   "id": "1465479556641770_122119165899531280",
+   "photo_id": "122119165875531280",
+   "url": "https://www.facebook.com/122107782309531280/posts/122119165899531280",
+   "tries": 0,
+   "time": "2026-12-22T18:18+05:30"
+  },
+  "mains-live-fs-22 December 2026": {
+   "platform": "facebook",
+   "status": "done",
+   "id": "1196504133063008",
+   "url": null,
+   "tries": 0,
+   "time": "2026-12-22T18:18+05:30"
+  },
+  "mains-live-is-22 December 2026": {
+   "platform": "instagram",
+   "status": "done",
+   "id": "18020211710977766",
+   "url": "https://www.instagram.com/stories/prep_rashan/4057768259924113371",
+   "tries": 0,
+   "time": "2026-12-22T18:18+05:30"
   }
  },
  "links": {
