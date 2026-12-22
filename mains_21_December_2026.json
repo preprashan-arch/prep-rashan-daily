@@ -1,0 +1,658 @@
+{
+ "edition": "21 December 2026",
+ "file": "21_December_2026",
+ "date": "22 December 2026",
+ "vote": {
+  "am": "Which question should we decode on YouTube tonight? Comment 1, 2, 3, 4 or 5 👇",
+  "pm": "Which one should we decode tonight at 8:15 PM? Vote 6, 7, 8, 9 or 10 in the comments 👇"
+ },
+ "items": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "topic": "popn",
+   "case": false,
+   "q": "Trace the shift in India's population policy from fertility targets to rights and choice. How far are disincentives such as the two-child norm justified when fertility has fallen below the replacement level?",
+   "decode": {
+    "directive": "Trace the shift, then judge how far the disincentives are justified",
+    "demands": [
+     "1. The shift from targets to rights and choice",
+     "2. How far two-child disincentives are justified today"
+    ],
+    "limiters": "Population and associated issues; India; hidden demand – coercion versus choice in a below-replacement era",
+    "skeleton": "Intro: fertility transition → Body: (a) the shift (b) the case against disincentives (c) what they still claim → Conclusion: population and development"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "India's total fertility rate (TFR) is now 1.9, under the replacement level of 2.1, down from about 3.0 in 2003. The policy question has moved from how to cut births to how to widen choices."
+    ],
+    [
+     "The shift from targets to rights",
+     "• 1952: the National Family Planning Programme made family planning a state task.\n• 1975–77: target-driven sterilisation drives during the Emergency made the programme unpopular and showed the cost of coercion.\n• 1994: the International Conference on Population and Development (ICPD) in Cairo moved the focus to reproductive rights, gender equality and quality of care.\n• The National Population Policy 2000 and the target-free approach followed."
+    ],
+    [
+     "Why disincentives look outdated",
+     "• In 2003 the Supreme Court upheld the two-child bar for village council posts; in 2026 it referred that view to a larger Bench, noting the changed demographic basis.\n• Such norms fall hardest on the poor, Dalit and tribal families, and on women.\n• They can worsen the sex ratio at birth, as China's one-child policy showed.\n• Several southern states already face ageing, not growth."
+    ],
+    [
+     "What their supporters argue",
+     "• Some states and districts still have high fertility.\n• Leaders, they say, should set an example.\n• Smaller families can mean more spending per child on health and schooling."
+    ],
+    [
+     "Conclusion",
+     "Persuasion, female education, good health care and community-based family planning lower fertility better than penalties. Regular reviews with quality-of-care indicators can keep programmes rights-based. Policy should move from population control to population and development."
+    ]
+   ],
+   "check": [
+    "Both demands – the shift traced and the justification judged",
+    "Evidence: TFR figures, 1952, Emergency, ICPD 1994, the court's 2003 and 2026 views",
+    "Both sides of the disincentive debate",
+    "Rights-based conclusion"
+   ],
+   "word_count": 238,
+   "narr": {
+    "q": "पहला question, GS paper एक से, पंद्रह marks का, दो सौ पचास words. Trace the shift in India's population policy from fertility targets to rights and choice. How far are disincentives such as the two-child norm justified when fertility has fallen below the replacement level?",
+    "decode": "इस question को decode करते हैं। Directive है trace, यानी समय के साथ बदलाव दिखाना है, और फिर how far, यानी ये तौलना है कि two child norm जैसे disincentives कितने सही हैं। दो demands हैं। Hidden demand है, coercion बनाम choice, जब fertility replacement level से नीचे आ चुकी है।",
+    "a": [
+     "Introduction में कहिए कि भारत का total fertility rate अब एक point नौ है, जो replacement level, दो point एक से नीचे है, जबकि दो हज़ार तीन में ये लगभग तीन था। इसलिए सवाल अब ये नहीं कि births कैसे घटें, बल्कि choices कैसे बढ़ें।",
+     "पहली sub heading, targets से rights की ओर। उन्नीस सौ बावन में National Family Planning Programme ने family planning को सरकार का काम बनाया। उन्नीस सौ पचहत्तर से सतहत्तर के Emergency में target वाले sterilisation drives ने programme को unpopular बना दिया, और coercion की क़ीमत दिखा दी। उन्नीस सौ चौरानवे में Cairo के International Conference on Population and Development ने focus को reproductive rights, gender equality और quality of care पर ला दिया। इसके बाद National Population Policy दो हज़ार और target free approach आए।",
+     "दूसरी sub heading, disincentives अब पुराने क्यों लगते हैं। दो हज़ार तीन में Supreme Court ने गाँव की परिषद के पदों के लिए two child bar को सही माना था, लेकिन दो हज़ार छब्बीस में उसने बदले हुए demographic आधार को देखते हुए वो राय एक बड़ी Bench को भेज दी। ऐसे norms सबसे ज़्यादा ग़रीब, दलित और आदिवासी परिवारों और महिलाओं पर पड़ते हैं। ये sex ratio at birth को बिगाड़ सकते हैं, जैसा चीन की one child policy ने दिखाया। और कई दक्षिणी राज्य अब बढ़ती नहीं, बूढ़ी होती आबादी का सामना कर रहे हैं।",
+     "तीसरी sub heading, समर्थक क्या कहते हैं। कुछ राज्यों और districts में fertility अब भी ऊँची है। और उनका कहना है कि नेताओं को उदाहरण बनना चाहिए। साथ ही, छोटे परिवार का मतलब हर बच्चे की सेहत और पढ़ाई पर ज़्यादा ख़र्च हो सकता है।",
+     "Conclusion में कहिए कि persuasion, लड़कियों की पढ़ाई, अच्छी health care और community पर आधारित family planning, penalties से बेहतर तरीक़े से fertility घटाते हैं। Quality of care के indicators के साथ नियमित समीक्षा, programmes को rights पर आधारित रख सकती है। Policy को population control से population and development की ओर जाना चाहिए।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी बदलाव का trace और disincentives का आकलन, आईं या नहीं, TFR के आँकड़े, उन्नीस सौ बावन, Emergency, उन्नीस सौ चौरानवे और court की दो हज़ार तीन और दो हज़ार छब्बीस की राय जैसा evidence है या नहीं, debate के दोनों पक्ष हैं या नहीं, और conclusion rights पर आधारित है या नहीं।"
+   }
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "topic": "sukapaika",
+   "case": false,
+   "q": "How do embankments, canal head regulators and upstream dams alter the distributary channels of a river delta? Explain with examples from the Mahanadi delta.",
+   "decode": {
+    "directive": "Explain – show how they work, with examples",
+    "demands": [
+     "1. How these structures alter distributary channels",
+     "2. Examples from the Mahanadi delta"
+    ],
+    "limiters": "Delta landforms; human impact on rivers; hidden demand – can a blocked channel be revived",
+    "skeleton": "Intro: what distributaries do → Body: (a) how structures alter them (b) Mahanadi examples → Conclusion: revival"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Distributaries are channels that branch off a main river near its delta and carry water and silt to the sea. They spread floods, recharge groundwater and keep the delta fertile."
+    ],
+    [
+     "How human structures alter them",
+     "• Closing a channel's mouth to feed a canal or protect villages cuts off its water.\n• Upstream dams trap silt and reduce peak flows, so channels shrink.\n• Embankments confine floods to the main river and starve side channels.\n• A dead channel is then taken over by weeds, silt and farm encroachment."
+    ],
+    [
+     "Examples from the Mahanadi delta",
+     "• The Sukapaika, a 27.5-km branch of the Mahanadi in Cuttack district, had its mouth closed in 1952 for flood safety and a canal system.\n• The Hirakud Dam (1957) controlled floods, yet the closure stayed.\n• A people's campaign from 2019 and a 2022 green tribunal direction helped revive its flow after about seven decades."
+    ],
+    [
+     "Conclusion",
+     "Reviewing old closures, freeing channel mouths and letting rivers spread silt can restore delta health."
+    ]
+   ],
+   "check": [
+    "Both demands – the mechanism and the Mahanadi examples",
+    "Correct terms: distributary, silt, embankment",
+    "Sukapaika facts with years",
+    "Practical conclusion"
+   ],
+   "word_count": 160,
+   "narr": {
+    "q": "दूसरा question, GS paper एक से, दस marks का, एक सौ पचास words. How do embankments, canal head regulators and upstream dams alter the distributary channels of a river delta? Explain with examples from the Mahanadi delta.",
+    "decode": "इस question को decode करते हैं। Directive है explain, यानी examples के साथ दिखाना है कि ये structures कैसे काम करते हैं। दो demands हैं, पहली, embankments, canal head regulators और dams delta की distributaries को कैसे बदलते हैं, और दूसरी, महानदी delta से examples। Hidden demand है कि बंद channel फिर से ज़िंदा हो सकता है या नहीं।",
+    "a": [
+     "Introduction में कहिए कि distributaries वो channels हैं जो delta के पास मुख्य नदी से निकलकर पानी और silt समुद्र तक ले जाते हैं। ये बाढ़ को फैलाते हैं, groundwater recharge करते हैं और delta को उपजाऊ रखते हैं।",
+     "पहली sub heading, human structures इन्हें कैसे बदलते हैं। Canal को पानी देने या गाँवों को बचाने के लिए किसी channel का मुहाना बंद करने से उसका पानी कट जाता है। ऊपर बने dams silt रोकते हैं और peak flow घटाते हैं, तो channels सिकुड़ते हैं। Embankments बाढ़ को मुख्य नदी में बाँध देते हैं, और side channels सूख जाते हैं। फिर मरे हुए channel पर weeds, silt और खेतों का कब्ज़ा हो जाता है।",
+     "दूसरी sub heading, महानदी delta के examples। सुकपाइका, कटक district में महानदी की सत्ताईस point पाँच kilometre लंबी शाखा है, जिसका मुहाना उन्नीस सौ बावन में बाढ़ से बचाव और एक canal system के लिए बंद किया गया। उन्नीस सौ सत्तावन में हीराकुद dam ने बाढ़ को काबू किया, फिर भी मुहाना बंद रहा। दो हज़ार उन्नीस से लोगों के अभियान और दो हज़ार बाईस में green tribunal के निर्देश से, लगभग सात दशक बाद इसका बहाव लौटा।",
+     "Conclusion में कहिए कि पुराने closures की समीक्षा, channels के मुहाने खोलना और नदियों को silt फैलाने देना, delta की सेहत लौटा सकता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी mechanism और महानदी के examples, आईं या नहीं, distributary, silt और embankment जैसे terms सही हैं या नहीं, सुकपाइका के तथ्य सालों के साथ आए या नहीं, और conclusion practical है या नहीं।"
+   }
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "lords",
+   "case": false,
+   "q": "\"The worth of a second chamber lies less in how its members are chosen than in how well it scrutinises.\" In the light of this statement, examine the role of the Rajya Sabha in India's parliamentary democracy and suggest reforms to strengthen it.",
+   "decode": {
+    "directive": "Examine the role with evidence, then suggest reforms",
+    "demands": [
+     "1. The role of the Rajya Sabha – strengths and limits",
+     "2. Reforms to strengthen it"
+    ],
+    "limiters": "Parliament – structure and functioning; the statement sets the test: scrutiny over method of selection",
+    "skeleton": "Intro: bicameralism → Body: (a) role (b) limits (c) reforms → Conclusion: deliberation, not duplication"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "A second chamber gives laws a second look. Moves abroad to replace an appointed upper house with an indirectly elected one show that legitimacy matters, but an upper house earns its place by the quality of its scrutiny."
+    ],
+    [
+     "Role of the Rajya Sabha",
+     "• Council of States: represents states and Union territories with legislatures – the federal voice.\n• Revising chamber: equal power with the Lok Sabha on ordinary bills and constitutional amendments.\n• Continuity: a permanent house, one-third of members retiring every two years.\n• Expertise: 12 members nominated by the President under Article 80 for literature, science, art and social service.\n• Special powers: Articles 249 and 312."
+    ],
+    [
+     "Limits seen in practice",
+     "• Only 14 days and recommendatory power on Money Bills; ordinary bills sent as Money Bills escape its scrutiny.\n• Party lines often decide votes.\n• Since the domicile rule was dropped in 2003, members need not live in the state they represent, which weakens the federal voice.\n• Many bills passed without reference to committees.\n• Frequent disruptions and fewer sitting days."
+    ],
+    [
+     "Reforms",
+     "• Clear, reviewable tests for certifying Money Bills.\n• Routine referral of bills to standing or select committees.\n• A fixed minimum of sitting days.\n• Nominations that truly reflect distinguished achievement.\n• Time for state-specific debates on Centre-State matters.\n• Fair time for the Opposition and for private members' business."
+    ],
+    [
+     "Conclusion",
+     "The Rajya Sabha should deliberate, not duplicate. Strong committees, respect for its jurisdiction and real federal debate will make it a chamber of second thought."
+    ]
+   ],
+   "check": [
+    "Both demands – role examined and reforms suggested",
+    "Evidence: Articles 80, 249, 312; Money Bill limit; permanence",
+    "The statement used as the test",
+    "Balanced conclusion"
+   ],
+   "word_count": 239,
+   "narr": {
+    "q": "तीसरा question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. \"The worth of a second chamber lies less in how its members are chosen than in how well it scrutinises.\" In the light of this statement, examine the role of the Rajya Sabha in India's parliamentary democracy and suggest reforms to strengthen it.",
+    "decode": "इस question को decode करते हैं। ये statement वाला question है, और directive है examine, यानी evidence के साथ राज्यसभा की भूमिका परखनी है, और फिर reforms suggest करने हैं। दो demands हैं। Statement ख़ुद test देता है, यानी members कैसे चुने जाते हैं से ज़्यादा, scrutiny कितनी अच्छी है।",
+    "a": [
+     "Introduction में कहिए कि second chamber, क़ानूनों को दूसरी बार देखता है। विदेश में appointed upper house की जगह indirectly elected house लाने के क़दम दिखाते हैं कि legitimacy ज़रूरी है, लेकिन upper house अपनी जगह scrutiny की quality से कमाता है।",
+     "पहली sub heading, राज्यसभा की भूमिका। Council of States के रूप में ये राज्यों और legislature वाले Union territories का प्रतिनिधित्व करती है, यानी federal आवाज़। Revising chamber के रूप में ordinary bills और constitutional amendments पर इसकी ताक़त लोकसभा के बराबर है। ये permanent house है, हर दो साल में एक तिहाई members retire होते हैं। Article अस्सी के तहत President साहित्य, विज्ञान, कला और समाज सेवा के लिए बारह members nominate करते हैं। और Article दो सौ उनचास और तीन सौ बारह इसे खास ताक़त देते हैं।",
+     "दूसरी sub heading, व्यवहार में सीमाएँ। Money Bills पर सिर्फ़ चौदह दिन और सिफ़ारिश का अधिकार, और Money Bill बनाकर भेजे गए ordinary bills इसकी जाँच से बच जाते हैं। Votes अक्सर party lines से तय होते हैं। दो हज़ार तीन में domicile का नियम हटने के बाद members को उस राज्य में रहना ज़रूरी नहीं जिसका वो प्रतिनिधित्व करते हैं, इससे federal आवाज़ कमज़ोर होती है। कई bills committees को भेजे बिना pass होते हैं। और बार बार के disruptions और कम sitting days।",
+     "तीसरी sub heading, reforms। Money Bill certify करने के साफ़ और review हो सकने वाले tests। Bills को standing या select committees को नियम से भेजना। Sitting days की एक तय न्यूनतम संख्या। ऐसे nominations जो सचमुच विशिष्ट उपलब्धि दिखाएँ। Centre State मामलों पर राज्यों से जुड़ी बहस का समय। और Opposition और private members के business को उचित समय।",
+     "Conclusion में कहिए कि राज्यसभा को deliberate करना चाहिए, duplicate नहीं। मज़बूत committees, इसके jurisdiction का सम्मान और असली federal बहस, इसे second thought का chamber बनाएँगे।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, भूमिका की जाँच और reforms, आईं या नहीं, Article अस्सी, दो सौ उनचास, तीन सौ बारह, Money Bill की सीमा और permanence जैसा evidence है या नहीं, statement को test की तरह इस्तेमाल किया या नहीं, और conclusion balanced है या नहीं।"
+   }
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "sessions",
+   "case": false,
+   "q": "The Constitution fixes the longest gap between two sessions of Parliament but not the number of days it must sit. Examine how falling sittings affect executive accountability, and suggest remedies.",
+   "decode": {
+    "directive": "Examine the effects, then suggest remedies",
+    "demands": [
+     "1. How fewer sittings weaken executive accountability",
+     "2. Remedies"
+    ],
+    "limiters": "Parliament – functioning and conduct of business; hidden demand – is a constitutional minimum needed",
+    "skeleton": "Intro: Article 85 → Body: (a) effects on accountability (b) remedies → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Article 85 lets the President, on the advice of the Union Council of Ministers, summon each House, and requires that six months must not pass between two sessions. There is no minimum number of sitting days; the Winter Session of 2026 has only seven sittings in ten days."
+    ],
+    [
+     "Effects on accountability",
+     "• Less Question Hour and fewer debates to hold ministers to account.\n• Bills passed in haste, with little committee scrutiny.\n• Budgets of ministries approved without discussion.\n• Ordinances fill the gaps between sessions.\n• Since the government decides when Parliament meets, the executive controls the forum meant to check it."
+    ],
+    [
+     "Remedies",
+     "• A legal minimum of sitting days; the National Commission to Review the Working of the Constitution (2002) suggested 120 for the Lok Sabha and 100 for the Rajya Sabha.\n• An annual calendar fixed in advance.\n• Compulsory committee scrutiny of bills."
+    ],
+    [
+     "Conclusion",
+     "More and better sittings keep the executive answerable to the people's representatives."
+    ]
+   ],
+   "check": [
+    "Both demands – effects and remedies",
+    "Evidence: Article 85, six-month rule, the 2002 commission's figures",
+    "Link of sittings to accountability shown",
+    "Crisp conclusion"
+   ],
+   "word_count": 153,
+   "narr": {
+    "q": "चौथा question, GS paper दो से, दस marks का, एक सौ पचास words. The Constitution fixes the longest gap between two sessions of Parliament but not the number of days it must sit. Examine how falling sittings affect executive accountability, and suggest remedies.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी evidence के साथ दिखाना है कि कम sittings से executive accountability पर क्या असर पड़ता है, और फिर remedies suggest करनी हैं। दो demands हैं। Hidden demand है कि क्या एक constitutional minimum चाहिए।",
+    "a": [
+     "Introduction में कहिए कि Article पचासी के तहत President, Union Council of Ministers की सलाह पर, हर House को summon करते हैं, और दो sessions के बीच छह महीने नहीं बीतने चाहिए। Sitting days की कोई न्यूनतम संख्या नहीं है, दो हज़ार छब्बीस के Winter Session में दस दिनों में सिर्फ़ सात sittings हैं।",
+     "पहली sub heading, accountability पर असर। Ministers से सवाल पूछने के लिए Question Hour कम, और बहस भी कम। Bills जल्दबाज़ी में, बहुत कम committee जाँच के साथ pass होते हैं। Ministries के budgets बिना चर्चा के मंज़ूर होते हैं। Sessions के बीच की ख़ाली जगह ordinances भरते हैं। और क्योंकि Parliament कब बैठेगी, ये सरकार तय करती है, तो executive उसी मंच को control करता है जो उसकी जाँच के लिए बना है।",
+     "दूसरी sub heading, remedies। Sitting days की एक क़ानूनी न्यूनतम सीमा, दो हज़ार दो में National Commission to Review the Working of the Constitution ने लोकसभा के लिए एक सौ बीस और राज्यसभा के लिए सौ दिन सुझाए थे। पहले से तय एक सालाना calendar। और bills की committee जाँच अनिवार्य हो।",
+     "Conclusion में कहिए कि ज़्यादा और बेहतर sittings, executive को जनता के प्रतिनिधियों के प्रति जवाबदेह रखती हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, असर और remedies, आईं या नहीं, Article पचासी, छह महीने का नियम और दो हज़ार दो के commission के आँकड़े जैसा evidence है या नहीं, sittings और accountability का link दिखा या नहीं, और conclusion crisp है या नहीं।"
+   }
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "vbgramg",
+   "case": false,
+   "q": "A legal guarantee of work is only as strong as the work actually given on demand. Examine the gaps between entitlement and delivery in India's rural employment guarantee, and suggest measures.",
+   "decode": {
+    "directive": "Examine the gaps with evidence, then suggest measures",
+    "demands": [
+     "1. Gaps between entitlement and delivery",
+     "2. Measures"
+    ],
+    "limiters": "Welfare schemes for vulnerable sections and their performance; hidden demand – who bears the cost of the gap",
+    "skeleton": "Intro: the guarantee → Body: (a) gaps (b) measures → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The rural employment law of 2025, in force since 1 July 2026 in place of the 2005 Act, promises 125 days of unskilled wage work a year to every rural household, within 15 days of asking."
+    ],
+    [
+     "Gaps between entitlement and delivery",
+     "• A civil-society report finds an average of only about 25 days of work so far.\n• Work that is not registered as a demand never shows as a gap, so unemployment allowance is rarely paid.\n• Normative state allocations, with states bearing any excess and 40% of the cost in most states, can make states ration work.\n• Delayed wages despite the 15-day rule.\n• Face authentication and digital attendance can exclude genuine workers."
+    ],
+    [
+     "Measures",
+     "• Record every demand with a dated receipt.\n• Pay the allowance and compensation for delay automatically.\n• Release funds on demand, not on a fixed ceiling.\n• Keep offline options and hold the half-yearly social audits."
+    ],
+    [
+     "Conclusion",
+     "A right on paper becomes real only when work and wages arrive on time."
+    ]
+   ],
+   "check": [
+    "Both demands – gaps and measures",
+    "Evidence: 125 days, 15-day rule, 25-day average, funding share",
+    "Demand-side view shown",
+    "Crisp conclusion"
+   ],
+   "word_count": 161,
+   "narr": {
+    "q": "पाँचवाँ question, GS paper दो से, दस marks का, एक सौ पचास words. A legal guarantee of work is only as strong as the work actually given on demand. Examine the gaps between entitlement and delivery in India's rural employment guarantee, and suggest measures.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी evidence के साथ entitlement और delivery के बीच के gaps दिखाने हैं, और फिर measures suggest करने हैं। दो demands हैं। Hidden demand है कि इस gap की क़ीमत कौन चुकाता है।",
+    "a": [
+     "Introduction में कहिए कि दो हज़ार पच्चीस का rural employment law, दो हज़ार पाँच के Act की जगह, एक July दो हज़ार छब्बीस से लागू है, और हर ग्रामीण परिवार को साल में एक सौ पच्चीस दिन का unskilled wage work, माँगने के पंद्रह दिन के अंदर देने का वादा करता है।",
+     "पहली sub heading, entitlement और delivery के gaps। एक civil society report के मुताबिक़ अब तक औसतन सिर्फ़ लगभग पच्चीस दिन का काम मिला है। जो माँग register ही नहीं होती, वो gap के रूप में दिखती ही नहीं, इसलिए unemployment allowance शायद ही मिलता है। राज्यों को normative allocation मिलता है, और ज़्यादा ख़र्च राज्य उठाते हैं, ज़्यादातर राज्यों में लागत का चालीस percent भी, तो राज्य काम कम दे सकते हैं। पंद्रह दिन के नियम के बावजूद wages में देरी। और face authentication और digital attendance असली workers को बाहर कर सकती है।",
+     "दूसरी sub heading, measures। हर माँग की तारीख़ वाली receipt के साथ entry हो। Allowance और देरी का मुआवज़ा अपने आप दिया जाए। Funds माँग पर जारी हों, तय ceiling पर नहीं। Offline options रहें, और हर छह महीने के social audits हों।",
+     "Conclusion में कहिए कि काग़ज़ पर लिखा हक़ तभी असली बनता है, जब काम और मज़दूरी समय पर पहुँचें।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, gaps और measures, आईं या नहीं, एक सौ पच्चीस दिन, पंद्रह दिन का नियम, पच्चीस दिन का औसत और funding का हिस्सा जैसा evidence है या नहीं, माँग की तरफ़ से देखा गया या नहीं, और conclusion crisp है या नहीं।"
+   }
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "rwh",
+   "case": false,
+   "q": "Despite millions of water-harvesting structures built under national schemes, a modest monsoon shortfall still pushes many districts into drought. Critically examine the reasons, and suggest how rainwater harvesting can make Indian agriculture drought-proof.",
+   "decode": {
+    "directive": "Critically examine the reasons, then suggest measures",
+    "demands": [
+     "1. Why drought still follows a modest shortfall",
+     "2. How rainwater harvesting can drought-proof farming"
+    ],
+    "limiters": "Irrigation and water conservation; India; hidden demand – is it a rain problem or a storage problem",
+    "skeleton": "Intro: rain-rich but storage-poor → Body: (a) reasons (b) measures → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "India receives about 120 cm of rain and snow a year, more than the world average of about 100 cm, but over 75% of it falls in June–September. A 13% deficit this monsoon still led six states to declare districts drought-hit and cut kharif food-grain output by nearly 7 million tonnes."
+    ],
+    [
+     "Reasons",
+     "• Storage gap: too few reservoirs and recharge structures, so much of the monsoon runs off to the sea.\n• Poor design and upkeep: over 16.6 million conservation and recharge structures are reported under national schemes, but many check dams, ponds and recharge pits silt up or fail.\n• Centre-State gap: water and land are State subjects, while the money comes largely from the Centre.\n• Complacency: good monsoons since 2015 slowed conservation; this year's 13% deficit is milder than the 14% of 2015 and over 19% of 1987 and 2002, yet the harm was large.\n• El Niño years weaken the monsoon further."
+    ],
+    [
+     "Measures",
+     "• In-situ harvesting – farm ponds, field embankments, contour trenches – the principle of keeping a field's water in the field and a village's water in the village.\n• Watershed plans that link rainfall, recharge and cropping.\n• Revive tanks, ponds and step-wells; use the rural employment programme for upkeep, not just new assets.\n• Micro-irrigation and drought-tolerant crops.\n• Joint Centre-State monitoring with geo-tagged audits."
+    ],
+    [
+     "Conclusion",
+     "India's droughts are as much a failure to store rain as a shortage of it. Steady conservation in good years and bad is the cheapest insurance."
+    ]
+   ],
+   "check": [
+    "Both demands – reasons examined critically and measures suggested",
+    "Evidence: 120 cm, 75%, 13% deficit, 16.6 million structures, past droughts",
+    "Storage versus rainfall framing",
+    "Practical conclusion"
+   ],
+   "word_count": 241,
+   "narr": {
+    "q": "छठा question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. Despite millions of water-harvesting structures built under national schemes, a modest monsoon shortfall still pushes many districts into drought. Critically examine the reasons, and suggest how rainwater harvesting can make Indian agriculture drought-proof.",
+    "decode": "इस question को decode करते हैं। Directive है critically examine, यानी reasons को परखना है, दोनों पहलू देखकर, और फिर बताना है कि rainwater harvesting खेती को drought proof कैसे बना सकता है। दो demands हैं। Hidden demand है, ये बारिश की समस्या है या storage की।",
+    "a": [
+     "Introduction में कहिए कि भारत में साल में लगभग एक सौ बीस centimetre बारिश और बर्फ़ गिरती है, जो दुनिया के औसत, लगभग सौ centimetre से ज़्यादा है, लेकिन इसका पचहत्तर percent से ज़्यादा June से September में गिरता है। इस monsoon में तेरह percent की कमी से ही छह राज्यों ने districts को सूखाग्रस्त घोषित किया, और kharif का अनाज लगभग सात million tonne घटा।",
+     "पहली sub heading, reasons। Storage की कमी, यानी reservoirs और recharge structures कम हैं, तो monsoon का बहुत सा पानी बहकर समुद्र में चला जाता है। ख़राब design और रखरखाव, national schemes में सोलह point छह million से ज़्यादा conservation और recharge structures बताए गए हैं, लेकिन कई check dams, तालाब और recharge pits silt से भर जाते हैं या काम नहीं करते। Centre State का अंतर, पानी और ज़मीन State subjects हैं, जबकि पैसा ज़्यादातर Centre से आता है। लापरवाही, दो हज़ार पंद्रह के बाद अच्छे monsoons से conservation धीमा पड़ा, इस साल की तेरह percent की कमी, दो हज़ार पंद्रह की चौदह percent और उन्नीस सौ सत्तासी और दो हज़ार दो की उन्नीस percent से ज़्यादा की कमी से हल्की है, फिर भी नुक़सान बड़ा हुआ। और El Niño वाले साल monsoon को और कमज़ोर करते हैं।",
+     "दूसरी sub heading, measures। In situ harvesting, यानी farm ponds, खेत की मेड़ें और contour trenches, खेत का पानी खेत में और गाँव का पानी गाँव में रखने का सिद्धांत। ऐसे watershed plans जो बारिश, recharge और फ़सल को जोड़ें। तालाब, पोखर और बावड़ियाँ ज़िंदा करें, और rural employment programme से सिर्फ़ नए assets नहीं, रखरखाव भी करें। Micro irrigation और सूखा सहने वाली फ़सलें। और geo tagged audits के साथ Centre और State की साझा निगरानी।",
+     "Conclusion में कहिए कि भारत के सूखे, बारिश की कमी जितने ही, बारिश को सहेज न पाने की नाकामी हैं। अच्छे और बुरे, दोनों सालों में लगातार conservation सबसे सस्ता बीमा है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, reasons की critical जाँच और measures, आईं या नहीं, एक सौ बीस centimetre, पचहत्तर percent, तेरह percent की कमी, सोलह point छह million structures और पुराने सूखे जैसा evidence है या नहीं, storage बनाम बारिश का framing है या नहीं, और conclusion practical है या नहीं।"
+   }
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "exports",
+   "case": false,
+   "q": "India signed several free trade agreements after 2024 and recorded its highest-ever exports in 2025-26, yet its export share of GDP remains below the global average. Analyse why India's constraint lies more in the number and capacity of its exporters than in market access, and suggest measures.",
+   "decode": {
+    "directive": "Analyse the reasons, then suggest measures",
+    "demands": [
+     "1. Why the constraint is exporters, not market access",
+     "2. Measures"
+    ],
+    "limiters": "Indian economy – growth, trade, industrial policy; hidden demand – what trade agreements cannot do by themselves",
+    "skeleton": "Intro: record exports, low share → Body: (a) why exporters are the constraint (b) measures → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "India's exports reached a record US$ 863.1 billion in 2025-26 – US$ 441.8 billion of goods and US$ 421.3 billion of services. New agreements with the EU, the UK, Oman and New Zealand cut tariffs, yet exports are about 20% of GDP against a global average of about 30%."
+    ],
+    [
+     "Why exporters are the constraint",
+     "• Thin manufacturing base: manufacturing is only 15–16% of GDP, against about 40% in China for four decades, so there is little surplus to sell abroad.\n• Few firms export: most manufacturers serve the large home market and never cross the border.\n• Quality gaps: products often miss international standards, so lower tariffs do not bring orders.\n• Weak links to global value chains: policy has focused on tariff cuts more than deep integration.\n• High costs of credit, land and logistics compared with rivals.\n• Agreements lower barriers both ways; India runs trade deficits with most partners."
+    ],
+    [
+     "Measures",
+     "• Raise manufacturing investment through cheaper finance and ready industrial land.\n• Help firms export: market information, export credit and support to meet quality standards.\n• Build scale through clusters and vertical integration to cut costs.\n• Join global value chains in electronics, chemicals and textiles.\n• Cut delays at ports and customs so that small firms can meet export deadlines.\n• Encourage competition rather than protection."
+    ],
+    [
+     "Conclusion",
+     "Trade agreements open doors, but only competitive firms walk through them. The focus must shift from signing deals to building exporters."
+    ]
+   ],
+   "check": [
+    "Both demands – analysis and measures",
+    "Evidence: US$ 863.1 billion, 20% versus 30%, 15–16% versus 40%",
+    "Agreements' limits shown",
+    "Forward-looking conclusion"
+   ],
+   "word_count": 231,
+   "narr": {
+    "q": "सातवाँ question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. India signed several free trade agreements after 2024 and recorded its highest-ever exports in 2025-26, yet its export share of GDP remains below the global average. Analyse why India's constraint lies more in the number and capacity of its exporters than in market access, and suggest measures.",
+    "decode": "इस question को decode करते हैं। Directive है analyse, यानी हिस्सों में तोड़कर कारण दिखाने हैं कि रुकावट market access से ज़्यादा exporters की संख्या और क्षमता में क्यों है, और फिर measures suggest करने हैं। दो demands हैं। Hidden demand है कि trade agreements अकेले क्या नहीं कर सकते।",
+    "a": [
+     "Introduction में कहिए कि दो हज़ार पच्चीस छब्बीस में भारत के exports रिकॉर्ड आठ सौ तिरसठ point एक billion dollar पहुँचे, चार सौ इकतालीस point आठ billion dollar का सामान और चार सौ इक्कीस point तीन billion dollar की services। EU, UK, Oman और New Zealand के साथ नए agreements ने tariffs घटाए, फिर भी exports GDP के लगभग बीस percent हैं, जबकि दुनिया का औसत लगभग तीस percent है।",
+     "पहली sub heading, exporters रुकावट क्यों हैं। Manufacturing का आधार पतला है, ये GDP का सिर्फ़ पंद्रह से सोलह percent है, जबकि चीन में चार दशकों से लगभग चालीस percent, तो बाहर बेचने के लिए ज़्यादा माल नहीं बचता। कम firms export करती हैं, ज़्यादातर manufacturers बड़े घरेलू market में ही बेचते हैं। Quality की कमी, products अक्सर international standards पर खरे नहीं उतरते, तो कम tariffs से भी orders नहीं आते। Global value chains से कमज़ोर जुड़ाव, policy का ध्यान गहरे integration से ज़्यादा tariff घटाने पर रहा। Credit, ज़मीन और logistics की लागत rivals से ज़्यादा है। और agreements दोनों तरफ़ रुकावटें घटाते हैं, भारत ज़्यादातर partners के साथ trade deficit में है।",
+     "दूसरी sub heading, measures। सस्ते finance और तैयार industrial ज़मीन से manufacturing investment बढ़ाएँ। Firms को export में मदद, यानी market की जानकारी, export credit और quality standards पूरे करने में support। Clusters और vertical integration से scale बनाकर लागत घटाएँ। Electronics, chemicals और textiles में global value chains से जुड़ें। Ports और customs पर देरी घटाएँ, ताकि छोटी firms export की deadlines पूरी कर सकें। और protection की जगह competition को बढ़ावा दें।",
+     "Conclusion में कहिए कि trade agreements दरवाज़े खोलते हैं, लेकिन उनसे होकर सिर्फ़ competitive firms ही निकलती हैं। ध्यान deals पर दस्तख़त से हटकर exporters बनाने पर होना चाहिए।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, analysis और measures, आईं या नहीं, आठ सौ तिरसठ point एक billion dollar, बीस बनाम तीस percent और पंद्रह सोलह बनाम चालीस percent जैसा evidence है या नहीं, agreements की सीमाएँ दिखीं या नहीं, और conclusion आगे की सोच वाला है या नहीं।"
+   }
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "drones",
+   "case": false,
+   "q": "Cheap drones have lowered the cost of asymmetric attacks across borders. Examine the security challenges they pose to India and evaluate the adequacy of India's counter-drone framework.",
+   "decode": {
+    "directive": "Examine the challenges, then evaluate the framework",
+    "demands": [
+     "1. Security challenges from drones",
+     "2. How adequate India's counter-drone framework is"
+    ],
+    "limiters": "Internal security – challenges in border areas, role of technology; hidden demand – dual use",
+    "skeleton": "Intro: asymmetric warfare → Body: (a) challenges (b) framework – strengths and gaps → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Asymmetric warfare lets a weaker actor hurt a stronger one by cheap, unconventional means. The wars in Nagorno-Karabakh and Ukraine showed how small drones change the balance."
+    ],
+    [
+     "Security challenges",
+     "• Cross-border drops of weapons and narcotics, linking crime with terror.\n• Threats to bases, ports, power plants and crowds.\n• A cheap drone can force costly defences.\n• Many agencies – army, central and state police, civil aviation – share the airspace.\n• Dual use: the same machines serve farms and logistics."
+    ],
+    [
+     "Is the framework adequate?",
+     "• Strengths: Drone Rules 2021 and the Digital Sky platform for civilian flying; iDEX for start-ups; a National Military Drone Technology Hub at IIT Kanpur (December 2026, ₹500 crore); the PRAHAAR counter-terror policy (2026).\n• Gaps: imported components, few trained operators, slow rules and patchy inter-agency coordination."
+    ],
+    [
+     "Conclusion",
+     "A layered, indigenous and well-coordinated counter-drone shield is now a core part of internal security."
+    ]
+   ],
+   "check": [
+    "Both demands – challenges and evaluation",
+    "Evidence: Drone Rules 2021, Digital Sky, iDEX, the hub at IIT Kanpur, PRAHAAR",
+    "Strengths and gaps both shown",
+    "Crisp conclusion"
+   ],
+   "word_count": 141,
+   "narr": {
+    "q": "आठवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. Cheap drones have lowered the cost of asymmetric attacks across borders. Examine the security challenges they pose to India and evaluate the adequacy of India's counter-drone framework.",
+    "decode": "इस question को decode करते हैं। पहले examine करना है कि drones भारत की सुरक्षा के लिए क्या चुनौतियाँ खड़ी करते हैं, फिर evaluate करना है कि भारत का counter drone framework कितना काफ़ी है। दो demands हैं। Hidden demand है dual use।",
+    "a": [
+     "Introduction में कहिए कि asymmetric warfare में कमज़ोर पक्ष सस्ते और ग़ैर पारंपरिक तरीक़ों से ताक़तवर पक्ष को चोट पहुँचाता है। Nagorno Karabakh और Ukraine की लड़ाइयों ने दिखाया कि छोटे drones संतुलन कैसे बदलते हैं।",
+     "पहली sub heading, सुरक्षा की चुनौतियाँ। सीमा पार से हथियार और drugs गिराना, जो crime और terror को जोड़ता है। Military bases, ports, power plants और भीड़ पर ख़तरा। एक सस्ता drone महँगी defence के लिए मजबूर करता है। Army, central और state police और civil aviation जैसी कई agencies एक ही airspace साझा करती हैं। और dual use, यानी वही machines खेती और logistics में भी काम आती हैं।",
+     "दूसरी sub heading, framework कितना काफ़ी है। ताक़त ये है, civilian उड़ान के लिए Drone Rules दो हज़ार इक्कीस और Digital Sky platform, start ups के लिए iDEX, IIT कानपुर में December दो हज़ार छब्बीस में पाँच सौ crore rupee से बना National Military Drone Technology Hub, और दो हज़ार छब्बीस की PRAHAAR counter terror policy। कमियाँ ये हैं, imported components, कम trained operators, धीमे नियम और agencies के बीच अधूरा तालमेल।",
+     "Conclusion में कहिए कि एक layered, स्वदेशी और अच्छे तालमेल वाला counter drone कवच, अब internal security का बुनियादी हिस्सा है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, चुनौतियाँ और evaluation, आईं या नहीं, Drone Rules दो हज़ार इक्कीस, Digital Sky, iDEX, IIT कानपुर का hub और PRAHAAR जैसा evidence है या नहीं, ताक़त और कमियाँ दोनों दिखीं या नहीं, और conclusion crisp है या नहीं।"
+   }
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "topic": "ethics",
+   "case": false,
+   "q": "\"Consent cannot make an unproven treatment ethical.\" Explain this statement with reference to the duty of care owed to vulnerable patients and their families.",
+   "decode": {
+    "directive": "Explain the statement with reasons and examples",
+    "demands": [
+     "1. Why consent alone does not make an unproven treatment ethical",
+     "2. The duty of care towards vulnerable patients"
+    ],
+    "limiters": "Medical ethics; autonomy versus non-maleficence; hidden demand – hope can be exploited",
+    "skeleton": "Intro: informed consent → Body: (a) limits of consent (b) duty of care → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Informed consent means a free choice made with full knowledge of the benefits, risks and alternatives. It respects autonomy, but it presumes that what is offered is safe and of proven value."
+    ],
+    [
+     "Why consent is not enough",
+     "• Consent cannot be truly informed when the evidence of benefit does not exist.\n• Desperate parents of children with autism may agree out of hope, not understanding – hope then becomes a source of profit.\n• Do no harm (non-maleficence) and justice limit what can be offered, whatever the patient agrees to.\n• In January 2026 the Supreme Court barred the routine or commercial use of unproven stem cell therapy for autism outside approved trials, holding that consent cannot justify it."
+    ],
+    [
+     "Duty of care",
+     "• Offer only treatment backed by evidence; test new ones in regulated trials.\n• Explain honestly what is not known.\n• Protect records and ensure follow-up."
+    ],
+    [
+     "Conclusion",
+     "Respect for a patient's choice and the duty to protect go together – integrity and compassion mean refusing to sell what science has not proved."
+    ]
+   ],
+   "check": [
+    "Both demands – limits of consent and duty of care",
+    "Values: autonomy, non-maleficence, justice, integrity",
+    "Example of the 2026 ruling",
+    "Value-based conclusion"
+   ],
+   "word_count": 166,
+   "narr": {
+    "q": "नौवाँ question, GS paper चार से, दस marks का, एक सौ पचास words. \"Consent cannot make an unproven treatment ethical.\" Explain this statement with reference to the duty of care owed to vulnerable patients and their families.",
+    "decode": "इस question को decode करते हैं। ये statement वाला question है, और directive है explain, यानी कारणों और examples के साथ समझाना है। दो demands हैं, पहली, सिर्फ़ consent से कोई unproven treatment ethical क्यों नहीं बनता, और दूसरी, कमज़ोर patients और उनके परिवारों के प्रति duty of care। Hidden demand है कि उम्मीद का भी शोषण हो सकता है।",
+    "a": [
+     "Introduction में कहिए कि informed consent का मतलब है फ़ायदे, ख़तरे और विकल्प पूरी तरह जानकर किया गया आज़ाद फ़ैसला। ये autonomy का सम्मान करता है, लेकिन ये मानकर चलता है कि जो दिया जा रहा है, वो सुरक्षित और साबित है।",
+     "पहली sub heading, consent काफ़ी क्यों नहीं। जब फ़ायदे का evidence ही नहीं, तो consent सच में informed नहीं हो सकता। Autism वाले बच्चों के परेशान माता पिता समझकर नहीं, उम्मीद में हाँ कह देते हैं, और तब उम्मीद मुनाफ़े का ज़रिया बन जाती है। नुक़सान न पहुँचाने का सिद्धांत, यानी non maleficence, और justice तय करते हैं कि क्या offer किया जा सकता है, patient चाहे जो माने। January दो हज़ार छब्बीस में Supreme Court ने approved trials के बाहर, autism के लिए unproven stem cell therapy के routine या commercial इस्तेमाल पर रोक लगाई, और कहा कि consent इसे सही नहीं ठहरा सकता।",
+     "दूसरी sub heading, duty of care। सिर्फ़ evidence वाला इलाज दीजिए, नए इलाज regulated trials में परखिए। जो पता नहीं, वो ईमानदारी से बताइए। Records सुरक्षित रखिए और follow up पक्का कीजिए।",
+     "Conclusion में कहिए कि patient की choice का सम्मान और उसकी हिफ़ाज़त का फ़र्ज़, साथ साथ चलते हैं। Integrity और compassion का मतलब है, जो विज्ञान ने साबित नहीं किया, उसे बेचने से इनकार करना।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, consent की सीमाएँ और duty of care, आईं या नहीं, autonomy, non maleficence, justice और integrity जैसी values हैं या नहीं, दो हज़ार छब्बीस के फ़ैसले का example है या नहीं, और conclusion values पर आधारित है या नहीं।"
+   }
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "topic": "ethics_case",
+   "case": true,
+   "q": "You head the authority restoring a large coastal lagoon whose water spread and fish catch have been falling for years. Thousands of traditional fishing families depend on it, and the migratory birds that winter there are declining. A new restoration plan includes dredging silted channels and removing illegal prawn enclosures that block fish movement. Most enclosures belong to traders from outside who are linked to influential people; a few belong to poor local fishers who borrowed to build them. Fishing cooperatives urge you to act at once before the breeding season. The traders threaten protests and court cases, and a senior official suggests waiting until after the coming local elections. Delay would waste the dredging season and the funds already released.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate the options available to you and suggest the course of action you should take, with reasons.",
+   "decode": {
+    "directive": "Case study – (a) issues and stakeholders, (b) options and a reasoned course of action",
+    "demands": [
+     "(a) Ethical issues and stakeholders",
+     "(b) Options with merits and demerits, and the chosen course"
+    ],
+    "limiters": "Your role as head of the restoration authority; the breeding and dredging season; pressure to delay before elections",
+    "skeleton": "Dilemma → (a) issues + stakeholders → options → chosen course → long-term measures → values"
+   },
+   "answer": [
+    [
+     "The dilemma",
+     "The lagoon and the livelihoods of traditional fishers need action now, but removing the enclosures will hurt some poor fishers and invite pressure, while delay serves powerful interests."
+    ],
+    [
+     "(a) Ethical issues and stakeholders",
+     "• Rule of law and environmental stewardship versus political convenience.\n• Integrity and impartiality versus pressure from the influential and a senior's advice.\n• Justice for traditional fishers versus hardship to poor enclosure owners.\n• Duty to use public funds well.\n• Stakeholders: traditional fishers and cooperatives, poor enclosure owners, traders, the senior official, local leaders, tourism workers, future generations and the lagoon's wildlife."
+    ],
+    [
+     "Options",
+     "• Wait until after the elections: avoids conflict, but loses the season, wastes funds and rewards illegality.\n• Remove every enclosure at once by force: lawful, but harsh on the poor fishers and may provoke unrest.\n• Act now in phases with fairness: lawful and humane, though harder to manage."
+    ],
+    [
+     "Course of action",
+     "• Serve notices under the law and remove the large traders' enclosures first, with police support and video records.\n• Give poor local fishers time, help them dismantle and link them to cooperatives, credit and alternative work.\n• Hold open meetings with fishers and record the senior's advice in writing.\n• Start dredging on schedule and publish progress."
+    ],
+    [
+     "Long-term measures and values",
+     "• Community co-management, regular mapping by satellite and fair fishing rights.\n• A grievance cell and a time-bound support plan for any fisher who loses income.\n• Values: integrity, courage, impartiality, compassion and stewardship."
+    ]
+   ],
+   "check": [
+    "Both parts (a) and (b) answered",
+    "All stakeholders named",
+    "Options with merits and demerits",
+    "A lawful, humane and practical course of action with values"
+   ],
+   "word_count": 234,
+   "narr": {
+    "q": "दसवाँ question, GS paper चार से, case study, बीस marks का, दो सौ पचास words. You head the authority restoring a large coastal lagoon whose water spread and fish catch have been falling for years. Thousands of traditional fishing families depend on it, and the migratory birds that winter there are declining. A new restoration plan includes dredging silted channels and removing illegal prawn enclosures that block fish movement. Most enclosures belong to traders from outside who are linked to influential people; a few belong to poor local fishers who borrowed to build them. Fishing cooperatives urge you to act at once before the breeding season. The traders threaten protests and court cases, and a senior official suggests waiting until after the coming local elections. Delay would waste the dredging season and the funds already released.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate the options available to you and suggest the course of action you should take, with reasons.",
+    "decode": "इस case को decode करते हैं। ये case study है, यानी part a में ethical issues और stakeholders, और part b में options तौलकर reasons के साथ course of action देना है। Limiters हैं, restoration authority के head के रूप में आपकी भूमिका, breeding और dredging का season, और elections से पहले टालने का दबाव।",
+    "a": [
+     "पहले dilemma एक line में लिखिए। Lagoon और पारंपरिक मछुआरों की रोज़ी के लिए अभी action चाहिए, लेकिन enclosures हटाने से कुछ ग़रीब मछुआरों को नुक़सान होगा और दबाव आएगा, जबकि देरी ताक़तवर हितों को फ़ायदा देती है।",
+     "Part a में ethical issues लिखिए। Rule of law और पर्यावरण की stewardship बनाम political सुविधा। Integrity और impartiality बनाम रसूख़दारों का दबाव और senior की सलाह। पारंपरिक मछुआरों के लिए justice बनाम ग़रीब enclosure मालिकों की तकलीफ़। और public funds के सही इस्तेमाल का फ़र्ज़। फिर stakeholders, यानी पारंपरिक मछुआरे और cooperatives, ग़रीब enclosure मालिक, traders, senior official, local नेता, tourism से जुड़े लोग, आने वाली पीढ़ियाँ और lagoon के जीव।",
+     "अब options। पहला, elections तक रुकना, टकराव टलता है, लेकिन season और funds बर्बाद होते हैं और ग़ैरक़ानूनी काम को इनाम मिलता है। दूसरा, हर enclosure एक साथ ताक़त से हटाना, lawful है, लेकिन ग़रीब मछुआरों पर कठोर है और अशांति भड़का सकता है। तीसरा, fairness के साथ चरणों में अभी action, ये lawful और humane है, भले सँभालना मुश्किल हो।",
+     "Course of action। क़ानून के तहत notices दीजिए, और पहले बड़े traders के enclosures police की मदद और video record के साथ हटाइए। ग़रीब local मछुआरों को समय दीजिए, उन्हें हटाने में मदद कीजिए, और cooperatives, credit और दूसरे काम से जोड़िए। मछुआरों के साथ खुली बैठकें कीजिए, और senior की सलाह को लिखित में record कीजिए। Dredging समय पर शुरू कीजिए और progress public कीजिए।",
+     "आख़िर में long term measures और values। Community के साथ co management, satellite से नियमित mapping और मछली पकड़ने के fair हक़। कमाई खोने वाले हर मछुआरे के लिए grievance cell और समयबद्ध support plan। Values हैं, integrity, courage, impartiality, compassion और stewardship।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Part a और part b दोनों आए या नहीं, सभी stakeholders के नाम हैं या नहीं, options के merits और demerits हैं या नहीं, और values के साथ lawful, humane और practical course of action है या नहीं।"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "q": "Trace the shift in India's population policy from fertility targets to rights and choice. How far are disincentives such as the two-child norm justified when fertility has fallen below the replacement level?",
+   "case": false,
+   "topic": "popn"
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "q": "How do embankments, canal head regulators and upstream dams alter the distributary channels of a river delta? Explain with examples from the Mahanadi delta.",
+   "case": false,
+   "topic": "sukapaika"
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "\"The worth of a second chamber lies less in how its members are chosen than in how well it scrutinises.\" In the light of this statement, examine the role of the Rajya Sabha in India's parliamentary democracy and suggest reforms to strengthen it.",
+   "case": false,
+   "topic": "lords"
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "The Constitution fixes the longest gap between two sessions of Parliament but not the number of days it must sit. Examine how falling sittings affect executive accountability, and suggest remedies.",
+   "case": false,
+   "topic": "sessions"
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "A legal guarantee of work is only as strong as the work actually given on demand. Examine the gaps between entitlement and delivery in India's rural employment guarantee, and suggest measures.",
+   "case": false,
+   "topic": "vbgramg"
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "Despite millions of water-harvesting structures built under national schemes, a modest monsoon shortfall still pushes many districts into drought. Critically examine the reasons, and suggest how rainwater harvesting can make Indian agriculture drought-proof.",
+   "case": false,
+   "topic": "rwh"
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "India signed several free trade agreements after 2024 and recorded its highest-ever exports in 2025-26, yet its export share of GDP remains below the global average. Analyse why India's constraint lies more in the number and capacity of its exporters than in market access, and suggest measures.",
+   "case": false,
+   "topic": "exports"
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "Cheap drones have lowered the cost of asymmetric attacks across borders. Examine the security challenges they pose to India and evaluate the adequacy of India's counter-drone framework.",
+   "case": false,
+   "topic": "drones"
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "q": "\"Consent cannot make an unproven treatment ethical.\" Explain this statement with reference to the duty of care owed to vulnerable patients and their families.",
+   "case": false,
+   "topic": "ethics"
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "q": "You head the authority restoring a large coastal lagoon whose water spread and fish catch have been falling for years. Thousands of traditional fishing families depend on it, and the migratory birds that winter there are declining. A new restoration plan includes dredging silted channels and removing illegal prawn enclosures that block fish movement. Most enclosures belong to traders from outside who are linked to influential people; a few belong to poor local fishers who borrowed to build them. Fishing cooperatives urge you to act at once before the breeding season. The traders threaten protests and court cases, and a senior official suggests waiting until after the coming local elections. Delay would waste the dredging season and the funds already released.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate the options available to you and suggest the course of action you should take, with reasons.",
+   "case": true,
+   "topic": "ethics_case"
+  }
+ ]
+}
