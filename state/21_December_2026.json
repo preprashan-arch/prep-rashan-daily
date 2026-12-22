@@ -779,7 +779,9 @@
    "url": "https://www.facebook.com/reel/1853693412522425/",
    "raw": "{\"data\": {\"id\": \"1853693412522425\"}, \"error\": null, \"log_id\": \"log_vUBdjmzSvhs4\", \"result_type\": \"completed\"}",
    "tries": 0,
-   "time": "2026-12-22T11:13+05:30"
+   "time": "2026-12-22T11:13+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "v51-10-fs": {
    "status": "done",
