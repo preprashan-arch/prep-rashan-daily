@@ -1232,7 +1232,9 @@
    "url": "https://www.facebook.com/reel/1358794493090454/",
    "raw": "{\"data\": {\"id\": \"1358794493090454\"}, \"error\": null, \"log_id\": \"log_X8Zz8SJ3FBfZ\", \"result_type\": \"completed\"}",
    "tries": 0,
-   "time": "2026-12-22T17:02+05:30"
+   "time": "2026-12-22T17:02+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   }
  },
  "links": {
