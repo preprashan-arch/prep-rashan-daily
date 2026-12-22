@@ -1269,6 +1269,21 @@
    "time": "2026-12-22T17:31+05:30",
    "boost": "done",
    "yt_in_comment": false
+  },
+  "pa2212-in-6c": {
+   "status": "done",
+   "id": "18152100328602936",
+   "url": "https://www.instagram.com/reel/DhQBSvIiYmH/",
+   "tries": 0,
+   "time": "2026-12-22T17:40+05:30"
+  },
+  "pa2212-fa-6c": {
+   "status": "done",
+   "id": "1466886108837259",
+   "url": "https://www.facebook.com/reel/1466886108837259/",
+   "raw": "{\"data\": {\"id\": \"1466886108837259\"}, \"error\": null, \"log_id\": \"log_wtXaGk28DVIK\", \"result_type\": \"completed\"}",
+   "tries": 0,
+   "time": "2026-12-22T17:40+05:30"
   }
  },
  "links": {
