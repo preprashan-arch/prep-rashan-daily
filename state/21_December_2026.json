@@ -846,7 +846,8 @@
    "url": "https://www.facebook.com/reel/2586614428541586/",
    "raw": "{\"data\": {\"id\": \"2586614428541586\"}, \"error\": null, \"log_id\": \"log_pC9BNG3gT1Mg\", \"result_type\": \"completed\"}",
    "tries": 0,
-   "time": "2026-12-22T11:52+05:30"
+   "time": "2026-12-22T11:52+05:30",
+   "boost": "done"
   },
   "pa2212-fa-3p": {
    "status": "done",
