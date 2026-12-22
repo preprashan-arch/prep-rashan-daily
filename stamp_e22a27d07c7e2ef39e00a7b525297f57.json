@@ -1,0 +1,14 @@
+{
+ "result": "PASS",
+ "md5": "e22a27d07c7e2ef39e00a7b525297f57",
+ "why": [],
+ "checked": "2026-12-22T07:52+05:30",
+ "reviewed": "T0 2771.4s heard in the real MCQs_and_Explanations Complete video (large-v3-turbo, word times): '2767.4 यानि HTT 40 Ankur trainer aircraft पर 4 statements हैं 2771.1 और इस बार हमें वो चुनने हैं जो सही नहीं है. 2774.9 सही जवाब है option C. 2777.5 सिर्फ चौथा statement सही नहीं है' – the whole line spo",
+ "fails_before": [
+  "T0 MISSING voice 2771.4s: \"और इस बार हमें वो चुनने हैं जो सही नहीं हैं। सही जवाब है ऑप्शन सी।\" (heard 0%)"
+ ],
+ "ids": [
+  "d2-yo-069"
+ ],
+ "name": "/mnt/user-data/outputs/Daily_Current_Affairs_-_Rashan_21_December_2026_MCQs_and_Explanations Video_Complete.mp4"
+}
