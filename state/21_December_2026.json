@@ -790,6 +790,28 @@
    "raw": "{\"data\": {\"id\": null, \"post_id\": \"1203582358939671\", \"success\": true}, \"error\": null, \"log_id\": \"log_Yk3RFgLjrkXa\", \"result_type\": \"completed\"}",
    "tries": 0,
    "time": "2026-12-22T11:13+05:30"
+  },
+  "pa2212-te-3a": {
+   "status": "done",
+   "id": 2952,
+   "url": "https://t.me/Prep_Rashan/2952",
+   "tries": 0,
+   "time": "2026-12-22T11:32+05:30"
+  },
+  "pa2212-in-3a": {
+   "status": "done",
+   "id": "18655980799007573",
+   "url": "https://www.instagram.com/reel/DhPXNWft6XO/",
+   "tries": 0,
+   "time": "2026-12-22T11:32+05:30"
+  },
+  "pa2212-fa-3a": {
+   "status": "done",
+   "id": "2432667677504805",
+   "url": "https://www.facebook.com/reel/2432667677504805/",
+   "raw": "{\"data\": {\"id\": \"2432667677504805\"}, \"error\": null, \"log_id\": \"log_lv_-0XLK92Dm\", \"result_type\": \"completed\"}",
+   "tries": 0,
+   "time": "2026-12-22T11:32+05:30"
   }
  },
  "links": {
