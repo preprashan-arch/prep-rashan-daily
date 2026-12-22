@@ -1612,6 +1612,37 @@
    "time": "2026-12-22T21:11+05:30",
    "boost": "done",
    "yt_in_comment": false
+  },
+  "pa2212-te-8c": {
+   "status": "done",
+   "id": 3008,
+   "url": "https://t.me/Prep_Rashan/3008",
+   "tries": 0,
+   "time": "2026-12-22T21:31+05:30"
+  },
+  "v51-20-ti": {
+   "status": "done",
+   "id": 3009,
+   "url": "https://t.me/Prep_Rashan/3009",
+   "tries": 0,
+   "time": "2026-12-22T21:31+05:30"
+  },
+  "pa2212-fa-8p": {
+   "status": "done",
+   "id": "1465479556641770_122119209759531280",
+   "photo_id": "122119209741531280",
+   "url": "https://www.facebook.com/122107782309531280/posts/122119209759531280",
+   "raw": "{\"data\": {\"id\": \"122119209741531280\", \"post_id\": \"1465479556641770_122119209759531280\"}, \"error\": null, \"log_id\": \"log_BGfcB4g-4Ksm\", \"result_type\": \"completed\"}",
+   "tries": 0,
+   "time": "2026-12-22T21:31+05:30"
+  },
+  "best-fb-2026-12-22": {
+   "status": "done",
+   "id": "1176262808516124",
+   "url": "https://www.facebook.com/reel/1176262808516124/",
+   "source": "pa2212-in-1q",
+   "tries": 0,
+   "time": "2026-12-22T21:31+05:30"
   }
  },
  "links": {
