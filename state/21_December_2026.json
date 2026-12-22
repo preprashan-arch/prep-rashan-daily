@@ -906,7 +906,9 @@
    "url": "https://www.facebook.com/reel/1564512675509484/",
    "raw": "{\"data\": {\"id\": \"1564512675509484\"}, \"error\": null, \"log_id\": \"log_finQFxzLcG5K\", \"result_type\": \"completed\"}",
    "tries": 0,
-   "time": "2026-12-22T12:13+05:30"
+   "time": "2026-12-22T12:13+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "v51-12-fs": {
    "status": "done",
