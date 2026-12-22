@@ -1368,7 +1368,7 @@
    "scheduled": "2026-12-22T20:15:00+05:30",
    "owner_rule": "no reply in 30 min after the 17:44 send - uploaded (owner 21 Nov 2026 19:13)",
    "time": "2026-12-22T18:17+05:30",
-   "processing": "processing (18:18)",
+   "processing": "succeeded (checked 18:21)",
    "tries": 0
   },
   "mains-live-te-22 December 2026": {
