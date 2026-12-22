@@ -540,7 +540,9 @@
    "url": "https://www.facebook.com/122107782309531280/posts/122119093875531280",
    "raw": "{\"data\": {\"id\": \"122119093845531280\", \"post_id\": \"1465479556641770_122119093875531280\"}, \"error\": null, \"log_id\": \"log_9uT6NcBcmHU-\", \"result_type\": \"completed\"}",
    "tries": 0,
-   "time": "2026-12-22T09:33+05:30"
+   "time": "2026-12-22T09:33+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   }
  },
  "links": {
