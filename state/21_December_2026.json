@@ -1132,7 +1132,9 @@
    "url": "https://www.facebook.com/122107782309531280/posts/122119140411531280",
    "raw": "{\"data\": {\"id\": \"122119140393531280\", \"post_id\": \"1465479556641770_122119140411531280\"}, \"error\": null, \"log_id\": \"log_68S9aBqE3jAd\", \"result_type\": \"completed\"}",
    "tries": 0,
-   "time": "2026-12-22T15:31+05:30"
+   "time": "2026-12-22T15:31+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   }
  },
  "links": {
