@@ -3,16 +3,18 @@
  "links": {},
  "run": {
   "date": "2026-12-22",
-  "started": "2026-12-22T09:01+05:30",
-  "phase": "processing",
-  "items": 35,
+  "started": "2026-12-22T12:50+05:30",
+  "phase": "finished",
+  "items": 0,
   "done": [],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
-  "mode": "morning",
-  "updated": "2026-12-22T09:02+05:30"
+  "mode": "midday",
+  "finished": "2026-12-22T12:51+05:30",
+  "note": "nothing to upload today",
+  "updated": "2026-12-22T12:51+05:30"
  },
  "check": {
   "date": "2026-12-22",
