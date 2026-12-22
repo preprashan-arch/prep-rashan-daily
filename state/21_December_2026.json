@@ -1664,6 +1664,12 @@
    "tries": 0,
    "time": "2026-12-22T21:39+05:30",
    "boost": "done"
+  },
+  "day-zip-2026-12-22": {
+   "status": "done",
+   "note": "2 parts 706 MiB (Part-1 md5 0a5e57fbe7cf4eeb726ac0640c7c0a4d, Part-2 md5 bc099dfd8f20ce30e5f4e80eabc17c8d) handed over (handover branch) 23:40 – made late, anomaly #10",
+   "tries": 0,
+   "time": "2026-12-22T23:40+05:30"
   }
  },
  "links": {
