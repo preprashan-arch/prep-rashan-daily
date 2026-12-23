@@ -1321,15 +1321,17 @@
     9
    ],
    "via": "composio",
-   "thumb": "pending – YTOWN MD order #170 (Composio quota out)",
-   "lang": "pending – YTOWN #170",
-   "scheduled": "pending – YTOWN #170 (publishAt 20:15)",
+   "thumb": "set (YTOWN own API, MD order #170, read back 18:27)",
+   "lang": "hi",
+   "scheduled": "2026-12-23T20:15:00+05:30",
    "owner_rule": "no reply in 30 min after the 17:49 send - uploaded (owner 21 Nov 2026 19:13)",
    "premiere": "set",
    "time": "2026-12-23T18:25+05:30",
    "tries": 0,
    "premiere_set_at": "2026-12-23T18:28+05:30",
-   "premiere_by": "PC (Claude in Chrome, YouTube Studio) – MD order #171"
+   "premiere_by": "PC (Claude in Chrome, YouTube Studio) – MD order #171",
+   "via_after_upload": "YTOWN own API (Composio quota out)",
+   "premiere_checked": "2026-12-23T18:45+05:30 (record + PC read-back; YouTube read skipped – Composio quota out)"
   },
   "mains-live-te-23 December 2026": {
    "platform": "telegram",
