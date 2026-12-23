@@ -1331,7 +1331,8 @@
    "premiere_set_at": "2026-12-23T18:28+05:30",
    "premiere_by": "PC (Claude in Chrome, YouTube Studio) – MD order #171",
    "via_after_upload": "YTOWN own API (Composio quota out)",
-   "premiere_checked": "2026-12-23T18:45+05:30 (record + PC read-back; YouTube read skipped – Composio quota out)"
+   "premiere_checked": "2026-12-23T18:45+05:30 (record + PC read-back; YouTube read skipped – Composio quota out)",
+   "public": "2026-12-23T20:15+05:30 (oEmbed 200)"
   },
   "mains-live-te-23 December 2026": {
    "platform": "telegram",
