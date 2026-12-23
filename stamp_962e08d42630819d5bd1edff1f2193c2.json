@@ -1,0 +1,14 @@
+{
+ "result": "FAIL",
+ "md5": "962e08d42630819d5bd1edff1f2193c2",
+ "why": [
+  "A6 end 1: source gap 0.22s at a known sentence end (288.04s) – the clip is not padded to 0.25s of silence there (clip has 0.24s at 20.77s)"
+ ],
+ "checked": "2026-12-23T10:10+05:30",
+ "checker": "simple",
+ "ids": [
+  "pa2312-fa-8a",
+  "pa2312-in-8a"
+ ],
+ "name": "pa2312-in-8a_B1.mp4"
+}
