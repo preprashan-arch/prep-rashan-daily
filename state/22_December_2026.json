@@ -1030,6 +1030,51 @@
    "post_id": "2372243473566477",
    "tries": 0,
    "time": "2026-12-23T15:12+05:30"
+  },
+  "pa2312-te-5a": {
+   "status": "done",
+   "id": 3058,
+   "url": "https://t.me/Prep_Rashan/3058",
+   "tries": 0,
+   "time": "2026-12-23T15:33+05:30"
+  },
+  "v51-mains-pm-te": {
+   "status": "done",
+   "id": 3060,
+   "url": "https://t.me/Prep_Rashan/3060",
+   "poll": 3059,
+   "poll_first": true,
+   "tries": 0,
+   "time": "2026-12-23T15:33+05:30"
+  },
+  "pa2312-in-5a": {
+   "status": "done",
+   "id": "18140881009636058",
+   "url": "https://www.instagram.com/reel/DhSXWO0zcu9/",
+   "tries": 0,
+   "time": "2026-12-23T15:33+05:30"
+  },
+  "v51-mains-pm-in": {
+   "status": "done",
+   "id": "18134545411882810",
+   "url": "https://www.instagram.com/reel/DhSXhHHyYVk/",
+   "tries": 0,
+   "time": "2026-12-23T15:33+05:30"
+  },
+  "pa2312-fa-5a": {
+   "status": "done",
+   "id": "1487682720153875",
+   "url": "https://www.facebook.com/reel/1487682720153875/",
+   "tries": 0,
+   "time": "2026-12-23T15:33+05:30"
+  },
+  "v51-mains-pm-fa": {
+   "status": "done",
+   "id": "1465479556641770_122119355787531280",
+   "photo_id": "122119355757531280",
+   "url": "https://www.facebook.com/122107782309531280/posts/122119355787531280",
+   "tries": 0,
+   "time": "2026-12-23T15:33+05:30"
   }
  },
  "links": {
