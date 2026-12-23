@@ -1,0 +1,683 @@
+{
+ "edition": "22 December 2026",
+ "file": "22_December_2026",
+ "date": "23 December 2026",
+ "vote": {
+  "am": "Which question should we decode on YouTube tonight? Comment 1, 2, 3, 4 or 5 👇",
+  "pm": "Which one should we decode tonight at 8:15 PM? Vote 6, 7, 8, 9 or 10 in the comments 👇"
+ },
+ "items": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "topic": "gangasagar",
+   "case": false,
+   "q": "Pilgrimage fairs held at river confluences are a living part of India's cultural heritage. Discuss their cultural and social significance, with suitable examples.",
+   "decode": {
+    "directive": "Discuss – both sides of significance, with examples",
+    "demands": [
+     "1. Cultural significance, with examples",
+     "2. Social significance"
+    ],
+    "limiters": "Indian culture – fairs and festivals; India; hidden demand – a living heritage needs care to stay living",
+    "skeleton": "Intro: why confluences are sacred → Body: (a) cultural significance (b) social significance → Conclusion: keeping it living"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "A confluence, where two rivers or a river and the sea meet, has long been held sacred in India. Fairs held there join faith, memory and community, and pass heritage from one generation to the next."
+    ],
+    [
+     "Cultural significance",
+     "• The Gangasagar Mela on Sagar Island, West Bengal, where the Ganga meets the Bay of Bengal, is held at Makar Sankranti; pilgrims bathe, offer prayers to the Sun and light lamps.\n• Its Kapil Muni temple and its mention in the Mahabharata and in Kalidasa's Raghuvamsa show how texts and places sustain each other.\n• It is regarded as the second-largest religious gathering in India after the Kumbh Mela, which UNESCO inscribed as intangible cultural heritage in 2017."
+    ],
+    [
+     "Social significance",
+     "• Pilgrims of every region, caste and class gather in one place, which strengthens a shared identity.\n• Fairs support local livelihoods – boatmen, traders, artisans and transport workers."
+    ],
+    [
+     "Conclusion",
+     "Crowd safety, clean rivers and respect for local practices keep such fairs a living heritage."
+    ]
+   ],
+   "check": [
+    "Both demands – cultural and social significance",
+    "Examples: Gangasagar, Kumbh, texts that mention it",
+    "Correct facts – place, festival, UNESCO year",
+    "Forward-looking conclusion"
+   ],
+   "word_count": 159,
+   "narr": {
+    "q": "पहला question, GS paper एक से, दस marks का, एक सौ पचास words. Pilgrimage fairs held at river confluences are a living part of India's cultural heritage. Discuss their cultural and social significance, with suitable examples.",
+    "decode": "इस question को decode करते हैं। Directive है discuss, यानी examples के साथ पूरी बात रखनी है। दो demands हैं, पहली, cultural significance, और दूसरी, social significance। Hidden demand है कि जीवित heritage को जीवित बनाए रखने के लिए देखभाल चाहिए।",
+    "a": [
+     "Introduction में कहिए कि संगम, यानी जहाँ दो नदियाँ या नदी और समुद्र मिलते हैं, भारत में हमेशा से पवित्र माना गया है। वहाँ लगने वाले मेले आस्था, स्मृति और समुदाय को जोड़ते हैं, और heritage को एक पीढ़ी से अगली पीढ़ी तक पहुँचाते हैं।",
+     "पहली sub heading, cultural significance। पश्चिम बंगाल के सागर द्वीप पर, जहाँ गंगा बंगाल की खाड़ी से मिलती है, गंगासागर मेला मकर संक्रांति पर लगता है। श्रद्धालु स्नान करते हैं, सूर्य को अर्घ्य देते हैं और दीपदान करते हैं। वहाँ का कपिल मुनि मंदिर, और महाभारत तथा कालिदास के रघुवंश में इसका ज़िक्र, दिखाते हैं कि ग्रंथ और स्थान एक दूसरे को जीवित रखते हैं। इसे कुंभ मेले के बाद भारत का दूसरा सबसे बड़ा धार्मिक जमावड़ा माना जाता है, और कुंभ मेले को UNESCO ने दो हज़ार सत्रह में intangible cultural heritage की list में शामिल किया।",
+     "दूसरी sub heading, social significance। हर क्षेत्र, जाति और वर्ग के श्रद्धालु एक जगह इकट्ठा होते हैं, इससे साझी पहचान मज़बूत होती है। और मेले नाविकों, व्यापारियों, कारीगरों और transport से जुड़े लोगों की रोज़ी चलाते हैं।",
+     "Conclusion में कहिए कि भीड़ की सुरक्षा, साफ़ नदियाँ और स्थानीय परंपराओं का सम्मान, ऐसे मेलों को जीवित heritage बनाए रखते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी cultural और social significance, आईं या नहीं, गंगासागर, कुंभ और ग्रंथों जैसे examples हैं या नहीं, स्थान, त्योहार और UNESCO के साल जैसे तथ्य सही हैं या नहीं, और conclusion आगे की सोच वाला है या नहीं।"
+   }
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "topic": "lebanon",
+   "case": false,
+   "q": "Examine how relief and climate shape the rivers of the Levant region of West Asia. Why do transboundary rivers in this region remain a source of tension?",
+   "decode": {
+    "directive": "Examine how, then explain why – two linked parts",
+    "demands": [
+     "1. How relief and climate shape the rivers of the Levant",
+     "2. Why transboundary rivers remain a source of tension"
+    ],
+    "limiters": "World physical geography – drainage; distribution of water resources; hidden demand – what can ease the tension",
+    "skeleton": "Intro: the Levant's setting → Body: (a) relief, climate and rivers (b) causes of tension (c) cooperation → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The Levant, along the eastern Mediterranean, has a narrow coastal plain, mountain ranges parallel to the coast and a dry interior. Its Mediterranean climate brings hot, dry summers and cool, wet winters, so most rivers depend on winter rain and mountain snow."
+    ],
+    [
+     "How relief and climate shape the rivers",
+     "• Mount Lebanon runs parallel to the coast; its highest peak, Qurnat as Sawda, rises to 3,088 metres, and its snow feeds springs and streams.\n• Between Mount Lebanon and the Anti-Lebanon range lies the fertile Bekaa Valley.\n• A low divide in the valley sends the Litani south and then west to the Mediterranean – Lebanon's longest river, flowing wholly within the country – and the Orontes north into Syria and Türkiye.\n• Rain falls mainly on the seaward slopes; the interior lies in a rain shadow and is far drier."
+    ],
+    [
+     "Why transboundary rivers cause tension",
+     "• The Hasbani, which rises in Lebanon, feeds the Jordan, whose basin is shared by Israel, Jordan, Syria, Lebanon and the Palestinian territories.\n• Upstream dams on the Tigris and Euphrates in Türkiye have reduced flows to Syria and Iraq.\n• Rising demand, droughts and the lack of basin-wide treaties sharpen disputes.\n• Water is tied to security, so it becomes part of wider conflicts."
+    ],
+    [
+     "Scope for cooperation",
+     "• The 1994 peace treaty between Israel and Jordan included water-sharing terms.\n• Data sharing, joint basin bodies, desalination, wastewater reuse and efficient irrigation can ease the pressure."
+    ],
+    [
+     "Conclusion",
+     "In a dry region, relief decides where water rises and flows, but politics decides who uses it. Shared basin institutions offer the lasting answer."
+    ]
+   ],
+   "check": [
+    "Both demands – the physical mechanism and the causes of tension",
+    "Evidence: relief features, the Litani and Orontes, the Jordan and Tigris–Euphrates basins",
+    "A labelled sketch of the Bekaa divide adds value",
+    "Balanced conclusion"
+   ],
+   "word_count": 258,
+   "narr": {
+    "q": "दूसरा question, GS paper एक से, पंद्रह marks का, दो सौ पचास words. Examine how relief and climate shape the rivers of the Levant region of West Asia. Why do transboundary rivers in this region remain a source of tension?",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी evidence के साथ दिखाना है कि relief और climate Levant की नदियों को कैसे आकार देते हैं, और फिर why, यानी कारण बताने हैं कि सीमा पार की नदियाँ तनाव क्यों बनी रहती हैं। दो demands हैं। Hidden demand है कि तनाव कैसे कम हो सकता है।",
+    "a": [
+     "Introduction में कहिए कि Levant, पूर्वी Mediterranean के किनारे, एक पतला coastal plain, coast के समानांतर पर्वत श्रेणियाँ और सूखा भीतरी इलाक़ा रखता है। इसकी Mediterranean climate में गर्मियाँ गर्म और सूखी, और सर्दियाँ ठंडी और गीली होती हैं, इसलिए ज़्यादातर नदियाँ सर्दियों की बारिश और पहाड़ों की बर्फ़ पर टिकी हैं।",
+     "पहली sub heading, relief और climate नदियों को कैसे आकार देते हैं। Mount Lebanon coast के समानांतर चलता है, इसकी सबसे ऊँची चोटी Qurnat as Sawda, तीन हज़ार अठासी metre ऊँची है, और इसकी बर्फ़ झरनों और धाराओं को पानी देती है। Mount Lebanon और Anti Lebanon range के बीच उपजाऊ Bekaa Valley है। Valley में एक नीचा जल विभाजक Litani को दक्षिण और फिर पश्चिम में Mediterranean की ओर भेजता है, जो Lebanon की सबसे लंबी नदी है और पूरी तरह देश के भीतर बहती है, और Orontes को उत्तर में Syria और Türkiye की ओर। बारिश मुख्य रूप से समुद्र की ओर वाली ढलानों पर होती है, भीतरी इलाक़ा rain shadow में है और बहुत सूखा है।",
+     "दूसरी sub heading, सीमा पार की नदियाँ तनाव क्यों बनती हैं। Hasbani, जो Lebanon से निकलती है, Jordan नदी को पानी देती है, और Jordan का basin Israel, Jordan, Syria, Lebanon और Palestinian territories में बँटा है। Türkiye में Tigris और Euphrates पर ऊपर बने dams ने Syria और Iraq तक पहुँचने वाला बहाव घटाया है। बढ़ती माँग, सूखा और पूरे basin के समझौतों की कमी, विवादों को तेज़ करते हैं। और पानी security से जुड़ा है, इसलिए वो बड़े टकरावों का हिस्सा बन जाता है।",
+     "तीसरी sub heading, सहयोग की गुंजाइश। उन्नीस सौ चौरानवे की Israel और Jordan की peace treaty में पानी बाँटने की शर्तें थीं। Data sharing, साझा basin संस्थाएँ, desalination, गंदे पानी का दोबारा इस्तेमाल और कुशल सिंचाई, दबाव घटा सकते हैं।",
+     "Conclusion में कहिए कि सूखे इलाक़े में relief तय करता है कि पानी कहाँ निकलेगा और कहाँ बहेगा, लेकिन politics तय करती है कि उसे कौन इस्तेमाल करेगा। साझा basin संस्थाएँ ही टिकाऊ हल हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी physical mechanism और तनाव के कारण, आईं या नहीं, relief के features, Litani और Orontes, और Jordan तथा Tigris Euphrates basins जैसा evidence है या नहीं, Bekaa के जल विभाजक का एक छोटा labelled sketch है या नहीं, और conclusion संतुलित है या नहीं।"
+   }
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "concurrent",
+   "case": false,
+   "q": "\"Agriculture needs national coordination, but its regional diversity calls for State-level flexibility.\" In the light of this statement, examine the case for moving agriculture from the State List to the Concurrent List and its implications for cooperative federalism.",
+   "decode": {
+    "directive": "Examine the case with evidence, then its federal implications",
+    "demands": [
+     "1. The case for moving agriculture to the Concurrent List",
+     "2. Its implications for cooperative federalism"
+    ],
+    "limiters": "Federal structure – distribution of legislative powers; the statement sets the test: coordination with flexibility",
+    "skeleton": "Intro: Entry 14 and the stakes → Body: (a) present position (b) case for the shift (c) federal implications (d) way forward → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Agriculture is a State subject under Entry 14 of List II, yet about 46.1% of India's workforce depends on farming and allied activities (PLFS 2023–24), and its markets, prices and risks cross State lines."
+    ],
+    [
+     "The present position",
+     "• States legislate on agriculture under Article 246 and List II.\n• The Union already acts through Entries 33 and 34 of the Concurrent List (trade and supply of specified commodities, price control), Entries 41 and 42 of the Union List (foreign and inter-State trade), and Articles 249, 250, 252 and 253."
+    ],
+    [
+     "The case for the shift",
+     "• Food security, strategic reserves and food inflation are national concerns.\n• Climate shocks, and the effect of one State's stock limits or movement bans on others, need coordination.\n• Trade agreements and a national market need common standards.\n• The National Commission on Farmers recommended the shift in 2006."
+    ],
+    [
+     "Implications for cooperative federalism",
+     "• Under Article 254, a Union law would prevail over a conflicting State law, which could centralise policy.\n• Agro-climatic diversity – from irrigation-intensive Punjab to plantation economies in the south – resists one rule.\n• The 2020 farm laws, repealed in 2021, showed the cost of weak consultation.\n• The shift needs an amendment under Article 368 ratified by at least half the State legislatures, as when the 42nd Amendment (1976) moved education and forests."
+    ],
+    [
+     "Way forward",
+     "• Shared models, such as the Union's Fair and Remunerative Price for sugarcane with States free to add a State Advised Price.\n• Consensus through the Inter-State Council; a stronger e-NAM."
+    ],
+    [
+     "Conclusion",
+     "National direction with State flexibility matters more than a change of List; agriculture should become a shared responsibility built on consent."
+    ]
+   ],
+   "check": [
+    "Both demands – the case and the federal implications",
+    "Evidence: Entry 14, Entries 33, 34, 41, 42; Articles 246, 249–254, 368; 2006 report; 42nd Amendment",
+    "The statement used as the test",
+    "Balanced conclusion"
+   ],
+   "word_count": 268,
+   "narr": {
+    "q": "तीसरा question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. \"Agriculture needs national coordination, but its regional diversity calls for State-level flexibility.\" In the light of this statement, examine the case for moving agriculture from the State List to the Concurrent List and its implications for cooperative federalism.",
+    "decode": "इस question को decode करते हैं। ये statement वाला question है, और directive है examine, यानी evidence के साथ agriculture को Concurrent List में ले जाने का case परखना है, और फिर cooperative federalism पर उसके असर देखने हैं। दो demands हैं। Statement ख़ुद test देता है, यानी national coordination के साथ State की flexibility।",
+    "a": [
+     "Introduction में कहिए कि agriculture, List दो की Entry चौदह के तहत State का विषय है, फिर भी PLFS दो हज़ार तेईस चौबीस के अनुसार भारत की लगभग छियालीस point एक percent workforce खेती और उससे जुड़े कामों पर टिकी है, और इसके बाज़ार, दाम और ख़तरे राज्यों की सीमाएँ पार करते हैं।",
+     "पहली sub heading, अभी की स्थिति। राज्य Article दो सौ छियालीस और List दो के तहत agriculture पर क़ानून बनाते हैं। Union पहले से Concurrent List की Entry तैंतीस और चौंतीस, यानी चुनी हुई commodities का व्यापार और supply, और price control, Union List की Entry इकतालीस और बयालीस, यानी विदेश और अंतर राज्य व्यापार, और Article दो सौ उनचास, दो सौ पचास, दो सौ बावन और दो सौ तिरपन के ज़रिए दख़ल देता है।",
+     "दूसरी sub heading, बदलाव के पक्ष में तर्क। Food security, strategic reserves और खाने की महँगाई राष्ट्रीय चिंताएँ हैं। Climate के झटके, और एक राज्य की stock limits या movement bans का दूसरे राज्यों पर असर, coordination माँगते हैं। Trade agreements और एक national market के लिए साझा standards चाहिए। और National Commission on Farmers ने दो हज़ार छह में ये बदलाव सुझाया था।",
+     "तीसरी sub heading, cooperative federalism पर असर। Article दो सौ चौवन के तहत, टकराव होने पर Union का क़ानून State के क़ानून पर भारी पड़ेगा, इससे policy केंद्रित हो सकती है। Agro climatic विविधता, सिंचाई पर टिके पंजाब से लेकर दक्षिण की plantation economies तक, एक ही नियम को नहीं मानती। दो हज़ार बीस के farm laws, जो दो हज़ार इक्कीस में वापस लिए गए, कमज़ोर consultation की क़ीमत दिखाते हैं। और इस बदलाव के लिए Article तीन सौ अड़सठ के तहत amendment चाहिए, जिसे कम से कम आधी State legislatures ratify करें, जैसे उन्नीस सौ छिहत्तर में बयालीसवें amendment ने education और forests को Concurrent List में पहुँचाया।",
+     "चौथी sub heading, आगे का रास्ता। साझा models, जैसे गन्ने के लिए Union का Fair and Remunerative Price, और राज्यों को उसके ऊपर State Advised Price जोड़ने की छूट। Inter State Council के ज़रिए सहमति, और एक मज़बूत e NAM।",
+     "Conclusion में कहिए कि List बदलने से ज़्यादा अहम है national direction के साथ State की flexibility। Agriculture को सहमति पर बनी एक साझी ज़िम्मेदारी बनना चाहिए।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी case और federal असर, आईं या नहीं, Entry चौदह, Entries तैंतीस, चौंतीस, इकतालीस, बयालीस, Articles दो सौ छियालीस से दो सौ चौवन और तीन सौ अड़सठ, दो हज़ार छह की report और बयालीसवें amendment जैसा evidence है या नहीं, statement को test की तरह इस्तेमाल किया या नहीं, और conclusion संतुलित है या नहीं।"
+   }
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "gramswaraj",
+   "case": false,
+   "q": "Decentralised planning at the Gram Panchayat level has often remained vertical and fragmented. Examine the reasons, and suggest how the Gram Sabha can be made the centre of participatory planning.",
+   "decode": {
+    "directive": "Examine the reasons, then suggest measures",
+    "demands": [
+     "1. Reasons why village-level planning stays vertical and fragmented",
+     "2. How the Gram Sabha can become the centre of planning"
+    ],
+    "limiters": "Devolution of powers and finances to local levels; hidden demand – the Gram Sabha should decide, not merely endorse",
+    "skeleton": "Intro: Article 243G and 243ZD → Body: (a) reasons (b) measures → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The 73rd Amendment asks Panchayats to prepare plans for economic development and social justice (Article 243G), and Article 243ZD provides district planning committees to consolidate them."
+    ],
+    [
+     "Why planning stays fragmented",
+     "• Each department plans vertically, through its own scheme rules.\n• Village plans are seldom consolidated at the cluster and block levels.\n• Gram Sabhas meet briefly, often with low attendance of women and the poor.\n• Most funds are tied, so priorities follow money."
+    ],
+    [
+     "Making the Gram Sabha the centre",
+     "• Share a resource envelope of scheme funds and Finance Commission grants with each Gram Panchayat in advance.\n• Fix meetings early, publish agendas and involve self-help groups, farmer producer organisations and cooperatives.\n• Use participatory rural appraisal and local data on common digital platforms.\n• The Pradhan Mantri Viksit Gram Swaraj Yojana (₹7,395 crore, 2026-27 to 2030-31) adds convergence, capacity building and AI tools in 17 languages."
+    ],
+    [
+     "Conclusion",
+     "Gram Swaraj needs untied funds, clear functions and a Gram Sabha that decides, not merely endorses."
+    ]
+   ],
+   "check": [
+    "Both demands – reasons and measures",
+    "Evidence: Articles 243G, 243ZD; PMVGSY outlay and period",
+    "Practical, specific measures",
+    "Concise conclusion"
+   ],
+   "word_count": 159,
+   "narr": {
+    "q": "चौथा question, GS paper दो से, दस marks का, एक सौ पचास words. Decentralised planning at the Gram Panchayat level has often remained vertical and fragmented. Examine the reasons, and suggest how the Gram Sabha can be made the centre of participatory planning.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी evidence के साथ कारण परखने हैं, और फिर suggest, यानी उपाय देने हैं। दो demands हैं, पहली, गाँव के स्तर की planning बिखरी हुई क्यों रहती है, और दूसरी, Gram Sabha को planning का केंद्र कैसे बनाएँ। Hidden demand है कि Gram Sabha सिर्फ़ मुहर न लगाए, फ़ैसला करे।",
+    "a": [
+     "Introduction में कहिए कि तिहत्तरवाँ amendment, Article दो सौ तैंतालीस G में, Panchayats से economic development और social justice के plans बनाने को कहता है, और Article दो सौ तैंतालीस ZD उन्हें जोड़ने के लिए district planning committees देता है।",
+     "पहली sub heading, planning बिखरी क्यों रहती है। हर department अपने scheme के नियमों से ऊपर से नीचे plan करता है। गाँव के plans cluster और block स्तर पर शायद ही जोड़े जाते हैं। Gram Sabha की बैठकें छोटी होती हैं, और अक्सर महिलाओं और ग़रीबों की हाज़िरी कम रहती है। और ज़्यादातर funds बँधे हुए हैं, तो priorities पैसे के पीछे चलती हैं।",
+     "दूसरी sub heading, Gram Sabha को केंद्र कैसे बनाएँ। हर Gram Panchayat को पहले से scheme funds और Finance Commission grants का एक resource envelope बताइए। बैठकें पहले तय कीजिए, agenda छापिए, और self help groups, farmer producer organisations और cooperatives को जोड़िए। Participatory rural appraisal और local data को साझा digital platforms पर इस्तेमाल कीजिए। प्रधानमंत्री विकसित ग्राम स्वराज योजना, सात हज़ार तीन सौ पचानवे करोड़ रुपये के साथ, दो हज़ार छब्बीस सत्ताईस से दो हज़ार तीस इकतीस तक, convergence, capacity building और सत्रह भाषाओं में AI tools जोड़ती है।",
+     "Conclusion में कहिए कि ग्राम स्वराज के लिए untied funds, साफ़ functions और ऐसी Gram Sabha चाहिए जो सिर्फ़ मुहर न लगाए, बल्कि फ़ैसला करे।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी कारण और उपाय, आईं या नहीं, Article दो सौ तैंतालीस G और ZD, और योजना की राशि और अवधि जैसा evidence है या नहीं, उपाय practical और साफ़ हैं या नहीं, और conclusion छोटा और सटीक है या नहीं।"
+   }
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "immigration",
+   "case": false,
+   "q": "Some fundamental rights belong only to citizens, while others protect every person. In this light, examine the limits within which the State may regulate the activities of foreign nationals and Overseas Citizens of India.",
+   "decode": {
+    "directive": "Examine – what the State may do, and where its power stops",
+    "demands": [
+     "1. What the State may regulate",
+     "2. The limits on that power"
+    ],
+    "limiters": "Fundamental rights; citizenship; Indian diaspora; hidden demand – security and due process together",
+    "skeleton": "Intro: citizens and persons → Body: (a) what may be regulated (b) limits → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The Constitution separates rights of citizens from rights of persons. A recent order under the Immigration and Foreigners Act, 2025 bars foreign nationals, including OCI cardholders, from joining protests against the State."
+    ],
+    [
+     "What the State may regulate",
+     "• Article 19's freedoms of speech, assembly, movement and residence belong to citizens alone.\n• The Supreme Court has held the power to expel foreigners to be wide (Hans Muller of Nuremberg, 1955; Louis De Raedt, 1991).\n• OCI status under Section 7B of the Citizenship Act, 1955 is not dual citizenship and carries no voting rights."
+    ],
+    [
+     "Limits on that power",
+     "• Articles 14 and 21 protect every person: action must be non-arbitrary and follow fair procedure – NHRC v. State of Arunachal Pradesh (1996) protected Chakma refugees.\n• Restrictions must be proportionate and open to review.\n• Verification duties on employers and landlords, backed by a ₹50,000 compounding fee, must not become harassment."
+    ],
+    [
+     "Conclusion",
+     "Control over foreigners is a sovereign power, but it stays bound by equality, due process and dignity."
+    ]
+   ],
+   "check": [
+    "Both demands – the power and its limits",
+    "Evidence: Articles 14, 19, 21; Section 7B; three judgments",
+    "Security and rights balanced",
+    "Constitutional conclusion"
+   ],
+   "word_count": 163,
+   "narr": {
+    "q": "पाँचवाँ question, GS paper दो से, दस marks का, एक सौ पचास words. Some fundamental rights belong only to citizens, while others protect every person. In this light, examine the limits within which the State may regulate the activities of foreign nationals and Overseas Citizens of India.",
+    "decode": "इस question को decode करते हैं। ये statement से शुरू होने वाला question है, और directive है examine, यानी evidence के साथ दिखाना है कि State क्या regulate कर सकता है, और उसकी ताक़त कहाँ रुकती है। दो demands हैं। Hidden demand है कि security और due process दोनों साथ चलें।",
+    "a": [
+     "Introduction में कहिए कि संविधान citizens के rights को persons के rights से अलग रखता है। Immigration and Foreigners Act, दो हज़ार पच्चीस के तहत हाल का एक order, OCI cardholders समेत विदेशी नागरिकों को State के ख़िलाफ़ protests में शामिल होने से रोकता है।",
+     "पहली sub heading, State क्या regulate कर सकता है। Article उन्नीस की freedoms, यानी बोलने, इकट्ठा होने, घूमने और बसने की आज़ादी, सिर्फ़ citizens की हैं। Supreme Court ने विदेशियों को निकालने की ताक़त को व्यापक माना है, उन्नीस सौ पचपन के Hans Muller of Nuremberg case में और उन्नीस सौ इक्यानवे के Louis De Raedt case में। Citizenship Act, उन्नीस सौ पचपन के Section सात B के तहत OCI status दोहरी नागरिकता नहीं है, और इसमें vote का अधिकार नहीं।",
+     "दूसरी sub heading, इस ताक़त की सीमाएँ। Article चौदह और इक्कीस हर person की रक्षा करते हैं, यानी action मनमाना नहीं हो सकता और उसे fair procedure से चलना होगा। उन्नीस सौ छियानवे के NHRC versus State of Arunachal Pradesh case ने Chakma refugees की रक्षा की। पाबंदियाँ proportionate और review के लिए खुली होनी चाहिए। और employers और मकान मालिकों पर verification की ज़िम्मेदारी, जिसके पीछे पचास हज़ार रुपये की compounding fee है, उत्पीड़न का ज़रिया नहीं बननी चाहिए।",
+     "Conclusion में कहिए कि विदेशियों पर नियंत्रण एक sovereign ताक़त है, लेकिन ये equality, due process और dignity से बँधी रहती है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी ताक़त और उसकी सीमाएँ, आईं या नहीं, Article चौदह, उन्नीस, इक्कीस, Section सात B और तीन judgments जैसा evidence है या नहीं, security और rights में संतुलन है या नहीं, और conclusion संविधान पर आधारित है या नहीं।"
+   }
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "gmcrops",
+   "case": false,
+   "q": "Bt cotton remains India's only genetically modified crop approved for commercial cultivation, even as unapproved GM seeds spread on farms. Critically examine the causes of this regulatory deadlock and suggest a science-based biosafety framework for GM crops.",
+   "decode": {
+    "directive": "Critically examine the causes, then suggest a framework",
+    "demands": [
+     "1. Causes of the regulatory deadlock on GM crops",
+     "2. A science-based biosafety framework"
+    ],
+    "limiters": "Biotechnology in agriculture; India; hidden demand – the deadlock itself creates biosafety risks",
+    "skeleton": "Intro: Bt cotton and the unapproved seeds → Body: (a) present framework (b) causes (c) framework → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Bt cotton, approved in 2002, cut bollworm damage and insecticide use. Yet an industry-sponsored estimate puts 26–30% of India's cotton area in 2026 under unauthorised GM seeds, a sign that the rules lag behind farmers' needs."
+    ],
+    [
+     "The present framework",
+     "• GM organisms are regulated under the Rules, 1989, framed under the Environment (Protection) Act, 1986.\n• RCGM, under the Department of Biotechnology, oversees research and trials; GEAC, under the Environment Ministry, appraises environmental release."
+    ],
+    [
+     "Causes of the deadlock",
+     "• Prolonged litigation: a public interest case begun in 2005 is still pending; in July 2024 the Supreme Court gave a split verdict on GM mustard (DMH-11) and asked for a national GM crop policy.\n• Policy reversals: the 2010 moratorium on Bt brinjal despite the regulator's clearance.\n• Opposition across ideologies over seed sovereignty and dependence on multinationals.\n• Slow, opaque biosafety studies; overlap between GEAC and FSSAI on food and feed.\n• Meanwhile pink bollworm has overcome older Bt genes, and herbicide-tolerant and Vip3A traits stay unapproved, so farmers buy illegal seeds with no quality or safety check."
+    ],
+    [
+     "A science-based framework",
+     "• Crop-specific, trait-specific, risk-based assessment with time-bound decisions.\n• Publish biosafety data; independent post-release monitoring.\n• Resistance management through refuges and rotation of traits.\n• Strong seed certification and traceability; action against illegal seed markets.\n• Public research through ICAR for affordable traits, building on the 2022 exemption of SDN-1 and SDN-2 genome-edited plants.\n• The stakes are high: edible oil imports cost about ₹1.61 lakh crore in 2024–25."
+    ],
+    [
+     "Conclusion",
+     "India needs neither blanket approval nor blanket refusal, but a transparent regulator that farmers and citizens can trust."
+    ]
+   ],
+   "check": [
+    "Both demands – causes examined critically and a framework suggested",
+    "Evidence: 1989 Rules, GEAC, RCGM, 2002, 2010, 2022, July 2024",
+    "The hidden demand – illegal seeds as a biosafety risk",
+    "Balanced conclusion"
+   ],
+   "word_count": 259,
+   "narr": {
+    "q": "छठा question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. Bt cotton remains India's only genetically modified crop approved for commercial cultivation, even as unapproved GM seeds spread on farms. Critically examine the causes of this regulatory deadlock and suggest a science-based biosafety framework for GM crops.",
+    "decode": "इस question को decode करते हैं। Directive है critically examine, यानी deadlock के कारणों को दोनों पक्ष देखकर परखना है, और फिर suggest, यानी एक science पर आधारित biosafety framework देना है। दो demands हैं। Hidden demand है कि ये deadlock ख़ुद biosafety का ख़तरा पैदा कर रहा है।",
+    "a": [
+     "Introduction में कहिए कि दो हज़ार दो में approved Bt cotton ने bollworm का नुक़सान और कीटनाशकों का इस्तेमाल घटाया। फिर भी industry के एक अनुमान के मुताबिक़ दो हज़ार छब्बीस में भारत के cotton area का छब्बीस से तीस percent हिस्सा बिना मंज़ूरी वाले GM seeds के तहत था, यानी नियम किसानों की ज़रूरतों से पीछे हैं।",
+     "पहली sub heading, अभी का framework। GM organisms, Environment Protection Act उन्नीस सौ छियासी के तहत बने, उन्नीस सौ नवासी के Rules से regulate होते हैं। Department of Biotechnology के तहत RCGM research और trials देखती है, और Environment Ministry के तहत GEAC environmental release को परखती है।",
+     "दूसरी sub heading, deadlock के कारण। लंबी मुक़दमेबाज़ी, दो हज़ार पाँच में शुरू हुआ एक public interest case अब भी चल रहा है, और July दो हज़ार चौबीस में Supreme Court ने GM mustard, यानी DMH ग्यारह पर split verdict दिया और national GM crop policy बनाने को कहा। Policy में उलटफेर, regulator की मंज़ूरी के बावजूद दो हज़ार दस में Bt brinjal पर moratorium। Seed sovereignty और multinationals पर निर्भरता को लेकर हर विचारधारा में विरोध। धीमी और अपारदर्शी biosafety studies, और food और feed पर GEAC और FSSAI के बीच overlap। इसी बीच pink bollworm ने पुराने Bt genes को बेअसर कर दिया है, और herbicide tolerant और Vip three A traits अब भी बिना मंज़ूरी के हैं, तो किसान बिना quality या safety check के illegal seeds ख़रीदते हैं।",
+     "तीसरी sub heading, science पर आधारित framework। हर crop और हर trait के हिसाब से, risk पर आधारित जाँच, और समयबद्ध फ़ैसले। Biosafety data public कीजिए, और release के बाद independent monitoring। Refuges और traits के rotation से resistance management। मज़बूत seed certification और traceability, और illegal seed बाज़ारों पर कार्रवाई। ICAR के ज़रिए सस्ते traits पर public research, दो हज़ार बाईस में SDN एक और SDN दो genome edited पौधों को मिली छूट को आगे बढ़ाते हुए। दाँव बड़ा है, दो हज़ार चौबीस पच्चीस में edible oil के imports पर लगभग एक point छह एक लाख करोड़ रुपये ख़र्च हुए।",
+     "Conclusion में कहिए कि भारत को न तो आँख बंद करके मंज़ूरी चाहिए, न आँख बंद करके इनकार, बल्कि एक पारदर्शी regulator चाहिए जिस पर किसान और नागरिक भरोसा कर सकें।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी कारणों की critical जाँच और framework, आईं या नहीं, उन्नीस सौ नवासी के Rules, GEAC, RCGM, और दो हज़ार दो, दो हज़ार दस, दो हज़ार बाईस और July दो हज़ार चौबीस जैसा evidence है या नहीं, illegal seeds वाला hidden demand आया या नहीं, और conclusion संतुलित है या नहीं।"
+   }
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "pumped",
+   "case": false,
+   "q": "As solar power grows, energy storage has become central to India's grid. Compare pumped storage hydropower with battery energy storage systems as options for India, and examine the environmental concerns over the push for pumped storage.",
+   "decode": {
+    "directive": "Compare two options, then examine the concerns",
+    "demands": [
+     "1. Pumped storage and batteries compared as options for India",
+     "2. Environmental concerns over the push for pumped storage"
+    ],
+    "limiters": "Infrastructure – energy; environment; hidden demand – a balanced mix, not one technology",
+    "skeleton": "Intro: the evening peak → Body: (a) comparison (b) India's push (c) concerns (d) way forward → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Solar output falls in the evening just as demand peaks. Storage that absorbs surplus power by day and releases it later has become the key to integrating renewable energy into the grid."
+    ],
+    [
+     "Comparing the two options",
+     "• Pumped storage pumps water to an upper reservoir when power is surplus and releases it through turbines when needed; batteries, mostly lithium iron phosphate, store power chemically.\n• Pumped storage gives long-duration, fast-responding support for decades; batteries are modular, quick to build and falling in cost, but suit shorter durations.\n• Batteries depend heavily on supplies from China; pumped storage relies on domestic civil engineering."
+    ],
+    [
+     "India's push",
+     "• 7.43 GW of pumped storage operates across 10 projects, with 15.87 GW under construction across 11.\n• The Central Electricity Authority's 2025 roadmap aims at 100 GW by 2035–36.\n• A ₹17,500-crore viability gap funding scheme (2026–27 to 2030–31) backs 30 GWh of batteries and 60 GWh of pumped storage."
+    ],
+    [
+     "Environmental concerns",
+     "• Two reservoirs mean submerged land and forests, besides tunnels, roads and transmission lines.\n• Proposals to exempt projects on existing dams and off-river sites from environmental clearance and public hearings.\n• Recommendations to allow projects inside eco-sensitive zones and to relax Western Ghats safeguards.\n• Off-river projects may draw outside water and disturb natural drainage.\n• The Purulia project in West Bengal reportedly disturbed elephant movement in the Dalma corridor and local streams."
+    ],
+    [
+     "Way forward",
+     "• Prefer existing reservoirs and closed-loop sites away from rivers.\n• Site-specific impact assessment and real public consultation.\n• A balanced mix of pumped storage and batteries."
+    ],
+    [
+     "Conclusion",
+     "Storage must serve clean energy without sacrificing fragile ecosystems."
+    ]
+   ],
+   "check": [
+    "Both demands – the comparison and the concerns",
+    "Evidence: 7.43 GW, 15.87 GW, 100 GW by 2035–36, ₹17,500 crore",
+    "A comparison table adds value",
+    "Balanced conclusion"
+   ],
+   "word_count": 260,
+   "narr": {
+    "q": "सातवाँ question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. As solar power grows, energy storage has become central to India's grid. Compare pumped storage hydropower with battery energy storage systems as options for India, and examine the environmental concerns over the push for pumped storage.",
+    "decode": "इस question को decode करते हैं। Directive है compare, यानी दो options को साथ रखकर फ़र्क़ और समानता दिखानी है, और फिर examine, यानी pumped storage की दौड़ से जुड़ी environmental चिंताएँ परखनी हैं। दो demands हैं। Hidden demand है कि हल एक technology नहीं, बल्कि संतुलित mix है।",
+    "a": [
+     "Introduction में कहिए कि शाम को solar output ठीक तब गिरता है, जब demand सबसे ऊपर होती है। जो storage दिन में बची हुई बिजली सोखकर बाद में दे, वही अब grid में renewable energy को जोड़ने की चाबी है।",
+     "पहली sub heading, दोनों options की तुलना। Pumped storage बिजली बचने पर पानी ऊपर के reservoir में pump करता है, और ज़रूरत पर उसे turbines से छोड़ता है, जबकि batteries, ज़्यादातर lithium iron phosphate, बिजली को रासायनिक रूप में रखती हैं। Pumped storage दशकों तक लंबी अवधि का और तुरंत जवाब देने वाला support देता है, batteries modular हैं, जल्दी बनती हैं और सस्ती हो रही हैं, लेकिन कम अवधि के लिए ठीक हैं। Batteries supply के लिए चीन पर बहुत निर्भर हैं, जबकि pumped storage देश की अपनी civil engineering पर टिका है।",
+     "दूसरी sub heading, भारत की पहल। दस projects में सात point चार तीन GW pumped storage चल रहा है, और ग्यारह projects में पंद्रह point आठ सात GW बन रहा है। Central Electricity Authority के दो हज़ार पच्चीस के roadmap का लक्ष्य दो हज़ार पैंतीस छत्तीस तक सौ GW है। और सत्रह हज़ार पाँच सौ करोड़ रुपये की viability gap funding scheme, दो हज़ार छब्बीस सत्ताईस से दो हज़ार तीस इकतीस तक, तीस GWh batteries और साठ GWh pumped storage को सहारा देती है।",
+     "तीसरी sub heading, environmental चिंताएँ। दो reservoirs का मतलब है ज़मीन और जंगल का डूबना, साथ में tunnels, सड़कें और transmission lines। मौजूदा dams पर और नदी से दूर वाले projects को environmental clearance और public hearing से छूट देने के प्रस्ताव। Eco sensitive zones के भीतर projects की अनुमति और Western Ghats के safeguards ढीले करने की सिफ़ारिशें। नदी से दूर वाले projects बाहर से पानी ले सकते हैं और प्राकृतिक drainage बिगाड़ सकते हैं। और पश्चिम बंगाल के पुरुलिया project से, बताया जाता है, दलमा corridor में हाथियों की आवाजाही और स्थानीय नाले प्रभावित हुए।",
+     "चौथी sub heading, आगे का रास्ता। मौजूदा reservoirs और नदी से दूर closed loop sites को प्राथमिकता। हर site के हिसाब से impact assessment और असली public consultation। और pumped storage और batteries का संतुलित mix।",
+     "Conclusion में कहिए कि storage को नाज़ुक ecosystems की क़ुर्बानी दिए बिना clean energy की सेवा करनी चाहिए।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी तुलना और चिंताएँ, आईं या नहीं, सात point चार तीन GW, पंद्रह point आठ सात GW, दो हज़ार पैंतीस छत्तीस तक सौ GW और सत्रह हज़ार पाँच सौ करोड़ रुपये जैसा evidence है या नहीं, तुलना की एक छोटी table है या नहीं, और conclusion संतुलित है या नहीं।"
+   }
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "gstbills",
+   "case": false,
+   "q": "The GST Amendment Bills, 2026 propose to remove the power of arrest and raise the threshold for prosecution. Examine how far such decriminalisation can make tax administration trust-based without weakening deterrence against evasion.",
+   "decode": {
+    "directive": "Examine how far – weigh the gain in trust against the risk to deterrence",
+    "demands": [
+     "1. How decriminalisation builds trust",
+     "2. Whether deterrence against evasion is weakened, and how to keep it"
+    ],
+    "limiters": "Indian economy – mobilisation of resources; indirect taxes; hidden demand – detection, not arrest, as the deterrent",
+    "skeleton": "Intro: GST and the Bills → Body: (a) what they propose (b) trust gained (c) risks and safeguards → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "GST, in force since 1 July 2017 under the 101st Amendment, began with heavy enforcement. Three Bills introduced after the GST Council's 57th meeting now move it further toward compliance by consent."
+    ],
+    [
+     "What the Bills propose",
+     "• Omit Section 69 of the CGST Act, 2017, which allows arrest.\n• Raise the prosecution threshold under Section 132 from ₹1 crore to ₹5 crore.\n• A ₹10,000 floor for show-cause notices; the maximum general penalty cut from ₹25,000 to ₹10,000.\n• Interception of goods vehicles only with a Joint Commissioner's recorded approval."
+    ],
+    [
+     "How it builds trust",
+     "• Fewer coercive actions and less harassment of small businesses.\n• It follows the decriminalisation of minor offences under the Jan Vishwas Act, 2023."
+    ],
+    [
+     "Risks and safeguards",
+     "• Fake invoices and input tax credit fraud persist, and organised evaders may exploit softer rules.\n• Data analytics, e-invoicing and e-way bill matching can catch fraud early; stiff civil penalties keep deterrence."
+    ],
+    [
+     "Conclusion",
+     "Trust works when detection is strong; technology, not arrest, should be the main deterrent."
+    ]
+   ],
+   "check": [
+    "Both demands – trust and deterrence weighed",
+    "Evidence: Sections 69, 132, 125; thresholds; 101st Amendment",
+    "'How far' answered with a clear judgment",
+    "Concise conclusion"
+   ],
+   "word_count": 162,
+   "narr": {
+    "q": "आठवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. The GST Amendment Bills, 2026 propose to remove the power of arrest and raise the threshold for prosecution. Examine how far such decriminalisation can make tax administration trust-based without weakening deterrence against evasion.",
+    "decode": "इस question को decode करते हैं। Directive है examine how far, यानी तौलना है कि decriminalisation से भरोसा कितना बढ़ता है, और evasion के ख़िलाफ़ डर कितना घटता है। दो demands हैं। Hidden demand है कि डर गिरफ़्तारी से नहीं, पकड़े जाने की क्षमता से आए।",
+    "a": [
+     "Introduction में कहिए कि GST, एक सौ एकवें amendment के तहत, एक July दो हज़ार सत्रह से लागू है, और शुरुआत में इसमें enforcement भारी था। GST Council की सत्तावनवीं बैठक के बाद लाए गए तीन Bills इसे सहमति वाले compliance की ओर और आगे ले जाते हैं।",
+     "पहली sub heading, Bills क्या प्रस्ताव करते हैं। CGST Act, दो हज़ार सत्रह का Section उनहत्तर हटाना, जो गिरफ़्तारी की अनुमति देता है। Section एक सौ बत्तीस में prosecution की सीमा एक करोड़ से बढ़ाकर पाँच करोड़ रुपये। Show cause notices के लिए दस हज़ार रुपये की न्यूनतम सीमा, और सबसे बड़ी general penalty पच्चीस हज़ार से घटाकर दस हज़ार रुपये। और माल ढोने वाली गाड़ियों को रोकना, सिर्फ़ Joint Commissioner की लिखित मंज़ूरी से।",
+     "दूसरी sub heading, इससे भरोसा कैसे बनता है। कम ज़बरदस्ती वाली कार्रवाई, और छोटे कारोबारों का कम उत्पीड़न। और ये Jan Vishwas Act, दो हज़ार तेईस के तहत छोटे अपराधों को decriminalise करने की राह पर ही है।",
+     "तीसरी sub heading, ख़तरे और safeguards। Fake invoices और input tax credit की धोखाधड़ी जारी है, और संगठित evaders नरम नियमों का फ़ायदा उठा सकते हैं। Data analytics, e invoicing और e way bill matching से धोखाधड़ी जल्दी पकड़ी जा सकती है, और कड़ी civil penalties से डर बना रहता है।",
+     "Conclusion में कहिए कि भरोसा तभी काम करता है, जब पकड़ने की क्षमता मज़बूत हो। मुख्य deterrent गिरफ़्तारी नहीं, technology होनी चाहिए।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी भरोसा और deterrence, तौले गए या नहीं, Section उनहत्तर, एक सौ बत्तीस, एक सौ पच्चीस, सीमाएँ और एक सौ एकवाँ amendment जैसा evidence है या नहीं, how far का साफ़ जवाब है या नहीं, और conclusion छोटा और सटीक है या नहीं।"
+   }
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "topic": "ethics",
+   "case": false,
+   "q": "Compassion and objectivity are both expected of a public servant who administers welfare. Are the two in conflict? Explain with an example from public administration.",
+   "decode": {
+    "directive": "Answer the direct question, then explain with an example",
+    "demands": [
+     "1. Whether compassion and objectivity conflict",
+     "2. An example from public administration"
+    ],
+    "limiters": "Foundational values for civil service – objectivity, empathy and compassion towards the weaker sections; hidden demand – how to reconcile them",
+    "skeleton": "Intro: define both → Body: (a) where they seem to clash (b) how they work together, with an example → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Compassion is feeling another's suffering and acting to relieve it; objectivity is deciding on facts and rules, without bias. A welfare administrator needs both."
+    ],
+    [
+     "Where they seem to clash",
+     "• Rules can exclude some needy cases, such as applicants above an age limit.\n• Sympathy for one applicant can mean unfairness to others in the queue.\n• Feelings can slide into favouritism."
+    ],
+    [
+     "How they work together",
+     "• Objectivity decides who is eligible; compassion shapes how the case is handled – speed, courtesy and help with papers.\n• Rules often leave room for discretion: under the Journalist Welfare Scheme, which gives one-time ex-gratia help to journalists in hardship, the committee may relax the age limit for a deserving non-accredited journalist with a major illness – discretion used openly, with reasons recorded.\n• Where rules hurt the vulnerable, officers can report it for reform."
+    ],
+    [
+     "Conclusion",
+     "Compassion gives rules a purpose and objectivity gives them fairness. Gandhiji's advice to recall the poorest person before deciding shows how the two meet in public service."
+    ]
+   ],
+   "check": [
+    "The direct question answered – no real conflict",
+    "Values defined simply",
+    "An apt administrative example",
+    "Value-based conclusion"
+   ],
+   "word_count": 163,
+   "narr": {
+    "q": "नौवाँ question, GS paper चार से, दस marks का, एक सौ पचास words. Compassion and objectivity are both expected of a public servant who administers welfare. Are the two in conflict? Explain with an example from public administration.",
+    "decode": "इस question को decode करते हैं। ये सीधा सवाल है, क्या दोनों में टकराव है, और फिर explain, यानी public administration के example से समझाना है। दो demands हैं। Hidden demand है कि दोनों को साथ कैसे लाएँ।",
+    "a": [
+     "Introduction में कहिए कि compassion का मतलब है दूसरे का दुख महसूस करना और उसे दूर करने के लिए कुछ करना, और objectivity का मतलब है बिना पक्षपात, तथ्यों और नियमों पर फ़ैसला करना। Welfare चलाने वाले अधिकारी को दोनों चाहिए।",
+     "पहली sub heading, टकराव कहाँ लगता है। नियम कुछ ज़रूरतमंद मामलों को बाहर कर सकते हैं, जैसे एक तय उम्र से ऊपर के आवेदक। एक आवेदक के लिए हमदर्दी, line में खड़े दूसरों के साथ नाइंसाफ़ी बन सकती है। और भावनाएँ पक्षपात में बदल सकती हैं।",
+     "दूसरी sub heading, दोनों साथ कैसे चलते हैं। Objectivity तय करती है कि कौन eligible है, और compassion तय करती है कि मामला कैसे सँभाला जाए, यानी रफ़्तार, शिष्टता और काग़ज़ों में मदद। नियम अक्सर discretion की जगह छोड़ते हैं, Journalist Welfare Scheme, जो मुश्किल में फँसे पत्रकारों को एक बार की ex gratia मदद देती है, उसकी committee गंभीर बीमारी वाले किसी ज़रूरतमंद non accredited पत्रकार के लिए उम्र की सीमा में छूट दे सकती है, यानी discretion खुलकर, कारण लिखकर। और जहाँ नियम कमज़ोरों को चोट पहुँचाएँ, वहाँ अधिकारी सुधार के लिए उसे report कर सकते हैं।",
+     "Conclusion में कहिए कि compassion नियमों को मक़सद देती है, और objectivity उन्हें fairness देती है। गांधीजी की सलाह, कि फ़ैसले से पहले सबसे ग़रीब इंसान का चेहरा याद कीजिए, दिखाती है कि public service में दोनों कैसे मिलते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। सीधे सवाल का जवाब, कि असली टकराव नहीं है, आया या नहीं, values की सरल परिभाषा है या नहीं, administration का सही example है या नहीं, और conclusion values पर आधारित है या नहीं।"
+   }
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "topic": "ethics_case",
+   "case": true,
+   "q": "You are the District Collector of a hilly, forested district. A private company has proposed a pumped storage project whose upper reservoir would submerge farmland and community forest of two tribal villages and cut across a known elephant corridor. To meet a national storage target, the State government wants it cleared within a month. Villagers fear losing their land and forest rights, while some young people want the promised jobs. Wildlife experts warn that blocking the corridor will push elephants into villages. A senior officer hints that delay could hurt your career, and local reporters say consent forms were signed without explanation.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate the options available to you and suggest the course of action you should take, with reasons.",
+   "decode": {
+    "directive": "Case study – (a) issues and stakeholders, (b) options and a reasoned course of action",
+    "demands": [
+     "(a) Ethical issues and stakeholders",
+     "(b) Options with merits and demerits, and the chosen course"
+    ],
+    "limiters": "Your role as District Collector; a one-month deadline; doubtful consent; career pressure",
+    "skeleton": "Dilemma → (a) issues + stakeholders → options → chosen course → long-term measures → values"
+   },
+   "answer": [
+    [
+     "The dilemma",
+     "Energy storage serves a national need, but rushing the project would override consent, forest rights and wildlife safety."
+    ],
+    [
+     "(a) Ethical issues and stakeholders",
+     "• Rule of law and free, informed consent versus speed demanded from above.\n• Integrity and courage versus career pressure.\n• Clean energy for the nation versus ecological loss and conflict locally.\n• Justice to tribal communities, and truth about the consent forms.\n• Stakeholders: villagers and their gram sabhas, young job seekers, the company, the State government, wildlife experts and the forest department, the elephants, energy users and future generations."
+    ],
+    [
+     "Options",
+     "• Clear it in a month as asked: pleases superiors, but breaks due process and invites court reversal and conflict.\n• Reject the project outright: protects the forest, but ignores national needs and is beyond my role.\n• Follow the law fully and explore alternatives: slower, but lawful, fair and lasting."
+    ],
+    [
+     "Course of action",
+     "• Inform the government in writing that the deadline cannot override legal steps.\n• Inquire into the consent forms; hold a fresh, well-explained public hearing and gram sabha consultation under the Forest Rights Act, 2006.\n• Seek a corridor and impact study with the forest department, and ask the company to examine a redesign or an existing reservoir.\n• If the project proceeds, ensure fair compensation, land for land where possible, local jobs and skill training."
+    ],
+    [
+     "Long-term measures and values",
+     "• Clear siting rules that keep projects out of elephant corridors; transparent project data.\n• Values: integrity, courage, empathy, impartiality and stewardship."
+    ]
+   ],
+   "check": [
+    "Both parts (a) and (b) answered",
+    "All stakeholders named",
+    "Options with merits and demerits",
+    "A lawful, humane and practical course of action with values"
+   ],
+   "word_count": 239,
+   "narr": {
+    "q": "दसवाँ question, GS paper चार से, case study, बीस marks का, दो सौ पचास words. You are the District Collector of a hilly, forested district. A private company has proposed a pumped storage project whose upper reservoir would submerge farmland and community forest of two tribal villages and cut across a known elephant corridor. To meet a national storage target, the State government wants it cleared within a month. Villagers fear losing their land and forest rights, while some young people want the promised jobs. Wildlife experts warn that blocking the corridor will push elephants into villages. A senior officer hints that delay could hurt your career, and local reporters say consent forms were signed without explanation.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate the options available to you and suggest the course of action you should take, with reasons.",
+    "decode": "इस case को decode करते हैं। ये case study है, यानी part a में ethical issues और stakeholders, और part b में options तौलकर reasons के साथ course of action देना है। Limiters हैं, District Collector के रूप में आपकी भूमिका, एक महीने की deadline, संदिग्ध consent और career का दबाव।",
+    "a": [
+     "पहले dilemma एक line में लिखिए। Energy storage एक राष्ट्रीय ज़रूरत है, लेकिन project को जल्दबाज़ी में आगे बढ़ाना consent, forest rights और wildlife की सुरक्षा को कुचल देगा।",
+     "Part a में ethical issues लिखिए। Rule of law और आज़ाद, informed consent बनाम ऊपर से माँगी गई रफ़्तार। Integrity और courage बनाम career का दबाव। देश के लिए clean energy बनाम स्थानीय स्तर पर ecological नुक़सान और टकराव। आदिवासी समुदायों के साथ justice, और consent forms का सच। फिर stakeholders, यानी गाँव वाले और उनकी gram sabhas, नौकरी चाहने वाले युवा, company, State government, wildlife experts और forest department, हाथी, बिजली इस्तेमाल करने वाले लोग और आने वाली पीढ़ियाँ।",
+     "अब options। पहला, जैसा कहा गया, एक महीने में मंज़ूरी, ऊपर के अधिकारी ख़ुश होंगे, लेकिन due process टूटेगा, और court में फ़ैसला पलटने और टकराव का ख़तरा है। दूसरा, project को सीधे ख़ारिज करना, जंगल बचेगा, लेकिन राष्ट्रीय ज़रूरत अनदेखी होगी, और ये मेरी भूमिका से बाहर है। तीसरा, क़ानून का पूरा पालन और विकल्पों की तलाश, धीमा है, लेकिन lawful, fair और टिकाऊ है।",
+     "Course of action। सरकार को लिखित में बताइए कि deadline क़ानूनी क़दमों से ऊपर नहीं हो सकती। Consent forms की जाँच कराइए, और Forest Rights Act, दो हज़ार छह के तहत, अच्छी तरह समझाकर, नई public hearing और gram sabha consultation कीजिए। Forest department के साथ corridor और impact study कराइए, और company से redesign या किसी मौजूदा reservoir का विकल्प परखने को कहिए। अगर project आगे बढ़े, तो fair compensation, जहाँ हो सके ज़मीन के बदले ज़मीन, स्थानीय नौकरियाँ और skill training पक्की कीजिए।",
+     "आख़िर में long term measures और values। ऐसे साफ़ siting नियम, जो projects को हाथियों के corridors से बाहर रखें, और projects का पारदर्शी data। Values हैं, integrity, courage, empathy, impartiality और stewardship।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Part a और part b दोनों आए या नहीं, सभी stakeholders के नाम हैं या नहीं, options के merits और demerits हैं या नहीं, और values के साथ lawful, humane और practical course of action है या नहीं।"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "q": "Pilgrimage fairs held at river confluences are a living part of India's cultural heritage. Discuss their cultural and social significance, with suitable examples.",
+   "case": false,
+   "topic": "gangasagar"
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "q": "Examine how relief and climate shape the rivers of the Levant region of West Asia. Why do transboundary rivers in this region remain a source of tension?",
+   "case": false,
+   "topic": "lebanon"
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "\"Agriculture needs national coordination, but its regional diversity calls for State-level flexibility.\" In the light of this statement, examine the case for moving agriculture from the State List to the Concurrent List and its implications for cooperative federalism.",
+   "case": false,
+   "topic": "concurrent"
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "Decentralised planning at the Gram Panchayat level has often remained vertical and fragmented. Examine the reasons, and suggest how the Gram Sabha can be made the centre of participatory planning.",
+   "case": false,
+   "topic": "gramswaraj"
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "Some fundamental rights belong only to citizens, while others protect every person. In this light, examine the limits within which the State may regulate the activities of foreign nationals and Overseas Citizens of India.",
+   "case": false,
+   "topic": "immigration"
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "Bt cotton remains India's only genetically modified crop approved for commercial cultivation, even as unapproved GM seeds spread on farms. Critically examine the causes of this regulatory deadlock and suggest a science-based biosafety framework for GM crops.",
+   "case": false,
+   "topic": "gmcrops"
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "As solar power grows, energy storage has become central to India's grid. Compare pumped storage hydropower with battery energy storage systems as options for India, and examine the environmental concerns over the push for pumped storage.",
+   "case": false,
+   "topic": "pumped"
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "The GST Amendment Bills, 2026 propose to remove the power of arrest and raise the threshold for prosecution. Examine how far such decriminalisation can make tax administration trust-based without weakening deterrence against evasion.",
+   "case": false,
+   "topic": "gstbills"
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "q": "Compassion and objectivity are both expected of a public servant who administers welfare. Are the two in conflict? Explain with an example from public administration.",
+   "case": false,
+   "topic": "ethics"
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "q": "You are the District Collector of a hilly, forested district. A private company has proposed a pumped storage project whose upper reservoir would submerge farmland and community forest of two tribal villages and cut across a known elephant corridor. To meet a national storage target, the State government wants it cleared within a month. Villagers fear losing their land and forest rights, while some young people want the promised jobs. Wildlife experts warn that blocking the corridor will push elephants into villages. A senior officer hints that delay could hurt your career, and local reporters say consent forms were signed without explanation.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate the options available to you and suggest the course of action you should take, with reasons.",
+   "case": true,
+   "topic": "ethics_case"
+  }
+ ]
+}
