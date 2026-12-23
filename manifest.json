@@ -7928,7 +7928,22 @@
    "cover": "pa2312-in-5a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/22_December_2026/pa2312-in-5a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: Gangasagar Mela\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Gangasagar Mela | 22 December 2026\nThe questions went live at 2 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 3:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS1",
-   "answer": "✅ The Concept: (c) Statement-I is correct but Statement-II is incorrect\n🎯 The UPSC Prep-Check: (c) Only three\n🏆 The UPSC Expert: (b) There is only one correct statement."
+   "answer": "✅ The Concept: (c) Statement-I is correct but Statement-II is incorrect\n🎯 The UPSC Prep-Check: (c) Only three\n🏆 The UPSC Expert: (b) There is only one correct statement.",
+   "sync": {
+    "result": "FAIL",
+    "md5": "7f33444cb0e75130155e7b10e6976e7b",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Island\" – heard \"second\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Sage\" – heard \"sahi\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Temple\" – heard \"three\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-23T10:41+05:30",
+    "names": [
+     "Island",
+     "Sage",
+     "Temple"
+    ]
+   }
   },
   {
    "platform": "instagram",
@@ -8111,7 +8126,22 @@
    ],
    "caption": "✅ GS-I MCQ answers explained – all 3 levels: Gangasagar Mela\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Gangasagar Mela | 22 December 2026\nThe questions went live at 2 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 3:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (c) Statement-I is correct but Statement-II is incorrect\n🎯 The UPSC Prep-Check: (c) Only three\n🏆 The UPSC Expert: (b) There is only one correct statement.",
-   "title": "GS-I | MCQs Explained (3 levels) – Gangasagar Mela | 22 December 2026"
+   "title": "GS-I | MCQs Explained (3 levels) – Gangasagar Mela | 22 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "7f33444cb0e75130155e7b10e6976e7b",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Island\" – heard \"second\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Sage\" – heard \"sahi\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Temple\" – heard \"three\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-23T10:41+05:30",
+    "names": [
+     "Island",
+     "Sage",
+     "Temple"
+    ]
+   }
   },
   {
    "platform": "facebook",
@@ -8335,7 +8365,22 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "03f15ca6c78d78db525c48b34c9930ad",
+    "why": [
+     "T5 ROBOTIC – name heard wrongly: \"Island\" – heard \"sun\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Sage\" – heard \"sahi\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Temple\" – heard \"three\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+    ],
+    "checked": "2026-12-23T10:41+05:30",
+    "names": [
+     "Island",
+     "Sage",
+     "Temple"
+    ]
+   }
   },
   {
    "platform": "youtube",
