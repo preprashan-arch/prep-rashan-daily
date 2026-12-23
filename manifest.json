@@ -1659,7 +1659,14 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/22_December_2026/pa2312-in-8q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "ea49924e9fc0850ea70d803790e63f3c",
+    "why": [],
+    "checked": "2026-12-23T10:10+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "facebook",
@@ -1722,7 +1729,14 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "ea49924e9fc0850ea70d803790e63f3c",
+    "why": [],
+    "checked": "2026-12-23T10:10+05:30",
+    "checker": "simple"
+   }
   },
   {
    "day": 1,
@@ -4475,7 +4489,14 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "5ef870952bb7bbbb65a1f72cb85d6c3e",
+    "why": [],
+    "checked": "2026-12-23T10:10+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "youtube",
@@ -9614,7 +9635,16 @@
    "cover": "pa2312-in-8a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/22_December_2026/pa2312-in-8a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: Siddha Day and the Siddha system\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Siddha Day and the Siddha system | 22 December 2026\nThe questions went live at 8 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 9:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS1",
-   "answer": "✅ The Concept: (d) Illness is an imbalance of three humours that shows across the body\n🎯 The UPSC Prep-Check: (d) All four\n🏆 The UPSC Expert: (d) A-2, B-1, C-4, D-3"
+   "answer": "✅ The Concept: (d) Illness is an imbalance of three humours that shows across the body\n🎯 The UPSC Prep-Check: (d) All four\n🏆 The UPSC Expert: (d) A-2, B-1, C-4, D-3",
+   "sync": {
+    "result": "FAIL",
+    "md5": "962e08d42630819d5bd1edff1f2193c2",
+    "why": [
+     "A6 end 1: source gap 0.22s at a known sentence end (288.04s) – the clip is not padded to 0.25s of silence there (clip has 0.24s at 20.77s)"
+    ],
+    "checked": "2026-12-23T10:10+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "instagram",
@@ -9666,7 +9696,14 @@
    "cover": "pa2312-in-8c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/22_December_2026/pa2312-in-8c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: Siddha Day\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Siddha Day | 22 December 2026\nThe concept behind the 8 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 5.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS1",
-   "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan"
+   "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
+   "sync": {
+    "result": "PASS",
+    "md5": "6424322186225cc0fb1b117e4cf00f2b",
+    "why": [],
+    "checked": "2026-12-23T10:10+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "facebook",
@@ -9790,7 +9827,16 @@
    ],
    "caption": "✅ GS-I MCQ answers explained – all 3 levels: Siddha Day and the Siddha system\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Siddha Day and the Siddha system | 22 December 2026\nThe questions went live at 8 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 9:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (d) Illness is an imbalance of three humours that shows across the body\n🎯 The UPSC Prep-Check: (d) All four\n🏆 The UPSC Expert: (d) A-2, B-1, C-4, D-3",
-   "title": "GS-I | MCQs Explained (3 levels) – Siddha Day and the Siddha system | 22 December 2026"
+   "title": "GS-I | MCQs Explained (3 levels) – Siddha Day and the Siddha system | 22 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "962e08d42630819d5bd1edff1f2193c2",
+    "why": [
+     "A6 end 1: source gap 0.22s at a known sentence end (288.04s) – the clip is not padded to 0.25s of silence there (clip has 0.24s at 20.77s)"
+    ],
+    "checked": "2026-12-23T10:10+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "facebook",
@@ -9841,7 +9887,14 @@
    ],
    "caption": "💡 The concept behind the GS-I MCQ: Siddha Day\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Siddha Day | 22 December 2026\nThe concept behind the 8 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 5.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
-   "title": "GS-I | Concept – Siddha Day | 22 December 2026"
+   "title": "GS-I | Concept – Siddha Day | 22 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "6424322186225cc0fb1b117e4cf00f2b",
+    "why": [],
+    "checked": "2026-12-23T10:10+05:30",
+    "checker": "simple"
+   }
   },
   {
    "kind": "photo",
@@ -10007,7 +10060,16 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "8a6dba41704b86b29db22201abd17ca6",
+    "why": [
+     "A6 end 1: source gap 0.22s at a known sentence end (288.04s) – the clip is not padded to 0.25s of silence there (clip has 0.24s at 20.77s)"
+    ],
+    "checked": "2026-12-23T10:10+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "youtube",
@@ -10077,7 +10139,14 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "c032b1e163b5d6bc269408bd8d75789b",
+    "why": [],
+    "checked": "2026-12-23T10:10+05:30",
+    "checker": "simple"
+   }
   }
  ],
  "extras": [
