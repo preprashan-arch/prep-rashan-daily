@@ -7933,10 +7933,16 @@
     "result": "FAIL",
     "md5": "57e0c558c9f2775d6d0b74c64f6fc208",
     "why": [
-     "A6 span 2 ends inside the sound (153.16s) – no pause there"
+     "T5 ROBOTIC – name heard wrongly: \"Island\" – heard \"second\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Sage\" – heard \"sahi\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Temple\" – heard \"three\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-23T10:12+05:30",
-    "checker": "simple"
+    "checked": "2026-12-23T10:38+05:30",
+    "names": [
+     "Island",
+     "Sage",
+     "Temple"
+    ]
    }
   },
   {
@@ -8125,10 +8131,16 @@
     "result": "FAIL",
     "md5": "57e0c558c9f2775d6d0b74c64f6fc208",
     "why": [
-     "A6 span 2 ends inside the sound (153.16s) – no pause there"
+     "T5 ROBOTIC – name heard wrongly: \"Island\" – heard \"second\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Sage\" – heard \"sahi\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Temple\" – heard \"three\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-23T10:12+05:30",
-    "checker": "simple"
+    "checked": "2026-12-23T10:38+05:30",
+    "names": [
+     "Island",
+     "Sage",
+     "Temple"
+    ]
    }
   },
   {
@@ -8358,10 +8370,16 @@
     "result": "FAIL",
     "md5": "32f3dd03e3a6de518249f4e9195f812c",
     "why": [
-     "A6 span 2 ends inside the sound (153.16s) – no pause there"
+     "T5 ROBOTIC – name heard wrongly: \"Island\" – heard \"is\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Sage\" – heard \"are\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+     "T5 ROBOTIC – name heard wrongly: \"Temple\" – heard \"three\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
     ],
-    "checked": "2026-12-23T10:12+05:30",
-    "checker": "simple"
+    "checked": "2026-12-23T10:38+05:30",
+    "names": [
+     "Island",
+     "Sage",
+     "Temple"
+    ]
    }
   },
   {
