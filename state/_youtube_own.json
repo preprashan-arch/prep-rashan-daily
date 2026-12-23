@@ -3,46 +3,18 @@
  "links": {},
  "run": {
   "date": "2026-12-23",
-  "started": "2026-12-23T11:00+05:30",
+  "started": "2026-12-23T12:51+05:30",
   "phase": "finished",
-  "items": 2,
-  "done": [
-   {
-    "file": "22_December_2026",
-    "id": "pa2312-yo-4a",
-    "title": "GS-IV MCQ Answers Explained (3 levels): Ethics | UPSC Prelims | 22 December 2026 #Shorts",
-    "status": "done",
-    "video": "5N3-7jBFolk",
-    "url": "https://youtu.be/5N3-7jBFolk",
-    "via": "own",
-    "uploaded": "2026-12-23T11:01+05:30",
-    "scheduled": "2026-12-23T13:10:00+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-23T11:01+05:30"
-   },
-   {
-    "file": "22_December_2026",
-    "id": "pa2312-yo-5a",
-    "title": "GS-I MCQ Answers Explained (3 levels): Gangasagar Mela | UPSC Prelims | 22 December 2026 #",
-    "status": "done",
-    "video": "oS-lXqBqj-I",
-    "url": "https://youtu.be/oS-lXqBqj-I",
-    "via": "own",
-    "uploaded": "2026-12-23T11:01+05:30",
-    "scheduled": "2026-12-23T15:02:00+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-23T11:01+05:30"
-   }
-  ],
+  "items": 0,
+  "done": [],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
-  "mode": "morning",
-  "finished": "2026-12-23T11:02+05:30",
-  "updated": "2026-12-23T11:02+05:30"
+  "mode": "midday",
+  "finished": "2026-12-23T12:51+05:30",
+  "note": "nothing to upload today",
+  "updated": "2026-12-23T12:51+05:30"
  },
  "check": {
   "date": "2026-12-23",
