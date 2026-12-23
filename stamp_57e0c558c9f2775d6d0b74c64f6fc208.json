@@ -1,0 +1,14 @@
+{
+ "result": "FAIL",
+ "md5": "57e0c558c9f2775d6d0b74c64f6fc208",
+ "why": [
+  "A6 span 2 ends inside the sound (153.16s) – no pause there"
+ ],
+ "checked": "2026-12-23T10:09+05:30",
+ "checker": "simple",
+ "ids": [
+  "pa2312-fa-5a",
+  "pa2312-in-5a"
+ ],
+ "name": "pa2312-in-5a_B1.mp4"
+}
