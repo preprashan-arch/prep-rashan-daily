@@ -6,7 +6,7 @@
   "A6 span 2 starts in a pause of only 0.21s (3717.41s) – not at a known sentence or piece end (need 0.25s)",
   "C4 span 2 starts inside a sentence (3717.4s, in \"सही जवाब है ऑप्शन सी।\")"
  ],
- "checked": "2026-12-23T10:08+05:30",
+ "checked": "2026-12-23T10:12+05:30",
  "checker": "simple",
  "ids": [
   "pa2312-yo-4a"
