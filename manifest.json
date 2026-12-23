@@ -7334,14 +7334,14 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 13,
-   "length": 60.7,
+   "length": 57.7,
    "clip_at": [
     [
-     3661.53,
+     3660.83,
      3678.47
     ],
     [
-     3717.41,
+     3721.06,
      3737.27
     ],
     [
@@ -7357,26 +7357,15 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/22_December_2026/pa2312-in-4a_B1.mp4"
      ],
-     "md5": "2de2613b9622dfb04e8283e3ae64d014",
-     "size": 2171881,
+     "md5": "72555c01ff0f31f4e2b42c05a5b27a2c",
+     "size": 2229785,
      "name": "pa2312-in-4a_B1.mp4"
     }
    ],
    "cover": "pa2312-in-4a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/22_December_2026/pa2312-in-4a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-IV MCQ answers explained – all 3 levels: Ethics\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV MCQs Explained – Ethics | 22 December 2026\nThe questions went live at 12 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 1:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS4",
-   "answer": "✅ The Concept: (a) Decide on the scientific evidence and explain it openly\n🎯 The UPSC Prep-Check: (c) Assess the other sites and the corridor's value openly\n🏆 The UPSC Expert: (d) Verify the facts and follow due process fairly",
-   "sync": {
-    "result": "FAIL",
-    "md5": "2de2613b9622dfb04e8283e3ae64d014",
-    "why": [
-     "A6 span 1 starts inside the sound (3661.53s) – no pause there",
-     "A6 span 2 starts in a pause of only 0.21s (3717.41s) – not at a known sentence or piece end (need 0.25s)",
-     "C4 span 2 starts inside a sentence (3717.4s, in \"सही जवाब है ऑप्शन सी।\")"
-    ],
-    "checked": "2026-12-23T10:12+05:30",
-    "checker": "simple"
-   }
+   "answer": "✅ The Concept: (a) Decide on the scientific evidence and explain it openly\n🎯 The UPSC Prep-Check: (c) Assess the other sites and the corridor's value openly\n🏆 The UPSC Expert: (d) Verify the facts and follow due process fairly"
   },
   {
    "platform": "instagram",
@@ -7529,14 +7518,14 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 13,
-   "length": 60.7,
+   "length": 57.7,
    "clip_at": [
     [
-     3661.53,
+     3660.83,
      3678.47
     ],
     [
-     3717.41,
+     3721.06,
      3737.27
     ],
     [
@@ -7552,25 +7541,14 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/22_December_2026/pa2312-in-4a_B1.mp4"
      ],
-     "md5": "2de2613b9622dfb04e8283e3ae64d014",
-     "size": 2171881,
+     "md5": "72555c01ff0f31f4e2b42c05a5b27a2c",
+     "size": 2229785,
      "name": "pa2312-in-4a_B1.mp4"
     }
    ],
    "caption": "✅ GS-IV MCQ answers explained – all 3 levels: Ethics\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV MCQs Explained – Ethics | 22 December 2026\nThe questions went live at 12 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 1:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (a) Decide on the scientific evidence and explain it openly\n🎯 The UPSC Prep-Check: (c) Assess the other sites and the corridor's value openly\n🏆 The UPSC Expert: (d) Verify the facts and follow due process fairly",
-   "title": "GS-IV | MCQs Explained (3 levels) – Ethics | 22 December 2026",
-   "sync": {
-    "result": "FAIL",
-    "md5": "2de2613b9622dfb04e8283e3ae64d014",
-    "why": [
-     "A6 span 1 starts inside the sound (3661.53s) – no pause there",
-     "A6 span 2 starts in a pause of only 0.21s (3717.41s) – not at a known sentence or piece end (need 0.25s)",
-     "C4 span 2 starts inside a sentence (3717.4s, in \"सही जवाब है ऑप्शन सी।\")"
-    ],
-    "checked": "2026-12-23T10:12+05:30",
-    "checker": "simple"
-   }
+   "title": "GS-IV | MCQs Explained (3 levels) – Ethics | 22 December 2026"
   },
   {
    "platform": "facebook",
@@ -7745,14 +7723,14 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 13,
-   "length": 60.7,
+   "length": 57.7,
    "clip_at": [
     [
-     3661.53,
+     3660.83,
      3678.47
     ],
     [
-     3717.41,
+     3721.06,
      3737.27
     ],
     [
@@ -7768,8 +7746,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/22_December_2026/pa2312-in-4a_yt_B1_916.mp4"
      ],
-     "md5": "938b242024e6835b8b841d01551cc66f",
-     "size": 2312330,
+     "md5": "187b962785314b227795f6702ce62a73",
+     "size": 2330769,
      "name": "pa2312-in-4a_yt_B1_916.mp4"
     }
    ],
@@ -7794,18 +7772,7 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ],
-   "sync": {
-    "result": "FAIL",
-    "md5": "938b242024e6835b8b841d01551cc66f",
-    "why": [
-     "A6 span 1 starts inside the sound (3661.53s) – no pause there",
-     "A6 span 2 starts in a pause of only 0.21s (3717.41s) – not at a known sentence or piece end (need 0.25s)",
-     "C4 span 2 starts inside a sentence (3717.4s, in \"सही जवाब है ऑप्शन सी।\")"
-    ],
-    "checked": "2026-12-23T10:12+05:30",
-    "checker": "simple"
-   }
+   ]
   },
   {
    "platform": "youtube",
@@ -9639,24 +9606,15 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/22_December_2026/pa2312-in-8a_B1.mp4"
      ],
-     "md5": "962e08d42630819d5bd1edff1f2193c2",
-     "size": 2371783,
+     "md5": "0d19109705528d6862b9abf0917a6736",
+     "size": 2346032,
      "name": "pa2312-in-8a_B1.mp4"
     }
    ],
    "cover": "pa2312-in-8a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/22_December_2026/pa2312-in-8a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: Siddha Day and the Siddha system\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Siddha Day and the Siddha system | 22 December 2026\nThe questions went live at 8 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 9:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS1",
-   "answer": "✅ The Concept: (d) Illness is an imbalance of three humours that shows across the body\n🎯 The UPSC Prep-Check: (d) All four\n🏆 The UPSC Expert: (d) A-2, B-1, C-4, D-3",
-   "sync": {
-    "result": "FAIL",
-    "md5": "962e08d42630819d5bd1edff1f2193c2",
-    "why": [
-     "A6 end 1: source gap 0.22s at a known sentence end (288.04s) – the clip is not padded to 0.25s of silence there (clip has 0.24s at 20.77s)"
-    ],
-    "checked": "2026-12-23T10:12+05:30",
-    "checker": "simple"
-   }
+   "answer": "✅ The Concept: (d) Illness is an imbalance of three humours that shows across the body\n🎯 The UPSC Prep-Check: (d) All four\n🏆 The UPSC Expert: (d) A-2, B-1, C-4, D-3"
   },
   {
    "platform": "instagram",
@@ -9832,23 +9790,14 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/22_December_2026/pa2312-in-8a_B1.mp4"
      ],
-     "md5": "962e08d42630819d5bd1edff1f2193c2",
-     "size": 2371783,
+     "md5": "0d19109705528d6862b9abf0917a6736",
+     "size": 2346032,
      "name": "pa2312-in-8a_B1.mp4"
     }
    ],
    "caption": "✅ GS-I MCQ answers explained – all 3 levels: Siddha Day and the Siddha system\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Siddha Day and the Siddha system | 22 December 2026\nThe questions went live at 8 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 9:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (d) Illness is an imbalance of three humours that shows across the body\n🎯 The UPSC Prep-Check: (d) All four\n🏆 The UPSC Expert: (d) A-2, B-1, C-4, D-3",
-   "title": "GS-I | MCQs Explained (3 levels) – Siddha Day and the Siddha system | 22 December 2026",
-   "sync": {
-    "result": "FAIL",
-    "md5": "962e08d42630819d5bd1edff1f2193c2",
-    "why": [
-     "A6 end 1: source gap 0.22s at a known sentence end (288.04s) – the clip is not padded to 0.25s of silence there (clip has 0.24s at 20.77s)"
-    ],
-    "checked": "2026-12-23T10:12+05:30",
-    "checker": "simple"
-   }
+   "title": "GS-I | MCQs Explained (3 levels) – Siddha Day and the Siddha system | 22 December 2026"
   },
   {
    "platform": "facebook",
@@ -10046,8 +9995,8 @@
      "urls": [
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/22_December_2026/pa2312-in-8a_yt_B1_916.mp4"
      ],
-     "md5": "8a6dba41704b86b29db22201abd17ca6",
-     "size": 2514696,
+     "md5": "4ba5b7e7d83a94a7a949972dc122568d",
+     "size": 2495898,
      "name": "pa2312-in-8a_yt_B1_916.mp4"
     }
    ],
@@ -10072,16 +10021,7 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ],
-   "sync": {
-    "result": "FAIL",
-    "md5": "8a6dba41704b86b29db22201abd17ca6",
-    "why": [
-     "A6 end 1: source gap 0.22s at a known sentence end (288.04s) – the clip is not padded to 0.25s of silence there (clip has 0.24s at 20.77s)"
-    ],
-    "checked": "2026-12-23T10:12+05:30",
-    "checker": "simple"
-   }
+   ]
   },
   {
    "platform": "youtube",
