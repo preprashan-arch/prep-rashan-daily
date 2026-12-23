@@ -1568,6 +1568,36 @@
    "url": "https://www.instagram.com/reel/DhS-PeqOTLo/",
    "tries": 0,
    "time": "2026-12-23T21:11+05:30"
+  },
+  "pa2312-te-8c": {
+   "status": "done",
+   "id": 3095,
+   "url": "https://t.me/Prep_Rashan/3095",
+   "tries": 0,
+   "time": "2026-12-23T21:32+05:30"
+  },
+  "v51-20-ti": {
+   "status": "done",
+   "id": 3096,
+   "url": "https://t.me/Prep_Rashan/3096",
+   "tries": 0,
+   "time": "2026-12-23T21:32+05:30"
+  },
+  "pa2312-fa-8p": {
+   "status": "done",
+   "id": "1465479556641770_122119415253531280",
+   "photo_id": "122119415157531280",
+   "url": "https://www.facebook.com/122107782309531280/posts/122119415253531280",
+   "tries": 0,
+   "time": "2026-12-23T21:32+05:30"
+  },
+  "best-fb-2026-12-23": {
+   "status": "done",
+   "id": "1844061960217766",
+   "url": "https://www.facebook.com/reel/1844061960217766/",
+   "source": "pa2312-in-2q",
+   "tries": 0,
+   "time": "2026-12-23T21:32+05:30"
   }
  },
  "links": {
