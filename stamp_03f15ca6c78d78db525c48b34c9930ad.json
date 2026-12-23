@@ -1,0 +1,19 @@
+{
+ "result": "FAIL",
+ "md5": "03f15ca6c78d78db525c48b34c9930ad",
+ "why": [
+  "T5 ROBOTIC – name heard wrongly: \"Island\" – heard \"sun\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+  "T5 ROBOTIC – name heard wrongly: \"Sage\" – heard \"sahi\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)",
+  "T5 ROBOTIC – name heard wrongly: \"Temple\" – heard \"three\" -> add it to both pronunciation files and re-voice (or sync_check.py confirm with evidence)"
+ ],
+ "checked": "2026-12-23T10:41+05:30",
+ "names": [
+  "Island",
+  "Sage",
+  "Temple"
+ ],
+ "ids": [
+  "pa2312-yo-5a"
+ ],
+ "name": "pa2312-in-5a_yt_B1_916.mp4"
+}
