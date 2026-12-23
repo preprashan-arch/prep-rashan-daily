@@ -1303,6 +1303,31 @@
    "time": "2026-12-23T18:07+05:30",
    "boost": "done",
    "yt_in_comment": false
+  },
+  "mains-premiere-23 December 2026": {
+   "platform": "youtube",
+   "status": "done",
+   "id": "i92d-q8zUMg",
+   "url": "https://youtu.be/i92d-q8zUMg",
+   "publish_at": "2026-12-23T20:15:00+05:30",
+   "av_check": "PASS",
+   "av_md5": "65e0eb057c24414a12b438b81a806f06",
+   "questions": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    9
+   ],
+   "via": "composio",
+   "thumb": "pending – YTOWN MD order #170 (Composio quota out)",
+   "lang": "pending – YTOWN #170",
+   "scheduled": "pending – YTOWN #170 (publishAt 20:15)",
+   "owner_rule": "no reply in 30 min after the 17:49 send - uploaded (owner 21 Nov 2026 19:13)",
+   "premiere": "PC MD order #171 (late upload, v194)",
+   "time": "2026-12-23T18:25+05:30",
+   "tries": 0
   }
  },
  "links": {
