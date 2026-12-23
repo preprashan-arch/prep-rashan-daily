@@ -470,6 +470,27 @@
    "lang": "hi",
    "processing": "succeeded",
    "error": null
+  },
+  "pa2312-te-1a": {
+   "status": "done",
+   "id": 3016,
+   "url": "https://t.me/Prep_Rashan/3016",
+   "tries": 0,
+   "time": "2026-12-23T11:11+05:30"
+  },
+  "pa2312-in-1a": {
+   "status": "done",
+   "id": "18678488068048607",
+   "url": "https://www.instagram.com/reel/DhR5gtyvI0v/",
+   "tries": 0,
+   "time": "2026-12-23T11:11+05:30"
+  },
+  "pa2312-fa-1a": {
+   "status": "done",
+   "id": "1424277262893305",
+   "url": "https://www.facebook.com/reel/1424277262893305/",
+   "tries": 0,
+   "time": "2026-12-23T11:11+05:30"
   }
  },
  "links": {
