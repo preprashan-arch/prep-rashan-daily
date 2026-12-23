@@ -3,16 +3,16 @@
  "links": {},
  "run": {
   "date": "2026-12-23",
-  "started": "2026-12-23T10:31+05:30",
-  "phase": "processing",
-  "items": 33,
+  "started": "2026-12-23T11:00+05:30",
+  "phase": "staging",
+  "items": 2,
   "done": [],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
-  "updated": "2026-12-23T10:32+05:30"
+  "updated": "2026-12-23T11:00+05:30"
  },
  "check": {
   "date": "2026-12-23",
