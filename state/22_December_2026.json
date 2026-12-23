@@ -1414,6 +1414,20 @@
    "time": "2026-12-23T19:31+05:30",
    "boost": "done",
    "yt_in_comment": false
+  },
+  "pa2312-in-7c": {
+   "status": "done",
+   "id": "18666340081004277",
+   "url": "https://www.instagram.com/reel/DhSzenUgD89/",
+   "tries": 0,
+   "time": "2026-12-23T19:37+05:30"
+  },
+  "pa2312-fa-7c": {
+   "status": "done",
+   "id": "1892198278646094",
+   "url": "https://www.facebook.com/reel/1892198278646094/",
+   "tries": 0,
+   "time": "2026-12-23T19:37+05:30"
   }
  },
  "links": {
