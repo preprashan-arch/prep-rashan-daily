@@ -4078,7 +4078,17 @@
     }
    ],
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/22_December_2026/Daily_Current_Affairs_-_Rashan_22_December_2026_PPT_Video_Hindi_Captions.srt",
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/22_December_2026/thumb_ppt.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/22_December_2026/thumb_ppt.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "f8c7be5e8441c958e7156552efa12241",
+    "why": [],
+    "checked": "2026-12-23T09:20+05:30",
+    "reviewed": "Listened 23 Dec 2026 07:3x IST (large-v3-turbo on the real video): T0 5240.6 s heard 5239.2–5244 s 'core industries, November में 4.5 और October में 11.6%' – the voice is there, CPU speech-model miss",
+    "fails_before": [
+     "T0 MISSING voice 5240.6s: \"November में चार point पाँच और October में ग्यारह point छह percent,\" (heard 44%)"
+    ]
+   }
   },
   {
    "platform": "youtube",
@@ -4612,7 +4622,13 @@
     }
    ],
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/22_December_2026/Daily_Current_Affairs_-_Rashan_22_December_2026_MCQs_Video_Hindi_Captions.srt",
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/22_December_2026/thumb_d1.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/22_December_2026/thumb_d1.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "4915406ab9e028b4a11416d6877c246b",
+    "why": [],
+    "checked": "2026-12-23T09:20+05:30"
+   }
   },
   {
    "platform": "youtube",
@@ -5201,7 +5217,13 @@
     }
    ],
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/22_December_2026/Daily_Current_Affairs_-_Rashan_22_December_2026_MCQs_and_Explanations_Video_Hindi_Captions.srt",
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/22_December_2026/thumb_d2.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/22_December_2026/thumb_d2.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "32b63178932d6fc4aac9875d02714041",
+    "why": [],
+    "checked": "2026-12-23T09:20+05:30"
+   }
   },
   {
    "platform": "telegram",
