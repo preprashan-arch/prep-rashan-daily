@@ -535,6 +535,20 @@
    "time": "2026-12-23T11:31+05:30",
    "boost": "done",
    "yt_in_comment": false
+  },
+  "v51-pdf-dca": {
+   "status": "done",
+   "id": 3019,
+   "url": "https://t.me/Prep_Rashan/3019",
+   "tries": 0,
+   "time": "2026-12-23T11:50+05:30"
+  },
+  "v51-pdf-mcq": {
+   "status": "done",
+   "id": 3020,
+   "url": "https://t.me/Prep_Rashan/3020",
+   "tries": 0,
+   "time": "2026-12-23T11:50+05:30"
   }
  },
  "links": {
