@@ -1325,9 +1325,11 @@
    "lang": "pending – YTOWN #170",
    "scheduled": "pending – YTOWN #170 (publishAt 20:15)",
    "owner_rule": "no reply in 30 min after the 17:49 send - uploaded (owner 21 Nov 2026 19:13)",
-   "premiere": "PC MD order #171 (late upload, v194)",
+   "premiere": "set",
    "time": "2026-12-23T18:25+05:30",
-   "tries": 0
+   "tries": 0,
+   "premiere_set_at": "2026-12-23T18:28+05:30",
+   "premiere_by": "PC (Claude in Chrome, YouTube Studio) – MD order #171"
   },
   "mains-live-te-23 December 2026": {
    "platform": "telegram",
