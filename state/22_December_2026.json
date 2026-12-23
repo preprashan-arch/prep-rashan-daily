@@ -773,7 +773,9 @@
    "id": "1212333541149369",
    "url": "https://www.facebook.com/reel/1212333541149369/",
    "tries": 0,
-   "time": "2026-12-23T13:13+05:30"
+   "time": "2026-12-23T13:13+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "v51-10-fs": {
    "status": "done",
