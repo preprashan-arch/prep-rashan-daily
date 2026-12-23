@@ -751,7 +751,14 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/22_December_2026/pa2312-in-4q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "cca4836320fa7666de29342ed796a8d1",
+    "why": [],
+    "checked": "2026-12-23T10:08+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "facebook",
@@ -814,7 +821,14 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "cca4836320fa7666de29342ed796a8d1",
+    "why": [],
+    "checked": "2026-12-23T10:08+05:30",
+    "checker": "simple"
+   }
   },
   {
    "day": 1,
@@ -3911,7 +3925,14 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "b273d7bd378748458c53b2201d8096d4",
+    "why": [],
+    "checked": "2026-12-23T10:08+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "youtube",
@@ -7248,7 +7269,18 @@
    "cover": "pa2312-in-4a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/22_December_2026/pa2312-in-4a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-IV MCQ answers explained – all 3 levels: Ethics\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV MCQs Explained – Ethics | 22 December 2026\nThe questions went live at 12 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 1:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS4",
-   "answer": "✅ The Concept: (a) Decide on the scientific evidence and explain it openly\n🎯 The UPSC Prep-Check: (c) Assess the other sites and the corridor's value openly\n🏆 The UPSC Expert: (d) Verify the facts and follow due process fairly"
+   "answer": "✅ The Concept: (a) Decide on the scientific evidence and explain it openly\n🎯 The UPSC Prep-Check: (c) Assess the other sites and the corridor's value openly\n🏆 The UPSC Expert: (d) Verify the facts and follow due process fairly",
+   "sync": {
+    "result": "FAIL",
+    "md5": "2de2613b9622dfb04e8283e3ae64d014",
+    "why": [
+     "A6 span 1 starts inside the sound (3661.53s) – no pause there",
+     "A6 span 2 starts in a pause of only 0.21s (3717.41s) – not at a known sentence or piece end (need 0.25s)",
+     "C4 span 2 starts inside a sentence (3717.4s, in \"सही जवाब है ऑप्शन सी।\")"
+    ],
+    "checked": "2026-12-23T10:08+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "instagram",
@@ -7300,7 +7332,14 @@
    "cover": "pa2312-in-4c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/22_December_2026/pa2312-in-4c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-IV MCQ: Ethics in Today's News\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV Concept – Ethics in Today's News | 22 December 2026\nThe concept behind the 12 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 37.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS4",
-   "next_tag": "Next Question Tests your Knowledge on Gangasagar Mela at 2 PM"
+   "next_tag": "Next Question Tests your Knowledge on Gangasagar Mela at 2 PM",
+   "sync": {
+    "result": "PASS",
+    "md5": "ceeee2ec502f2bbad32684b156df099b",
+    "why": [],
+    "checked": "2026-12-23T10:08+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "facebook",
@@ -7424,7 +7463,18 @@
    ],
    "caption": "✅ GS-IV MCQ answers explained – all 3 levels: Ethics\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV MCQs Explained – Ethics | 22 December 2026\nThe questions went live at 12 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 1:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (a) Decide on the scientific evidence and explain it openly\n🎯 The UPSC Prep-Check: (c) Assess the other sites and the corridor's value openly\n🏆 The UPSC Expert: (d) Verify the facts and follow due process fairly",
-   "title": "GS-IV | MCQs Explained (3 levels) – Ethics | 22 December 2026"
+   "title": "GS-IV | MCQs Explained (3 levels) – Ethics | 22 December 2026",
+   "sync": {
+    "result": "FAIL",
+    "md5": "2de2613b9622dfb04e8283e3ae64d014",
+    "why": [
+     "A6 span 1 starts inside the sound (3661.53s) – no pause there",
+     "A6 span 2 starts in a pause of only 0.21s (3717.41s) – not at a known sentence or piece end (need 0.25s)",
+     "C4 span 2 starts inside a sentence (3717.4s, in \"सही जवाब है ऑप्शन सी।\")"
+    ],
+    "checked": "2026-12-23T10:08+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "facebook",
@@ -7475,7 +7525,14 @@
    ],
    "caption": "💡 The concept behind the GS-IV MCQ: Ethics in Today's News\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV Concept – Ethics in Today's News | 22 December 2026\nThe concept behind the 12 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 37.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Gangasagar Mela at 2 PM",
-   "title": "GS-IV | Concept – Ethics in Today's News | 22 December 2026"
+   "title": "GS-IV | Concept – Ethics in Today's News | 22 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "ceeee2ec502f2bbad32684b156df099b",
+    "why": [],
+    "checked": "2026-12-23T10:08+05:30",
+    "checker": "simple"
+   }
   },
   {
    "kind": "photo",
@@ -7641,7 +7698,18 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "FAIL",
+    "md5": "938b242024e6835b8b841d01551cc66f",
+    "why": [
+     "A6 span 1 starts inside the sound (3661.53s) – no pause there",
+     "A6 span 2 starts in a pause of only 0.21s (3717.41s) – not at a known sentence or piece end (need 0.25s)",
+     "C4 span 2 starts inside a sentence (3717.4s, in \"सही जवाब है ऑप्शन सी।\")"
+    ],
+    "checked": "2026-12-23T10:08+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "youtube",
@@ -7711,7 +7779,14 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "aafdc9688f4a9cf7fd2d540bfd91ece6",
+    "why": [],
+    "checked": "2026-12-23T10:08+05:30",
+    "checker": "simple"
+   }
   },
   {
    "platform": "instagram",
