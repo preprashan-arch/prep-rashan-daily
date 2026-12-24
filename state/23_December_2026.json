@@ -680,7 +680,8 @@
    "url": "https://www.facebook.com/reel/1714410263387302/",
    "raw": "{\"data\": {\"id\": \"1714410263387302\"}, \"error\": null, \"log_id\": \"log_HJ4JWUO5J1eK\", \"result_type\": \"completed\"}",
    "tries": 0,
-   "time": "2026-12-24T11:39+05:30"
+   "time": "2026-12-24T11:39+05:30",
+   "boost": "done"
   },
   "v51-08-ti": {
    "status": "done",
