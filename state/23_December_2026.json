@@ -1581,6 +1581,16 @@
    "reply_to": 3179,
    "tries": 0,
    "time": "2026-12-24T21:05+05:30"
+  },
+  "best-quiz-2026-12-24": {
+   "status": "done",
+   "id": 3181,
+   "url": "https://t.me/Prep_Rashan/3181",
+   "poll": 3182,
+   "source": "pa2412-in-1q",
+   "views": 136,
+   "tries": 0,
+   "time": "2026-12-24T21:06+05:30"
   }
  },
  "links": {
