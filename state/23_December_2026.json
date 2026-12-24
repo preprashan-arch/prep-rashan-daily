@@ -68,7 +68,9 @@
    "thumb": "set",
    "lang": "hi",
    "processing": "succeeded",
-   "error": null
+   "error": null,
+   "playlist": "added",
+   "playlist_via": "own"
   },
   "d1-yo-065": {
    "status": "done",
@@ -81,7 +83,9 @@
    "scheduled": "2026-12-24T10:00+05:30",
    "lang": "hi",
    "processing": "succeeded",
-   "error": null
+   "error": null,
+   "playlist": "added",
+   "playlist_via": "own"
   },
   "d2-yo-066": {
    "status": "done",
@@ -94,7 +98,9 @@
    "scheduled": "2026-12-24T20:55+05:30",
    "lang": "hi",
    "processing": "succeeded",
-   "error": null
+   "error": null,
+   "playlist": "added",
+   "playlist_via": "own"
   },
   "ci2412-yo-16": {
    "status": "done",
