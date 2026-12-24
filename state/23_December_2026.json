@@ -1046,7 +1046,9 @@
    "url": "https://www.facebook.com/reel/1569739811655148/",
    "raw": "{\"data\": {\"id\": \"1569739811655148\"}, \"error\": null, \"log_id\": \"log_oB7KgIvnIzk0\", \"result_type\": \"completed\"}",
    "tries": 0,
-   "time": "2026-12-24T14:11+05:30"
+   "time": "2026-12-24T14:11+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   }
  },
  "links": {
