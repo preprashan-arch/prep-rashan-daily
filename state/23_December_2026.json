@@ -1326,7 +1326,9 @@
    "url": "https://www.facebook.com/reel/1725699428920380/",
    "raw": "{\"data\": {\"id\": \"1725699428920380\"}, \"error\": null, \"log_id\": \"log_gjd6V8mQ459c\", \"result_type\": \"completed\"}",
    "tries": 0,
-   "time": "2026-12-24T18:05+05:30"
+   "time": "2026-12-24T18:05+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa2412-in-7q": {
    "status": "done",
