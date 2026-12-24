@@ -1365,7 +1365,8 @@
    "premiere": "set",
    "premiere_set_at": "2026-12-24T18:27+05:30",
    "premiere_by": "PC",
-   "premiere_checked": "2026-12-24T18:50+05:30 (record premiere set 18:27 by PC; YouTube read skipped – Composio quota out)"
+   "premiere_checked": "2026-12-24T18:50+05:30 (record premiere set 18:27 by PC; YouTube read skipped – Composio quota out)",
+   "public": "2026-12-24T20:15+05:30 (oEmbed 200)"
   },
   "mains-live-te-24 December 2026": {
    "platform": "telegram",
