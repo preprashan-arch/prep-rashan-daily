@@ -1279,6 +1279,61 @@
    "tries": 0,
    "time": "2026-12-24T17:40+05:30",
    "boost": "done"
+  },
+  "pa2412-te-7q1": {
+   "status": "done",
+   "id": 3160,
+   "url": "https://t.me/Prep_Rashan/3160",
+   "poll": 3161,
+   "tries": 0,
+   "time": "2026-12-24T18:05+05:30"
+  },
+  "pa2412-te-7q2": {
+   "status": "done",
+   "id": 3162,
+   "url": "https://t.me/Prep_Rashan/3162",
+   "poll": 3163,
+   "tries": 0,
+   "time": "2026-12-24T18:05+05:30"
+  },
+  "pa2412-te-7q3": {
+   "status": "done",
+   "id": 3164,
+   "url": "https://t.me/Prep_Rashan/3164",
+   "poll": 3165,
+   "tries": 0,
+   "time": "2026-12-24T18:05+05:30"
+  },
+  "v51-18-fs": {
+   "status": "done",
+   "id": "1837798850779229",
+   "url": null,
+   "raw": "{\"data\": {\"id\": null, \"post_id\": \"1837798850779229\", \"success\": true}, \"error\": null, \"log_id\": \"log_RFs8XmX9tOnJ\", \"result_type\": \"completed\"}",
+   "tries": 0,
+   "time": "2026-12-24T18:05+05:30"
+  },
+  "v51-18-is": {
+   "status": "done",
+   "id": "17959314645311953",
+   "url": "https://www.instagram.com/stories/prep_rashan/4059210359963916846",
+   "source": null,
+   "tries": 0,
+   "time": "2026-12-24T18:05+05:30"
+  },
+  "pa2412-fa-7q": {
+   "status": "done",
+   "id": "1725699428920380",
+   "url": "https://www.facebook.com/reel/1725699428920380/",
+   "raw": "{\"data\": {\"id\": \"1725699428920380\"}, \"error\": null, \"log_id\": \"log_gjd6V8mQ459c\", \"result_type\": \"completed\"}",
+   "tries": 0,
+   "time": "2026-12-24T18:05+05:30"
+  },
+  "pa2412-in-7q": {
+   "status": "done",
+   "id": "17918400300580218",
+   "url": "https://www.instagram.com/reel/DhVNxoHB_OJ/",
+   "tries": 0,
+   "time": "2026-12-24T18:05+05:30"
   }
  },
  "links": {
