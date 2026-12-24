@@ -721,7 +721,9 @@
    "live_url": "https://youtu.be/3P4vqu8paE0",
    "why": "restaged 11:07 by BUILD #173 after the 09:31 upload",
    "marked": "2026-12-24T11:44+05:30",
-   "status": "waiting"
+   "status": "done",
+   "closed": "2026-12-24T11:55+05:30",
+   "why_closed": "cancelled – owner Q28 A (24 Dec ~11:55): leave 3P4vqu8paE0 as it is; corrected copy DqTbN3HtIoA stays private, unused (MD order #175/#176)"
   }
  }
 }
