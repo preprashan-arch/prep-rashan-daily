@@ -1412,7 +1412,9 @@
    "id": "1489533289951377",
    "url": "https://www.facebook.com/reel/1489533289951377/",
    "tries": 0,
-   "time": "2026-12-24T19:10+05:30"
+   "time": "2026-12-24T19:10+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa2412-in-7a": {
    "status": "done",
