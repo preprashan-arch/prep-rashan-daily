@@ -765,6 +765,28 @@
    "source": null,
    "tries": 0,
    "time": "2026-12-24T11:59+05:30"
+  },
+  "pa2412-te-3a": {
+   "status": "done",
+   "id": 3125,
+   "url": "https://t.me/Prep_Rashan/3125",
+   "tries": 0,
+   "time": "2026-12-24T12:18+05:30"
+  },
+  "pa2412-fa-3a": {
+   "status": "done",
+   "id": "1154247117488605",
+   "url": "https://www.facebook.com/reel/1154247117488605/",
+   "raw": "{\"data\": {\"id\": \"1154247117488605\"}, \"error\": null, \"log_id\": \"log_uOZ8Y7hRppz1\", \"result_type\": \"completed\"}",
+   "tries": 0,
+   "time": "2026-12-24T12:18+05:30"
+  },
+  "pa2412-in-3a": {
+   "status": "done",
+   "id": "18136529092744192",
+   "url": "https://www.instagram.com/reel/DhUmAXUNpoi/",
+   "tries": 0,
+   "time": "2026-12-24T12:18+05:30"
   }
  },
  "links": {
