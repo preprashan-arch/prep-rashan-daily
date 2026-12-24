@@ -1225,7 +1225,9 @@
    "url": "https://www.facebook.com/reel/2670481343377969/",
    "raw": "{\"data\": {\"id\": \"2670481343377969\"}, \"error\": null, \"log_id\": \"log_MWVznUnav1tU\", \"result_type\": \"completed\"}",
    "tries": 0,
-   "time": "2026-12-24T17:03+05:30"
+   "time": "2026-12-24T17:03+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   }
  },
  "links": {
