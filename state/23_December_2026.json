@@ -1211,6 +1211,21 @@
    "url": "https://t.me/Prep_Rashan/3156",
    "tries": 0,
    "time": "2026-12-24T16:32+05:30"
+  },
+  "pa2412-te-6a": {
+   "status": "done",
+   "id": 3157,
+   "url": "https://t.me/Prep_Rashan/3157",
+   "tries": 0,
+   "time": "2026-12-24T17:03+05:30"
+  },
+  "pa2412-fa-6a": {
+   "status": "done",
+   "id": "2670481343377969",
+   "url": "https://www.facebook.com/reel/2670481343377969/",
+   "raw": "{\"data\": {\"id\": \"2670481343377969\"}, \"error\": null, \"log_id\": \"log_MWVznUnav1tU\", \"result_type\": \"completed\"}",
+   "tries": 0,
+   "time": "2026-12-24T17:03+05:30"
   }
  },
  "links": {
