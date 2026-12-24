@@ -1269,7 +1269,8 @@
    "url": "https://www.facebook.com/reel/2222878738601644/",
    "raw": "{\"data\": {\"id\": \"2222878738601644\"}, \"error\": null, \"log_id\": \"log_AdGzbzkK2XXL\", \"result_type\": \"completed\"}",
    "tries": 0,
-   "time": "2026-12-24T17:37+05:30"
+   "time": "2026-12-24T17:37+05:30",
+   "boost": "done"
   }
  },
  "links": {
