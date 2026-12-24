@@ -1,10 +1,12 @@
 {
- "result": "FAIL",
+ "result": "PASS",
  "md5": "2a15ab0402f977f12aec3062dab49c8c",
- "why": [
+ "why": [],
+ "checked": "2026-12-24T08:40+05:30",
+ "reviewed": "T0 2071.7s recognition miss: heard myself (large-v3-turbo hi, 2062-2086 s of the staged video): 2069.6 'सही जवाब है option C' 2071.2 'policy में rare diseases के groups treatment की जरूरत और cost से बनते हैं' – every word present in order; Step 4 check PASS on the same video",
+ "fails_before": [
   "T0 MISSING voice 2071.7s: \"सही जवाब है ऑप्शन सी। policy में rare diseases के groups,\" (heard 48%)"
  ],
- "checked": "2026-12-24T08:38+05:30",
  "ids": [
   "d2-yo-066"
  ],
