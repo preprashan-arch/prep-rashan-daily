@@ -1,0 +1,671 @@
+{
+ "edition": "23 December 2026",
+ "file": "23_December_2026",
+ "date": "24 December 2026",
+ "vote": {
+  "am": "Which question should we decode on YouTube tonight? Comment 1, 2, 3, 4 or 5 👇",
+  "pm": "Which one should we decode tonight at 8:15 PM? Vote 6, 7, 8, 9 or 10 in the comments 👇"
+ },
+ "items": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "topic": "fertility",
+   "case": false,
+   "q": "India's fertility rate has fallen below the replacement level, yet adolescent pregnancy has barely declined. Examine the social factors behind this paradox.",
+   "decode": {
+    "directive": "Examine – find the causes, with evidence",
+    "demands": [
+     "1. The paradox – low fertility, persistent adolescent pregnancy",
+     "2. The social factors behind it"
+    ],
+    "limiters": "Population and associated issues; role of women; India; hidden demand – fertility numbers alone hide unequal choices",
+    "skeleton": "Intro: the paradox in data → Body: (a) social factors (b) what can change it → Conclusion: from numbers to choices"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "India's total fertility rate was 2.0 in both NFHS-5 (2019–21) and NFHS-6 (2023–24), below replacement level (2.1). Yet 6.7% of women aged 15–19 were already mothers or pregnant, hardly lower than 6.8% earlier."
+    ],
+    [
+     "Social factors",
+     "• Child marriage persists: 20.1% of women aged 20–24 were married before 18, and motherhood is expected soon after.\n• Patriarchal norms leave girls little say over contraception or the timing of pregnancy.\n• School dropout and weak sexuality education limit informed choice.\n• Rural poverty matters: adolescent motherhood was 7.9% in villages against 3.4% in cities.\n• Family planning has served mainly married adult women; confidential adolescent services are scarce."
+    ],
+    [
+     "What can change it",
+     "• Enforce the Prohibition of Child Marriage Act, 2006, with incentives to keep girls in school.\n• Expand Adolescent Friendly Health Clinics under the Rashtriya Kishor Swasthya Karyakram."
+    ],
+    [
+     "Conclusion",
+     "Success lies not in the fertility rate alone but in every adolescent's freedom to choose – a goal of SDGs 3, 4 and 5."
+    ]
+   ],
+   "check": [
+    "Both demands – the paradox shown in data, the social factors explained",
+    "Evidence: NFHS-5 and NFHS-6 figures, rural–urban gap",
+    "Analysis of norms, education, poverty and services",
+    "Forward-looking conclusion"
+   ],
+   "word_count": 165,
+   "narr": {
+    "q": "पहला question, GS paper एक से, दस marks का, एक सौ पचास words. India's fertility rate has fallen below the replacement level, yet adolescent pregnancy has barely declined. Examine the social factors behind this paradox.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी कारण ढूँढने हैं, evidence के साथ। दो demands हैं, पहली, paradox दिखाना, यानी fertility कम, पर किशोरावस्था में pregnancy बनी हुई, और दूसरी, इसके पीछे के social factors। Hidden demand है कि सिर्फ़ fertility के आँकड़े, असमान choices को छिपा लेते हैं।",
+    "a": [
+     "Introduction में data से paradox दिखाइए। NFHS पाँच, यानी दो हज़ार उन्नीस से इक्कीस, और NFHS छह, यानी दो हज़ार तेईस से चौबीस, दोनों में India का total fertility rate दो रहा, जो replacement level, यानी दो point एक, से नीचे है। फिर भी पंद्रह से उन्नीस साल की छह point सात percent महिलाएँ, या तो माँ बन चुकी थीं या pregnant थीं, जो पहले के छह point आठ percent से मुश्किल से कम है।",
+     "पहली sub heading, social factors। Child marriage अब भी है, बीस से चौबीस साल की बीस point एक percent महिलाओं की शादी अठारह से पहले हुई, और शादी के तुरंत बाद माँ बनने की उम्मीद की जाती है। पितृसत्तात्मक norms, यानी patriarchal norms, लड़कियों को contraception या pregnancy का समय तय करने में बहुत कम आवाज़ देते हैं। School छूटना और कमज़ोर sexuality education, सोच समझकर choice करने की क्षमता घटाते हैं। गाँवों की गरीबी भी असर डालती है, गाँवों में किशोर मातृत्व सात point नौ percent था, शहरों में तीन point चार percent। और family planning ने ज़्यादातर शादीशुदा बड़ी उम्र की महिलाओं पर ध्यान दिया है, किशोरों के लिए confidential services बहुत कम हैं।",
+     "दूसरी sub heading, क्या बदल सकता है। Prohibition of Child Marriage Act, दो हज़ार छह को सख़्ती से लागू कीजिए, साथ में ऐसे incentives, जो लड़कियों को school में बनाए रखें। और राष्ट्रीय किशोर स्वास्थ्य कार्यक्रम के तहत Adolescent Friendly Health Clinics बढ़ाइए।",
+     "Conclusion में कहिए कि सफलता सिर्फ़ fertility rate में नहीं, बल्कि हर किशोर की choice करने की आज़ादी में है, और ये SDG तीन, चार और पाँच का लक्ष्य है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी data में paradox और उसके social factors, आईं या नहीं, NFHS पाँच और छह के आँकड़े और गाँव शहर का अंतर, evidence के रूप में हैं या नहीं, norms, education, गरीबी और services का analysis है या नहीं, और conclusion आगे की सोच वाला है या नहीं।"
+   }
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "topic": "brazil",
+   "case": false,
+   "q": "Discuss the role of the Amazon rainforest in regulating regional and global climate. How does deforestation threaten this role and the forest's indigenous peoples?",
+   "decode": {
+    "directive": "Discuss – the role, then how deforestation threatens it",
+    "demands": [
+     "1. Role in regional climate",
+     "2. Role in global climate",
+     "3. Threat to this role and to indigenous peoples"
+    ],
+    "limiters": "Physical geography – climate, vegetation; world geography; hidden demand – the forest and its people stand or fall together",
+    "skeleton": "Intro: where and what the Amazon is → Body: (a) climate role (b) threats from deforestation (c) indigenous peoples → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The Amazon, the world's largest tropical rainforest, spreads across the Amazon Basin of northern South America, with most of it in Brazil. Lying on the Equator, it has heavy rainfall all year and some of the richest biodiversity on Earth."
+    ],
+    [
+     "Role in regional and global climate",
+     "• Carbon sink: its trees store a huge stock of carbon and absorb carbon dioxide, which slows global warming.\n• Moisture recycling: trees return much of the rain to the air through transpiration; winds carry this moisture, often called 'flying rivers', towards central and southern South America, feeding farms and rivers.\n• Cooling and clouds: evapotranspiration cools the surface and builds clouds, shaping regional rainfall patterns."
+    ],
+    [
+     "How deforestation threatens this role",
+     "• Forest is cleared for cattle pasture, soybean farming, illegal logging and mining.\n• Fewer trees mean less transpiration, less rain and a drier forest that burns more easily; scientists warn that parts of it could cross a tipping point and turn into savanna.\n• Burning and decay release stored carbon, so a degraded forest can turn from a carbon sink into a carbon source."
+    ],
+    [
+     "Threat to indigenous peoples",
+     "• Groups such as the Awá of Maranhão, some living in voluntary isolation, face loggers and poachers on their land.\n• Contact can bring diseases to which they have no immunity, and the loss of forest means the loss of food, culture and home."
+    ],
+    [
+     "Conclusion",
+     "Secure indigenous land rights, firm action against illegal logging and climate finance for forest protection can keep the Amazon a climate regulator for the whole planet."
+    ]
+   ],
+   "check": [
+    "All three demands – regional role, global role, threats",
+    "Correct geography: basin, Equator, Maranhão",
+    "Cause–effect chain from clearing to drought and carbon release",
+    "Indigenous dimension and a balanced conclusion"
+   ],
+   "word_count": 251,
+   "narr": {
+    "q": "दूसरा question, GS paper एक से, पंद्रह marks का, दो सौ पचास words. Discuss the role of the Amazon rainforest in regulating regional and global climate. How does deforestation threaten this role and the forest's indigenous peoples?",
+    "decode": "इस question को decode करते हैं। Directive है discuss, यानी पूरी बात रखनी है। तीन demands हैं, पहली, regional climate में भूमिका, दूसरी, global climate में भूमिका, और तीसरी, deforestation से इस भूमिका और वहाँ के indigenous लोगों पर ख़तरा। Hidden demand है कि जंगल और उसके लोग, साथ बचते हैं या साथ मिटते हैं।",
+    "a": [
+     "Introduction में बताइए कि Amazon, दुनिया का सबसे बड़ा tropical rainforest, South America के उत्तरी हिस्से के Amazon Basin में फैला है, और इसका ज़्यादातर हिस्सा Brazil में है। Equator पर होने की वजह से यहाँ साल भर भारी बारिश होती है, और यहाँ धरती की सबसे समृद्ध biodiversity में से एक है।",
+     "पहली sub heading, regional और global climate में भूमिका। Carbon sink, यानी इसके पेड़ carbon का बहुत बड़ा भंडार रखते हैं, और carbon dioxide सोखते हैं, इससे global warming धीमी होती है। Moisture recycling, यानी पेड़ transpiration से बारिश का बड़ा हिस्सा वापस हवा में भेजते हैं, और हवाएँ इस नमी को, जिसे अक्सर flying rivers कहा जाता है, South America के मध्य और दक्षिणी हिस्सों तक ले जाती हैं, जिससे खेत और नदियाँ पलती हैं। Evapotranspiration ज़मीन को ठंडा रखता है और बादल बनाता है, जिससे regional rainfall का pattern बनता है।",
+     "दूसरी sub heading, deforestation इस भूमिका को कैसे ख़तरे में डालता है। Cattle pasture, soybean की खेती, illegal logging और mining के लिए जंगल काटा जाता है। कम पेड़ों का मतलब है कम transpiration, कम बारिश, और एक सूखा जंगल, जो आसानी से जलता है। Scientists चेतावनी देते हैं कि इसके कुछ हिस्से tipping point पार करके savanna बन सकते हैं। और जलने और सड़ने से जमा carbon निकलता है, इसलिए एक बिगड़ा हुआ जंगल carbon sink से carbon source बन सकता है।",
+     "तीसरी sub heading, indigenous लोगों पर ख़तरा। Maranhão के Awá जैसे समूह, जिनमें से कुछ voluntary isolation में रहते हैं, अपनी ज़मीन पर loggers और शिकारियों का सामना कर रहे हैं। बाहरी संपर्क ऐसी बीमारियाँ ला सकता है, जिनसे उनके शरीर में immunity नहीं है, और जंगल जाने का मतलब है खाना, संस्कृति और घर, सब खो देना।",
+     "Conclusion में कहिए कि indigenous लोगों के land rights सुरक्षित करना, illegal logging पर सख़्त कार्रवाई, और जंगल बचाने के लिए climate finance, Amazon को पूरी धरती का climate regulator बनाए रख सकते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands, यानी regional भूमिका, global भूमिका और ख़तरे, आईं या नहीं, basin, Equator और Maranhão जैसी geography सही है या नहीं, जंगल कटने से सूखे और carbon निकलने तक cause effect की कड़ी साफ़ है या नहीं, और indigenous पहलू के साथ conclusion संतुलित है या नहीं।"
+   }
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "police",
+   "case": false,
+   "q": "\"Police reform in India has been ordered far more often than it has been carried out.\" In the light of this statement, examine the gaps in implementing the Supreme Court's directives of 2006, and suggest measures to build a democratic police.",
+   "decode": {
+    "directive": "Examine the statement – gaps with evidence, then suggest measures",
+    "demands": [
+     "1. The 2006 directives and the gaps in implementing them",
+     "2. Measures to build a democratic police"
+    ],
+    "limiters": "Role of the police in governance; India; State subject; hidden demand – reform is about accountability to law and citizens, not only equipment",
+    "skeleton": "Intro: State subject, colonial Act, 2006 judgment → Body: (a) directives and gaps (b) capacity gaps (c) measures → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Police and public order are State subjects under Entries 2 and 1 of the State List. Much of the structure still rests on the Police Act, 1861, framed to control rather than serve. In Prakash Singh v. Union of India (2006), the Supreme Court issued seven directives to change this."
+    ],
+    [
+     "The directives and the gaps",
+     "• State Security Commissions were meant to shield the police from undue political pressure; in many States they are weak or exist only on paper.\n• Merit-based selection of the DGP and a minimum two-year tenure for key officers were ordered, yet arbitrary transfers continue.\n• Police Establishment Boards for postings and Police Complaints Authorities for serious misconduct often lack independence.\n• Separating investigation from law-and-order duties remains incomplete."
+    ],
+    [
+     "Gaps in capacity and culture",
+     "• India has 155 police personnel per lakh people against a sanctioned 197; civil police posts lie vacant – 28% among officers and 21% among constables.\n• Only 1.34% of police spending in 2023–24 went to training.\n• The orderly system and caste, class and gender bias erode trust."
+    ],
+    [
+     "Measures to build a democratic police",
+     "• New State police laws in line with the Model Police Act, 2006, with full compliance with the directives.\n• Dedicated investigation wings for cyber, financial and organised crime, backed by forensic science.\n• Training in constitutional values, human rights and gender sensitivity; end the orderly system.\n• Community policing such as Kerala's Janamaithri Suraksha Project, and safeguards of necessity and proportionality for facial recognition and surveillance."
+    ],
+    [
+     "Conclusion",
+     "The 61st conference of DGPs and IGPs called for a ten-year roadmap – a chance to turn a colonial force into a police service answerable to law and citizens."
+    ]
+   ],
+   "check": [
+    "The statement examined – directives versus delivery",
+    "Evidence: Prakash Singh (2006), Entries 1 and 2, 155 vs 197, vacancies, 1.34%",
+    "Specific measures – who does what",
+    "Balanced conclusion linked to accountability"
+   ],
+   "word_count": 271,
+   "narr": {
+    "q": "तीसरा question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. \"Police reform in India has been ordered far more often than it has been carried out.\" In the light of this statement, examine the gaps in implementing the Supreme Court's directives of 2006, and suggest measures to build a democratic police.",
+    "decode": "इस question को decode करते हैं। ये statement वाला question है, directive है examine, यानी कथन को evidence से परखना है, और फिर measures सुझाने हैं। दो demands हैं, पहली, दो हज़ार छह के directives और उन्हें लागू करने में कमियाँ, और दूसरी, democratic police बनाने के उपाय। Hidden demand है कि reform सिर्फ़ equipment नहीं, बल्कि क़ानून और नागरिकों के प्रति जवाबदेही है।",
+    "a": [
+     "Introduction में कहिए कि police और public order, State List की Entry दो और Entry एक में, यानी State subjects हैं। इसका ढाँचा आज भी काफ़ी हद तक Police Act, अठारह सौ इकसठ पर टिका है, जो सेवा के लिए नहीं, नियंत्रण के लिए बना था। प्रकाश सिंह versus Union of India, दो हज़ार छह में, Supreme Court ने इसे बदलने के लिए सात directives दिए।",
+     "पहली sub heading, directives और कमियाँ। State Security Commissions का काम था police को अनुचित political दबाव से बचाना, पर कई States में ये कमज़ोर हैं या सिर्फ़ काग़ज़ पर हैं। DGP का merit के आधार पर चयन और ख़ास अधिकारियों के लिए कम से कम दो साल का tenure तय हुआ, फिर भी मनमाने transfers जारी हैं। Postings के लिए Police Establishment Boards, और गंभीर misconduct के लिए Police Complaints Authorities, अक्सर स्वतंत्र नहीं हैं। और investigation को law and order के काम से अलग करना अब भी अधूरा है।",
+     "दूसरी sub heading, क्षमता और culture की कमियाँ। India में हर एक लाख लोगों पर एक सौ पचपन police personnel हैं, जबकि sanctioned संख्या एक सौ सत्तानवे है। Civil police में officers के अट्ठाईस percent और constables के इक्कीस percent पद ख़ाली हैं। दो हज़ार तेईस चौबीस में police के ख़र्च का सिर्फ़ एक point तीन चार percent training पर गया। और orderly system, साथ में जाति, वर्ग और gender का bias, भरोसा कमज़ोर करते हैं।",
+     "तीसरी sub heading, democratic police बनाने के उपाय। Model Police Act, दो हज़ार छह के अनुरूप नए State police क़ानून, और directives का पूरा पालन। Cyber, financial और organised crime के लिए अलग investigation wings, forensic science के साथ। Constitutional values, human rights और gender sensitivity की training, और orderly system ख़त्म हो। केरल के जनमैत्री सुरक्षा Project जैसी community policing, और facial recognition और surveillance के लिए necessity और proportionality के safeguards।",
+     "Conclusion में कहिए कि DGPs और IGPs की इकसठवीं conference ने दस साल के roadmap की बात की है, ये एक मौक़ा है, कि colonial force बदलकर ऐसी police service बने, जो क़ानून और नागरिकों के प्रति जवाबदेह हो।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Statement को परखा गया या नहीं, यानी directives बनाम असल अमल, प्रकाश सिंह दो हज़ार छह, Entries एक और दो, एक सौ पचपन बनाम एक सौ सत्तानवे, vacancies और एक point तीन चार percent जैसा evidence है या नहीं, measures specific हैं या नहीं, यानी कौन क्या करे, और conclusion जवाबदेही से जुड़ा संतुलित है या नहीं।"
+   }
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "tribal",
+   "case": false,
+   "q": "The Constitution (One Hundred and Seventh Amendment) Act, 2026 reserves one-third of the seats reserved for Scheduled Tribes for women of these communities. Examine its significance, and the conditions needed for it to bring real empowerment.",
+   "decode": {
+    "directive": "Examine – significance, then conditions",
+    "demands": [
+     "1. Significance of the one-third share for ST women",
+     "2. Conditions for real empowerment"
+    ],
+    "limiters": "Welfare of vulnerable sections; representation; India; hidden demand – a seat is a start, not empowerment by itself",
+    "skeleton": "Intro: ST population, assent of 12 December 2026 → Body: (a) significance (b) conditions → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "India's 10.45 crore Scheduled Tribe people form 8.6% of the population (Census 2011), and over 730 communities are notified under Article 342. The Amendment, which received assent on 12 December 2026 with the Delimitation (Second) Act, 2026, carries women's reservation into ST seats."
+    ],
+    [
+     "Significance",
+     "• One-third of ST-reserved seats will go to ST women, addressing the double disadvantage of gender and tribe.\n• These seats will rotate among ST-reserved constituencies, as the Delimitation Commission decides, so more areas get women representatives.\n• Provisions on ST seats in the Assemblies of five north-eastern States – Arunachal Pradesh, Meghalaya, Mizoram, Nagaland and Tripura – stay until 2051, keeping regional safeguards."
+    ],
+    [
+     "Conditions for real empowerment",
+     "• Leadership training and education, building on schools such as the Eklavya Model Residential Schools.\n• Guarding against proxy rule by male relatives, a problem seen in panchayats.\n• Linking representation with rights under PESA, 1996 and the Forest Rights Act, 2006."
+    ],
+    [
+     "Conclusion",
+     "Representation becomes empowerment when tribal women hold real power over the decisions that shape their land, forests and future."
+    ]
+   ],
+   "check": [
+    "Both demands – significance and conditions",
+    "Evidence: Article 342, ST population, rotation, 2051 safeguard",
+    "Analysis – double disadvantage, proxy risk",
+    "Conclusion that links seats with rights"
+   ],
+   "word_count": 168,
+   "narr": {
+    "q": "चौथा question, GS paper दो से, दस marks का, एक सौ पचास words. The Constitution (One Hundred and Seventh Amendment) Act, 2026 reserves one-third of the seats reserved for Scheduled Tribes for women of these communities. Examine its significance, and the conditions needed for it to bring real empowerment.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी पहले significance, फिर conditions। दो demands हैं, पहली, ST महिलाओं के एक तिहाई हिस्से की significance, और दूसरी, असली empowerment के लिए ज़रूरी conditions। Hidden demand है कि seat शुरुआत है, अपने आप में empowerment नहीं।",
+    "a": [
+     "Introduction में कहिए कि India के दस point चार पाँच करोड़ Scheduled Tribe लोग, Census दो हज़ार ग्यारह के अनुसार, आबादी का आठ point छह percent हैं, और Article तीन सौ बयालीस के तहत सात सौ तीस से ज़्यादा समुदाय notified हैं। ये Amendment, जिसे Delimitation Second Act, दो हज़ार छब्बीस के साथ, बारह December दो हज़ार छब्बीस को assent मिला, महिला reservation को ST seats तक ले जाता है।",
+     "पहली sub heading, significance। ST के लिए reserved seats में से एक तिहाई, ST महिलाओं को मिलेंगी, यानी gender और tribe, दोनों की दोहरी कमज़ोरी पर एक साथ ध्यान। ये seats, Delimitation Commission के तय किए अनुसार, ST reserved constituencies के बीच rotation में रहेंगी, जिससे ज़्यादा इलाक़ों को महिला प्रतिनिधि मिलेंगी। और पाँच उत्तर पूर्वी States, यानी अरुणाचल प्रदेश, मेघालय, मिज़ोरम, नागालैंड और त्रिपुरा की Assemblies में ST seats के special provisions, दो हज़ार इक्यावन तक जारी रहेंगे, यानी regional safeguards बने रहेंगे।",
+     "दूसरी sub heading, असली empowerment की conditions। Leadership training और education, जो एकलव्य Model Residential Schools जैसे schools पर आगे बने। पुरुष रिश्तेदारों के proxy राज से बचाव, जो समस्या पंचायतों में दिखी है। और प्रतिनिधित्व को PESA, उन्नीस सौ छियानवे और Forest Rights Act, दो हज़ार छह के अधिकारों से जोड़ना।",
+     "Conclusion में कहिए कि प्रतिनिधित्व तभी empowerment बनता है, जब आदिवासी महिलाओं के हाथ में अपनी ज़मीन, जंगल और भविष्य से जुड़े फ़ैसलों की असली ताक़त हो।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी significance और conditions, आईं या नहीं, Article तीन सौ बयालीस, ST आबादी, rotation और दो हज़ार इक्यावन वाला safeguard, evidence के रूप में हैं या नहीं, दोहरी कमज़ोरी और proxy के ख़तरे का analysis है या नहीं, और conclusion seats को अधिकारों से जोड़ता है या नहीं।"
+   }
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "judges",
+   "case": false,
+   "q": "The collegium system of appointing judges finds no mention in the Constitution. Discuss how it evolved, and examine the concerns about its functioning.",
+   "decode": {
+    "directive": "Discuss the evolution, then examine the concerns",
+    "demands": [
+     "1. How the collegium evolved",
+     "2. Concerns about its functioning"
+    ],
+    "limiters": "Structure and functioning of the judiciary; appointment of judges; hidden demand – independence must go with accountability",
+    "skeleton": "Intro: Article 124(2), full strength of 38 → Body: (a) evolution (b) concerns, with a way forward → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Under Article 124(2), the President appoints Supreme Court judges by warrant under his hand and seal. With two new judges sworn in, the Court now has its full sanctioned strength of 38, including the Chief Justice of India."
+    ],
+    [
+     "How it evolved",
+     "• First Judges Case (1981): the executive's view prevailed in appointments.\n• Second Judges Case (1993): 'consultation' was read as concurrence, giving the judiciary primacy; the collegium was born.\n• Third Judges Case (1998): for the Supreme Court, the collegium became the CJI and the four senior-most judges.\n• In 2015 the Court struck down the 99th Amendment and the National Judicial Appointments Commission, restoring the collegium."
+    ],
+    [
+     "Concerns about its functioning",
+     "• Opacity: no published criteria, and reasons are rarely given.\n• Delays, as the Memorandum of Procedure is still contested between the government and the judiciary.\n• Limited diversity among judges.\n• Way forward: published criteria, a permanent secretariat and fixed timelines."
+    ],
+    [
+     "Conclusion",
+     "Judicial independence is a basic feature; a transparent collegium can protect it while answering public concerns."
+    ]
+   ],
+   "check": [
+    "Both demands – evolution and concerns",
+    "Evidence: Article 124(2), the three Judges Cases, 2015 verdict",
+    "Balanced analysis, no harsh view",
+    "Way forward with specific steps"
+   ],
+   "word_count": 165,
+   "narr": {
+    "q": "पाँचवाँ question, GS paper दो से, दस marks का, एक सौ पचास words. The collegium system of appointing judges finds no mention in the Constitution. Discuss how it evolved, and examine the concerns about its functioning.",
+    "decode": "इस question को decode करते हैं। Directive में दो हिस्से हैं, discuss, यानी collegium कैसे बना, और examine, यानी उसके कामकाज पर चिंताएँ परखनी हैं। Hidden demand है कि judicial independence के साथ accountability भी चाहिए।",
+    "a": [
+     "Introduction में कहिए कि Article एक सौ चौबीस, clause दो के तहत, President, Supreme Court के judges को अपने हस्ताक्षर और मुहर वाले warrant से appoint करते हैं। दो नए judges की शपथ के साथ, Court अब अपनी पूरी sanctioned संख्या, यानी Chief Justice of India समेत अड़तीस, पर है।",
+     "पहली sub heading, ये कैसे बना। First Judges Case, उन्नीस सौ इक्यासी में, appointments में executive की राय भारी रही। Second Judges Case, उन्नीस सौ तिरानवे में, consultation को concurrence माना गया, judiciary को primacy मिली, और collegium का जन्म हुआ। Third Judges Case, उन्नीस सौ अट्ठानवे में, Supreme Court के लिए collegium बना, यानी CJI और चार सबसे senior judges। और दो हज़ार पंद्रह में Court ने निन्यानवेवें Amendment और National Judicial Appointments Commission को रद्द कर दिया, जिससे collegium वापस आया।",
+     "दूसरी sub heading, कामकाज पर चिंताएँ। Opacity, यानी चयन के criteria publish नहीं होते, और कारण कम ही बताए जाते हैं। देरी, क्योंकि Memorandum of Procedure पर सरकार और judiciary के बीच अब भी मतभेद है। Judges में diversity कम है। आगे का रास्ता है, published criteria, एक permanent secretariat, और तय समय सीमाएँ।",
+     "Conclusion में कहिए कि judicial independence संविधान का basic feature है, और एक पारदर्शी collegium इसे बचाते हुए जनता की चिंताओं का जवाब दे सकता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी evolution और चिंताएँ, आईं या नहीं, Article एक सौ चौबीस clause दो, तीनों Judges Cases और दो हज़ार पंद्रह का फ़ैसला, evidence के रूप में हैं या नहीं, analysis संतुलित है या नहीं, और आगे का रास्ता specific है या नहीं।"
+   }
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "rnd",
+   "case": false,
+   "q": "India's Gross Expenditure on Research and Development remains below one percent of GDP. Examine the reasons for low private and university participation in research, and evaluate the role of the Research, Development and Innovation (RDI) Scheme and tax incentives in addressing them.",
+   "decode": {
+    "directive": "Examine the reasons, then evaluate two instruments",
+    "demands": [
+     "1. Reasons for low private and university participation",
+     "2. Evaluation of the RDI Scheme",
+     "3. Evaluation of tax incentives"
+    ],
+    "limiters": "Science and technology – indigenisation, research; mobilisation of resources; hidden demand – money alone will not raise quality",
+    "skeleton": "Intro: GERD in figures → Body: (a) reasons (b) RDI Scheme (c) tax incentives → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "India's Gross Expenditure on Research and Development (GERD) reached ₹2,44,000 crore in 2025, about four times the roughly ₹60,000 crore of 2011, yet it is only 0.84% of GDP. Israel spends 6.35% and South Korea 4.94%."
+    ],
+    [
+     "Reasons for low participation",
+     "• Private firms provide only 37% of GERD, against 68% in the United States and 75% in China; long gestation and high risk deter them.\n• Universities hold 12.6% of GERD, close to the United States and Japan, but that is only about 0.11% of GDP – roughly a quarter of the OECD average.\n• The weighted tax deduction for R&D fell from 200% (until 2017) to 150%, and now to 100%.\n• Industry–academia links are weak, and research is concentrated in a few institutions."
+    ],
+    [
+     "The RDI Scheme",
+     "• A corpus of ₹1 lakh crore over six years offers long-term, low-cost finance for private research.\n• Its first round named 19 second-level fund managers with ₹7,131 crore, working through the Anusandhan National Research Foundation (ANRF).\n• Risk: research may become dependent on agency grants rather than on its own strength."
+    ],
+    [
+     "Tax incentives",
+     "• Under Section 45 of the Income Tax Act, 2025, recognised non-profits could build research expense reserves, with a 200% weighted deduction on matching industry contributions, capped at 5% of income.\n• Depreciation reserves would renew research equipment; excess spending could be carried forward.\n• Strict, bank-based accounting would keep such funds accountable."
+    ],
+    [
+     "Conclusion",
+     "Higher spending, smarter tax design and closer university–industry ties together can lift both the quantity and the quality of Indian research."
+    ]
+   ],
+   "check": [
+    "All three demands – reasons, RDI Scheme, tax incentives",
+    "Evidence: 0.84%, 37% vs 68% and 75%, 12.6%, 0.11%, deduction trend",
+    "Evaluation with merits and risks",
+    "Conclusion that joins money with quality"
+   ],
+   "word_count": 255,
+   "narr": {
+    "q": "छठा question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. India's Gross Expenditure on Research and Development remains below one percent of GDP. Examine the reasons for low private and university participation in research, and evaluate the role of the Research, Development and Innovation (RDI) Scheme and tax incentives in addressing them.",
+    "decode": "इस question को decode करते हैं। Directive में दो हिस्से हैं, examine, यानी कारण ढूँढने हैं, और evaluate, यानी दो instruments की ताक़त और कमज़ोरी तौलनी है। तीन demands हैं, पहली, private और university participation कम होने के कारण, दूसरी, RDI Scheme, और तीसरी, tax incentives। Hidden demand है कि सिर्फ़ पैसा quality नहीं बढ़ाएगा।",
+    "a": [
+     "Introduction में आँकड़ों से शुरू कीजिए। India का Gross Expenditure on Research and Development, यानी GERD, दो हज़ार पच्चीस में दो लाख चौवालीस हज़ार करोड़ रुपये पहुँचा, जो दो हज़ार ग्यारह के लगभग साठ हज़ार करोड़ रुपये का लगभग चार गुना है, फिर भी ये GDP का सिर्फ़ शून्य point आठ चार percent है। Israel छह point तीन पाँच percent, और South Korea चार point नौ चार percent ख़र्च करते हैं।",
+     "पहली sub heading, participation कम होने के कारण। Private companies GERD का सिर्फ़ सैंतीस percent देती हैं, जबकि United States में अड़सठ percent और China में पचहत्तर percent, लंबा इंतज़ार और ऊँचा जोखिम उन्हें रोकता है। Universities के पास GERD का बारह point छह percent है, जो United States और Japan के क़रीब है, पर ये GDP का सिर्फ़ शून्य point एक एक percent है, यानी OECD average का लगभग एक चौथाई। R&D पर weighted tax deduction, दो हज़ार सत्रह तक दो सौ percent था, फिर एक सौ पचास percent, और अब सौ percent। और industry academia के रिश्ते कमज़ोर हैं, research कुछ ही संस्थानों में सिमटी है।",
+     "दूसरी sub heading, RDI Scheme। छह साल में एक लाख करोड़ रुपये का corpus, private research को लंबे समय का सस्ता पैसा देता है। इसके पहले round में उन्नीस second level fund managers चुने गए, सात हज़ार एक सौ इकतीस करोड़ रुपये के साथ, जो अनुसंधान National Research Foundation, यानी ANRF के ज़रिए काम करेंगे। जोखिम ये है कि research अपनी ताक़त के बजाय agency grants पर निर्भर हो जाए।",
+     "तीसरी sub heading, tax incentives। Income Tax Act, दो हज़ार पच्चीस के Section पैंतालीस के तहत recognised non profits, research expense reserves बना सकें, जिनमें industry के matching contribution पर दो सौ percent weighted deduction हो, और सीमा आय का पाँच percent। Depreciation reserves से research के उपकरण नए होते रहें, और ज़्यादा ख़र्च आगे carry forward हो सके। और bank आधारित सख़्त accounting, ऐसे funds को जवाबदेह रखे।",
+     "Conclusion में कहिए कि ज़्यादा ख़र्च, बेहतर tax design और university industry के क़रीबी रिश्ते, मिलकर Indian research की मात्रा और quality, दोनों बढ़ा सकते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands, यानी कारण, RDI Scheme और tax incentives, आईं या नहीं, शून्य point आठ चार percent, सैंतीस बनाम अड़सठ और पचहत्तर, बारह point छह, शून्य point एक एक और deduction का trend, evidence के रूप में हैं या नहीं, evaluation में ताक़त और जोखिम दोनों हैं या नहीं, और conclusion पैसे को quality से जोड़ता है या नहीं।"
+   }
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "frld",
+   "case": false,
+   "q": "Explain the idea of 'loss and damage' in international climate negotiations. Examine how far the Fund for Responding to Loss and Damage can deliver climate justice to vulnerable countries.",
+   "decode": {
+    "directive": "Explain the idea, then examine how far – a judgment is needed",
+    "demands": [
+     "1. The idea of loss and damage",
+     "2. The Fund – design and first steps",
+     "3. How far it can deliver climate justice"
+    ],
+    "limiters": "Environment – climate change, international agreements; hidden demand – a fund is only as strong as its money",
+    "skeleton": "Intro: what loss and damage means → Body: (a) the idea (b) the Fund and its first package (c) how far → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Loss and damage is the harm from climate change that mitigation and adaptation can no longer prevent – sudden disasters such as cyclones, and slow changes such as sea-level rise. A fund for it was agreed at COP27 (Sharm el-Sheikh, 2022) and made operational at COP28 (Dubai, 2023)."
+    ],
+    [
+     "The idea",
+     "• It is a third pillar of climate action, beside mitigation and adaptation; Article 8 of the Paris Agreement recognises it.\n• It covers non-economic losses too – displacement, loss of cultural heritage, weaker social bonds and harm to mental health.\n• It rests on the principle of common but differentiated responsibilities: those who caused the problem should help those hit hardest."
+    ],
+    [
+     "The Fund and its first steps",
+     "• A Board of 26 – 14 from developing and 12 from developed countries – meets in Manila; the World Bank is interim trustee.\n• Its first package of $83.6 million, under the Barbados Implementation Modalities, goes to Jamaica, Somalia, Côte d'Ivoire, Vanuatu and Armenia, with about 70% for small island and least developed countries.\n• Nepal was separately allotted $20 million after its August 2026 floods."
+    ],
+    [
+     "How far it can deliver",
+     "• Its first call drew 176 requests from 119 countries seeking about $2.8 billion, leaving over 97% of the demand unmet.\n• Pledges are voluntary and small; a replenishment conference is planned only for 2028.\n• Strength: it funds non-economic losses that other climate funds rarely reach.\n• Way forward: grant-based, predictable replenishment, simple direct access for local bodies, and a strong voice for countries such as India for the Global South."
+    ],
+    [
+     "Conclusion",
+     "The Fund has proved the idea can work; climate justice will come only when its money matches the scale of the harm."
+    ]
+   ],
+   "check": [
+    "All three demands – idea, design, how far",
+    "Evidence: COP27, COP28, Article 8, $83.6 million, 176 requests, $2.8 billion",
+    "A clear 'how far' judgment with merits and limits",
+    "Way forward and concise conclusion"
+   ],
+   "word_count": 273,
+   "narr": {
+    "q": "सातवाँ question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. Explain the idea of 'loss and damage' in international climate negotiations. Examine how far the Fund for Responding to Loss and Damage can deliver climate justice to vulnerable countries.",
+    "decode": "इस question को decode करते हैं। Directive में दो हिस्से हैं, explain, यानी loss and damage का idea समझाना है, और examine how far, यानी साफ़ judgment देना है कि Fund कितना कर सकता है। तीन demands हैं, idea, Fund का design और पहले क़दम, और climate justice तक पहुँच। Hidden demand है कि कोई fund उतना ही मज़बूत है जितना उसका पैसा।",
+    "a": [
+     "Introduction में कहिए कि loss and damage, climate change का वो नुक़सान है जिसे mitigation और adaptation अब रोक नहीं सकते, cyclones जैसी अचानक आपदाएँ, और समुद्र के बढ़ते स्तर जैसे धीमे बदलाव। इसके लिए fund पर COP सत्ताईस, यानी शर्म अल शेख़, दो हज़ार बाईस में सहमति बनी, और COP अट्ठाईस, यानी Dubai, दो हज़ार तेईस में इसे चालू किया गया।",
+     "पहली sub heading, idea। ये climate action का तीसरा स्तंभ है, mitigation और adaptation के साथ, और Paris Agreement का Article आठ इसे मान्यता देता है। इसमें non economic नुक़सान भी आते हैं, यानी विस्थापन, cultural heritage का नुक़सान, कमज़ोर होते सामाजिक रिश्ते और mental health पर असर। और ये common but differentiated responsibilities के सिद्धांत पर टिका है, यानी जिन्होंने समस्या पैदा की, वो सबसे ज़्यादा प्रभावितों की मदद करें।",
+     "दूसरी sub heading, Fund और उसके पहले क़दम। छब्बीस सदस्यों का Board, चौदह developing और बारह developed देशों से, Manila में बैठता है, और World Bank interim trustee है। इसका पहला package, तिरासी point छह million dollar का, Barbados Implementation Modalities के तहत, Jamaica, Somalia, Côte d'Ivoire, Vanuatu और Armenia को जाता है, और इसका लगभग सत्तर percent छोटे द्वीप देशों और least developed देशों के लिए है। Nepal को, अगस्त दो हज़ार छब्बीस की बाढ़ के बाद, अलग से बीस million dollar दिए गए।",
+     "तीसरी sub heading, ये कितना कर सकता है। इसके पहले call पर, एक सौ उन्नीस देशों से एक सौ छिहत्तर requests आईं, लगभग दो point आठ billion dollar की, यानी सत्तानवे percent से ज़्यादा माँग पूरी नहीं हुई। Pledges voluntary और छोटे हैं, और replenishment conference दो हज़ार अट्ठाईस में ही तय है। ताक़त ये है कि ये non economic नुक़सान को fund करता है, जहाँ दूसरे climate funds कम ही पहुँचते हैं। आगे का रास्ता है, grant आधारित और अनुमान लायक़ replenishment, local bodies के लिए आसान direct access, और Global South के लिए India जैसे देशों की मज़बूत आवाज़।",
+     "Conclusion में कहिए कि Fund ने दिखा दिया है कि ये idea काम कर सकता है, पर climate justice तभी आएगा, जब इसका पैसा नुक़सान के पैमाने के बराबर होगा।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands, यानी idea, design और कितना कर सकता है, आईं या नहीं, COP सत्ताईस, COP अट्ठाईस, Article आठ, तिरासी point छह million, एक सौ छिहत्तर requests और दो point आठ billion जैसा evidence है या नहीं, how far का साफ़ judgment ताक़त और सीमाओं के साथ है या नहीं, और आगे का रास्ता और छोटा conclusion है या नहीं।"
+   }
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "sebi",
+   "case": false,
+   "q": "SEBI has revised the framework for initial public offerings by small and medium enterprises. Explain the key changes, and examine how they balance easier access to capital with investor protection.",
+   "decode": {
+    "directive": "Explain the changes, then examine the balance",
+    "demands": [
+     "1. The key changes",
+     "2. The balance between access to capital and investor protection"
+    ],
+    "limiters": "Indian economy – mobilisation of resources, capital markets; hidden demand – easier entry must not mean weaker safeguards",
+    "skeleton": "Intro: SME finance gap and SEBI's role → Body: (a) changes (b) the balance → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Small firms depend heavily on bank credit. SEBI, statutory under the SEBI Act, 1992, has revised its SME IPO framework to help them raise equity."
+    ],
+    [
+     "Key changes",
+     "• Market capitalisation, not paid-up capital, now decides the platform: up to ₹1,000 crore – the SME platform; ₹1,000–4,000 crore – a choice, subject to conditions; above ₹4,000 crore – the main board.\n• Eligibility: an average operating profit of ₹3 crore over three years, or at least 75% of the net offer to Qualified Institutional Buyers.\n• The minimum application falls from ₹2 lakh to ₹1 lakh, allottees rise from 200 to 500, and the trading lot is one share."
+    ],
+    [
+     "Access versus protection",
+     "• Access: more firms qualify, and long-term equity reduces their debt burden.\n• Protection: the profit test or the QIB route filters weak issuers, and more allottees improve price discovery.\n• Risk: smaller tickets draw small investors into risky stocks, so disclosure and surveillance must be strong."
+    ],
+    [
+     "Conclusion",
+     "Easier listing with firm safeguards can deepen capital markets and create jobs in the SME sector."
+    ]
+   ],
+   "check": [
+    "Both demands – changes and balance",
+    "Evidence: ₹1,000 and ₹4,000 crore, ₹3 crore, 75%, ₹2 lakh to ₹1 lakh, 200 to 500",
+    "Analysis of both access and risk",
+    "Concise conclusion"
+   ],
+   "word_count": 168,
+   "narr": {
+    "q": "आठवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. SEBI has revised the framework for initial public offerings by small and medium enterprises. Explain the key changes, and examine how they balance easier access to capital with investor protection.",
+    "decode": "इस question को decode करते हैं। Directive में दो हिस्से हैं, explain, यानी मुख्य बदलाव बताने हैं, और examine, यानी परखना है कि capital तक आसान पहुँच और investor protection में संतुलन कैसे बनता है। Hidden demand है कि आसान entry का मतलब कमज़ोर safeguards नहीं होना चाहिए।",
+    "a": [
+     "Introduction में कहिए कि छोटी firms बहुत हद तक bank credit पर निर्भर हैं। SEBI, जो SEBI Act, उन्नीस सौ बानवे के तहत statutory है, ने अपना SME IPO framework बदला है, ताकि वो equity से पैसा जुटा सकें।",
+     "पहली sub heading, मुख्य बदलाव। अब platform paid up capital नहीं, market capitalisation से तय होगा, एक हज़ार करोड़ रुपये तक SME platform, एक हज़ार से चार हज़ार करोड़ के बीच शर्तों के साथ choice, और चार हज़ार करोड़ से ऊपर main board। Eligibility, यानी तीन साल में औसतन तीन करोड़ रुपये का operating profit, या फिर net offer का कम से कम पचहत्तर percent Qualified Institutional Buyers को। Minimum application दो लाख से घटकर एक लाख रुपये, allottees की संख्या दो सौ से बढ़कर पाँच सौ, और trading lot एक share।",
+     "दूसरी sub heading, पहुँच बनाम सुरक्षा। पहुँच, यानी ज़्यादा firms qualify करेंगी, और लंबे समय की equity उनका कर्ज़ का बोझ घटाएगी। सुरक्षा, यानी profit test या QIB वाला रास्ता कमज़ोर issuers को छाँटता है, और ज़्यादा allottees से price discovery बेहतर होती है। जोखिम ये है कि छोटे tickets, छोटे investors को जोखिम वाले stocks में खींचते हैं, इसलिए disclosure और surveillance मज़बूत होने चाहिए।",
+     "Conclusion में कहिए कि मज़बूत safeguards के साथ आसान listing, capital markets को गहरा कर सकती है, और SME sector में रोज़गार पैदा कर सकती है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी बदलाव और संतुलन, आईं या नहीं, एक हज़ार और चार हज़ार करोड़, तीन करोड़, पचहत्तर percent, दो लाख से एक लाख, और दो सौ से पाँच सौ जैसा evidence है या नहीं, पहुँच और जोखिम दोनों का analysis है या नहीं, और conclusion छोटा और सटीक है या नहीं।"
+   }
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "topic": "raredis",
+   "case": false,
+   "q": "A limited health budget can treat one patient with a costly rare disease or many patients with common illnesses. Is this a conflict between compassion and justice? How should a public servant decide?",
+   "decode": {
+    "directive": "Answer the direct question, then say how to decide",
+    "demands": [
+     "1. Whether compassion and justice conflict here",
+     "2. How a public servant should decide"
+    ],
+    "limiters": "Ethics in public administration – dilemmas, compassion towards the weaker sections, fairness; hidden demand – fair process and a bigger pool of resources",
+    "skeleton": "Intro: the policy setting → Body: (a) the apparent conflict (b) how to decide → Conclusion with a value"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The National Policy for Rare Diseases, 2021 gives up to ₹50 lakh per eligible patient through 16 Centres of Excellence, and now covers 68 diseases, up from 63."
+    ],
+    [
+     "The apparent conflict",
+     "• A utilitarian view seeks the most good for the most people and favours common illnesses.\n• A rights view holds that every life has equal worth; no patient should be abandoned because the disease is rare – Article 21 has been read to include health.\n• John Rawls asks that the least advantaged be helped first, and a child with a rare disease may be exactly that person."
+    ],
+    [
+     "How to decide",
+     "• Decide by transparent criteria set by experts, such as the Central Technical Committee for Rare Diseases, not by personal sympathy.\n• Enlarge the pool: crowdfunding, CSR and research on orphan drugs to cut costs.\n• Protect primary care while keeping a separate fund for rare diseases."
+    ],
+    [
+     "Conclusion",
+     "Justice decides the rule and compassion shapes how each patient is treated; seen this way, the two work together."
+    ]
+   ],
+   "check": [
+    "The direct question answered with reasons",
+    "Ethical views used correctly – utilitarian, rights, Rawls",
+    "A practical, fair decision process",
+    "Value-based conclusion"
+   ],
+   "word_count": 164,
+   "narr": {
+    "q": "नौवाँ question, GS paper चार से, दस marks का, एक सौ पचास words. A limited health budget can treat one patient with a costly rare disease or many patients with common illnesses. Is this a conflict between compassion and justice? How should a public servant decide?",
+    "decode": "इस question को decode करते हैं। ये सीधा सवाल है, क्या यहाँ compassion और justice में टकराव है, और फिर बताना है कि public servant फ़ैसला कैसे करे। Hidden demand है, निष्पक्ष process, और resources का बड़ा pool।",
+    "a": [
+     "Introduction में कहिए कि National Policy for Rare Diseases, दो हज़ार इक्कीस, हर eligible मरीज़ को सोलह Centres of Excellence के ज़रिए पचास लाख रुपये तक देती है, और अब तिरसठ से बढ़कर अड़सठ बीमारियाँ cover करती है।",
+     "पहली sub heading, दिखने वाला टकराव। Utilitarian सोच, ज़्यादा से ज़्यादा लोगों का ज़्यादा से ज़्यादा भला चाहती है, और आम बीमारियों के पक्ष में जाती है। Rights वाली सोच कहती है कि हर ज़िंदगी की क़ीमत बराबर है, किसी मरीज़ को इसलिए नहीं छोड़ा जा सकता कि उसकी बीमारी rare है, और Article इक्कीस में health को भी शामिल माना गया है। John Rawls कहते हैं कि सबसे कमज़ोर की मदद पहले हो, और rare बीमारी वाला बच्चा ठीक वही इंसान हो सकता है।",
+     "दूसरी sub heading, फ़ैसला कैसे करें। Experts के तय किए पारदर्शी criteria से फ़ैसला कीजिए, जैसे Central Technical Committee for Rare Diseases, निजी हमदर्दी से नहीं। Pool बड़ा कीजिए, यानी crowdfunding, CSR, और orphan drugs पर research, ताकि ख़र्च घटे। और primary care को सुरक्षित रखते हुए rare बीमारियों के लिए अलग fund रखिए।",
+     "Conclusion में कहिए कि justice नियम तय करता है, और compassion तय करती है कि हर मरीज़ के साथ कैसा बर्ताव हो, इस तरह देखें तो दोनों साथ काम करते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। सीधे सवाल का जवाब कारणों के साथ आया या नहीं, utilitarian, rights और Rawls की सोच सही तरह इस्तेमाल हुई या नहीं, फ़ैसले का process practical और निष्पक्ष है या नहीं, और conclusion values पर आधारित है या नहीं।"
+   }
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "topic": "coaching",
+   "case": true,
+   "q": "You are the District Collector of a city that has become a national coaching hub for entrance examinations. Within a month, two students have died by suicide, and a fire in a hostel that inspectors had flagged months earlier has injured several others. Local reports describe one of the deaths as a family matter. The coaching institutes are major employers and taxpayers, and their owners are close to influential local leaders. Some advertise guaranteed selection, many enrol children below sixteen, and students say classes and tests run late into the night. Parents demand that unsafe hostels be closed at once, while traders fear the city's economy will collapse. The institutes offer to regulate themselves if they are left alone. A senior official advises you to avoid any action that looks anti-business before the admission season begins.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate the options available to you and suggest the course of action you should take, with reasons.",
+   "decode": {
+    "directive": "Case study – (a) issues and stakeholders, (b) options and a reasoned course of action",
+    "demands": [
+     "(a) Ethical issues and stakeholders",
+     "(b) Options with merits and demerits, and the chosen course"
+    ],
+    "limiters": "Your role as District Collector; deaths and injuries already; economic and political pressure; the admission season",
+    "skeleton": "Dilemma → (a) issues + stakeholders → options → chosen course → long-term measures → values"
+   },
+   "answer": [
+    [
+     "The dilemma",
+     "The city's economy depends on coaching, but students' lives and safety cannot be traded for business or comfort with the powerful."
+    ],
+    [
+     "(a) Ethical issues and stakeholders",
+     "• Right to life and safety versus economic interest.\n• Duty of care towards minors, and honesty in place of misleading promises.\n• Integrity and courage versus pressure from influential people and seniors.\n• Accountability for an ignored inspection report, and truth about the deaths.\n• Stakeholders: students and parents, the families of those who died, institutes and their staff, hostel owners, traders, inspectors, local leaders and the wider public."
+    ],
+    [
+     "Options",
+     "• Accept self-regulation and wait for the season to pass: avoids conflict, but the ignored hostel warning shows it cannot be trusted alone, and more lives are at risk.\n• Close all institutes and hostels at once: shows resolve, but punishes compliant ones and hurts thousands of jobs.\n• Enforce the law firmly and fairly, case by case: harder, but lawful, proportionate and lasting."
+    ],
+    [
+     "Course of action",
+     "• Seal hostels found unsafe after a quick fire-safety audit, and move students to safe housing.\n• Enforce the Ministry of Education's 2024 guidelines – no enrolment below sixteen, reasonable class timings and no misleading claims; refer false advertisements to the consumer regulator.\n• Order a time-bound inquiry into the ignored inspection and fix responsibility.\n• Set up counselling, a helpline and regular checks on students' well-being with the institutes."
+    ],
+    [
+     "Long-term measures and values",
+     "• A district coaching cell with registration, safety standards and a public grievance channel; better remedial support in government schools.\n• Values: integrity, courage, empathy, impartiality and accountability."
+    ]
+   ],
+   "check": [
+    "Both parts (a) and (b) answered",
+    "All stakeholders named",
+    "Options with merits and demerits",
+    "A lawful, humane and practical course of action with values"
+   ],
+   "word_count": 253,
+   "narr": {
+    "q": "दसवाँ question, GS paper चार से, case study, बीस marks का, दो सौ पचास words. You are the District Collector of a city that has become a national coaching hub for entrance examinations. Within a month, two students have died by suicide, and a fire in a hostel that inspectors had flagged months earlier has injured several others. Local reports describe one of the deaths as a family matter. The coaching institutes are major employers and taxpayers, and their owners are close to influential local leaders. Some advertise guaranteed selection, many enrol children below sixteen, and students say classes and tests run late into the night. Parents demand that unsafe hostels be closed at once, while traders fear the city's economy will collapse. The institutes offer to regulate themselves if they are left alone. A senior official advises you to avoid any action that looks anti-business before the admission season begins.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate the options available to you and suggest the course of action you should take, with reasons.",
+    "decode": "इस case को decode करते हैं। ये case study है, यानी part a में ethical issues और stakeholders, और part b में options तौलकर reasons के साथ course of action देना है। Limiters हैं, District Collector के रूप में आपकी भूमिका, पहले ही हुई मौतें और चोटें, आर्थिक और political दबाव, और admission का season।",
+    "a": [
+     "पहले dilemma एक line में लिखिए। शहर की economy coaching पर टिकी है, पर students की ज़िंदगी और सुरक्षा को business या ताक़तवर लोगों की सहूलियत के लिए दाँव पर नहीं लगाया जा सकता।",
+     "Part a में ethical issues लिखिए। जीवन और सुरक्षा का अधिकार बनाम आर्थिक हित। नाबालिगों के प्रति duty of care, और गुमराह करने वाले वादों की जगह ईमानदारी। Integrity और courage बनाम प्रभावशाली लोगों और seniors का दबाव। और अनदेखी की गई inspection report के लिए जवाबदेही, और मौतों का सच। फिर stakeholders, यानी students और माता पिता, जिनके बच्चों की मौत हुई वो परिवार, institutes और उनके कर्मचारी, hostel मालिक, व्यापारी, inspectors, स्थानीय नेता और आम जनता।",
+     "अब options। पहला, self regulation मान लेना और season गुज़रने का इंतज़ार करना, टकराव टलेगा, पर hostel की अनदेखी हुई चेतावनी दिखाती है कि अकेले उस पर भरोसा नहीं किया जा सकता, और ज़्यादा ज़िंदगियाँ ख़तरे में पड़ेंगी। दूसरा, सारे institutes और hostels तुरंत बंद करना, दृढ़ता दिखेगी, पर नियम मानने वालों को भी सज़ा मिलेगी, और हज़ारों नौकरियों पर चोट होगी। तीसरा, क़ानून को सख़्ती से और निष्पक्ष तरीक़े से, case by case लागू करना, मुश्किल है, पर lawful, proportionate और टिकाऊ है।",
+     "Course of action। जल्दी fire safety audit करवाइए, जो hostels असुरक्षित निकलें उन्हें seal कीजिए, और students को सुरक्षित जगह पहुँचाइए। Ministry of Education की दो हज़ार चौबीस की guidelines लागू कीजिए, यानी सोलह साल से कम उम्र के बच्चों का दाख़िला नहीं, classes का उचित समय, और कोई गुमराह करने वाला दावा नहीं, और झूठे विज्ञापन consumer regulator को भेजिए। अनदेखी की गई inspection की समय सीमा वाली जाँच कराइए और ज़िम्मेदारी तय कीजिए। और institutes के साथ counselling, helpline और students की भलाई की नियमित जाँच की व्यवस्था कीजिए।",
+     "आख़िर में long term measures और values। एक district coaching cell, जिसमें registration, safety standards और जनता के लिए grievance channel हो, और सरकारी schools में बेहतर remedial support। Values हैं, integrity, courage, empathy, impartiality और accountability।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Part a और part b दोनों आए या नहीं, सभी stakeholders के नाम हैं या नहीं, options के merits और demerits हैं या नहीं, और values के साथ lawful, humane और practical course of action है या नहीं।"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "q": "India's fertility rate has fallen below the replacement level, yet adolescent pregnancy has barely declined. Examine the social factors behind this paradox.",
+   "case": false,
+   "topic": "fertility"
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "q": "Discuss the role of the Amazon rainforest in regulating regional and global climate. How does deforestation threaten this role and the forest's indigenous peoples?",
+   "case": false,
+   "topic": "brazil"
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "\"Police reform in India has been ordered far more often than it has been carried out.\" In the light of this statement, examine the gaps in implementing the Supreme Court's directives of 2006, and suggest measures to build a democratic police.",
+   "case": false,
+   "topic": "police"
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "The Constitution (One Hundred and Seventh Amendment) Act, 2026 reserves one-third of the seats reserved for Scheduled Tribes for women of these communities. Examine its significance, and the conditions needed for it to bring real empowerment.",
+   "case": false,
+   "topic": "tribal"
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "The collegium system of appointing judges finds no mention in the Constitution. Discuss how it evolved, and examine the concerns about its functioning.",
+   "case": false,
+   "topic": "judges"
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "India's Gross Expenditure on Research and Development remains below one percent of GDP. Examine the reasons for low private and university participation in research, and evaluate the role of the Research, Development and Innovation (RDI) Scheme and tax incentives in addressing them.",
+   "case": false,
+   "topic": "rnd"
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "Explain the idea of 'loss and damage' in international climate negotiations. Examine how far the Fund for Responding to Loss and Damage can deliver climate justice to vulnerable countries.",
+   "case": false,
+   "topic": "frld"
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "SEBI has revised the framework for initial public offerings by small and medium enterprises. Explain the key changes, and examine how they balance easier access to capital with investor protection.",
+   "case": false,
+   "topic": "sebi"
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "q": "A limited health budget can treat one patient with a costly rare disease or many patients with common illnesses. Is this a conflict between compassion and justice? How should a public servant decide?",
+   "case": false,
+   "topic": "raredis"
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "q": "You are the District Collector of a city that has become a national coaching hub for entrance examinations. Within a month, two students have died by suicide, and a fire in a hostel that inspectors had flagged months earlier has injured several others. Local reports describe one of the deaths as a family matter. The coaching institutes are major employers and taxpayers, and their owners are close to influential local leaders. Some advertise guaranteed selection, many enrol children below sixteen, and students say classes and tests run late into the night. Parents demand that unsafe hostels be closed at once, while traders fear the city's economy will collapse. The institutes offer to regulate themselves if they are left alone. A senior official advises you to avoid any action that looks anti-business before the admission season begins.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate the options available to you and suggest the course of action you should take, with reasons.",
+   "case": true,
+   "topic": "coaching"
+  }
+ ]
+}
