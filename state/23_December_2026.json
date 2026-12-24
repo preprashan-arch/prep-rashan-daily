@@ -218,6 +218,28 @@
    "source": null,
    "tries": 0,
    "time": "2026-12-24T09:38+05:30"
+  },
+  "pa2412-te-1a": {
+   "status": "done",
+   "id": 3103,
+   "url": "https://t.me/Prep_Rashan/3103",
+   "tries": 0,
+   "time": "2026-12-24T09:58+05:30"
+  },
+  "pa2412-fa-1a": {
+   "status": "done",
+   "id": "1670353714891876",
+   "url": "https://www.facebook.com/reel/1670353714891876/",
+   "raw": "{\"data\": {\"id\": \"1670353714891876\"}, \"error\": null, \"log_id\": \"log_UfrVMvzFVszc\", \"result_type\": \"completed\"}",
+   "tries": 0,
+   "time": "2026-12-24T09:59+05:30"
+  },
+  "pa2412-in-1a": {
+   "status": "done",
+   "id": "18139214807501623",
+   "url": "https://www.instagram.com/reel/DhUV_C7uxul/",
+   "tries": 0,
+   "time": "2026-12-24T09:59+05:30"
   }
  },
  "links": {
