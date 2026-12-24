@@ -75,7 +75,7 @@
     "result": "PASS",
     "md5": "472b9129442529d1e2e3daf8bd94666a",
     "why": [],
-    "checked": "2026-12-24T09:30+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -145,7 +145,7 @@
     "result": "PASS",
     "md5": "472b9129442529d1e2e3daf8bd94666a",
     "why": [],
-    "checked": "2026-12-24T09:30+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -302,7 +302,7 @@
     "result": "PASS",
     "md5": "1aec97e37302d095deb8cfd84ed5a9b9",
     "why": [],
-    "checked": "2026-12-24T09:30+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -372,7 +372,7 @@
     "result": "PASS",
     "md5": "1aec97e37302d095deb8cfd84ed5a9b9",
     "why": [],
-    "checked": "2026-12-24T09:30+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -529,7 +529,7 @@
     "result": "PASS",
     "md5": "08a56b5a778e939fc62074f680ca2aeb",
     "why": [],
-    "checked": "2026-12-24T09:31+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -599,7 +599,7 @@
     "result": "PASS",
     "md5": "08a56b5a778e939fc62074f680ca2aeb",
     "why": [],
-    "checked": "2026-12-24T09:31+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -756,7 +756,7 @@
     "result": "PASS",
     "md5": "278068be2e26af33f7043b632809c5ce",
     "why": [],
-    "checked": "2026-12-24T09:31+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -826,7 +826,7 @@
     "result": "PASS",
     "md5": "278068be2e26af33f7043b632809c5ce",
     "why": [],
-    "checked": "2026-12-24T09:31+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -983,7 +983,7 @@
     "result": "PASS",
     "md5": "d6a8949603f3eca255bf474cf85390ac",
     "why": [],
-    "checked": "2026-12-24T09:32+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -1053,7 +1053,7 @@
     "result": "PASS",
     "md5": "d6a8949603f3eca255bf474cf85390ac",
     "why": [],
-    "checked": "2026-12-24T09:32+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -1210,7 +1210,7 @@
     "result": "PASS",
     "md5": "0dfc338b3b0cd02e6b83b45d598076e3",
     "why": [],
-    "checked": "2026-12-24T09:32+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -1280,7 +1280,7 @@
     "result": "PASS",
     "md5": "0dfc338b3b0cd02e6b83b45d598076e3",
     "why": [],
-    "checked": "2026-12-24T09:32+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -1437,7 +1437,7 @@
     "result": "PASS",
     "md5": "775df21d5e9760a07b78fbca87c6d9e5",
     "why": [],
-    "checked": "2026-12-24T09:33+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -1507,7 +1507,7 @@
     "result": "PASS",
     "md5": "775df21d5e9760a07b78fbca87c6d9e5",
     "why": [],
-    "checked": "2026-12-24T09:33+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -1664,7 +1664,7 @@
     "result": "PASS",
     "md5": "2ae745b19f79ad01dd310d19441aa393",
     "why": [],
-    "checked": "2026-12-24T09:33+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -1734,7 +1734,7 @@
     "result": "PASS",
     "md5": "2ae745b19f79ad01dd310d19441aa393",
     "why": [],
-    "checked": "2026-12-24T09:33+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -1873,7 +1873,7 @@
     "result": "PASS",
     "md5": "3b3ee6f203c38a8526e50df54bcf8c5b",
     "why": [],
-    "checked": "2026-12-24T09:30+05:30"
+    "checked": "2026-12-24T09:36+05:30"
    },
    "v51": true,
    "v51_publish": "05:30"
@@ -2415,7 +2415,7 @@
     "result": "PASS",
     "md5": "4f437da65cb1f4659ff90ac5422f76b8",
     "why": [],
-    "checked": "2026-12-24T09:30+05:30"
+    "checked": "2026-12-24T09:36+05:30"
    },
    "v51": true,
    "v51_publish": "10:00"
@@ -3124,7 +3124,13 @@
    "mains_reel": true,
    "cover": "mains_23_December_2026_am_cover.jpg",
    "ig_cover": true,
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/23_December_2026/mains_23_December_2026_am_cover.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/23_December_2026/mains_23_December_2026_am_cover.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "7a3a73cd6988c70e82759cd0e81d61d2",
+    "why": [],
+    "checked": "2026-12-24T09:36+05:30"
+   }
   },
   {
    "day": 1,
@@ -3235,7 +3241,13 @@
    "mains_reel": true,
    "cover": "mains_23_December_2026_pm_cover.jpg",
    "ig_cover": true,
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/23_December_2026/mains_23_December_2026_pm_cover.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/23_December_2026/mains_23_December_2026_pm_cover.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "7a8b4faa45e2009dcf7275289abea8fb",
+    "why": [],
+    "checked": "2026-12-24T09:36+05:30"
+   }
   },
   {
    "day": 1,
@@ -3605,7 +3617,7 @@
     "result": "PASS",
     "md5": "40a341fca156dc9014e01e22d981c923",
     "why": [],
-    "checked": "2026-12-24T09:30+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -3732,7 +3744,7 @@
     "result": "PASS",
     "md5": "7144e4b582e95317c7cd7268dfaea5ec",
     "why": [],
-    "checked": "2026-12-24T09:30+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -3859,7 +3871,7 @@
     "result": "PASS",
     "md5": "c8e4499debe2aaf65c1e4861bb0cff28",
     "why": [],
-    "checked": "2026-12-24T09:31+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -3986,7 +3998,7 @@
     "result": "PASS",
     "md5": "31cbc239da9dcea68b205f5a6aa82e72",
     "why": [],
-    "checked": "2026-12-24T09:31+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -4113,7 +4125,7 @@
     "result": "PASS",
     "md5": "5dc23fd097ee865a1e2d94d79107296f",
     "why": [],
-    "checked": "2026-12-24T09:32+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -4240,7 +4252,7 @@
     "result": "PASS",
     "md5": "bcb5347981dd49afe50e5ebd2f1e5b2b",
     "why": [],
-    "checked": "2026-12-24T09:32+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -4367,7 +4379,7 @@
     "result": "PASS",
     "md5": "3408c5b05865567aa216a5ef1449df54",
     "why": [],
-    "checked": "2026-12-24T09:33+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -4494,7 +4506,7 @@
     "result": "PASS",
     "md5": "099fd96354c31ddde6b433c1a509a1d0",
     "why": [],
-    "checked": "2026-12-24T09:33+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -5660,7 +5672,7 @@
     "result": "PASS",
     "md5": "5adca7ed55070c4f38679cab1370d339",
     "why": [],
-    "checked": "2026-12-24T09:30+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -5719,7 +5731,7 @@
     "result": "PASS",
     "md5": "bf03467c0abca74e8bc54ab08cf1452a",
     "why": [],
-    "checked": "2026-12-24T09:30+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -5850,7 +5862,7 @@
     "result": "PASS",
     "md5": "5adca7ed55070c4f38679cab1370d339",
     "why": [],
-    "checked": "2026-12-24T09:30+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -5908,7 +5920,7 @@
     "result": "PASS",
     "md5": "bf03467c0abca74e8bc54ab08cf1452a",
     "why": [],
-    "checked": "2026-12-24T09:30+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -6081,7 +6093,7 @@
     "result": "PASS",
     "md5": "6bb791ed876f2b2da9d598ef80830c8a",
     "why": [],
-    "checked": "2026-12-24T09:30+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -6158,7 +6170,7 @@
     "result": "PASS",
     "md5": "95732fa1f90367bac56caa3fa9e21ec0",
     "why": [],
-    "checked": "2026-12-24T09:30+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -6228,7 +6240,7 @@
     "why": [
      "C4 span 3 starts inside a sentence (1075.8s, in \"और देखना है कि कौन से statements उसे sup\")"
     ],
-    "checked": "2026-12-24T09:30+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -6287,7 +6299,7 @@
     "result": "PASS",
     "md5": "0032bb6a6de765ccbc2cd55b3f877d0e",
     "why": [],
-    "checked": "2026-12-24T09:30+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -6420,7 +6432,7 @@
     "why": [
      "C4 span 3 starts inside a sentence (1075.8s, in \"और देखना है कि कौन से statements उसे sup\")"
     ],
-    "checked": "2026-12-24T09:30+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -6478,7 +6490,7 @@
     "result": "PASS",
     "md5": "0032bb6a6de765ccbc2cd55b3f877d0e",
     "why": [],
-    "checked": "2026-12-24T09:30+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -6653,7 +6665,7 @@
     "why": [
      "C4 span 3 starts inside a sentence (1075.8s, in \"और देखना है कि कौन से statements उसे sup\")"
     ],
-    "checked": "2026-12-24T09:30+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -6730,7 +6742,7 @@
     "result": "PASS",
     "md5": "d9093ee4a8e0103c2e77417f33e2f178",
     "why": [],
-    "checked": "2026-12-24T09:30+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -6798,7 +6810,7 @@
     "result": "PASS",
     "md5": "580fc8720e1d416ca7da0554097ec6b0",
     "why": [],
-    "checked": "2026-12-24T09:31+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -6857,7 +6869,7 @@
     "result": "PASS",
     "md5": "9983125a3464e2a3f083c2b7e187146a",
     "why": [],
-    "checked": "2026-12-24T09:31+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -6988,7 +7000,7 @@
     "result": "PASS",
     "md5": "580fc8720e1d416ca7da0554097ec6b0",
     "why": [],
-    "checked": "2026-12-24T09:31+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -7046,7 +7058,7 @@
     "result": "PASS",
     "md5": "9983125a3464e2a3f083c2b7e187146a",
     "why": [],
-    "checked": "2026-12-24T09:31+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -7219,7 +7231,7 @@
     "result": "PASS",
     "md5": "b52953ce94fe9de5c49d735a730da035",
     "why": [],
-    "checked": "2026-12-24T09:31+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -7296,7 +7308,7 @@
     "result": "PASS",
     "md5": "b3c46e83044cc7217a1e6eb4c4ab711d",
     "why": [],
-    "checked": "2026-12-24T09:31+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -7364,7 +7376,7 @@
     "result": "PASS",
     "md5": "011f83266e524d43481237266d2dface",
     "why": [],
-    "checked": "2026-12-24T09:31+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -7423,7 +7435,7 @@
     "result": "PASS",
     "md5": "03fa8f591f64625713830dfd6867bbc0",
     "why": [],
-    "checked": "2026-12-24T09:31+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -7554,7 +7566,7 @@
     "result": "PASS",
     "md5": "011f83266e524d43481237266d2dface",
     "why": [],
-    "checked": "2026-12-24T09:31+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -7612,7 +7624,7 @@
     "result": "PASS",
     "md5": "03fa8f591f64625713830dfd6867bbc0",
     "why": [],
-    "checked": "2026-12-24T09:31+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -7785,7 +7797,7 @@
     "result": "PASS",
     "md5": "27629845f32ac97f8b64d6935c6857d3",
     "why": [],
-    "checked": "2026-12-24T09:31+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -7862,7 +7874,7 @@
     "result": "PASS",
     "md5": "4f78727bcfd78750ac16dfb12c8fcdca",
     "why": [],
-    "checked": "2026-12-24T09:31+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -7930,7 +7942,7 @@
     "result": "PASS",
     "md5": "41e0fc0fa047afeff73555e0b45f5f15",
     "why": [],
-    "checked": "2026-12-24T09:32+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -7989,7 +8001,7 @@
     "result": "PASS",
     "md5": "d8c4f5f40c6f6bfa05515a8414e64bf6",
     "why": [],
-    "checked": "2026-12-24T09:32+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -8120,7 +8132,7 @@
     "result": "PASS",
     "md5": "41e0fc0fa047afeff73555e0b45f5f15",
     "why": [],
-    "checked": "2026-12-24T09:32+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -8178,7 +8190,7 @@
     "result": "PASS",
     "md5": "d8c4f5f40c6f6bfa05515a8414e64bf6",
     "why": [],
-    "checked": "2026-12-24T09:32+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -8351,7 +8363,7 @@
     "result": "PASS",
     "md5": "8e3f211c17cf5125e770ae532dad566d",
     "why": [],
-    "checked": "2026-12-24T09:32+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -8428,7 +8440,7 @@
     "result": "PASS",
     "md5": "c6fdd31ca7d5f46fb3643c9c42b9792c",
     "why": [],
-    "checked": "2026-12-24T09:32+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -8496,7 +8508,7 @@
     "result": "PASS",
     "md5": "3def64c8ea4f4456708e948846a8ed87",
     "why": [],
-    "checked": "2026-12-24T09:32+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -8555,7 +8567,7 @@
     "result": "PASS",
     "md5": "b2497ee4cd4c999a97bb2ec42d86c596",
     "why": [],
-    "checked": "2026-12-24T09:32+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -8686,7 +8698,7 @@
     "result": "PASS",
     "md5": "3def64c8ea4f4456708e948846a8ed87",
     "why": [],
-    "checked": "2026-12-24T09:32+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -8744,7 +8756,7 @@
     "result": "PASS",
     "md5": "b2497ee4cd4c999a97bb2ec42d86c596",
     "why": [],
-    "checked": "2026-12-24T09:32+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -8917,7 +8929,7 @@
     "result": "PASS",
     "md5": "d9d0b363f7f2633871acf5930bcb913d",
     "why": [],
-    "checked": "2026-12-24T09:32+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -8994,7 +9006,7 @@
     "result": "PASS",
     "md5": "e8dcd68befdf5adaed955e8131d7ed04",
     "why": [],
-    "checked": "2026-12-24T09:32+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -9062,7 +9074,7 @@
     "result": "PASS",
     "md5": "8f05fbcfd0af83f823eefabe06f8bc8a",
     "why": [],
-    "checked": "2026-12-24T09:33+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -9121,7 +9133,7 @@
     "result": "PASS",
     "md5": "356d6abdd51b1f0d6495a056ba0e71f5",
     "why": [],
-    "checked": "2026-12-24T09:33+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -9252,7 +9264,7 @@
     "result": "PASS",
     "md5": "8f05fbcfd0af83f823eefabe06f8bc8a",
     "why": [],
-    "checked": "2026-12-24T09:33+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -9310,7 +9322,7 @@
     "result": "PASS",
     "md5": "356d6abdd51b1f0d6495a056ba0e71f5",
     "why": [],
-    "checked": "2026-12-24T09:33+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -9483,7 +9495,7 @@
     "result": "PASS",
     "md5": "46a2249c77dfec8d5355335e96f7f70a",
     "why": [],
-    "checked": "2026-12-24T09:33+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -9560,7 +9572,7 @@
     "result": "PASS",
     "md5": "9d3efccc137935af167411b256dde19a",
     "why": [],
-    "checked": "2026-12-24T09:33+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -9628,7 +9640,7 @@
     "result": "PASS",
     "md5": "3952677662d4fb937a2ad26816f290c9",
     "why": [],
-    "checked": "2026-12-24T09:33+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -9687,7 +9699,7 @@
     "result": "PASS",
     "md5": "4cef1130a004cb09397b0c7f6a809b8f",
     "why": [],
-    "checked": "2026-12-24T09:33+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -9818,7 +9830,7 @@
     "result": "PASS",
     "md5": "3952677662d4fb937a2ad26816f290c9",
     "why": [],
-    "checked": "2026-12-24T09:33+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -9876,7 +9888,7 @@
     "result": "PASS",
     "md5": "4cef1130a004cb09397b0c7f6a809b8f",
     "why": [],
-    "checked": "2026-12-24T09:33+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -10049,7 +10061,7 @@
     "result": "PASS",
     "md5": "a9625f05f037ec1c78d5264e8dc65951",
     "why": [],
-    "checked": "2026-12-24T09:33+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   },
@@ -10126,7 +10138,7 @@
     "result": "PASS",
     "md5": "5c2965f7390dc820ec1afd0547297f4a",
     "why": [],
-    "checked": "2026-12-24T09:33+05:30",
+    "checked": "2026-12-24T09:36+05:30",
     "checker": "simple"
    }
   }
