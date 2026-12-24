@@ -190,7 +190,9 @@
    "url": "https://www.facebook.com/reel/1722393349671175/",
    "raw": "{\"data\": {\"id\": \"1722393349671175\"}, \"error\": null, \"log_id\": \"log_DLzgK6M1ZRBT\", \"result_type\": \"completed\"}",
    "tries": 0,
-   "time": "2026-12-24T09:38+05:30"
+   "time": "2026-12-24T09:38+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "v51-06-fs": {
    "status": "done",
