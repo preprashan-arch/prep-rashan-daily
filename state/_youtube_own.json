@@ -3,31 +3,18 @@
  "links": {},
  "run": {
   "date": "2026-12-24",
-  "started": "2026-12-24T11:30+05:30",
+  "started": "2026-12-24T12:51+05:30",
   "phase": "finished",
-  "items": 1,
-  "done": [
-   {
-    "file": "23_December_2026",
-    "id": "pa2412-yo-2a",
-    "title": "GS-II MCQ Answers (3 levels): Regulating the coaching industry | 23 December 2026 #Shorts",
-    "status": "done",
-    "video": "_hBpIC5hSv0",
-    "url": "https://youtu.be/_hBpIC5hSv0",
-    "via": "own",
-    "uploaded": "2026-12-24T11:31+05:30",
-    "lang": "hi",
-    "processing": "succeeded",
-    "time": "2026-12-24T11:31+05:30"
-   }
-  ],
+  "items": 0,
+  "done": [],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
-  "mode": "morning",
-  "finished": "2026-12-24T11:32+05:30",
-  "updated": "2026-12-24T11:32+05:30"
+  "mode": "midday",
+  "finished": "2026-12-24T12:51+05:30",
+  "note": "nothing to upload today",
+  "updated": "2026-12-24T12:51+05:30"
  },
  "check": {
   "date": "2026-12-24",
