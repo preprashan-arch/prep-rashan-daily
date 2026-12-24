@@ -910,6 +910,28 @@
    "id": 3135,
    "tries": 0,
    "time": "2026-12-24T13:01+05:30"
+  },
+  "pa2412-te-4a": {
+   "status": "done",
+   "id": 3136,
+   "url": "https://t.me/Prep_Rashan/3136",
+   "tries": 0,
+   "time": "2026-12-24T13:17+05:30"
+  },
+  "pa2412-fa-4a": {
+   "status": "done",
+   "id": "1146644948000916",
+   "url": "https://www.facebook.com/reel/1146644948000916/",
+   "raw": "{\"data\": {\"id\": \"1146644948000916\"}, \"error\": null, \"log_id\": \"log_sZ0HLxgmJIKL\", \"result_type\": \"completed\"}",
+   "tries": 0,
+   "time": "2026-12-24T13:17+05:30"
+  },
+  "pa2412-in-4a": {
+   "status": "done",
+   "id": "18066673169535041",
+   "url": "https://www.instagram.com/reel/DhUs05OIZps/",
+   "tries": 0,
+   "time": "2026-12-24T13:17+05:30"
   }
  },
  "links": {
