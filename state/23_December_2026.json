@@ -1051,6 +1051,46 @@
    "time": "2026-12-24T14:11+05:30",
    "boost": "done",
    "yt_in_comment": false
+  },
+  "pa2412-te-5a": {
+   "status": "done",
+   "id": 3145,
+   "url": "https://t.me/Prep_Rashan/3145",
+   "tries": 0,
+   "time": "2026-12-24T15:04+05:30"
+  },
+  "pa2412-fa-5a": {
+   "status": "done",
+   "id": "1868967014249211",
+   "url": "https://www.facebook.com/reel/1868967014249211/",
+   "raw": "{\"data\": {\"id\": \"1868967014249211\"}, \"error\": null, \"log_id\": \"log_-4VLSzSlzxyT\", \"result_type\": \"completed\"}",
+   "tries": 0,
+   "time": "2026-12-24T15:04+05:30"
+  },
+  "v51-mains-pm-fa": {
+   "status": "done",
+   "id": "1465479556641770_122119538913531280",
+   "photo_id": "122119538877531280",
+   "url": "https://www.facebook.com/122107782309531280/posts/122119538913531280",
+   "raw": "{\"data\": {\"id\": \"122119538877531280\", \"post_id\": \"1465479556641770_122119538913531280\"}, \"error\": null, \"log_id\": \"log_QBMpt3VNeHL_\", \"result_type\": \"completed\"}",
+   "tries": 0,
+   "time": "2026-12-24T15:04+05:30"
+  },
+  "v51-mains-pm-te": {
+   "status": "done",
+   "id": 3147,
+   "url": "https://t.me/Prep_Rashan/3147",
+   "poll": 3146,
+   "poll_first": true,
+   "tries": 0,
+   "time": "2026-12-24T15:04+05:30"
+  },
+  "v51-mains-pm-in": {
+   "status": "done",
+   "id": "17887586064630714",
+   "url": "https://www.instagram.com/reel/DhU4-5VhSv-/",
+   "tries": 0,
+   "time": "2026-12-24T15:04+05:30"
   }
  },
  "links": {
