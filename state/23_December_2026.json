@@ -781,7 +781,9 @@
    "url": "https://www.facebook.com/reel/1154247117488605/",
    "raw": "{\"data\": {\"id\": \"1154247117488605\"}, \"error\": null, \"log_id\": \"log_uOZ8Y7hRppz1\", \"result_type\": \"completed\"}",
    "tries": 0,
-   "time": "2026-12-24T12:18+05:30"
+   "time": "2026-12-24T12:18+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa2412-in-3a": {
    "status": "done",
