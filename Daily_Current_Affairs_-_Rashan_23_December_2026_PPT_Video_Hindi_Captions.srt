@@ -1,0 +1,5320 @@
+1
+00:00:00,000 --> 00:00:05,246
+नमस्ते students. UPSC राशन, यानी प्रेप राशन ट्यूटोरियल की एक unit,
+
+2
+00:00:05,246 --> 00:00:08,488
+के Daily Current Affairs राशन में आपका स्वागत है।
+
+3
+00:00:08,488 --> 00:00:13,894
+आज की date है तेईस December दो हज़ार छब्बीस। आज हम अठारह topics cover करेंगे,
+
+4
+00:00:13,894 --> 00:00:19,405
+चारों GS papers से। हर topic के बाद उसी विषय के PYQ और FQ आएँगे,
+
+5
+00:00:19,405 --> 00:00:22,728
+और हर topic के साथ Prelims hook और Mains angle भी।
+
+6
+00:00:22,728 --> 00:00:27,396
+आज India के fertility transition से लेकर Loss and Damage Fund तक बहुत कुछ है,
+
+7
+00:00:27,396 --> 00:00:32,246
+तो ध्यान से सुनिए और साथ में notes बनाते चलिए। तो चलिए शुरू करते हैं।
+
+8
+00:00:32,246 --> 00:00:36,883
+पहले आज का plan देख लेते हैं। GS Paper एक में चार topics हैं:
+
+9
+00:00:36,883 --> 00:00:41,510
+India का fertility transition, श्रीनिवास रामानुजन और National Mathematics Day,
+
+10
+00:00:41,510 --> 00:00:45,169
+इंदिरा गांधी Prize, और ब्राज़ील के isolated आवा लोग।
+
+11
+00:00:45,169 --> 00:00:50,369
+GS Paper दो में आठ topics हैं: coaching industry पर लगाम, democratic police,
+
+12
+00:00:50,369 --> 00:00:54,385
+tribal empowerment, Supreme Court में नए judges, Foreigners Tribunals,
+
+13
+00:00:54,385 --> 00:00:58,028
+rare diseases की national policy, Digital पंचायत initiative,
+
+14
+00:00:58,028 --> 00:01:03,082
+और Parliament के sessions। GS Paper तीन में पाँच topics हैं:
+
+15
+00:01:03,082 --> 00:01:07,725
+R and D पर खर्च, SEBI के नए फ़ैसले, exporters के लिए RELIEF,
+
+16
+00:01:07,725 --> 00:01:10,425
+Loss and Damage Fund, और GoldSense।
+
+17
+00:01:10,425 --> 00:01:14,241
+और GS Paper चार में आज की news से values।
+
+18
+00:01:14,241 --> 00:01:20,092
+चलिए शुरू करते हैं GS Paper एक से, यानी history, culture, society और geography।
+
+19
+00:01:20,092 --> 00:01:24,800
+इस section में चार topics हैं। पहला topic, Indian Society,
+
+20
+00:01:24,800 --> 00:01:29,973
+population and associated issues: India Fertility Transition: Below Replacement,
+
+21
+00:01:29,973 --> 00:01:33,385
+Yet Teen Pregnancies Persist। NFHS छह,
+
+22
+00:01:33,385 --> 00:01:38,573
+यानी दो हज़ार तेईस से चौबीस के data के हिसाब से India का Total Fertility Rate दो
+
+23
+00:01:38,573 --> 00:01:42,936
+point शून्य पर टिका है, जो replacement level दो point एक से नीचे है,
+
+24
+00:01:42,936 --> 00:01:48,206
+फिर भी adolescent pregnancy कम नहीं हुई, और कई States में बढ़ी भी है। Figures देखिए।
+
+25
+00:01:48,206 --> 00:01:53,575
+दो point शून्य, यानी TFR, NFHS पाँच and NFHS छह। छह point सात percent,
+
+26
+00:01:53,575 --> 00:01:57,895
+यानी women पंद्रह से उन्नीस mothers or pregnant। सात point नौ percent,
+
+27
+00:01:57,895 --> 00:02:02,655
+यानी teen pregnancy, rural तीन point चार percent urban। बीस point एक percent,
+
+28
+00:02:02,655 --> 00:02:08,375
+यानी women बीस से चौबीस married before अठारह। Illustration में: Fewer births,
+
+29
+00:02:08,375 --> 00:02:12,442
+but teen pregnancy persists। इसमें हैं: Fertility overall;
+
+30
+00:02:12,442 --> 00:02:16,507
+TFR दो point शून्य in NFHS पाँच and NFHS छह;
+
+31
+00:02:16,507 --> 00:02:18,940
+Below the replacement level दो point एक;
+
+32
+00:02:18,940 --> 00:02:23,359
+Contraceptive use up to उनहत्तर point एक percent; Adolescent pregnancy;
+
+33
+00:02:23,359 --> 00:02:27,975
+छह point आठ percent to only छह point सात percent; Rural सात point नौ percent,
+
+34
+00:02:27,975 --> 00:02:33,302
+urban तीन point चार percent; Married before अठारह: बीस point एक percent। नीचे Why:
+
+35
+00:02:33,302 --> 00:02:38,147
+Child marriage, patriarchal norms and school dropout keep teen pregnancy high।
+
+36
+00:02:38,147 --> 00:02:43,135
+Key terms: Replacement level, यानी A TFR of about दो point एक। Unmet need,
+
+37
+00:02:43,135 --> 00:02:47,215
+यानी wanting no pregnancy, using no contraception। Demographic dividend,
+
+38
+00:02:47,215 --> 00:02:52,195
+यानी growth from a large working age group। अब चार cards। पहला card, fertility:
+
+39
+00:02:52,195 --> 00:02:57,626
+TFR दो point शून्य, Replacement दो point एक, और Below replacement। दूसरा card,
+
+40
+00:02:57,626 --> 00:03:02,261
+teen pregnancy: छह point आठ percent to छह point सात percent,
+
+41
+00:03:02,261 --> 00:03:07,090
+Rural सात point नौ percent, और Urban तीन point चार percent।
+
+42
+00:03:07,090 --> 00:03:11,726
+तीसरा card, causes: Child marriage, Patriarchal norms,
+
+43
+00:03:11,726 --> 00:03:16,504
+और School dropout। चौथा card, response: RKSK, clinics,
+
+44
+00:03:16,504 --> 00:03:22,060
+Mission परिवार विकास, और Child Marriage Act, दो हज़ार छह। Prelims hook, in English:
+
+45
+00:03:22,060 --> 00:03:27,169
+TFR two point zero below two point one; teen pregnancy six point seven percent;
+
+46
+00:03:27,169 --> 00:03:31,015
+rural seven point nine percent vs urban three point four percent;
+
+47
+00:03:31,015 --> 00:03:35,723
+married before eighteen: twenty point one percent; RKSK ten to nineteen.
+
+48
+00:03:35,723 --> 00:03:37,403
+यानी Total Fertility Rate,
+
+49
+00:03:37,403 --> 00:03:43,066
+NFHS पाँच में भी दो point शून्य था और NFHS छह में भी दो point शून्य है,
+
+50
+00:03:43,066 --> 00:03:45,925
+यह replacement level दो point एक से नीचे है,
+
+51
+00:03:45,925 --> 00:03:50,382
+यानी औसतन एक महिला के इतने बच्चे कि population अपनी जगह भी न भर पाए,
+
+52
+00:03:50,382 --> 00:03:54,629
+लेकिन पंद्रह से उन्नीस साल की जो लड़कियाँ पहले से माँ हैं या pregnant हैं,
+
+53
+00:03:54,629 --> 00:03:58,689
+उनका हिस्सा छह point आठ percent से सिर्फ़ छह point सात percent हुआ,
+
+54
+00:03:58,689 --> 00:04:03,733
+rural इलाक़ों में यह सात point नौ percent है और urban में तीन point चार percent,
+
+55
+00:04:03,733 --> 00:04:07,063
+बीस से चौबीस साल की जिन महिलाओं की शादी अठारह से पहले हुई,
+
+56
+00:04:07,063 --> 00:04:11,331
+उनका हिस्सा तेईस point तीन percent से घटकर बीस point एक percent हुआ,
+
+57
+00:04:11,331 --> 00:04:15,223
+contraceptive use छियासठ point सात से उनहत्तर point एक percent हुआ,
+
+58
+00:04:15,223 --> 00:04:19,510
+unmet need नौ point चार से आठ point पाँच percent, और RKSK,
+
+59
+00:04:19,510 --> 00:04:21,783
+दस से उन्नीस साल के adolescents के लिए है,
+
+60
+00:04:21,783 --> 00:04:27,259
+साथ में Prohibition of Child Marriage Act, दो हज़ार छह है। Mains angle,
+
+61
+00:04:27,259 --> 00:04:30,544
+in English: From fertility numbers to reproductive rights,
+
+62
+00:04:30,544 --> 00:04:33,818
+why falling births have not ended adolescent pregnancy,
+
+63
+00:04:33,818 --> 00:04:36,368
+and what a rights based approach would change.
+
+64
+00:04:36,368 --> 00:04:40,926
+यानी Mains में यह सवाल बन सकता है कि births घटने के बाद भी adolescent pregnancy
+
+65
+00:04:40,926 --> 00:04:45,736
+क्यों बनी हुई है, और numbers वाली सोच से हटकर rights वाली सोच, यानी choice,
+
+66
+00:04:45,736 --> 00:04:48,958
+dignity और autonomy, क्या बदलेगी।
+
+67
+00:04:48,958 --> 00:04:54,817
+अब इसी विषय के PYQ और FQ। Previous year and possible questions. PYQ,
+
+68
+00:04:54,817 --> 00:04:58,566
+Prelims, in English: No direct PYQ, nearest:
+
+69
+00:04:58,566 --> 00:05:01,381
+UPSC CSE Prelims twenty eleven:
+
+70
+00:05:01,381 --> 00:05:06,293
+India is regarded as a country with Demographic Dividend. This is due to, option A,
+
+71
+00:05:06,293 --> 00:05:10,297
+Its high population in the age group below fifteen years, option B,
+
+72
+00:05:10,297 --> 00:05:14,757
+Its high population in the age group of fifteen to sixty four years, option C,
+
+73
+00:05:14,757 --> 00:05:18,734
+Its high population in the age group above sixty five years, option D,
+
+74
+00:05:18,734 --> 00:05:23,439
+Its high total population. PYQ, Mains, in English:
+
+75
+00:05:23,439 --> 00:05:29,010
+No direct PYQ, nearest: UPSC CSE Mains twenty fifteen,
+
+76
+00:05:29,010 --> 00:05:29,559
+GS I:
+
+77
+00:05:29,559 --> 00:05:34,372
+Critically examine whether growing population is the cause of poverty OR poverty is
+
+78
+00:05:34,372 --> 00:05:38,899
+the main cause of population increase in India. FQ, Prelims, in English:
+
+79
+00:05:38,899 --> 00:05:43,505
+With reference to India demographic indicators, consider the following statements:
+
+80
+00:05:43,505 --> 00:05:48,879
+one. India Total Fertility Rate in NFHS six is below the replacement level. two.
+
+81
+00:05:48,879 --> 00:05:54,181
+The share of women aged twenty to twenty four married before eighteen years rose
+
+82
+00:05:54,181 --> 00:05:56,868
+between NFHS five and NFHS six. three.
+
+83
+00:05:56,868 --> 00:06:00,540
+Adolescent pregnancy is higher in rural areas than in urban areas.
+
+84
+00:06:00,540 --> 00:06:05,079
+Which of the statements given above are correct? option A, one and two only,
+
+85
+00:06:05,079 --> 00:06:09,939
+option B, two and three only, option C, one and three only, option D, one,
+
+86
+00:06:09,939 --> 00:06:13,699
+two and three. Ans: c. FQ, Mains, in English:
+
+87
+00:06:13,699 --> 00:06:19,056
+India has reached below replacement fertility, yet adolescent pregnancy persists.
+
+88
+00:06:19,056 --> 00:06:25,022
+Examine the social factors behind this paradox and suggest a rights based response.
+
+89
+00:06:25,022 --> 00:06:29,963
+Answer in one hundred fifty words, ten marks दूसरा topic,
+
+90
+00:06:29,963 --> 00:06:34,378
+Indian personalities, science and mathematics: श्रीनिवास रामानुजन:
+
+91
+00:06:34,378 --> 00:06:38,049
+The Self Taught Genius Behind National Mathematics Day।
+
+92
+00:06:38,049 --> 00:06:42,396
+बाईस December दो हज़ार छब्बीस को India ने National Mathematics Day मनाया,
+
+93
+00:06:42,396 --> 00:06:44,316
+यह श्रीनिवास रामानुजन का जन्मदिन है,
+
+94
+00:06:44,316 --> 00:06:49,039
+जो modern दौर के सबसे original mathematicians में गिने जाते हैं। Figures देखिए।
+
+95
+00:06:49,039 --> 00:06:53,116
+अठारह सौ सत्तासी, यानी born बाईस December, ईरोड। उन्नीस सौ अठारह,
+
+96
+00:06:53,116 --> 00:06:58,031
+यानी Fellow of the Royal Society। बत्तीस, यानी his age at death, उन्नीस सौ बीस।
+
+97
+00:06:58,031 --> 00:07:02,636
+बाईस December, यानी National Mathematics Day। Illustration में: श्रीनिवास रामानुजन:
+
+98
+00:07:02,636 --> 00:07:07,673
+from ईरोड to Cambridge। इसमें हैं: अठारह सौ सत्तासी; Born in ईरोड, बाईस December;
+
+99
+00:07:07,673 --> 00:07:12,956
+उन्नीस सौ ग्यारह; Paper on Bernoulli numbers; उन्नीस सौ चौदह; Trinity College,
+
+100
+00:07:12,956 --> 00:07:17,236
+Cambridge; उन्नीस सौ अठारह; Fellow of the Royal Society; उन्नीस सौ बीस;
+
+101
+00:07:17,236 --> 00:07:23,087
+Dies at बत्तीस, छब्बीस April। नीचे Legacy: Number theory, partitions,
+
+102
+00:07:23,087 --> 00:07:27,449
+modular forms; बाईस December is National Mathematics Day। Key terms:
+
+103
+00:07:27,449 --> 00:07:31,565
+Infinite series, यानी A sum that never ends। Modular form,
+
+104
+00:07:31,565 --> 00:07:36,356
+यानी A function with deep symmetry। Prodigy, यानी A person of rare early talent।
+
+105
+00:07:36,356 --> 00:07:42,329
+अब चार cards। पहला card, roots: ईरोड, तमिलनाडु, Born अठारह सौ सत्तासी,
+
+106
+00:07:42,329 --> 00:07:47,612
+और G S Carr book। दूसरा card, मद्रास: कुंभकोणम, Pachaiyappa, Port Trust clerk,
+
+107
+00:07:47,612 --> 00:07:52,321
+और उन्नीस सौ ग्यारह paper। तीसरा card, cambridge: Letter to Hardy, उन्नीस सौ तेरह,
+
+108
+00:07:52,321 --> 00:07:57,961
+Trinity College, उन्नीस सौ चौदह, और FRS, उन्नीस सौ अठारह। चौथा card, legacy:
+
+109
+00:07:57,961 --> 00:08:02,381
+Number theory, Partitions, modular forms, और Mathematics Day। Prelims hook,
+
+110
+00:08:02,381 --> 00:08:06,701
+in English: Born twenty two December eighteen eighty seven, ईरोड; Hardy,
+
+111
+00:08:06,701 --> 00:08:09,490
+Cambridge nineteen fourteen; FRS nineteen eighteen;
+
+112
+00:08:09,490 --> 00:08:13,695
+died nineteen twenty at thirty two; Mathematics Day twenty two December.
+
+113
+00:08:13,695 --> 00:08:19,618
+यानी श्रीनिवास रामानुजन का जन्म बाईस December अठारह सौ सत्तासी को तमिलनाडु के ईरोड
+
+114
+00:08:19,618 --> 00:08:23,823
+में हुआ, G S Carr की pure mathematics वाली किताब से उन्हें प्रेरणा मिली,
+
+115
+00:08:23,823 --> 00:08:27,464
+उन्नीस सौ चार में scholarship पर Government College, कुंभकोणम गए,
+
+116
+00:08:27,464 --> 00:08:31,371
+पर दूसरे subjects छोड़ देने से उन्नीस सौ पाँच में scholarship चली गई,
+
+117
+00:08:31,371 --> 00:08:33,963
+फिर मद्रास Port Trust में clerk की नौकरी की,
+
+118
+00:08:33,963 --> 00:08:38,080
+उन्नीस सौ ग्यारह में Journal of the Indian Mathematical Society में Bernoulli
+
+119
+00:08:38,080 --> 00:08:42,148
+numbers पर उनका paper छपा, उन्नीस सौ तेरह में उन्होंने G H Hardy को letter लिखा,
+
+120
+00:08:42,148 --> 00:08:45,233
+उन्नीस सौ चौदह में Trinity College, Cambridge पहुँचे,
+
+121
+00:08:45,233 --> 00:08:47,975
+उन्नीस सौ अठारह में Fellow of the Royal Society बने,
+
+122
+00:08:47,975 --> 00:08:52,394
+और छब्बीस April उन्नीस सौ बीस को सिर्फ़ बत्तीस साल की उम्र में उनका निधन हुआ,
+
+123
+00:08:52,394 --> 00:08:57,274
+number theory, partitions और modular forms उनका बड़ा योगदान है। Mains angle,
+
+124
+00:08:57,274 --> 00:08:59,852
+in English: Genius and the system,
+
+125
+00:08:59,852 --> 00:09:04,860
+what रामानुजन road from a मद्रास office to Cambridge teaches about finding and
+
+126
+00:09:04,860 --> 00:09:10,452
+backing talent. यानी Mains में यह सवाल बन सकता है कि रामानुजन की कहानी,
+
+127
+00:09:10,452 --> 00:09:16,256
+talent को पहचानने और उसे सहारा देने के बारे में हमारी education system को क्या
+
+128
+00:09:16,256 --> 00:09:20,057
+सिखाती है। अब इसी विषय के PYQ और FQ।
+
+129
+00:09:20,057 --> 00:09:25,608
+Previous year and possible questions. PYQ, Prelims, in English: No direct PYQ,
+
+130
+00:09:25,608 --> 00:09:29,961
+nearest: UPSC CSE Prelims twenty nineteen:
+
+131
+00:09:29,961 --> 00:09:34,842
+Consider the following statements about the Charter Act of eighteen thirteen: one.
+
+132
+00:09:34,842 --> 00:09:39,592
+It ended the trade monopoly of the East India Company in India except for trade in
+
+133
+00:09:39,592 --> 00:09:41,852
+tea and trade with China. two.
+
+134
+00:09:41,852 --> 00:09:45,909
+It asserted the sovereignty of the British Crown over the Indian territories held by
+
+135
+00:09:45,909 --> 00:09:47,299
+the Company. three.
+
+136
+00:09:47,299 --> 00:09:50,688
+The revenues of India were now controlled by the British Parliament.
+
+137
+00:09:50,688 --> 00:09:55,504
+Which of the statements given above are correct? option A, one and two only,
+
+138
+00:09:55,504 --> 00:10:00,976
+option B, two and three only, option C, one and three only, option D,
+
+139
+00:10:00,976 --> 00:10:05,897
+one, two and three. PYQ, Mains, in English:
+
+140
+00:10:05,897 --> 00:10:11,768
+No direct PYQ, nearest: UPSC CSE Mains twenty sixteen, GS II:
+
+141
+00:10:11,768 --> 00:10:16,864
+Demographic Dividend in India will remain only theoretical unless our manpower
+
+142
+00:10:16,864 --> 00:10:20,321
+becomes more educated, aware, skilled and creative.
+
+143
+00:10:20,321 --> 00:10:24,245
+What measures have been taken by the government to enhance the capacity of our
+
+144
+00:10:24,245 --> 00:10:28,450
+population to be more productive and employable? FQ, Prelims, in English:
+
+145
+00:10:28,450 --> 00:10:33,833
+Consider the following pairs Year : Event in the life of श्रीनिवास रामानुजन: one.
+
+146
+00:10:33,833 --> 00:10:37,538
+nineteen eleven : Paper on Bernoulli numbers two. nineteen fourteen :
+
+147
+00:10:37,538 --> 00:10:41,032
+Elected Fellow of the Royal Society three. nineteen eighteen :
+
+148
+00:10:41,032 --> 00:10:42,794
+Fellow of Trinity College, Cambridge.
+
+149
+00:10:42,794 --> 00:10:46,830
+How many of the pairs given above are correctly matched? option A, Only one,
+
+150
+00:10:46,830 --> 00:10:51,830
+option B, Only two, option C, All three, option D, None. Ans: b.
+
+151
+00:10:51,830 --> 00:10:54,241
+FQ, Mains, in English:
+
+152
+00:10:54,241 --> 00:10:59,619
+श्रीनिवास रामानुजन life shows both the reach of individual genius and the limits of
+
+153
+00:10:59,619 --> 00:11:03,924
+formal education. Discuss its lessons for nurturing talent in India today.
+
+154
+00:11:03,924 --> 00:11:09,200
+Answer in one hundred fifty words, ten marks तीसरा topic,
+
+155
+00:11:09,200 --> 00:11:14,528
+Awards and personalities, philanthropy: इंदिरा गांधी Prize दो हज़ार छब्बीस:
+
+156
+00:11:14,528 --> 00:11:18,067
+अज़ीम प्रेमजी Honoured for Ethical Enterprise and Giving।
+
+157
+00:11:18,067 --> 00:11:22,773
+Entrepreneur और philanthropist अज़ीम प्रेमजी को दो हज़ार छब्बीस का इंदिरा गांधी
+
+158
+00:11:22,773 --> 00:11:26,983
+Prize for Peace, Disarmament and Development मिलने वाला है, ethical business,
+
+159
+00:11:26,983 --> 00:11:31,329
+philanthropy और nation building में उनके काम के लिए। What we know till now:
+
+160
+00:11:31,329 --> 00:11:32,944
+The इंदिरा गांधी Prize for Peace,
+
+161
+00:11:32,944 --> 00:11:37,330
+Disarmament and Development was instituted in उन्नीस सौ पचासी and is conferred by
+
+162
+00:11:37,330 --> 00:11:39,063
+the इंदिरा गांधी Memorial Trust.
+
+163
+00:11:39,063 --> 00:11:43,523
+It is an annual international award of एक करोड़ रुपये, a trophy and a citation,
+
+164
+00:11:43,523 --> 00:11:48,165
+open to individuals and organisations of any nationality. The new fact or update:
+
+165
+00:11:48,165 --> 00:11:52,133
+अज़ीम प्रेमजी has been chosen for the दो हज़ार छब्बीस prize for ethical
+
+166
+00:11:52,133 --> 00:11:55,361
+entrepreneurship, philanthropy and nation building.
+
+167
+00:11:55,361 --> 00:12:00,116
+The international jury was chaired by former National Security Adviser शिवशंकर मेनन.
+
+168
+00:12:00,116 --> 00:12:05,197
+Figures देखिए। एक करोड़ रुपये, यानी Prize money, with a trophy।
+
+169
+00:12:05,197 --> 00:12:09,200
+उन्नीस सौ पचासी, यानी Prize instituted। दो हज़ार एक,
+
+170
+00:12:09,200 --> 00:12:14,040
+यानी अज़ीम प्रेमजी Foundation। पाँच से नौ, यानी members of the jury।
+
+171
+00:12:14,040 --> 00:12:18,436
+Illustration में: इंदिरा गांधी Prize दो हज़ार छब्बीस। इसमें हैं: Peace,
+
+172
+00:12:18,436 --> 00:12:23,536
+Disarmament and Development; इंदिरा गांधी Memorial Trust; एक करोड़ रुपये, trophy,
+
+173
+00:12:23,536 --> 00:12:28,916
+citation; Open to all nationalities; Jury of five to nine; दो हज़ार छब्बीस:
+
+174
+00:12:28,916 --> 00:12:32,816
+अज़ीम प्रेमजी; Foundation, दो हज़ार एक, public education।
+
+175
+00:12:32,816 --> 00:12:36,536
+नीचे Since उन्नीस सौ पचासी: First winner, उन्नीस सौ छियासी:
+
+176
+00:12:36,536 --> 00:12:39,896
+Parliamentarians for Global Action। Key terms: Endowment,
+
+177
+00:12:39,896 --> 00:12:43,456
+यानी A fund whose income pays for a cause। Philanthropy,
+
+178
+00:12:43,456 --> 00:12:46,516
+यानी giving wealth for the public good। Disarmament,
+
+179
+00:12:46,516 --> 00:12:52,280
+यानी cutting down or giving up weapons। अब चार cards। पहला card, prize: Peace,
+
+180
+00:12:52,280 --> 00:12:57,696
+disarmament, Development, और Since उन्नीस सौ पचासी। दूसरा card,
+
+181
+00:12:57,696 --> 00:13:02,008
+given by: इंदिरा गांधी Memorial Trust, Government endowment,
+
+182
+00:13:02,008 --> 00:13:06,866
+और Jury of five to nine। तीसरा card, दो हज़ार छब्बीस:
+
+183
+00:13:06,866 --> 00:13:12,525
+अज़ीम प्रेमजी, Ethical business, और Philanthropy। चौथा card, legacy: विप्रो,
+
+184
+00:13:12,525 --> 00:13:18,305
+oil to IT, Foundation, दो हज़ार एक, और Public education। Prelims hook,
+
+185
+00:13:18,305 --> 00:13:22,074
+in English: इंदिरा गांधी मेमोरियल ट्रस्ट; one करोड़ rupees;
+
+186
+00:13:22,074 --> 00:13:26,107
+since nineteen eighty five; twenty twenty six, अज़ीम प्रेमजी;
+
+187
+00:13:26,107 --> 00:13:30,970
+jury chair शिवशंकर मेनन. यानी इंदिरा गांधी Prize for Peace,
+
+188
+00:13:30,970 --> 00:13:34,756
+Disarmament and Development, उन्नीस सौ पचासी में शुरू हुआ,
+
+189
+00:13:34,756 --> 00:13:38,810
+इसे इंदिरा गांधी Memorial Trust देता है, और Trust को इसका endowment,
+
+190
+00:13:38,810 --> 00:13:43,324
+Government of India से मिलता है, यह हर साल दिया जाने वाला international award है,
+
+191
+00:13:43,324 --> 00:13:46,814
+जो किसी भी nationality के person या organisation को मिल सकता है,
+
+192
+00:13:46,814 --> 00:13:50,125
+इसमें एक करोड़ रुपये, एक trophy और एक citation होते हैं,
+
+193
+00:13:50,125 --> 00:13:53,339
+winner को पाँच से नौ eminent persons की jury चुनती है,
+
+194
+00:13:53,339 --> 00:13:57,324
+पहला prize उन्नीस सौ छियासी में Parliamentarians for Global Action को मिला था,
+
+195
+00:13:57,324 --> 00:14:02,305
+दो हज़ार छब्बीस का prize अज़ीम प्रेमजी को मिला है, jury के chair थे शिवशंकर मेनन,
+
+196
+00:14:02,305 --> 00:14:06,238
+और अज़ीम प्रेमजी Foundation दो हज़ार एक में बनी। Mains angle, in English:
+
+197
+00:14:06,238 --> 00:14:07,578
+Wealth with responsibility,
+
+198
+00:14:07,578 --> 00:14:11,376
+what अज़ीम प्रेमजी journey says about ethical business and philanthropy in nation
+
+199
+00:14:11,376 --> 00:14:11,798
+building.
+
+200
+00:14:11,798 --> 00:14:17,106
+यानी Mains में यह सवाल बन सकता है कि wealth के साथ responsibility कैसे जुड़ती है,
+
+201
+00:14:17,106 --> 00:14:21,975
+और ethical business और philanthropy, nation building में क्या भूमिका निभाते हैं।
+
+202
+00:14:21,975 --> 00:14:25,816
+अब इसी विषय के PYQ और FQ।
+
+203
+00:14:25,816 --> 00:14:30,635
+Previous year and possible questions. PYQ, Prelims, in English:
+
+204
+00:14:30,635 --> 00:14:35,497
+No direct PYQ, nearest: UPSC CSE Prelims twenty sixteen:
+
+205
+00:14:35,497 --> 00:14:38,316
+Consider the following statements: one.
+
+206
+00:14:38,316 --> 00:14:43,006
+The Sustainable Development Goals were first proposed in nineteen seventy two by a
+
+207
+00:14:43,006 --> 00:14:46,084
+global think tank called the Club of Rome. two.
+
+208
+00:14:46,084 --> 00:14:49,937
+The Sustainable Development Goals have to be achieved by twenty thirty.
+
+209
+00:14:49,937 --> 00:14:55,389
+Which of the statements given above is or are correct? option A, one only, option B,
+
+210
+00:14:55,389 --> 00:15:01,115
+two only, option C, Both one and two, option D, Neither one nor two. PYQ, Mains,
+
+211
+00:15:01,115 --> 00:15:07,040
+in English: No direct PYQ, nearest: UPSC CSE Mains twenty sixteen, GS II:
+
+212
+00:15:07,040 --> 00:15:11,229
+Professor अमर्त्य सेन has advocated important reforms in the realms of primary
+
+213
+00:15:11,229 --> 00:15:13,055
+education and primary health care.
+
+214
+00:15:13,055 --> 00:15:18,861
+What are your suggestions to improve their status and performance? FQ, Prelims,
+
+215
+00:15:18,861 --> 00:15:22,345
+in English: With reference to the इंदिरा गांधी Prize for Peace,
+
+216
+00:15:22,345 --> 00:15:26,886
+Disarmament and Development, consider the following statements: one.
+
+217
+00:15:26,886 --> 00:15:30,226
+Its endowment comes from the Government of India. two.
+
+218
+00:15:30,226 --> 00:15:33,651
+Its winner is chosen by a jury of eminent persons. three.
+
+219
+00:15:33,651 --> 00:15:38,534
+It is awarded once every two years. Which of the statements given above are correct?
+
+220
+00:15:38,534 --> 00:15:42,976
+option A, one and two only, option B, two and three only, option C,
+
+221
+00:15:42,976 --> 00:15:47,737
+one and three only, option D, one, two and three. Ans: a. FQ, Mains, in English:
+
+222
+00:15:47,737 --> 00:15:52,670
+Philanthropy can complement, but not replace, the State in public education.
+
+223
+00:15:52,670 --> 00:15:57,828
+Discuss with suitable examples. Answer in one hundred fifty words, ten marks
+
+224
+00:15:57,828 --> 00:16:02,918
+चौथा topic, World Geography, places in the news: ब्राज़ील on the Map:
+
+225
+00:16:02,918 --> 00:16:06,826
+The ऐमज़ॉन, Six Biomes and a People Who Chose Isolation।
+
+226
+00:16:06,826 --> 00:16:11,292
+ब्राज़ील के north eastern State मारान्याओ में आवा नाम के Indigenous लोग,
+
+227
+00:16:11,292 --> 00:16:16,198
+जो अपनी मर्ज़ी से बाहरी दुनिया से अलग रहते हैं, ऐमज़ॉन के जंगल से बाहर आए हैं,
+
+228
+00:16:16,198 --> 00:16:20,943
+और इससे deforestation, illegal logging और poaching का ख़तरा फिर सामने आया है।
+
+229
+00:16:20,943 --> 00:16:26,706
+तो आज map पर ब्राज़ील। Figures देखिए। पाँच, यानी largest country by area। छह,
+
+230
+00:16:26,706 --> 00:16:31,626
+यानी biomes of ब्राज़ील। दो, यानी South American countries it does not touch। दो,
+
+231
+00:16:31,626 --> 00:16:36,886
+यानी key latitudes, Equator, Capricorn। Illustration में: ब्राज़ील on the map।
+
+232
+00:16:36,886 --> 00:16:41,793
+इसमें हैं: ब्राज़ील, capital ब्रासीलिया; पाँच largest country by area;
+
+233
+00:16:41,793 --> 00:16:46,586
+Equator and Tropic of Capricorn; All neighbours but Chile, इक्वाडोर; ऐमज़ॉन, Paraná,
+
+234
+00:16:46,586 --> 00:16:51,546
+São Francisco; Six biomes: ऐमज़ॉन to पम्पा; पीको दा नेब्लिना, Guiana Highlands।
+
+235
+00:16:51,546 --> 00:16:56,646
+नीचे With India: BRICS, IBSA, BASIC, G चार and the Global Biofuel Alliance।
+
+236
+00:16:56,646 --> 00:17:02,100
+Key terms: Biome, यानी A large natural community of plants and animals।
+
+237
+00:17:02,100 --> 00:17:07,901
+Savanna, यानी grassland with scattered trees। Indigenous, यानी native to a place।
+
+238
+00:17:07,901 --> 00:17:13,453
+अब चार cards। पहला card, place: South अमेरिका,
+
+239
+00:17:13,453 --> 00:17:19,331
+Capital ब्रासीलिया, और Atlantic coast। दूसरा card, lines: Equator,
+
+240
+00:17:19,331 --> 00:17:24,815
+Tropic of Capricorn, और All but Chile, इक्वाडोर। तीसरा card, nature:
+
+241
+00:17:24,815 --> 00:17:30,534
+ऐमज़ॉन, पैंटानल, सेराडो, काटिंगा, और पीको दा नेब्लिना। चौथा card,
+
+242
+00:17:30,534 --> 00:17:34,853
+ties: BRICS, IBSA, G चार, BASIC,
+
+243
+00:17:34,853 --> 00:17:40,696
+और MERCOSUR founder। Prelims hook, in English: Capital Brasília; fifth largest;
+
+244
+00:17:40,696 --> 00:17:46,051
+Equator and Capricorn; not Chile, Ecuador; Pico da Neblina; six biomes.
+
+245
+00:17:46,051 --> 00:17:47,837
+यानी ब्राज़ील,
+
+246
+00:17:47,837 --> 00:17:52,318
+South अमेरिका के पूर्वी और बीच के हिस्से में Atlantic Ocean के किनारे है,
+
+247
+00:17:52,318 --> 00:17:57,118
+इसकी capital ब्रासीलिया है, language Portuguese और currency Brazilian Real,
+
+248
+00:17:57,118 --> 00:18:01,158
+यह South अमेरिका का सबसे बड़ा और दुनिया का पाँचवाँ सबसे बड़ा देश है,
+
+249
+00:18:01,158 --> 00:18:04,772
+Equator और Tropic of Capricorn दोनों इससे होकर गुज़रते हैं,
+
+250
+00:18:04,772 --> 00:18:09,158
+Chile और इक्वाडोर को छोड़कर South अमेरिका के हर देश से इसकी सीमा लगती है,
+
+251
+00:18:09,158 --> 00:18:13,920
+और French Guiana से भी, सबसे ऊँची चोटी पीको दा नेब्लिना, Guiana Highlands में है,
+
+252
+00:18:13,920 --> 00:18:18,633
+और इसके छह biomes हैं, ऐमज़ॉन, सेराडो, काटिंगा, Atlantic Forest,
+
+253
+00:18:18,633 --> 00:18:24,271
+पैंटानल और पम्पा। Mains angle, in English: An Amazon power, how Brazil forests,
+
+254
+00:18:24,271 --> 00:18:26,800
+farms and minerals shape the global climate,
+
+255
+00:18:26,800 --> 00:18:28,931
+food security and its partnership with India.
+
+256
+00:18:28,931 --> 00:18:34,095
+यानी Mains में यह सवाल बन सकता है कि ब्राज़ील के जंगल, खेत और minerals,
+
+257
+00:18:34,095 --> 00:18:35,234
+global climate,
+
+258
+00:18:35,234 --> 00:18:40,461
+food security और India के साथ उसकी partnership को कैसे shape करते हैं।
+
+259
+00:18:40,461 --> 00:18:45,357
+अब इसी विषय के PYQ और FQ। Previous year and possible questions.
+
+260
+00:18:45,357 --> 00:18:50,770
+PYQ, Prelims, in English: No direct PYQ, nearest:
+
+261
+00:18:50,770 --> 00:18:55,937
+UPSC CSE Prelims twenty twenty five: Consider the following water bodies: I.
+
+262
+00:18:55,937 --> 00:18:59,238
+Lake Tanganyika II. Lake Tonlé Sap III. Patos Lagoon.
+
+263
+00:18:59,238 --> 00:19:03,577
+Through how many of them does the equator pass? option A, Only one, option B,
+
+264
+00:19:03,577 --> 00:19:08,817
+Only two, option C, All the three, option D, None. PYQ, Mains, in English:
+
+265
+00:19:08,817 --> 00:19:14,297
+No direct PYQ, nearest: UPSC CSE Mains twenty twenty five, GS III:
+
+266
+00:19:14,297 --> 00:19:18,672
+What are the challenges before the Indian economy when the world is moving away from
+
+267
+00:19:18,672 --> 00:19:22,057
+free trade and multilateralism to protectionism and bilateralism?
+
+268
+00:19:22,057 --> 00:19:25,737
+How can these challenges be met? FQ, Prelims, in English:
+
+269
+00:19:25,737 --> 00:19:30,797
+Consider the following countries: one. Chile two. Ecuador three. Peru four. Bolivia.
+
+270
+00:19:30,797 --> 00:19:35,765
+How many of the above countries share a land border with Brazil? option A, Only one,
+
+271
+00:19:35,765 --> 00:19:41,617
+option B, Only two, option C, Only three, option D, All four. Ans: b. FQ,
+
+272
+00:19:41,617 --> 00:19:43,077
+Mains, in English:
+
+273
+00:19:43,077 --> 00:19:47,267
+The Amazon is both Brazil national resource and a global climate asset.
+
+274
+00:19:47,267 --> 00:19:52,112
+Examine the tension between development and conservation in the region.
+
+275
+00:19:52,112 --> 00:19:57,354
+Answer in one hundred fifty words, ten marks अब GS Paper दो,
+
+276
+00:19:57,354 --> 00:20:02,211
+यानी polity, governance, social justice और international relations।
+
+277
+00:20:02,211 --> 00:20:07,305
+यहाँ आठ topics हैं। पाँचवाँ topic, Social sector, education:
+
+278
+00:20:07,305 --> 00:20:11,130
+Coaching Nation: Why India Needs to Regulate Private Tuition।
+
+279
+00:20:11,130 --> 00:20:16,118
+नए figures के हिसाब से लगभग सत्ताईस percent students private coaching ले रहे हैं,
+
+280
+00:20:16,118 --> 00:20:19,137
+यह लगभग साठ हज़ार करोड़ रुपये का market है,
+
+281
+00:20:19,137 --> 00:20:23,997
+और इसे regulate करने के लिए national framework की माँग बढ़ रही है। Figures देखिए।
+
+282
+00:20:23,997 --> 00:20:27,847
+सत्ताईस percent, यानी students in coaching। साठ हज़ार करोड़ रुपये,
+
+283
+00:20:27,847 --> 00:20:32,976
+यानी size of the market। तेरह हज़ार चवालीस, यानी student suicides, दो हज़ार बाईस।
+
+284
+00:20:32,976 --> 00:20:37,147
+सोलह, यानी minimum age, दो हज़ार चौबीस guidelines। Illustration में: Coaching:
+
+285
+00:20:37,147 --> 00:20:42,643
+why it grows and how to regulate it। इसमें हैं: School vs exam;
+
+286
+00:20:42,643 --> 00:20:48,211
+Understanding vs speed and drill; A big market; About साठ हज़ार करोड़ रुपये;
+
+287
+00:20:48,211 --> 00:20:53,613
+The costs; Stress, unsafe hostels, low pay; Regulate; National framework,
+
+288
+00:20:53,613 --> 00:20:58,210
+accreditation। नीचे Scale: Nearly सत्ताईस percent of students;
+
+289
+00:20:58,210 --> 00:21:03,418
+urban तीस point सात percent, rural पच्चीस point पाँच percent। Key terms:
+
+290
+00:21:03,418 --> 00:21:07,573
+Commercialisation, यानी turning a service into a business। Accreditation,
+
+291
+00:21:07,573 --> 00:21:12,608
+यानी recognition against set standards। Equity, यानी fair access for everyone।
+
+292
+00:21:12,608 --> 00:21:16,693
+अब चार cards। पहला card, scale: सत्ताईस percent of students,
+
+293
+00:21:16,693 --> 00:21:21,693
+Urban तीस point सात percent, और Rural पच्चीस point पाँच percent। दूसरा card,
+
+294
+00:21:21,693 --> 00:21:26,593
+drivers: Exam pattern, Few seats, और Parental pressure। तीसरा card, harms:
+
+295
+00:21:26,593 --> 00:21:32,206
+Small learning gains, Student distress, और Unsafe hostels। चौथा card, fixes:
+
+296
+00:21:32,206 --> 00:21:38,121
+National framework, Accreditation board, और Better schools। Prelims hook,
+
+297
+00:21:38,121 --> 00:21:43,045
+in English: twenty seven percent in coaching; sixty thousand करोड़ rupees market;
+
+298
+00:21:43,045 --> 00:21:47,355
+urban thirty point seven percent vs rural twenty five point five percent;
+
+299
+00:21:47,355 --> 00:21:49,829
+twenty twenty four guidelines, none below sixteen.
+
+300
+00:21:49,829 --> 00:21:53,287
+यानी लगभग सत्ताईस percent students coaching लेते हैं,
+
+301
+00:21:53,287 --> 00:21:57,699
+urban में तीस point सात percent और rural में पच्चीस point पाँच percent,
+
+302
+00:21:57,699 --> 00:22:02,765
+एक student पर साल का खर्च urban में तीन हज़ार नौ सौ अट्ठासी रुपये और rural में एक
+
+303
+00:22:02,765 --> 00:22:07,466
+हज़ार सात सौ तिरानवे रुपये है, पूरा market लगभग साठ हज़ार करोड़ रुपये का है,
+
+304
+00:22:07,466 --> 00:22:10,369
+त्रिपुरा में coaching अठहत्तर point छह percent तक है,
+
+305
+00:22:10,369 --> 00:22:14,662
+misleading advertisements के लिए अट्ठाईस institutes पर लगभग इक्कीस point एक करोड़
+
+306
+00:22:14,662 --> 00:22:19,311
+रुपये का penalty लगा, दो हज़ार बाईस में तेरह हज़ार चवालीस students ने suicide किया,
+
+307
+00:22:19,311 --> 00:22:23,843
+Ministry of Education की दो हज़ार चौबीस guidelines कहती हैं कि सोलह साल से कम के
+
+308
+00:22:23,843 --> 00:22:28,029
+students को enrol न किया जाए, पर ये binding law नहीं हैं, इसलिए महाराष्ट्र,
+
+309
+00:22:28,029 --> 00:22:33,276
+हरियाणा और असम अपने rules बना रहे हैं। Mains angle, in English:
+
+310
+00:22:33,276 --> 00:22:35,886
+Coaching as a choice, not a compulsion,
+
+311
+00:22:35,886 --> 00:22:40,710
+regulating the industry while fixing the schools and examinations that feed it.
+
+312
+00:22:40,710 --> 00:22:45,666
+यानी Mains में यह सवाल बन सकता है कि coaching को मजबूरी से choice कैसे बनाया जाए,
+
+313
+00:22:45,666 --> 00:22:50,384
+यानी industry को regulate करना, और साथ में उन schools और exams को सुधारना,
+
+314
+00:22:50,384 --> 00:22:56,276
+जिनकी वजह से coaching बढ़ती है। अब इसी विषय के PYQ और FQ।
+
+315
+00:22:56,276 --> 00:23:00,620
+Previous year and possible questions. PYQ, Prelims, in English:
+
+316
+00:23:00,620 --> 00:23:05,763
+No direct PYQ, nearest: UPSC CSE Prelims twenty seventeen:
+
+317
+00:23:05,763 --> 00:23:11,104
+What is the aim of the programme Unnat भारत अभियान? option A,
+
+318
+00:23:11,104 --> 00:23:15,553
+Achieving one hundred percent literacy by promoting collaboration between voluntary
+
+319
+00:23:15,553 --> 00:23:20,557
+organisations and the government education system and local communities, option B,
+
+320
+00:23:20,557 --> 00:23:24,419
+Connecting institutions of higher education with local communities to address
+
+321
+00:23:24,419 --> 00:23:28,192
+development challenges through appropriate technologies, option C,
+
+322
+00:23:28,192 --> 00:23:32,086
+Strengthening India scientific research institutions in order to make India a
+
+323
+00:23:32,086 --> 00:23:34,765
+scientific and technological power, option D,
+
+324
+00:23:34,765 --> 00:23:39,097
+Developing human capital to allocate special funds for health care and education of
+
+325
+00:23:39,097 --> 00:23:40,193
+rural and urban poor,
+
+326
+00:23:40,193 --> 00:23:44,393
+and organising skill development programmes and vocational training for them. PYQ,
+
+327
+00:23:44,393 --> 00:23:47,953
+Mains, in English: No direct PYQ, nearest:
+
+328
+00:23:47,953 --> 00:23:51,413
+UPSC CSE Mains twenty twenty, GS II:
+
+329
+00:23:51,413 --> 00:23:55,886
+National Education Policy twenty twenty is in conformity with the Sustainable
+
+330
+00:23:55,886 --> 00:23:57,977
+Development Goal four twenty thirty.
+
+331
+00:23:57,977 --> 00:24:01,978
+It intends to restructure and reorient education system in India.
+
+332
+00:24:01,978 --> 00:24:06,913
+Critically examine the statement. FQ, Prelims, in English:
+
+333
+00:24:06,913 --> 00:24:10,985
+Consider the following statements about the regulation of private coaching in India:
+
+334
+00:24:10,985 --> 00:24:11,675
+one.
+
+335
+00:24:11,675 --> 00:24:16,416
+असम has framed rules for private coaching institutes that stress counselling and
+
+336
+00:24:16,416 --> 00:24:18,228
+suicide prevention. two.
+
+337
+00:24:18,228 --> 00:24:22,484
+महाराष्ट्र has invited public feedback on a draft law to regulate coaching and
+
+338
+00:24:22,484 --> 00:24:23,901
+tuition centres. three.
+
+339
+00:24:23,901 --> 00:24:27,694
+A national law regulating coaching institutes is already in force.
+
+340
+00:24:27,694 --> 00:24:31,793
+Which of the statements given above are correct? option A, one and two only,
+
+341
+00:24:31,793 --> 00:24:36,974
+option B, two and three only, option C, one and three only, option D, one,
+
+342
+00:24:36,974 --> 00:24:40,382
+two and three. Ans: a. FQ, Mains, in English:
+
+343
+00:24:40,382 --> 00:24:43,737
+Private coaching responds to real gaps in schooling and examinations.
+
+344
+00:24:43,737 --> 00:24:46,538
+Examine its effects on equity and student well being,
+
+345
+00:24:46,538 --> 00:24:51,714
+and suggest how it should be regulated. Answer in one hundred fifty words, ten marks
+
+346
+00:24:51,714 --> 00:24:57,665
+छठा topic, Governance, police reforms and accountability: Democratic Policing:
+
+347
+00:24:57,665 --> 00:25:00,680
+From a Force That Rules to a Service That Protects।
+
+348
+00:25:00,680 --> 00:25:05,655
+तिरुपति में हुई Directors General और Inspectors General of Police की इकसठ All India
+
+349
+00:25:05,655 --> 00:25:10,689
+Conference में Prime Minister ने States से कहा कि वे modern policing के लिए ten year
+
+350
+00:25:10,689 --> 00:25:14,535
+roadmap बनाएँ, इससे democratic policing की बहस फिर सामने आई है।
+
+351
+00:25:14,535 --> 00:25:15,832
+What we know till now:
+
+352
+00:25:15,832 --> 00:25:20,259
+Police and public order are State subjects Entries दो and एक of the State List;
+
+353
+00:25:20,259 --> 00:25:23,960
+much of the structure still rests on the colonial Police Act, अठारह सौ इकसठ.
+
+354
+00:25:23,960 --> 00:25:28,104
+In प्रकाश सिंह versus Union of India दो हज़ार छह the Supreme Court gave seven
+
+355
+00:25:28,104 --> 00:25:31,334
+directives to shield the police from political interference,
+
+356
+00:25:31,334 --> 00:25:34,200
+still only partly carried out. The new fact or update:
+
+357
+00:25:34,200 --> 00:25:38,065
+At the इकसठ All India Conference of DGPs and IGPs in तिरुपति,
+
+358
+00:25:38,065 --> 00:25:42,105
+the Prime Minister asked every State to draw up a ten year roadmap for modern
+
+359
+00:25:42,105 --> 00:25:42,577
+policing.
+
+360
+00:25:42,577 --> 00:25:48,459
+India has एक सौ पचपन police per लाख people against एक सौ सत्तानवे sanctioned;
+
+361
+00:25:48,459 --> 00:25:53,374
+officer posts are अट्ठाईस percent short and constable posts इक्कीस percent;
+
+362
+00:25:53,374 --> 00:25:58,328
+only एक point तीन चार percent of police spending in दो हज़ार तेईस से चौबीस went to
+
+363
+00:25:58,328 --> 00:26:04,317
+training. Figures देखिए। एक सौ पचपन, यानी Police per लाख people। एक सौ सत्तानवे,
+
+364
+00:26:04,317 --> 00:26:07,837
+यानी sanctioned strength per लाख। एक point तीन चार percent,
+
+365
+00:26:07,837 --> 00:26:11,717
+यानी spending on training, दो हज़ार तेईस से चौबीस। दस years,
+
+366
+00:26:11,717 --> 00:26:15,149
+यानी roadmap asked of every State। Illustration में:
+
+367
+00:26:15,149 --> 00:26:20,035
+From a force that rules to a service that protects। इसमें हैं: Colonial police;
+
+368
+00:26:20,035 --> 00:26:25,121
+Police Act, अठारह सौ इकसठ; Orderly system, rigid ranks; Control the people;
+
+369
+00:26:25,121 --> 00:26:30,175
+Democratic police; Accountable and transparent; Separate, skilled investigation;
+
+370
+00:26:30,175 --> 00:26:32,415
+Protect citizens rights। नीचे Gaps:
+
+371
+00:26:32,415 --> 00:26:36,947
+एक सौ पचपन police per लाख vs एक सौ सत्तानवे sanctioned;
+
+372
+00:26:36,947 --> 00:26:41,777
+एक point तीन चार percent of spending on training। Key terms: Accountability,
+
+373
+00:26:41,777 --> 00:26:45,949
+यानी being answerable for one actions। Proportionality,
+
+374
+00:26:45,949 --> 00:26:50,863
+यानी no more force than needed। Autonomy, यानी freedom to act professionally।
+
+375
+00:26:50,863 --> 00:26:56,190
+अब चार cards। पहला card, capacity: एक सौ पचपन vs एक सौ सत्तानवे per लाख,
+
+376
+00:26:56,190 --> 00:27:01,485
+Officers अट्ठाईस percent short, और Constables इक्कीस percent short। दूसरा card,
+
+377
+00:27:01,485 --> 00:27:05,917
+problems: Political pressure, Paper leaks, और Orderly system। तीसरा card,
+
+378
+00:27:05,917 --> 00:27:09,462
+दो हज़ार छह directives: State Security Commission, Separate investigation,
+
+379
+00:27:09,462 --> 00:27:13,982
+और Complaints Authority। चौथा card, way ahead: Ten year roadmap, Detective cadre,
+
+380
+00:27:13,982 --> 00:27:18,382
+और Community policing। Prelims hook, in English: State List Entries two and one;
+
+381
+00:27:18,382 --> 00:27:20,463
+प्रकाश सिंह two thousand six to seven directives;
+
+382
+00:27:20,463 --> 00:27:23,739
+one hundred fifty five vs one hundred ninety seven per लाख;
+
+383
+00:27:23,739 --> 00:27:27,189
+one point three four percent on training; ten year roadmap.
+
+384
+00:27:27,189 --> 00:27:32,665
+यानी police और public order, State List की Entry दो और Entry एक में हैं,
+
+385
+00:27:32,665 --> 00:27:36,610
+यानी State subjects हैं, आज भी ढाँचे का बड़ा हिस्सा Police Act,
+
+386
+00:27:36,610 --> 00:27:40,198
+अठारह सौ इकसठ पर टिका है, प्रकाश सिंह versus Union of India,
+
+387
+00:27:40,198 --> 00:27:44,709
+दो हज़ार छह में Supreme Court ने सात directives दिए, जैसे State Security Commission,
+
+388
+00:27:44,709 --> 00:27:47,249
+Police Establishment Board, Police Complaints Authority,
+
+389
+00:27:47,249 --> 00:27:50,029
+और investigation को law and order से अलग रखना,
+
+390
+00:27:50,029 --> 00:27:53,095
+India में हर लाख लोगों पर एक सौ पचपन police हैं,
+
+391
+00:27:53,095 --> 00:27:55,575
+जबकि sanctioned strength एक सौ सत्तानवे है,
+
+392
+00:27:55,575 --> 00:27:59,138
+officers में अट्ठाईस percent और constables में इक्कीस percent की कमी है,
+
+393
+00:27:59,138 --> 00:28:03,038
+दो हज़ार तेईस से चौबीस में police spending का सिर्फ़ एक point तीन चार percent
+
+394
+00:28:03,038 --> 00:28:07,289
+training पर गया, और तिरुपति conference में हर State से ten year roadmap माँगा गया।
+
+395
+00:28:07,289 --> 00:28:12,141
+Mains angle, in English: From a colonial force to a democratic service,
+
+396
+00:28:12,141 --> 00:28:16,197
+why technology alone cannot reform the police without accountability,
+
+397
+00:28:16,197 --> 00:28:17,781
+autonomy and training.
+
+398
+00:28:17,781 --> 00:28:23,448
+यानी Mains में यह सवाल बन सकता है कि सिर्फ़ technology से police reform क्यों नहीं
+
+399
+00:28:23,448 --> 00:28:27,461
+होगा, और colonial force से democratic service बनने के लिए accountability,
+
+400
+00:28:27,461 --> 00:28:32,907
+autonomy और training क्यों ज़रूरी है। अब इसी विषय के PYQ और FQ।
+
+401
+00:28:32,907 --> 00:28:38,041
+Previous year and possible questions. PYQ, Prelims, in English: No direct PYQ,
+
+402
+00:28:38,041 --> 00:28:41,106
+nearest: UPSC CSE Prelims twenty twenty five:
+
+403
+00:28:41,106 --> 00:28:44,401
+Consider the following subjects under the Constitution of India: I.
+
+404
+00:28:44,401 --> 00:28:46,905
+List I Union List, in the Seventh Schedule II.
+
+405
+00:28:46,905 --> 00:28:51,031
+Extent of the executive power of a State III. Conditions of the Governor office.
+
+406
+00:28:51,031 --> 00:28:53,873
+For a constitutional amendment with respect to which of the above,
+
+407
+00:28:53,873 --> 00:28:57,802
+ratification by the Legislatures of not less than one half of the States is required
+
+408
+00:28:57,802 --> 00:29:01,612
+before presenting the bill to the President of India for assent? option A,
+
+409
+00:29:01,612 --> 00:29:07,361
+I and II only, option B, II and III only, option C, I and III only, option D, I,
+
+410
+00:29:07,361 --> 00:29:12,869
+II and III. PYQ, Mains, in English: No direct PYQ,
+
+411
+00:29:12,869 --> 00:29:17,317
+nearest: UPSC CSE Mains twenty fourteen, GS II:
+
+412
+00:29:17,317 --> 00:29:21,301
+Though the Human Rights Commissions have contributed immensely to the protection of
+
+413
+00:29:21,301 --> 00:29:22,357
+human rights in India,
+
+414
+00:29:22,357 --> 00:29:26,089
+yet they have failed to assert themselves against the mighty and powerful.
+
+415
+00:29:26,089 --> 00:29:30,757
+Analysing their structural and practical limitations, suggest remedial measures. FQ,
+
+416
+00:29:30,757 --> 00:29:34,083
+Prelims, in English: Consider the following statements: one.
+
+417
+00:29:34,083 --> 00:29:37,347
+Police is a subject in the State List of the Seventh Schedule. two.
+
+418
+00:29:37,347 --> 00:29:41,242
+The प्रकाश सिंह directives give the Director General of Police a minimum tenure of
+
+419
+00:29:41,242 --> 00:29:42,251
+two years. three.
+
+420
+00:29:42,251 --> 00:29:46,382
+A National Security Commission under the प्रकाश सिंह directives is to select State
+
+421
+00:29:46,382 --> 00:29:50,078
+police chiefs. Which of the statements given above are correct? option A,
+
+422
+00:29:50,078 --> 00:29:55,478
+one and two only, option B, two and three only, option C, one and three only,
+
+423
+00:29:55,478 --> 00:30:00,317
+option D, one, two and three. Ans: a. FQ, Mains, in English:
+
+424
+00:30:00,317 --> 00:30:03,282
+Modernising the police needs more than new technology.
+
+425
+00:30:03,282 --> 00:30:08,638
+Examine the institutional and behavioural reforms needed to make Indian policing
+
+426
+00:30:08,638 --> 00:30:14,133
+democratic. Answer in one hundred fifty words, ten marks सातवाँ topic,
+
+427
+00:30:14,133 --> 00:30:18,978
+Social justice, welfare of Scheduled Tribes: Tribal Empowerment: Seats,
+
+428
+00:30:18,978 --> 00:30:21,417
+Money and Schemes for Scheduled Tribes।
+
+429
+00:30:21,417 --> 00:30:25,200
+India में लगभग दस point चार पाँच करोड़ Scheduled Tribe लोग हैं,
+
+430
+00:30:25,200 --> 00:30:29,175
+यानी Census दो हज़ार ग्यारह के हिसाब से आबादी का आठ point छह percent,
+
+431
+00:30:29,175 --> 00:30:33,858
+और Article तीन सौ बयालीस के तहत सात सौ तीस से ज़्यादा communities notify की गई हैं।
+
+432
+00:30:33,858 --> 00:30:37,879
+सरकार के एक नए note में बताया गया है कि tribal empowerment के लिए political
+
+433
+00:30:37,879 --> 00:30:42,563
+representation, पैसा और schemes, तीनों रास्तों पर क्या किया गया है। Figures देखिए।
+
+434
+00:30:42,563 --> 00:30:47,894
+दस point चार पाँच करोड़, यानी ST people, आठ point छह percent Census दो हज़ार ग्यारह।
+
+435
+00:30:47,894 --> 00:30:50,822
+एक लाख इकतालीस हज़ार अट्ठासी point छह शून्य करोड़ रुपये,
+
+436
+00:30:50,822 --> 00:30:55,382
+यानी for STs in Budget दो हज़ार छब्बीस सत्ताईस। पचहत्तर PVTGs,
+
+437
+00:30:55,382 --> 00:31:00,725
+यानी covered by PM जनमन। पच्चीस point चार दो लाख, यानी Forest rights titles given।
+
+438
+00:31:00,725 --> 00:31:06,630
+Illustration में: Tribal empowerment: four routes। इसमें हैं: Scheduled Tribes;
+
+439
+00:31:06,630 --> 00:31:11,144
+One third ST seats for women; एक point चार एक लाख करोड़ रुपये,
+
+440
+00:31:11,144 --> 00:31:16,131
+दो सौ छत्तीस schemes; PM जनमन: पचहत्तर PVTGs; एकलव्य schools:
+
+441
+00:31:16,131 --> 00:31:20,310
+पाँच सौ उनतालीस working; पच्चीस point चार दो लाख forest titles;
+
+442
+00:31:20,310 --> 00:31:25,805
+MSP for सत्तासी forest items। नीचे Gaps: Pending forest claims, digital exclusion,
+
+443
+00:31:25,805 --> 00:31:31,014
+health and schooling। Key terms: PVTG, यानी most vulnerable tribal groups, पचहत्तर।
+
+444
+00:31:31,014 --> 00:31:34,805
+DAPST, यानी tribal share in Ministries budgets। FRA,
+
+445
+00:31:34,805 --> 00:31:39,456
+यानी rights over forest land and produce। अब चार cards। पहला card, seats:
+
+446
+00:31:39,456 --> 00:31:42,245
+पचास percent more seats, One third for ST women,
+
+447
+00:31:42,245 --> 00:31:46,605
+और North east safeguards to दो हज़ार इक्यावन। दूसरा card, money:
+
+448
+00:31:46,605 --> 00:31:49,581
+दो सौ छत्तीस schemes, चवालीस Ministries,
+
+449
+00:31:49,581 --> 00:31:53,995
+Tribal Affairs पंद्रह हज़ार चार सौ इक्कीस point नौ सात करोड़ रुपये,
+
+450
+00:31:53,995 --> 00:31:59,845
+और DAPST nearly six fold। तीसरा card, schemes: PM जनमन, DAJGUA,
+
+451
+00:31:59,845 --> 00:32:04,938
+एकलव्य schools, और वन धन, MSP for forest produce। चौथा card,
+
+452
+00:32:04,938 --> 00:32:10,429
+gaps: Forest rights claims pending, Digital exclusion, और Health and schooling।
+
+453
+00:32:10,429 --> 00:32:13,626
+Prelims hook, in English: Article three hundred forty two;
+
+454
+00:32:13,626 --> 00:32:18,788
+ten point four five करोड़ STs; one third of ST seats for ST women;
+
+455
+00:32:18,788 --> 00:32:24,073
+PM जनमन for seventy five PVTGs; DAPST in forty one Ministries.
+
+456
+00:32:24,073 --> 00:32:29,856
+यानी Article तीन सौ बयालीस के तहत President, State के Governor से सलाह के बाद,
+
+457
+00:32:29,856 --> 00:32:32,281
+tribes को Scheduled Tribes notify करते हैं,
+
+458
+00:32:32,281 --> 00:32:36,812
+बारह December दो हज़ार छब्बीस को Constitution One Hundred and Seventh Amendment Act,
+
+459
+00:32:36,812 --> 00:32:41,251
+Delimitation Second Act और Union Territories Laws Amendment Second Act को assent
+
+460
+00:32:41,251 --> 00:32:44,654
+मिला, लोकसभा और Assemblies की seats पचास percent बढ़ेंगी,
+
+461
+00:32:44,654 --> 00:32:49,223
+ST के लिए reserved seats में से एक तिहाई ST women को मिलेंगी, अरुणाचल प्रदेश,
+
+462
+00:32:49,223 --> 00:32:50,588
+मेघालय, मिज़ोरम,
+
+463
+00:32:50,588 --> 00:32:54,500
+नागालैंड और त्रिपुरा के special provisions दो हज़ार इक्यावन तक रहेंगे,
+
+464
+00:32:54,500 --> 00:32:59,171
+Budget दो हज़ार छब्बीस सत्ताईस में STs के लिए एक लाख इकतालीस हज़ार अट्ठासी point छह
+
+465
+00:32:59,171 --> 00:33:01,816
+शून्य करोड़ रुपये दो सौ छत्तीस schemes में हैं,
+
+466
+00:33:01,816 --> 00:33:06,852
+PM जनमन दो हज़ार तेईस में आया और पचहत्तर PVTGs के लिए चौबीस हज़ार एक सौ चार करोड़
+
+467
+00:33:06,852 --> 00:33:08,033
+रुपये का outlay है,
+
+468
+00:33:08,033 --> 00:33:14,107
+DAPST में इकतालीस Ministries और Departments अपने budget का हिस्सा tribal development
+
+469
+00:33:14,107 --> 00:33:19,771
+के लिए रखते हैं, और minor forest produce के सत्तासी items पर MSP notify है।
+
+470
+00:33:19,771 --> 00:33:24,702
+Mains angle, in English: Tribal empowerment beyond welfare,
+
+471
+00:33:24,702 --> 00:33:25,975
+how representation,
+
+472
+00:33:25,975 --> 00:33:30,507
+earmarked funds and rights over land and forests can close the gap without costing
+
+473
+00:33:30,507 --> 00:33:34,540
+tribal identity. यानी Mains में यह सवाल बन सकता है कि representation,
+
+474
+00:33:34,540 --> 00:33:39,575
+earmarked budget और forest rights मिलकर tribal और non tribal gap को कितना कम कर पाए
+
+475
+00:33:39,575 --> 00:33:43,880
+हैं, और tribal identity को बचाते हुए development कैसे हो।
+
+476
+00:33:43,880 --> 00:33:49,628
+अब इसी विषय के PYQ और FQ। Previous year and possible questions.
+
+477
+00:33:49,628 --> 00:33:54,151
+PYQ, Prelims, in English: No direct PYQ, nearest:
+
+478
+00:33:54,151 --> 00:33:56,471
+UPSC CSE Prelims twenty nineteen:
+
+479
+00:33:56,471 --> 00:34:02,212
+Consider the following statements about Particularly Vulnerable Tribal Groups PVTGs
+
+480
+00:34:02,212 --> 00:34:07,291
+in India: one. PVTGs reside in eighteen States and one Union Territory. two.
+
+481
+00:34:07,291 --> 00:34:11,632
+A stagnant or declining population is one of the criteria for determining PVTG
+
+482
+00:34:11,632 --> 00:34:12,211
+status. three.
+
+483
+00:34:12,211 --> 00:34:17,058
+There are ninety five PVTGs officially notified in the country so far. four.
+
+484
+00:34:17,058 --> 00:34:20,971
+इरुलर and कोंडा रेड्डी tribes are included in the list of PVTGs.
+
+485
+00:34:20,971 --> 00:34:26,528
+Which of the statements given above are correct? option A, one,
+
+486
+00:34:26,528 --> 00:34:32,471
+two and three, option B, two, three and four, option C, one, two and four,
+
+487
+00:34:32,471 --> 00:34:37,445
+option D, one, three and four. PYQ, Mains, in English:
+
+488
+00:34:37,445 --> 00:34:43,251
+No direct PYQ, nearest: UPSC CSE Mains twenty nineteen, GS III:
+
+489
+00:34:43,251 --> 00:34:47,762
+It is argued that the strategy of inclusive growth is intended to meet the
+
+490
+00:34:47,762 --> 00:34:52,251
+objectives of inclusiveness and sustainability together. Comment on this statement.
+
+491
+00:34:52,251 --> 00:34:58,231
+FQ, Prelims, in English: With reference to the welfare of Scheduled Tribes in India,
+
+492
+00:34:58,231 --> 00:35:00,611
+consider the following statements: one.
+
+493
+00:35:00,611 --> 00:35:03,751
+Under the twenty twenty six delimitation framework,
+
+494
+00:35:03,751 --> 00:35:08,531
+one third of the seats reserved for Scheduled Tribes are to go to ST women. two.
+
+495
+00:35:08,531 --> 00:35:12,571
+PM जनमन covers every Scheduled Tribe community of India. three.
+
+496
+00:35:12,571 --> 00:35:17,575
+Minimum Support Prices have been notified for eighty seven items of minor forest
+
+497
+00:35:17,575 --> 00:35:22,412
+produce. Which of the statements given above are correct? option A,
+
+498
+00:35:22,412 --> 00:35:27,579
+one and two only, option B, one and three only, option C, two and three only,
+
+499
+00:35:27,579 --> 00:35:32,399
+option D, one, two and three. Ans: b. FQ, Mains, in English:
+
+500
+00:35:32,399 --> 00:35:33,399
+Political representation,
+
+501
+00:35:33,399 --> 00:35:38,179
+earmarked budgets and saturation schemes are three routes to tribal empowerment.
+
+502
+00:35:38,179 --> 00:35:40,879
+Examine how far they have narrowed the development gap,
+
+503
+00:35:40,879 --> 00:35:45,399
+and what still holds tribal communities back. Answer in one hundred fifty words,
+
+504
+00:35:45,399 --> 00:35:51,028
+ten marks आठवाँ topic, Polity, the Supreme Court and the judiciary:
+
+505
+00:35:51,028 --> 00:35:55,579
+Supreme Court at Full Strength: How Judges Are Appointed and Removed।
+
+506
+00:35:55,579 --> 00:36:00,663
+Chief Justice of India सूर्य कांत ने Justice अश्वनी कुमार मिश्रा और Justice के एम
+
+507
+00:36:00,663 --> 00:36:04,920
+नटराज को oath दिलाई। इसके साथ Supreme Court अपनी पूरी sanctioned strength,
+
+508
+00:36:04,920 --> 00:36:09,399
+यानी CJI समेत अड़तीस judges, पर काम कर रहा है। Figures देखिए। अड़तीस,
+
+509
+00:36:09,399 --> 00:36:14,979
+यानी sanctioned strength, CJI included। पैंसठ years, यानी retirement age।
+
+510
+00:36:14,979 --> 00:36:20,179
+CJI and चार, यानी Supreme Court collegium। Two thirds, यानी present and voting,
+
+511
+00:36:20,179 --> 00:36:25,801
+to remove। Illustration में: A Supreme Court judge: from warrant to removal।
+
+512
+00:36:25,801 --> 00:36:31,447
+इसमें हैं: Collegium; CJI and चार senior most; President appoints; Warrant,
+
+513
+00:36:31,447 --> 00:36:37,030
+Article एक सौ चौबीस clause दो; Serves till पैंसठ; अड़तीस judges in all; Removal;
+
+514
+00:36:37,030 --> 00:36:40,176
+Special majority, both Houses। नीचे After retirement:
+
+515
+00:36:40,176 --> 00:36:45,381
+No practice in any court in India, Article एक सौ चौबीस clause सात। Key terms:
+
+516
+00:36:45,381 --> 00:36:49,528
+Collegium, यानी CJI and four senior most judges। Warrant,
+
+517
+00:36:49,528 --> 00:36:54,044
+यानी president order of appointment। Removal, यानी address by special majority।
+
+518
+00:36:54,044 --> 00:36:58,056
+अब चार cards। पहला card, appoint: President warrant, Collegium recommends,
+
+519
+00:36:58,056 --> 00:37:03,216
+और Article एक सौ चौबीस clause दो। दूसरा card, qualify: High Court judge, पाँच years,
+
+520
+00:37:03,216 --> 00:37:07,730
+High Court advocate, दस years, और Distinguished jurist। तीसरा card, remove:
+
+521
+00:37:07,730 --> 00:37:13,474
+Proved misbehaviour, Special majority, both Houses, और Judges Inquiry Act।
+
+522
+00:37:13,474 --> 00:37:18,037
+चौथा card, after: Retire at पैंसठ, No practice in any court,
+
+523
+00:37:18,037 --> 00:37:23,707
+और Article एक सौ चौबीस clause सात। Prelims hook, in English:
+
+524
+00:37:23,707 --> 00:37:28,124
+thirty eight judges; President warrant; retire at sixty five;
+
+525
+00:37:28,124 --> 00:37:32,493
+collegium of the CJI and four; removal by special majority,
+
+526
+00:37:32,493 --> 00:37:36,412
+Article one hundred twenty four clause four. यानी Supreme Court,
+
+527
+00:37:36,412 --> 00:37:40,372
+Article एक सौ चौबीस के तहत बना है, हर judge को President,
+
+528
+00:37:40,372 --> 00:37:44,108
+Article एक सौ चौबीस clause दो के तहत warrant से appoint करते हैं,
+
+529
+00:37:44,108 --> 00:37:48,203
+अड़तीस judges की strength Parliament एक ordinary law से बदल सकती है,
+
+530
+00:37:48,203 --> 00:37:53,247
+इसके लिए constitutional amendment नहीं चाहिए, judge पैंसठ साल की age तक रहते हैं,
+
+531
+00:37:53,247 --> 00:37:57,692
+oath Article एक सौ चौबीस clause छह और Third Schedule के हिसाब से होती है,
+
+532
+00:37:57,692 --> 00:38:02,119
+retirement के बाद Article एक सौ चौबीस clause सात के तहत India की किसी court में
+
+533
+00:38:02,119 --> 00:38:06,462
+practice नहीं कर सकते, collegium में CJI और चार senior most judges होते हैं,
+
+534
+00:38:06,462 --> 00:38:11,158
+जो Second Judges case उन्नीस सौ तिरानवे और Third Judges case उन्नीस सौ अट्ठानवे से
+
+535
+00:38:11,387 --> 00:38:16,144
+और removal Article एक सौ चौबीस clause चार के तहत proved misbehaviour या incapacity
+
+536
+00:38:16,144 --> 00:38:22,137
+पर ही होता है। Mains angle, in English: Judicial independence and accountability,
+
+537
+00:38:22,137 --> 00:38:26,633
+how the way judges are appointed and removed shapes public trust in the Supreme
+
+538
+00:38:26,633 --> 00:38:26,974
+Court.
+
+539
+00:38:26,974 --> 00:38:31,964
+यानी Mains में यह सवाल बन सकता है कि judges को appoint और remove करने का तरीका
+
+540
+00:38:31,964 --> 00:38:36,511
+judicial independence और accountability, दोनों को कैसे balance करता है,
+
+541
+00:38:36,511 --> 00:38:39,659
+और collegium में क्या reforms हो सकते हैं।
+
+542
+00:38:39,659 --> 00:38:44,996
+अब इसी विषय के PYQ और FQ। Previous year and possible questions.
+
+543
+00:38:44,996 --> 00:38:49,538
+PYQ, Prelims, in English: No direct PYQ, nearest:
+
+544
+00:38:49,538 --> 00:38:54,116
+UPSC CSE Prelims twenty ten: With reference to लोक अदालतें,
+
+545
+00:38:54,116 --> 00:38:58,104
+which of the following statements is correct? option A,
+
+546
+00:38:58,104 --> 00:39:02,779
+लोक अदालतें have the jurisdiction to settle the matters at pre litigation stage and
+
+547
+00:39:02,779 --> 00:39:06,134
+not those matters pending before any court, option B,
+
+548
+00:39:06,134 --> 00:39:10,118
+लोक अदालतें can deal with matters which are civil and not criminal in nature,
+
+549
+00:39:10,118 --> 00:39:11,145
+option C,
+
+550
+00:39:11,145 --> 00:39:16,017
+Every लोक अदालत consists of either serving or retired judicial officers only and not
+
+551
+00:39:16,017 --> 00:39:21,415
+any other person, option D, None of the statements given above is correct. PYQ,
+
+552
+00:39:21,415 --> 00:39:26,120
+Mains, in English: UPSC CSE Mains twenty seventeen, GS II:
+
+553
+00:39:26,120 --> 00:39:30,433
+Critically examine the Supreme Court judgement on National Judicial Appointments
+
+554
+00:39:30,433 --> 00:39:31,241
+Commission Act,
+
+555
+00:39:31,241 --> 00:39:35,295
+twenty fourteen with reference to appointment of judges of higher judiciary in
+
+556
+00:39:35,295 --> 00:39:37,220
+India. FQ, Prelims, in English:
+
+557
+00:39:37,220 --> 00:39:39,580
+With reference to the judges of the Supreme Court of India,
+
+558
+00:39:39,580 --> 00:39:41,640
+consider the following statements: one.
+
+559
+00:39:41,640 --> 00:39:47,117
+Parliament can increase the number of judges only by amending the Constitution. two.
+
+560
+00:39:47,117 --> 00:39:51,865
+A distinguished jurist, in the opinion of the President, can be appointed a judge.
+
+561
+00:39:51,865 --> 00:39:56,644
+three. A judge holds office until the age of sixty two years.
+
+562
+00:39:56,644 --> 00:40:02,486
+Which of the statements given above is or are correct? option A, one only, option B,
+
+563
+00:40:02,486 --> 00:40:07,929
+two only, option C, one and three only, option D, two and three only. Ans: b.
+
+564
+00:40:07,929 --> 00:40:09,962
+FQ, Mains, in English:
+
+565
+00:40:09,962 --> 00:40:14,826
+The collegium system has kept judicial appointments free of executive control but is
+
+566
+00:40:14,826 --> 00:40:17,262
+often faulted for opacity. Critically examine,
+
+567
+00:40:17,262 --> 00:40:21,572
+and suggest reforms that keep independence while adding accountability.
+
+568
+00:40:21,572 --> 00:40:26,958
+Answer in one hundred fifty words, ten marks नौवाँ topic, Polity,
+
+569
+00:40:26,958 --> 00:40:30,814
+citizenship and quasi judicial bodies: Foreigners Tribunals:
+
+570
+00:40:30,814 --> 00:40:33,232
+How India Decides Who Is a Foreigner।
+
+571
+00:40:33,232 --> 00:40:37,546
+गौहाटी High Court ने असम के एक Foreigners Tribunal का वह order रद्द कर दिया,
+
+572
+00:40:37,546 --> 00:40:40,923
+जिसमें एक महिला को illegal migrant घोषित किया गया था।
+
+573
+00:40:40,923 --> 00:40:44,982
+Court ने कहा कि tribunal के findings record पर मौजूद evidence के ख़िलाफ़ थे,
+
+574
+00:40:44,982 --> 00:40:49,732
+और case फिर से सुनने के लिए वापस भेज दिया। Figures देखिए। उन्नीस सौ चौंसठ,
+
+575
+00:40:49,732 --> 00:40:54,861
+यानी first Foreigners Tribunals Order। तीन members, यानी at most,
+
+576
+00:40:54,861 --> 00:40:59,163
+with judicial experience। Section सोलह, यानी burden of proof,
+
+577
+00:40:59,163 --> 00:41:03,324
+दो हज़ार पच्चीस Act। पच्चीस March उन्नीस सौ इकहत्तर,
+
+578
+00:41:03,324 --> 00:41:08,183
+यानी Section छह A cut off date। Illustration में: Foreigners Tribunals:
+
+579
+00:41:08,183 --> 00:41:13,789
+referral to review। इसमें हैं: Case referred; Centre, State or DM;
+
+580
+00:41:13,789 --> 00:41:18,825
+Tribunal hears; Up to तीन members; Person must prove; Section सोलह,
+
+581
+00:41:18,825 --> 00:41:24,038
+दो हज़ार पच्चीस Act; High Court review; Article दो सौ छब्बीस। नीचे Section छहa:
+
+582
+00:41:24,038 --> 00:41:29,947
+Before उन्नीस सौ छियासठ: citizens; उन्नीस सौ छियासठ to उन्नीस सौ इकहत्तर: register;
+
+583
+00:41:29,947 --> 00:41:35,178
+from पच्चीस March उन्नीस सौ इकहत्तर: not covered। Key terms: Quasi judicial,
+
+584
+00:41:35,178 --> 00:41:38,778
+यानी decides like a court, under review। Res judicata,
+
+585
+00:41:38,778 --> 00:41:44,178
+यानी A decided matter stays decided। Section छह A, यानी असम Accord cut off dates।
+
+586
+00:41:44,178 --> 00:41:49,585
+अब चार cards। पहला card, law: उन्नीस सौ चौंसठ Order,
+
+587
+00:41:49,585 --> 00:41:55,114
+उन्नीस सौ छियालीस Act, Now Chapter VI, दो हज़ार पच्चीस Order,
+
+588
+00:41:55,114 --> 00:41:59,764
+और Mostly in असम। दूसरा card, bench: Up to तीन members,
+
+589
+00:41:59,764 --> 00:42:05,328
+Set up by the Centre, और Cases sent by District Magistrates। तीसरा card, powers:
+
+590
+00:42:05,328 --> 00:42:11,004
+Civil court, CPC, Magistrate, BNSS, और NRC appeals। चौथा card,
+
+591
+00:42:11,004 --> 00:42:16,217
+checks: Article दो सौ छब्बीस writ, Res judicata, और Fresh hearing on error।
+
+592
+00:42:16,217 --> 00:42:20,745
+Prelims hook, in English: Quasi judicial; nineteen sixty four Order;
+
+593
+00:42:20,745 --> 00:42:24,817
+now Chapter VI of the twenty twenty five Order; up to three members;
+
+594
+00:42:24,817 --> 00:42:28,510
+Section sixteen, burden on the person; Section six A.
+
+595
+00:42:28,510 --> 00:42:33,547
+यानी Foreigners Tribunals quasi judicial bodies हैं, ये पहले Foreigners Act,
+
+596
+00:42:33,547 --> 00:42:37,221
+उन्नीस सौ छियालीस के तहत बने Foreigners Tribunals Order,
+
+597
+00:42:37,221 --> 00:42:40,750
+उन्नीस सौ चौंसठ से शुरू हुए, अब ये Immigration and Foreigners Act,
+
+598
+00:42:40,750 --> 00:42:43,908
+दो हज़ार पच्चीस के तहत बने Immigration and Foreigners Order,
+
+599
+00:42:43,908 --> 00:42:46,596
+दो हज़ार पच्चीस के Chapter VI से चलते हैं,
+
+600
+00:42:46,596 --> 00:42:50,455
+इन्हें Central Government बनाती है और इनमें ज़्यादा से ज़्यादा तीन members होते हैं
+
+601
+00:42:50,455 --> 00:42:51,990
+जिनके पास judicial experience हो,
+
+602
+00:42:51,990 --> 00:42:56,870
+Section सोलह के तहत यह साबित करने का burden कि person foreigner नहीं है,
+
+603
+00:42:56,870 --> 00:42:58,750
+ज़्यादातर उसी person पर होता है,
+
+604
+00:42:58,750 --> 00:43:02,336
+tribunal के order को High Court में Article दो सौ छब्बीस के तहत challenge किया जा
+
+605
+00:43:02,336 --> 00:43:05,210
+सकता है, और Citizenship Act का Section छह A,
+
+606
+00:43:05,210 --> 00:43:08,859
+असम के लिए पच्चीस March उन्नीस सौ इकहत्तर की cut off date तय करता है,
+
+607
+00:43:08,859 --> 00:43:13,821
+जिसे Supreme Court ने October दो हज़ार चौबीस में चार के मुक़ाबले एक से सही माना।
+
+608
+00:43:13,821 --> 00:43:17,984
+Mains angle, in English: Deciding citizenship fairly,
+
+609
+00:43:17,984 --> 00:43:22,786
+how Foreigners Tribunals can balance the State duty to detect illegal migrants with
+
+610
+00:43:22,786 --> 00:43:24,926
+the due process every person is owed.
+
+611
+00:43:24,926 --> 00:43:29,872
+यानी Mains में यह सवाल बन सकता है कि illegal migrants की पहचान की State की
+
+612
+00:43:29,872 --> 00:43:35,018
+ज़िम्मेदारी और हर person के due process के अधिकार के बीच Foreigners Tribunals
+
+613
+00:43:35,018 --> 00:43:38,917
+balance कैसे बनाएँ। अब इसी विषय के PYQ और FQ।
+
+614
+00:43:38,917 --> 00:43:43,470
+Previous year and possible questions. PYQ, Prelims, in English:
+
+615
+00:43:43,470 --> 00:43:48,350
+No direct PYQ, nearest: UPSC CSE Prelims twenty eighteen:
+
+616
+00:43:48,350 --> 00:43:52,635
+Right to Privacy is protected as an intrinsic part of Right to Life and Personal
+
+617
+00:43:52,635 --> 00:43:53,064
+Liberty.
+
+618
+00:43:53,064 --> 00:43:56,981
+Which of the following in the Constitution of India correctly and appropriately
+
+619
+00:43:56,981 --> 00:43:59,850
+imply the above statement? option A,
+
+620
+00:43:59,850 --> 00:44:03,898
+Article fourteen and the provisions under the forty second Amendment to the
+
+621
+00:44:03,898 --> 00:44:05,390
+Constitution, option B,
+
+622
+00:44:05,390 --> 00:44:10,430
+Article seventeen and the Directive Principles of State Policy in Part IV, option C,
+
+623
+00:44:10,430 --> 00:44:14,490
+Article twenty one and the freedoms guaranteed in Part III, option D,
+
+624
+00:44:14,490 --> 00:44:18,561
+Article twenty four and the provisions under the forty fourth Amendment to the
+
+625
+00:44:18,561 --> 00:44:23,441
+Constitution. PYQ, Mains, in English: No direct PYQ, nearest:
+
+626
+00:44:23,441 --> 00:44:26,710
+UPSC CSE Mains twenty fifteen, GS III:
+
+627
+00:44:26,710 --> 00:44:30,967
+Analyze internal security threats and transborder crimes along Myanmar,
+
+628
+00:44:30,967 --> 00:44:34,933
+Bangladesh and Pakistan borders including Line of Control LoC.
+
+629
+00:44:34,933 --> 00:44:39,950
+Also discuss the role played by various security forces in this regard. FQ, Prelims,
+
+630
+00:44:39,950 --> 00:44:42,892
+in English: With reference to Foreigners Tribunals in India,
+
+631
+00:44:42,892 --> 00:44:47,374
+consider the following statements: one. Under the Immigration and Foreigners Act,
+
+632
+00:44:47,374 --> 00:44:48,592
+twenty twenty five,
+
+633
+00:44:48,592 --> 00:44:53,157
+the burden of proving that a person is not a foreigner generally lies on that
+
+634
+00:44:53,157 --> 00:44:54,251
+person. two.
+
+635
+00:44:54,251 --> 00:44:59,620
+The tribunals exercise certain powers of a Judicial Magistrate of the First Class.
+
+636
+00:44:59,620 --> 00:45:00,349
+three.
+
+637
+00:45:00,349 --> 00:45:05,094
+They hear eligible appeals against exclusion from the National Register of Citizens.
+
+638
+00:45:05,094 --> 00:45:09,791
+Which of the statements given above are correct? option A, one and two only,
+
+639
+00:45:09,791 --> 00:45:15,031
+option B, two and three only, option C, one and three only, option D, one,
+
+640
+00:45:15,031 --> 00:45:19,711
+two and three. Ans: d. FQ, Mains, in English:
+
+641
+00:45:19,711 --> 00:45:24,082
+Placing the burden of proof on the person before a Foreigners Tribunal raises
+
+642
+00:45:24,082 --> 00:45:25,331
+questions of fairness.
+
+643
+00:45:25,331 --> 00:45:30,035
+Examine the need for such a rule and the safeguards required to ensure due process.
+
+644
+00:45:30,035 --> 00:45:35,167
+Answer in one hundred fifty words, ten marks दसवाँ topic, Health,
+
+645
+00:45:35,167 --> 00:45:41,147
+policy on rare diseases: Rare Diseases Policy Widened: अड़सठ Diseases Now Covered।
+
+646
+00:45:41,147 --> 00:45:45,487
+Ministry of Health and Family Welfare ने National Policy for Rare Diseases,
+
+647
+00:45:45,487 --> 00:45:48,673
+दो हज़ार इक्कीस में पाँच नई diseases जोड़ी हैं।
+
+648
+00:45:48,673 --> 00:45:54,522
+इससे policy में शामिल diseases तिरसठ से बढ़कर अड़सठ हो गई हैं। Figures देखिए। अड़सठ,
+
+649
+00:45:54,522 --> 00:46:00,190
+यानी diseases now covered। पचास लाख रुपये, यानी support per patient।
+
+650
+00:46:00,190 --> 00:46:05,213
+सोलह, यानी centres of Excellence। Last day of February, यानी rare Disease Day।
+
+651
+00:46:05,213 --> 00:46:09,811
+Illustration में: Rare diseases: three groups, one policy। इसमें हैं:
+
+652
+00:46:09,811 --> 00:46:15,170
+How the groups differ; Group एक: one time cure; Group दो: long, lower cost;
+
+653
+00:46:15,170 --> 00:46:20,981
+Group तीन: costly, lifelong; Five added: तिरसठ to अड़सठ; Support for patients;
+
+654
+00:46:20,981 --> 00:46:25,901
+Up to पचास लाख रुपये each; सोलह Centres of Excellence; ICMR registry;
+
+655
+00:46:25,901 --> 00:46:28,201
+Crowdfunding platform। नीचे Review:
+
+656
+00:46:28,201 --> 00:46:33,781
+The CTCRD under the DGHS reviews the list of diseases। Key terms: Orphan drug,
+
+657
+00:46:33,781 --> 00:46:38,061
+यानी medicine for a rare disease। CoE, यानी notified centre for treatment।
+
+658
+00:46:38,061 --> 00:46:43,027
+Group तीन, यानी costly lifelong therapy। अब चार cards। पहला card, policy:
+
+659
+00:46:43,027 --> 00:46:47,261
+दो हज़ार सत्रह policy, then दो हज़ार इक्कीस, Ministry of Health,
+
+660
+00:46:47,261 --> 00:46:52,016
+और पचास लाख रुपये a patient। दूसरा card, groups: एक:
+
+661
+00:46:52,016 --> 00:46:57,169
+one time cure, दो: long, lower cost, और तीन: costly,
+
+662
+00:46:57,169 --> 00:47:02,004
+lifelong। तीसरा card, added: Five diseases, तिरसठ to अड़सठ,
+
+663
+00:47:02,004 --> 00:47:06,366
+और Reviewed by CTCRD। चौथा card, support:
+
+664
+00:47:06,366 --> 00:47:11,618
+सोलह Centres of Excellence, ICMR registry, और Crowdfunding। Prelims hook,
+
+665
+00:47:11,618 --> 00:47:16,379
+in English: NPRD twenty twenty one; sixty three to sixty eight diseases;
+
+666
+00:47:16,379 --> 00:47:21,498
+fifty लाख rupees a patient; sixteen CoEs; Group one one time cure,
+
+667
+00:47:21,498 --> 00:47:26,618
+Group two lifelong, Group three costly. यानी यह policy March दो हज़ार इक्कीस में आई,
+
+668
+00:47:26,618 --> 00:47:30,945
+इससे पहले July दो हज़ार सत्रह की एक policy थी जिसमें दिक़्क़तें आईं और November दो
+
+669
+00:47:30,945 --> 00:47:33,847
+हज़ार अठारह में एक expert committee ने उसे review किया,
+
+670
+00:47:33,847 --> 00:47:35,842
+अब अड़सठ diseases cover होती हैं,
+
+671
+00:47:35,842 --> 00:47:40,342
+हर eligible patient को पचास लाख रुपये तक की मदद मिलती है, तीनों groups में,
+
+672
+00:47:40,342 --> 00:47:42,822
+treatment सोलह Centres of Excellence से होता है,
+
+673
+00:47:42,822 --> 00:47:47,023
+diseases की list DGHS के तहत Central Technical Committee for Rare Diseases review
+
+674
+00:47:47,023 --> 00:47:50,338
+करती है, ICMR एक hospital based registry चलाता है,
+
+675
+00:47:50,338 --> 00:47:55,904
+और Rare Disease Day फ़रवरी के आख़िरी दिन मनाया जाता है। Mains angle, in English:
+
+676
+00:47:55,904 --> 00:47:57,428
+Health care for the few,
+
+677
+00:47:57,428 --> 00:48:02,381
+how India can make diagnosis and orphan drugs affordable for rare disease patients
+
+678
+00:48:02,381 --> 00:48:04,556
+without straining the health budget.
+
+679
+00:48:04,556 --> 00:48:09,778
+यानी Mains में यह सवाल बन सकता है कि rare disease वाले patients के लिए diagnosis और
+
+680
+00:48:09,778 --> 00:48:14,861
+orphan drugs को सस्ता कैसे बनाया जाए, और health budget पर बोझ भी न बढ़े।
+
+681
+00:48:14,861 --> 00:48:20,204
+अब इसी विषय के PYQ और FQ। Previous year and possible questions. PYQ,
+
+682
+00:48:20,204 --> 00:48:24,025
+Prelims, in English: No direct PYQ, nearest:
+
+683
+00:48:24,025 --> 00:48:26,886
+UPSC CSE Prelims twenty sixteen:
+
+684
+00:48:26,886 --> 00:48:31,269
+Mission Indradhanush launched by the Government of India pertains to, option A,
+
+685
+00:48:31,269 --> 00:48:34,356
+immunization of children and pregnant women, option B,
+
+686
+00:48:34,356 --> 00:48:37,580
+construction of smart cities across the country, option C,
+
+687
+00:48:37,580 --> 00:48:41,104
+India own search for the Earth like planets in outer space, option D,
+
+688
+00:48:41,104 --> 00:48:46,804
+New Educational Policy. PYQ, Mains, in English: No direct PYQ, nearest:
+
+689
+00:48:46,804 --> 00:48:50,244
+UPSC CSE Mains twenty fifteen, GS II:
+
+690
+00:48:50,244 --> 00:48:54,436
+The Public health system has limitations in providing universal health coverage.
+
+691
+00:48:54,436 --> 00:48:58,376
+Do you think that the private sector can help in bridging the gap?
+
+692
+00:48:58,376 --> 00:49:02,986
+What other viable alternatives do you suggest? FQ, Prelims, in English:
+
+693
+00:49:02,986 --> 00:49:06,687
+With reference to the National Policy for Rare Diseases, twenty twenty one,
+
+694
+00:49:06,687 --> 00:49:09,069
+consider the following statements: one.
+
+695
+00:49:09,069 --> 00:49:13,251
+Financial support is given only to patients of Group one diseases. two.
+
+696
+00:49:13,251 --> 00:49:16,736
+Group one covers disorders that a one time treatment can cure. three.
+
+697
+00:49:16,736 --> 00:49:19,516
+Treatment is given through notified Centres of Excellence.
+
+698
+00:49:19,516 --> 00:49:23,836
+Which of the statements given above are correct? option A, one and two only,
+
+699
+00:49:23,836 --> 00:49:28,756
+option B, two and three only, option C, one and three only, option D, one,
+
+700
+00:49:28,756 --> 00:49:34,156
+two and three. Ans: b. FQ, Mains, in English: Each rare disease affects few people,
+
+701
+00:49:34,156 --> 00:49:36,076
+yet together they burden many families.
+
+702
+00:49:36,076 --> 00:49:40,906
+Discuss the challenges India faces in diagnosing and treating rare diseases,
+
+703
+00:49:40,906 --> 00:49:45,522
+and how far the National Policy for Rare Diseases, twenty twenty one meets them.
+
+704
+00:49:45,522 --> 00:49:50,880
+Answer in one hundred fifty words, ten marks ग्यारहवाँ topic, Governance,
+
+705
+00:49:50,880 --> 00:49:55,022
+e governance and local bodies: Digital पंचायत Initiative:
+
+706
+00:49:55,022 --> 00:49:57,348
+पंचायत Work on Digital Tools।
+
+707
+00:49:57,348 --> 00:50:01,490
+Ministry of पंचायती राज ने Digital पंचायत Initiative शुरू किया है।
+
+708
+00:50:01,490 --> 00:50:05,316
+इसका मक़सद पंचायतों की planning, budget, accounts, audit,
+
+709
+00:50:05,316 --> 00:50:08,863
+assets और public information को digital tools पर लाना है,
+
+710
+00:50:08,863 --> 00:50:13,076
+ताकि transparency और accountability बढ़े। Figures देखिए। e पंचायत,
+
+711
+00:50:13,076 --> 00:50:17,916
+यानी Mission Mode Project। Revamped RGSA, यानी scheme it runs under। PFMS,
+
+712
+00:50:17,916 --> 00:50:21,933
+यानी linked for real time payments। PES, यानी core Common Applications।
+
+713
+00:50:21,933 --> 00:50:27,215
+Illustration में: Digital पंचायत: one tool for each task। इसमें हैं: ई ग्राम स्वराज:
+
+714
+00:50:27,215 --> 00:50:32,196
+plan and pay; PFMS: real time payment; AuditOnline: audit; ग्राम मानचित्र:
+
+715
+00:50:32,196 --> 00:50:37,696
+GIS map; mActionSoft: geo tag; निर्णय: ग्राम सभा। नीचे Runs under:
+
+716
+00:50:37,696 --> 00:50:42,303
+e पंचायत Mission Mode Project, revamped RGSA। Key terms: GPDP,
+
+717
+00:50:42,303 --> 00:50:45,717
+यानी ग्राम पंचायत Development Plan। Geo tagging,
+
+718
+00:50:45,717 --> 00:50:50,863
+यानी location stamped photo of a work। PES, यानी पंचायत Enterprise Suite।
+
+719
+00:50:50,863 --> 00:50:56,666
+अब चार cards। पहला card, plan: ई ग्राम स्वराज, GPDP,
+
+720
+00:50:56,666 --> 00:51:01,920
+ग्राम मानचित्र, GIS, और Budget online। दूसरा card, pay and audit:
+
+721
+00:51:01,920 --> 00:51:06,800
+PFMS link, AuditOnline, और Real time payments। तीसरा card, watch:
+
+722
+00:51:06,800 --> 00:51:11,921
+mActionSoft photos, Asset records, और Progress reports। चौथा card, meet:
+
+723
+00:51:11,921 --> 00:51:17,501
+पंचायत निर्णय, ग्राम सभा agenda, और Decisions recorded। Prelims hook, in English:
+
+724
+00:51:17,501 --> 00:51:23,430
+e पंचायत MMP under the revamped RGSA; ई ग्राम स्वराज with PFMS; AuditOnline;
+
+725
+00:51:23,430 --> 00:51:26,770
+ग्राम मानचित्र; mActionSoft; पंचायत निर्णय.
+
+726
+00:51:26,770 --> 00:51:31,924
+यानी यह initiative e पंचायत Mission Mode Project के तहत चलता है,
+
+727
+00:51:31,924 --> 00:51:35,469
+जो revamped राष्ट्रीय ग्राम स्वराज अभियान के तहत लागू है,
+
+728
+00:51:35,469 --> 00:51:38,994
+ई ग्राम स्वराज से ग्राम पंचायत Development Plan, budget,
+
+729
+00:51:38,994 --> 00:51:40,844
+accounts और payments होते हैं,
+
+730
+00:51:40,844 --> 00:51:44,340
+और PFMS से जुड़ने पर vendors को real time payment मिलता है,
+
+731
+00:51:44,340 --> 00:51:49,321
+AuditOnline से accounts का audit होता है, ग्राम मानचित्र एक GIS platform है,
+
+732
+00:51:49,321 --> 00:51:53,208
+mActionSoft से हर stage पर काम की geo tagged photos ली जाती हैं,
+
+733
+00:51:53,208 --> 00:51:55,730
+पंचायत निर्णय से ग्राम सभा meetings चलती हैं,
+
+734
+00:51:55,730 --> 00:52:00,259
+और सारे Core Common Applications मिलकर पंचायत Enterprise Suite बनाते हैं।
+
+735
+00:52:00,259 --> 00:52:03,642
+Mains angle, in English: E governance at the grassroots,
+
+736
+00:52:03,642 --> 00:52:06,890
+how digital tools can make पंचायतें transparent and accountable,
+
+737
+00:52:06,890 --> 00:52:09,390
+and what keeps them from reaching every village.
+
+738
+00:52:09,390 --> 00:52:14,852
+यानी Mains में यह सवाल बन सकता है कि digital tools पंचायतों को कितना transparent और
+
+739
+00:52:14,852 --> 00:52:17,350
+accountable बना सकते हैं, और internet,
+
+740
+00:52:17,350 --> 00:52:22,800
+digital skills और language जैसी कमियाँ इन्हें हर गाँव तक पहुँचने से कैसे रोकती हैं।
+
+741
+00:52:22,800 --> 00:52:25,897
+अब इसी विषय के PYQ और FQ।
+
+742
+00:52:25,897 --> 00:52:31,157
+Previous year and possible questions. PYQ, Prelims, in English:
+
+743
+00:52:31,157 --> 00:52:36,383
+No direct PYQ, nearest: UPSC CSE Prelims twenty sixteen:
+
+744
+00:52:36,383 --> 00:52:38,997
+Consider the following statements: one.
+
+745
+00:52:38,997 --> 00:52:43,859
+The minimum age prescribed for any person to be a member of पंचायत is twenty five
+
+746
+00:52:43,859 --> 00:52:44,878
+years. two.
+
+747
+00:52:44,878 --> 00:52:49,665
+A पंचायत reconstituted after premature dissolution continues only for the remainder
+
+748
+00:52:49,665 --> 00:52:54,597
+period. Which of the statements given above is or are correct? option A, one only,
+
+749
+00:52:54,597 --> 00:53:00,537
+option B, two only, option C, Both one and two, option D, Neither one nor two. PYQ,
+
+750
+00:53:00,537 --> 00:53:03,497
+Mains, in English: No direct PYQ, nearest:
+
+751
+00:53:03,497 --> 00:53:08,457
+UPSC CSE Mains twenty twenty three, GS II: E governance,
+
+752
+00:53:08,457 --> 00:53:11,757
+as a critical tool of governance, has ushered in effectiveness,
+
+753
+00:53:11,757 --> 00:53:13,874
+transparency and accountability in governments.
+
+754
+00:53:13,874 --> 00:53:19,677
+What inadequacies hamper the enhancement of these features? FQ, Prelims, in English:
+
+755
+00:53:19,677 --> 00:53:23,674
+With reference to the digital tools of the Ministry of पंचायती राज,
+
+756
+00:53:23,674 --> 00:53:26,218
+consider the following statements: one.
+
+757
+00:53:26,218 --> 00:53:31,160
+mActionSoft geo tags development works and assets through photographs taken at
+
+758
+00:53:31,160 --> 00:53:33,005
+different stages. two.
+
+759
+00:53:33,005 --> 00:53:37,554
+पंचायत निर्णय helps schedule ग्राम सभा meetings and record their decisions.
+
+760
+00:53:37,554 --> 00:53:42,905
+Which of the statements given above is or are correct? option A, one only,
+
+761
+00:53:42,905 --> 00:53:47,881
+option B, two only, option C, Both one and two, option D,
+
+762
+00:53:47,881 --> 00:53:52,618
+Neither one nor two. Ans: c. FQ, Mains, in English:
+
+763
+00:53:52,618 --> 00:53:55,198
+Digital tools can make पंचायतें more transparent,
+
+764
+00:53:55,198 --> 00:53:58,676
+but only if people at the grassroots can use them.
+
+765
+00:53:58,676 --> 00:54:03,381
+Examine the promise and the limits of e governance in पंचायती राज Institutions.
+
+766
+00:54:03,381 --> 00:54:07,718
+Answer in one hundred fifty words, ten marks बारहवाँ topic, Polity,
+
+767
+00:54:07,718 --> 00:54:11,658
+Parliament and its sessions: Winter Session Adjournments: Quorum,
+
+768
+00:54:11,658 --> 00:54:13,138
+Prorogation and Recess।
+
+769
+00:54:13,138 --> 00:54:17,188
+Parliament के Winter Session में Opposition के protests की वजह से बार बार
+
+770
+00:54:17,188 --> 00:54:21,386
+adjournments हुए, क्योंकि Opposition national issues पर बहस चाहता था।
+
+771
+00:54:21,386 --> 00:54:23,998
+इससे यह समझना ज़रूरी हो जाता है कि एक sitting,
+
+772
+00:54:23,998 --> 00:54:28,070
+एक session और एक House कैसे शुरू होते हैं और कैसे ख़त्म।
+
+773
+00:54:28,070 --> 00:54:30,010
+What we know till now:
+
+774
+00:54:30,010 --> 00:54:34,348
+The President summons each House under Article पचासी clause एक.
+
+775
+00:54:34,348 --> 00:54:36,961
+A House cannot go six months without meeting,
+
+776
+00:54:36,961 --> 00:54:41,725
+the gap between two sessions must stay below that. Usually three sessions a year,
+
+777
+00:54:41,725 --> 00:54:46,889
+Budget, Monsoon and Winter; the Constitution fixes no minimum number of sittings.
+
+778
+00:54:46,889 --> 00:54:48,483
+The new fact or update:
+
+779
+00:54:48,483 --> 00:54:53,295
+The Winter Session saw repeated adjournments amid Opposition protests for debates on
+
+780
+00:54:53,295 --> 00:54:57,253
+national issues. Quorum: one tenth of the total membership of a House,
+
+781
+00:54:57,253 --> 00:55:00,667
+the Presiding Officer included. Prorogation ends a session,
+
+782
+00:55:00,667 --> 00:55:02,663
+an adjournment only suspends a sitting,
+
+783
+00:55:02,663 --> 00:55:07,119
+and the recess before the next session cannot pass six months. Figures देखिए।
+
+784
+00:55:07,119 --> 00:55:11,147
+One tenth, यानी quorum, Presiding Officer included। छह months,
+
+785
+00:55:11,147 --> 00:55:16,825
+यानी longest gap between sessions। Article पचासी, यानी summon, prorogue, dissolve।
+
+786
+00:55:16,825 --> 00:55:22,476
+तीन, यानी usual sessions a year। Illustration में: How Parliament pauses and ends।
+
+787
+00:55:22,476 --> 00:55:27,814
+इसमें हैं: Adjournment; Sitting paused for a set time; Sine die;
+
+788
+00:55:27,814 --> 00:55:33,415
+Sitting ends, no date fixed; Prorogation; President ends the session; Recess;
+
+789
+00:55:33,415 --> 00:55:37,862
+Up to छह months; Dissolution; लोकसभा only। नीचे Quorum:
+
+790
+00:55:37,862 --> 00:55:42,694
+One tenth of the total membership, Presiding Officer included। Key terms: Quorum,
+
+791
+00:55:42,694 --> 00:55:46,145
+यानी one tenth, Presiding Officer included। Prorogation,
+
+792
+00:55:46,145 --> 00:55:50,959
+यानी president ends the session। Lame duck, यानी outgoing member not re elected।
+
+793
+00:55:50,959 --> 00:55:56,173
+अब चार cards। पहला card, begin: President summons, On the Cabinet Committee advice,
+
+794
+00:55:56,173 --> 00:56:01,376
+और Article पचासी clause एक। दूसरा card, pause: Adjournment, Adjournment sine die,
+
+795
+00:56:01,376 --> 00:56:06,876
+और Bills not affected। तीसरा card, end: Prorogation, Recess up to छह months,
+
+796
+00:56:06,876 --> 00:56:12,116
+और Dissolution: लोकसभा only। चौथा card, special: Article तीन सौ बावन sitting,
+
+797
+00:56:12,116 --> 00:56:16,302
+Lame duck session, और राज्य सभा permanent। Prelims hook, in English:
+
+798
+00:56:16,302 --> 00:56:21,958
+Quorum one tenth; adjournment, sine die and prorogation; recess up to six months;
+
+799
+00:56:21,958 --> 00:56:26,321
+लोकसभा dissolved, राज्यसभा permanent. यानी President,
+
+800
+00:56:26,321 --> 00:56:28,337
+Article पचासी clause एक के तहत,
+
+801
+00:56:28,337 --> 00:56:32,524
+Cabinet Committee on Parliamentary Affairs की recommendation पर Houses को summon
+
+802
+00:56:32,524 --> 00:56:36,367
+करते हैं, दो sessions के बीच छह महीने से ज़्यादा का gap नहीं हो सकता,
+
+803
+00:56:36,367 --> 00:56:40,890
+quorum House की total membership का दसवाँ हिस्सा है, Presiding Officer को मिलाकर,
+
+804
+00:56:40,890 --> 00:56:45,553
+adjournment Presiding Officer करते हैं और इससे pending Bills पर असर नहीं पड़ता,
+
+805
+00:56:45,553 --> 00:56:49,332
+prorogation President, Article पचासी clause दो के तहत करते हैं,
+
+806
+00:56:49,332 --> 00:56:53,633
+recess छह महीने से ज़्यादा नहीं हो सकता, dissolution सिर्फ़ लोकसभा का होता है,
+
+807
+00:56:53,633 --> 00:56:55,518
+राज्य सभा permanent House है,
+
+808
+00:56:55,518 --> 00:56:58,563
+lame duck session पुरानी लोकसभा का आख़िरी session होता है,
+
+809
+00:56:58,563 --> 00:57:03,402
+और Article तीन सौ बावन में Emergency के समय special sitting की बात है। Mains angle,
+
+810
+00:57:03,402 --> 00:57:05,388
+in English: A working Parliament,
+
+811
+00:57:05,388 --> 00:57:09,071
+how repeated adjournments weaken law making and accountability,
+
+812
+00:57:09,071 --> 00:57:12,615
+and which rules could protect debate without silencing protest.
+
+813
+00:57:12,615 --> 00:57:18,456
+यानी Mains में यह सवाल बन सकता है कि बार बार के adjournments law making और executive
+
+814
+00:57:18,456 --> 00:57:21,377
+की accountability को कैसे कमज़ोर करते हैं,
+
+815
+00:57:21,377 --> 00:57:25,761
+और कौन से rules protest को रोके बिना debate को बचा सकते हैं।
+
+816
+00:57:25,761 --> 00:57:31,342
+अब इसी विषय के PYQ और FQ। Previous year and possible questions.
+
+817
+00:57:31,342 --> 00:57:35,815
+PYQ, Prelims, in English: No direct PYQ, nearest:
+
+818
+00:57:35,815 --> 00:57:41,101
+UPSC CSE Prelims twenty fifteen: Consider the following statements: one.
+
+819
+00:57:41,101 --> 00:57:46,018
+The राज्यसभा has no power either to reject or to amend a Money Bill. two.
+
+820
+00:57:46,018 --> 00:57:49,568
+The राज्यसभा cannot vote on the Demands for Grants. three.
+
+821
+00:57:49,568 --> 00:57:52,698
+The राज्यसभा cannot discuss the Annual Financial Statement.
+
+822
+00:57:52,698 --> 00:57:58,315
+Which of the statements given above is or are correct? option A, one only, option B,
+
+823
+00:57:58,315 --> 00:58:03,926
+one and two only, option C, two and three only, option D, one, two and three. PYQ,
+
+824
+00:58:03,926 --> 00:58:09,828
+Mains, in English: No direct PYQ, nearest: UPSC CSE Mains twenty nineteen,
+
+825
+00:58:09,828 --> 00:58:14,736
+GS II: Individual Parliamentarian role as the national lawmaker is on a decline,
+
+826
+00:58:14,736 --> 00:58:19,423
+which in turn, has adversely impacted the quality of debates and their outcome.
+
+827
+00:58:19,423 --> 00:58:23,922
+Discuss. FQ, Prelims, in English: With reference to the Parliament of India,
+
+828
+00:58:23,922 --> 00:58:28,793
+consider the following statements: one. Only the लोकसभा can be dissolved. two.
+
+829
+00:58:28,793 --> 00:58:33,165
+The recess between two sessions of a House cannot exceed six months. three.
+
+830
+00:58:33,165 --> 00:58:35,830
+Pending Bills lapse when a House is adjourned for the day.
+
+831
+00:58:35,830 --> 00:58:39,626
+Which of the statements given above are correct? option A, one and two only,
+
+832
+00:58:39,626 --> 00:58:43,866
+option B, two and three only, option C, one and three only, option D, one,
+
+833
+00:58:43,866 --> 00:58:46,986
+two and three. Ans: a. FQ, Mains, in English:
+
+834
+00:58:46,986 --> 00:58:50,552
+Frequent disruptions have cut the working time of Parliament.
+
+835
+00:58:50,552 --> 00:58:54,733
+Discuss their effect on legislative scrutiny and executive accountability,
+
+836
+00:58:54,733 --> 00:58:57,593
+and suggest measures to make sessions more productive.
+
+837
+00:58:57,593 --> 00:59:02,032
+Answer in one hundred fifty words, ten marks
+
+838
+00:59:02,032 --> 00:59:06,368
+अब GS Paper तीन, यानी economy, science and technology,
+
+839
+00:59:06,368 --> 00:59:11,194
+environment और security। इस section में पाँच topics हैं।
+
+840
+00:59:11,194 --> 00:59:16,124
+तेरहवाँ topic, Indian Economy, research, innovation and tax policy:
+
+841
+00:59:16,124 --> 00:59:19,647
+R and D at शून्य point आठ चार percent of GDP:
+
+842
+00:59:19,647 --> 00:59:22,086
+The Case for a Budget Booster to Research।
+
+843
+00:59:22,086 --> 00:59:25,993
+अगले Union Budget से पहले research and development, यानी R and D,
+
+844
+00:59:25,993 --> 00:59:27,153
+के लिए ज़्यादा पैसे,
+
+845
+00:59:27,153 --> 00:59:31,690
+बेहतर tax incentives और universities और industry के बीच गहरे रिश्ते की माँग उठ रही
+
+846
+00:59:31,856 --> 00:59:36,500
+क्योंकि India का कुल R and D खर्च अभी भी GDP का सिर्फ़ शून्य point आठ चार percent
+
+847
+00:59:36,500 --> 00:59:41,118
+है। Figures देखिए। शून्य point आठ चार percent, यानी GERD as a share of GDP।
+
+848
+00:59:41,118 --> 00:59:44,822
+सैंतीस percent, यानी private share of GERD। एक लाख करोड़ रुपये,
+
+849
+00:59:44,822 --> 00:59:49,953
+यानी RDI Scheme corpus। उन्नीस, यानी Fund managers in round one। Illustration में:
+
+850
+00:59:49,953 --> 00:59:54,279
+India R and D: where the money comes from। इसमें हैं: Now;
+
+851
+00:59:54,279 --> 01:00:00,265
+GERD only शून्य point आठ चार percent of GDP; Private share सैंतीस percent;
+
+852
+01:00:00,265 --> 01:00:04,929
+Tax deduction down to एक सौ percent; What could lift it; RDI Scheme:
+
+853
+01:00:04,929 --> 01:00:10,638
+एक लाख करोड़ रुपये; Research reserves Section पैंतालीस; University, industry links।
+
+854
+01:00:10,638 --> 01:00:16,047
+नीचे Key idea: More money, better incentives, stronger universities। Key terms:
+
+855
+01:00:16,047 --> 01:00:21,568
+GERD, यानी gross spending on R and D। Corpus, यानी A fund kept for a purpose।
+
+856
+01:00:21,568 --> 01:00:27,427
+Weighted deduction, यानी Tax relief above the actual cost। अब चार cards। पहला card,
+
+857
+01:00:27,427 --> 01:00:31,160
+spending: दो लाख चवालीस हज़ार करोड़ रुपये in दो हज़ार पच्चीस,
+
+858
+01:00:31,160 --> 01:00:36,343
+Only शून्य point आठ चार percent of GDP, और इज़राइल छह point तीन पाँच percent।
+
+859
+01:00:36,343 --> 01:00:40,876
+दूसरा card, who pays: Private sector सैंतीस percent, US अड़सठ percent,
+
+860
+01:00:40,876 --> 01:00:46,676
+चीन पचहत्तर percent, और Universities बारह point छह percent। तीसरा card, new money:
+
+861
+01:00:46,676 --> 01:00:51,988
+RDI Scheme, एक लाख करोड़ रुपये, six years, और ANRF aims।
+
+862
+01:00:51,988 --> 01:00:57,489
+चौथा card, tax: Deduction now एक सौ percent, Section पैंतालीस,
+
+863
+01:00:57,489 --> 01:01:03,463
+दो हज़ार पच्चीस Act, और Research reserves। Prelims hook, in English:
+
+864
+01:01:03,463 --> 01:01:08,476
+GERD zero point eight four percent of GDP; private thirty seven percent;
+
+865
+01:01:08,476 --> 01:01:12,903
+RDI Scheme one लाख करोड़ rupees, nineteen fund managers;
+
+866
+01:01:12,903 --> 01:01:15,701
+deduction two hundred percent to one hundred percent.
+
+867
+01:01:15,701 --> 01:01:20,270
+यानी India का gross expenditure on R and D, यानी GERD,
+
+868
+01:01:20,270 --> 01:01:23,502
+दो हज़ार ग्यारह में लगभग साठ हज़ार करोड़ रुपये था,
+
+869
+01:01:23,502 --> 01:01:27,371
+जो दो हज़ार पच्चीस में दो लाख चवालीस हज़ार करोड़ रुपये हो गया,
+
+870
+01:01:27,371 --> 01:01:30,864
+फिर भी यह GDP का सिर्फ़ शून्य point आठ चार percent है,
+
+871
+01:01:30,864 --> 01:01:33,737
+इसमें private sector का हिस्सा सिर्फ़ सैंतीस percent है,
+
+872
+01:01:33,737 --> 01:01:37,563
+जबकि United States में अड़सठ percent और चीन में पचहत्तर percent,
+
+873
+01:01:37,563 --> 01:01:40,890
+universities का हिस्सा GERD का बारह point छह percent है,
+
+874
+01:01:40,890 --> 01:01:44,657
+पर यह GDP का सिर्फ़ लगभग शून्य point एक एक percent बनता है,
+
+875
+01:01:44,657 --> 01:01:48,280
+RDI Scheme में छह साल में एक लाख करोड़ रुपये का corpus है,
+
+876
+01:01:48,280 --> 01:01:51,354
+पहले round में उन्नीस second level fund managers चुने गए,
+
+877
+01:01:51,354 --> 01:01:53,701
+सात हज़ार एक सौ इकतीस करोड़ रुपये के साथ,
+
+878
+01:01:53,701 --> 01:01:58,401
+और यह अनुसंधान National Research Foundation, यानी ANRF, के goals के लिए है,
+
+879
+01:01:58,401 --> 01:02:02,361
+R and D पर weighted tax deduction दो हज़ार सत्रह तक दो सौ percent था,
+
+880
+01:02:02,361 --> 01:02:06,587
+फिर एक सौ पचास percent हुआ, और अब सिर्फ़ एक सौ percent है,
+
+881
+01:02:06,587 --> 01:02:11,249
+और प्रस्ताव Income Tax Act दो हज़ार पच्चीस के Section पैंतालीस के तहत है,
+
+882
+01:02:11,249 --> 01:02:16,429
+जो पुराने Act का Section पैंतीस था। Mains angle, in English:
+
+883
+01:02:16,429 --> 01:02:20,506
+Spending more and spending smarter on research, how public money,
+
+884
+01:02:20,506 --> 01:02:25,786
+tax incentives and university industry links can lift India R and D from zero point
+
+885
+01:02:25,786 --> 01:02:27,440
+eight four percent of GDP.
+
+886
+01:02:27,440 --> 01:02:32,255
+यानी Mains में यह सवाल बन सकता है कि research पर ज़्यादा और समझदारी से खर्च कैसे हो,
+
+887
+01:02:32,255 --> 01:02:33,415
+यानी public पैसा,
+
+888
+01:02:33,415 --> 01:02:39,060
+tax incentives और university industry links मिलकर India के R and D को GDP के शून्य
+
+889
+01:02:39,060 --> 01:02:42,365
+point आठ चार percent से ऊपर कैसे ले जा सकते हैं।
+
+890
+01:02:42,365 --> 01:02:47,710
+अब इसी विषय के PYQ और FQ। Previous year and possible questions.
+
+891
+01:02:47,710 --> 01:02:51,836
+PYQ, Prelims, in English: No direct PYQ, nearest:
+
+892
+01:02:51,836 --> 01:02:56,893
+UPSC CSE Prelims twenty nineteen: Consider the following statements: one.
+
+893
+01:02:56,893 --> 01:02:58,785
+According to the Indian Patents Act,
+
+894
+01:02:58,785 --> 01:03:03,635
+a biological process to create a seed can be patented in India. two. In India,
+
+895
+01:03:03,635 --> 01:03:06,574
+there is no Intellectual Property Appellate Board. three.
+
+896
+01:03:06,574 --> 01:03:09,495
+Plant varieties are not eligible to be patented in India.
+
+897
+01:03:09,495 --> 01:03:15,267
+Which of the statements given above is or are correct? option A, one and three only,
+
+898
+01:03:15,267 --> 01:03:20,476
+option B, two and three only, option C, three only, option D, one,
+
+899
+01:03:20,476 --> 01:03:25,899
+two and three. PYQ, Mains, in English: No direct PYQ,
+
+900
+01:03:25,899 --> 01:03:30,670
+nearest: UPSC CSE Mains twenty fourteen, GS III:
+
+901
+01:03:30,670 --> 01:03:32,117
+In a globalized world,
+
+902
+01:03:32,117 --> 01:03:36,489
+Intellectual Property Rights assume significance and are a source of litigation.
+
+903
+01:03:36,489 --> 01:03:41,897
+Broadly distinguish between the terms, Copyrights, Patents and Trade Secrets. FQ,
+
+904
+01:03:41,897 --> 01:03:43,177
+Prelims, in English:
+
+905
+01:03:43,177 --> 01:03:47,097
+With reference to research and development R and D spending in India,
+
+906
+01:03:47,097 --> 01:03:49,677
+consider the following statements: one.
+
+907
+01:03:49,677 --> 01:03:54,617
+India gross expenditure on R and D is below one percent of its GDP. two.
+
+908
+01:03:54,617 --> 01:03:59,185
+The private sector accounts for more than half of India gross expenditure on R and
+
+909
+01:03:59,185 --> 01:04:00,577
+D. three. The Research,
+
+910
+01:04:00,577 --> 01:04:05,197
+Development and Innovation Scheme envisages a corpus of one लाख करोड़ rupees.
+
+911
+01:04:05,197 --> 01:04:09,807
+Which of the statements given above are correct? option A, one and two only,
+
+912
+01:04:09,807 --> 01:04:14,557
+option B, two and three only, option C, one and three only, option D, one,
+
+913
+01:04:14,557 --> 01:04:19,809
+two and three. Ans: c. FQ, Mains, in English:
+
+914
+01:04:19,809 --> 01:04:24,351
+India private sector spends far less on research than its peers abroad.
+
+915
+01:04:24,351 --> 01:04:29,266
+Examine the reasons and suggest how tax policy can draw more private and university
+
+916
+01:04:29,266 --> 01:04:34,440
+research. Answer in one hundred fifty words, ten marks चौदहवाँ topic,
+
+917
+01:04:34,440 --> 01:04:39,734
+Indian Economy, capital markets and their regulation: SEBI Eases the Rules:
+
+918
+01:04:39,734 --> 01:04:44,162
+No Extra Disclosure for FPIs, a New Test for SME Listings।
+
+919
+01:04:44,162 --> 01:04:48,891
+SEBI ने Foreign Portfolio Investors के लिए Additional Disclosure Framework हटाने को
+
+920
+01:04:48,891 --> 01:04:52,538
+approve किया है, और SME IPOs का framework भी बदला है,
+
+921
+01:04:52,538 --> 01:04:56,641
+ताकि foreign capital आए और छोटी companies को पैसा जुटाना आसान हो।
+
+922
+01:04:56,641 --> 01:05:00,945
+What we know till now: SEBI, the Securities and Exchange Board of India,
+
+923
+01:05:00,945 --> 01:05:04,800
+became a statutory body under the SEBI Act, उन्नीस सौ बानवे,
+
+924
+01:05:04,800 --> 01:05:06,364
+with its headquarters in मुंबई.
+
+925
+01:05:06,364 --> 01:05:10,768
+It regulates the securities market and protects investors, stock exchanges,
+
+926
+01:05:10,768 --> 01:05:14,472
+mutual funds, brokers, public issues and disclosures.
+
+927
+01:05:14,472 --> 01:05:16,914
+The new fact or update:
+
+928
+01:05:16,914 --> 01:05:22,085
+SEBI has removed the Additional Disclosure Framework ADF for Foreign Portfolio
+
+929
+01:05:22,085 --> 01:05:25,527
+Investors FPIs, which was brought in in दो हज़ार तेईस.
+
+930
+01:05:25,527 --> 01:05:28,467
+It has also revised the SME IPO framework,
+
+931
+01:05:28,467 --> 01:05:31,916
+where a company lists now depends on its market capitalisation,
+
+932
+01:05:31,916 --> 01:05:35,912
+not its paid up capital. Figures देखिए। एक हज़ार करोड़ रुपये,
+
+933
+01:05:35,912 --> 01:05:39,545
+यानी SME platform up to this value। चार हज़ार करोड़ रुपये,
+
+934
+01:05:39,545 --> 01:05:44,620
+यानी main board above this value। पाँच सौ, यानी minimum allottees, was दो सौ।
+
+935
+01:05:44,620 --> 01:05:49,110
+एक लाख रुपये, यानी minimum application, was दो लाख रुपये। Illustration में:
+
+936
+01:05:49,110 --> 01:05:54,852
+SEBI two reforms। इसमें हैं: SEBI, capital markets; FPI extra disclosure removed;
+
+937
+01:05:54,852 --> 01:05:58,272
+AML ownership checks stay; Market cap decides listing;
+
+938
+01:05:58,272 --> 01:06:03,172
+SME platform up to एक हज़ार करोड़ रुपये; Main board above चार हज़ार करोड़ रुपये;
+
+939
+01:06:03,172 --> 01:06:07,765
+पाँच सौ allottees, एक लाख रुपये। नीचे Key idea: Easier capital,
+
+940
+01:06:07,765 --> 01:06:11,514
+with safeguards kept। Key terms: FPI,
+
+941
+01:06:11,514 --> 01:06:15,235
+यानी Portfolio investment without control। IPO,
+
+942
+01:06:15,235 --> 01:06:19,494
+यानी A company first public share sale। Main board,
+
+943
+01:06:19,494 --> 01:06:25,343
+यानी the exchange main listing platform। अब चार cards। पहला card, fpis:
+
+944
+01:06:25,343 --> 01:06:30,267
+Extra disclosure removed, Brought in in दो हज़ार तेईस, और AML checks stay।
+
+945
+01:06:30,267 --> 01:06:34,818
+दूसरा card, where to list: Up to एक हज़ार करोड़ रुपये: SME,
+
+946
+01:06:34,818 --> 01:06:39,972
+Up to चार हज़ार करोड़ रुपये: choice, और Above that: main board।
+
+947
+01:06:39,972 --> 01:06:45,913
+तीसरा card, tests: तीन करोड़ रुपये operating profit, Or पचहत्तर percent to QIBs,
+
+948
+01:06:45,913 --> 01:06:51,103
+और पाँच सौ allottees। चौथा card, gains: Foreign capital, Equity for SMEs,
+
+949
+01:06:51,103 --> 01:06:55,208
+और One share lot। Prelims hook, in English: SEBI:
+
+950
+01:06:55,208 --> 01:06:59,538
+FPI extra disclosure removed; SME listing by market cap,
+
+951
+01:06:59,538 --> 01:07:04,774
+SME up to one thousand करोड़ rupees, main board over four thousand करोड़ rupees;
+
+952
+01:07:04,774 --> 01:07:08,973
+five hundred allottees यानी FPIs के लिए दो हज़ार तेईस में आया Additional Disclosure
+
+953
+01:07:08,973 --> 01:07:10,289
+Framework हटा दिया गया है,
+
+954
+01:07:10,289 --> 01:07:14,769
+लेकिन anti money laundering rules के तहत beneficial ownership की जाँच बनी रहेगी,
+
+955
+01:07:14,769 --> 01:07:17,073
+SME IPO में अब paid up capital नहीं,
+
+956
+01:07:17,073 --> 01:07:20,856
+बल्कि market capitalisation तय करेगा कि company कहाँ list होगी,
+
+957
+01:07:20,856 --> 01:07:24,171
+एक हज़ार करोड़ रुपये तक SME platform पर listing ज़रूरी है,
+
+958
+01:07:24,171 --> 01:07:28,134
+एक हज़ार करोड़ रुपये से चार हज़ार करोड़ रुपये तक दोनों में से कोई भी platform,
+
+959
+01:07:28,134 --> 01:07:31,943
+शर्तों के साथ, और चार हज़ार करोड़ रुपये से ऊपर main board,
+
+960
+01:07:31,943 --> 01:07:36,388
+पिछले तीन साल का औसत operating profit कम से कम तीन करोड़ रुपये होना चाहिए,
+
+961
+01:07:36,388 --> 01:07:40,534
+या फिर net offer का कम से कम पचहत्तर percent Qualified Institutional Buyers को,
+
+962
+01:07:40,534 --> 01:07:44,114
+minimum application दो लाख रुपये से घटकर एक लाख रुपये हुई है,
+
+963
+01:07:44,114 --> 01:07:47,168
+minimum allottees दो सौ से बढ़कर पाँच सौ हुए हैं,
+
+964
+01:07:47,168 --> 01:07:52,230
+listing के बाद trading lot सिर्फ़ एक share का होगा, और याद रखिए SEBI,
+
+965
+01:07:52,230 --> 01:07:57,655
+SEBI Act उन्नीस सौ बानवे के तहत statutory body है। Mains angle, in English:
+
+966
+01:07:57,655 --> 01:08:00,601
+Deepening capital markets without weakening safeguards,
+
+967
+01:08:00,601 --> 01:08:05,084
+what lighter FPI disclosure and a market cap test for SME listings mean for
+
+968
+01:08:05,084 --> 01:08:07,175
+investment and investor protection.
+
+969
+01:08:07,175 --> 01:08:11,787
+यानी Mains में यह सवाल बन सकता है कि capital market को गहरा करते हुए investor
+
+970
+01:08:11,787 --> 01:08:13,344
+protection कैसे बनाए रखें,
+
+971
+01:08:13,344 --> 01:08:17,928
+यानी FPIs के लिए हल्की disclosure और SME listing के लिए market cap वाला test,
+
+972
+01:08:17,928 --> 01:08:23,282
+investment और safeguards दोनों पर क्या असर डालते हैं। अब इसी विषय के PYQ और FQ।
+
+973
+01:08:23,282 --> 01:08:29,183
+Previous year and possible questions. PYQ, Prelims, in English: No direct PYQ,
+
+974
+01:08:29,183 --> 01:08:32,650
+nearest: UPSC CSE Prelims twenty twenty:
+
+975
+01:08:32,650 --> 01:08:35,447
+With reference to Foreign Direct Investment in India,
+
+976
+01:08:35,447 --> 01:08:40,581
+which one of the following is considered its major characteristic? option A,
+
+977
+01:08:40,581 --> 01:08:45,000
+It is the investment through capital instruments essentially in a listed company,
+
+978
+01:08:45,000 --> 01:08:49,761
+option B, It is a largely non debt creating capital flow, option C,
+
+979
+01:08:49,761 --> 01:08:53,217
+It is the investment which involves debt servicing, option D,
+
+980
+01:08:53,217 --> 01:08:57,218
+It is the investment made by foreign institutional investors in the Government
+
+981
+01:08:57,218 --> 01:09:01,522
+securities. PYQ, Mains, in English: No direct PYQ, nearest:
+
+982
+01:09:01,522 --> 01:09:04,973
+UPSC CSE Mains twenty twenty, GS III:
+
+983
+01:09:04,973 --> 01:09:08,894
+Explain the meaning of investment in an economy in terms of capital formation.
+
+984
+01:09:08,894 --> 01:09:12,930
+Discuss the factors to be considered while designing a concession agreement between
+
+985
+01:09:12,930 --> 01:09:16,504
+a public entity and a private entity. FQ, Prelims, in English:
+
+986
+01:09:16,504 --> 01:09:20,344
+With reference to SEBI revised framework for SME Initial Public Offerings,
+
+987
+01:09:20,344 --> 01:09:25,604
+consider the following statements: one. Paid up capital, not market capitalisation,
+
+988
+01:09:25,604 --> 01:09:29,106
+now decides where an SME may list. two.
+
+989
+01:09:29,106 --> 01:09:34,227
+A company with a market capitalisation above four thousand करोड़ rupees must list on
+
+990
+01:09:34,227 --> 01:09:35,785
+the main board. three.
+
+991
+01:09:35,785 --> 01:09:41,852
+The minimum IPO application value has been reduced from two लाख rupees to one लाख
+
+992
+01:09:41,852 --> 01:09:47,199
+rupees. Which of the statements given above are correct? option A, one and two only,
+
+993
+01:09:47,199 --> 01:09:51,885
+option B, two and three only, option C, one and three only, option D, one,
+
+994
+01:09:51,885 --> 01:09:56,465
+two and three. Ans: b. FQ, Mains, in English:
+
+995
+01:09:56,465 --> 01:10:00,943
+Easier access to the capital market for small enterprises must be balanced with
+
+996
+01:10:00,943 --> 01:10:04,881
+investor protection. Examine with reference to SEBI recent reforms.
+
+997
+01:10:04,881 --> 01:10:10,538
+Answer in one hundred fifty words, ten marks पंद्रहवाँ topic, Indian Economy,
+
+998
+01:10:10,538 --> 01:10:13,627
+external trade and export promotion: RELIEF:
+
+999
+01:10:13,627 --> 01:10:18,406
+Export Insurance Cover for Shipments Hit by the West एशिया Crisis।
+
+1000
+01:10:18,406 --> 01:10:23,687
+RELIEF intervention के तहत अब तक एक हज़ार तीन सौ तिरासी exporters को export credit
+
+1001
+01:10:23,687 --> 01:10:27,699
+insurance की मदद मिली है, इनमें से सात सौ बासठ MSMEs हैं,
+
+1002
+01:10:27,699 --> 01:10:32,048
+और कुल तीन सौ अठारह point आठ एक करोड़ रुपये के shipments cover हुए हैं।
+
+1003
+01:10:32,048 --> 01:10:37,607
+Figures देखिए। एक हज़ार तीन सौ तिरासी, यानी exporters helped so far। सात सौ बासठ,
+
+1004
+01:10:37,607 --> 01:10:42,150
+यानी of them MSMEs। तीन सौ अठारह point आठ एक करोड़ रुपये,
+
+1005
+01:10:42,150 --> 01:10:45,766
+यानी value of shipments covered। पच्चीस हज़ार साठ करोड़ रुपये,
+
+1006
+01:10:45,766 --> 01:10:49,260
+यानी Export Promotion Mission outlay। Illustration में: RELIEF:
+
+1007
+01:10:49,260 --> 01:10:53,238
+three kinds of cover for exporters। इसमें हैं: Insured shipments;
+
+1008
+01:10:53,238 --> 01:10:58,178
+Up to एक सौ percent protection; Future shipments; Up to पचानवे percent cover;
+
+1009
+01:10:58,178 --> 01:11:03,201
+Uninsured MSMEs; Up to पचास percent of extra logistics cost; So far;
+
+1010
+01:11:03,201 --> 01:11:09,166
+एक हज़ार तीन सौ तिरासी exporters, सात सौ बासठ MSMEs। नीचे Run by: ECGC Limited,
+
+1011
+01:11:09,166 --> 01:11:12,479
+under the Export Promotion Mission। Key terms: ECGC,
+
+1012
+01:11:12,479 --> 01:11:17,045
+यानी State owned export credit insurer। Freight, यानी charge for carrying goods।
+
+1013
+01:11:17,045 --> 01:11:21,626
+Time bound, यानी for a fixed period only। अब चार cards। पहला card, RELIEF:
+
+1014
+01:11:21,626 --> 01:11:27,266
+उन्नीस March दो हज़ार छब्बीस, Under the EPM, और ECGC carries it out। दूसरा card,
+
+1015
+01:11:27,266 --> 01:11:31,986
+cover: Insured: up to एक सौ percent, Future: up to पचानवे percent,
+
+1016
+01:11:31,986 --> 01:11:36,957
+और Uninsured MSMEs: पचास percent। तीसरा card, reach:
+
+1017
+01:11:36,957 --> 01:11:41,123
+एक हज़ार तीन सौ तिरासी exporters, सात सौ बासठ MSMEs,
+
+1018
+01:11:41,123 --> 01:11:45,626
+और तीन सौ अठारह point आठ एक करोड़ रुपये। चौथा card, EPM:
+
+1019
+01:11:45,626 --> 01:11:50,873
+पच्चीस हज़ार साठ करोड़ रुपये, DGFT, और निर्यात प्रोत्साहन, निर्यात दिशा।
+
+1020
+01:11:50,873 --> 01:11:55,344
+Prelims hook, in English: RELIEF EPM, twenty twenty six: ECGC;
+
+1021
+01:11:55,344 --> 01:11:58,905
+cover one hundred percent, ninety five percent and fifty percent;
+
+1022
+01:11:58,905 --> 01:12:03,524
+one thousand three hundred eighty three exporters, seven hundred sixty two MSMEs;
+
+1023
+01:12:03,524 --> 01:12:06,017
+three hundred eighteen point eight one करोड़ rupees.
+
+1024
+01:12:06,017 --> 01:12:10,652
+यानी RELIEF का पूरा नाम है Resilience and Logistics Intervention for Export
+
+1025
+01:12:10,652 --> 01:12:11,456
+Facilitation,
+
+1026
+01:12:11,456 --> 01:12:16,207
+यह उन्नीस March दो हज़ार छब्बीस को Export Promotion Mission के तहत शुरू हुआ,
+
+1027
+01:12:16,207 --> 01:12:20,724
+ministry है Commerce and Industry, और इसे ECGC Limited लागू करता है,
+
+1028
+01:12:20,724 --> 01:12:24,156
+यह West एशिया के tensions से परेशान exporters के लिए है,
+
+1029
+01:12:24,156 --> 01:12:28,832
+पहले component में ECGC से पहले से insured shipments को एक सौ percent तक risk
+
+1030
+01:12:28,832 --> 01:12:29,500
+protection,
+
+1031
+01:12:29,500 --> 01:12:34,128
+दूसरे में affected regions को जाने वाले आगे के shipments को पचानवे percent तक cover,
+
+1032
+01:12:34,128 --> 01:12:37,103
+जो इकतीस March दो हज़ार सत्ताईस तक बढ़ा दिया गया है,
+
+1033
+01:12:37,103 --> 01:12:42,037
+और तीसरे में uninsured MSME exporters को extra logistics cost का पचास percent तक,
+
+1034
+01:12:42,037 --> 01:12:44,956
+हर exporter को ज़्यादा से ज़्यादा पचास लाख रुपये,
+
+1035
+01:12:44,956 --> 01:12:49,697
+अब तक एक हज़ार तीन सौ तिरासी exporters, जिनमें सात सौ बासठ MSMEs हैं,
+
+1036
+01:12:49,697 --> 01:12:53,017
+और तीन सौ अठारह point आठ एक करोड़ रुपये के shipments,
+
+1037
+01:12:53,017 --> 01:12:57,281
+Export Promotion Mission का outlay पच्चीस हज़ार साठ करोड़ रुपये है,
+
+1038
+01:12:57,281 --> 01:13:02,974
+दो हज़ार पच्चीस से छब्बीस से दो हज़ार तीस से इकतीस तक, इसे DGFT चलाता है,
+
+1039
+01:13:02,974 --> 01:13:08,829
+और इसके दो हिस्से हैं, निर्यात प्रोत्साहन और निर्यात दिशा। Mains angle, in English:
+
+1040
+01:13:08,829 --> 01:13:11,797
+Shielding small exporters from war and shipping shocks,
+
+1041
+01:13:11,797 --> 01:13:17,082
+how time bound credit insurance and a long term export mission can keep MSMEs in
+
+1042
+01:13:17,082 --> 01:13:17,941
+global trade.
+
+1043
+01:13:17,941 --> 01:13:23,136
+यानी Mains में यह सवाल बन सकता है कि war और shipping के झटकों से छोटे exporters को
+
+1044
+01:13:23,136 --> 01:13:27,925
+कैसे बचाया जाए, और time bound credit insurance के साथ एक long term export mission,
+
+1045
+01:13:27,925 --> 01:13:33,921
+MSMEs को global trade में कैसे टिकाए रख सकता है। अब इसी विषय के PYQ और FQ।
+
+1046
+01:13:33,921 --> 01:13:39,562
+Previous year and possible questions. PYQ, Prelims, in English: No direct PYQ,
+
+1047
+01:13:39,562 --> 01:13:44,955
+nearest: UPSC CSE Prelims twenty fourteen: With reference to Balance of Payments,
+
+1048
+01:13:44,955 --> 01:13:48,850
+which of the following constitutes or constitute the Current Account? one.
+
+1049
+01:13:48,850 --> 01:13:53,074
+Balance of trade two. Foreign assets three. Balance of invisibles four.
+
+1050
+01:13:53,074 --> 01:13:58,202
+Special Drawing Rights. Select the correct answer using the code given below,
+
+1051
+01:13:58,202 --> 01:14:03,422
+option A, one only, option B, two and three, option C, one and three,
+
+1052
+01:14:03,422 --> 01:14:08,579
+option D, one, two and four. PYQ, Mains, in English:
+
+1053
+01:14:08,579 --> 01:14:13,896
+No direct PYQ, nearest: UPSC CSE Mains twenty twenty five, GS III:
+
+1054
+01:14:13,896 --> 01:14:18,383
+What are the challenges before the Indian economy when the world is moving away from
+
+1055
+01:14:18,383 --> 01:14:21,855
+free trade and multilateralism to protectionism and bilateralism?
+
+1056
+01:14:21,855 --> 01:14:25,485
+How can these challenges be met? FQ, Prelims, in English:
+
+1057
+01:14:25,485 --> 01:14:28,116
+With reference to the RELIEF intervention for exporters,
+
+1058
+01:14:28,116 --> 01:14:33,724
+consider the following statements: one. It is implemented by ECGC Limited. two.
+
+1059
+01:14:33,724 --> 01:14:38,951
+One of its components reimburses part of the extra logistics costs of uninsured MSME
+
+1060
+01:14:38,951 --> 01:14:43,196
+exporters. three. It is a permanent scheme of the Ministry of External Affairs.
+
+1061
+01:14:43,196 --> 01:14:47,236
+Which of the statements given above are correct? option A, one and two only,
+
+1062
+01:14:47,236 --> 01:14:50,876
+option B, two and three only, option C, one and three only, option D, one,
+
+1063
+01:14:50,876 --> 01:14:55,756
+two and three. Ans: a. FQ, Mains, in English:
+
+1064
+01:14:55,756 --> 01:15:00,418
+Geopolitical shocks raise the cost of trade most for small exporters.
+
+1065
+01:15:00,418 --> 01:15:05,334
+Discuss how targeted export credit insurance can protect MSMEs,
+
+1066
+01:15:05,334 --> 01:15:09,555
+with reference to the RELIEF intervention. Answer in one hundred fifty words,
+
+1067
+01:15:09,555 --> 01:15:13,275
+ten marks सोलहवाँ topic, Environment,
+
+1068
+01:15:13,275 --> 01:15:17,479
+climate change and climate finance: Loss and Damage Fund:
+
+1069
+01:15:17,479 --> 01:15:22,345
+The First तिरासी point छह dollar Million for Five Climate Hit Countries।
+
+1070
+01:15:22,345 --> 01:15:25,830
+Fund for Responding to Loss and Damage, यानी FRLD,
+
+1071
+01:15:25,830 --> 01:15:29,938
+ने Manila में अपनी दसवीं Board meeting में पहला funding package मंज़ूर किया है,
+
+1072
+01:15:29,938 --> 01:15:32,064
+तिरासी point छह million dollar का,
+
+1073
+01:15:32,064 --> 01:15:37,348
+पाँच ऐसे देशों के लिए जिन पर climate change की मार सबसे ज़्यादा है। Figures देखिए।
+
+1074
+01:15:37,348 --> 01:15:41,358
+तिरासी point छह million dollar, यानी first funding package। पाँच,
+
+1075
+01:15:41,358 --> 01:15:45,309
+यानी Countries in the first package। छब्बीस, यानी members of the Board।
+
+1076
+01:15:45,309 --> 01:15:50,298
+सत्तानवे percent, यानी demand still unmet। Illustration में: Loss and damage fund:
+
+1077
+01:15:50,298 --> 01:15:55,830
+the first money। इसमें हैं: COP सत्ताईस; Fund agreed;
+
+1078
+01:15:55,830 --> 01:16:00,520
+COP अट्ठाईस; Fund made operational; दस Board, Manila;
+
+1079
+01:16:00,520 --> 01:16:03,923
+तिरासी point छह million dollar approved; Five countries;
+
+1080
+01:16:03,923 --> 01:16:07,368
+About सत्तर percent to SIDS and LDCs। नीचे The gap:
+
+1081
+01:16:07,368 --> 01:16:12,272
+दो point आठ billion dollar sought, over सत्तानवे percent unmet। Key terms:
+
+1082
+01:16:12,272 --> 01:16:15,978
+Loss and damage, यानी harm beyond adaptation। Trustee,
+
+1083
+01:16:15,978 --> 01:16:18,558
+यानी holds and manages the money। Climate justice,
+
+1084
+01:16:18,558 --> 01:16:24,398
+यानी fair sharing of climate burdens। अब चार cards। पहला card, fund: UNFCCC,
+
+1085
+01:16:24,398 --> 01:16:29,898
+Paris Agreement, Agreed at COP सत्ताईस, और Working since COP अट्ठाईस। दूसरा card,
+
+1086
+01:16:29,898 --> 01:16:34,618
+board: छब्बीस members, चौदह developing, बारह developed, और World Bank trustee।
+
+1087
+01:16:34,618 --> 01:16:38,538
+तीसरा card, first money: तिरासी point छह million dollar, Jamaica, सोमालिया,
+
+1088
+01:16:38,538 --> 01:16:44,391
+और Côte dIvoire, Vanuatu, Armenia। चौथा card, gap: एक सौ छिहत्तर requests,
+
+1089
+01:16:44,391 --> 01:16:49,844
+एक सौ उन्नीस countries, और दो point आठ billion dollar sought। Prelims hook,
+
+1090
+01:16:49,844 --> 01:16:55,730
+in English: FRLD: agreed COP twenty seven, working since COP twenty eight;
+
+1091
+01:16:55,730 --> 01:16:59,184
+Board of twenty six, Manila; World Bank trustee;
+
+1092
+01:16:59,184 --> 01:17:04,060
+first eighty three point six million dollars to five countries. यानी FRLD,
+
+1093
+01:17:04,060 --> 01:17:09,245
+UNFCCC और Paris Agreement के तहत एक multilateral climate finance fund है,
+
+1094
+01:17:09,245 --> 01:17:14,340
+इस पर COP सत्ताईस में, दो हज़ार बाईस में Sharm el Sheikh में, सहमति बनी,
+
+1095
+01:17:14,340 --> 01:17:18,800
+और COP अट्ठाईस में, दो हज़ार तेईस में Dubai में, यह operational हुआ,
+
+1096
+01:17:18,800 --> 01:17:21,047
+इसके Governing Board में छब्बीस members हैं,
+
+1097
+01:17:21,047 --> 01:17:24,320
+चौदह developing और बारह developed countries से, Board को Philippines,
+
+1098
+01:17:24,320 --> 01:17:25,840
+Manila में host करता है,
+
+1099
+01:17:25,840 --> 01:17:29,812
+और World Bank इसका interim trustee है और secretariat भी host करता है,
+
+1100
+01:17:29,812 --> 01:17:32,540
+पहला package तिरासी point छह million dollar का है,
+
+1101
+01:17:32,540 --> 01:17:35,247
+Barbados Implementation Modalities के तहत,
+
+1102
+01:17:35,247 --> 01:17:39,100
+Jamaica और सोमालिया को बीस million dollar, Côte dIvoire को उन्नीस million,
+
+1103
+01:17:39,100 --> 01:17:43,420
+Vanuatu को अठारह point दो million और Armenia को छह point चार million dollar,
+
+1104
+01:17:43,420 --> 01:17:47,600
+लगभग सत्तर percent पैसा SIDS और Least Developed Countries को जाता है,
+
+1105
+01:17:47,600 --> 01:17:52,082
+और पहली call में एक सौ उन्नीस देशों से एक सौ छिहत्तर requests आईं,
+
+1106
+01:17:52,082 --> 01:17:54,587
+लगभग दो point आठ billion dollar की,
+
+1107
+01:17:54,587 --> 01:18:00,079
+यानी सत्तानवे percent से ज़्यादा माँग अभी पूरी नहीं हुई। Mains angle,
+
+1108
+01:18:00,079 --> 01:18:02,447
+in English: From pledges to payouts,
+
+1109
+01:18:02,447 --> 01:18:06,427
+what the first grants of the loss and damage fund mean for climate justice,
+
+1110
+01:18:06,427 --> 01:18:09,499
+and why its small size against the need matters.
+
+1111
+01:18:09,499 --> 01:18:14,221
+यानी Mains में यह सवाल बन सकता है कि loss and damage fund के पहले grants climate
+
+1112
+01:18:14,221 --> 01:18:16,286
+justice के लिए क्या मायने रखते हैं,
+
+1113
+01:18:16,286 --> 01:18:20,892
+और ज़रूरत के मुक़ाबले इस fund का छोटा आकार क्यों चिंता की बात है।
+
+1114
+01:18:20,892 --> 01:18:26,346
+अब इसी विषय के PYQ और FQ। Previous year and possible questions.
+
+1115
+01:18:26,346 --> 01:18:30,806
+PYQ, Prelims, in English: No direct PYQ, nearest:
+
+1116
+01:18:30,806 --> 01:18:33,844
+UPSC CSE Prelims twenty sixteen:
+
+1117
+01:18:33,844 --> 01:18:38,684
+With reference to the Agreement at the UNFCCC Meeting in Paris in twenty fifteen,
+
+1118
+01:18:38,684 --> 01:18:42,339
+which of the following statements is or are correct? one.
+
+1119
+01:18:42,339 --> 01:18:46,775
+The Agreement was signed by all the member countries of the UN and it will go into
+
+1120
+01:18:46,775 --> 01:18:48,920
+effect in twenty seventeen. two.
+
+1121
+01:18:48,920 --> 01:18:53,687
+The Agreement aims to limit the greenhouse gas emissions so that the rise in average
+
+1122
+01:18:53,687 --> 01:18:58,454
+global temperature by the end of this century does not exceed two degrees Celsius or
+
+1123
+01:18:58,454 --> 01:19:02,680
+even one point five degrees Celsius above pre industrial levels. three.
+
+1124
+01:19:02,680 --> 01:19:06,678
+Developed countries acknowledged their historical responsibility in global warming
+
+1125
+01:19:06,678 --> 01:19:10,628
+and committed to donate one thousand billion dollars a year from twenty twenty to
+
+1126
+01:19:10,628 --> 01:19:13,261
+help developing countries to cope with climate change.
+
+1127
+01:19:13,261 --> 01:19:17,540
+Select the correct answer using the code given below: option A, one and three only,
+
+1128
+01:19:17,540 --> 01:19:23,317
+option B, two only, option C, two and three only, option D, one, two and three. PYQ,
+
+1129
+01:19:23,317 --> 01:19:29,220
+Mains, in English: No direct PYQ, nearest: UPSC CSE Mains twenty twenty one,
+
+1130
+01:19:29,220 --> 01:19:30,460
+GS III:
+
+1131
+01:19:30,460 --> 01:19:35,060
+Describe the major outcomes of the twenty sixth session of the Conference of the
+
+1132
+01:19:35,060 --> 01:19:39,660
+Parties COP to the United Nations Framework Convention on Climate Change UNFCCC.
+
+1133
+01:19:39,660 --> 01:19:45,190
+What are the commitments made by India in this conference? FQ, Prelims,
+
+1134
+01:19:45,190 --> 01:19:45,693
+in English:
+
+1135
+01:19:45,693 --> 01:19:49,734
+With reference to the first funding package of the Fund for Responding to Loss and
+
+1136
+01:19:49,734 --> 01:19:52,501
+Damage, consider the following statements: one.
+
+1137
+01:19:52,501 --> 01:19:56,666
+It was approved under the Barbados Implementation Modalities. two.
+
+1138
+01:19:56,666 --> 01:20:01,093
+About seventy percent of it goes to Small Island Developing States and Least
+
+1139
+01:20:01,093 --> 01:20:05,861
+Developed Countries. three. Jamaica and Somalia are among its beneficiaries.
+
+1140
+01:20:05,861 --> 01:20:10,353
+Which of the statements given above are correct? option A, one and two only,
+
+1141
+01:20:10,353 --> 01:20:15,375
+option B, two and three only, option C, one and three only, option D, one,
+
+1142
+01:20:15,375 --> 01:20:19,293
+two and three. Ans: d. FQ, Mains, in English:
+
+1143
+01:20:19,293 --> 01:20:23,609
+The gap between climate finance pledged and climate finance needed is widest for
+
+1144
+01:20:23,609 --> 01:20:24,473
+loss and damage.
+
+1145
+01:20:24,473 --> 01:20:28,281
+Discuss with reference to the first funding package of the Fund for Responding to
+
+1146
+01:20:28,281 --> 01:20:33,948
+Loss and Damage. Answer in one hundred fifty words, ten marks सत्रहवाँ topic,
+
+1147
+01:20:33,948 --> 01:20:38,706
+Science and Technology, innovation and consumer protection: GoldSense Again:
+
+1148
+01:20:38,706 --> 01:20:43,331
+चौदह millimetre Deep Against बीस Microns, and No Radiation Licence Needed।
+
+1149
+01:20:43,331 --> 01:20:47,808
+GoldSense, वही portable tester जो gold jewellery के अंदर छुपा rhenium ढूँढता है,
+
+1150
+01:20:47,808 --> 01:20:48,813
+फिर से news में है,
+
+1151
+01:20:48,813 --> 01:20:53,328
+इस बार इस detail के साथ कि आज के tests के मुक़ाबले यह कितनी गहराई तक देखता है।
+
+1152
+01:20:53,328 --> 01:20:58,605
+What we know till now: GoldSense, made by India Gold Metaverse IGM, is a portable,
+
+1153
+01:20:58,605 --> 01:21:01,918
+AI based gold tester that sends electrical pulses into jewellery.
+
+1154
+01:21:01,918 --> 01:21:06,272
+It is reported to find impurities such as rhenium up to सात millimetre deep from one
+
+1155
+01:21:06,272 --> 01:21:09,763
+side and चौदह millimetre from both sides. The new fact or update:
+
+1156
+01:21:09,763 --> 01:21:13,748
+The common XRF karatometer reads only about the top बीस microns of gold;
+
+1157
+01:21:13,748 --> 01:21:16,258
+laser spectroscopy reaches about सत्तर microns.
+
+1158
+01:21:16,258 --> 01:21:18,645
+As GoldSense has no radiation source,
+
+1159
+01:21:18,645 --> 01:21:23,089
+it needs no registration with the Atomic Energy Regulatory Board AERB;
+
+1160
+01:21:23,089 --> 01:21:28,217
+it is certified by the BIS. Figures देखिए। बीस microns,
+
+1161
+01:21:28,217 --> 01:21:33,910
+यानी depth read by XRF। सत्तर microns, यानी depth read by laser spectroscopy।
+
+1162
+01:21:33,910 --> 01:21:38,508
+चौदह millimetre, यानी GoldSense, from both sides। No AERB,
+
+1163
+01:21:38,508 --> 01:21:43,228
+यानी registration not needed। Illustration में: How deep each gold test can see।
+
+1164
+01:21:43,228 --> 01:21:48,776
+इसमें हैं: Older tests; XRF: about बीस microns; Laser: about सत्तर microns;
+
+1165
+01:21:48,776 --> 01:21:54,168
+XRF uses X rays; GoldSense; Up to चौदह millimetre from both sides;
+
+1166
+01:21:54,168 --> 01:21:59,399
+No radiation source; No AERB registration। नीचे Key idea: Deeper,
+
+1167
+01:21:59,399 --> 01:22:03,019
+safer testing at the jeweller counter। Key terms: Micron,
+
+1168
+01:22:03,019 --> 01:22:08,039
+यानी A thousandth of a millimetre। AERB, यानी regulator of radiation equipment।
+
+1169
+01:22:08,039 --> 01:22:13,099
+Conductive tip, यानी A metal point that carries current। अब चार cards। पहला card,
+
+1170
+01:22:13,099 --> 01:22:18,144
+use: Pen like device, Conductive tip, और Result on the phone। दूसरा card, depth:
+
+1171
+01:22:18,144 --> 01:22:23,036
+XRF: बीस microns, Laser: सत्तर microns, और GoldSense:
+
+1172
+01:22:23,036 --> 01:22:28,939
+चौदह millimetre। तीसरा card, safety: No radiation source, No AERB registration,
+
+1173
+01:22:28,939 --> 01:22:34,451
+और Unlike XRF। चौथा card, trust: BIS certified,
+
+1174
+01:22:34,451 --> 01:22:38,791
+Test before the buyer, और Hidden rhenium caught। Prelims hook, in English:
+
+1175
+01:22:38,791 --> 01:22:44,120
+GoldSense: fourteen millimetre against XRF twenty microns and laser seventy microns;
+
+1176
+01:22:44,120 --> 01:22:48,731
+no radiation source, no AERB registration; BIS certified.
+
+1177
+01:22:48,731 --> 01:22:54,679
+यानी GoldSense, India Gold Metaverse का portable और AI based gold tester है,
+
+1178
+01:22:54,679 --> 01:22:58,406
+इसमें pen जैसा device conductive tip से jewellery को छूता है,
+
+1179
+01:22:58,406 --> 01:23:02,617
+यह gold और rhenium जैसी metals के conductivity patterns पहचानता है,
+
+1180
+01:23:02,617 --> 01:23:05,233
+और result तुरंत जुड़े हुए phone पर आता है,
+
+1181
+01:23:05,233 --> 01:23:10,307
+यह एक तरफ़ से सात millimetre और दोनों तरफ़ से चौदह millimetre गहराई तक देखता है,
+
+1182
+01:23:10,307 --> 01:23:16,069
+जबकि XRF karatometer सिर्फ़ लगभग बीस microns तक पढ़ता है, और वह भारी और महँगा भी है,
+
+1183
+01:23:16,069 --> 01:23:19,370
+laser spectroscopy लगभग सत्तर microns तक जाती है,
+
+1184
+01:23:19,370 --> 01:23:22,022
+GoldSense में कोई radiation source नहीं है,
+
+1185
+01:23:22,022 --> 01:23:25,806
+इसलिए इसे Atomic Energy Regulatory Board, यानी AERB,
+
+1186
+01:23:25,806 --> 01:23:31,097
+में registration की ज़रूरत नहीं, और इसे BIS का certification मिला है। Mains angle,
+
+1187
+01:23:31,097 --> 01:23:33,842
+in English: Proportionate regulation of technology,
+
+1188
+01:23:33,842 --> 01:23:37,600
+why a radiation free tester needs no atomic energy registration,
+
+1189
+01:23:37,600 --> 01:23:40,687
+and how deeper testing can protect buyers of gold.
+
+1190
+01:23:40,687 --> 01:23:45,443
+यानी Mains में यह सवाल बन सकता है कि technology का regulation उसके risk के हिसाब से
+
+1191
+01:23:45,443 --> 01:23:46,418
+क्यों होना चाहिए,
+
+1192
+01:23:46,418 --> 01:23:50,932
+radiation के बिना काम करने वाले tester को atomic energy registration क्यों नहीं
+
+1193
+01:23:50,932 --> 01:23:54,384
+चाहिए, और गहरी testing gold के खरीदारों को कैसे बचा सकती है।
+
+1194
+01:23:54,384 --> 01:24:00,307
+अब इसी विषय के PYQ और FQ। Previous year and possible questions. PYQ, Prelims,
+
+1195
+01:24:00,307 --> 01:24:05,394
+in English: No direct PYQ, nearest: UPSC CSE Prelims twenty sixteen:
+
+1196
+01:24:05,394 --> 01:24:09,640
+What is or are the purpose or purposes of Government Sovereign Gold Bond Scheme and
+
+1197
+01:24:09,640 --> 01:24:11,653
+Gold Monetization Scheme? one.
+
+1198
+01:24:11,653 --> 01:24:15,529
+To bring the idle gold lying with Indian households into the economy two.
+
+1199
+01:24:15,529 --> 01:24:18,982
+To promote FDI in the gold and jewellery sector three.
+
+1200
+01:24:18,982 --> 01:24:22,068
+To reduce India dependence on gold imports.
+
+1201
+01:24:22,068 --> 01:24:27,408
+Select the correct answer using the code given below, option A, one only,
+
+1202
+01:24:27,408 --> 01:24:32,348
+option B, two and three only, option C, one and three only, option D, one,
+
+1203
+01:24:32,348 --> 01:24:36,808
+two and three. PYQ, Mains, in English: No direct PYQ, nearest:
+
+1204
+01:24:36,808 --> 01:24:40,008
+UPSC CSE Mains twenty twenty three, GS III:
+
+1205
+01:24:40,008 --> 01:24:43,028
+Introduce the concept of Artificial Intelligence AI.
+
+1206
+01:24:43,028 --> 01:24:45,448
+How does AI help clinical diagnosis?
+
+1207
+01:24:45,448 --> 01:24:49,233
+Do you perceive any threat to privacy of the individual in the use of AI in
+
+1208
+01:24:49,233 --> 01:24:53,368
+healthcare? FQ, Prelims, in English: With reference to the GoldSense gold tester,
+
+1209
+01:24:53,368 --> 01:24:55,728
+consider the following statements: one.
+
+1210
+01:24:55,728 --> 01:24:58,368
+Its result is shown on a connected mobile phone. two.
+
+1211
+01:24:58,368 --> 01:25:01,708
+It is certified by the Bureau of Indian Standards. three.
+
+1212
+01:25:01,708 --> 01:25:04,368
+It works by passing X rays through the ornament.
+
+1213
+01:25:04,368 --> 01:25:08,712
+Which of the statements given above are correct? option A, one and two only,
+
+1214
+01:25:08,712 --> 01:25:14,188
+option B, two and three only, option C, one and three only, option D, one,
+
+1215
+01:25:14,188 --> 01:25:19,336
+two and three. Ans: a. FQ, Mains, in English:
+
+1216
+01:25:19,336 --> 01:25:23,176
+Regulation should be proportionate to the risk a technology carries.
+
+1217
+01:25:23,176 --> 01:25:27,357
+Discuss with reference to radiation based and radiation free devices for testing
+
+1218
+01:25:27,357 --> 01:25:32,796
+gold. Answer in one hundred fifty words, ten marks और अब GS Paper चार,
+
+1219
+01:25:32,796 --> 01:25:38,297
+यानी ethics, integrity और aptitude। आज की news से values।
+
+1220
+01:25:38,297 --> 01:25:43,356
+अठारहवाँ topic, Ethics, values in today news: Ethics in Today News: Autonomy,
+
+1221
+01:25:43,356 --> 01:25:47,526
+Restraint, Inclusion and Care। आज की news, यानी adolescent pregnancy,
+
+1222
+01:25:47,526 --> 01:25:52,156
+democratic policing, tribal empowerment और coaching industry, चार values पर टिकी है,
+
+1223
+01:25:52,156 --> 01:25:57,050
+autonomy, restraint, inclusion और care। Figures देखिए। छह point सात percent,
+
+1224
+01:25:57,050 --> 01:26:00,579
+यानी girls aged पंद्रह से उन्नीस already mothers or pregnant।
+
+1225
+01:26:00,579 --> 01:26:05,076
+एक point तीन चार percent, यानी Police spending on training। आठ point छह percent,
+
+1226
+01:26:05,076 --> 01:26:08,296
+यानी Scheduled Tribes in the population। तेरह हज़ार चवालीस,
+
+1227
+01:26:08,296 --> 01:26:12,975
+यानी student suicides in दो हज़ार बाईस। Illustration में: Ethics in today news।
+
+1228
+01:26:12,975 --> 01:26:18,875
+इसमें हैं: Autonomy, adolescent girls; Restraint, the police; Inclusion,
+
+1229
+01:26:18,875 --> 01:26:23,381
+tribal communities; Care, students under pressure। नीचे Common thread:
+
+1230
+01:26:23,381 --> 01:26:27,807
+Power used with restraint, care and fairness। Key terms: Autonomy,
+
+1231
+01:26:27,807 --> 01:26:30,744
+यानी the right to decide for oneself। Restraint,
+
+1232
+01:26:30,744 --> 01:26:33,829
+यानी holding power back from excess। Inclusion,
+
+1233
+01:26:33,829 --> 01:26:38,475
+यानी bringing everyone into benefits। अब चार cards। पहला card, autonomy:
+
+1234
+01:26:38,475 --> 01:26:43,790
+Informed choice, Bodily autonomy, और Rural girls first। दूसरा card, restraint:
+
+1235
+01:26:43,790 --> 01:26:48,687
+Power within limits, Accountability, और Training matters। तीसरा card, inclusion:
+
+1236
+01:26:48,687 --> 01:26:53,514
+Land and identity, Culture respected, और Benefits for all। चौथा card, care:
+
+1237
+01:26:53,514 --> 01:26:57,835
+Students before profit, Age limits enforced, और Mental health। Prelims hook,
+
+1238
+01:26:57,835 --> 01:27:02,395
+in English: Ethics today: informed choice for every girl; policing with restraint;
+
+1239
+01:27:02,395 --> 01:27:08,326
+tribal progress with identity; students before profit. यानी autonomy,
+
+1240
+01:27:08,326 --> 01:27:13,956
+जैसे NFHS छह में पंद्रह से उन्नीस साल की छह point सात percent लड़कियाँ पहले से माँ
+
+1241
+01:27:13,956 --> 01:27:15,879
+बन चुकी थीं या pregnant थीं,
+
+1242
+01:27:15,879 --> 01:27:20,274
+गाँवों में यह सात point नौ percent और शहरों में तीन point चार percent है,
+
+1243
+01:27:20,274 --> 01:27:24,786
+यानी असली सफलता informed choice और bodily autonomy है, restraint,
+
+1244
+01:27:24,786 --> 01:27:29,230
+यानी India में हर एक लाख लोगों पर सिर्फ़ एक सौ पचपन police personnel हैं,
+
+1245
+01:27:29,230 --> 01:27:32,047
+जबकि sanctioned एक सौ सत्तानवे हैं,
+
+1246
+01:27:32,047 --> 01:27:35,727
+और दो हज़ार तेईस से चौबीस में police खर्च का सिर्फ़ एक point तीन चार percent
+
+1247
+01:27:35,727 --> 01:27:37,335
+training पर गया, inclusion,
+
+1248
+01:27:37,335 --> 01:27:41,456
+यानी Census दो हज़ार ग्यारह के हिसाब से लगभग दस point चार पाँच करोड़ लोग,
+
+1249
+01:27:41,456 --> 01:27:44,202
+यानी आठ point छह percent, Scheduled Tribes हैं,
+
+1250
+01:27:44,202 --> 01:27:48,606
+और सात सौ तीस से ज़्यादा communities Article तीन सौ बयालीस के तहत notified हैं,
+
+1251
+01:27:48,606 --> 01:27:52,390
+और care, यानी लगभग सत्ताईस percent students private coaching लेते हैं,
+
+1252
+01:27:52,390 --> 01:27:56,907
+दो हज़ार बाईस में तेरह हज़ार चवालीस students की suicides दर्ज हुईं,
+
+1253
+01:27:56,907 --> 01:28:02,292
+और दो हज़ार चौबीस की guidelines सोलह साल से कम उम्र के students को coaching में
+
+1254
+01:28:02,292 --> 01:28:07,817
+enrol करने से रोकती हैं। Mains angle, in English: Autonomy, restraint,
+
+1255
+01:28:07,817 --> 01:28:12,053
+inclusion and care as values for reproductive health, policing,
+
+1256
+01:28:12,053 --> 01:28:16,148
+tribal development and the regulation of coaching. यानी Mains में autonomy,
+
+1257
+01:28:16,148 --> 01:28:19,968
+restraint, inclusion और care को reproductive health, policing,
+
+1258
+01:28:19,968 --> 01:28:25,886
+tribal development और coaching के regulation की values मानकर case studies पर सवाल बन
+
+1259
+01:28:25,886 --> 01:28:31,549
+सकता है। अब इसी विषय के PYQ और FQ। Previous year and possible questions.
+
+1260
+01:28:31,549 --> 01:28:35,188
+PYQ, Prelims, in English: No direct PYQ, nearest:
+
+1261
+01:28:35,188 --> 01:28:38,488
+UPSC CSE Mains twenty nineteen, GS IV:
+
+1262
+01:28:38,488 --> 01:28:41,107
+What do you understand by probity in governance?
+
+1263
+01:28:41,107 --> 01:28:42,988
+Based on your understanding of the term,
+
+1264
+01:28:42,988 --> 01:28:47,368
+suggest measures for ensuring probity in government. PYQ, Mains, in English:
+
+1265
+01:28:47,368 --> 01:28:52,488
+No direct PYQ, nearest: UPSC CSE Mains twenty fourteen, GS IV:
+
+1266
+01:28:52,488 --> 01:28:55,730
+What does accountability mean in the context of public service?
+
+1267
+01:28:55,730 --> 01:28:59,888
+What measures can be adopted to ensure individual and collective accountability of
+
+1268
+01:28:59,888 --> 01:29:03,679
+public servants? FQ, Prelims, in English:
+
+1269
+01:29:03,679 --> 01:29:08,169
+A district officer finds that a coaching centre enrols fourteen year olds and
+
+1270
+01:29:08,169 --> 01:29:13,015
+promises guaranteed ranks, and several of its students show signs of severe stress.
+
+1271
+01:29:13,015 --> 01:29:16,668
+Which value should guide the officer first response? option A,
+
+1272
+01:29:16,668 --> 01:29:20,655
+Care for the students, with fair enforcement of the rules, option B,
+
+1273
+01:29:20,655 --> 01:29:24,679
+Loyalty to the local business community, option C, Neutrality,
+
+1274
+01:29:24,679 --> 01:29:27,739
+since education is a private matter, option D, Speed,
+
+1275
+01:29:27,739 --> 01:29:33,299
+by sealing the centre without a hearing. Ans: a. FQ, Mains, in English:
+
+1276
+01:29:33,299 --> 01:29:37,399
+A democratic society needs a police service that uses its authority with restraint.
+
+1277
+01:29:37,399 --> 01:29:41,319
+Discuss the ethical values this calls for in police officers.
+
+1278
+01:29:41,319 --> 01:29:46,419
+Answer in one hundred fifty words, ten marks अब revision checklist,
+
+1279
+01:29:46,419 --> 01:29:51,047
+part एक। TFR दो point शून्य, replacement level दो point एक,
+
+1280
+01:29:51,047 --> 01:29:55,895
+NFHS पाँच और NFHS छह, पंद्रह से उन्नीस साल छह point सात percent,
+
+1281
+01:29:55,895 --> 01:29:59,365
+rural सात point नौ और urban तीन point चार percent,
+
+1282
+01:29:59,365 --> 01:30:05,150
+अठारह से पहले शादी बीस point एक percent, unmet need आठ point पाँच percent, RKSK,
+
+1283
+01:30:05,150 --> 01:30:10,350
+Child Marriage Act दो हज़ार छह। रामानुजन, बाईस December अठारह सौ सत्तासी, ईरोड,
+
+1284
+01:30:10,350 --> 01:30:14,573
+कुंभकोणम, मद्रास Port Trust, उन्नीस सौ ग्यारह Bernoulli numbers, Hardy,
+
+1285
+01:30:14,573 --> 01:30:19,086
+Cambridge उन्नीस सौ चौदह, FRS उन्नीस सौ अठारह, उन्नीस सौ बीस में बत्तीस साल,
+
+1286
+01:30:19,086 --> 01:30:22,710
+National Mathematics Day। इंदिरा गांधी Prize, उन्नीस सौ पचासी,
+
+1287
+01:30:22,710 --> 01:30:26,698
+इंदिरा गांधी Memorial Trust, एक करोड़ रुपये, पाँच से नौ की jury,
+
+1288
+01:30:26,698 --> 01:30:30,990
+पहला उन्नीस सौ छियासी, दो हज़ार छब्बीस अज़ीम प्रेमजी, शिवशंकर मेनन, विप्रो,
+
+1289
+01:30:30,990 --> 01:30:36,581
+Foundation दो हज़ार एक। ब्राज़ील, ब्रासीलिया, Portuguese, Real, पाँचवाँ सबसे बड़ा,
+
+1290
+01:30:36,581 --> 01:30:41,781
+Equator और Tropic of Capricorn, Chile और इक्वाडोर नहीं, पीको दा नेब्लिना,
+
+1291
+01:30:41,781 --> 01:30:45,947
+छह biomes, आवा, मारान्याओ। सत्ताईस percent coaching,
+
+1292
+01:30:45,947 --> 01:30:51,314
+urban तीस point सात और rural पच्चीस point पाँच percent, साठ हज़ार करोड़ market,
+
+1293
+01:30:51,314 --> 01:30:55,703
+त्रिपुरा अठहत्तर point छह percent, इक्कीस point एक करोड़ penalty,
+
+1294
+01:30:55,703 --> 01:31:01,522
+तेरह हज़ार चवालीस suicides दो हज़ार बाईस, दो हज़ार चौबीस guidelines, सोलह साल।
+
+1295
+01:31:01,522 --> 01:31:07,056
+Revision checklist, part दो। Entry दो और Entry एक, Police Act अठारह सौ इकसठ,
+
+1296
+01:31:07,056 --> 01:31:12,701
+प्रकाश सिंह दो हज़ार छह, सात directives, एक सौ पचपन और एक सौ सत्तानवे per लाख,
+
+1297
+01:31:12,701 --> 01:31:17,184
+अट्ठाईस और इक्कीस percent कमी, training एक point तीन चार percent, तिरुपति,
+
+1298
+01:31:17,184 --> 01:31:22,068
+ten year roadmap। दस point चार पाँच करोड़ STs, Article तीन सौ बयालीस,
+
+1299
+01:31:22,068 --> 01:31:26,725
+एक तिहाई ST seats ST women के लिए, दो हज़ार इक्यावन तक safeguards,
+
+1300
+01:31:26,725 --> 01:31:32,515
+एक लाख इकतालीस हज़ार अट्ठासी point छह शून्य करोड़ रुपये, PM जनमन पचहत्तर PVTGs,
+
+1301
+01:31:32,515 --> 01:31:37,920
+DAPST। अड़तीस judges, Article एक सौ चौबीस clause दो warrant, पैंसठ साल,
+
+1302
+01:31:37,920 --> 01:31:42,100
+collegium CJI और चार, Article एक सौ चौबीस clause सात,
+
+1303
+01:31:42,100 --> 01:31:46,986
+removal Article एक सौ चौबीस clause चार। गौहाटी High Court,
+
+1304
+01:31:46,986 --> 01:31:52,470
+quasi judicial, उन्नीस सौ चौंसठ Order, दो हज़ार पच्चीस Order Chapter VI,
+
+1305
+01:31:52,470 --> 01:31:57,901
+तीन members, Section सोलह burden, Article दो सौ छब्बीस, Section छह A।
+
+1306
+01:31:57,901 --> 01:32:03,328
+Revision checklist, part तीन। NPRD दो हज़ार इक्कीस, तिरसठ से अड़सठ,
+
+1307
+01:32:03,328 --> 01:32:08,970
+पचास लाख रुपये, सोलह Centres of Excellence, तीन groups, CTCRD DGHS,
+
+1308
+01:32:08,970 --> 01:32:13,542
+फ़रवरी का आख़िरी दिन। e पंचायत MMP, revamped RGSA,
+
+1309
+01:32:13,542 --> 01:32:18,565
+ई ग्राम स्वराज और PFMS, AuditOnline, ग्राम मानचित्र, mActionSoft,
+
+1310
+01:32:18,565 --> 01:32:24,437
+पंचायत निर्णय, PES। Article पचासी, quorum दसवाँ हिस्सा, adjournment, sine die,
+
+1311
+01:32:24,437 --> 01:32:29,977
+prorogation, recess छह महीने, dissolution सिर्फ़ लोकसभा, lame duck। R and D,
+
+1312
+01:32:29,977 --> 01:32:34,277
+GERD GDP का शून्य point आठ चार percent, private sector सैंतीस percent,
+
+1313
+01:32:34,277 --> 01:32:38,777
+RDI Scheme एक लाख करोड़ रुपये, उन्नीस fund managers, ANRF,
+
+1314
+01:32:38,777 --> 01:32:42,397
+deduction अब एक सौ percent। SEBI, FPIs का ADF हटा,
+
+1315
+01:32:42,397 --> 01:32:47,437
+SME listing market capitalisation से, एक हज़ार करोड़ रुपये और चार हज़ार करोड़ रुपये,
+
+1316
+01:32:47,437 --> 01:32:52,551
+तीन करोड़ रुपये profit, पाँच सौ allottees, एक लाख रुपये application।
+
+1317
+01:32:52,551 --> 01:32:58,335
+Revision checklist, part चार। RELIEF, Export Promotion Mission,
+
+1318
+01:32:58,335 --> 01:33:02,581
+ECGC, एक सौ, पचानवे और पचास percent cover,
+
+1319
+01:33:02,581 --> 01:33:08,241
+एक हज़ार तीन सौ तिरासी exporters, सात सौ बासठ MSMEs,
+
+1320
+01:33:08,241 --> 01:33:13,731
+तीन सौ अठारह point आठ एक करोड़ रुपये, EPM पच्चीस हज़ार साठ करोड़ रुपये, DGFT। FRLD,
+
+1321
+01:33:13,731 --> 01:33:19,084
+COP सत्ताईस और COP अट्ठाईस, Board में छब्बीस, Manila, World Bank trustee,
+
+1322
+01:33:19,084 --> 01:33:24,233
+पहला package तिरासी point छह million dollar, पाँच देश, सत्तानवे percent माँग बाक़ी।
+
+1323
+01:33:24,233 --> 01:33:28,800
+GoldSense, चौदह millimetre, XRF सिर्फ़ बीस microns,
+
+1324
+01:33:28,800 --> 01:33:34,186
+laser सत्तर microns, radiation source नहीं, AERB registration नहीं,
+
+1325
+01:33:34,186 --> 01:33:38,214
+BIS certified। और ethics, autonomy, restraint,
+
+1326
+01:33:38,214 --> 01:33:41,967
+inclusion और care। तो आज के लिए इतना ही।
+
+1327
+01:33:41,967 --> 01:33:44,461
+आज रात prelims hooks revise कीजिए,
+
+1328
+01:33:44,461 --> 01:33:48,974
+और किसी एक Mains angle पर डेढ़ सौ words में answer लिखने की कोशिश कीजिए।
+
+1329
+01:33:48,974 --> 01:33:54,800
+UPSC राशन के साथ बने रहिए। आज की PDF टेलीग्राम पर free मिलेगी, link description में।
+
+1330
+01:33:54,800 --> 01:33:56,439
+Thank you, और कल फिर मिलते हैं।
+
