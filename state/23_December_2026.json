@@ -503,7 +503,8 @@
    "url": "https://www.facebook.com/reel/1505984004832446/",
    "raw": "{\"data\": {\"id\": \"1505984004832446\"}, \"error\": null, \"log_id\": \"log_nilAaQBTgDEw\", \"result_type\": \"completed\"}",
    "tries": 0,
-   "time": "2026-12-24T10:18+05:30"
+   "time": "2026-12-24T10:18+05:30",
+   "boost": "done"
   },
   "v51-06-ti": {
    "status": "done",
