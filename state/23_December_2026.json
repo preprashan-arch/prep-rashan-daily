@@ -232,7 +232,9 @@
    "url": "https://www.facebook.com/reel/1670353714891876/",
    "raw": "{\"data\": {\"id\": \"1670353714891876\"}, \"error\": null, \"log_id\": \"log_UfrVMvzFVszc\", \"result_type\": \"completed\"}",
    "tries": 0,
-   "time": "2026-12-24T09:59+05:30"
+   "time": "2026-12-24T09:59+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa2412-in-1a": {
    "status": "done",
