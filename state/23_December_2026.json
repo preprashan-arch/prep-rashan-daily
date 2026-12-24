@@ -975,6 +975,21 @@
    "url": "https://t.me/Prep_Rashan/3138",
    "tries": 0,
    "time": "2026-12-24T13:37+05:30"
+  },
+  "pa2412-fa-4c": {
+   "status": "done",
+   "id": "1965767651545308",
+   "url": "https://www.facebook.com/reel/1965767651545308/",
+   "raw": "{\"data\": {\"id\": \"1965767651545308\"}, \"error\": null, \"log_id\": \"log_bzeFQw-cRhHx\", \"result_type\": \"completed\"}",
+   "tries": 0,
+   "time": "2026-12-24T13:42+05:30"
+  },
+  "pa2412-in-4c": {
+   "status": "done",
+   "id": "18138175075688189",
+   "url": "https://www.instagram.com/reel/DhUvm6Hu7PO/",
+   "tries": 0,
+   "time": "2026-12-24T13:42+05:30"
   }
  },
  "links": {
