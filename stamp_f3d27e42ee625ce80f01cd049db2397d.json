@@ -1,0 +1,12 @@
+{
+ "result": "FAIL",
+ "md5": "f3d27e42ee625ce80f01cd049db2397d",
+ "why": [
+  "T3 highlights vs voice off by up to 2.3s inside the clip"
+ ],
+ "checked": "2026-12-24T09:57+05:30",
+ "ids": [
+  "pa2412-yo-2a"
+ ],
+ "name": "pa2412-in-2a_yt_B1_916.mp4"
+}
