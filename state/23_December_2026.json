@@ -1065,7 +1065,9 @@
    "url": "https://www.facebook.com/reel/1868967014249211/",
    "raw": "{\"data\": {\"id\": \"1868967014249211\"}, \"error\": null, \"log_id\": \"log_-4VLSzSlzxyT\", \"result_type\": \"completed\"}",
    "tries": 0,
-   "time": "2026-12-24T15:04+05:30"
+   "time": "2026-12-24T15:04+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "v51-mains-pm-fa": {
    "status": "done",
