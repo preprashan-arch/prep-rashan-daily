@@ -6238,9 +6238,9 @@
     "result": "FAIL",
     "md5": "c824fe63143ed058f47b76fef6ca23de",
     "why": [
-     "T3 highlights vs voice off by up to 2.3s inside the clip"
+     "T3 highlights vs voice off by up to 3.2s inside the clip"
     ],
-    "checked": "2026-12-24T09:57+05:30"
+    "checked": "2026-12-24T11:06+05:30"
    }
   },
   {
@@ -6429,9 +6429,9 @@
     "result": "FAIL",
     "md5": "c824fe63143ed058f47b76fef6ca23de",
     "why": [
-     "T3 highlights vs voice off by up to 2.3s inside the clip"
+     "T3 highlights vs voice off by up to 3.2s inside the clip"
     ],
-    "checked": "2026-12-24T09:57+05:30"
+    "checked": "2026-12-24T11:06+05:30"
    }
   },
   {
@@ -6661,9 +6661,9 @@
     "result": "FAIL",
     "md5": "f3d27e42ee625ce80f01cd049db2397d",
     "why": [
-     "T3 highlights vs voice off by up to 2.3s inside the clip"
+     "T3 highlights vs voice off by up to 3.2s inside the clip"
     ],
-    "checked": "2026-12-24T09:57+05:30"
+    "checked": "2026-12-24T11:06+05:30"
    }
   },
   {
