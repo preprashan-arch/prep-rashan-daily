@@ -823,7 +823,9 @@
    "url": "https://www.facebook.com/122107782309531280/posts/122119521711531280",
    "raw": "{\"data\": {\"id\": \"122119521687531280\", \"post_id\": \"1465479556641770_122119521711531280\"}, \"error\": null, \"log_id\": \"log_tXQj55cObSp_\", \"result_type\": \"completed\"}",
    "tries": 0,
-   "time": "2026-12-24T12:39+05:30"
+   "time": "2026-12-24T12:39+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa2412-in-3c": {
    "status": "done",
