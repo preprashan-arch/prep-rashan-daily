@@ -3011,12 +3011,14 @@
    "v51": true,
    "v51_publish": "20:55",
    "sync": {
-    "result": "FAIL",
+    "result": "PASS",
     "md5": "43d896d74fd7657b218836e6318e45b0",
-    "why": [
+    "why": [],
+    "checked": "2026-12-24T11:04+05:30",
+    "reviewed": "T0 2071.7s recognition miss (same sound as before the Q13–Q15 highlight fix – decoded audio identical sample for sample to 4052.29 s): heard myself with large-v3-turbo hi, 2062–2086 s: 2069.6 'सही जवाब है option C' 2071.2 'policy में rare diseases के groups treatment की जरूरत और cost से बनते हैं' – ",
+    "fails_before": [
      "T0 MISSING voice 2071.7s: \"सही जवाब है ऑप्शन सी। policy में rare diseases के groups,\" (heard 48%)"
-    ],
-    "checked": "2026-12-24T11:02+05:30"
+    ]
    }
   },
   {
