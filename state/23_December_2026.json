@@ -519,7 +519,9 @@
    "url": "https://www.facebook.com/122107782309531280/posts/122119504761531280",
    "raw": "{\"data\": {\"id\": \"122119504743531280\", \"post_id\": \"1465479556641770_122119504761531280\"}, \"error\": null, \"log_id\": \"log_a6ovc0jhZAp7\", \"result_type\": \"completed\"}",
    "tries": 0,
-   "time": "2026-12-24T10:18+05:30"
+   "time": "2026-12-24T10:18+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa2412-in-1c": {
    "status": "done",
