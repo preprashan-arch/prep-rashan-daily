@@ -1521,6 +1521,14 @@
    "time": "2026-12-24T20:11+05:30",
    "boost": "done",
    "yt_in_comment": false
+  },
+  "mains-pdf-24 December 2026": {
+   "platform": "telegram",
+   "status": "done",
+   "id": 3176,
+   "url": "https://t.me/Prep_Rashan/3176",
+   "tries": 0,
+   "time": "2026-12-24T20:15+05:30"
   }
  },
  "links": {
