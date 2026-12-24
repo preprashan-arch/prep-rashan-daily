@@ -1262,6 +1262,14 @@
    "url": "https://t.me/Prep_Rashan/3159",
    "tries": 0,
    "time": "2026-12-24T17:31+05:30"
+  },
+  "pa2412-fa-6c": {
+   "status": "done",
+   "id": "2222878738601644",
+   "url": "https://www.facebook.com/reel/2222878738601644/",
+   "raw": "{\"data\": {\"id\": \"2222878738601644\"}, \"error\": null, \"log_id\": \"log_AdGzbzkK2XXL\", \"result_type\": \"completed\"}",
+   "tries": 0,
+   "time": "2026-12-24T17:37+05:30"
   }
  },
  "links": {
