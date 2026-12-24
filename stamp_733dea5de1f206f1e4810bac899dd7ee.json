@@ -1,0 +1,14 @@
+{
+ "result": "FAIL",
+ "md5": "733dea5de1f206f1e4810bac899dd7ee",
+ "why": [
+  "C4 span 3 starts inside a sentence (1075.8s, in \"और देखना है कि कौन से statements उसे sup\")"
+ ],
+ "checked": "2026-12-24T09:30+05:30",
+ "checker": "simple",
+ "ids": [
+  "pa2412-fa-2a",
+  "pa2412-in-2a"
+ ],
+ "name": "pa2412-in-2a_B1.mp4"
+}
