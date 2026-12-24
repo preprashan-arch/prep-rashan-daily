@@ -713,5 +713,15 @@
   "YT_PPT": "https://youtu.be/G6fdJ7H-3uc",
   "YT_MCQ": "https://youtu.be/guSZcPGXI7c",
   "YT_EXP": "https://youtu.be/3P4vqu8paE0"
+ },
+ "swaps": {
+  "d2-yo-066": {
+   "md5": "43d896d74fd7657b218836e6318e45b0",
+   "live": "3P4vqu8paE0",
+   "live_url": "https://youtu.be/3P4vqu8paE0",
+   "why": "restaged 11:07 by BUILD #173 after the 09:31 upload",
+   "marked": "2026-12-24T11:44+05:30",
+   "status": "waiting"
+  }
  }
 }
