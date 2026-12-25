@@ -100,7 +100,9 @@
    "id": "1730278925325076",
    "url": "https://www.facebook.com/reel/1730278925325076/",
    "tries": 0,
-   "time": "2026-12-25T13:44+05:30"
+   "time": "2026-12-25T13:44+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa2512-in-1a": {
    "status": "done",
