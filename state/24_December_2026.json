@@ -109,7 +109,9 @@
    "id": "17997079701117743",
    "url": "https://www.instagram.com/reel/DhXUpLLyh0c/",
    "tries": 0,
-   "time": "2026-12-25T13:44+05:30"
+   "time": "2026-12-25T13:44+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "ci2512-yo-06": {
    "status": "done",
