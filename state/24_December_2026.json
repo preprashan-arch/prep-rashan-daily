@@ -10,7 +10,11 @@
    "thumb": "set",
    "lang": "hi",
    "processing": "succeeded",
-   "error": null
+   "error": null,
+   "playlist": "added",
+   "playlist_via": "own",
+   "captions": "added",
+   "captions_via": "own"
   },
   "d1-yo-067": {
    "status": "done",
@@ -22,7 +26,11 @@
    "thumb": "set",
    "lang": "hi",
    "processing": "succeeded",
-   "error": null
+   "error": null,
+   "playlist": "added",
+   "playlist_via": "own",
+   "captions": "added",
+   "captions_via": "own"
   },
   "pa2512-te-1q1": {
    "status": "done",
