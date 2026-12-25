@@ -1,0 +1,671 @@
+{
+ "edition": "24 December 2026",
+ "file": "24_December_2026",
+ "date": "25 December 2026",
+ "vote": {
+  "am": "Which question should we decode on YouTube tonight? Comment 1, 2, 3, 4 or 5 👇",
+  "pm": "Which one should we decode tonight at 8:15 PM? Vote 6, 7, 8, 9 or 10 in the comments 👇"
+ },
+ "items": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "topic": "anganwadi",
+   "case": false,
+   "q": "Malnutrition in India often passes from one generation to the next. Explain how this cycle works, and examine how linking nutrition with early childhood education can help to break it.",
+   "decode": {
+    "directive": "Explain the cycle, then examine the link with early education",
+    "demands": [
+     "1. How malnutrition passes between generations",
+     "2. How nutrition joined with early childhood education can break it"
+    ],
+    "limiters": "Social issues – poverty and developmental issues, women and children; India; hidden demand – the first years of life decide later learning and earning",
+    "skeleton": "Intro: what the cycle is → Body: (a) how the cycle works (b) how the link breaks it → Conclusion: human capital"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Malnutrition is intergenerational when an undernourished girl grows into an undernourished mother, whose child starts life at a disadvantage. It is a social problem as much as a health one."
+    ],
+    [
+     "How the cycle works",
+     "• An anaemic, underweight adolescent girl, often married early, enters pregnancy with poor reserves.\n• Her baby is more likely to be born underweight and to be stunted.\n• Stunting harms brain development, so the child learns less and later earns less.\n• Poverty, the low status of women and poor sanitation then repeat the pattern."
+    ],
+    [
+     "How nutrition with early education breaks it",
+     "• The first six years shape both body and brain; food without stimulation wastes the chance.\n• Mission Saksham Anganwadi and Poshan 2.0 serves young children, pregnant and lactating women and adolescent girls at one centre.\n• Poshan Bhi Padhai Bhi trains Anganwadi workers in early learning, while the Poshan Tracker follows each child's growth."
+    ],
+    [
+     "Conclusion",
+     "Treating the Anganwadi as a child's first school and first clinic builds human capital and serves SDGs 2, 3 and 4."
+    ]
+   ],
+   "check": [
+    "Both demands – the cycle explained, the link examined",
+    "Cause–effect chain from mother to child to adult",
+    "Evidence: the mission, its beneficiaries, Poshan Bhi Padhai Bhi, Poshan Tracker",
+    "Conclusion on human capital and the SDGs"
+   ],
+   "word_count": 168,
+   "narr": {
+    "q": "पहला question, GS paper एक से, दस marks का, एक सौ पचास words. Malnutrition in India often passes from one generation to the next. Explain how this cycle works, and examine how linking nutrition with early childhood education can help to break it.",
+    "decode": "इस question को decode करते हैं। Directives हैं explain और examine, यानी पहले cycle समझाना है, फिर जोड़ को परखना है। दो demands हैं, पहली, malnutrition एक पीढ़ी से दूसरी पीढ़ी में कैसे जाता है, और दूसरी, nutrition को early childhood education से जोड़ना इसे कैसे तोड़ सकता है। Hidden demand है कि ज़िंदगी के पहले साल, आगे की पढ़ाई और कमाई तय करते हैं।",
+    "a": [
+     "Introduction में कहिए कि malnutrition तब intergenerational होता है, जब एक कुपोषित लड़की बड़ी होकर कुपोषित माँ बनती है, और उसका बच्चा ज़िंदगी की शुरुआत ही कमज़ोरी से करता है। ये जितनी health की समस्या है, उतनी ही समाज की भी।",
+     "पहली sub heading, ये cycle कैसे चलता है। Anaemia वाली, कम वज़न की किशोरी, जिसकी अक्सर जल्दी शादी हो जाती है, कमज़ोर शरीर के साथ pregnancy में जाती है। उसके बच्चे के कम वज़न के साथ पैदा होने, और stunted रह जाने की आशंका ज़्यादा होती है। Stunting दिमाग़ के विकास को नुक़सान पहुँचाती है, इसलिए बच्चा कम सीखता है, और आगे चलकर कम कमाता है। फिर गरीबी, महिलाओं का कमज़ोर दर्जा और ख़राब sanitation, यही pattern दोहरा देते हैं।",
+     "दूसरी sub heading, nutrition और early education का जोड़ इसे कैसे तोड़ता है। ज़िंदगी के पहले छह साल, शरीर और दिमाग़, दोनों को गढ़ते हैं, और बिना stimulation के सिर्फ़ खाना देने से मौक़ा बेकार जाता है। Mission सक्षम आंगनवाड़ी और पोषण दो point शून्य, एक ही centre पर छोटे बच्चों, pregnant और lactating महिलाओं, और किशोरियों तक पहुँचता है। पोषण भी पढ़ाई भी, आंगनवाड़ी workers को early learning की training देता है, और पोषण Tracker हर बच्चे की growth पर नज़र रखता है।",
+     "Conclusion में कहिए कि आंगनवाड़ी को बच्चे का पहला school और पहला clinic मानना, human capital बनाता है, और SDG दो, तीन और चार को आगे बढ़ाता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी cycle की व्याख्या, और nutrition और early education के जोड़ की जाँच, आईं या नहीं, माँ से बच्चे, और बच्चे से बड़े होने तक, cause effect की कड़ी साफ़ है या नहीं, mission, उसके beneficiaries, पोषण भी पढ़ाई भी और पोषण Tracker, evidence के रूप में हैं या नहीं, और conclusion human capital और SDGs से जुड़ता है या नहीं।"
+   }
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "topic": "kenya",
+   "case": false,
+   "q": "What is a rift valley? Discuss the formation of the East African Rift system and its influence on the relief, lakes and drainage of the region.",
+   "decode": {
+    "directive": "Define, then discuss – formation first, influence next",
+    "demands": [
+     "1. What a rift valley is",
+     "2. How the East African Rift formed",
+     "3. Its influence on relief, lakes and drainage"
+    ],
+    "limiters": "Physical geography – geomorphology, plate tectonics; world geography; East Africa; hidden demand – one process explains the mountains, lakes and rivers together",
+    "skeleton": "Intro: definition → Body: (a) formation (b) relief (c) lakes and drainage → Conclusion: a continent slowly splitting"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "A rift valley is a long, narrow trough formed when the Earth's crust is pulled apart and a block sinks between parallel faults. The East African Rift, running from the Afar region of Ethiopia through Kenya and Tanzania towards Mozambique, is the best-known example on land."
+    ],
+    [
+     "Formation",
+     "• It lies on a divergent plate boundary: the African Plate is splitting into the Nubian Plate in the west and the Somali Plate in the east.\n• Hot material rising in the mantle domes and stretches the crust; tension produces normal faults, and the central block subsides as a graben.\n• The system has two arms – the Eastern or Gregory Rift through Ethiopia and Kenya, and the Western or Albertine Rift along Uganda, the Democratic Republic of the Congo and Tanzania."
+    ],
+    [
+     "Influence on relief",
+     "• Steep escarpments and high plateaus flank the valley floor.\n• Magma reaching the surface has built volcanoes such as Mount Kenya, at 5,199 m Africa's second-highest mountain, and Kilimanjaro.\n• Hot springs and geothermal fields, tapped by Kenya for electricity, mark the thin crust."
+    ],
+    [
+     "Influence on lakes and drainage",
+     "• Long, deep lakes such as Tanganyika and Albert fill the Western Rift, while the Eastern Rift holds shallower, often saline lakes such as Turkana, the largest permanent desert lake.\n• Lake Victoria, Africa's largest lake, occupies a shallow basin between the two arms and feeds the White Nile.\n• Uplifted shoulders act as water divides: the Tana flows east to the Indian Ocean, while the Mara drains west into Lake Victoria."
+    ],
+    [
+     "Conclusion",
+     "The rift shows a continent in the early stage of breaking apart, and its lakes, soils and geothermal heat shape livelihoods across East Africa."
+    ]
+   ],
+   "check": [
+    "All three demands – definition, formation, influence",
+    "Correct terms: divergent boundary, normal faults, graben, two arms",
+    "Examples placed correctly – Mount Kenya, Turkana, Victoria, Tana, Mara",
+    "A small labelled sketch of the two arms adds value"
+   ],
+   "word_count": 271,
+   "narr": {
+    "q": "दूसरा question, GS paper एक से, पंद्रह marks का, दो सौ पचास words. What is a rift valley? Discuss the formation of the East African Rift system and its influence on the relief, lakes and drainage of the region.",
+    "decode": "इस question को decode करते हैं। पहले definition देनी है, फिर directive है discuss, यानी formation और उसका असर, दोनों रखने हैं। तीन demands हैं, पहली, rift valley क्या है, दूसरी, East African Rift कैसे बनी, और तीसरी, relief, lakes और drainage पर उसका असर। Hidden demand है कि एक ही process, पहाड़ों, झीलों और नदियों, तीनों को समझाता है।",
+    "a": [
+     "Introduction में definition दीजिए। Rift valley एक लंबी, सँकरी घाटी है, जो तब बनती है, जब धरती की crust खिंचकर अलग होती है, और parallel faults के बीच का block नीचे धँस जाता है। East African Rift, जो Ethiopia के Afar region से, Kenya और Tanzania होते हुए Mozambique की ओर जाती है, ज़मीन पर इसका सबसे जाना माना उदाहरण है।",
+     "पहली sub heading, formation। ये एक divergent plate boundary पर है, यानी African Plate दो हिस्सों में बँट रही है, पश्चिम में Nubian Plate, और पूर्व में Somali Plate। Mantle में ऊपर उठता गरम पदार्थ, crust को उभारता और खींचता है, tension से normal faults बनते हैं, और बीच का block, graben के रूप में नीचे बैठ जाता है। इस system की दो arms हैं, Eastern यानी Gregory Rift, जो Ethiopia और Kenya से गुज़रती है, और Western यानी Albertine Rift, जो Uganda, Democratic Republic of the Congo और Tanzania के साथ साथ चलती है।",
+     "दूसरी sub heading, relief पर असर। घाटी के तल के दोनों ओर, खड़ी escarpments और ऊँचे plateaus हैं। सतह तक पहुँचे magma ने volcanoes बनाए हैं, जैसे Mount Kenya, जो पाँच हज़ार एक सौ निन्यानवे metre के साथ Africa का दूसरा सबसे ऊँचा पहाड़ है, और Kilimanjaro। और hot springs और geothermal fields, जिनसे Kenya बिजली बनाता है, पतली crust की निशानी हैं।",
+     "तीसरी sub heading, lakes और drainage पर असर। Western Rift में Tanganyika और Albert जैसी लंबी, गहरी झीलें हैं, जबकि Eastern Rift में कम गहरी, अक्सर खारी झीलें हैं, जैसे Turkana, जो सबसे बड़ी permanent desert lake है। Lake Victoria, Africa की सबसे बड़ी झील, दोनों arms के बीच के उथले basin में है, और White Nile को पानी देती है। उठे हुए किनारे water divide का काम करते हैं, Tana नदी पूर्व में Indian Ocean की ओर बहती है, जबकि Mara नदी पश्चिम में Lake Victoria में गिरती है।",
+     "Conclusion में कहिए कि ये rift, टूटने के शुरुआती दौर से गुज़रते एक continent को दिखाती है, और इसकी झीलें, मिट्टी और geothermal गर्मी, पूरे East Africa के रोज़गार को आकार देती हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands, यानी definition, formation और असर, आईं या नहीं, divergent boundary, normal faults, graben और दो arms जैसे terms सही हैं या नहीं, Mount Kenya, Turkana, Victoria, Tana और Mara जैसे examples सही जगह रखे हैं या नहीं, और दोनों arms का एक छोटा labelled sketch बना है या नहीं, जो value जोड़ता है।"
+   }
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "digigov",
+   "case": false,
+   "q": "\"Digital delivery of welfare reduces leakages, but it can also shut out the very people it is meant to serve.\" In the light of this statement, examine the gains and limits of digital governance in India, and suggest measures to make it inclusive.",
+   "decode": {
+    "directive": "Examine the statement – gains and limits with evidence, then suggest measures",
+    "demands": [
+     "1. Gains of digital governance",
+     "2. Its limits – exclusion and other risks",
+     "3. Measures to make it inclusive"
+    ],
+    "limiters": "e-governance – applications, potential and limitations; welfare delivery; India; hidden demand – judge success by access and dignity, not by transaction counts",
+    "skeleton": "Intro: digital public infrastructure → Body: (a) gains (b) limits (c) measures → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Digital governance means using information technology in administration and service delivery. India has built it on shared digital public infrastructure for identity, payments and data, such as Aadhaar and UPI."
+    ],
+    [
+     "Gains",
+     "• Direct Benefit Transfer through the JAM trinity – Jan Dhan, Aadhaar and mobile – sends money straight to beneficiaries and removes duplicate names.\n• The Public Financial Management System tracks spending in real time and cuts idle funds.\n• Inclusion has widened: adults with a financial account rose from 35% to 89%, and women from 27% to 89%.\n• Common Service Centres grew from 84,000 in 2014 to over 5 lakh in 2026, and the average time to resolve a grievance fell from 157 days to 13 days by 2024."
+    ],
+    [
+     "Limits",
+     "• Digital divide: unequal access to smartphones, connectivity and digital literacy.\n• Exclusion errors: a failed biometric match or a wrong record can deny food or a pension to an eligible person.\n• Privacy and security: large databases invite breaches and misuse.\n• Opaque algorithms may repeat social bias, and counts of transactions say little about the quality of service."
+    ],
+    [
+     "Measures to make it inclusive",
+     "• Offline and alternative authentication, so that no technical failure denies an entitlement.\n• Assisted access through Common Service Centres, BharatNet connectivity and BHASHINI for Indian languages.\n• Privacy by design under the Digital Personal Data Protection Act, 2023, with data minimisation and consent.\n• Social audits, independent evaluation of outcomes and training of officials."
+    ],
+    [
+     "Conclusion",
+     "Technology should remain a means; digital governance succeeds when the last person receives her due with dignity – the real test of a Viksit Bharat."
+    ]
+   ],
+   "check": [
+    "The statement examined – gains and limits both shown",
+    "Evidence: DBT, JAM, PFMS, 35% to 89%, 157 days to 13 days",
+    "Specific measures – offline authentication, assisted access, privacy by design",
+    "Balanced conclusion on dignity and access"
+   ],
+   "word_count": 255,
+   "narr": {
+    "q": "तीसरा question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. \"Digital delivery of welfare reduces leakages, but it can also shut out the very people it is meant to serve.\" In the light of this statement, examine the gains and limits of digital governance in India, and suggest measures to make it inclusive.",
+    "decode": "इस question को decode करते हैं। ये statement वाला question है, directive है examine, यानी कथन को evidence से परखना है, और फिर measures सुझाने हैं। तीन demands हैं, पहली, digital governance के gains, दूसरी, उसकी limits, यानी exclusion और दूसरे ख़तरे, और तीसरी, इसे inclusive बनाने के उपाय। Hidden demand है कि सफलता को पहुँच और सम्मान से नापिए, transactions की गिनती से नहीं।",
+    "a": [
+     "Introduction में कहिए कि digital governance का मतलब है, administration और service delivery में information technology का इस्तेमाल। India ने इसे identity, payments और data के साझा digital public infrastructure पर खड़ा किया है, जैसे आधार और UPI।",
+     "पहली sub heading, gains। JAM trinity, यानी जन धन, आधार और mobile, के ज़रिए Direct Benefit Transfer, पैसा सीधे beneficiaries तक पहुँचाता है, और duplicate नाम हटाता है। Public Financial Management System, ख़र्च को real time में track करता है, और बेकार पड़े funds घटाता है। Inclusion बढ़ा है, financial account वाले adults पैंतीस percent से बढ़कर नवासी percent हुए, और महिलाएँ सत्ताईस percent से नवासी percent। Common Service Centres, दो हज़ार चौदह के चौरासी हज़ार से बढ़कर, दो हज़ार छब्बीस में पाँच लाख से ज़्यादा हो गए, और शिकायत निपटाने का औसत समय, एक सौ सत्तावन दिन से घटकर, दो हज़ार चौबीस तक तेरह दिन रह गया।",
+     "दूसरी sub heading, limits। Digital divide, यानी smartphones, connectivity और digital literacy तक सबकी बराबर पहुँच नहीं है। Exclusion errors, यानी biometric match fail होने या ग़लत record की वजह से, किसी eligible व्यक्ति को राशन या pension से वंचित होना पड़ सकता है। Privacy और security, यानी बड़े databases में सेंध और दुरुपयोग का ख़तरा रहता है। और अपारदर्शी algorithms, समाज का bias दोहरा सकते हैं, और transactions की गिनती, service की quality के बारे में बहुत कम बताती है।",
+     "तीसरी sub heading, इसे inclusive बनाने के measures। Offline और alternative authentication, ताकि कोई technical failure किसी का हक़ न छीने। Common Service Centres के ज़रिए assisted access, भारतनेट की connectivity, और Indian languages के लिए भाषिणी। Digital Personal Data Protection Act, दो हज़ार तेईस के तहत privacy by design, जिसमें data minimisation और consent हो। और social audits, outcomes का स्वतंत्र evaluation, और अधिकारियों की training।",
+     "Conclusion में कहिए कि technology एक साधन ही रहनी चाहिए, digital governance तब सफल है, जब आख़िरी व्यक्ति को उसका हक़ सम्मान के साथ मिले, और यही विकसित भारत की असली कसौटी है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Statement परखा गया या नहीं, यानी gains और limits दोनों दिखे या नहीं, DBT, JAM, PFMS, पैंतीस से नवासी percent, और एक सौ सत्तावन से तेरह दिन, evidence के रूप में हैं या नहीं, offline authentication, assisted access और privacy by design जैसे measures specific हैं या नहीं, और conclusion सम्मान और पहुँच पर संतुलित है या नहीं।"
+   }
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "allied",
+   "case": false,
+   "q": "Allied and healthcare professionals in India lacked a common statutory identity until 2021. Examine the significance of bringing them under a national regulatory framework, and the challenges in moving existing practitioners into it.",
+   "decode": {
+    "directive": "Examine – significance, then challenges",
+    "demands": [
+     "1. Significance of a national regulatory framework",
+     "2. Challenges in bringing in existing practitioners"
+    ],
+    "limiters": "Health and human resources; statutory regulatory bodies; India; hidden demand – a register must lead to jobs, mobility and better care",
+    "skeleton": "Intro: the 2021 Act → Body: (a) significance (b) challenges of transition → Conclusion: fair transition"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The National Commission for Allied and Healthcare Professions Act, 2021, in force since 25 May 2021, covers 56 professional titles in 10 categories through a National Commission and State councils."
+    ],
+    [
+     "Significance",
+     "• Uniform standards of education and registration protect patients from unqualified practice.\n• Central and State registers allow the workforce to be mapped and planned.\n• A recognised identity supports mobility across States and careers for laboratory, imaging and therapy staff.\n• It advances the State's duty to improve public health under Article 47."
+    ],
+    [
+     "Challenges of transition",
+     "• Many practitioners trained under older, varied arrangements; uniform rules may shut out experienced hands.\n• The draft provisional registration rules of 2026, framed under Section 38, must give credit for prior learning.\n• Bridge courses and competency tests need accessible centres.\n• State councils differ widely in capacity."
+    ],
+    [
+     "Conclusion",
+     "A fair transition and capable State councils can turn registration into better jobs and better care."
+    ]
+   ],
+   "check": [
+    "Both demands – significance and challenges",
+    "Evidence: the 2021 Act, 56 titles in 10 categories, Article 47, Section 38",
+    "Analysis – patient safety against fairness to experienced practitioners",
+    "Conclusion that looks beyond registration"
+   ],
+   "word_count": 147,
+   "narr": {
+    "q": "चौथा question, GS paper दो से, दस marks का, एक सौ पचास words. Allied and healthcare professionals in India lacked a common statutory identity until 2021. Examine the significance of bringing them under a national regulatory framework, and the challenges in moving existing practitioners into it.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी पहले significance, फिर challenges। दो demands हैं, पहली, national regulatory framework की significance, और दूसरी, मौजूदा practitioners को उसमें लाने की challenges। Hidden demand है कि register का नतीजा, नौकरी, mobility और बेहतर इलाज होना चाहिए।",
+    "a": [
+     "Introduction में कहिए कि National Commission for Allied and Healthcare Professions Act, दो हज़ार इक्कीस, पच्चीस May दो हज़ार इक्कीस से लागू है, और एक National Commission और State councils के ज़रिए, दस categories के छप्पन professional titles को cover करता है।",
+     "पहली sub heading, significance। Education और registration के एक जैसे standards, मरीज़ों को unqualified practice से बचाते हैं। Central और State registers से, workforce की mapping और planning हो पाती है। एक मान्य पहचान, States के बीच mobility, और laboratory, imaging और therapy staff के careers को सहारा देती है। और ये Article सैंतालीस के तहत, public health सुधारने के State के कर्तव्य को आगे बढ़ाता है।",
+     "दूसरी sub heading, transition की challenges। कई practitioners ने पुरानी, अलग अलग व्यवस्थाओं में training ली, इसलिए एक जैसे नियम, अनुभवी लोगों को बाहर कर सकते हैं। Section अड़तीस के तहत बने, दो हज़ार छब्बीस के draft provisional registration नियमों को, पहले की सीख का credit देना होगा। Bridge courses और competency tests के लिए, पहुँच में आने वाले centres चाहिए। और State councils की क्षमता में बड़ा अंतर है।",
+     "Conclusion में कहिए कि निष्पक्ष transition और सक्षम State councils, registration को बेहतर नौकरियों और बेहतर इलाज में बदल सकते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी significance और challenges, आईं या नहीं, दो हज़ार इक्कीस का Act, दस categories के छप्पन titles, Article सैंतालीस और Section अड़तीस, evidence के रूप में हैं या नहीं, मरीज़ों की सुरक्षा, और अनुभवी practitioners के साथ निष्पक्षता, दोनों का analysis है या नहीं, और conclusion registration से आगे देखता है या नहीं।"
+   }
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "corplaw",
+   "case": false,
+   "q": "Parliament increasingly lays down the broad policy in a law and leaves the details to rules framed by the executive. Examine the concerns that such delegated legislation raises, and suggest safeguards.",
+   "decode": {
+    "directive": "Examine the concerns, then suggest safeguards",
+    "demands": [
+     "1. Concerns raised by delegated legislation",
+     "2. Safeguards"
+    ],
+    "limiters": "Parliament – functioning and powers; separation of powers; India; hidden demand – delegation is necessary, so the real issue is its limits",
+    "skeleton": "Intro: meaning and need → Body: (a) concerns, with a current example (b) safeguards → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Delegated legislation is rule-making by the executive under powers given by a parent Act. It is needed because Parliament lacks the time and technical detail for every matter."
+    ],
+    [
+     "Concerns",
+     "• Excessive delegation: essential policy must stay with the legislature, as the Supreme Court held in the Delhi Laws Act case (1951).\n• Weak scrutiny: rules are laid before Parliament but seldom debated.\n• Uncertainty: policy can change without a vote.\n• Example: the Corporate Laws (Amendment) Bill, 2026 lets the Centre exempt whole classes of companies from corporate social responsibility duties without stating when."
+    ],
+    [
+     "Safeguards",
+     "• The parent Act should state the policy, the limits and the circumstances for using the power.\n• Stronger Committees on Subordinate Legislation, with time-bound review of rules.\n• Prior publication of draft rules for public comment.\n• Judicial review where rules go beyond the Act."
+    ],
+    [
+     "Conclusion",
+     "Delegation should fill in details, not decide policy; clear limits keep the executive answerable to Parliament."
+    ]
+   ],
+   "check": [
+    "Both demands – concerns and safeguards",
+    "Evidence: Delhi Laws Act case (1951), Committee on Subordinate Legislation, a current Bill",
+    "Balance – delegation accepted as necessary, its limits questioned",
+    "Conclusion on accountability to Parliament"
+   ],
+   "word_count": 151,
+   "narr": {
+    "q": "पाँचवाँ question, GS paper दो से, दस marks का, एक सौ पचास words. Parliament increasingly lays down the broad policy in a law and leaves the details to rules framed by the executive. Examine the concerns that such delegated legislation raises, and suggest safeguards.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी concerns को परखना है, और फिर safeguards सुझाने हैं। दो demands हैं, पहली, delegated legislation से उठने वाली चिंताएँ, और दूसरी, safeguards। Hidden demand है कि delegation ज़रूरी है, इसलिए असली सवाल उसकी सीमाओं का है।",
+    "a": [
+     "Introduction में कहिए कि delegated legislation का मतलब है, parent Act से मिली शक्ति के तहत, executive का नियम बनाना। इसकी ज़रूरत इसलिए है, कि Parliament के पास हर विषय के लिए न समय होता है, न technical detail।",
+     "पहली sub heading, concerns। Excessive delegation, यानी ज़रूरी policy legislature के पास ही रहनी चाहिए, जैसा Supreme Court ने Delhi Laws Act case, उन्नीस सौ इक्यावन में कहा। कमज़ोर scrutiny, यानी rules Parliament के सामने रखे तो जाते हैं, पर उन पर बहस कम ही होती है। अनिश्चितता, यानी बिना vote के policy बदल सकती है। और एक उदाहरण, Corporate Laws Amendment Bill, दो हज़ार छब्बीस, Centre को ये शक्ति देता है, कि वो companies की पूरी classes को, corporate social responsibility के दायित्व से छूट दे दे, पर ये नहीं बताता कि कब।",
+     "दूसरी sub heading, safeguards। Parent Act में ही policy, सीमाएँ, और शक्ति के इस्तेमाल की परिस्थितियाँ लिखी हों। Committees on Subordinate Legislation मज़बूत हों, और rules की समय सीमा में review हो। Draft rules पहले publish हों, ताकि जनता राय दे सके। और जहाँ rules Act से आगे निकल जाएँ, वहाँ judicial review हो।",
+     "Conclusion में कहिए कि delegation का काम details भरना है, policy तय करना नहीं, और साफ़ सीमाएँ, executive को Parliament के प्रति जवाबदेह बनाए रखती हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी concerns और safeguards, आईं या नहीं, Delhi Laws Act case, उन्नीस सौ इक्यावन, Committee on Subordinate Legislation और एक मौजूदा Bill, evidence के रूप में हैं या नहीं, संतुलन है या नहीं, यानी delegation को ज़रूरी मानकर उसकी सीमाओं पर सवाल, और conclusion Parliament के प्रति जवाबदेही से जुड़ता है या नहीं।"
+   }
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "budget",
+   "case": false,
+   "q": "With a fiscal deficit of 4.3% of GDP budgeted for 2026–27, the Centre aims to bring its debt down to about 50% of GDP by 2030–31. Examine the challenges to this path of fiscal consolidation, and suggest how it can be followed without hurting growth.",
+   "decode": {
+    "directive": "Examine the challenges, then suggest a growth-friendly path",
+    "demands": [
+     "1. Challenges to fiscal consolidation",
+     "2. How to consolidate without hurting growth"
+    ],
+    "limiters": "Government budgeting; mobilisation of resources; India; the 2030–31 debt target; hidden demand – the quality of spending matters as much as the size of the deficit",
+    "skeleton": "Intro: meaning and targets → Body: (a) why it matters (b) challenges (c) growth-friendly path → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Fiscal consolidation means steadily lowering the fiscal deficit and public debt by raising revenue and rationalising spending. The Fiscal Responsibility and Budget Management Act, 2003 gives it a legal base; central debt is estimated at 55.3% of GDP in 2026–27."
+    ],
+    [
+     "Why it matters",
+     "• Lower borrowing leaves more credit for private investment and reduces interest payments.\n• It builds room to respond to shocks and avoids passing today's bills to future generations."
+    ],
+    [
+     "Challenges",
+     "• Weak tax buoyancy: about 0.5 in the first half of 2026–27; in seven months GST grew only 2.7% and Union excise fell 21.1%, though corporate tax rose 17.7%.\n• Committed spending on interest, salaries, pensions and subsidies is hard to cut.\n• El Niño and high crude oil prices may push up food and fertiliser subsidies.\n• The new GDP series with base year 2022–23 puts nominal GDP for 2025–26 at ₹345.4 lakh crore instead of ₹357.1 lakh crore, so deficit and debt ratios look higher.\n• The deficit stays above the Act's 3% benchmark."
+    ],
+    [
+     "A growth-friendly path",
+     "• Protect capital expenditure, which crowds in private investment; trim wasteful revenue spending instead.\n• Raise buoyancy by widening the tax base, using technology for compliance and pruning exemptions.\n• Target subsidies better through Direct Benefit Transfer.\n• Improve project execution so that each rupee invested yields more output.\n• Set up an independent Fiscal Council, as the N. K. Singh Committee recommended, and publish a clear medium-term path."
+    ],
+    [
+     "Conclusion",
+     "Gradual, revenue-led consolidation that guards public investment can deliver both stability and growth."
+    ]
+   ],
+   "check": [
+    "Both demands – challenges and a growth-friendly path",
+    "Evidence: 4.3%, 55.3%, buoyancy 0.5, GST 2.7%, base-year effect, FRBM 3%",
+    "Analysis – why capital spending is protected while revenue spending is trimmed",
+    "Specific measures – Fiscal Council, tax base, DBT"
+   ],
+   "word_count": 253,
+   "narr": {
+    "q": "छठा question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. With a fiscal deficit of 4.3% of GDP budgeted for 2026–27, the Centre aims to bring its debt down to about 50% of GDP by 2030–31. Examine the challenges to this path of fiscal consolidation, and suggest how it can be followed without hurting growth.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी challenges को evidence से परखना है, और फिर growth को बचाने वाला रास्ता सुझाना है। दो demands हैं, पहली, fiscal consolidation की challenges, और दूसरी, growth को नुक़सान पहुँचाए बिना consolidation कैसे हो। Hidden demand है कि ख़र्च की quality उतनी ही मायने रखती है, जितना deficit का size।",
+    "a": [
+     "Introduction में कहिए कि fiscal consolidation का मतलब है, revenue बढ़ाकर और ख़र्च को तर्कसंगत बनाकर, fiscal deficit और public debt को लगातार घटाना। Fiscal Responsibility and Budget Management Act, दो हज़ार तीन इसका क़ानूनी आधार है, और दो हज़ार छब्बीस सत्ताईस में Centre का debt, GDP का पचपन point तीन percent रहने का अनुमान है।",
+     "पहली sub heading, ये क्यों ज़रूरी है। कम उधारी से private investment के लिए ज़्यादा credit बचता है, और interest payments घटते हैं। इससे झटकों का सामना करने की गुंजाइश बनती है, और आज के bills आने वाली पीढ़ियों पर नहीं पड़ते।",
+     "दूसरी sub heading, challenges। कमज़ोर tax buoyancy, जो दो हज़ार छब्बीस सत्ताईस की पहली छमाही में लगभग शून्य point पाँच रही, और सात महीनों में GST सिर्फ़ दो point सात percent बढ़ा, Union excise इक्कीस point एक percent गिरा, हालाँकि corporate tax सत्रह point सात percent बढ़ा। Interest, salaries, pensions और subsidies जैसा committed ख़र्च काटना मुश्किल है। El Niño और महँगा crude oil, food और fertiliser subsidies बढ़ा सकते हैं। दो हज़ार बाईस तेईस base year वाली नई GDP series, दो हज़ार पच्चीस छब्बीस की nominal GDP को, तीन सौ सत्तावन point एक लाख करोड़ रुपये की जगह, तीन सौ पैंतालीस point चार लाख करोड़ रुपये बताती है, इसलिए deficit और debt के ratios ज़्यादा दिखते हैं। और deficit, Act के तीन percent वाले benchmark से ऊपर ही है।",
+     "तीसरी sub heading, growth को बचाने वाला रास्ता। Capital expenditure को सुरक्षित रखिए, जो private investment को खींचता है, और उसकी जगह फ़िज़ूल revenue ख़र्च छाँटिए। Tax base बढ़ाकर, compliance के लिए technology लगाकर, और exemptions छाँटकर, buoyancy बढ़ाइए। Direct Benefit Transfer से subsidies को बेहतर target कीजिए। Projects का execution सुधारिए, ताकि निवेश का हर रुपया ज़्यादा output दे। और एक स्वतंत्र Fiscal Council बनाइए, जैसा एन के सिंह Committee ने सुझाया था, और साफ़ medium term रास्ता publish कीजिए।",
+     "Conclusion में कहिए कि धीरे धीरे, revenue के सहारे होने वाला consolidation, जो public investment को बचाए रखे, stability और growth, दोनों दे सकता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी challenges, और growth को बचाने वाला रास्ता, आईं या नहीं, चार point तीन percent, पचपन point तीन percent, buoyancy शून्य point पाँच, GST दो point सात percent, base year का असर, और FRBM का तीन percent, evidence के रूप में हैं या नहीं, ये analysis है या नहीं, कि capital ख़र्च क्यों बचाया जाए और revenue ख़र्च क्यों छाँटा जाए, और Fiscal Council, tax base और DBT जैसे measures specific हैं या नहीं।"
+   }
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "spmepci",
+   "case": false,
+   "q": "The Scheme to Promote Manufacturing of Electric Passenger Cars in India drew no applications, while the Production Linked Incentive scheme for automobiles attracted large investments. Analyse the reasons for this contrast, and suggest measures to make India a hub for making electric vehicles.",
+   "decode": {
+    "directive": "Analyse the contrast – reasons with evidence – then suggest measures",
+    "demands": [
+     "1. What the two schemes offer and how they fared",
+     "2. Reasons for the contrast",
+     "3. Measures for an EV manufacturing hub"
+    ],
+    "limiters": "Industrial policy and its effects on industrial growth; investment models; India; electric mobility; hidden demand – incentive design must match what investors can actually commit",
+    "skeleton": "Intro: the two schemes → Body: (a) design and results (b) reasons (c) measures → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "India uses two different tools for its automobile transition. The Scheme to Promote Manufacturing of Electric Passenger Cars in India, notified in March 2024, received no application in its 2025 window, while the Production Linked Incentive (PLI) scheme of 2021 has drawn ₹52,806 crore of investment."
+    ],
+    [
+     "Design and results",
+     "• The electric car scheme: a 15% customs duty on up to 8,000 imported cars a year for five years, in return for investing at least ₹4,150 crore within three years and reaching 25% domestic value addition by year three and 50% by year five.\n• PLI-Auto: incentives of 13–18% on sales of advanced automotive technology products with at least 50% domestic value addition; outlay ₹25,938 crore; 77,755 jobs reported."
+    ],
+    [
+     "Reasons for the contrast",
+     "• A high entry bar: a large fixed investment must be committed before demand for premium electric cars is proven.\n• A narrow benefit: a duty cut on costly imports, valued at 35,000 US dollars or more, while PLI rewards actual sales.\n• Strict localisation deadlines are hard to meet while battery cells and many components are still imported.\n• Tariff uncertainty weakens the offer.\n• PLI built on existing domestic firms and supply chains; the electric car scheme depended on new global entrants."
+    ],
+    [
+     "Measures",
+     "• Review the scheme with industry: phased investment and realistic localisation milestones.\n• Build the battery and component ecosystem, with secure supplies of critical minerals.\n• Expand charging infrastructure and keep demand support stable.\n• Offer a predictable long-term tariff path."
+    ],
+    [
+     "Conclusion",
+     "Incentives work when they reward production at home and fit investors' risks; a calibrated transition can serve decarbonisation, energy security and jobs together."
+    ]
+   ],
+   "check": [
+    "All three demands – the schemes, reasons for the contrast, measures",
+    "Evidence: ₹4,150 crore, 25% and 50% value addition, 15% duty, ₹52,806 crore, 13–18%",
+    "Analysis of incentive design, not a list of features",
+    "Practical measures and a balanced conclusion"
+   ],
+   "word_count": 264,
+   "narr": {
+    "q": "सातवाँ question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. The Scheme to Promote Manufacturing of Electric Passenger Cars in India drew no applications, while the Production Linked Incentive scheme for automobiles attracted large investments. Analyse the reasons for this contrast, and suggest measures to make India a hub for making electric vehicles.",
+    "decode": "इस question को decode करते हैं। Directive है analyse, यानी दोनों schemes के नतीजों का फ़र्क़, कारणों और evidence के साथ तोड़कर दिखाना है, और फिर measures सुझाने हैं। तीन demands हैं, पहली, दोनों schemes क्या देती हैं और उनका क्या हुआ, दूसरी, फ़र्क़ के कारण, और तीसरी, EV manufacturing hub बनने के उपाय। Hidden demand है कि incentive का design, उससे मेल खाए, जो investors सच में commit कर सकते हैं।",
+    "a": [
+     "Introduction में कहिए कि India अपने automobile transition के लिए दो अलग tools इस्तेमाल करता है। Scheme to Promote Manufacturing of Electric Passenger Cars in India, जो March दो हज़ार चौबीस में notify हुई, उसे दो हज़ार पच्चीस की window में एक भी application नहीं मिला, जबकि दो हज़ार इक्कीस की Production Linked Incentive, यानी PLI scheme ने, बावन हज़ार आठ सौ छह करोड़ रुपये का investment खींचा है।",
+     "पहली sub heading, design और results। Electric car scheme में, पाँच साल तक, हर साल आठ हज़ार तक imported cars पर पंद्रह percent customs duty लगती है, बदले में तीन साल के अंदर कम से कम चार हज़ार एक सौ पचास करोड़ रुपये का investment करना होता है, और domestic value addition, तीसरे साल तक पच्चीस percent, और पाँचवें साल तक पचास percent पहुँचाना होता है। PLI Auto में, advanced automotive technology products की sales पर, तेरह से अठारह percent incentive मिलता है, शर्त है कम से कम पचास percent domestic value addition, outlay पच्चीस हज़ार नौ सौ अड़तीस करोड़ रुपये है, और सतहत्तर हज़ार सात सौ पचपन jobs report हुए हैं।",
+     "दूसरी sub heading, फ़र्क़ के reasons। Entry की शर्त ऊँची है, यानी premium electric cars की demand साबित होने से पहले ही, बड़ा fixed investment commit करना पड़ता है। फ़ायदा सँकरा है, यानी महँगी imports पर duty में कटौती, जिनकी क़ीमत पैंतीस हज़ार US dollar या उससे ज़्यादा हो, जबकि PLI असल sales को reward करती है। Localisation की सख़्त deadlines पूरी करना तब मुश्किल है, जब battery cells और कई components अभी import होते हैं। Tariff की अनिश्चितता, offer को कमज़ोर करती है। और PLI, मौजूदा domestic firms और supply chains पर खड़ी हुई, जबकि electric car scheme, नए global entrants पर निर्भर थी।",
+     "तीसरी sub heading, measures। Industry के साथ scheme की review कीजिए, यानी चरणों में investment, और realistic localisation milestones। Battery और components का ecosystem बनाइए, critical minerals की सुरक्षित supply के साथ। Charging infrastructure बढ़ाइए, और demand support को स्थिर रखिए। और लंबे समय का, पहले से अंदाज़ा लगाने लायक़ tariff रास्ता दीजिए।",
+     "Conclusion में कहिए कि incentives तब काम करते हैं, जब वो देश में production को reward करें, और investors के risk से मेल खाएँ, और एक calibrated transition, decarbonisation, energy security और jobs, तीनों को साथ साध सकता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands, यानी दोनों schemes, फ़र्क़ के कारण, और measures, आईं या नहीं, चार हज़ार एक सौ पचास करोड़ रुपये, पच्चीस और पचास percent value addition, पंद्रह percent duty, बावन हज़ार आठ सौ छह करोड़ रुपये, और तेरह से अठारह percent, evidence के रूप में हैं या नहीं, features की list नहीं, बल्कि incentive design का analysis है या नहीं, और measures practical, और conclusion संतुलित है या नहीं।"
+   }
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "olive",
+   "case": false,
+   "q": "Olive Ridley turtles nest in very large numbers on the Odisha coast, yet the species remains vulnerable. Examine the threats it faces, and evaluate the measures taken for its conservation.",
+   "decode": {
+    "directive": "Examine the threats, then evaluate the measures",
+    "demands": [
+     "1. Threats to the species",
+     "2. How well the conservation measures work"
+    ],
+    "limiters": "Conservation; biodiversity; India's east coast; hidden demand – a migratory species needs protection at sea and across borders, not only on the beach",
+    "skeleton": "Intro: species and status → Body: (a) threats (b) measures and their limits → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The Olive Ridley is known for arribada, the synchronised mass nesting seen at Gahirmatha, Rushikulya and the Devi river mouth in Odisha. It is Vulnerable on the IUCN Red List and listed in Schedule I of the Wildlife (Protection) Act, 1972."
+    ],
+    [
+     "Threats",
+     "• Accidental capture in trawl and gill nets, the biggest killer.\n• Artificial lighting and coastal construction, which misguide hatchlings and shrink beaches.\n• Marine pollution, egg harvesting and beach erosion.\n• Climate change, which alters sand temperature and so the ratio of male to female hatchlings."
+    ],
+    [
+     "Measures and their limits",
+     "• Gahirmatha Marine Wildlife Sanctuary (1997) and seasonal fishing bans protect nesting waters.\n• Operation Olivia of the Indian Coast Guard patrols the coast in the breeding season.\n• Turtle Excluder Devices let trapped turtles escape, but their use by trawlers remains patchy.\n• Satellite tagging traced one turtle's journey of nearly 7,000 km to Sri Lankan waters and back, showing the need for cross-border protection."
+    ],
+    [
+     "Conclusion",
+     "Protecting migratory corridors together with fishing communities, and not beaches alone, will secure the species."
+    ]
+   ],
+   "check": [
+    "Both demands – threats, and measures weighed for results",
+    "Evidence: Vulnerable, Schedule I, Gahirmatha (1997), Operation Olivia, 7,000 km",
+    "Evaluation – what works and where gaps remain",
+    "Conclusion that links conservation with fishing communities"
+   ],
+   "word_count": 168,
+   "narr": {
+    "q": "आठवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. Olive Ridley turtles nest in very large numbers on the Odisha coast, yet the species remains vulnerable. Examine the threats it faces, and evaluate the measures taken for its conservation.",
+    "decode": "इस question को decode करते हैं। Directives हैं examine और evaluate, यानी पहले threats को परखना है, फिर measures को तौलना है, कि वो कितने कारगर हैं। दो demands हैं, पहली, species के सामने ख़तरे, और दूसरी, conservation के measures कितने सफल हैं। Hidden demand है कि migratory species को समुद्र में, और सीमाओं के पार भी सुरक्षा चाहिए, सिर्फ़ beach पर नहीं।",
+    "a": [
+     "Introduction में कहिए कि Olive Ridley कछुआ, arribada के लिए जाना जाता है, यानी एक साथ बड़ी संख्या में अंडे देने आना, जो ओडिशा में गहिरमाथा, रुशिकुल्या और देवी नदी के मुहाने पर दिखता है। ये IUCN Red List में Vulnerable है, और Wildlife Protection Act, उन्नीस सौ बहत्तर की Schedule एक में है।",
+     "पहली sub heading, threats। Trawl और gill nets में ग़लती से फँसना, जो सबसे बड़ा ख़तरा है। Artificial lighting और तट पर construction, जो अंडों से निकले बच्चों को भटकाते हैं, और beaches घटाते हैं। Marine pollution, egg harvesting और beach का कटाव। और climate change, जो रेत का temperature बदलता है, और इसी से नर और मादा बच्चों का ratio बदल जाता है।",
+     "दूसरी sub heading, measures और उनकी सीमाएँ। गहिरमाथा Marine Wildlife Sanctuary, जो उन्नीस सौ सत्तानवे में बनी, और मौसमी fishing bans, nesting वाले पानी को बचाते हैं। Indian Coast Guard का Operation Olivia, breeding season में तट पर patrolling करता है। Turtle Excluder Devices, जाल में फँसे कछुओं को निकलने देते हैं, पर trawlers में इनका इस्तेमाल अब भी अधूरा है। और satellite tagging ने एक कछुए का, Sri Lanka के पानी तक और वापस, लगभग सात हज़ार kilometre का सफ़र दर्ज किया, जो दिखाता है कि सीमाओं के पार भी सुरक्षा चाहिए।",
+     "Conclusion में कहिए कि सिर्फ़ beaches नहीं, बल्कि migratory corridors को, मछुआरा समुदायों के साथ मिलकर बचाना, इस species को सुरक्षित करेगा।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी threats, और नतीजों के हिसाब से तौले गए measures, आईं या नहीं, Vulnerable, Schedule एक, गहिरमाथा उन्नीस सौ सत्तानवे, Operation Olivia और सात हज़ार kilometre, evidence के रूप में हैं या नहीं, evaluation है या नहीं, यानी क्या काम कर रहा है और कहाँ कमी है, और conclusion conservation को मछुआरा समुदायों से जोड़ता है या नहीं।"
+   }
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "topic": "antidoping",
+   "case": false,
+   "q": "Doping in sport is sometimes defended as a shortcut to national glory that harms no one. Examine the ethical issues involved, and bring out what it teaches about means and ends in public life.",
+   "decode": {
+    "directive": "Examine the ethical issues, then bring out the lesson",
+    "demands": [
+     "1. Ethical issues in doping",
+     "2. The lesson on means and ends for public life"
+    ],
+    "limiters": "Ethics and human interface – means and ends; integrity; applied to sport and public service; hidden demand – the claim that 'no one is harmed' must be tested",
+    "skeleton": "Intro: what doping is → Body: (a) ethical issues (b) lesson for public life → Conclusion with a value"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Doping is the use of prohibited substances or methods to gain an unfair edge in sport. The claim that it harms no one does not survive scrutiny."
+    ],
+    [
+     "Ethical issues",
+     "• Fairness: it cheats honest competitors, who lose medals, income and years of effort.\n• Harm to self: it risks the athlete's own health, and young athletes may be pushed into it by coaches or suppliers.\n• Trust: spectators and the nation are deceived, and the country's name suffers when the truth emerges.\n• Kant's test fails: if every athlete doped, sport itself would lose its meaning."
+    ],
+    [
+     "Lesson for public life",
+     "• Gandhi held that impure means cannot yield a pure end; a medal won by fraud is not glory.\n• A public servant who fudges data to show targets met takes the same shortcut.\n• Integrity means doing right even when no one is testing."
+    ],
+    [
+     "Conclusion",
+     "India's proposed criminal penalties for trafficking in doping substances reflect this value: how we win matters as much as winning."
+    ]
+   ],
+   "check": [
+    "Both demands – the ethical issues and the lesson for public life",
+    "The 'no harm' claim tested and answered",
+    "Thinkers used correctly – Kant, Gandhi – inside an applied answer",
+    "Example from administration and a value-based conclusion"
+   ],
+   "word_count": 160,
+   "narr": {
+    "q": "नौवाँ question, GS paper चार से, दस marks का, एक सौ पचास words. Doping in sport is sometimes defended as a shortcut to national glory that harms no one. Examine the ethical issues involved, and bring out what it teaches about means and ends in public life.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी ethical issues परखने हैं, और फिर bring out, यानी सीख निकालकर दिखानी है। दो demands हैं, पहली, doping के ethical issues, और दूसरी, public life के लिए means और ends की सीख। Hidden demand है, किसी का नुक़सान नहीं वाले दावे को परखना।",
+    "a": [
+     "Introduction में कहिए कि doping का मतलब है, sport में ग़लत तरीक़े से बढ़त पाने के लिए, prohibited substances या methods का इस्तेमाल। और ये दावा, कि इससे किसी का नुक़सान नहीं होता, जाँच में टिकता नहीं।",
+     "पहली sub heading, ethical issues। Fairness, यानी ये ईमानदार खिलाड़ियों के साथ धोखा है, जो medals, कमाई और बरसों की मेहनत खो देते हैं। ख़ुद को नुक़सान, यानी athlete की अपनी health ख़तरे में पड़ती है, और कम उम्र के athletes को, coaches या suppliers इसमें धकेल सकते हैं। Trust, यानी दर्शकों और देश के साथ छल होता है, और सच सामने आने पर देश का नाम ख़राब होता है। और Kant की कसौटी पर ये fail है, यानी अगर हर athlete doping करे, तो sport का मतलब ही ख़त्म हो जाएगा।",
+     "दूसरी sub heading, public life के लिए सीख। गांधी जी मानते थे कि अशुद्ध साधन से शुद्ध साध्य नहीं मिल सकता, यानी धोखे से जीता medal, गौरव नहीं है। जो public servant, targets पूरे दिखाने के लिए data में हेरफेर करता है, वो वही shortcut लेता है। और integrity का मतलब है, तब भी सही करना, जब कोई जाँच नहीं रहा।",
+     "Conclusion में कहिए कि doping के substances की trafficking पर, India में प्रस्तावित criminal सज़ा, इसी value को दिखाती है, कि हम कैसे जीतते हैं, ये उतना ही मायने रखता है, जितना जीतना।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी ethical issues, और public life की सीख, आईं या नहीं, किसी का नुक़सान नहीं वाला दावा परखा गया या नहीं, Kant और गांधी जी जैसे thinkers, applied answer के अंदर सही तरह आए या नहीं, और administration का example, और values वाला conclusion है या नहीं।"
+   }
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "topic": "cyber",
+   "case": true,
+   "q": "You are the Chief Executive Officer of a State health agency whose platform holds the medical records of two crore citizens. A private vendor's misconfigured server exposed part of this data for three weeks; some records are already on sale online. The vendor, a firm close to senior officials, urges you to fix the fault quietly, warning that disclosure will invite penalties and delay a new contract. Your superior advises silence until a review meeting is over. The law requires such breaches to be reported to the authorities and the affected persons. Patients with sensitive conditions may face fraud or stigma if not warned in time. A junior engineer who found the breach fears being blamed.\n(a) Identify the ethical issues and the stakeholders.\n(b) Evaluate your options and suggest a course of action, with reasons.",
+   "decode": {
+    "directive": "Case study – (a) issues and stakeholders, (b) options and a reasoned course of action",
+    "demands": [
+     "(a) Ethical issues and stakeholders",
+     "(b) Options with merits and demerits, and the chosen course"
+    ],
+    "limiters": "Your role as Chief Executive Officer; data already exposed and on sale; pressure from a vendor and a superior; a legal duty to report",
+    "skeleton": "Dilemma → (a) issues + stakeholders → options → chosen course → long-term measures → values"
+   },
+   "answer": [
+    [
+     "The dilemma",
+     "Protecting the programme's image and powerful interests pulls one way; the duty to protect citizens whose health data has been exposed pulls the other."
+    ],
+    [
+     "(a) Ethical issues and stakeholders",
+     "• Duty of care and the right to privacy, part of Article 21, versus institutional reputation.\n• Transparency and obedience to law versus pressure from a superior and a well-connected vendor.\n• Accountability of the vendor, and fairness to the engineer who reported the fault.\n• Stakeholders: affected patients, citizens at large, the vendor, the security team and the engineer, senior officials, the State government and regulators."
+    ],
+    [
+     "Options",
+     "• Fix quietly and stay silent: avoids embarrassment, but breaks the law, leaves patients exposed to fraud and destroys trust if it leaks later.\n• Blame the vendor publicly at once: looks decisive, but may be unfair before facts are established and can cause panic.\n• Contain, report and inform in a planned way: uncomfortable, yet lawful and protective."
+    ],
+    [
+     "Course of action",
+     "• Seal the exposed server at once, preserve logs and order a forensic audit.\n• Report the incident to CERT-In and, under the Digital Personal Data Protection Act, 2023, to the Data Protection Board; brief the superior in writing.\n• Inform affected persons in plain language, with a helpline and advice against fraud.\n• After inquiry, invoke the contract's penalty clauses against the vendor; decide the pending contract on merit alone.\n• Protect and commend the engineer."
+    ],
+    [
+     "Long-term measures and values",
+     "• Regular security audits, encryption, data minimisation and breach drills; vendor contracts with clear liability.\n• Values: integrity, courage, transparency, accountability and empathy."
+    ]
+   ],
+   "check": [
+    "Both parts (a) and (b) answered",
+    "All stakeholders named",
+    "Options with merits and demerits",
+    "A lawful, humane and practical course of action with values"
+   ],
+   "word_count": 251,
+   "narr": {
+    "q": "दसवाँ question, GS paper चार से, case study, बीस marks का, दो सौ पचास words. You are the Chief Executive Officer of a State health agency whose platform holds the medical records of two crore citizens. A private vendor's misconfigured server exposed part of this data for three weeks; some records are already on sale online. The vendor, a firm close to senior officials, urges you to fix the fault quietly, warning that disclosure will invite penalties and delay a new contract. Your superior advises silence until a review meeting is over. The law requires such breaches to be reported to the authorities and the affected persons. Patients with sensitive conditions may face fraud or stigma if not warned in time. A junior engineer who found the breach fears being blamed.\n(a) Identify the ethical issues and the stakeholders.\n(b) Evaluate your options and suggest a course of action, with reasons.",
+    "decode": "इस case को decode करते हैं। ये case study है, यानी part a में ethical issues और stakeholders, और part b में options तौलकर, reasons के साथ course of action देना है। Limiters हैं, Chief Executive Officer के रूप में आपकी भूमिका, data का पहले ही बाहर आना और बिकना, vendor और superior का दबाव, और report करने का क़ानूनी कर्तव्य।",
+    "a": [
+     "पहले dilemma एक line में लिखिए। एक तरफ़ programme की छवि और ताक़तवर हितों को बचाने का खिंचाव है, दूसरी तरफ़ उन नागरिकों की रक्षा का कर्तव्य, जिनका health data बाहर आ गया है।",
+     "Part a में ethical issues लिखिए। Duty of care और privacy का अधिकार, जो Article इक्कीस का हिस्सा है, बनाम संस्था की reputation। Transparency और क़ानून का पालन, बनाम superior और पहुँच वाले vendor का दबाव। Vendor की जवाबदेही, और उस engineer के साथ निष्पक्षता, जिसने गड़बड़ी बताई। फिर stakeholders, यानी प्रभावित मरीज़, आम नागरिक, vendor, security team और engineer, senior अधिकारी, State government और regulators।",
+     "अब options। पहला, चुपचाप ठीक करके ख़ामोश रहना, शर्मिंदगी टलेगी, पर क़ानून टूटेगा, मरीज़ fraud के ख़तरे में रहेंगे, और बाद में बात खुली तो भरोसा ख़त्म हो जाएगा। दूसरा, तुरंत सबके सामने vendor पर दोष डालना, ये दृढ़ क़दम दिखेगा, पर तथ्य तय होने से पहले अनुचित हो सकता है, और घबराहट फैला सकता है। तीसरा, योजना के साथ रोकना, report करना और लोगों को बताना, असुविधाजनक है, पर lawful है, और लोगों की रक्षा करता है।",
+     "Course of action। खुले पड़े server को तुरंत seal कीजिए, logs सुरक्षित रखिए, और forensic audit का आदेश दीजिए। Incident की report CERT In को, और Digital Personal Data Protection Act, दो हज़ार तेईस के तहत, Data Protection Board को दीजिए, और superior को लिखित में जानकारी दीजिए। प्रभावित लोगों को सरल भाषा में बताइए, साथ में helpline, और fraud से बचने की सलाह दीजिए। जाँच के बाद, vendor पर contract की penalty clauses लगाइए, और pending contract का फ़ैसला सिर्फ़ merit पर कीजिए। और engineer को सुरक्षा और सराहना दीजिए।",
+     "आख़िर में long term measures और values। नियमित security audits, encryption, data minimisation और breach drills, और vendor contracts में साफ़ liability। Values हैं, integrity, courage, transparency, accountability और empathy।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Part a और part b दोनों आए या नहीं, सभी stakeholders के नाम हैं या नहीं, options के merits और demerits हैं या नहीं, और values के साथ lawful, humane और practical course of action है या नहीं।"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "q": "Malnutrition in India often passes from one generation to the next. Explain how this cycle works, and examine how linking nutrition with early childhood education can help to break it.",
+   "case": false,
+   "topic": "anganwadi"
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "q": "What is a rift valley? Discuss the formation of the East African Rift system and its influence on the relief, lakes and drainage of the region.",
+   "case": false,
+   "topic": "kenya"
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "\"Digital delivery of welfare reduces leakages, but it can also shut out the very people it is meant to serve.\" In the light of this statement, examine the gains and limits of digital governance in India, and suggest measures to make it inclusive.",
+   "case": false,
+   "topic": "digigov"
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "Allied and healthcare professionals in India lacked a common statutory identity until 2021. Examine the significance of bringing them under a national regulatory framework, and the challenges in moving existing practitioners into it.",
+   "case": false,
+   "topic": "allied"
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "Parliament increasingly lays down the broad policy in a law and leaves the details to rules framed by the executive. Examine the concerns that such delegated legislation raises, and suggest safeguards.",
+   "case": false,
+   "topic": "corplaw"
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "With a fiscal deficit of 4.3% of GDP budgeted for 2026–27, the Centre aims to bring its debt down to about 50% of GDP by 2030–31. Examine the challenges to this path of fiscal consolidation, and suggest how it can be followed without hurting growth.",
+   "case": false,
+   "topic": "budget"
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "The Scheme to Promote Manufacturing of Electric Passenger Cars in India drew no applications, while the Production Linked Incentive scheme for automobiles attracted large investments. Analyse the reasons for this contrast, and suggest measures to make India a hub for making electric vehicles.",
+   "case": false,
+   "topic": "spmepci"
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "Olive Ridley turtles nest in very large numbers on the Odisha coast, yet the species remains vulnerable. Examine the threats it faces, and evaluate the measures taken for its conservation.",
+   "case": false,
+   "topic": "olive"
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "q": "Doping in sport is sometimes defended as a shortcut to national glory that harms no one. Examine the ethical issues involved, and bring out what it teaches about means and ends in public life.",
+   "case": false,
+   "topic": "antidoping"
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "q": "You are the Chief Executive Officer of a State health agency whose platform holds the medical records of two crore citizens. A private vendor's misconfigured server exposed part of this data for three weeks; some records are already on sale online. The vendor, a firm close to senior officials, urges you to fix the fault quietly, warning that disclosure will invite penalties and delay a new contract. Your superior advises silence until a review meeting is over. The law requires such breaches to be reported to the authorities and the affected persons. Patients with sensitive conditions may face fraud or stigma if not warned in time. A junior engineer who found the breach fears being blamed.\n(a) Identify the ethical issues and the stakeholders.\n(b) Evaluate your options and suggest a course of action, with reasons.",
+   "case": true,
+   "topic": "cyber"
+  }
+ ]
+}
