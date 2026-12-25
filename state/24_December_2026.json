@@ -1,14 +1,16 @@
 {
  "posts": {
   "d1-yo-066": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-25T13:31+05:30",
    "id": "5KOuBeZwpBQ",
    "url": "https://youtu.be/5KOuBeZwpBQ",
    "uploaded": "2026-12-25T13:31+05:30",
    "thumb": "set",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "d1-yo-067": {
    "status": "done",
