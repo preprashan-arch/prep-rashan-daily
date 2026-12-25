@@ -4,15 +4,45 @@
  "run": {
   "date": "2026-12-25",
   "started": "2026-12-25T12:51+05:30",
-  "phase": "processing",
+  "phase": "finished",
   "items": 2,
-  "done": [],
+  "done": [
+   {
+    "file": "24_December_2026",
+    "id": "d1-yo-066",
+    "title": "24 December 2026 Current Affairs in Hindi: Saksham Anganwadi, Kenya on the Map & more | UP",
+    "status": "done",
+    "video": "5KOuBeZwpBQ",
+    "url": "https://youtu.be/5KOuBeZwpBQ",
+    "via": "own",
+    "uploaded": "2026-12-25T13:31+05:30",
+    "thumb": "set",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-25T13:31+05:30"
+   },
+   {
+    "file": "24_December_2026",
+    "id": "d1-yo-067",
+    "title": "57 UPSC Prelims MCQs in Hindi: Mission Poshan 2.0, PM-PRANAM & more | 24 December 2026 | U",
+    "status": "done",
+    "video": "nJWlHntIKco",
+    "url": "https://youtu.be/nJWlHntIKco",
+    "via": "own",
+    "uploaded": "2026-12-25T13:31+05:30",
+    "thumb": "set",
+    "lang": "hi",
+    "processing": "succeeded",
+    "time": "2026-12-25T13:31+05:30"
+   }
+  ],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "midday",
-  "updated": "2026-12-25T13:45+05:30"
+  "finished": "2026-12-25T13:46+05:30",
+  "updated": "2026-12-25T13:46+05:30"
  },
  "check": {
   "date": "2026-12-25",
