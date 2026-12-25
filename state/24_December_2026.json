@@ -1366,7 +1366,9 @@
    "photo_id": "122119772973531280",
    "url": "https://www.facebook.com/122107782309531280/posts/122119772997531280",
    "tries": 0,
-   "time": "2026-12-25T20:24+05:30"
+   "time": "2026-12-25T20:24+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa2512-in-7c": {
    "status": "done",
