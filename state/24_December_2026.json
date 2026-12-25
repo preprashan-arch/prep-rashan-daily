@@ -131,9 +131,15 @@
    "time": "2026-12-25T13:47+05:30"
   },
   "d2-yo-068": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-25T13:47+05:30"
+   "time": "2026-12-25T13:47+05:30",
+   "id": "Axu5z1IqQ7Q",
+   "url": "https://youtu.be/Axu5z1IqQ7Q",
+   "uploaded": "2026-12-25T13:47+05:30",
+   "thumb": "set",
+   "scheduled": "2026-12-25T20:55+05:30",
+   "lang": "hi"
   },
   "ci2512-yo-16": {
    "status": "uploading",
@@ -273,6 +279,7 @@
  },
  "links": {
   "YT_PPT": "https://youtu.be/5KOuBeZwpBQ",
-  "YT_MCQ": "https://youtu.be/nJWlHntIKco"
+  "YT_MCQ": "https://youtu.be/nJWlHntIKco",
+  "YT_EXP": "https://youtu.be/Axu5z1IqQ7Q"
  }
 }
