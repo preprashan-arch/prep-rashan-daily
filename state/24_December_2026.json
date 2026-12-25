@@ -1,14 +1,24 @@
 {
  "posts": {
   "d1-yo-066": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-25T13:21+05:30"
+   "time": "2026-12-25T13:31+05:30",
+   "id": "5KOuBeZwpBQ",
+   "url": "https://youtu.be/5KOuBeZwpBQ",
+   "uploaded": "2026-12-25T13:31+05:30",
+   "thumb": "set",
+   "lang": "hi"
   },
   "d1-yo-067": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-25T13:21+05:30"
+   "time": "2026-12-25T13:31+05:30",
+   "id": "nJWlHntIKco",
+   "url": "https://youtu.be/nJWlHntIKco",
+   "uploaded": "2026-12-25T13:31+05:30",
+   "thumb": "set",
+   "lang": "hi"
   },
   "pa2512-te-1q1": {
    "status": "done",
@@ -63,5 +73,8 @@
    "time": "2026-12-25T13:25+05:30"
   }
  },
- "links": {}
+ "links": {
+  "YT_PPT": "https://youtu.be/5KOuBeZwpBQ",
+  "YT_MCQ": "https://youtu.be/nJWlHntIKco"
+ }
 }
