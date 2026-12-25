@@ -1051,7 +1051,10 @@
    "av_md5": "505917c14dfae130551408db823ee723",
    "via": "own",
    "uploaded": "2026-12-25T18:19+05:30",
-   "processing": "processing at record time – rechecked after"
+   "processing": "processing at record time – rechecked after",
+   "premiere": "set",
+   "premiere_set_at": "2026-12-25T18:28+05:30",
+   "premiere_by": "PC"
   },
   "mains-live-te-25 December 2026": {
    "platform": "telegram",
