@@ -1,0 +1,14 @@
+{
+ "result": "PASS",
+ "md5": "2c7659b995d924b78ef9380547b536ac",
+ "why": [],
+ "checked": "2026-12-25T12:37+05:30",
+ "reviewed": "Listened to the FAIL line from the real video 25 Dec 2026 10:55 IST (large-v3-turbo, normal speed and slowed): 4039.3 s answer-key row heard in Hindi 'चवालीस ए, पैंतालीस सी, छियालीस ए, सैंतालीस डी, अड़तालीस बी, उनचास ए, पचास डी' and in English '44 45 46 47 48 49 50' – every answer spoken at its plac",
+ "fails_before": [
+  "T0 MISSING voice 4039.3s: \"चवालीस ए; पैंतालीस सी; छियालीस ए; सैंतालीस डी; अड़तालीस बी; उनचास ए; प\" (heard 0%)"
+ ],
+ "ids": [
+  "d2-yo-068"
+ ],
+ "name": "/mnt/user-data/outputs/Daily_Current_Affairs_-_Rashan_24_December_2026_MCQs_and_Explanations Video_Complete.mp4"
+}

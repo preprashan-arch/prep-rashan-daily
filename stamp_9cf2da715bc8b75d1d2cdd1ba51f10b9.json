@@ -1,0 +1,14 @@
+{
+ "result": "PASS",
+ "md5": "9cf2da715bc8b75d1d2cdd1ba51f10b9",
+ "why": [],
+ "checked": "2026-12-25T12:37+05:30",
+ "reviewed": "Listened to both FAIL lines from the real video 25 Dec 2026 10:55 IST (large-v3-turbo hi + en): 2567.5 s heard 'fiscal deficit GDP के 4.3% से नीचे आए। Figures देखिए। 4.3%, यानी fiscal deficit target 2026-27, 4%'; 2651.9 s heard 'तीसरा card, deficit: 4.3% this year, 4% next year, और FRBM benchmark 3%",
+ "fails_before": [
+  "T0 MISSING voice 2651.9s: \"तीसरा card, deficit: चार point तीन percent this year, चार percent next\" (heard 38%)"
+ ],
+ "ids": [
+  "d1-yo-066"
+ ],
+ "name": "/mnt/user-data/outputs/Daily_Current_Affairs_-_Rashan_24_December_2026_PPT Video_Complete.mp4"
+}
