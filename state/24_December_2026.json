@@ -748,7 +748,9 @@
    "id": "1178845174792319",
    "url": "https://www.facebook.com/reel/1178845174792319/",
    "tries": 0,
-   "time": "2026-12-25T15:47+05:30"
+   "time": "2026-12-25T15:47+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa2512-in-3q": {
    "status": "done",
