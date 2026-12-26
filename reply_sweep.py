@@ -3,7 +3,7 @@
 #   try: sweep_step
 #   except NameError: exec(urllib.request.urlopen("https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/main/reply_sweep.py?t=%d"%time.time(),timeout=30).read().decode(),globals())
 #   sweep_step(OFFSET)
-# Reads only – it never answers and never posts. Every call ends within 45 seconds. No key, token or login is in here.
+# Reads only – it never answers and never posts. Every call ends within 30 seconds (two chats share the workbench and its cells run one after another). No key, token or login is in here.
 import builtins as _b, json as _j, sys as _s, threading as _th, time as _t, urllib.request as _u
 from concurrent.futures import ThreadPoolExecutor as _SP
 _SPR = getattr(_b, "_pr_real_print", None) or _b.print; _b._pr_real_print = _SPR
@@ -41,9 +41,12 @@ def _sw_fb(w):
         w["fb"] = (len(ids), un, er)
     except Exception as e: w["fb"] = (0, [], ["facebook: " + str(e)[:200]])
 
-def sweep_step(offset, wait=42):
-    """prints WORKING … (call again) or DONE {json}; a finished sweep is printed once, the next call starts a new one"""
+def sweep_step(offset, wait=25):
+    """prints WORKING … (call again) or DONE {json}; a finished sweep is printed again for 3 minutes, a later call starts a new one"""
     w = _SW.get("w")
+    last = _SW.get("last")  # the call that finished may have timed out: the same result is printed again for 3 minutes
+    if not w and last and _t.time() - last[0] < 180 and last[1] == offset:
+        _SPR("DONE", last[2]); return
     if not w:
         TG_POLLS.clear(); w = _SW["w"] = {"t0": _t.time()}
         w["th"] = [_th.Thread(target=f, args=a, daemon=True) for f, a in ((_sw_ig, (w,)), (_sw_tg, (w, offset)), (_sw_fb, (w,)))]
@@ -60,5 +63,6 @@ def sweep_step(offset, wait=42):
         return
     ig, tg, fb = w["ig"], w["tg"], w["fb"]; _SW.clear()
     bad = [n for n, c in (("instagram", ig[0]), ("facebook", fb[0])) if not c]
-    _SPR("DONE", _j.dumps(dict(instagram_posts=ig[0], facebook_posts=fb[0], unanswered=ig[1] + fb[1] + tg[0], errors=ig[2] + fb[2] + tg[1],
-                              nothing_read=bad, tg_next=tg[2], polls=dict(TG_POLLS), seconds=sec), ensure_ascii=False))
+    out = _j.dumps(dict(instagram_posts=ig[0], facebook_posts=fb[0], unanswered=ig[1] + fb[1] + tg[0], errors=ig[2] + fb[2] + tg[1],
+                              nothing_read=bad, tg_next=tg[2], polls=dict(TG_POLLS), seconds=sec, finished_utc=_t.strftime("%H:%M:%S", _t.gmtime())), ensure_ascii=False)
+    _SW["last"] = (_t.time(), offset, out); _SPR("DONE", out)
