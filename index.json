@@ -4166,11 +4166,14 @@
     "2026-12-25/Prep-Rashan_Posting_Pack_25_December_2026_Part-1.zip.part02",
     "2026-12-25/Prep-Rashan_Posting_Pack_25_December_2026_Part-1.zip.part03"
    ],
-   "status": "uploaded",
+   "status": "copied",
    "source": "/tmp/claude-0/s/604739705336/scratchpad/endday/Prep-Rashan_Posting_Pack_25_December_2026_Part-1.zip",
    "uploaded_at": "2026-12-25T16:29+00:00",
    "members": "members/Prep-Rashan_Posting_Pack_25_December_2026_Part-1.zip.json",
-   "n_members": 37
+   "n_members": 37,
+   "verified_md5": "bba46ac6890269ccefe812727d0fce3a",
+   "copied_at": "2026-12-26T15:42+05:30",
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-25\\Prep-Rashan_Posting_Pack_25_December_2026_Part-1.zip"
   },
   {
    "date": "2026-12-25",
