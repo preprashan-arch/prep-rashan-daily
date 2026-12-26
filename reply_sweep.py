@@ -1,0 +1,64 @@
+# Hourly reply check as ONE short cell (owner's yes, 26 Dec 2026, usage cut 4) – run the SAME cell again until it prints DONE:
+#   import urllib.request,time
+#   try: sweep_step
+#   except NameError: exec(urllib.request.urlopen("https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/main/reply_sweep.py?t=%d"%time.time(),timeout=30).read().decode(),globals())
+#   sweep_step(OFFSET)
+# Reads only – it never answers and never posts. Every call ends within 45 seconds. No key, token or login is in here.
+import builtins as _b, json as _j, sys as _s, threading as _th, time as _t, urllib.request as _u
+from concurrent.futures import ThreadPoolExecutor as _SP
+_SPR = getattr(_b, "_pr_real_print", None) or _b.print; _b._pr_real_print = _SPR
+exec(_u.urlopen("https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/main/reply_check.py?t=%d" % _t.time(), timeout=30).read().decode(), globals())
+_SW = {}
+
+def _sw_unloop():
+    for s in (_s.stdout, _s.stderr):
+        m = getattr(s, "_thread_to_parent", None) or {}
+        for k in list(m):
+            seen, c = set(), k
+            while c in m and c not in seen: seen.add(c); c = m[c]
+            if c in seen: m.pop(c, None)
+
+def _sw_ig(w):
+    try:
+        ms = _ig_media(10); un, er = [], []
+        with _SP(6) as ex:
+            for u, e in ex.map(_ig_comments, ms): un += u; er += e
+        w["ig"] = (len(ms), un, er)
+    except Exception as e: w["ig"] = (0, [], ["instagram: " + str(e)[:200]])
+
+def _sw_tg(w, off):
+    try: w["tg"] = _tg(off)
+    except Exception as e: w["tg"] = ([], ["telegram: " + str(e)[:200]], off)
+
+def _sw_fb(w):
+    try:
+        ids, er = _fb_objects(10); un = []
+        def one(p):
+            try: return _fb_comments(p)
+            except Exception as e: return [], ["facebook %s: %s" % (p, str(e)[:120])]
+        with _SP(4) as ex:
+            for u, e in ex.map(one, ids): un += u or []; er += e or []
+        w["fb"] = (len(ids), un, er)
+    except Exception as e: w["fb"] = (0, [], ["facebook: " + str(e)[:200]])
+
+def sweep_step(offset, wait=42):
+    """prints WORKING … (call again) or DONE {json}; a finished sweep is printed once, the next call starts a new one"""
+    w = _SW.get("w")
+    if not w:
+        TG_POLLS.clear(); w = _SW["w"] = {"t0": _t.time()}
+        w["th"] = [_th.Thread(target=f, args=a, daemon=True) for f, a in ((_sw_ig, (w,)), (_sw_tg, (w, offset)), (_sw_fb, (w,)))]
+        _sw_unloop(); [x.start() for x in w["th"]]
+    _b.print = lambda *a, **k: None
+    try:
+        end = _t.time() + wait
+        while _t.time() < end and any(x.is_alive() for x in w["th"]): _t.sleep(1); _sw_unloop()
+    finally: _b.print = _SPR
+    sec = round(_t.time() - w["t0"])
+    if any(x.is_alive() for x in w["th"]):
+        _SPR("WORKING", sec, "s – run this same cell again;", "ready:", [k for k in ("ig", "tg", "fb") if k in w])
+        if sec > 420: _SW.clear(); _SPR("FAILED – over 7 minutes; not read:", [k for k in ("ig", "tg", "fb") if k not in w])
+        return
+    ig, tg, fb = w["ig"], w["tg"], w["fb"]; _SW.clear()
+    bad = [n for n, c in (("instagram", ig[0]), ("facebook", fb[0])) if not c]
+    _SPR("DONE", _j.dumps(dict(instagram_posts=ig[0], facebook_posts=fb[0], unanswered=ig[1] + fb[1] + tg[0], errors=ig[2] + fb[2] + tg[1],
+                              nothing_read=bad, tg_next=tg[2], polls=dict(TG_POLLS), seconds=sec), ensure_ascii=False))
