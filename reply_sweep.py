@@ -49,20 +49,24 @@ def sweep_step(offset, wait=25):
         _SPR("DONE", last[2]); return
     if not w:
         TG_POLLS.clear(); w = _SW["w"] = {"t0": _t.time()}
-        w["th"] = [_th.Thread(target=f, args=a, daemon=True) for f, a in ((_sw_ig, (w,)), (_sw_tg, (w, offset)), (_sw_fb, (w,)))]
-        _sw_unloop(); [x.start() for x in w["th"]]
+        w["jobs"] = {"ig": (_sw_ig, (w,)), "tg": (_sw_tg, (w, offset)), "fb": (_sw_fb, (w,))}; w["again"] = set()
+        _sw_unloop(); [_th.Thread(target=f, args=a, daemon=True).start() for f, a in w["jobs"].values()]
     _b.print = lambda *a, **k: None
     try:
         end = _t.time() + wait
-        while _t.time() < end and any(x.is_alive() for x in w["th"]): _t.sleep(1); _sw_unloop()
+        while _t.time() < end and any(k not in w for k in w["jobs"]):
+            if _t.time() - w["t0"] > 150:  # a read that hangs (26 Dec 2026: Facebook never answered) gets ONE second try; the first answer counts
+                for k in set(w["jobs"]) - set(w) - w["again"]:
+                    w["again"].add(k); f, a = w["jobs"][k]; _th.Thread(target=f, args=a, daemon=True).start()
+            _t.sleep(1); _sw_unloop()
     finally: _b.print = _SPR
     sec = round(_t.time() - w["t0"])
-    if any(x.is_alive() for x in w["th"]):
+    if any(k not in w for k in w["jobs"]):
         _SPR("WORKING", sec, "s – run this same cell again;", "ready:", [k for k in ("ig", "tg", "fb") if k in w])
         if sec > 420: _SW.clear(); _SPR("FAILED – over 7 minutes; not read:", [k for k in ("ig", "tg", "fb") if k not in w])
         return
     ig, tg, fb = w["ig"], w["tg"], w["fb"]; _SW.clear()
     bad = [n for n, c in (("instagram", ig[0]), ("facebook", fb[0])) if not c]
     out = _j.dumps(dict(instagram_posts=ig[0], facebook_posts=fb[0], unanswered=ig[1] + fb[1] + tg[0], errors=ig[2] + fb[2] + tg[1],
-                              nothing_read=bad, tg_next=tg[2], polls=dict(TG_POLLS), seconds=sec, finished_utc=_t.strftime("%H:%M:%S", _t.gmtime())), ensure_ascii=False)
+                              nothing_read=bad, tg_next=tg[2], polls=dict(TG_POLLS), seconds=sec, second_try=sorted(w["again"]), finished_utc=_t.strftime("%H:%M:%S", _t.gmtime())), ensure_ascii=False)
     _SW["last"] = (_t.time(), offset, out); _SPR("DONE", out)
