@@ -1,0 +1,3636 @@
+1
+00:00:00,000 --> 00:00:04,988
+नमस्ते students. UPSC राशन, यानी प्रेप राशन ट्यूटोरियल की एक unit,
+
+2
+00:00:04,988 --> 00:00:08,039
+के Daily Current Affairs राशन में आपका स्वागत है।
+
+3
+00:00:08,039 --> 00:00:12,612
+ये छब्बीस December दो हज़ार छब्बीस के चौवन MCQs के explanations हैं,
+
+4
+00:00:12,612 --> 00:00:17,202
+हर topic पर तीन level. हर सवाल पहले वैसे ही पढ़ेंगे जैसा लिखा है,
+
+5
+00:00:17,202 --> 00:00:21,305
+फिर उसका मतलब समझेंगे, और फिर सही जवाब और उसकी key reason.
+
+6
+00:00:21,305 --> 00:00:26,260
+तो अपनी answer sheet निकालिए, और शुरू करते हैं। Question number one.
+
+7
+00:00:26,260 --> 00:00:28,858
+The Concept. You ought to answer.
+
+8
+00:00:28,858 --> 00:00:33,964
+A digital farmer registry gives an identity number on the basis of land records.
+
+9
+00:00:33,964 --> 00:00:38,694
+Which one of the following best explains why many women who cultivate land may still
+
+10
+00:00:38,694 --> 00:00:40,785
+be left out of it? Option A,
+
+11
+00:00:40,785 --> 00:00:45,590
+Digital registries record the crop grown and leave out the grower. Option B,
+
+12
+00:00:45,590 --> 00:00:51,036
+Farm work done by women is treated as a service and not as agriculture. Option C,
+
+13
+00:00:51,036 --> 00:00:55,670
+The law of inheritance bars women from holding agricultural land. Option D,
+
+14
+00:00:55,670 --> 00:01:00,181
+The land they till is mostly recorded in the name of a male relative.
+
+15
+00:01:00,181 --> 00:01:03,497
+यानी सवाल women farmers के पीछे के concept पर है,
+
+16
+00:01:03,497 --> 00:01:07,937
+और चारों options में से सबसे सही explanation चुनना है।
+
+17
+00:01:07,937 --> 00:01:12,324
+सही जवाब है ऑप्शन डी। Registry अगर land title से शुरू होती है,
+
+18
+00:01:12,324 --> 00:01:15,753
+तो वह owner को देखती है, खेत में काम करने वाले को नहीं।
+
+19
+00:01:15,753 --> 00:01:20,530
+ज़्यादातर titles पुरुषों के नाम पर हैं, इसलिए खेती करने वाली महिला छूट जाती है।
+
+20
+00:01:20,530 --> 00:01:25,680
+Law बेटियों को हक़ देता है, रुकावट custom की है। यही gap आगे चलकर subsidy,
+
+21
+00:01:25,680 --> 00:01:30,133
+credit और insurance में भी दिखता है। Question number two.
+
+22
+00:01:30,133 --> 00:01:34,787
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+23
+00:01:34,787 --> 00:01:37,626
+With reference to schemes that support women in farming,
+
+24
+00:01:37,626 --> 00:01:40,492
+consider the following statements: Statement one:
+
+25
+00:01:40,492 --> 00:01:45,405
+महिला किसान सशक्तिकरण परियोजना builds the capacity of women farmers for sustainable
+
+26
+00:01:45,405 --> 00:01:47,240
+livelihoods. Statement two:
+
+27
+00:01:47,240 --> 00:01:51,297
+नमो ड्रोन दीदी supports women in offering drone based farm services.
+
+28
+00:01:51,297 --> 00:01:52,369
+Statement three:
+
+29
+00:01:52,369 --> 00:01:56,986
+प्रधानमंत्री फ़सल बीमा योजना provides joint land titles to farming couples.
+
+30
+00:01:56,986 --> 00:02:02,378
+Which of the statements given above is or are correct? Option A, one only.
+
+31
+00:02:02,378 --> 00:02:07,351
+Option B, one. two and three. Option C, two and three only. Option D,
+
+32
+00:02:07,351 --> 00:02:11,279
+one and two only. यानी women farmers पर तीन statements हैं,
+
+33
+00:02:11,279 --> 00:02:16,289
+और सही statements का code चुनना है। सही जवाब है ऑप्शन डी।
+
+34
+00:02:16,289 --> 00:02:21,028
+पहला और दूसरा statement सही हैं। महिला किसान सशक्तिकरण परियोजना,
+
+35
+00:02:21,028 --> 00:02:24,709
+women farmers की skills बढ़ाती है, और नमो ड्रोन दीदी में women,
+
+36
+00:02:24,709 --> 00:02:28,926
+drone से farm services देकर कमाती हैं। तीसरा ग़लत है,
+
+37
+00:02:28,926 --> 00:02:34,495
+प्रधानमंत्री फ़सल बीमा योजना, crop insurance की scheme है, land title की नहीं।
+
+38
+00:02:34,495 --> 00:02:38,809
+Question number three. The UPSC Expert. Got it right?
+
+39
+00:02:38,809 --> 00:02:40,914
+Challenge three friends to beat you.
+
+40
+00:02:40,914 --> 00:02:43,924
+Consider the following findings on women farmers:
+
+41
+00:02:43,924 --> 00:02:48,380
+one ninety one percent belong to groups, but sixteen percent sell through them.
+
+42
+00:02:48,380 --> 00:02:52,669
+two seventy eight percent say men took over activities that became profitable.
+
+43
+00:02:52,669 --> 00:02:54,605
+three sixty two percent own land,
+
+44
+00:02:54,605 --> 00:02:58,536
+but twenty one percent are on एग्रीस्टैक in their own names.
+
+45
+00:02:58,536 --> 00:03:01,789
+Consider the following inferences: Statement one:
+
+46
+00:03:01,789 --> 00:03:06,927
+Joining a group does not by itself bring access to the market. Statement two:
+
+47
+00:03:06,927 --> 00:03:11,099
+Higher farm profit leads to greater control by women. Statement three:
+
+48
+00:03:11,099 --> 00:03:14,538
+Owning land does not by itself ensure digital recognition.
+
+49
+00:03:14,538 --> 00:03:18,463
+Which of the inferences given above can be drawn from the above statements?
+
+50
+00:03:18,463 --> 00:03:23,624
+Option A, one and three only. Option B, two and three only. Option C,
+
+51
+00:03:23,624 --> 00:03:26,924
+one and two only. Option D, one. two and three.
+
+52
+00:03:26,924 --> 00:03:29,764
+यानी women farmers पर कुछ statements दिए हैं,
+
+53
+00:03:29,764 --> 00:03:35,166
+और देखना है कि दिए गए तीन inferences में से कौन से सिर्फ़ इन्हीं statements से
+
+54
+00:03:35,166 --> 00:03:40,021
+निकलते हैं। सही जवाब है ऑप्शन ए। पहला और तीसरा inference निकलते हैं।
+
+55
+00:03:40,021 --> 00:03:44,494
+Group में इक्यानवे percent हैं, पर sale सिर्फ़ सोलह percent करती हैं,
+
+56
+00:03:44,494 --> 00:03:49,448
+यानी membership से market अपने आप नहीं मिलता। ज़मीन बासठ percent के पास है,
+
+57
+00:03:49,448 --> 00:03:53,602
+पर registration इक्कीस percent का, यानी ownership से recognition भी नहीं।
+
+58
+00:03:53,602 --> 00:03:58,908
+दूसरा उल्टा है, काम में profit आते ही control पुरुषों के पास चला जाता है।
+
+59
+00:03:58,908 --> 00:04:02,787
+Question number four. The Concept. You ought to answer.
+
+60
+00:04:02,787 --> 00:04:07,382
+In the early twentieth century, several nationalist leaders set up universities,
+
+61
+00:04:07,382 --> 00:04:09,731
+schools and newspapers of their own.
+
+62
+00:04:09,731 --> 00:04:14,568
+Which one of the following best explains the purpose behind this effort? Option A,
+
+63
+00:04:14,568 --> 00:04:19,519
+To train more clerks for the lower posts of the colonial administration. Option B,
+
+64
+00:04:19,519 --> 00:04:24,124
+To build self reliant institutions that could shape national opinion. Option C,
+
+65
+00:04:24,124 --> 00:04:29,251
+To replace political demands with purely religious and cultural activity. Option D,
+
+66
+00:04:29,251 --> 00:04:32,635
+To keep modern science out of the education of Indian students.
+
+67
+00:04:32,635 --> 00:04:35,980
+यानी सवाल मदन मोहन मालवीय के पीछे के concept पर है,
+
+68
+00:04:35,980 --> 00:04:41,917
+और चारों options में से सबसे सही explanation चुनना है। सही जवाब है ऑप्शन बी।
+
+69
+00:04:41,917 --> 00:04:46,149
+Colonial education और official press, government की ज़रूरत के लिए थे।
+
+70
+00:04:46,149 --> 00:04:50,856
+मालवीय जैसे leaders ऐसी institutions चाहते थे जो अपने लोग चलाएँ,
+
+71
+00:04:50,856 --> 00:04:53,884
+जहाँ modern science और Indian learning साथ हों,
+
+72
+00:04:53,884 --> 00:04:59,747
+और ऐसे newspapers जो देश की बात रखें। इसे constructive nationalism कहते हैं,
+
+73
+00:04:59,747 --> 00:05:04,923
+यह politics के साथ साथ चला, उसकी जगह नहीं। Question number five.
+
+74
+00:05:04,923 --> 00:05:09,288
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+75
+00:05:09,288 --> 00:05:14,493
+With reference to मदन मोहन मालवीय, consider the following statements: Statement one:
+
+76
+00:05:14,493 --> 00:05:19,009
+He was elected president of the Indian National Congress four times. Statement two:
+
+77
+00:05:19,009 --> 00:05:23,035
+He argued for the accused in the चौरी चौरा case. Statement three:
+
+78
+00:05:23,035 --> 00:05:27,261
+He popularised सत्यमेव जयते, words taken from the मुंडक उपनिषद.
+
+79
+00:05:27,261 --> 00:05:31,545
+Which of the statements given above are correct? Option A, one and two only.
+
+80
+00:05:31,545 --> 00:05:36,486
+Option B, one. two and three. Option C, two and three only. Option D,
+
+81
+00:05:36,486 --> 00:05:40,546
+one and three only. यानी मदन मोहन मालवीय पर तीन statements हैं,
+
+82
+00:05:40,546 --> 00:05:45,613
+और सही statements का code चुनना है। सही जवाब है ऑप्शन बी।
+
+83
+00:05:45,613 --> 00:05:49,986
+तीनों statements सही हैं। मालवीय जी उन्नीस सौ नौ, उन्नीस सौ अठारह,
+
+84
+00:05:49,986 --> 00:05:54,124
+उन्नीस सौ बत्तीस और उन्नीस सौ तैंतीस में Congress president चुने गए,
+
+85
+00:05:54,124 --> 00:05:57,979
+हालाँकि आख़िरी दो sessions को वे preside नहीं कर पाए।
+
+86
+00:05:57,979 --> 00:06:02,905
+चौरी चौरा case में उन्होंने accused का पक्ष रखा, और सत्यमेव जयते,
+
+87
+00:06:02,905 --> 00:06:08,495
+जो मुंडक उपनिषद से है, उसे लोकप्रिय बनाया। Question number six.
+
+88
+00:06:08,495 --> 00:06:13,079
+The UPSC Expert. Got it right? Challenge three friends to beat you.
+
+89
+00:06:13,079 --> 00:06:18,247
+Consider the following information, Institution or journal, Year and Role of मालवीय:
+
+90
+00:06:18,247 --> 00:06:22,588
+Row one: अभ्युदय, nineteen oh seven, Founder. Row two: The Leader,
+
+91
+00:06:22,588 --> 00:06:27,410
+eighteen eighty six, Founder. Row three: हिंदी साहित्य सम्मेलन, nineteen ten,
+
+92
+00:06:27,410 --> 00:06:31,180
+Presided over the first session. Row four: बनारस हिंदू University,
+
+93
+00:06:31,180 --> 00:06:32,875
+nineteen thirty two, Founder.
+
+94
+00:06:32,875 --> 00:06:36,688
+In how many of the above rows is the information correctly matched? Option A,
+
+95
+00:06:36,688 --> 00:06:41,648
+only one. Option B, only two. Option C, only three. Option D, all four.
+
+96
+00:06:41,648 --> 00:06:45,668
+यानी मदन मोहन मालवीय पर चार rows हैं, हर row में तीन बातें,
+
+97
+00:06:45,668 --> 00:06:51,078
+और गिनना है कि कितनी rows पूरी तरह सही हैं। सही जवाब है ऑप्शन बी,
+
+98
+00:06:51,078 --> 00:06:55,383
+यानी only two। पहली और तीसरी row सही हैं।
+
+99
+00:06:55,383 --> 00:06:59,693
+दूसरी row में साल ग़लत है, The Leader उन्नीस सौ नौ में शुरू हुआ,
+
+100
+00:06:59,693 --> 00:07:03,716
+अठारह सौ छियासी में तो वे Calcutta के Congress session में आए थे।
+
+101
+00:07:03,716 --> 00:07:08,547
+चौथी row में भी साल ग़लत है, बनारस हिंदू यूनिवर्सिटी उन्नीस सौ सोलह में बनी,
+
+102
+00:07:08,547 --> 00:07:13,923
+एनी बेसेंट के साथ से। अभ्युदय उन्नीस सौ सात और हिंदी साहित्य सम्मेलन उन्नीस सौ दस,
+
+103
+00:07:13,923 --> 00:07:19,422
+दोनों सही हैं। Question number seven. The Concept. You ought to answer.
+
+104
+00:07:19,422 --> 00:07:24,083
+An island has mud volcanoes, places where gas leaks out of the ground,
+
+105
+00:07:24,083 --> 00:07:26,254
+and a lake of natural asphalt.
+
+106
+00:07:26,254 --> 00:07:30,367
+Which one of the following would these features most likely point to? Option A,
+
+107
+00:07:30,367 --> 00:07:34,262
+Oil and gas trapped in the sedimentary rocks below. Option B,
+
+108
+00:07:34,262 --> 00:07:37,987
+Thick ice that once covered the island and later melted. Option C,
+
+109
+00:07:37,987 --> 00:07:41,647
+Magma chambers lying close to the surface of the island. Option D,
+
+110
+00:07:41,647 --> 00:07:44,246
+Coral reefs that were slowly lifted above the sea.
+
+111
+00:07:44,246 --> 00:07:48,017
+यानी सवाल map पर त्रिनिदाद एंड टोबैगो के पीछे के concept पर है,
+
+112
+00:07:48,017 --> 00:07:52,146
+और चारों options में से सबसे सही explanation चुनना है।
+
+113
+00:07:52,146 --> 00:07:55,443
+सही जवाब है ऑप्शन ए। Oil और gas,
+
+114
+00:07:55,443 --> 00:07:59,504
+sedimentary rocks में बनते और जमा होते हैं। जहाँ रास्ता मिलता है,
+
+115
+00:07:59,504 --> 00:08:04,779
+gas बाहर निकलती है, साथ में कीचड़ लाती है, जिससे mud volcano बनता है,
+
+116
+00:08:04,779 --> 00:08:08,724
+और oil का भारी हिस्सा asphalt बनकर रह जाता है। यानी तीनों,
+
+117
+00:08:08,724 --> 00:08:14,255
+नीचे petroleum होने के signs हैं। Mud volcano को magma की ज़रूरत नहीं होती।
+
+118
+00:08:14,255 --> 00:08:16,988
+Question number eight. The UPSC Prep Check.
+
+119
+00:08:16,988 --> 00:08:19,915
+Solve this and see where your preparation stands.
+
+120
+00:08:19,915 --> 00:08:23,889
+With reference to त्रिनिदाद and टोबैगो, consider the following statements:
+
+121
+00:08:23,889 --> 00:08:27,544
+Statement one: The Gulf of पारिया separates त्रिनिदाद from वेनेज़ुएला.
+
+122
+00:08:27,544 --> 00:08:32,444
+Statement two: Its Northern Range extends the coastal ranges of the एंडीज़.
+
+123
+00:08:32,444 --> 00:08:36,104
+Statement three: टोबैगो is the smaller of its two main islands.
+
+124
+00:08:36,104 --> 00:08:41,044
+How many of the statements given above are correct? Option A, only one. Option B,
+
+125
+00:08:41,044 --> 00:08:44,004
+only two. Option C, all three. Option D, none.
+
+126
+00:08:44,004 --> 00:08:47,264
+यानी map पर त्रिनिदाद एंड टोबैगो पर तीन statements हैं,
+
+127
+00:08:47,264 --> 00:08:51,876
+और गिनना है कि कितने सही हैं। सही जवाब है ऑप्शन सी,
+
+128
+00:08:51,876 --> 00:08:57,529
+यानी all three। तीनों statements सही हैं। गल्फ़ ऑफ़ पारिया,
+
+129
+00:08:57,529 --> 00:09:02,519
+त्रिनिदाद को वेनेज़ुएला से अलग करता है, दूरी करीब ग्यारह kilometre है।
+
+130
+00:09:02,519 --> 00:09:06,909
+Northern Range, एंडीज़ की coastal ranges का ही आगे का हिस्सा है।
+
+131
+00:09:06,909 --> 00:09:09,837
+और टोबैगो करीब तीन सौ square kilometre का है,
+
+132
+00:09:09,837 --> 00:09:15,399
+जबकि त्रिनिदाद करीब चार हज़ार आठ सौ square kilometre का। Question number nine.
+
+133
+00:09:15,399 --> 00:09:20,095
+The UPSC Expert. Got it right? Challenge three friends to beat you.
+
+134
+00:09:20,095 --> 00:09:24,619
+With reference to त्रिनिदाद and टोबैगो, consider the following statements:
+
+135
+00:09:24,619 --> 00:09:28,960
+Statement one: It lies to the south east of गयाना. Statement two:
+
+136
+00:09:28,960 --> 00:09:32,009
+Mount अरीपो is its highest peak. Statement three:
+
+137
+00:09:32,009 --> 00:09:36,012
+Its main oil deposits are in the Northern Range. Statement four:
+
+138
+00:09:36,012 --> 00:09:39,855
+The करोनी and the ओर्टोइर are its main rivers. Statement five:
+
+139
+00:09:39,855 --> 00:09:42,086
+It was a destination of the गिरमिटिया.
+
+140
+00:09:42,086 --> 00:09:46,734
+Which of the statements given above is or are NOT correct? Option A, one.
+
+141
+00:09:46,734 --> 00:09:52,229
+three and four only. Option B, three only. Option C, one and three only. Option D,
+
+142
+00:09:52,229 --> 00:09:54,278
+two and five only.
+
+143
+00:09:54,278 --> 00:09:58,272
+यानी map पर त्रिनिदाद एंड टोबैगो पर पाँच statements हैं,
+
+144
+00:09:58,272 --> 00:10:03,163
+और इस बार हमें वो चुनने हैं जो सही नहीं हैं। सही जवाब है ऑप्शन सी।
+
+145
+00:10:03,163 --> 00:10:07,816
+पहला और तीसरा statement सही नहीं हैं। यह देश गयाना के north west में है,
+
+146
+00:10:07,816 --> 00:10:12,001
+south east में नहीं, और बड़े oil deposits south त्रिनिदाद में हैं,
+
+147
+00:10:12,001 --> 00:10:15,729
+Northern Range में नहीं। माउंट अरीपो सबसे ऊँची जगह है,
+
+148
+00:10:15,729 --> 00:10:20,806
+करोनी और ओर्टोइर मुख्य rivers हैं, और गिरमिटिया यहाँ लाए गए थे।
+
+149
+00:10:20,806 --> 00:10:24,147
+Question number ten. The Concept. You ought to answer.
+
+150
+00:10:24,147 --> 00:10:27,167
+Consider the following statements: Statement one:
+
+151
+00:10:27,167 --> 00:10:32,497
+The Sun is not directly overhead at any time of the year in क्यूबा. Statement two:
+
+152
+00:10:32,497 --> 00:10:37,451
+Places between the Tropic of Cancer and the Tropic of Capricorn have the overhead
+
+153
+00:10:37,451 --> 00:10:38,491
+Sun twice a year.
+
+154
+00:10:38,491 --> 00:10:43,190
+Which one of the following is correct in respect of the above statements? Option A,
+
+155
+00:10:43,190 --> 00:10:46,061
+both Statement one and Statement two are correct,
+
+156
+00:10:46,061 --> 00:10:50,354
+and Statement two explains Statement one. Option B,
+
+157
+00:10:50,354 --> 00:10:53,545
+both Statement one and Statement two are correct,
+
+158
+00:10:53,545 --> 00:10:57,740
+but Statement two does not explain Statement one. Option C,
+
+159
+00:10:57,740 --> 00:11:01,922
+Statement one is correct but Statement two is incorrect. Option D,
+
+160
+00:11:01,922 --> 00:11:05,203
+Statement one is incorrect but Statement two is correct.
+
+161
+00:11:05,203 --> 00:11:10,290
+यानी map पर क्यूबा पर दो statements हैं, देखना है कि दोनों सही हैं या नहीं,
+
+162
+00:11:10,290 --> 00:11:15,333
+और क्या दूसरा पहले को explain करता है। सही जवाब है ऑप्शन डी।
+
+163
+00:11:15,333 --> 00:11:20,982
+पहला statement ग़लत है और दूसरा सही। क्यूबा, Tropic of Cancer के ठीक south में है,
+
+164
+00:11:20,982 --> 00:11:25,854
+यानी tropics के अंदर। Sun दोनों tropics के बीच ऊपर नीचे खिसकता दिखता है,
+
+165
+00:11:25,854 --> 00:11:29,876
+इसलिए बीच की हर जगह पर साल में दो बार ठीक सिर के ऊपर आता है।
+
+166
+00:11:29,876 --> 00:11:35,246
+यही क्यूबा में भी होता है। Question number eleven. The UPSC Prep Check.
+
+167
+00:11:35,246 --> 00:11:40,678
+Solve this and see where your preparation stands. Match List one with List two,
+
+168
+00:11:40,678 --> 00:11:46,534
+where List one is Feature of क्यूबा and List two is Description: A, सिएरा मैस्त्रा.
+
+169
+00:11:46,534 --> 00:11:51,394
+one, Wetland area. B, काउतो. two, World Heritage Site. C,
+
+170
+00:11:51,394 --> 00:11:56,513
+विन्यालेस Valley. three, Range with the highest peak. D,
+
+171
+00:11:56,513 --> 00:12:00,336
+ज़पाटा Peninsula. four, Longest river.
+
+172
+00:12:00,336 --> 00:12:05,618
+Select the correct answer using the code given below: Option A, A, two. B,
+
+173
+00:12:05,618 --> 00:12:11,211
+four. C, three. D, one. Option B, A, three. B, four. C,
+
+174
+00:12:11,211 --> 00:12:17,091
+one. D, two. Option C, A, four. B, three. C, two. D, one.
+
+175
+00:12:17,091 --> 00:12:21,311
+Option D, A, three. B, four. C, two. D, one.
+
+176
+00:12:21,311 --> 00:12:25,051
+यानी map पर क्यूबा पर List one को List two से match करना है,
+
+177
+00:12:25,051 --> 00:12:29,465
+और सही code चुनना है। सही जवाब है ऑप्शन डी।
+
+178
+00:12:29,465 --> 00:12:31,695
+Sierra का मतलब ही mountain range है,
+
+179
+00:12:31,695 --> 00:12:35,703
+और सिएरा मैस्त्रा में क्यूबा की सबसे ऊँची चोटी पीको तुर्कीनो है।
+
+180
+00:12:35,703 --> 00:12:40,505
+काउतो सबसे लंबी river है, विन्यालेस वैली, UNESCO World Heritage Site है,
+
+181
+00:12:40,505 --> 00:12:46,011
+और ज़पाटा Peninsula अपने wetlands के लिए जाना जाता है। Question number twelve.
+
+182
+00:12:46,011 --> 00:12:49,942
+The UPSC Expert. Got it right? Challenge three friends to beat you.
+
+183
+00:12:49,942 --> 00:12:54,024
+Arrange the following places in क्यूबा from west to east: Item one:
+
+184
+00:12:54,024 --> 00:13:00,011
+सैंटियागो दे क्यूबा. Item two: हवाना. Item three: ग्वांतानामो Bay. Item four:
+
+185
+00:13:00,011 --> 00:13:05,237
+सिएनफ़ुएगोस. Select the correct answer using the code given below: Option A, two.
+
+186
+00:13:05,237 --> 00:13:10,583
+four. one. three. Option B, four. two.
+
+187
+00:13:10,583 --> 00:13:16,480
+one. three. Option C, two. one. four. three.
+
+188
+00:13:16,480 --> 00:13:20,167
+Option D, two. four. three. one.
+
+189
+00:13:20,167 --> 00:13:25,289
+यानी map पर क्यूबा से जुड़ी चार बातों को समय के क्रम में लगाना है।
+
+190
+00:13:25,289 --> 00:13:31,270
+सही जवाब है ऑप्शन ए। दोनों सिरे पहले fix कीजिए। हवाना north west coast पर है,
+
+191
+00:13:31,270 --> 00:13:36,810
+फ़्लोरिडा के सामने, और ग्वांतानामो बे बिलकुल east की तरफ़, हैती की ओर। बीच में,
+
+192
+00:13:36,810 --> 00:13:41,486
+पहले सिएनफ़ुएगोस आता है, जो south coast पर है, फिर सैंटियागो दे क्यूबा।
+
+193
+00:13:41,486 --> 00:13:44,961
+इसलिए west से east का क्रम है, हवाना, सिएनफ़ुएगोस,
+
+194
+00:13:44,961 --> 00:13:50,692
+सैंटियागो दे क्यूबा और ग्वांतानामो बे। Question number thirteen. The Concept.
+
+195
+00:13:50,692 --> 00:13:51,815
+You ought to answer.
+
+196
+00:13:51,815 --> 00:13:56,253
+A treaty between two neighbours on sharing a river was made for a fixed term,
+
+197
+00:13:56,253 --> 00:13:58,472
+and the term has ended without renewal.
+
+198
+00:13:58,472 --> 00:14:02,540
+Which one of the following best explains the position after that? Option A,
+
+199
+00:14:02,540 --> 00:14:07,307
+The upstream country becomes the sole owner of the waters of the river. Option B,
+
+200
+00:14:07,307 --> 00:14:13,220
+The treaty goes on without change until one side gives a notice to end it. Option C,
+
+201
+00:14:13,220 --> 00:14:17,675
+The treaty sharing formula ends, but general duties on shared rivers remain.
+
+202
+00:14:17,675 --> 00:14:22,940
+Option D, The dispute goes at once to the UN Security Council for a binding award.
+
+203
+00:14:22,940 --> 00:14:26,517
+यानी सवाल India बांग्लादेश के रिश्ते के पीछे के concept पर है,
+
+204
+00:14:26,517 --> 00:14:32,404
+और चारों options में से सबसे सही explanation चुनना है। सही जवाब है ऑप्शन सी।
+
+205
+00:14:32,404 --> 00:14:34,451
+Fixed term वाली treaty ख़त्म हुई,
+
+206
+00:14:34,451 --> 00:14:38,243
+तो उसका sharing formula और उसकी joint bodies का आधार भी गया।
+
+207
+00:14:38,243 --> 00:14:40,841
+पर river किसी एक देश की नहीं हो जाती।
+
+208
+00:14:40,841 --> 00:14:44,291
+Customary law अब भी कहता है कि shared river का fair use हो,
+
+209
+00:14:44,291 --> 00:14:46,988
+और दूसरे देश को गंभीर नुक़सान न पहुँचे।
+
+210
+00:14:46,988 --> 00:14:52,360
+इसीलिए साफ़ figures वाला नया agreement ज़रूरी है। Question number fourteen.
+
+211
+00:14:52,360 --> 00:14:57,336
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+212
+00:14:57,336 --> 00:15:01,051
+With reference to recent developments in India बांग्लादेश relations,
+
+213
+00:15:01,051 --> 00:15:04,099
+consider the following statements: Statement one:
+
+214
+00:15:04,099 --> 00:15:09,185
+The अवामी League returned to power after the election of February twenty twenty six.
+
+215
+00:15:09,185 --> 00:15:10,279
+Statement two:
+
+216
+00:15:10,279 --> 00:15:15,021
+Boundary security conferences between the two countries were held in December twenty
+
+217
+00:15:15,021 --> 00:15:18,945
+twenty six. Statement three: The गंगा Water Treaty has lapsed.
+
+218
+00:15:18,945 --> 00:15:24,263
+Which of the statements given above is or are correct? Option A, one and two only.
+
+219
+00:15:24,263 --> 00:15:29,752
+Option B, two and three only. Option C, three only. Option D, one. two and three.
+
+220
+00:15:29,752 --> 00:15:33,212
+यानी India बांग्लादेश के रिश्ते पर तीन statements हैं,
+
+221
+00:15:33,212 --> 00:15:38,202
+और सही statements का code चुनना है। सही जवाब है ऑप्शन बी।
+
+222
+00:15:38,202 --> 00:15:42,372
+दूसरा और तीसरा statement सही हैं। Boundary security conferences,
+
+223
+00:15:42,372 --> 00:15:47,651
+December दो हज़ार छब्बीस में हुईं, हालाँकि बाक़ी ज़्यादातर meetings टल रही हैं,
+
+224
+00:15:47,651 --> 00:15:51,224
+और गंगा Water Treaty lapse हो चुकी है। पहला ग़लत है,
+
+225
+00:15:51,224 --> 00:15:54,997
+February दो हज़ार छब्बीस के election के बाद बांग्लादेश Nationalist Party की
+
+226
+00:15:54,997 --> 00:16:00,152
+government बनी, अवामी लीग की नहीं। Question number fifteen.
+
+227
+00:16:00,152 --> 00:16:05,470
+The UPSC Expert. Got it right? Challenge three friends to beat you.
+
+228
+00:16:05,470 --> 00:16:08,302
+With reference to places in the news in बांग्लादेश,
+
+229
+00:16:08,302 --> 00:16:11,324
+consider the following statements: Statement one:
+
+230
+00:16:11,324 --> 00:16:16,419
+मोंगला is a port in the south west of the country, near the सुंदरबन. Statement two:
+
+231
+00:16:16,419 --> 00:16:20,666
+गोपालगंज is known as a stronghold of the अवामी League. Statement three:
+
+232
+00:16:20,666 --> 00:16:24,970
+The तीस्ता enters बांग्लादेश after flowing through सिक्किम and West बंगाल.
+
+233
+00:16:24,970 --> 00:16:29,322
+Statement four: The तीस्ता joins the मेघना before it reaches बांग्लादेश.
+
+234
+00:16:29,322 --> 00:16:34,487
+Which of the statements given above is or are correct? Option A, one and three only.
+
+235
+00:16:34,487 --> 00:16:40,482
+Option B, two. three and four only. Option C, one. two and three only. Option D,
+
+236
+00:16:40,482 --> 00:16:45,216
+one. two. three and four. यानी India बांग्लादेश के रिश्ते पर चार statements हैं,
+
+237
+00:16:45,216 --> 00:16:50,352
+और सही statements का code चुनना है। सही जवाब है ऑप्शन सी।
+
+238
+00:16:50,352 --> 00:16:55,482
+पहले तीन statements सही हैं। मोंगला, south west बांग्लादेश का port है,
+
+239
+00:16:55,482 --> 00:16:59,736
+सुंदरबन के पास, गोपालगंज, अवामी लीग का गढ़ है, और तीस्ता,
+
+240
+00:16:59,736 --> 00:17:05,640
+सिक्किम और पश्चिम बंगाल से होकर बांग्लादेश जाती है। चौथा ग़लत है, तीस्ता,
+
+241
+00:17:05,640 --> 00:17:09,682
+मेघना में नहीं, बांग्लादेश के अंदर ब्रह्मपुत्र में मिलती है,
+
+242
+00:17:09,682 --> 00:17:14,646
+जिसे वहाँ जमुना कहते हैं। Question number sixteen. The Concept.
+
+243
+00:17:14,646 --> 00:17:19,708
+You ought to answer. One platform shows posts in the order in which they were made.
+
+244
+00:17:19,708 --> 00:17:23,072
+Another ranks posts by what will hold a user attention.
+
+245
+00:17:23,072 --> 00:17:27,288
+Which one of the following best explains why the second may be asked to carry a
+
+246
+00:17:27,288 --> 00:17:31,490
+greater duty of care? Option A, It earns money from advertisements,
+
+247
+00:17:31,490 --> 00:17:34,475
+while the first cannot do so. Option B,
+
+248
+00:17:34,475 --> 00:17:38,735
+It becomes the author of each post that its users write. Option C,
+
+249
+00:17:38,735 --> 00:17:43,356
+It must first obtain a government licence to display posts. Option D,
+
+250
+00:17:43,356 --> 00:17:46,561
+Its own design decides what is amplified and to whom.
+
+251
+00:17:46,561 --> 00:17:50,339
+यानी सवाल online safety के proposals के पीछे के concept पर है,
+
+252
+00:17:50,339 --> 00:17:54,342
+और चारों options में से सबसे सही explanation चुनना है।
+
+253
+00:17:54,342 --> 00:17:58,678
+सही जवाब है ऑप्शन डी। समय के हिसाब से चलने वाली feed,
+
+254
+00:17:58,678 --> 00:18:03,500
+posts को बस आगे बढ़ाती है। Recommendation system ख़ुद चुनता है कि क्या दिखे,
+
+255
+00:18:03,500 --> 00:18:08,900
+किसे दिखे और कितना दिखे, ताकि लोग ज़्यादा देर रुकें। यानी नुक़सान post से ही नहीं,
+
+256
+00:18:08,900 --> 00:18:13,887
+design से भी हो सकता है। इसलिए audit, disclosure और opt out की बात हो रही है।
+
+257
+00:18:13,887 --> 00:18:16,939
+Question number seventeen. The UPSC Prep Check.
+
+258
+00:18:16,939 --> 00:18:19,722
+Solve this and see where your preparation stands.
+
+259
+00:18:19,722 --> 00:18:22,870
+With reference to the law on children safety online in India,
+
+260
+00:18:22,870 --> 00:18:25,627
+consider the following statements: Statement one:
+
+261
+00:18:25,627 --> 00:18:27,817
+The Digital Personal Data Protection Act,
+
+262
+00:18:27,817 --> 00:18:32,126
+twenty twenty three requires verifiable consent of a parent or lawful guardian to
+
+263
+00:18:32,126 --> 00:18:34,285
+process a child data. Statement two:
+
+264
+00:18:34,285 --> 00:18:38,266
+The Indian Cyber Crime Coordination Centre functions under the Ministry of Women and
+
+265
+00:18:38,266 --> 00:18:40,070
+Child Development. Statement three:
+
+266
+00:18:40,070 --> 00:18:44,121
+The Data Protection Board of India was set up under the Information Technology Act,
+
+267
+00:18:44,121 --> 00:18:48,737
+two thousand. How many of the statements given above are correct? Option A,
+
+268
+00:18:48,737 --> 00:18:53,846
+only one. Option B, only two. Option C, all three.
+
+269
+00:18:53,846 --> 00:18:56,210
+Option D, none.
+
+270
+00:18:56,210 --> 00:18:59,994
+यानी online safety के proposals पर तीन statements हैं,
+
+271
+00:18:59,994 --> 00:19:04,731
+और गिनना है कि कितने सही हैं। सही जवाब है ऑप्शन ए,
+
+272
+00:19:04,731 --> 00:19:08,026
+यानी only one। सिर्फ़ पहला statement सही है।
+
+273
+00:19:08,026 --> 00:19:12,671
+बच्चों के data के लिए parent या lawful guardian की verifiable consent,
+
+274
+00:19:12,671 --> 00:19:17,233
+दो हज़ार तेईस के Act में है। Indian Cyber Crime Coordination Centre,
+
+275
+00:19:17,233 --> 00:19:19,174
+Ministry of Home Affairs के तहत है,
+
+276
+00:19:19,174 --> 00:19:22,651
+और Data Protection Board भी दो हज़ार तेईस के Act से आता है,
+
+277
+00:19:22,651 --> 00:19:27,898
+Information Technology Act से नहीं। Question number eighteen. The UPSC Expert.
+
+278
+00:19:27,898 --> 00:19:30,992
+Got it right? Challenge three friends to beat you.
+
+279
+00:19:30,992 --> 00:19:34,383
+With reference to the consultation paper on online safety,
+
+280
+00:19:34,383 --> 00:19:37,411
+consider the following statements: Statement one:
+
+281
+00:19:37,411 --> 00:19:42,599
+VPN providers and domain name registrars would fall within Online Service Providers.
+
+282
+00:19:42,599 --> 00:19:43,597
+Statement two:
+
+283
+00:19:43,597 --> 00:19:48,092
+Safe harbour protection for online platforms would be withdrawn outright.
+
+284
+00:19:48,092 --> 00:19:50,512
+Statement three: In serious cases,
+
+285
+00:19:50,512 --> 00:19:55,593
+content of verified users would stay up until they reply. Statement four:
+
+286
+00:19:55,593 --> 00:20:00,631
+The proposed Online Safety Fund could receive levies and penalties. Statement five:
+
+287
+00:20:00,631 --> 00:20:03,468
+A complaint could finally be taken to a High Court.
+
+288
+00:20:03,468 --> 00:20:08,346
+Which of the statements given above is or are NOT correct? Option A, two only.
+
+289
+00:20:08,346 --> 00:20:13,389
+Option B, three and four only. Option C, one. two and five only. Option D,
+
+290
+00:20:13,389 --> 00:20:17,709
+two and three only. यानी online safety के proposals पर पाँच statements हैं,
+
+291
+00:20:17,709 --> 00:20:23,001
+और इस बार हमें वो चुनने हैं जो सही नहीं हैं। सही जवाब है ऑप्शन डी।
+
+292
+00:20:23,001 --> 00:20:28,224
+दूसरा और तीसरा statement सही नहीं हैं। Safe harbour पूरी तरह हटाया नहीं जा रहा,
+
+293
+00:20:28,224 --> 00:20:31,659
+जो provider अपनी legal duties निभाए, उसे मिलता रहेगा।
+
+294
+00:20:31,659 --> 00:20:36,075
+और sextortion या deepfake जैसे serious cases में content तुरंत हटेगा,
+
+295
+00:20:36,075 --> 00:20:40,571
+user verified हो या नहीं। बाक़ी तीन statements proposals से मेल खाते हैं,
+
+296
+00:20:40,571 --> 00:20:45,149
+ये अभी law नहीं हैं। Question number nineteen. The Concept.
+
+297
+00:20:45,149 --> 00:20:48,670
+You ought to answer. Under the सेवा भोज योजना,
+
+298
+00:20:48,670 --> 00:20:52,199
+an eligible institution gets back a part, and not the whole,
+
+299
+00:20:52,199 --> 00:20:56,216
+of the GST it has paid on food items bought within its State.
+
+300
+00:20:56,216 --> 00:20:59,724
+Which one of the following best explains this? Option A,
+
+301
+00:20:59,724 --> 00:21:05,410
+GST has a Central and a State share, and the scheme returns the former. Option B,
+
+302
+00:21:05,410 --> 00:21:11,199
+The GST Council has capped tax refunds to charitable bodies at half of the tax paid.
+
+303
+00:21:11,199 --> 00:21:12,180
+Option C,
+
+304
+00:21:12,180 --> 00:21:16,752
+The balance is given to the donors of the institution as relief in income tax.
+
+305
+00:21:16,752 --> 00:21:17,620
+Option D,
+
+306
+00:21:17,620 --> 00:21:22,262
+The scheme covers purchases made from government agencies and not from the market.
+
+307
+00:21:22,262 --> 00:21:26,304
+यानी सवाल सेवा भोज योजना और GST के पीछे के concept पर है,
+
+308
+00:21:26,304 --> 00:21:32,104
+और चारों options में से सबसे सही explanation चुनना है। सही जवाब है ऑप्शन ए।
+
+309
+00:21:32,104 --> 00:21:36,110
+State के अंदर ख़रीदे गए सामान पर GST के दो हिस्से होते हैं,
+
+310
+00:21:36,110 --> 00:21:39,923
+एक Centre का और एक State का, यह Centre की अपनी scheme है,
+
+311
+00:21:39,923 --> 00:21:44,467
+इसलिए वह सिर्फ़ अपना हिस्सा लौटा सकती है, State का हिस्सा वापस नहीं आता,
+
+312
+00:21:44,467 --> 00:21:49,965
+यानी पूरा GST नहीं, सिर्फ़ Central share मिलता है। Question number twenty.
+
+313
+00:21:49,965 --> 00:21:54,519
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+314
+00:21:54,519 --> 00:21:58,391
+With reference to the सेवा भोज योजना, consider the following statements:
+
+315
+00:21:58,391 --> 00:21:59,329
+Statement one:
+
+316
+00:21:59,329 --> 00:22:03,179
+It is a Centrally Sponsored Scheme whose cost is shared with the States.
+
+317
+00:22:03,179 --> 00:22:04,015
+Statement two:
+
+318
+00:22:04,015 --> 00:22:07,893
+It runs under the कला संस्कृति विकास योजना of the Ministry of Culture.
+
+319
+00:22:07,893 --> 00:22:08,715
+Statement three:
+
+320
+00:22:08,715 --> 00:22:12,616
+The institutions it helps have to serve food free and without discrimination.
+
+321
+00:22:12,616 --> 00:22:17,615
+Which of the statements given above is or are correct? Option A, one and two only.
+
+322
+00:22:17,615 --> 00:22:22,395
+Option B, two and three only. Option C, one and three only. Option D, one.
+
+323
+00:22:22,395 --> 00:22:26,095
+two and three. यानी सेवा भोज योजना और GST पर तीन statements हैं,
+
+324
+00:22:26,095 --> 00:22:31,406
+और सही statements का code चुनना है। सही जवाब है ऑप्शन बी।
+
+325
+00:22:31,406 --> 00:22:33,843
+दूसरा और तीसरा statement सही हैं,
+
+326
+00:22:33,843 --> 00:22:38,041
+scheme Ministry of Culture की कला संस्कृति विकास योजना का हिस्सा है,
+
+327
+00:22:38,041 --> 00:22:42,750
+और खाना free और बिना किसी भेदभाव के देना होता है, पहला ग़लत है,
+
+328
+00:22:42,750 --> 00:22:46,704
+यह Central Sector Scheme है, यानी पूरा ख़र्च Centre उठाता है,
+
+329
+00:22:46,704 --> 00:22:51,200
+States के साथ बाँटा नहीं जाता। Question number twenty one.
+
+330
+00:22:51,200 --> 00:22:56,438
+The UPSC Expert. Got it right? Challenge three friends to beat you.
+
+331
+00:22:56,438 --> 00:23:00,681
+Consider the following statements about the conditions an institution has to meet
+
+332
+00:23:00,681 --> 00:23:03,205
+under the सेवा भोज योजना: Statement one:
+
+333
+00:23:03,205 --> 00:23:07,380
+It should have fed at least five thousand people a month over the previous three
+
+334
+00:23:07,380 --> 00:23:11,576
+years. Statement two: The District Magistrate has to certify this record.
+
+335
+00:23:11,576 --> 00:23:12,669
+Statement three:
+
+336
+00:23:12,669 --> 00:23:16,806
+It may at the same time draw on another government scheme for the same free food.
+
+337
+00:23:16,806 --> 00:23:17,841
+Statement four:
+
+338
+00:23:17,841 --> 00:23:21,887
+A company registered under Section eight of the Companies Act can apply.
+
+339
+00:23:21,887 --> 00:23:26,962
+How many of the statements given above are correct? Option A, only one. Option B,
+
+340
+00:23:26,962 --> 00:23:32,135
+only two. Option C, only three. Option D, all four.
+
+341
+00:23:32,135 --> 00:23:35,834
+यानी सेवा भोज योजना और GST पर चार statements हैं,
+
+342
+00:23:35,834 --> 00:23:40,404
+और गिनना है कि कितने सही हैं। सही जवाब है ऑप्शन सी,
+
+343
+00:23:40,404 --> 00:23:44,880
+यानी only three। पहला, दूसरा और चौथा statement सही हैं,
+
+344
+00:23:44,880 --> 00:23:48,398
+तीन साल से हर महीने कम से कम पाँच हज़ार लोगों को खाना,
+
+345
+00:23:48,398 --> 00:23:53,249
+और District Magistrate का certificate, Section आठ company भी apply कर सकती है,
+
+346
+00:23:53,249 --> 00:23:56,150
+क्योंकि वह charity के लिए बनती है, तीसरा ग़लत है,
+
+347
+00:23:56,150 --> 00:24:01,467
+उसी free खाने के लिए किसी दूसरी government scheme का पैसा लेने वाली संस्था eligible
+
+348
+00:24:01,467 --> 00:24:05,984
+नहीं है। Question number twenty two. The Concept. You ought to answer.
+
+349
+00:24:05,984 --> 00:24:10,530
+A resolution in नागालैंड treats four communities as non indigenous residents,
+
+350
+00:24:10,530 --> 00:24:12,862
+although they are Scheduled Tribes in that State.
+
+351
+00:24:12,862 --> 00:24:17,867
+Which one of the following best explains how the two can stand together? Option A,
+
+352
+00:24:17,867 --> 00:24:22,900
+A State Assembly can take a community off the list of Scheduled Tribes. Option B,
+
+353
+00:24:22,900 --> 00:24:27,874
+One status rests on a constitutional order, the other on the State own test.
+
+354
+00:24:27,874 --> 00:24:28,949
+Option C,
+
+355
+00:24:28,949 --> 00:24:33,513
+The Constitution reserves Scheduled Tribe status for the natives of a State.
+
+356
+00:24:33,513 --> 00:24:34,418
+Option D,
+
+357
+00:24:34,418 --> 00:24:39,899
+Scheduled Tribe status ends once a State notifies a register of its inhabitants.
+
+358
+00:24:39,899 --> 00:24:44,591
+यानी सवाल नागालैंड का indigenous inhabitants register के पीछे के concept पर है,
+
+359
+00:24:44,591 --> 00:24:50,476
+और चारों options में से सबसे सही explanation चुनना है। सही जवाब है ऑप्शन बी।
+
+360
+00:24:50,476 --> 00:24:54,963
+Scheduled Tribe का status, Constitution के तहत निकले order से मिलता है,
+
+361
+00:24:54,963 --> 00:24:57,828
+नागालैंड के लिए यह उन्नीस सौ सत्तर का order है,
+
+362
+00:24:57,828 --> 00:25:00,489
+और State इस list को ख़ुद नहीं बदल सकता,
+
+363
+00:25:00,489 --> 00:25:03,678
+जबकि indigenous inhabitant State की अपनी category है,
+
+364
+00:25:03,678 --> 00:25:08,304
+इसलिए कोई community पहली list में होकर भी दूसरी से बाहर रह सकती है।
+
+365
+00:25:08,304 --> 00:25:11,857
+Question number twenty three. The UPSC Prep Check.
+
+366
+00:25:11,857 --> 00:25:14,958
+Solve this and see where your preparation stands.
+
+367
+00:25:14,958 --> 00:25:18,749
+With reference to the Register of Indigenous Inhabitants of नागालैंड,
+
+368
+00:25:18,749 --> 00:25:22,040
+consider the following statements: Statement one:
+
+369
+00:25:22,040 --> 00:25:27,879
+It is meant to guide the issue of Indigenous Inhabitant Certificates. Statement two:
+
+370
+00:25:27,879 --> 00:25:33,157
+It was first notified in twenty nineteen, but was then put off. Statement three:
+
+371
+00:25:33,157 --> 00:25:38,549
+The Bill of twenty twenty six to give it legal force was introduced in the लोक सभा.
+
+372
+00:25:38,549 --> 00:25:44,151
+Which of the statements given above is or are correct? Option A, one and two only.
+
+373
+00:25:44,151 --> 00:25:49,225
+Option B, one and three only. Option C, two and three only. Option D, one.
+
+374
+00:25:49,225 --> 00:25:50,047
+two and three.
+
+375
+00:25:50,047 --> 00:25:54,055
+यानी नागालैंड का indigenous inhabitants register पर तीन statements हैं,
+
+376
+00:25:54,055 --> 00:25:59,361
+और सही statements का code चुनना है। सही जवाब है ऑप्शन ए।
+
+377
+00:25:59,361 --> 00:26:01,672
+पहला और दूसरा statement सही हैं,
+
+378
+00:26:01,672 --> 00:26:05,570
+यह register Indigenous Inhabitant Certificates देने का आधार बनेगा,
+
+379
+00:26:05,570 --> 00:26:11,058
+और दो हज़ार उन्नीस में notify होने के बाद tribal bodies के विरोध पर इसे रोक दिया गया
+
+380
+00:26:11,058 --> 00:26:14,936
+था, तीसरा ग़लत है, दो हज़ार छब्बीस का Bill लोक सभा में नहीं,
+
+381
+00:26:14,936 --> 00:26:19,665
+नागालैंड की State Assembly में आया है। Question number twenty four.
+
+382
+00:26:19,665 --> 00:26:25,057
+The UPSC Expert. Got it right? Challenge three friends to beat you.
+
+383
+00:26:25,057 --> 00:26:29,004
+Consider the following statements about the legal safeguards of नागालैंड:
+
+384
+00:26:29,004 --> 00:26:32,439
+Statement one: Under Article three hundred seventy one A,
+
+385
+00:26:32,439 --> 00:26:37,215
+every Act of Parliament needs the consent of the State Assembly before it applies to
+
+386
+00:26:37,215 --> 00:26:38,832
+नागालैंड. Statement two:
+
+387
+00:26:38,832 --> 00:26:42,934
+The Inner Line Permit draws its legal base from the बंगाल Eastern Frontier
+
+388
+00:26:42,934 --> 00:26:46,059
+Regulation, eighteen seventy three. Statement three:
+
+389
+00:26:46,059 --> 00:26:50,642
+The ownership and transfer of land and its resources is a matter that Article three
+
+390
+00:26:50,642 --> 00:26:52,354
+hundred seventy one A protects.
+
+391
+00:26:52,354 --> 00:26:56,478
+Which one of the following conclusions based on the above statements is correct?
+
+392
+00:26:56,478 --> 00:27:00,505
+Option A, There are two correct statements, that include statement two. Option B,
+
+393
+00:27:00,505 --> 00:27:05,547
+There is only one correct statement. Option C, All three statements are correct.
+
+394
+00:27:05,547 --> 00:27:07,466
+Option D, There is no correct statement.
+
+395
+00:27:07,466 --> 00:27:12,035
+यानी नागालैंड का indigenous inhabitants register पर तीन statements हैं,
+
+396
+00:27:12,035 --> 00:27:17,006
+और सही conclusion चुनना है कि कितने और कौन से statements सही हैं।
+
+397
+00:27:17,006 --> 00:27:21,927
+सही जवाब है ऑप्शन ए। दूसरा और तीसरा statement सही हैं,
+
+398
+00:27:21,927 --> 00:27:26,087
+Inner Line Permit का legal base अठारह सौ तिहत्तर का Regulation है,
+
+399
+00:27:26,087 --> 00:27:30,894
+और land की ownership और transfer, Article तीन सौ इकहत्तर A में आते हैं,
+
+400
+00:27:30,894 --> 00:27:35,304
+पहला ग़लत है, Article तीन सौ इकहत्तर A हर central law पर नहीं,
+
+401
+00:27:35,304 --> 00:27:40,259
+सिर्फ़ चार subjects पर लागू है, religious या social practices, customary law,
+
+402
+00:27:40,259 --> 00:27:45,340
+customary justice और land। Question number twenty five. The Concept.
+
+403
+00:27:45,340 --> 00:27:46,555
+You ought to answer.
+
+404
+00:27:46,555 --> 00:27:51,040
+Several Indian airfields near the LAC lie lower than the Chinese bases on the
+
+405
+00:27:51,040 --> 00:27:55,348
+Tibetan Plateau. With reference to aircraft taking off from very high airfields,
+
+406
+00:27:55,348 --> 00:27:58,442
+consider the following statements: Statement one:
+
+407
+00:27:58,442 --> 00:28:02,857
+Thin air lowers the lift of the wings and the thrust of the engines. Statement two:
+
+408
+00:28:02,857 --> 00:28:06,962
+An aircraft can carry a heavier load from there than from a low airfield.
+
+409
+00:28:06,962 --> 00:28:10,528
+Statement three: A longer run on the runway may be needed.
+
+410
+00:28:10,528 --> 00:28:16,043
+Which of the statements given above is or are correct? Option A, one only. Option B,
+
+411
+00:28:16,043 --> 00:28:22,029
+one and two only. Option C, one and three only. Option D, two and three only.
+
+412
+00:28:22,029 --> 00:28:25,640
+यानी LAC के पास infrastructure पर तीन statements हैं,
+
+413
+00:28:25,640 --> 00:28:29,785
+और सही statements का code चुनना है। सही जवाब है ऑप्शन सी।
+
+414
+00:28:29,785 --> 00:28:33,996
+पहला और तीसरा statement सही हैं, ऊँचाई पर हवा पतली होती है,
+
+415
+00:28:33,996 --> 00:28:37,117
+इसलिए wings को कम lift और engine को कम thrust मिलता है,
+
+416
+00:28:37,117 --> 00:28:40,775
+और runway पर लंबा दौड़ना पड़ता है, दूसरा उल्टा है,
+
+417
+00:28:40,775 --> 00:28:43,622
+वहाँ से aircraft को कम load लेकर उड़ना पड़ता है,
+
+418
+00:28:43,622 --> 00:28:48,295
+इसीलिए India के नीचे वाले airfields एक advantage हैं। Question number twenty six.
+
+419
+00:28:48,295 --> 00:28:52,422
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+420
+00:28:52,422 --> 00:28:57,697
+Consider the following pairs, Project and What it does: Pair one: ज़ोजिला Tunnel,
+
+421
+00:28:57,697 --> 00:29:01,077
+All weather road link to लद्दाख. Pair two: अटल Tunnel,
+
+422
+00:29:01,077 --> 00:29:06,177
+Runs beneath the रोहतांग Pass. Pair three: सेला Tunnel, Road link to north सिक्किम.
+
+423
+00:29:06,177 --> 00:29:11,058
+Pair four: हारमुती नाहरलागुन line, Rail link to the कश्मीर Valley.
+
+424
+00:29:11,058 --> 00:29:16,110
+How many of the pairs given above are correctly matched? Option A, only one.
+
+425
+00:29:16,110 --> 00:29:21,193
+Option B, only two. Option C, only three. Option D,
+
+426
+00:29:21,193 --> 00:29:26,210
+all four. यानी LAC के पास infrastructure पर चार pairs हैं,
+
+427
+00:29:26,210 --> 00:29:31,021
+और गिनना है कि कितने सही match हुए हैं। सही जवाब है ऑप्शन बी,
+
+428
+00:29:31,021 --> 00:29:36,273
+यानी only two। पहले दो pairs सही हैं, ज़ोजिला Tunnel लद्दाख के लिए है,
+
+429
+00:29:36,273 --> 00:29:40,251
+और अटल Tunnel रोहतांग Pass के नीचे से जाती है, तीसरा ग़लत है,
+
+430
+00:29:40,251 --> 00:29:44,752
+सेला Tunnel सिक्किम में नहीं, अरुणाचल प्रदेश में है, और चौथा भी ग़लत है,
+
+431
+00:29:44,752 --> 00:29:50,231
+हारमुती से नाहरलागुन की line ने कश्मीर को नहीं, अरुणाचल प्रदेश को rail से जोड़ा।
+
+432
+00:29:50,231 --> 00:29:54,611
+Question number twenty seven. The UPSC Expert. Got it right?
+
+433
+00:29:54,611 --> 00:29:56,690
+Challenge three friends to beat you.
+
+434
+00:29:56,690 --> 00:30:00,737
+Consider the following statements about roads and tunnels near the LAC:
+
+435
+00:30:00,737 --> 00:30:01,872
+Statement one:
+
+436
+00:30:01,872 --> 00:30:06,076
+The अरुणाचल Frontier Highway is numbered National Highway nine hundred thirteen.
+
+437
+00:30:06,076 --> 00:30:07,119
+Statement two:
+
+438
+00:30:07,119 --> 00:30:11,676
+The road to दौलत बेग ओल्डी has been widened to two lanes over its full length.
+
+439
+00:30:11,676 --> 00:30:16,804
+Statement three: A Class seventy bridge can take loads of up to seventy tonnes.
+
+440
+00:30:16,804 --> 00:30:17,565
+Statement four:
+
+441
+00:30:17,565 --> 00:30:22,265
+The New Austrian Tunnelling Method is used to deal with unstable rock.
+
+442
+00:30:22,265 --> 00:30:23,351
+Statement five:
+
+443
+00:30:23,351 --> 00:30:27,595
+The Border Roads Organisation now works under the Prime Minister Office.
+
+444
+00:30:27,595 --> 00:30:32,840
+Which of the statements given above is or are NOT correct? Option A, two only.
+
+445
+00:30:32,840 --> 00:30:38,139
+Option B, one and four only. Option C, two. three and five only. Option D,
+
+446
+00:30:38,139 --> 00:30:42,563
+two and five only. यानी LAC के पास infrastructure पर पाँच statements हैं,
+
+447
+00:30:42,563 --> 00:30:47,330
+और इस बार हमें वो चुनने हैं जो सही नहीं हैं। सही जवाब है ऑप्शन डी।
+
+448
+00:30:47,330 --> 00:30:52,108
+सवाल NOT correct पूछ रहा है, और दूसरा और पाँचवाँ statement ग़लत हैं,
+
+449
+00:30:52,108 --> 00:30:57,031
+दौलत बेग ओल्डी की road अब भी single lane है, उसे चौड़ा करना एक सुझाव है,
+
+450
+00:30:57,031 --> 00:31:02,222
+और Border Roads Organisation को Prime Minister Office के तहत लाना भी अभी proposal ही
+
+451
+00:31:02,222 --> 00:31:07,991
+है, बाक़ी तीनों statements सही हैं। Question number twenty eight. The Concept.
+
+452
+00:31:07,991 --> 00:31:09,756
+You ought to answer.
+
+453
+00:31:09,756 --> 00:31:14,766
+A port deepens its entry channel so that larger ships can call. After that,
+
+454
+00:31:14,766 --> 00:31:18,403
+it has to take out the silt that settles there every year.
+
+455
+00:31:18,403 --> 00:31:23,241
+Which one of the following best describes the two activities, in that order?
+
+456
+00:31:23,241 --> 00:31:28,933
+Option A, Capital dredging in both cases, as the channel is the same. Option B,
+
+457
+00:31:28,933 --> 00:31:33,850
+Maintenance dredging, followed by capital dredging. Option C, Capital dredging,
+
+458
+00:31:33,850 --> 00:31:38,918
+followed by maintenance dredging. Option D, Maintenance dredging in both cases,
+
+459
+00:31:38,918 --> 00:31:40,926
+as the port already exists.
+
+460
+00:31:40,926 --> 00:31:45,338
+यानी सवाल dredging और infrastructure status के पीछे के concept पर है,
+
+461
+00:31:45,338 --> 00:31:50,745
+और concept लगाकर सही जवाब निकालना है। सही जवाब है ऑप्शन सी।
+
+462
+00:31:50,745 --> 00:31:54,978
+पहला काम नई गहराई बनाता है, इसलिए वह capital dredging है,
+
+463
+00:31:54,978 --> 00:32:00,382
+दूसरा काम उसी गहराई को बनाए रखता है, यानी हर साल जमा होने वाली silt हटाना,
+
+464
+00:32:00,382 --> 00:32:05,051
+इसलिए वह maintenance dredging है, याद रखिए, capital मतलब depth बनाना,
+
+465
+00:32:05,051 --> 00:32:09,445
+और maintenance मतलब depth बचाना। Question number twenty nine.
+
+466
+00:32:09,445 --> 00:32:14,198
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+467
+00:32:14,198 --> 00:32:16,130
+Match List one with List two,
+
+468
+00:32:16,130 --> 00:32:20,573
+where List one is Initiative and List two is What it is about: A,
+
+469
+00:32:20,573 --> 00:32:22,664
+सागरमाला Programme. one,
+
+470
+00:32:22,664 --> 00:32:27,248
+Making India a leading maritime and shipbuilding power. B,
+
+471
+00:32:27,248 --> 00:32:30,758
+Maritime अमृत काल Vision twenty forty seven. two,
+
+472
+00:32:30,758 --> 00:32:35,832
+Building up Indian dredging capacity proposed. C, समुद्र मंथन. three,
+
+473
+00:32:35,832 --> 00:32:41,592
+Growth led by ports and better port links. D, Harmonised Master List. four,
+
+474
+00:32:41,592 --> 00:32:44,628
+Easier long term finance for the sectors it names.
+
+475
+00:32:44,628 --> 00:32:50,182
+Select the correct answer using the code given below: Option A, A, three. B,
+
+476
+00:32:50,182 --> 00:32:55,726
+one. C, two. D, four. Option B, A, one. B, three. C,
+
+477
+00:32:55,726 --> 00:33:01,532
+two. D, four. Option C, A, three. B, two. C, one. D,
+
+478
+00:33:01,532 --> 00:33:06,899
+four. Option D, A, three. B, one. C, four. D, two.
+
+479
+00:33:06,899 --> 00:33:11,659
+यानी dredging और infrastructure status पर List one को List two से match करना है,
+
+480
+00:33:11,659 --> 00:33:15,953
+और सही code चुनना है। सही जवाब है ऑप्शन ए।
+
+481
+00:33:15,953 --> 00:33:18,927
+सागरमाला का मतलब है ports के सहारे development,
+
+482
+00:33:18,927 --> 00:33:24,400
+Maritime अमृत काल Vision दो हज़ार सैंतालीस का target है India को बड़ी maritime power
+
+483
+00:33:24,400 --> 00:33:29,361
+बनाना, समुद्र मंथन अभी एक proposal है, India की dredging capacity बढ़ाने के लिए,
+
+484
+00:33:29,361 --> 00:33:34,312
+और Harmonised Master List में नाम आने से long term finance आसान होता है।
+
+485
+00:33:34,312 --> 00:33:39,021
+Question number thirty. The UPSC Expert. Got it right?
+
+486
+00:33:39,021 --> 00:33:43,858
+Challenge three friends to beat you. With reference to the dredging sector of India,
+
+487
+00:33:43,858 --> 00:33:46,968
+consider the following statements: Statement one:
+
+488
+00:33:46,968 --> 00:33:51,804
+The need for maintenance dredging in the ten years up to twenty thirty five is put
+
+489
+00:33:51,804 --> 00:33:55,148
+higher than that for capital dredging. Statement two:
+
+490
+00:33:55,148 --> 00:33:59,154
+Indian companies have done most of the capital dredging of the past decade.
+
+491
+00:33:59,154 --> 00:34:00,264
+Statement three:
+
+492
+00:34:00,264 --> 00:34:05,096
+Dredgers are already on the Harmonised Master List of infrastructure sub sectors.
+
+493
+00:34:05,096 --> 00:34:06,228
+Statement four:
+
+494
+00:34:06,228 --> 00:34:10,719
+Most of the hopper and cutter dredgers in the country are of small or medium size.
+
+495
+00:34:10,719 --> 00:34:16,244
+Which of the statements given above is or are correct? Option A, two and three only.
+
+496
+00:34:16,244 --> 00:34:20,979
+Option B, one and four only. Option C, one. two and four only.
+
+497
+00:34:20,979 --> 00:34:23,173
+Option D, one. three and four only.
+
+498
+00:34:23,173 --> 00:34:26,956
+यानी dredging और infrastructure status पर चार statements हैं,
+
+499
+00:34:26,956 --> 00:34:32,697
+और सही statements का code चुनना है। सही जवाब है ऑप्शन बी।
+
+500
+00:34:32,697 --> 00:34:34,876
+पहला और चौथा statement सही हैं,
+
+501
+00:34:34,876 --> 00:34:39,845
+maintenance dredging की ज़रूरत दो हज़ार million cubic metres है और capital की एक
+
+502
+00:34:39,845 --> 00:34:45,102
+हज़ार दो सौ million, और ज़्यादातर dredgers small या medium हैं, दूसरा ग़लत है,
+
+503
+00:34:45,102 --> 00:34:49,917
+नब्बे percent से ज़्यादा capital dredging foreign companies ने की, तीसरा भी ग़लत है,
+
+504
+00:34:49,917 --> 00:34:54,938
+list में dredgers का नाम अभी सिर्फ़ proposal है। Question number thirty one.
+
+505
+00:34:54,938 --> 00:35:00,584
+The Concept. You ought to answer. Consider the following statements: Statement one:
+
+506
+00:35:00,584 --> 00:35:04,922
+Keeping a traditional performing art alive takes more than recording it for an
+
+507
+00:35:04,922 --> 00:35:06,431
+archive. Statement two:
+
+508
+00:35:06,431 --> 00:35:10,618
+Intangible heritage lives through practice and through its handing down to the
+
+509
+00:35:10,618 --> 00:35:12,154
+young. Statement three:
+
+510
+00:35:12,154 --> 00:35:16,796
+UNESCO Convention of two thousand three deals with monuments and archaeological
+
+511
+00:35:16,796 --> 00:35:20,734
+sites. Which one of the following is correct in respect of the above statements?
+
+512
+00:35:20,734 --> 00:35:24,578
+Option A, both Statement two and Statement three are correct,
+
+513
+00:35:24,578 --> 00:35:28,712
+and both of them explain Statement one. Option B,
+
+514
+00:35:28,712 --> 00:35:31,673
+both Statement two and Statement three are correct,
+
+515
+00:35:31,673 --> 00:35:35,505
+but only one of them explains Statement one. Option C,
+
+516
+00:35:35,505 --> 00:35:40,329
+only one of Statements two and three is correct, and that explains Statement one.
+
+517
+00:35:40,329 --> 00:35:44,154
+Option D, neither Statement two nor Statement three is correct.
+
+518
+00:35:44,154 --> 00:35:47,819
+यानी CSR और living heritage पर तीन statements हैं,
+
+519
+00:35:47,819 --> 00:35:53,771
+और देखना है कि Statement two और three में से कौन सही है और Statement one को explain
+
+520
+00:35:53,771 --> 00:35:59,257
+करता है। सही जवाब है ऑप्शन सी। दूसरा statement सही है और पहले को explain करता है,
+
+521
+00:35:59,257 --> 00:36:03,825
+dance या craft उन लोगों में ज़िंदा रहता है जो उसे करते और सिखाते हैं,
+
+522
+00:36:03,825 --> 00:36:06,298
+सिर्फ़ recording से नहीं, तीसरा ग़लत है,
+
+523
+00:36:06,298 --> 00:36:10,948
+monuments और archaeological sites उन्नीस सौ बहत्तर वाले Convention में आते हैं,
+
+524
+00:36:10,948 --> 00:36:15,284
+दो हज़ार तीन वाला Convention intangible heritage के लिए है।
+
+525
+00:36:15,284 --> 00:36:18,713
+Question number thirty two. The UPSC Prep Check.
+
+526
+00:36:18,713 --> 00:36:21,915
+Solve this and see where your preparation stands.
+
+527
+00:36:21,915 --> 00:36:25,510
+Which of the following are covered by Schedule VII of the Companies Act,
+
+528
+00:36:25,510 --> 00:36:30,491
+twenty thirteen, as it stands at present? Statement one:
+
+529
+00:36:30,491 --> 00:36:35,240
+Restoration of buildings and sites of historical importance. Statement two:
+
+530
+00:36:35,240 --> 00:36:38,349
+Setting up of public libraries. Statement three:
+
+531
+00:36:38,349 --> 00:36:41,059
+Promotion of traditional arts and handicrafts.
+
+532
+00:36:41,059 --> 00:36:46,622
+Select the correct answer using the code given below: Option A, one and two only.
+
+533
+00:36:46,622 --> 00:36:52,120
+Option B, two and three only. Option C, one. two and three. Option D,
+
+534
+00:36:52,120 --> 00:36:57,080
+one and three only. यानी CSR और living heritage पर तीन statements हैं,
+
+535
+00:36:57,080 --> 00:37:02,251
+और सही statements का code चुनना है। सही जवाब है ऑप्शन सी।
+
+536
+00:37:02,251 --> 00:37:03,100
+तीनों सही हैं,
+
+537
+00:37:03,100 --> 00:37:07,621
+आज के Schedule VII में पुरानी historical buildings और sites को restore करना,
+
+538
+00:37:07,621 --> 00:37:12,017
+public libraries बनाना, और traditional arts और handicrafts को बढ़ावा देना,
+
+539
+00:37:12,017 --> 00:37:16,775
+तीनों आते हैं, चिंता draft की है, जिसमें restoration का ज़िक्र हटा दिया गया है,
+
+540
+00:37:16,775 --> 00:37:22,623
+पर सवाल आज के law पर है। Question number thirty three. The UPSC Expert.
+
+541
+00:37:22,623 --> 00:37:27,197
+Got it right? Challenge three friends to beat you. Consider the following assertion:
+
+542
+00:37:27,197 --> 00:37:32,319
+The draft CSR wording leaves support for living heritage uncertain.
+
+543
+00:37:32,319 --> 00:37:35,733
+Consider the following statements: Statement one:
+
+544
+00:37:35,733 --> 00:37:38,141
+The draft does not name documentation,
+
+545
+00:37:38,141 --> 00:37:42,103
+digitisation or the training of practitioners. Statement two:
+
+546
+00:37:42,103 --> 00:37:47,167
+The curb on one off events may also touch festivals and workshops that are part of a
+
+547
+00:37:47,167 --> 00:37:49,109
+longer project. Statement three:
+
+548
+00:37:49,109 --> 00:37:53,211
+The draft takes art and culture out of the list of eligible activities.
+
+549
+00:37:53,211 --> 00:37:57,256
+Which of the statements given above support or supports the above assertion?
+
+550
+00:37:57,256 --> 00:38:02,431
+Option A, one only. Option B, one. two and three. Option C,
+
+551
+00:38:02,431 --> 00:38:05,572
+two and three only. Option D, one and two only.
+
+552
+00:38:05,572 --> 00:38:08,608
+यानी CSR और living heritage पर एक assertion है,
+
+553
+00:38:08,608 --> 00:38:13,568
+और देखना है कि कौन से statements उसे support करते हैं या उसका basis हैं।
+
+554
+00:38:13,568 --> 00:38:18,653
+सही जवाब है ऑप्शन डी। पहला और दूसरा statement assertion को support करते हैं,
+
+555
+00:38:18,653 --> 00:38:22,704
+draft में documentation, digitisation और training का नाम नहीं है,
+
+556
+00:38:22,704 --> 00:38:28,324
+और one off events पर रोक, festivals और workshops को भी छू सकती है, तीसरा सच नहीं है,
+
+557
+00:38:28,324 --> 00:38:33,385
+art and culture list से हटा नहीं है, बस restoration की बात हट गई है।
+
+558
+00:38:33,385 --> 00:38:38,054
+Question number thirty four. The Concept. You ought to answer. The Research,
+
+559
+00:38:38,054 --> 00:38:42,900
+Development and Innovation Scheme offers long term loans and equity instead of
+
+560
+00:38:42,900 --> 00:38:46,801
+grants, to projects at Technology Readiness Level four and above.
+
+561
+00:38:46,801 --> 00:38:50,433
+Which one of the following best explains this design? Option A,
+
+562
+00:38:50,433 --> 00:38:55,451
+To pay for basic research in universities before any use is in sight. Option B,
+
+563
+00:38:55,451 --> 00:39:00,025
+To meet the day to day expenses of companies with products on sale. Option C,
+
+564
+00:39:00,025 --> 00:39:04,312
+To replace the budget support given to public research laboratories. Option D,
+
+565
+00:39:04,312 --> 00:39:07,751
+To draw private money into carrying tested ideas to the market.
+
+566
+00:39:07,751 --> 00:39:12,357
+यानी सवाल RDI Scheme और Technology Development Board के पीछे के concept पर है,
+
+567
+00:39:12,357 --> 00:39:16,657
+और चारों options में से सबसे सही explanation चुनना है।
+
+568
+00:39:16,657 --> 00:39:18,711
+सही जवाब है ऑप्शन डी।
+
+569
+00:39:18,711 --> 00:39:23,475
+Technology Readiness Level चार का मतलब है कि idea laboratory में काम कर चुका है,
+
+570
+00:39:23,475 --> 00:39:28,668
+अब उसे बड़े scale पर बनाना और बेचना है, loan और equity इसी stage के लिए ठीक हैं,
+
+571
+00:39:28,668 --> 00:39:33,011
+क्योंकि product चला तो पैसा लौट सकता है, और बाक़ी पैसा company लगाती है,
+
+572
+00:39:33,011 --> 00:39:37,915
+इससे private money भी आता है। Question number thirty five. The UPSC Prep Check.
+
+573
+00:39:37,915 --> 00:39:42,071
+Solve this and see where your preparation stands. With reference to the Research,
+
+574
+00:39:42,071 --> 00:39:46,491
+Development and Innovation Scheme, consider the following statements: Statement one:
+
+575
+00:39:46,491 --> 00:39:49,551
+It provides short term loans to start ups. Statement two:
+
+576
+00:39:49,551 --> 00:39:53,491
+It usually meets the whole of the assessed cost of a project. Statement three:
+
+577
+00:39:53,491 --> 00:39:57,453
+Its first level fund is set up under the अनुसंधान National Research Foundation.
+
+578
+00:39:57,453 --> 00:40:01,711
+Which of the statements given above is or are correct? Option A, three only.
+
+579
+00:40:01,711 --> 00:40:06,222
+Option B, two only. Option C, one and two only. Option D,
+
+580
+00:40:06,222 --> 00:40:08,259
+two and three only.
+
+581
+00:40:08,259 --> 00:40:12,804
+यानी RDI Scheme और Technology Development Board पर तीन statements हैं,
+
+582
+00:40:12,804 --> 00:40:17,594
+और सही statements का code चुनना है। सही जवाब है ऑप्शन ए।
+
+583
+00:40:17,594 --> 00:40:21,902
+सिर्फ़ तीसरा statement सही है, पहले level का Special Purpose Fund,
+
+584
+00:40:21,902 --> 00:40:26,264
+अनुसंधान National Research Foundation के तहत बना है, पहला ग़लत है,
+
+585
+00:40:26,264 --> 00:40:29,878
+scheme में short term loans नहीं, long term loans और equity हैं,
+
+586
+00:40:29,878 --> 00:40:35,121
+और दूसरा भी ग़लत है, आम तौर पर project cost का पचास percent तक ही मिलता है।
+
+587
+00:40:35,121 --> 00:40:39,051
+Question number thirty six. The UPSC Expert. Got it right?
+
+588
+00:40:39,051 --> 00:40:41,080
+Challenge three friends to beat you.
+
+589
+00:40:41,080 --> 00:40:43,616
+With reference to the Technology Development Board,
+
+590
+00:40:43,616 --> 00:40:46,500
+consider the following statements: Statement one:
+
+591
+00:40:46,500 --> 00:40:51,197
+It is a statutory body set up under an Act of nineteen ninety five. Statement two:
+
+592
+00:40:51,197 --> 00:40:55,373
+It functions under the Department of Science and Technology. Statement three:
+
+593
+00:40:55,373 --> 00:41:00,089
+Its own mandate allows grants, although the RDI Scheme does not provide for them.
+
+594
+00:41:00,089 --> 00:41:01,143
+Statement four:
+
+595
+00:41:01,143 --> 00:41:05,556
+It can support the adaptation of imported technology for use in India.
+
+596
+00:41:05,556 --> 00:41:10,847
+How many of the statements given above are correct? Option A, only one. Option B,
+
+597
+00:41:10,847 --> 00:41:14,758
+only two. Option C, only three. Option D, all four.
+
+598
+00:41:14,758 --> 00:41:18,988
+यानी RDI Scheme और Technology Development Board पर चार statements हैं,
+
+599
+00:41:18,988 --> 00:41:23,572
+और गिनना है कि कितने सही हैं। सही जवाब है ऑप्शन डी,
+
+600
+00:41:23,572 --> 00:41:26,823
+यानी all four। चारों statements सही हैं,
+
+601
+00:41:26,823 --> 00:41:31,889
+Technology Development Board उन्नीस सौ पचानवे के Act से बनी statutory body है,
+
+602
+00:41:31,889 --> 00:41:35,278
+Department of Science and Technology के तहत काम करती है,
+
+603
+00:41:35,278 --> 00:41:39,167
+और imported technology को India के लिए ढालने में भी मदद करती है,
+
+604
+00:41:39,167 --> 00:41:41,722
+उसका अपना law grants की इजाज़त देता है,
+
+605
+00:41:41,722 --> 00:41:46,816
+पर RDI Scheme के पैसे से grants नहीं मिलते। Question number thirty seven.
+
+606
+00:41:46,816 --> 00:41:49,214
+The Concept. You ought to answer.
+
+607
+00:41:49,214 --> 00:41:54,489
+A company in another State grows fenugreek on its own land and sells it as नागौरी
+
+608
+00:41:54,489 --> 00:41:55,076
+पान मेथी.
+
+609
+00:41:55,076 --> 00:41:59,279
+Which one of the following best explains why the law on Geographical Indications
+
+610
+00:41:59,279 --> 00:42:01,966
+lets the growers of नागौर object? Option A,
+
+611
+00:42:01,966 --> 00:42:07,177
+The growers of नागौर invented the plant and hold a patent on it. Option B,
+
+612
+00:42:07,177 --> 00:42:11,488
+The name stands for a quality tied to that place. Option C,
+
+613
+00:42:11,488 --> 00:42:15,430
+Fenugreek may be grown for sale in one district alone. Option D,
+
+614
+00:42:15,430 --> 00:42:18,521
+The name was bought by the growers as a private trademark.
+
+615
+00:42:18,521 --> 00:42:22,736
+यानी सवाल नागौरी पान मेथी और GI tag के पीछे के concept पर है,
+
+616
+00:42:22,736 --> 00:42:28,725
+और चारों options में से सबसे सही explanation चुनना है। सही जवाब है ऑप्शन बी।
+
+617
+00:42:28,725 --> 00:42:32,181
+GI tag में नाम की हिफ़ाज़त होती है, पौधे की नहीं।
+
+618
+00:42:32,181 --> 00:42:36,029
+नागौर की methi की quality और पहचान वहाँ की जगह से जुड़ी है,
+
+619
+00:42:36,029 --> 00:42:39,313
+इसलिए वो नाम सिर्फ़ वहीं के growers इस्तेमाल कर सकते हैं।
+
+620
+00:42:39,313 --> 00:42:45,051
+दूसरा State वही फ़सल उगा सकता है, पर इस नाम से बेच नहीं सकता। GI कोई patent नहीं है,
+
+621
+00:42:45,051 --> 00:42:47,345
+और यह किसी एक company का trademark भी नहीं,
+
+622
+00:42:47,345 --> 00:42:52,329
+यह पूरे इलाक़े के producers का साझा हक़ है। Question number thirty eight.
+
+623
+00:42:52,329 --> 00:42:57,046
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+624
+00:42:57,046 --> 00:43:02,265
+With reference to नागौरी पान मेथी, consider the following statements: Statement one:
+
+625
+00:43:02,265 --> 00:43:07,162
+It belongs to the same species as the common fenugreek. Statement two:
+
+626
+00:43:07,162 --> 00:43:12,113
+It is a rabi crop whose leaves are cut before its seed ripens. Statement three:
+
+627
+00:43:12,113 --> 00:43:15,525
+It is the first spice of राजस्थान to receive a GI tag.
+
+628
+00:43:15,525 --> 00:43:21,314
+Which of the statements given above is or are correct? Option A, one only. Option B,
+
+629
+00:43:21,314 --> 00:43:26,545
+two and three only. Option C, one and two only. Option D, one. two and three.
+
+630
+00:43:26,545 --> 00:43:30,450
+यानी नागौरी पान मेथी और GI tag पर तीन statements हैं,
+
+631
+00:43:30,450 --> 00:43:35,206
+और सही statements का code चुनना है। सही जवाब है ऑप्शन बी।
+
+632
+00:43:35,206 --> 00:43:40,058
+दूसरा और तीसरा statement सही हैं। यह rabi crop है, October में बोई जाती है,
+
+633
+00:43:40,058 --> 00:43:44,603
+January तक पत्ते काटे जाते हैं, और बीज March, April में पकता है।
+
+634
+00:43:44,603 --> 00:43:50,190
+यह राजस्थान का पच्चीस GI product है, और spices में पहला। पहला statement ग़लत है,
+
+635
+00:43:50,190 --> 00:43:54,036
+क्योंकि नागौरी पान मेथी की species Trigonella corniculata है,
+
+636
+00:43:54,036 --> 00:43:59,816
+जो आम methi से अलग है। Question number thirty nine. The UPSC Expert.
+
+637
+00:43:59,816 --> 00:44:03,194
+Got it right? Challenge three friends to beat you.
+
+638
+00:44:03,194 --> 00:44:07,129
+With reference to नागौरी पान मेथी, match List one with List two,
+
+639
+00:44:07,129 --> 00:44:12,593
+where List one is Body and List two is Its part: A, A P M C, नागौर.
+
+640
+00:44:12,593 --> 00:44:17,360
+one, Registers the GI. B, GI Registry, चेन्नई. two,
+
+641
+00:44:17,360 --> 00:44:22,732
+Helped with the scientific records. C, Seed spices research centre, अजमेर. three,
+
+642
+00:44:22,732 --> 00:44:27,938
+Registered it as a community variety. D, Plant varieties authority. four,
+
+643
+00:44:27,938 --> 00:44:33,252
+Applied for the GI. Select the correct answer using the code given below: Option A,
+
+644
+00:44:33,252 --> 00:44:39,232
+A, four. B, one. C, three. D, two. Option B, A, one. B, four.
+
+645
+00:44:39,232 --> 00:44:45,059
+C, two. D, three. Option C, A, four. B, one. C, two. D,
+
+646
+00:44:45,059 --> 00:44:50,272
+three. Option D, A, four. B, two. C, one. D, three.
+
+647
+00:44:50,272 --> 00:44:55,052
+यानी नागौरी पान मेथी और GI tag पर List one को List two से match करना है,
+
+648
+00:44:55,052 --> 00:45:00,827
+और सही code चुनना है। सही जवाब है ऑप्शन सी। सही matching यह है।
+
+649
+00:45:00,827 --> 00:45:05,417
+GI के लिए apply किया नागौर की market committee, यानी A P M C ने।
+
+650
+00:45:05,417 --> 00:45:08,900
+GI register करने का काम चेन्नई की GI Registry का है।
+
+651
+00:45:08,900 --> 00:45:13,805
+अजमेर के seed spices research centre ने scientific records में मदद की।
+
+652
+00:45:13,805 --> 00:45:19,144
+और plant varieties authority ने इसे May दो हज़ार छब्बीस में community variety के तौर
+
+653
+00:45:19,144 --> 00:45:24,957
+पर register किया। याद रखिए, variety का हक़ और नाम का हक़, दोनों अलग हैं।
+
+654
+00:45:24,957 --> 00:45:28,698
+Question number forty. The Concept. You ought to answer.
+
+655
+00:45:28,698 --> 00:45:34,373
+Raw mangoes kept in a closed box with one ripe banana ripen faster than mangoes kept
+
+656
+00:45:34,373 --> 00:45:38,228
+alone. Which one of the following best explains this? Option A,
+
+657
+00:45:38,228 --> 00:45:42,029
+The banana gives off a gas that triggers ripening. Option B,
+
+658
+00:45:42,029 --> 00:45:45,794
+The banana passes its sugar to the mangoes through the air. Option C,
+
+659
+00:45:45,794 --> 00:45:49,574
+The closed box cools the mangoes and softens their skin. Option D,
+
+660
+00:45:49,574 --> 00:45:52,651
+The banana takes up the oxygen that keeps mangoes raw.
+
+661
+00:45:52,651 --> 00:45:56,294
+यानी सवाल ethephon और फलों का ripening के पीछे के concept पर है,
+
+662
+00:45:56,294 --> 00:46:02,144
+और चारों options में से सबसे सही explanation चुनना है। सही जवाब है ऑप्शन ए।
+
+663
+00:46:02,144 --> 00:46:07,521
+पका हुआ केला ethylene छोड़ता है, जो एक gas है और पौधों का ripening hormone भी।
+
+664
+00:46:07,521 --> 00:46:13,740
+बंद डिब्बे में यह gas जमा होती है और कच्चे आमों में पकने का काम शुरू कर देती है।
+
+665
+00:46:13,740 --> 00:46:17,822
+आम climacteric fruit है, यानी तोड़ने के बाद भी पकता है।
+
+666
+00:46:17,822 --> 00:46:21,848
+Oxygen कम हो या ठंडक हो, तो फल धीरे पकता है,
+
+667
+00:46:21,848 --> 00:46:24,939
+और sugar हवा से एक फल से दूसरे में नहीं जाती।
+
+668
+00:46:24,939 --> 00:46:29,728
+Ethephon भी इसी तरह ethylene देता है। Question number forty one.
+
+669
+00:46:29,728 --> 00:46:34,367
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+670
+00:46:34,367 --> 00:46:37,446
+With reference to the artificial ripening of fruits in India,
+
+671
+00:46:37,446 --> 00:46:40,440
+consider the following statements: Statement one:
+
+672
+00:46:40,440 --> 00:46:45,368
+Ethylene gas may be used up to one hundred parts per million under set conditions.
+
+673
+00:46:45,368 --> 00:46:50,056
+Statement two: Calcium carbide may be used if the fruit is washed before sale.
+
+674
+00:46:50,056 --> 00:46:53,859
+Statement three: Ethephon may be used as a source of ethylene,
+
+675
+00:46:53,859 --> 00:46:55,383
+without touching the fruit.
+
+676
+00:46:55,383 --> 00:47:00,414
+Which of the statements given above is or are NOT correct? Option A, one only.
+
+677
+00:47:00,414 --> 00:47:05,850
+Option B, two and three only. Option C, one and three only. Option D, two only.
+
+678
+00:47:05,850 --> 00:47:09,072
+यानी ethephon और फलों का ripening पर तीन statements हैं,
+
+679
+00:47:09,072 --> 00:47:12,525
+और इस बार हमें वो चुनने हैं जो सही नहीं हैं।
+
+680
+00:47:12,525 --> 00:47:17,281
+सही जवाब है ऑप्शन डी। सिर्फ़ दूसरा statement ग़लत है।
+
+681
+00:47:17,281 --> 00:47:22,261
+Calcium carbide से फल पकाना banned है, और धो लेने से यह legal नहीं हो जाता।
+
+682
+00:47:22,261 --> 00:47:25,186
+Acetylene gas पर भी रोक है। पहला सही है,
+
+683
+00:47:25,186 --> 00:47:31,042
+FSSAI ethylene gas को एक सौ parts per million तक allow करता है। तीसरा भी सही है,
+
+684
+00:47:31,042 --> 00:47:34,530
+ethephon को ethylene के source के तौर पर इस्तेमाल कर सकते हैं,
+
+685
+00:47:34,530 --> 00:47:39,341
+पर वो फल को सीधे छूना नहीं चाहिए। Question number forty two.
+
+686
+00:47:39,341 --> 00:47:43,940
+The UPSC Expert. Got it right? Challenge three friends to beat you.
+
+687
+00:47:43,940 --> 00:47:48,373
+With reference to the law on ethephon in India, consider the following statements:
+
+688
+00:47:48,373 --> 00:47:51,073
+Statement one: Being a scheduled substance,
+
+689
+00:47:51,073 --> 00:47:54,012
+it is treated as an insecticide under Section three,
+
+690
+00:47:54,012 --> 00:47:58,809
+sub section E of the Insecticides Act, nineteen sixty eight. Statement two:
+
+691
+00:47:58,809 --> 00:48:04,092
+Approval by the FSSAI for ripening fruit by itself exempts it from that Act.
+
+692
+00:48:04,092 --> 00:48:05,235
+Statement three:
+
+693
+00:48:05,235 --> 00:48:10,045
+Rule eight A provides a separate import permit for insecticides meant for other
+
+694
+00:48:10,045 --> 00:48:14,317
+uses. Statement four: Each such import permit is valid for three years.
+
+695
+00:48:14,317 --> 00:48:19,386
+How many of the statements given above are correct? Option A, only one. Option B,
+
+696
+00:48:19,386 --> 00:48:23,089
+only two. Option C, only three. Option D, all four.
+
+697
+00:48:23,089 --> 00:48:26,438
+यानी ethephon और फलों का ripening पर चार statements हैं,
+
+698
+00:48:26,438 --> 00:48:31,244
+और गिनना है कि कितने सही हैं। सही जवाब है ऑप्शन बी, यानी only two।
+
+699
+00:48:31,244 --> 00:48:35,077
+दो statements सही हैं, पहला और तीसरा। Ethephon Schedule में है,
+
+700
+00:48:35,077 --> 00:48:39,772
+इसलिए क़ानून उसे insecticide मानता है, चाहे इस्तेमाल फल पकाने में हो।
+
+701
+00:48:39,772 --> 00:48:44,497
+Rule आठ A ऐसे दूसरे इस्तेमाल के लिए अलग import permit देता है। दूसरा ग़लत है,
+
+702
+00:48:44,497 --> 00:48:49,397
+FSSAI के approval से दूसरे क़ानून की छूट अपने आप नहीं मिलती। चौथा भी ग़लत है,
+
+703
+00:48:49,397 --> 00:48:53,787
+permit आम तौर पर एक साल का होता है, तीन साल सिर्फ़ कुछ importers के लिए।
+
+704
+00:48:53,787 --> 00:48:57,537
+Question number forty three. The Concept. You ought to answer.
+
+705
+00:48:57,537 --> 00:49:00,417
+Consider the following statements: Statement one:
+
+706
+00:49:00,417 --> 00:49:06,341
+An underwater vehicle that must find its own way relies on sonar rather than on
+
+707
+00:49:06,341 --> 00:49:10,347
+radar. Statement two: Sea water quickly absorbs radio waves,
+
+708
+00:49:10,347 --> 00:49:13,437
+while sound travels far through it.
+
+709
+00:49:13,437 --> 00:49:18,323
+Which one of the following is correct in respect of the above statements? Option A,
+
+710
+00:49:18,323 --> 00:49:21,131
+both Statement one and Statement two are correct,
+
+711
+00:49:21,131 --> 00:49:24,658
+and Statement two explains Statement one. Option B,
+
+712
+00:49:24,658 --> 00:49:27,363
+both Statement one and Statement two are correct,
+
+713
+00:49:27,363 --> 00:49:31,179
+but Statement two does not explain Statement one. Option C,
+
+714
+00:49:31,179 --> 00:49:35,097
+Statement one is correct but Statement two is incorrect. Option D,
+
+715
+00:49:35,097 --> 00:49:38,074
+Statement one is incorrect but Statement two is correct.
+
+716
+00:49:38,074 --> 00:49:41,523
+यानी underwater vehicle H E A U V पर दो statements हैं,
+
+717
+00:49:41,523 --> 00:49:47,074
+देखना है कि दोनों सही हैं या नहीं, और क्या दूसरा पहले को explain करता है।
+
+718
+00:49:47,074 --> 00:49:52,044
+सही जवाब है ऑप्शन ए। दोनों statements सही हैं, और Statement two,
+
+719
+00:49:52,044 --> 00:49:56,218
+Statement one की वजह बताता है। Radar radio waves पर चलता है,
+
+720
+00:49:56,218 --> 00:49:58,444
+और समुद्र का खारा पानी radio waves को जल्दी सोख लेता है।
+
+721
+00:49:58,444 --> 00:50:02,211
+Sound पानी में बहुत दूर तक जाती है,
+
+722
+00:50:02,211 --> 00:50:05,022
+इसलिए sonar sound भेजकर उसकी echo सुनता है,
+
+723
+00:50:05,022 --> 00:50:09,629
+और उसी से target ढूँढता है और seabed का map बनाता है।
+
+724
+00:50:09,629 --> 00:50:13,760
+Question number forty four. The UPSC Prep Check.
+
+725
+00:50:13,760 --> 00:50:16,683
+Solve this and see where your preparation stands.
+
+726
+00:50:16,683 --> 00:50:21,086
+With reference to the High Endurance Autonomous Underwater Vehicle H E A U V,
+
+727
+00:50:21,086 --> 00:50:23,904
+consider the following statements: Statement one:
+
+728
+00:50:23,904 --> 00:50:27,495
+It has been developed by a laboratory of the DRDO. Statement two:
+
+729
+00:50:27,495 --> 00:50:31,357
+It can work at depths of up to three hundred metres. Statement three:
+
+730
+00:50:31,357 --> 00:50:35,121
+It can be used for mine countermeasures as well as for mapping the seabed.
+
+731
+00:50:35,121 --> 00:50:39,427
+How many of the statements given above are correct? Option A, only one. Option B,
+
+732
+00:50:39,427 --> 00:50:42,921
+only two. Option C, all three. Option D, none.
+
+733
+00:50:42,921 --> 00:50:46,488
+यानी underwater vehicle H E A U V पर तीन statements हैं,
+
+734
+00:50:46,488 --> 00:50:51,998
+और गिनना है कि कितने सही हैं। सही जवाब है ऑप्शन सी, यानी all three।
+
+735
+00:50:51,998 --> 00:50:57,902
+तीनों statements सही हैं। H E A U V को DRDO की laboratory N S T L ने बनाया है।
+
+736
+00:50:57,902 --> 00:51:02,760
+यह तीन सौ metres की गहराई तक जाता है, पंद्रह दिन समुद्र में रह सकता है,
+
+737
+00:51:02,760 --> 00:51:08,246
+और दो हज़ार kilometre तक जा सकता है। इसका काम सिर्फ़ जंग का नहीं है,
+
+738
+00:51:08,246 --> 00:51:12,973
+यह submarines ढूँढता है, sea mines से निपटता है, surveillance करता है,
+
+739
+00:51:12,973 --> 00:51:18,113
+और seabed और ocean की mapping भी करता है। Question number forty five.
+
+740
+00:51:18,113 --> 00:51:22,795
+The UPSC Expert. Got it right? Challenge three friends to beat you.
+
+741
+00:51:22,795 --> 00:51:27,900
+Consider the following information, DRDO laboratory, City and Main field of work:
+
+742
+00:51:27,900 --> 00:51:33,512
+Row one: N S T L, विशाखापत्तनम, Underwater weapons and vehicles. Row two:
+
+743
+00:51:33,512 --> 00:51:39,456
+N P O L, कोच्चि, sonar and underwater sensing. Row three: A D E, बेंगलुरु,
+
+744
+00:51:39,456 --> 00:51:45,008
+Unmanned aerial vehicles. Row four: C V R D E, चेन्नई, Torpedoes and submarines.
+
+745
+00:51:45,008 --> 00:51:49,536
+In how many of the above rows is the information correctly matched? Option A,
+
+746
+00:51:49,536 --> 00:51:54,536
+only one. Option B, only two. Option C, only three. Option D, all four.
+
+747
+00:51:54,536 --> 00:51:59,868
+यानी underwater vehicle H E A U V पर चार rows हैं, हर row में तीन बातें,
+
+748
+00:51:59,868 --> 00:52:05,392
+और गिनना है कि कितनी rows पूरी तरह सही हैं। सही जवाब है ऑप्शन सी,
+
+749
+00:52:05,392 --> 00:52:09,876
+यानी only three। तीन rows सही हैं। N S T L,
+
+750
+00:52:09,876 --> 00:52:15,248
+विशाखापत्तनम में है और underwater weapons और vehicles पर काम करती है,
+
+751
+00:52:15,248 --> 00:52:20,968
+H E A U V उसी ने बनाया। N P O L, कोच्चि में है और sonar बनाती है। A D E,
+
+752
+00:52:20,968 --> 00:52:26,168
+बेंगलुरु में unmanned aircraft पर काम करती है। चौथी row ग़लत है, क्योंकि C V R D E,
+
+753
+00:52:26,168 --> 00:52:29,487
+चेन्नई में tanks जैसे combat vehicles पर काम करती है,
+
+754
+00:52:29,487 --> 00:52:35,066
+torpedoes और submarines पर नहीं। Question number forty six. The Concept.
+
+755
+00:52:35,066 --> 00:52:38,614
+You ought to answer. Consider the following assertion:
+
+756
+00:52:38,614 --> 00:52:41,171
+If springtails vanish from a forest floor,
+
+757
+00:52:41,171 --> 00:52:46,186
+the soil will get its nutrients back more slowly. Consider the following statements:
+
+758
+00:52:46,186 --> 00:52:51,552
+Statement one: Springtails feed on dead plant matter and fungi. Statement two:
+
+759
+00:52:51,552 --> 00:52:55,745
+Nutrients locked in fallen leaves return to the soil as the leaves decay.
+
+760
+00:52:55,745 --> 00:52:58,514
+Statement three: Springtails have no wings.
+
+761
+00:52:58,514 --> 00:53:03,055
+Which of the statements given above is or are the basis of the above assertion?
+
+762
+00:53:03,055 --> 00:53:08,968
+Option A, one and two only. Option B, two only. Option C, one and three only.
+
+763
+00:53:08,968 --> 00:53:12,450
+Option D, one. two and three.
+
+764
+00:53:12,450 --> 00:53:15,984
+यानी springtail विलोज़िया जसवंती पर एक assertion है,
+
+765
+00:53:15,984 --> 00:53:21,168
+और देखना है कि कौन से statements उसे support करते हैं या उसका basis हैं।
+
+766
+00:53:21,168 --> 00:53:26,641
+सही जवाब है ऑप्शन ए। पहला और दूसरा statement मिलकर इस assertion की वजह बनते हैं।
+
+767
+00:53:26,641 --> 00:53:31,822
+Springtails मरे हुए पौधे और fungi खाते हैं, जिससे गिरे हुए पत्ते जल्दी गलते हैं,
+
+768
+00:53:31,822 --> 00:53:35,569
+और पत्तों में बंद nutrients मिट्टी में लौटते हैं। ये न रहें,
+
+769
+00:53:35,569 --> 00:53:39,184
+तो यह cycle धीमा पड़ जाएगा। तीसरा statement सच है,
+
+770
+00:53:39,184 --> 00:53:43,480
+पर पंख न होने का nutrients के लौटने से कोई लेना देना नहीं।
+
+771
+00:53:43,480 --> 00:53:46,889
+Question number forty seven. The UPSC Prep Check.
+
+772
+00:53:46,889 --> 00:53:49,976
+Solve this and see where your preparation stands.
+
+773
+00:53:49,976 --> 00:53:54,126
+With reference to विलोज़िया जसवंती, consider the following statements:
+
+774
+00:53:54,126 --> 00:53:58,610
+Statement one: It lives in high pine forests of the Eastern Himalayas.
+
+775
+00:53:58,610 --> 00:54:03,550
+Statement two: It was told apart partly by the pattern of the bristles on its body.
+
+776
+00:54:03,550 --> 00:54:07,047
+Statement three: It feeds on the living needles of pine trees.
+
+777
+00:54:07,047 --> 00:54:13,002
+Which of the statements given above is or are correct? Option A, one and three only.
+
+778
+00:54:13,002 --> 00:54:18,225
+Option B, one and two only. Option C, one. two and three.
+
+779
+00:54:18,225 --> 00:54:20,331
+Option D, two and three only.
+
+780
+00:54:20,331 --> 00:54:23,868
+यानी springtail विलोज़िया जसवंती पर तीन statements हैं,
+
+781
+00:54:23,868 --> 00:54:28,945
+और सही statements का code चुनना है। सही जवाब है ऑप्शन बी।
+
+782
+00:54:28,945 --> 00:54:31,217
+पहला और दूसरा statement सही हैं।
+
+783
+00:54:31,217 --> 00:54:35,662
+यह species तवांग में लगभग दो हज़ार आठ सौ छह metres की ऊँचाई पर,
+
+784
+00:54:35,662 --> 00:54:38,240
+Eastern Himalayas के pine forests में मिली।
+
+785
+00:54:38,240 --> 00:54:43,207
+इसे पहचानने में शरीर के बारीक बालों के pattern, यानी chaetotaxy ने मदद की।
+
+786
+00:54:43,207 --> 00:54:47,508
+तीसरा ग़लत है, क्योंकि springtails मरे हुए पौधे और fungi खाते हैं,
+
+787
+00:54:47,508 --> 00:54:53,012
+pine के ज़िंदा पत्ते नहीं, यानी ये forest के दोस्त हैं। Question number forty eight.
+
+788
+00:54:53,012 --> 00:54:57,330
+The UPSC Expert. Got it right? Challenge three friends to beat you.
+
+789
+00:54:57,330 --> 00:55:00,238
+With reference to the discovery of विलोज़िया जसवंती,
+
+790
+00:55:00,238 --> 00:55:03,345
+consider the following statements: Statement one:
+
+791
+00:55:03,345 --> 00:55:07,538
+Chaetotaxy is the study of the wing pattern of an insect. Statement two:
+
+792
+00:55:07,538 --> 00:55:12,725
+The Battle of नूरानांग, linked with its name, was fought in nineteen sixty two.
+
+793
+00:55:12,725 --> 00:55:18,554
+Statement three: Adult springtails grow wings for a short time. Statement four:
+
+794
+00:55:18,554 --> 00:55:22,655
+तवांग, where it was found, touches the border with भूटान.
+
+795
+00:55:22,655 --> 00:55:28,025
+Which of the statements given above is or are correct? Option A, one and two only.
+
+796
+00:55:28,025 --> 00:55:33,666
+Option B, three and four only. Option C, two and four only. Option D, two.
+
+797
+00:55:33,666 --> 00:55:38,449
+three and four only. यानी springtail विलोज़िया जसवंती पर चार statements हैं,
+
+798
+00:55:38,449 --> 00:55:43,316
+और सही statements का code चुनना है। सही जवाब है ऑप्शन सी।
+
+799
+00:55:43,316 --> 00:55:48,738
+दूसरा और चौथा statement सही हैं। Battle of नूरानांग उन्नीस सौ बासठ में हुई थी,
+
+800
+00:55:48,738 --> 00:55:51,888
+जिसके hero जसवंत सिंह रावत को महावीर चक्र मिला,
+
+801
+00:55:51,888 --> 00:55:56,133
+और तवांग district की border भूटान से लगती है। पहला ग़लत है,
+
+802
+00:55:56,133 --> 00:56:01,260
+chaetotaxy शरीर के बारीक बालों की गिनती और pattern की study है, पंखों की नहीं।
+
+803
+00:56:01,260 --> 00:56:06,049
+तीसरा भी ग़लत है, springtails के पंख किसी भी stage में नहीं होते।
+
+804
+00:56:06,049 --> 00:56:09,979
+Question number forty nine. The Concept. You ought to answer.
+
+805
+00:56:09,979 --> 00:56:15,484
+Press an ordinary rubber block from above and it pushes back along the same line.
+
+806
+00:56:15,484 --> 00:56:20,439
+Which one of the following best describes how an odd material would answer the same
+
+807
+00:56:20,439 --> 00:56:24,924
+press? Option A, It would not push back in any direction. Option B,
+
+808
+00:56:24,924 --> 00:56:28,403
+It would melt at once because of the pressure. Option C,
+
+809
+00:56:28,403 --> 00:56:31,862
+It would also push sideways and might turn. Option D,
+
+810
+00:56:31,862 --> 00:56:34,691
+It would push back only along the line of the press.
+
+811
+00:56:34,691 --> 00:56:38,085
+यानी सवाल materials की oddness के पीछे के concept पर है,
+
+812
+00:56:38,085 --> 00:56:42,313
+और चारों options में से सबसे सही explanation चुनना है।
+
+813
+00:56:42,313 --> 00:56:48,028
+सही जवाब है ऑप्शन सी। आम material को दबाओ, तो वो उसी line में वापस धक्का देता है।
+
+814
+00:56:48,028 --> 00:56:52,176
+Odd material बग़ल की तरफ़ भी धक्का देता है और घूम भी सकता है,
+
+815
+00:56:52,176 --> 00:56:54,697
+क्योंकि उसके particles घूम रहे होते हैं।
+
+816
+00:56:54,697 --> 00:56:59,382
+जितने ज़्यादा particles एक ही दिशा में घूमेंगे, oddness उतनी ज़्यादा होगी।
+
+817
+00:56:59,382 --> 00:57:02,309
+यहाँ odd का मतलब particles की odd गिनती नहीं है,
+
+818
+00:57:02,309 --> 00:57:06,774
+और दबाने से material पिघलता भी नहीं। Question number fifty.
+
+819
+00:57:06,774 --> 00:57:12,192
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+820
+00:57:12,192 --> 00:57:16,932
+In the context of the oddness of materials, consider the following statements:
+
+821
+00:57:16,932 --> 00:57:18,040
+Statement one:
+
+822
+00:57:18,040 --> 00:57:22,539
+A material can change its phase through oddness while the number of its particles
+
+823
+00:57:22,539 --> 00:57:24,588
+stays the same. Statement two:
+
+824
+00:57:24,588 --> 00:57:29,141
+Oddness falls as more particles spin in the same direction. Statement three:
+
+825
+00:57:29,141 --> 00:57:32,667
+Six sided crystals fill a round space without leaving any gap.
+
+826
+00:57:32,667 --> 00:57:37,844
+Which of the statements given above is or are correct? Option A, one and three only.
+
+827
+00:57:37,844 --> 00:57:43,522
+Option B, one and two only. Option C, two and three only. Option D, one only.
+
+828
+00:57:43,522 --> 00:57:49,050
+यानी materials की oddness पर तीन statements हैं, और सही statements का code चुनना है।
+
+829
+00:57:49,050 --> 00:57:52,861
+सही जवाब है ऑप्शन डी। सिर्फ़ पहला statement सही है।
+
+830
+00:57:52,861 --> 00:57:56,707
+Oddness बढ़ाने से material liquid से solid और फिर liquid बना,
+
+831
+00:57:56,707 --> 00:58:00,276
+जबकि particles की गिनती वही रही। दूसरा उल्टा है,
+
+832
+00:58:00,276 --> 00:58:04,911
+ज़्यादा particles एक ही दिशा में घूमें, तो oddness बढ़ती है, घटती नहीं।
+
+833
+00:58:04,911 --> 00:58:09,544
+तीसरा भी ग़लत है, छह कोनों वाले crystals गोल जगह को पूरा नहीं भर पाते,
+
+834
+00:58:09,544 --> 00:58:14,201
+इसलिए gaps बचते हैं, जिन्हें defects कहते हैं। Question number fifty one.
+
+835
+00:58:14,201 --> 00:58:18,592
+The UPSC Expert. Got it right? Challenge three friends to beat you.
+
+836
+00:58:18,592 --> 00:58:21,641
+With reference to the recent study on odd materials,
+
+837
+00:58:21,641 --> 00:58:24,557
+consider the following statements: Statement one:
+
+838
+00:58:24,557 --> 00:58:28,845
+Both the Indian institutes in the study are autonomous institutes of the Department
+
+839
+00:58:28,845 --> 00:58:32,830
+of Science and Technology. Statement two: At the highest oddness,
+
+840
+00:58:32,830 --> 00:58:37,199
+particles near the wall and those in the main body moved in the same direction.
+
+841
+00:58:37,199 --> 00:58:41,242
+Statement three: The shape of the boundary affects where defects form.
+
+842
+00:58:41,242 --> 00:58:46,083
+Statement four: Extra particles had to be added to turn the liquid into a solid.
+
+843
+00:58:46,083 --> 00:58:51,368
+Which of the statements given above is or are correct? Option A, one and three only.
+
+844
+00:58:51,368 --> 00:58:56,790
+Option B, two and four only. Option C, one and two only. Option D, one.
+
+845
+00:58:56,790 --> 00:59:00,979
+three and four only. यानी materials की oddness पर चार statements हैं,
+
+846
+00:59:00,979 --> 00:59:05,557
+और सही statements का code चुनना है। सही जवाब है ऑप्शन ए।
+
+847
+00:59:05,557 --> 00:59:08,578
+पहला और तीसरा statement सही हैं।
+
+848
+00:59:08,578 --> 00:59:11,765
+JNCASR और Raman Research Institute,
+
+849
+00:59:11,765 --> 00:59:15,505
+दोनों Department of Science and Technology के autonomous institutes हैं,
+
+850
+00:59:15,505 --> 00:59:19,969
+और boundary की shape तय करती है कि defects कहाँ बनेंगे। दूसरा ग़लत है,
+
+851
+00:59:19,969 --> 00:59:25,349
+दीवार के पास के particles clockwise चले और बाक़ी anticlockwise। चौथा भी ग़लत है,
+
+852
+00:59:25,349 --> 00:59:30,753
+कोई नया particle नहीं जोड़ा गया, सिर्फ़ oddness बदली गई। Question number fifty two.
+
+853
+00:59:30,753 --> 00:59:33,212
+The Concept. You ought to answer.
+
+854
+00:59:33,212 --> 00:59:37,737
+A fruit seller learns that his supplier ripens mangoes with calcium carbide,
+
+855
+00:59:37,737 --> 00:59:41,201
+which is banned. The fruit looks good and sells fast.
+
+856
+00:59:41,201 --> 00:59:44,609
+What is the most ethical course for the seller? Option A,
+
+857
+00:59:44,609 --> 00:59:48,328
+Sell the stock at a lower price and say nothing. Option B,
+
+858
+00:59:48,328 --> 00:59:52,149
+Return the stock quietly and find a new supplier. Option C,
+
+859
+00:59:52,149 --> 00:59:56,269
+Wash the mangoes well and go on selling them as before. Option D,
+
+860
+00:59:56,269 --> 01:00:00,229
+Stop the sale and inform the food authority. यानी एक situation दी है,
+
+861
+01:00:00,229 --> 01:00:04,676
+और चारों options में से सबसे सही ethical रास्ता चुनना है।
+
+862
+01:00:04,676 --> 01:00:09,936
+सही जवाब है ऑप्शन डी। Seller पर ख़रीदने वाले की सेहत की ज़िम्मेदारी है।
+
+863
+01:00:09,936 --> 01:00:15,227
+Calcium carbide banned है, इसलिए सस्ता बेचना या धोकर बेचना, दोनों ग़लत हैं।
+
+864
+01:00:15,227 --> 01:00:19,537
+चुपचाप stock लौटा देने से वही फल किसी और के घर पहुँच जाएगा।
+
+865
+01:00:19,537 --> 01:00:24,658
+सही रास्ता है बिक्री रोकना और food authority को बताना, ताकि हर buyer बचे।
+
+866
+01:00:24,658 --> 01:00:29,211
+यही व्यापार में honesty और duty of care है। Question number fifty three.
+
+867
+01:00:29,211 --> 01:00:33,267
+The UPSC Prep Check. Solve this and see where your preparation stands.
+
+868
+01:00:33,267 --> 01:00:35,519
+You are a district agriculture officer.
+
+869
+01:00:35,519 --> 01:00:39,109
+Many women who farm the land are left out of the digital farmer list,
+
+870
+01:00:39,109 --> 01:00:42,311
+because the land papers are in the names of men of the family.
+
+871
+01:00:42,311 --> 01:00:46,187
+What is the best course? Option A, Follow the land papers,
+
+872
+01:00:46,187 --> 01:00:49,358
+since the digital list must stay simple. Option B,
+
+873
+01:00:49,358 --> 01:00:53,162
+Record them after field checks and seek a rule change. Option C,
+
+874
+01:00:53,162 --> 01:00:57,993
+Close the list until every land title has been corrected. Option D,
+
+875
+01:00:57,993 --> 01:01:03,420
+Ask the women to settle the matter within the family. यानी एक situation दी है,
+
+876
+01:01:03,420 --> 01:01:08,055
+और चारों options में से सबसे सही ethical रास्ता चुनना है।
+
+877
+01:01:08,055 --> 01:01:12,609
+सही जवाब है ऑप्शन बी। Justice का मतलब है कि जो काम करता है,
+
+878
+01:01:12,609 --> 01:01:14,904
+वो दिखे भी और उसे हक़ भी मिले।
+
+879
+01:01:14,904 --> 01:01:19,721
+Field check के बाद women को cultivator के तौर पर दर्ज करने से उन्हें अभी schemes
+
+880
+01:01:19,721 --> 01:01:22,780
+मिलेंगी, और rule बदलने की माँग से वजह दूर होगी।
+
+881
+01:01:22,780 --> 01:01:25,838
+सिर्फ़ काग़ज़ देखना पुरानी नाइंसाफ़ी दोहराता है,
+
+882
+01:01:25,838 --> 01:01:28,411
+घर पर छोड़ देना ज़िम्मेदारी से बचना है,
+
+883
+01:01:28,411 --> 01:01:33,989
+और list बंद करने से सब किसानों का नुक़सान है। Question number fifty four.
+
+884
+01:01:33,989 --> 01:01:38,473
+The UPSC Expert. Got it right? Challenge three friends to beat you.
+
+885
+01:01:38,473 --> 01:01:41,508
+You manage a charity kitchen that feeds everyone free.
+
+886
+01:01:41,508 --> 01:01:44,299
+A rich donor offers a large sum that would double the meals,
+
+887
+01:01:44,299 --> 01:01:49,115
+if people of one community are served separately. What is the most ethical course?
+
+888
+01:01:49,115 --> 01:01:54,049
+Option A, Decline the condition and look for other donors. Option B, Accept it,
+
+889
+01:01:54,049 --> 01:01:57,079
+since many more people will be fed. Option C, Accept it,
+
+890
+01:01:57,079 --> 01:02:00,757
+but serve all together in secret. Option D,
+
+891
+01:02:00,757 --> 01:02:05,700
+Ask that community first whether it would agree. यानी एक situation दी है,
+
+892
+01:02:05,700 --> 01:02:09,954
+और चारों options में से सबसे सही ethical रास्ता चुनना है।
+
+893
+01:02:09,954 --> 01:02:14,632
+सही जवाब है ऑप्शन ए। यह kitchen सबकी बराबर dignity पर खड़ा है।
+
+894
+01:02:14,632 --> 01:02:17,502
+किसी एक community को अलग बैठाना अपमान है,
+
+895
+01:02:17,502 --> 01:02:20,718
+और ज़्यादा खाना उस अपमान की भरपाई नहीं कर सकता।
+
+896
+01:02:20,718 --> 01:02:23,792
+पैसा लेकर चुपके से शर्त तोड़ना donor से धोखा है,
+
+897
+01:02:23,792 --> 01:02:26,934
+और उसी community से पूछना बोझ उन्हीं पर डालना है।
+
+898
+01:02:26,934 --> 01:02:30,986
+सही रास्ता है शर्त को साफ़ मना करना और दूसरे donors ढूँढना।
+
+899
+01:02:30,986 --> 01:02:36,951
+अच्छा मक़सद ग़लत तरीक़े को सही नहीं बनाता। ये रही answer key. एक डी;
+
+900
+01:02:36,951 --> 01:02:42,720
+दो डी; तीन ए; चार बी; पाँच बी; छह बी; सात ए; आठ सी; नौ सी; दस डी।
+
+901
+01:02:42,720 --> 01:02:47,734
+ग्यारह डी; बारह ए; तेरह सी; चौदह बी; पंद्रह सी; सोलह डी; सत्रह ए; अठारह डी;
+
+902
+01:02:47,734 --> 01:02:52,834
+उन्नीस ए; बीस बी। इक्कीस सी; बाईस बी; तेईस ए; चौबीस ए; पच्चीस सी; छब्बीस बी;
+
+903
+01:02:52,834 --> 01:02:57,754
+सत्ताईस डी; अट्ठाईस सी; उनतीस ए; तीस बी। इकतीस सी; बत्तीस सी; तैंतीस डी; चौंतीस डी;
+
+904
+01:02:57,754 --> 01:03:03,410
+पैंतीस ए; छत्तीस डी; सैंतीस बी; अड़तीस बी; उनतालीस सी; चालीस ए। इकतालीस डी;
+
+905
+01:03:03,410 --> 01:03:08,841
+बयालीस बी; तैंतालीस ए; चवालीस सी; पैंतालीस सी; छियालीस ए;
+
+906
+01:03:08,841 --> 01:03:14,729
+सैंतालीस बी; अड़तालीस सी; उनचास सी; पचास डी। इक्यावन ए; बावन डी;
+
+907
+01:03:14,729 --> 01:03:19,238
+तिरपन बी; चौवन ए। अपना score गिनिए, और जो सवाल गलत हुए,
+
+908
+01:03:19,238 --> 01:03:24,674
+उनके elimination tricks PDF में दोबारा पढ़िए। UPSC राशन के साथ बने रहिए।
+
+909
+01:03:24,674 --> 01:03:28,875
+आज की PDF टेलीग्राम पर free मिलेगी, link description में। Thank you.
+
