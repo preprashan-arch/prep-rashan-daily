@@ -1,0 +1,689 @@
+{
+ "edition": "26 December 2026",
+ "file": "26_December_2026",
+ "date": "27 December 2026",
+ "vote": {
+  "am": "All 10 questions decoded tonight at 8:15 PM on our YouTube – sample answers PDF on Telegram",
+  "pm": "All 10 questions decoded tonight at 8:15 PM on our YouTube – sample answers PDF on Telegram"
+ },
+ "items": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "topic": "womenfarm",
+   "case": false,
+   "q": "Women perform a growing share of farm work in India, yet few are recognised as farmers. Examine the social and economic reasons for this gap, and suggest measures to close it.",
+   "decode": {
+    "directive": "Examine the reasons, then suggest measures",
+    "demands": [
+     "1. Social reasons for the lack of recognition",
+     "2. Economic reasons",
+     "3. Measures to close the gap"
+    ],
+    "limiters": "Role of women; social empowerment; agriculture; India; hidden demand – labour has been feminised, rights and decisions have not",
+    "skeleton": "Intro: feminisation of agriculture → Body: (a) social reasons (b) economic reasons (c) measures → Conclusion: rights, not only work"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Feminisation of agriculture means that women carry more of the farm work as men move to cities and non-farm jobs. In a 2026 survey of 2,570 women farmers in 11 States, only 21% were registered in their own names on AgriStack, the digital farmer database."
+    ],
+    [
+     "Social reasons",
+     "• Patriarchal inheritance: sons are preferred for land although a 2005 amendment to Hindu succession law gave daughters equal rights.\n• The male head of the household is taken to be the farmer; two-thirds of the women surveyed met gender bias from service providers.\n• Time poverty: about 11.5 hours of work a day in peak season leaves little room for training or meetings."
+    ],
+    [
+     "Economic reasons",
+     "• Credit, insurance and subsidies follow the land title; only 28% received farm subsidies directly in their accounts.\n• Low farm returns push families to lean on unpaid female labour.\n• Men take over once an activity turns profitable, as 78% reported.\n• Collectives are wide but weak: 91% belonged to one, yet only 16% sold produce through it."
+    ],
+    [
+     "Measures",
+     "• Recognise the cultivator, not only the owner; Maharashtra's Women Farmers Empowerment Act, 2026 seeks to do so.\n• States can promote joint titles and record women's inheritance in village land records.\n• AgriStack can accept alternative proof, such as certification by the Gram Sabha or a self-help group.\n• Link women's groups and FPOs to storage, processing and markets, and offer credit without a male guarantor."
+    ],
+    [
+     "Conclusion",
+     "Farm growth will be fair only when the feminisation of labour is matched by a feminisation of rights, resources and decisions, in line with SDG 5."
+    ]
+   ],
+   "check": [
+    "All three parts – social reasons, economic reasons, measures",
+    "Evidence: 21% registered, 28% subsidies, 78% taken over, 91% against 16%",
+    "Analysis – how a missing land title blocks credit, insurance and subsidy",
+    "Measures that say who does what"
+   ],
+   "word_count": 257,
+   "narr": {
+    "q": "पहला question, GS paper एक से, पंद्रह marks का, दो सौ पचास words. Women perform a growing share of farm work in India, yet few are recognised as farmers. Examine the social and economic reasons for this gap, and suggest measures to close it.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी reasons को परखना है, और फिर measures सुझाने हैं। तीन demands हैं, पहली, social reasons, दूसरी, economic reasons, और तीसरी, इस gap को भरने के measures। Hidden demand है कि खेती का काम तो महिलाओं के हाथ में आया है, पर अधिकार और फ़ैसले नहीं आए।",
+    "a": [
+     "Introduction में कहिए कि feminisation of agriculture का मतलब है, पुरुषों के शहरों और non farm jobs की ओर जाने से, खेती का ज़्यादा काम महिलाओं पर आ जाना। दो हज़ार छब्बीस के एक survey में, ग्यारह States की दो हज़ार पाँच सौ सत्तर महिला किसानों में से, सिर्फ़ इक्कीस percent, AgriStack यानी digital farmer database पर, अपने नाम से registered थीं।",
+     "पहली sub heading, social reasons। पितृसत्तात्मक inheritance, यानी Hindu Succession Amendment Act, दो हज़ार पाँच में बेटियों को बराबर अधिकार मिलने के बाद भी, ज़मीन के लिए बेटों को आगे रखा जाता है। घर के पुरुष मुखिया को ही किसान मान लिया जाता है, और survey की दो तिहाई महिलाओं ने service providers से gender bias झेला। और time poverty, यानी peak season में रोज़ लगभग साढ़े ग्यारह घंटे का काम, training या meetings के लिए समय ही नहीं छोड़ता।",
+     "दूसरी sub heading, economic reasons। Credit, insurance और subsidies, ज़मीन के title के पीछे चलते हैं, सिर्फ़ अट्ठाईस percent को farm subsidy सीधे अपने account में मिली। खेती की कम कमाई, परिवारों को महिलाओं की unpaid मेहनत पर टिका देती है। काम में मुनाफ़ा आते ही पुरुष उसे सँभाल लेते हैं, ये अठहत्तर percent ने बताया। और collectives फैले हुए हैं, पर कमज़ोर हैं, इक्यानवे percent किसी समूह में थीं, पर सिर्फ़ सोलह percent ने उसके ज़रिए अपनी उपज बेची।",
+     "तीसरी sub heading, measures। सिर्फ़ मालिक को नहीं, खेती करने वाले को पहचान दीजिए, महाराष्ट्र का Women Farmers Empowerment Act, दो हज़ार छब्बीस यही चाहता है। States, joint titles को बढ़ावा दें, और गाँव के land records में महिलाओं का हिस्सा दर्ज करें। AgriStack, ज़मीन के काग़ज़ के अलावा दूसरे प्रमाण भी माने, जैसे ग्राम सभा या self help group का certificate। और महिलाओं के groups और FPOs को storage, processing और markets से जोड़ा जाए, और बिना किसी पुरुष guarantor के credit मिले।",
+     "Conclusion में कहिए कि खेती की growth तभी न्यायपूर्ण होगी, जब मेहनत के साथ साथ, अधिकार, संसाधन और फ़ैसले भी महिलाओं के हाथ में आएँ, और यही SDG पाँच की भावना है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों हिस्से, यानी social reasons, economic reasons और measures, आए या नहीं, इक्कीस percent registration, अट्ठाईस percent subsidy, और इक्यानवे के मुक़ाबले सोलह percent, evidence के रूप में हैं या नहीं, ये analysis है या नहीं कि land title न होने से credit, insurance और subsidy कैसे रुकते हैं, और measures में ये साफ़ है या नहीं, कि कौन क्या करेगा।"
+   }
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "topic": "malaviya",
+   "case": false,
+   "q": "Discuss how educational institutions and newspapers founded by Indians prepared the ground for mass nationalism in the early twentieth century.",
+   "decode": {
+    "directive": "Discuss – two channels, each with examples and effect",
+    "demands": [
+     "1. Role of educational institutions founded by Indians",
+     "2. Role of newspapers founded by Indians"
+    ],
+    "limiters": "Modern Indian history; the freedom struggle – contributors from different parts of the country; early twentieth century; hidden demand – show the link with mass nationalism, and its limits",
+    "skeleton": "Intro: nationalism needed ideas and leaders → Body: (a) institutions (b) newspapers (c) limits → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Before nationalism became a mass movement, it needed trained leaders, shared ideas and a public that could read them. Indian-founded colleges and newspapers supplied all three."
+    ],
+    [
+     "Educational institutions",
+     "• The National Council of Education, 1906, turned Swadeshi into an educational programme free of official control.\n• Banaras Hindu University, founded in 1916 by Madan Mohan Malaviya with Annie Besant's support, joined modern science with Indian culture.\n• Jamia Millia Islamia and Gujarat Vidyapith, 1920, took in students who left government colleges during Non-Cooperation."
+    ],
+    [
+     "Newspapers",
+     "• Tilak's Kesari and Malaviya's Abhyudaya, 1907, carried political debate in Indian languages.\n• The Leader, 1909, pressed the case for representative government in English.\n• Harsh laws such as the Press Act of 1910 showed how much the government feared them."
+    ],
+    [
+     "Limits",
+     "Low literacy and an urban, upper-caste reach restricted both; Gandhian campaigns later carried the message to villages."
+    ],
+    [
+     "Conclusion",
+     "Classrooms and columns built the leadership and vocabulary that turned protest into a national movement."
+    ]
+   ],
+   "check": [
+    "Both channels covered – institutions and newspapers",
+    "Dates and founders correct – 1906, 1907, 1909, 1916, 1920",
+    "The link with mass nationalism shown, not a mere list",
+    "Limits stated for balance"
+   ],
+   "word_count": 155,
+   "narr": {
+    "q": "दूसरा question, GS paper एक से, दस marks का, एक सौ पचास words. Discuss how educational institutions and newspapers founded by Indians prepared the ground for mass nationalism in the early twentieth century.",
+    "decode": "इस question को decode करते हैं। Directive है discuss, यानी दोनों माध्यमों को examples और असर के साथ रखना है। दो demands हैं, पहली, भारतीयों के बनाए educational institutions की भूमिका, और दूसरी, भारतीयों के newspapers की भूमिका। Hidden demand है कि mass nationalism से इनका link दिखाइए, और इनकी limits भी बताइए।",
+    "a": [
+     "Introduction में कहिए कि mass movement बनने से पहले, nationalism को तैयार leaders, साझा विचार, और उन्हें पढ़ने वाली जनता चाहिए थी। भारतीयों के बनाए colleges और newspapers ने ये तीनों दिए।",
+     "पहली sub heading, educational institutions। National Council of Education, उन्नीस सौ छह, ने स्वदेशी को सरकारी control से आज़ाद, एक educational programme में बदल दिया। बनारस हिंदू University, जिसे उन्नीस सौ सोलह में मदन मोहन मालवीय ने, Annie Besant के सहयोग से बनाया, modern science को भारतीय संस्कृति से जोड़ती थी। और जामिया मिल्लिया इस्लामिया और गुजरात विद्यापीठ, उन्नीस सौ बीस में, Non Cooperation के दौरान सरकारी colleges छोड़ने वाले students का ठिकाना बने।",
+     "दूसरी sub heading, newspapers। तिलक का केसरी, और मालवीय जी का अभ्युदय, जो उन्नीस सौ सात में शुरू हुआ, राजनीतिक बहस को भारतीय भाषाओं में ले गए। The Leader, उन्नीस सौ नौ, ने English में representative government की माँग रखी। और उन्नीस सौ दस के Press Act जैसे सख़्त क़ानून बताते हैं, कि सरकार इनसे कितना डरती थी।",
+     "तीसरी sub heading, limits। कम literacy, और शहरी, ऊँची जातियों तक सीमित पहुँच ने, दोनों को बाँधे रखा, बाद में गांधी जी के आंदोलनों ने ये संदेश गाँवों तक पहुँचाया।",
+     "Conclusion में कहिए कि classrooms और अख़बारों ने वो leadership और वो भाषा तैयार की, जिसने विरोध को national movement में बदल दिया।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों माध्यम, यानी institutions और newspapers, आए या नहीं, उन्नीस सौ छह, सात, नौ, सोलह और बीस जैसी dates, और founders सही हैं या नहीं, mass nationalism से link दिखा या नहीं, या सिर्फ़ list बन गई, और balance के लिए limits लिखी गईं या नहीं।"
+   }
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "onlinesafety",
+   "case": false,
+   "q": "\"The law must make the internet safer without making the State its editor.\" In the light of this statement, examine the case for moving from intermediary liability to a wider framework of online safety, and suggest safeguards for free speech.",
+   "decode": {
+    "directive": "Examine the case for a wider framework in the light of the statement, then suggest safeguards",
+    "demands": [
+     "1. The case for a wider online safety framework",
+     "2. The risks to free speech and privacy",
+     "3. Safeguards"
+    ],
+    "limiters": "Government policies and interventions; fundamental rights – Articles 19 and 21; India; hidden demand – the proposals are at the consultation stage, not law",
+    "skeleton": "Intro: the present law and the proposal → Body: (a) case for change (b) risks (c) safeguards → Conclusion: regulate systems, protect speech"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The Information Technology Act, 2000 treats platforms mainly as carriers of other people's content, protected by the safe harbour of Section 79. A recent government consultation paper proposes to regulate them as Online Service Providers with duties of their own."
+    ],
+    [
+     "The case for a wider framework",
+     "• Harms have changed: deepfakes, sextortion, digital arrest scams and doxxing spread faster than takedown orders.\n• Feeds are no longer neutral; algorithms built to hold attention decide what users see.\n• Children need protection by design – age assurance, parental controls and no targeted advertising.\n• A law framed around hosting says little about the duties of app stores, AI services and VPN providers."
+    ],
+    [
+     "Risks",
+     "• Power to block whole accounts or platforms, on grounds as broad as defamation, may fail the test of proportionality unless the promised safeguards are strong.\n• Instant removal of an unverified user's post on a complaint invites misuse and weakens anonymity, which often protects the vulnerable.\n• Compulsory verification and registration of VPN providers affect privacy, a fundamental right since the Puttaswamy judgment, 2017."
+    ],
+    [
+     "Safeguards",
+     "• Keep restrictions within Article 19(2) and Shreya Singhal, 2015: removal on a court order or a reasoned government order.\n• An independent regulator, answerable to Parliament, rather than a ministry alone.\n• Notice, a right of reply and time-bound appeal for every user, verified or not.\n• Independent audits of algorithms and yearly transparency reports."
+    ],
+    [
+     "Conclusion",
+     "Regulation should target the design of systems more than the content of speech; that keeps citizens both safe and free."
+    ]
+   ],
+   "check": [
+    "The statement addressed directly",
+    "Case for change and risks both argued",
+    "Evidence: Section 79, Article 19(2), Shreya Singhal, Puttaswamy",
+    "Safeguards are institutional and specific"
+   ],
+   "word_count": 245,
+   "narr": {
+    "q": "तीसरा question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. \"The law must make the internet safer without making the State its editor.\" In the light of this statement, examine the case for moving from intermediary liability to a wider framework of online safety, and suggest safeguards for free speech.",
+    "decode": "इस question को decode करते हैं। ये statement वाला question है, directive है examine, यानी बड़े framework के पक्ष को कथन की रोशनी में परखना है, और फिर safeguards सुझाने हैं। तीन demands हैं, पहली, online safety के बड़े framework का पक्ष, दूसरी, free speech और privacy के ख़तरे, और तीसरी, safeguards। Hidden demand है कि ये proposals अभी consultation के दौर में हैं, क़ानून नहीं बने हैं।",
+    "a": [
+     "Introduction में कहिए कि Information Technology Act, दो हज़ार, platforms को मुख्य रूप से दूसरों का content पहुँचाने वाला मानता है, जिन्हें Section उनासी का safe harbour मिलता है। सरकार का एक हालिया consultation paper, उन्हें Online Service Providers मानकर, उनकी अपनी ज़िम्मेदारियाँ तय करने का प्रस्ताव रखता है।",
+     "पहली sub heading, बड़े framework का पक्ष। नुक़सान बदल गए हैं, deepfakes, sextortion, digital arrest scams और doxxing, takedown orders से तेज़ फैलते हैं। Feeds अब neutral नहीं हैं, ध्यान बाँधे रखने के लिए बने algorithms तय करते हैं कि user क्या देखेगा। बच्चों को design से ही सुरक्षा चाहिए, यानी age assurance, parental controls, और targeted advertising पर रोक। और hosting के हिसाब से बना क़ानून, app stores, AI services और VPN providers की ज़िम्मेदारियों पर बहुत कम कहता है।",
+     "दूसरी sub heading, risks। पूरे account या platform को block करने की power, वो भी defamation जितने चौड़े आधार पर, proportionality की कसौटी पर fail हो सकती है, अगर वादा किए गए safeguards मज़बूत न हों। किसी unverified user की post को, शिकायत आते ही हटा देना, दुरुपयोग को बुलावा है, और anonymity को कमज़ोर करता है, जो अक्सर कमज़ोर लोगों की ढाल होती है। और compulsory verification, और VPN providers का registration, privacy को छूते हैं, जो दो हज़ार सत्रह के पुट्टास्वामी judgment से fundamental right है।",
+     "तीसरी sub heading, safeguards। पाबंदियाँ Article उन्नीस, clause दो, और दो हज़ार पंद्रह के श्रेया सिंघल judgment के अंदर रहें, यानी content court के order, या कारण सहित सरकारी order पर हटे। सिर्फ़ ministry नहीं, बल्कि Parliament के प्रति जवाबदेह, एक independent regulator हो। हर user को, चाहे verified हो या न हो, notice, जवाब देने का अधिकार, और समय पर appeal मिले। और algorithms का independent audit हो, और हर साल transparency report आए।",
+     "Conclusion में कहिए कि regulation का निशाना, speech के content से ज़्यादा, systems के design पर होना चाहिए, इसी से नागरिक सुरक्षित भी रहेंगे, और आज़ाद भी।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Statement को सीधे address किया गया या नहीं, बदलाव का पक्ष और risks, दोनों रखे गए या नहीं, Section उनासी, Article उन्नीस clause दो, श्रेया सिंघल और पुट्टास्वामी, evidence के रूप में हैं या नहीं, और safeguards institutional और specific हैं या नहीं।"
+   }
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "riin",
+   "case": false,
+   "q": "Article 371A gives Nagaland a special constitutional position. Explain the protection it offers, and examine the constitutional questions raised when a State draws a line between indigenous and other residents.",
+   "decode": {
+    "directive": "Explain the protection, then examine the constitutional questions",
+    "demands": [
+     "1. The protection under Article 371A",
+     "2. Constitutional questions in classing residents as indigenous or not"
+    ],
+    "limiters": "Indian Constitution – significant provisions; federalism; Nagaland; hidden demand – protecting identity and treating citizens equally must both be served",
+    "skeleton": "Intro: asymmetric federalism → Body: (a) protection (b) questions → Conclusion: fair and consulted process"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Article 371A, inserted by the Thirteenth Amendment in 1962, is an example of asymmetric federalism – unequal arrangements made to accommodate distinct communities."
+    ],
+    [
+     "Protection offered",
+     "• No Act of Parliament on Naga religious or social practices, customary law, or ownership and transfer of land and its resources applies unless the State Assembly so resolves.\n• With the Inner Line Permit, it guards land and identity against outside pressure."
+    ],
+    [
+     "Constitutional questions",
+     "• Equality: Articles 14 and 16 demand a reasonable basis when residents are classed differently for jobs.\n• Under Article 16(3), only Parliament may prescribe residence as a condition for public employment.\n• Scheduled Tribe status flows from Article 342; a State register cannot take it away, though some listed tribes fear a loss of land and jobs.\n• The 1992 Indra Sawhney limit of 50% stands against very high job quotas."
+    ],
+    [
+     "Conclusion",
+     "Identity is best protected through a register built on wide consultation, clear evidence rules and a right of appeal."
+    ]
+   ],
+   "check": [
+    "Both demands – the protection and the questions",
+    "Articles correct – 371A, 14, 16, 16(3), 342",
+    "Balance between Naga identity and the rights of other residents",
+    "Practical conclusion – consultation, evidence rules, appeal"
+   ],
+   "word_count": 157,
+   "narr": {
+    "q": "चौथा question, GS paper दो से, दस marks का, एक सौ पचास words. Article 371A gives Nagaland a special constitutional position. Explain the protection it offers, and examine the constitutional questions raised when a State draws a line between indigenous and other residents.",
+    "decode": "इस question को decode करते हैं। Directives हैं explain और examine, यानी पहले protection समझाना है, फिर constitutional questions को परखना है। दो demands हैं, पहली, Article तीन सौ इकहत्तर A की सुरक्षा, और दूसरी, residents को indigenous और दूसरे में बाँटने पर उठने वाले constitutional questions। Hidden demand है कि पहचान की रक्षा, और नागरिकों से बराबरी का व्यवहार, दोनों साथ चलें।",
+    "a": [
+     "Introduction में कहिए कि Article तीन सौ इकहत्तर A, जो उन्नीस सौ बासठ में Thirteenth Amendment से जुड़ा, asymmetric federalism का example है, यानी अलग पहचान वाले समुदायों को जगह देने के लिए, अलग व्यवस्था।",
+     "पहली sub heading, protection। नागा religious या social practices, customary law, या ज़मीन और उसके संसाधनों की ownership और transfer पर, Parliament का कोई Act तब तक लागू नहीं होता, जब तक State Assembly ऐसा resolution पास न करे। और Inner Line Permit के साथ मिलकर, ये ज़मीन और पहचान को बाहरी दबाव से बचाता है।",
+     "दूसरी sub heading, constitutional questions। Equality, यानी Article चौदह और सोलह की माँग है, कि नौकरियों के लिए residents को अलग अलग वर्ग में रखने का उचित आधार हो। Article सोलह, clause तीन के तहत, public employment के लिए residence की शर्त सिर्फ़ Parliament लगा सकती है। Scheduled Tribe का दर्जा Article तीन सौ बयालीस से आता है, State का register उसे छीन नहीं सकता, हालाँकि list में शामिल कुछ tribes को ज़मीन और नौकरियाँ खोने का डर है। और उन्नीस सौ बानवे के इंद्रा साहनी judgment की पचास percent की सीमा, बहुत ऊँचे job quota के आड़े आती है।",
+     "Conclusion में कहिए कि पहचान की सबसे अच्छी रक्षा, ऐसे register से होगी, जो व्यापक consultation, प्रमाण के साफ़ rules, और appeal के अधिकार पर बना हो।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी protection और constitutional questions, आईं या नहीं, Article तीन सौ इकहत्तर A, चौदह, सोलह, सोलह clause तीन, और तीन सौ बयालीस, सही लिखे हैं या नहीं, नागा पहचान और दूसरे residents के अधिकारों में balance है या नहीं, और conclusion practical है या नहीं।"
+   }
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "bangladesh",
+   "case": false,
+   "q": "\"Good neighbourly ties must rest on institutions, not on the party in power.\" In the light of this statement, examine the present strains in India–Bangladesh relations, and suggest how India can rebuild trust.",
+   "decode": {
+    "directive": "Examine the strains in the light of the statement, then suggest steps",
+    "demands": [
+     "1. The statement applied to India–Bangladesh ties",
+     "2. The present strains",
+     "3. Steps to rebuild trust"
+    ],
+    "limiters": "India and its neighbourhood; bilateral relations; present period; hidden demand – both countries' interests and domestic politics must be weighed",
+    "skeleton": "Intro: what is at stake → Body: (a) why the statement holds (b) strains (c) steps → Conclusion: institution-led neighbourhood"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "India and Bangladesh share a border of about 4,096 km, 54 rivers and deep cultural ties. The change of government in Dhaka in August 2024 showed how quickly a relationship identified with one leadership can cool."
+    ],
+    [
+     "Why the statement holds",
+     "• The two sides have about 50 bilateral mechanisms, yet most meetings have been delayed; the border-security talks of December 2026 are among the few held.\n• Agreements backed by law last longer: the land boundary settlement completed in 2015 still stands after the change in Dhaka."
+    ],
+    [
+     "Present strains",
+     "• Political: the former Prime Minister's stay in India, and extradition requests, dominate the agenda; a visit by the new Prime Minister has been put off twice in 2026.\n• Water: the 30-year Ganga Water Treaty of 1996 has lapsed, and Teesta remains unsettled.\n• Economic: border trade is disrupted and Indian connectivity projects are stalled.\n• Strategic: Dhaka is turning to China for the Teesta project and Mongla Port."
+    ],
+    [
+     "Steps to rebuild trust",
+     "• Handle extradition strictly under the bilateral treaty and the courts, and keep it apart from trade and water.\n• Start with an interim arrangement for the dry season at Farakka, using jointly verified flow data.\n• Revive the Joint Consultative Commission and Joint Rivers Commission on a fixed calendar.\n• Engage all parties, border States, traders and students, while avoiding comment on Bangladesh's internal affairs.\n• Finish pending rail, port and power links on time."
+    ],
+    [
+     "Conclusion",
+     "Neighbourhood First will endure when commissions keep meeting and rivers are shared fairly, whoever governs in Dhaka or Delhi."
+    ]
+   ],
+   "check": [
+    "The statement applied, not just quoted",
+    "Strains grouped – political, water, economic, strategic",
+    "Evidence: about 50 mechanisms, 1996 treaty, 2015 boundary settlement",
+    "Steps are specific and respect Bangladesh's sovereignty"
+   ],
+   "word_count": 249,
+   "narr": {
+    "q": "पाँचवाँ question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. \"Good neighbourly ties must rest on institutions, not on the party in power.\" In the light of this statement, examine the present strains in India–Bangladesh relations, and suggest how India can rebuild trust.",
+    "decode": "इस question को decode करते हैं। ये statement वाला question है, directive है examine, यानी कथन की रोशनी में strains को परखना है, और फिर steps सुझाने हैं। तीन demands हैं, पहली, statement को India Bangladesh ties पर लागू करना, दूसरी, आज के strains, और तीसरी, trust दोबारा बनाने के steps। Hidden demand है कि दोनों देशों के हित, और उनकी घरेलू राजनीति, दोनों को तौलना है।",
+    "a": [
+     "Introduction में कहिए कि India और Bangladesh, लगभग चार हज़ार छियानवे kilometre का border, चौवन नदियाँ, और गहरे सांस्कृतिक रिश्ते साझा करते हैं। अगस्त दो हज़ार चौबीस में ढाका में सरकार बदलने से दिखा, कि एक ही leadership से जुड़ा रिश्ता कितनी जल्दी ठंडा पड़ सकता है।",
+     "पहली sub heading, statement सही क्यों है। दोनों देशों के बीच लगभग पचास bilateral mechanisms हैं, फिर भी ज़्यादातर meetings टल गई हैं, और दिसंबर दो हज़ार छब्बीस की border security talks, उन गिनी चुनी meetings में हैं, जो हुईं। और क़ानून पर टिके समझौते ज़्यादा चलते हैं, दो हज़ार पंद्रह में पूरा हुआ land boundary समझौता, ढाका में सरकार बदलने के बाद भी क़ायम है।",
+     "दूसरी sub heading, आज के strains। Political, यानी पूर्व Prime Minister का India में रहना, और extradition की माँग, पूरे agenda पर छाई हुई है, और नए Prime Minister का दौरा, दो हज़ार छब्बीस में दो बार टल चुका है। Water, यानी उन्नीस सौ छियानवे की तीस साल की गंगा Water Treaty की अवधि पूरी हो चुकी है, और तीस्ता का मसला अनसुलझा है। Economic, यानी border trade में रुकावट है, और India के connectivity projects अटके हैं। और strategic, यानी ढाका, तीस्ता project और मोंगला Port के लिए China की ओर मुड़ रहा है।",
+     "तीसरी sub heading, trust दोबारा बनाने के steps। Extradition को सिर्फ़ bilateral treaty और courts के ज़रिए देखिए, और उसे trade और water से अलग रखिए। शुरुआत, फ़रक्का पर dry season की एक interim व्यवस्था से कीजिए, जो दोनों देशों के मिलकर जाँचे हुए flow data पर चले। Joint Consultative Commission और Joint Rivers Commission को, तय calendar पर दोबारा चलाइए। सभी parties, border States, traders और students से बात रखिए, और Bangladesh के अंदरूनी मामलों पर टिप्पणी से बचिए। और अटके हुए rail, port और power links समय पर पूरे कीजिए।",
+     "Conclusion में कहिए कि Neighbourhood First तभी टिकेगी, जब commissions मिलते रहें, और नदियाँ न्याय से बँटें, चाहे ढाका या दिल्ली में सरकार किसी की भी हो।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Statement को लागू किया गया या नहीं, या सिर्फ़ दोहराया गया, strains को political, water, economic और strategic में बाँटा गया या नहीं, लगभग पचास mechanisms, उन्नीस सौ छियानवे की treaty, और दो हज़ार पंद्रह का boundary समझौता, evidence के रूप में हैं या नहीं, और steps specific हैं, और Bangladesh की sovereignty का सम्मान करते हैं या नहीं।"
+   }
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "lac",
+   "case": false,
+   "q": "India built about 2,088 km of roads along its border with China in five years, yet gaps in military mobility remain. Examine the reasons for these gaps, and suggest measures that serve both operational needs and the fragile Himalayan environment.",
+   "decode": {
+    "directive": "Examine the reasons, then suggest measures",
+    "demands": [
+     "1. Reasons for the remaining gaps in mobility",
+     "2. Measures for operational needs",
+     "3. Measures that protect the Himalayan environment"
+    ],
+    "limiters": "Security challenges and their management in border areas; infrastructure; the Line of Actual Control; hidden demand – speed and ecological care must go together, since an unstable slope also cuts the road",
+    "skeleton": "Intro: progress in figures → Body: (a) reasons for the gaps (b) operational measures (c) environmental measures → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Spending of ₹15,470 crore on India–China border roads over five years, the Atal and Sela tunnels and an upgraded airbase at Mudh-Nyoma show real progress. Yet China can still move reinforcements to the Line of Actual Control within hours, while India may need days."
+    ],
+    [
+     "Reasons for the gaps",
+     "• Late start: until the early 2000s, border areas were kept without roads for fear that an invader would use them.\n• Terrain: steep, unstable slopes, landslides and a short working season raise cost and time.\n• Weak links: the Darbuk–Shyok–Daulat Beg Oldie road is a single lane only 3.75 m wide, and railways hardly reach the frontier.\n• Process: forest clearance, land acquisition and coordination between departments take long."
+    ],
+    [
+     "Operational measures",
+     "• Plan roads jointly with the Army, starting from the passes and working back to the plains.\n• Widen key roads and raise the remaining bridges to Class 70, which bears 70 tonnes.\n• Build feeder roads to the Arunachal Frontier Highway (NH 913) and alternative routes, so that one landslide does not cut supply.\n• Complete the Zojila Tunnel, and let the BRO pool capacity with the NHIDCL."
+    ],
+    [
+     "Environmental measures",
+     "• Prefer tunnels to wide hill cuts, using the New Austrian Tunnelling Method in weak rock.\n• Give time-bound clearances based on slope and wildlife studies, not blanket exemptions.\n• Stabilise slopes, dispose of muck safely and provide wildlife passages.\n• Train and hire local people, which also strengthens border villages."
+    ],
+    [
+     "Conclusion",
+     "Roads that respect the mountain last longer; well-planned, all-weather links will serve soldiers, citizens and the Himalaya together."
+    ]
+   ],
+   "check": [
+    "All parts – reasons, operational measures, environmental measures",
+    "Evidence: ₹15,470 crore, 2,088 km, 3.75 m, Class 70, NH 913",
+    "Analysis – history, terrain and process, not only money",
+    "Balance between security and ecology"
+   ],
+   "word_count": 253,
+   "narr": {
+    "q": "छठा question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. India built about 2,088 km of roads along its border with China in five years, yet gaps in military mobility remain. Examine the reasons for these gaps, and suggest measures that serve both operational needs and the fragile Himalayan environment.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी reasons को परखना है, और फिर measures सुझाने हैं। तीन demands हैं, पहली, mobility में बचे हुए gaps के reasons, दूसरी, operational ज़रूरतों के measures, और तीसरी, हिमालय के environment को बचाने वाले measures। Hidden demand है कि रफ़्तार और पर्यावरण की सावधानी साथ चलें, क्योंकि कमज़ोर ढलान, सड़क को भी काट देती है।",
+    "a": [
+     "Introduction में progress figures से दिखाइए। India China border roads पर पाँच साल में पंद्रह हज़ार चार सौ सत्तर करोड़ रुपये का ख़र्च, अटल और सेला tunnels, और मुध न्योमा का upgraded airbase, असली progress दिखाते हैं। फिर भी China, Line of Actual Control तक, कुछ घंटों में reinforcements पहुँचा सकता है, जबकि India को कई दिन लग सकते हैं।",
+     "पहली sub heading, gaps के reasons। देर से शुरुआत, यानी दो हज़ार के शुरुआती सालों तक, border areas को इस डर से बिना सड़क के रखा गया, कि हमला करने वाला उन्हीं का इस्तेमाल करेगा। Terrain, यानी खड़ी, अस्थिर ढलानें, landslides, और काम का छोटा season, ख़र्च और समय दोनों बढ़ाते हैं। कमज़ोर कड़ियाँ, यानी दरबुक श्योक दौलत बेग ओल्डी road, single lane है, और सिर्फ़ तीन point सात पाँच metre चौड़ी है, और railway, frontier तक मुश्किल से पहुँचती है। और process, यानी forest clearance, land acquisition, और departments के तालमेल में लंबा समय लगता है।",
+     "दूसरी sub heading, operational measures। Roads की planning Army के साथ मिलकर हो, और काम passes से शुरू होकर plains की ओर आए। ज़रूरी roads चौड़ी की जाएँ, और बाक़ी bridges को Class सत्तर तक लाया जाए, जो सत्तर tonnes का भार उठाते हैं। अरुणाचल Frontier Highway, यानी NH नौ सौ तेरह तक feeder roads, और दूसरे रास्ते बनाए जाएँ, ताकि एक landslide से supply न रुके। और ज़ोजिला Tunnel पूरी हो, और BRO, NHIDCL के साथ मिलकर अपनी क्षमता बढ़ाए।",
+     "तीसरी sub heading, environmental measures। पहाड़ की चौड़ी कटाई की जगह tunnels को चुना जाए, और कमज़ोर चट्टानों में New Austrian Tunnelling Method अपनाया जाए। Clearance तय समय में मिले, पर slope और wildlife की study के आधार पर, सबको एक साथ छूट देकर नहीं। ढलानों को मज़बूत किया जाए, मलबा सुरक्षित जगह डाला जाए, और wildlife के लिए रास्ते छोड़े जाएँ। और स्थानीय लोगों को training और रोज़गार दिया जाए, इससे border के गाँव भी मज़बूत होते हैं।",
+     "Conclusion में कहिए कि जो सड़क पहाड़ का सम्मान करती है, वो ज़्यादा टिकती है, और अच्छी planning वाले, हर मौसम के links, सैनिकों, नागरिकों और हिमालय, तीनों के काम आएँगे।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। सभी हिस्से, यानी reasons, operational measures और environmental measures, आए या नहीं, पंद्रह हज़ार चार सौ सत्तर करोड़ रुपये, दो हज़ार अट्ठासी kilometre, तीन point सात पाँच metre, और Class सत्तर, evidence के रूप में हैं या नहीं, analysis में इतिहास, terrain और process हैं या नहीं, सिर्फ़ पैसा नहीं, और security और ecology में balance है या नहीं।"
+   }
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "dredging",
+   "case": false,
+   "q": "Foreign companies did over 90% of India's capital dredging in the past decade. Why is dredging critical to port-led growth? Evaluate the proposal to give dredgers infrastructure status.",
+   "decode": {
+    "directive": "Explain why it is critical, then evaluate the proposal",
+    "demands": [
+     "1. Why dredging is critical to port-led growth",
+     "2. Evaluation of infrastructure status for dredgers"
+    ],
+    "limiters": "Infrastructure – ports; investment models; India; hidden demand – cheap finance alone does not build capacity",
+    "skeleton": "Intro: define dredging → Body: (a) importance (b) gains of the proposal (c) its limits → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Dredging removes silt, sand and rock from the seabed or riverbed: capital dredging creates new depth, maintenance dredging preserves it."
+    ],
+    [
+     "Why it is critical",
+     "• Larger ships need deeper channels, which cut the cost per tonne of cargo.\n• Port capacity is to rise from over 2,700 to more than 10,000 million tonnes a year by 2047.\n• NITI Aayog puts the need at 3,200 million cubic metres over the decade to 2035."
+    ],
+    [
+     "Infrastructure status – gains",
+     "• Longer, cheaper loans can meet the investment need of about ₹11,500 crore.\n• New vessels can replace an ageing fleet; Dredging Corporation of India ships average about 25 years.\n• Orders can support domestic shipbuilding."
+    ],
+    [
+     "Limits",
+     "• Finance does not assure work; steady, long-term contracts are needed.\n• Skills, design and large dredgers remain scarce.\n• Dredging disturbs marine life and coasts, so impact assessment must stay."
+    ],
+    [
+     "Conclusion",
+     "Infrastructure status is a useful first step; assured orders, technology and ecological care must complete it."
+    ]
+   ],
+   "check": [
+    "Both demands – the importance and the evaluation",
+    "Capital and maintenance dredging told apart",
+    "Evidence: 3,200 million cubic metres, ₹11,500 crore, fleet age 25 years",
+    "A clear verdict – useful, but not enough alone"
+   ],
+   "word_count": 153,
+   "narr": {
+    "q": "सातवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. Foreign companies did over 90% of India's capital dredging in the past decade. Why is dredging critical to port-led growth? Evaluate the proposal to give dredgers infrastructure status.",
+    "decode": "इस question को decode करते हैं। पहले why है, यानी importance समझानी है, फिर evaluate, यानी proposal को तौलकर अपना फ़ैसला देना है। दो demands हैं, पहली, port led growth के लिए dredging क्यों ज़रूरी है, और दूसरी, dredgers को infrastructure status देने के proposal का evaluation। Hidden demand है कि सिर्फ़ सस्ते finance से क्षमता नहीं बनती।",
+    "a": [
+     "Introduction में definition दीजिए। Dredging का मतलब है, समुद्र या नदी के तल से गाद, रेत और चट्टान हटाना, capital dredging नई गहराई बनाती है, और maintenance dredging उसे बनाए रखती है।",
+     "पहली sub heading, ये ज़रूरी क्यों है। बड़े जहाज़ों को गहरे channels चाहिए, जिनसे हर tonne cargo का ख़र्च घटता है। Port capacity को, दो हज़ार सात सौ million tonnes से बढ़ाकर, दो हज़ार सैंतालीस तक दस हज़ार million tonnes सालाना से ऊपर ले जाना है। और नीति आयोग के मुताबिक़, दो हज़ार पैंतीस तक के दस सालों में, तीन हज़ार दो सौ million cubic metre dredging की ज़रूरत है।",
+     "दूसरी sub heading, infrastructure status के gains। लंबे समय के, सस्ते loans, लगभग ग्यारह हज़ार पाँच सौ करोड़ रुपये के investment की ज़रूरत पूरी कर सकते हैं। नए जहाज़, पुराने fleet की जगह ले सकते हैं, Dredging Corporation of India के जहाज़ों की औसत उम्र लगभग पच्चीस साल है। और orders से देश में shipbuilding को सहारा मिल सकता है।",
+     "तीसरी sub heading, limits। Finance मिलने से काम मिलने की गारंटी नहीं होती, इसलिए लगातार, लंबे समय के contracts चाहिए। Skills, design और बड़े dredgers की अब भी कमी है। और dredging, marine life और coast को छेड़ती है, इसलिए impact assessment बना रहना चाहिए।",
+     "Conclusion में कहिए कि infrastructure status एक अच्छा पहला क़दम है, पर इसे पूरा करेंगे, पक्के orders, technology, और पर्यावरण की सावधानी।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी importance और evaluation, आईं या नहीं, capital और maintenance dredging का फ़र्क़ बताया या नहीं, तीन हज़ार दो सौ million cubic metre, ग्यारह हज़ार पाँच सौ करोड़ रुपये, और पच्चीस साल पुराना fleet, evidence के रूप में हैं या नहीं, और साफ़ फ़ैसला है या नहीं, कि proposal काम का है, पर अकेले काफ़ी नहीं।"
+   }
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "csr",
+   "case": false,
+   "q": "Traditional crafts and performing arts are a source of livelihood as well as heritage. Examine how far Corporate Social Responsibility under the Companies Act, 2013 can sustain them, and suggest changes to make its role more effective.",
+   "decode": {
+    "directive": "Examine how far – potential and limits, then suggest changes",
+    "demands": [
+     "1. What CSR can do for crafts and performing arts",
+     "2. Its limits",
+     "3. Changes that would make it more effective"
+    ],
+    "limiters": "Inclusive growth and employment; corporate governance; culture as an economy; India; hidden demand – a building can be restored once, a living art must be practised and passed on",
+    "skeleton": "Intro: the legal basis → Body: (a) potential (b) limits (c) changes → Conclusion: practitioners at the centre"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Section 135 of the Companies Act, 2013 asks eligible companies to spend at least 2% of their average net profit of three years on listed social activities. Schedule VII includes national heritage, art and culture, and traditional arts and handicrafts."
+    ],
+    [
+     "What CSR can do",
+     "• Raise income: craft clusters, better tools, design support and digital markets help artisans earn a fair wage.\n• Pass on skills: stipends and training let young people learn from master practitioners.\n• Record knowledge: companies can lend money and technology for digitising manuscripts and oral traditions.\n• Create local jobs through responsible cultural tourism, often for women artisans."
+    ],
+    [
+     "Limits",
+     "• Companies prefer visible, quick projects; monuments and schools attract more than a fading folk form.\n• Funds tend to follow factories, so remote craft regions get less.\n• The proposed CSR wording omits specific mention of restoring historic buildings and works of art, and does not name documentation, digitisation or training.\n• Proposed curbs on one-off events and corpus gifts may catch festivals and earmarked heritage grants."
+    ],
+    [
+     "Changes suggested",
+     "• Name both tangible and living heritage in Schedule VII, taking the UNESCO conventions of 1972 and 2003 as a starting point and adding local traditions.\n• Allow performances and workshops that form part of an approved long-term project.\n• Require community consent, benefit-sharing and protection of traditional knowledge.\n• Judge results over years – learners trained, incomes, women's participation – not by events held."
+    ],
+    [
+     "Conclusion",
+     "CSR can support, not replace, public policy; living heritage survives when its practitioners can live by it."
+    ]
+   ],
+   "check": [
+    "All parts – potential, limits, changes",
+    "Evidence: Section 135, Schedule VII, the UNESCO conventions of 1972 and 2003",
+    "'How far' answered with a clear judgement",
+    "Heritage linked with jobs and incomes, as GS-III demands"
+   ],
+   "word_count": 244,
+   "narr": {
+    "q": "आठवाँ question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. Traditional crafts and performing arts are a source of livelihood as well as heritage. Examine how far Corporate Social Responsibility under the Companies Act, 2013 can sustain them, and suggest changes to make its role more effective.",
+    "decode": "इस question को decode करते हैं। Directive है examine how far, यानी CSR की क्षमता और limits, दोनों को तौलना है, और फिर बदलाव सुझाने हैं। तीन demands हैं, पहली, crafts और performing arts के लिए CSR क्या कर सकता है, दूसरी, उसकी limits, और तीसरी, उसे असरदार बनाने वाले बदलाव। Hidden demand है कि इमारत एक बार restore हो सकती है, पर जीती जागती कला को लगातार practice और अगली पीढ़ी चाहिए।",
+    "a": [
+     "Introduction में क़ानूनी आधार दीजिए। Companies Act, दो हज़ार तेरह की Section एक सौ पैंतीस, eligible companies से कहती है, कि वो अपने तीन साल के average net profit का कम से कम दो percent, तय social activities पर ख़र्च करें। Schedule सात में national heritage, art और culture, और traditional arts और handicrafts शामिल हैं।",
+     "पहली sub heading, CSR क्या कर सकता है। कमाई बढ़ाना, यानी craft clusters, बेहतर tools, design support और digital markets से, कारीगरों को सही मेहनताना मिल सकता है। हुनर आगे बढ़ाना, यानी stipend और training से, नई पीढ़ी सीधे master practitioners से सीख सकती है। ज्ञान को दर्ज करना, यानी manuscripts और oral traditions को digitise करने के लिए, companies पैसा और technology दे सकती हैं। और ज़िम्मेदार cultural tourism से स्थानीय रोज़गार, जो अक्सर महिला कारीगरों को मिलता है।",
+     "दूसरी sub heading, limits। Companies को दिखने वाले, जल्दी पूरे होने वाले projects पसंद आते हैं, इसलिए monuments और schools को, किसी मिटती हुई लोक कला से ज़्यादा पैसा मिलता है। Funds अक्सर factories के आस पास ही रहते हैं, इसलिए दूर दराज़ के craft वाले इलाक़ों को कम मिलता है। CSR की प्रस्तावित wording में, ऐतिहासिक इमारतों और कलाकृतियों को restore करने का अलग से ज़िक्र नहीं है, और documentation, digitisation और training का नाम भी नहीं है। और एक बार वाले events और corpus gifts पर प्रस्तावित रोक, festivals और heritage के लिए तय grants को भी लपेट सकती है।",
+     "तीसरी sub heading, सुझाए गए बदलाव। Schedule सात में tangible और living heritage, दोनों का नाम लिखा जाए, UNESCO की उन्नीस सौ बहत्तर और दो हज़ार तीन की conventions को शुरुआत माना जाए, और स्थानीय traditions भी जोड़ी जाएँ। जो performances और workshops, किसी approved, लंबे project का हिस्सा हों, उन्हें मंज़ूरी मिले। Community की सहमति, फ़ायदे में हिस्सा, और traditional knowledge की सुरक्षा ज़रूरी हो। और नतीजे कई सालों में देखे जाएँ, यानी कितनों ने सीखा, कमाई कितनी बढ़ी, महिलाओं की भागीदारी कितनी रही, सिर्फ़ ये नहीं कि कितने events हुए।",
+     "Conclusion में कहिए कि CSR, public policy को सहारा दे सकता है, उसकी जगह नहीं ले सकता, और living heritage तभी बचती है, जब उसके कलाकार उससे अपना घर चला सकें।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों हिस्से, यानी क्षमता, limits और बदलाव, आए या नहीं, Section एक सौ पैंतीस, Schedule सात, और UNESCO की उन्नीस सौ बहत्तर और दो हज़ार तीन की conventions, evidence के रूप में हैं या नहीं, how far का जवाब साफ़ judgement के साथ दिया या नहीं, और heritage को jobs और कमाई से जोड़ा या नहीं, जो GS paper तीन की माँग है।"
+   }
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "topic": "ethics",
+   "case": false,
+   "q": "A rule applied equally to everyone can still produce an unjust result. Explain with examples from public administration. How should a civil servant bound by such a rule respond?",
+   "decode": {
+    "directive": "Explain with examples, then say how a civil servant should respond",
+    "demands": [
+     "1. How an equal rule can be unjust, with examples",
+     "2. The right response of a civil servant bound by it"
+    ],
+    "limiters": "Ethics in public administration – impartiality, empathy, laws and rules as sources of guidance; hidden demand – neither blind obedience nor private rule-breaking is the answer",
+    "skeleton": "Intro: equality and equity → Body: (a) examples (b) the response → Conclusion with a value"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Equality treats people alike; equity asks whether alike treatment suits people who start from unequal positions. A rule may satisfy the first and fail the second."
+    ],
+    [
+     "Examples",
+     "• A farm subsidy tied to land papers looks neutral, yet leaves out women who till land held in a husband's or father's name.\n• Compulsory fingerprint matching can deny rations to an old labourer with worn fingers.\n• An online-only form shuts out those without a phone or literacy."
+    ],
+    [
+     "Response of the civil servant",
+     "• Apply the rule honestly, but use every lawful discretion, such as alternative proof or assisted registration.\n• Record the exclusions and report them in writing, with a workable amendment.\n• Never bend the rule for a favoured few, as that replaces one injustice with another.\n• Rawls offers a test: does the arrangement help the least advantaged?"
+    ],
+    [
+     "Conclusion",
+     "Impartiality with empathy lets an officer respect both the letter of the rule and the justice it was meant to serve."
+    ]
+   ],
+   "check": [
+    "Both demands – examples and the response",
+    "Equality and equity clearly told apart",
+    "Real administrative examples, not abstract ones",
+    "A lawful response – discretion, record, reform – with a value"
+   ],
+   "word_count": 156,
+   "narr": {
+    "q": "नौवाँ question, GS paper चार से, दस marks का, एक सौ पचास words. A rule applied equally to everyone can still produce an unjust result. Explain with examples from public administration. How should a civil servant bound by such a rule respond?",
+    "decode": "इस question को decode करते हैं। Directive है explain with examples, और फिर how should, यानी एक civil servant का सही क़दम बताना है। दो demands हैं, पहली, सब पर बराबर लागू rule भी unjust कैसे हो सकता है, examples के साथ, और दूसरी, उस rule से बँधे civil servant को क्या करना चाहिए। Hidden demand है कि न तो आँख मूँदकर पालन सही है, न ही अपनी मर्ज़ी से rule तोड़ना।",
+    "a": [
+     "Introduction में equality और equity का फ़र्क़ बताइए। Equality सबसे एक जैसा व्यवहार करती है, equity पूछती है कि जो लोग अलग अलग हालात से शुरू करते हैं, उनके लिए एक जैसा व्यवहार ठीक है या नहीं। कोई rule पहली कसौटी पर पास, और दूसरी पर fail हो सकता है।",
+     "पहली sub heading, examples। ज़मीन के काग़ज़ से जुड़ी farm subsidy, neutral दिखती है, पर उन महिलाओं को छोड़ देती है, जो पति या पिता के नाम की ज़मीन पर खेती करती हैं। Compulsory fingerprint matching, घिसी हुई उँगलियों वाले बुज़ुर्ग मज़दूर को राशन से वंचित कर सकती है। और सिर्फ़ online form, उन लोगों को बाहर कर देता है, जिनके पास phone या literacy नहीं है।",
+     "दूसरी sub heading, civil servant का response। Rule को ईमानदारी से लागू करे, पर क़ानून ने जितनी छूट दी है, उसका पूरा इस्तेमाल करे, जैसे दूसरा प्रमाण मानना, या registration में मदद देना। जो लोग छूट गए, उनका record रखे, और लिखित में report दे, साथ में ऐसा बदलाव सुझाए जो लागू हो सके। अपने पसंद के लोगों के लिए rule कभी न मोड़े, क्योंकि इससे एक अन्याय की जगह दूसरा अन्याय आ जाता है। और Rawls एक कसौटी देते हैं, क्या ये व्यवस्था सबसे कमज़ोर व्यक्ति की मदद करती है।",
+     "Conclusion में कहिए कि empathy के साथ impartiality, एक officer को rule के शब्द, और उसके पीछे के न्याय, दोनों का सम्मान करने देती है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी examples और response, आईं या नहीं, equality और equity का फ़र्क़ साफ़ है या नहीं, examples असली administration के हैं या सिर्फ़ किताबी, और response क़ानून के अंदर है या नहीं, यानी छूट का सही इस्तेमाल, record, और सुधार, साथ में एक value।"
+   }
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "topic": "ethephon",
+   "case": true,
+   "q": "You are the officer in charge of food safety in a district. A week before a major festival, your team finds fruit being ripened with calcium carbide, a banned chemical, in several godowns of the wholesale market. Reports on some samples are pending. The traders' association says a ban on sales will ruin hundreds of small farmers and vendors, and that approved ethylene chambers are too costly for them. Honest vendors are losing customers to this cheaper fruit. A senior official advises you to act quietly after the festival. One large trader offers to 'sponsor' new equipment for your laboratory. Meanwhile, a primary health centre reports several children with mouth ulcers and vomiting, though the cause is unconfirmed. A young inspector who seized the first consignment has received threats.\n(a) Identify the ethical issues and the stakeholders.\n(b) Evaluate your options and suggest a course of action, with reasons.",
+   "decode": {
+    "directive": "Case study – (a) issues and stakeholders, (b) options and a reasoned course of action",
+    "demands": [
+     "(a) Ethical issues and stakeholders",
+     "(b) Options with merits and demerits, and the chosen course"
+    ],
+    "limiters": "Your role as the food safety officer; a banned chemical, some reports pending; festival demand; pressure, an improper offer and threats to a colleague",
+    "skeleton": "Dilemma → (a) issues + stakeholders → options → chosen course → long-term measures → values"
+   },
+   "answer": [
+    [
+     "The dilemma",
+     "Public health demands immediate action, while the livelihoods of small farmers and vendors, festival demand and pressure from above call for delay."
+    ],
+    [
+     "(a) Ethical issues and stakeholders",
+     "• Right to health and safe food, part of Article 21, versus livelihood.\n• Rule of law versus pressure from a senior.\n• Conflict of interest: the trader's 'sponsorship' is an inducement.\n• Honesty with the public while facts are incomplete, and the duty to protect a colleague.\n• Stakeholders: consumers, especially children, small farmers and vendors, traders, the inspector, health staff and the administration."
+    ],
+    [
+     "Options",
+     "• Wait until the festival is over: avoids conflict, but knowingly exposes people to harm.\n• Shut the whole market: quick and strict, but punishes honest sellers and wastes safe fruit.\n• Targeted action: seal offending godowns and let tested fruit be sold; it needs more effort, yet is lawful and fair."
+    ],
+    [
+     "Course of action",
+     "• Seize and destroy carbide-treated stock under the Food Safety and Standards Act, 2006, seal those godowns and speed up the pending reports.\n• Ask doctors to examine the children; issue a calm, factual advisory without naming a cause.\n• Brief the senior official in writing; refuse the sponsorship and report it.\n• Seek police protection for the inspector.\n• Help small vendors get tested fruit and shared ethylene chambers, so that livelihoods survive."
+    ],
+    [
+     "Long-term measures and values",
+     "• Common ripening chambers through cooperatives, regular random testing and training of traders.\n• Values: integrity, courage, compassion, impartiality and transparency."
+    ]
+   ],
+   "check": [
+    "Both parts (a) and (b) answered",
+    "All stakeholders named",
+    "Options with merits and demerits",
+    "A lawful, humane and practical course of action with values"
+   ],
+   "word_count": 234,
+   "narr": {
+    "q": "दसवाँ question, GS paper चार से, case study, बीस marks का, दो सौ पचास words. You are the officer in charge of food safety in a district. A week before a major festival, your team finds fruit being ripened with calcium carbide, a banned chemical, in several godowns of the wholesale market. Reports on some samples are pending. The traders' association says a ban on sales will ruin hundreds of small farmers and vendors, and that approved ethylene chambers are too costly for them. Honest vendors are losing customers to this cheaper fruit. A senior official advises you to act quietly after the festival. One large trader offers to 'sponsor' new equipment for your laboratory. Meanwhile, a primary health centre reports several children with mouth ulcers and vomiting, though the cause is unconfirmed. A young inspector who seized the first consignment has received threats.\n(a) Identify the ethical issues and the stakeholders.\n(b) Evaluate your options and suggest a course of action, with reasons.",
+    "decode": "इस case को decode करते हैं। ये case study है, यानी part a में ethical issues और stakeholders, और part b में options तौलकर, reasons के साथ course of action देना है। Limiters हैं, food safety officer के रूप में आपकी भूमिका, banned chemical, और कुछ reports का pending होना, festival की माँग, और दबाव, एक ग़लत offer, और साथी को मिली धमकियाँ।",
+    "a": [
+     "पहले dilemma एक line में लिखिए। एक तरफ़ public health तुरंत action माँगती है, दूसरी तरफ़ छोटे किसानों और vendors का रोज़गार, festival की माँग, और ऊपर का दबाव, देर करने को कहते हैं।",
+     "Part a में ethical issues लिखिए। Health और safe food का अधिकार, जो Article इक्कीस का हिस्सा है, बनाम रोज़गार। Rule of law, बनाम senior का दबाव। Conflict of interest, यानी trader की sponsorship असल में एक लालच है। अधूरे facts के बीच जनता से ईमानदारी, और अपने साथी की रक्षा का कर्तव्य। फिर stakeholders, यानी consumers, ख़ासकर बच्चे, छोटे किसान और vendors, traders, inspector, health staff और administration।",
+     "अब options। पहला, festival ख़त्म होने तक रुकना, टकराव टलेगा, पर लोगों को जानते हुए नुक़सान के सामने छोड़ना होगा। दूसरा, पूरी market बंद करना, ये तेज़ और सख़्त है, पर ईमानदार sellers को सज़ा मिलेगी, और अच्छे फल भी बर्बाद होंगे। तीसरा, targeted action, यानी दोषी godowns seal करना, और जाँचे हुए फल बिकने देना, इसमें मेहनत ज़्यादा है, पर ये lawful और fair है।",
+     "Course of action। Food Safety and Standards Act, दो हज़ार छह के तहत, carbide वाला stock ज़ब्त करके नष्ट कीजिए, वो godowns seal कीजिए, और pending reports जल्दी मँगाइए। Doctors से बच्चों की जाँच करवाइए, और बिना किसी कारण का नाम लिए, शांत और factual advisory जारी कीजिए। Senior अधिकारी को लिखित में जानकारी दीजिए, sponsorship से मना कीजिए, और उसकी report कीजिए। Inspector के लिए police protection माँगिए। और छोटे vendors को जाँचे हुए फल, और साझा ethylene chambers दिलाने में मदद कीजिए, ताकि उनका रोज़गार बचा रहे।",
+     "आख़िर में long term measures और values। Cooperatives के ज़रिए साझा ripening chambers, नियमित random testing, और traders की training। Values हैं, integrity, courage, compassion, impartiality और transparency।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Part a और part b दोनों आए या नहीं, सभी stakeholders के नाम हैं या नहीं, options के merits और demerits हैं या नहीं, और values के साथ lawful, humane और practical course of action है या नहीं।"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "q": "Women perform a growing share of farm work in India, yet few are recognised as farmers. Examine the social and economic reasons for this gap, and suggest measures to close it.",
+   "case": false,
+   "topic": "womenfarm"
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "q": "Discuss how educational institutions and newspapers founded by Indians prepared the ground for mass nationalism in the early twentieth century.",
+   "case": false,
+   "topic": "malaviya"
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "\"The law must make the internet safer without making the State its editor.\" In the light of this statement, examine the case for moving from intermediary liability to a wider framework of online safety, and suggest safeguards for free speech.",
+   "case": false,
+   "topic": "onlinesafety"
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "Article 371A gives Nagaland a special constitutional position. Explain the protection it offers, and examine the constitutional questions raised when a State draws a line between indigenous and other residents.",
+   "case": false,
+   "topic": "riin"
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "\"Good neighbourly ties must rest on institutions, not on the party in power.\" In the light of this statement, examine the present strains in India–Bangladesh relations, and suggest how India can rebuild trust.",
+   "case": false,
+   "topic": "bangladesh"
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "India built about 2,088 km of roads along its border with China in five years, yet gaps in military mobility remain. Examine the reasons for these gaps, and suggest measures that serve both operational needs and the fragile Himalayan environment.",
+   "case": false,
+   "topic": "lac"
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "Foreign companies did over 90% of India's capital dredging in the past decade. Why is dredging critical to port-led growth? Evaluate the proposal to give dredgers infrastructure status.",
+   "case": false,
+   "topic": "dredging"
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "Traditional crafts and performing arts are a source of livelihood as well as heritage. Examine how far Corporate Social Responsibility under the Companies Act, 2013 can sustain them, and suggest changes to make its role more effective.",
+   "case": false,
+   "topic": "csr"
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "q": "A rule applied equally to everyone can still produce an unjust result. Explain with examples from public administration. How should a civil servant bound by such a rule respond?",
+   "case": false,
+   "topic": "ethics"
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "q": "You are the officer in charge of food safety in a district. A week before a major festival, your team finds fruit being ripened with calcium carbide, a banned chemical, in several godowns of the wholesale market. Reports on some samples are pending. The traders' association says a ban on sales will ruin hundreds of small farmers and vendors, and that approved ethylene chambers are too costly for them. Honest vendors are losing customers to this cheaper fruit. A senior official advises you to act quietly after the festival. One large trader offers to 'sponsor' new equipment for your laboratory. Meanwhile, a primary health centre reports several children with mouth ulcers and vomiting, though the cause is unconfirmed. A young inspector who seized the first consignment has received threats.\n(a) Identify the ethical issues and the stakeholders.\n(b) Evaluate your options and suggest a course of action, with reasons.",
+   "case": true,
+   "topic": "ethephon"
+  }
+ ],
+ "all10": true
+}
