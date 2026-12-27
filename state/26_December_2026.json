@@ -1270,7 +1270,9 @@
    "photo_id": "122120113281531280",
    "url": "https://www.facebook.com/122107782309531280/posts/122120113299531280",
    "tries": 0,
-   "time": "2026-12-27T17:31+05:30"
+   "time": "2026-12-27T17:31+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa2712-fa-6c": {
    "status": "done",
