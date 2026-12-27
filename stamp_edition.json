@@ -1,7 +1,7 @@
 {
  "result": "PASS",
  "mode": "SIMPLE_NIGHT",
- "checked": "2026-12-27T05:40+05:30",
+ "checked": "2026-12-27T05:42+05:30",
  "edition": "26_December_2026",
  "note": "one stamp for the edition (owner, 25 Dec 2026): Complete videos by the old Complete-video check in Step 4, clips by every clip check as before; a file not listed here has no stamp",
  "files": {
@@ -62,15 +62,15 @@
    "pa2712-fa-2c",
    "pa2712-in-2c"
   ],
+  "437cbbdf6ce39ea13fc939a73089c728": [
+   "v51-mains-pm-in"
+  ],
   "46a43eaa03fe1335b63a432d1754f616": [
    "pa2712-fa-5c",
    "pa2712-in-5c"
   ],
   "493e8cd2da5b23a68f8d1459f06ab7af": [
    "pa2712-yo-6c"
-  ],
-  "4ce74f0161ea403e865373702bf8c24b": [
-   "v51-mains-am-in"
   ],
   "54da349f17bab79f1e246f49164fc189": [
    "pa2712-fa-8a",
@@ -100,9 +100,6 @@
   "652322fab4d97822730d7933afab7677": [
    "pa2712-fa-5q",
    "pa2712-in-5q"
-  ],
-  "6d0f6ab40b924cb99be741a9f51bc259": [
-   "v51-mains-pm-in"
   ],
   "71f706f77057bc9ff86311e224d10deb": [
    "pa2712-yo-3c"
@@ -143,9 +140,6 @@
    "pa2712-fa-4q",
    "pa2712-in-4q"
   ],
-  "99101ce3c9eba95c58ec987cfd2ea2f0": [
-   "d1-yo-064"
-  ],
   "9a3be6fa82e2c08f6f5eb6804fee7931": [
    "pa2712-yo-8a"
   ],
@@ -170,6 +164,9 @@
   ],
   "d50963ae6627324ceff982170df67084": [
    "pa2712-yo-5a"
+  ],
+  "e0880fc57891d60d438849a44b8636dc": [
+   "v51-mains-am-in"
   ],
   "e19bc4de390f78050ba3dc47a45d5eee": [
    "pa2712-yo-1c"
