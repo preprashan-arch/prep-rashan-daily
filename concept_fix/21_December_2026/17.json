@@ -1,0 +1,48 @@
+{
+ "tid": 17,
+ "name": "Towers in Tiger Cores",
+ "segments": [
+  {
+   "k": "hook",
+   "card": "hero",
+   "label": "Signal for people, silence for tigers?",
+   "text": "लोगों के लिए signal, tigers के लिए सन्नाटा? एक picture में समझिए।"
+  },
+  {
+   "k": "c1",
+   "card": 1,
+   "label": "1. Who Asked Whom",
+   "text": "पहला, who asked whom. SC NBWL, Section पाँच B, directs, NTCA, Section अड़तीस L।"
+  },
+  {
+   "k": "c2",
+   "card": 2,
+   "label": "2. The Bodies",
+   "text": "दूसरा, the bodies. पाँच A, यानी NBWL, PM chairs; पाँच B, यानी Standing Committee; अड़तीस L, यानी NTCA, दो हज़ार छह।"
+  },
+  {
+   "k": "c3",
+   "card": 3,
+   "label": "3. The Zones",
+   "text": "तीसरा, the zones. Core, strict, Buffer, regulated, Habitats linked।"
+  },
+  {
+   "k": "c4",
+   "card": 4,
+   "label": "4. The Balance",
+   "text": "चौथा, the balance. Mobile tower, फिर NTCA guidelines, so Link without harm। Section अड़तीस V: core and buffer।"
+  },
+  {
+   "k": "c5",
+   "card": 5,
+   "label": "5. Since",
+   "text": "पाँचवाँ, since. उन्नीस सौ तिहत्तर, Project Tiger; दो हज़ार छह, NTCA set up।"
+  },
+  {
+   "k": "end",
+   "card": "all",
+   "label": "Full Concept Video on our channel",
+   "text": "पूरा Concept Video हमारे channel पर है, और HD image हमारे Telegram पर। Like, share और subscribe कीजिए।"
+  }
+ ]
+}

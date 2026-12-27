@@ -1,0 +1,48 @@
+{
+ "tid": 13,
+ "name": "R&D Spending",
+ "segments": [
+  {
+   "k": "hook",
+   "card": "hero",
+   "label": "Research spending – not even 1% of GDP?",
+   "text": "Research पर ख़र्च GDP के एक percent तक भी क्यों नहीं पहुँचता? एक picture में समझिए।"
+  },
+  {
+   "k": "c1",
+   "card": 1,
+   "label": "1. The Share",
+   "text": "पहला, the share. छह point तीन पाँच percent, इज़राइल; शून्य point आठ चार percent, India।"
+  },
+  {
+   "k": "c2",
+   "card": 2,
+   "label": "2. Who Spends",
+   "text": "दूसरा, who spends. सैंतीस percent, यानी private, India; अड़सठ percent, यानी private, US; पचहत्तर percent, यानी private, चीन।"
+  },
+  {
+   "k": "c3",
+   "card": 3,
+   "label": "3. New Money",
+   "text": "तीसरा, new money. एक लाख crore रुपये, RDI Scheme corpus, six years, उन्नीस managers, सात हज़ार एक सौ इकतीस करोड़ रुपये, round one।"
+  },
+  {
+   "k": "c4",
+   "card": 4,
+   "label": "4. The Tax",
+   "text": "चौथा, the tax. Deduction दो सौ percent, फिर एक सौ पचास percent, now एक सौ percent, so Less pull for research। Proposal: research reserves under Section पैंतालीस, Income Tax Act दो हज़ार पच्चीस।"
+  },
+  {
+   "k": "c5",
+   "card": 5,
+   "label": "5. The Needs",
+   "text": "पाँचवाँ, the needs. Semiconductors, Green energy, Universities।"
+  },
+  {
+   "k": "end",
+   "card": "all",
+   "label": "Full Concept Video on our channel",
+   "text": "पूरा Concept Video हमारे channel पर है, और HD image हमारे Telegram पर। Like, share और subscribe कीजिए।"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "tid": 3,
+ "name": "The Sukapaika River",
+ "segments": [
+  {
+   "k": "hook",
+   "card": "hero",
+   "label": "Shut for seventy years – how did it flow again?",
+   "text": "सत्तर साल बंद रही एक नदी, फिर से कैसे बहने लगी? एक picture में समझिए।"
+  },
+  {
+   "k": "c1",
+   "card": 1,
+   "label": "1. The River",
+   "text": "पहला, the river. अयातपुर, कटक district, flows, About सत्ताईस point पाँच kilometre, महानदी system।"
+  },
+  {
+   "k": "c2",
+   "card": 2,
+   "label": "2. Why It Died",
+   "text": "दूसरा, why it died. Mouth shut, उन्नीस सौ बावन, फिर हीराकुद Dam, उन्नीस सौ सत्तावन, so Choked with weeds। The dam made the block unnecessary, it stayed।"
+  },
+  {
+   "k": "c3",
+   "card": 3,
+   "label": "3. How It Came Back",
+   "text": "तीसरा, how it came back. अभियान, यानी began दो हज़ार उन्नीस; NGT, यानी direction दो हज़ार बाईस; Flowing, यानी after seven decades।"
+  },
+  {
+   "k": "c4",
+   "card": 4,
+   "label": "4. Why It Matters",
+   "text": "चौथा, why it matters. Farming, Fishing, Groundwater।"
+  },
+  {
+   "k": "c5",
+   "card": 5,
+   "label": "5. The Timeline",
+   "text": "पाँचवाँ, the timeline. उन्नीस सौ बावन, mouth blocked; दो हज़ार बाईस, NGT acts।"
+  },
+  {
+   "k": "end",
+   "card": "all",
+   "label": "Full Concept Video on our channel",
+   "text": "पूरा Concept Video हमारे channel पर है, और HD image हमारे Telegram पर। Like, share और subscribe कीजिए।"
+  }
+ ]
+}

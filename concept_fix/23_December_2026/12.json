@@ -1,0 +1,48 @@
+{
+ "tid": 12,
+ "name": "Parliament: Pause, End, Dissolve",
+ "segments": [
+  {
+   "k": "hook",
+   "card": "hero",
+   "label": "The House is adjourned – is the session over?",
+   "text": "House adjourn हुआ, तो क्या session ख़त्म हो गया? एक picture में समझिए।"
+  },
+  {
+   "k": "c1",
+   "card": 1,
+   "label": "1. Begin",
+   "text": "पहला, begin. Cabinet Committee, recommends, then, President, summons, Article पचासी।"
+  },
+  {
+   "k": "c2",
+   "card": 2,
+   "label": "2. To Sit",
+   "text": "दूसरा, to sit. One tenth, यानी quorum; Included, यानी Presiding Officer; तीन, यानी usual sessions।"
+  },
+  {
+   "k": "c3",
+   "card": 3,
+   "label": "3. Pause And End",
+   "text": "तीसरा, pause and end. Adjournment, फिर Sine die, so Prorogation। Recess cannot exceed six months।"
+  },
+  {
+   "k": "c4",
+   "card": 4,
+   "label": "4. Special Cases",
+   "text": "चौथा, special cases. Article तीन सौ बावन sitting, Lame duck session, राज्य सभा permanent।"
+  },
+  {
+   "k": "c5",
+   "card": 5,
+   "label": "5. Who Ends What",
+   "text": "पाँचवाँ, who ends what. Presiding Officer, ends a sitting; President, ends a session।"
+  },
+  {
+   "k": "end",
+   "card": "all",
+   "label": "Full Concept Video on our channel",
+   "text": "पूरा Concept Video हमारे channel पर है, और HD image हमारे Telegram पर। Like, share और subscribe कीजिए।"
+  }
+ ]
+}

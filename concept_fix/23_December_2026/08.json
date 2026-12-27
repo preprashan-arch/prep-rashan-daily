@@ -1,0 +1,48 @@
+{
+ "tid": 8,
+ "name": "Supreme Court Judges: In and Out",
+ "segments": [
+  {
+   "k": "hook",
+   "card": "hero",
+   "label": "38 judges today – who picks, who removes?",
+   "text": "Supreme Court के judges कौन चुनता है, और उन्हें हटाता कौन है? एक picture में समझिए।"
+  },
+  {
+   "k": "c1",
+   "card": 1,
+   "label": "1. The Path In",
+   "text": "पहला, the path in. Collegium, CJI and चार, then, President, warrant।"
+  },
+  {
+   "k": "c2",
+   "card": 2,
+   "label": "2. Who Qualifies",
+   "text": "दूसरा, who qualifies. पाँच years, यानी High Court judge; दस years, यानी High Court advocate; Jurist, यानी in the President view।"
+  },
+  {
+   "k": "c3",
+   "card": 3,
+   "label": "3. While In Office",
+   "text": "तीसरा, while in office. Oath, Third Schedule, Retire at पैंसठ, Resign in writing।"
+  },
+  {
+   "k": "c4",
+   "card": 4,
+   "label": "4. The Path Out",
+   "text": "चौथा, the path out. Proved misbehaviour, फिर Special majority, both Houses, so President removes। Article एक सौ चौबीस, clause चार; Judges Inquiry Act, उन्नीस सौ अड़सठ।"
+  },
+  {
+   "k": "c5",
+   "card": 5,
+   "label": "5. Special Majority",
+   "text": "पाँचवाँ, special majority. Majority, of total membership; Two thirds, present and voting।"
+  },
+  {
+   "k": "end",
+   "card": "all",
+   "label": "Full Concept Video on our channel",
+   "text": "पूरा Concept Video हमारे channel पर है, और HD image हमारे Telegram पर। Like, share और subscribe कीजिए।"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "tid": 11,
+ "name": "Digital Panchayat Initiative",
+ "segments": [
+  {
+   "k": "hook",
+   "card": "hero",
+   "label": "A road on paper – or a road on the ground?",
+   "text": "पंचायत की सड़क, काग़ज़ पर बनी या ज़मीन पर? एक picture में समझिए।"
+  },
+  {
+   "k": "c1",
+   "card": 1,
+   "label": "1. Where It Sits",
+   "text": "पहला, where it sits. e पंचायत MMP, Mission Mode Project, under, Revamped RGSA, पंचायती राज ministry।"
+  },
+  {
+   "k": "c2",
+   "card": 2,
+   "label": "2. Plan And Pay",
+   "text": "दूसरा, plan and pay. ई ग्राम स्वराज, plans, PFMS, real time pay, AuditOnline, audit।"
+  },
+  {
+   "k": "c3",
+   "card": 3,
+   "label": "3. Watch The Work",
+   "text": "तीसरा, watch the work. ग्राम मानचित्र, GIS, mActionSoft, geo tag, Asset records।"
+  },
+  {
+   "k": "c4",
+   "card": 4,
+   "label": "4. Gram Sabha",
+   "text": "चौथा, ग्राम सभा. Meeting scheduled, फिर Agenda shared, so Decision recorded। पंचायत निर्णय।"
+  },
+  {
+   "k": "c5",
+   "card": 5,
+   "label": "5. The Goal",
+   "text": "पाँचवाँ, the goal. Transparency, for citizens; Accountability, of पंचायतों।"
+  },
+  {
+   "k": "end",
+   "card": "all",
+   "label": "Full Concept Video on our channel",
+   "text": "पूरा Concept Video हमारे channel पर है, और HD image हमारे Telegram पर। Like, share और subscribe कीजिए।"
+  }
+ ]
+}

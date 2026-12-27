@@ -1,0 +1,48 @@
+{
+ "tid": 9,
+ "name": "Rainwater Harvesting",
+ "segments": [
+  {
+   "k": "hook",
+   "card": "hero",
+   "label": "More rain than the world – still a drought?",
+   "text": "दुनिया से ज़्यादा बारिश, फिर भी drought क्यों? एक picture में समझिए।"
+  },
+  {
+   "k": "c1",
+   "card": 1,
+   "label": "1. The Rain",
+   "text": "पहला, the rain. लगभग एक सौ बीस centimetre, India a year, versus, लगभग एक सौ centimetre, world average।"
+  },
+  {
+   "k": "c2",
+   "card": 2,
+   "label": "2. When It Falls",
+   "text": "दूसरा, when it falls. Over पचहत्तर percent, June to September; Under पच्चीस percent, other eight months।"
+  },
+  {
+   "k": "c3",
+   "card": 3,
+   "label": "3. This Year",
+   "text": "तीसरा, this year. तेरह percent, यानी monsoon deficit; छह States, यानी drought hit districts; लगभग सात million tonnes, यानी ख़रीफ़ fall।"
+  },
+  {
+   "k": "c4",
+   "card": 4,
+   "label": "4. Why Schemes Fail",
+   "text": "चौथा, why schemes fail. Poor design, Poor upkeep, Centre, State gap।"
+  },
+  {
+   "k": "c5",
+   "card": 5,
+   "label": "5. The Fix",
+   "text": "पाँचवाँ, the fix. Catch the rain, फिर Store and recharge, so Drought proof farms। Khet Ka Pani Khet Mein, Aur Gaon Ka Pani Gaon Mein।"
+  },
+  {
+   "k": "end",
+   "card": "all",
+   "label": "Full Concept Video on our channel",
+   "text": "पूरा Concept Video हमारे channel पर है, और HD image हमारे Telegram पर। Like, share और subscribe कीजिए।"
+  }
+ ]
+}

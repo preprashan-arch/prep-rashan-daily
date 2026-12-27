@@ -1,0 +1,48 @@
+{
+ "tid": 1,
+ "name": "India's Fertility Transition",
+ "segments": [
+  {
+   "k": "hook",
+   "card": "hero",
+   "label": "Fewer babies overall – so why not fewer teen mothers?",
+   "text": "Fertility rate replacement level से नीचे आ गया, तो फिर teenage pregnancy क्यों नहीं घटी? एक picture में समझिए।"
+  },
+  {
+   "k": "c1",
+   "card": 1,
+   "label": "1. The Average",
+   "text": "पहला, the average. TFR दो point शून्य, NFHS पाँच and NFHS छह, below, दो point एक, replacement level।"
+  },
+  {
+   "k": "c2",
+   "card": 2,
+   "label": "2. The Gap",
+   "text": "दूसरा, the gap. छह point सात percent, यानी women पंद्रह से उन्नीस, mothers or pregnant; सात point नौ percent, यानी rural; तीन point चार percent, यानी urban।"
+  },
+  {
+   "k": "c3",
+   "card": 3,
+   "label": "3. Why It Persists",
+   "text": "तीसरा, why it persists. Child marriage, फिर School dropout, so Early pregnancy। Married before अठारह: तेईस point तीन percent down to बीस point एक percent।"
+  },
+  {
+   "k": "c4",
+   "card": 4,
+   "label": "4. The Response",
+   "text": "चौथा, the response. RKSK, ages दस से उन्नीस, Adolescent Friendly Health Clinics, Child Marriage Act, दो हज़ार छह।"
+  },
+  {
+   "k": "c5",
+   "card": 5,
+   "label": "5. What Moved",
+   "text": "पाँचवाँ, what moved. उनहत्तर point एक percent, contraceptive use; छियालीस point चार percent, women with दस से ज़्यादा years of school।"
+  },
+  {
+   "k": "end",
+   "card": "all",
+   "label": "Full Concept Video on our channel",
+   "text": "पूरा Concept Video हमारे channel पर है, और HD image हमारे Telegram पर। Like, share और subscribe कीजिए।"
+  }
+ ]
+}

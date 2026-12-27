@@ -1,0 +1,48 @@
+{
+ "tid": 5,
+ "name": "Sessions of Parliament",
+ "segments": [
+  {
+   "k": "hook",
+   "card": "hero",
+   "label": "Ten days, seven sittings – what does the law demand?",
+   "text": "दस दिन में सिर्फ़ सात sittings, Constitution आख़िर क्या माँगता है? एक picture में समझिए।"
+  },
+  {
+   "k": "c1",
+   "card": 1,
+   "label": "1. The Rule",
+   "text": "पहला, the rule. Article पचासी, summon, prorogue, gap, Under छह months, between sessions।"
+  },
+  {
+   "k": "c2",
+   "card": 2,
+   "label": "2. Three Sessions",
+   "text": "दूसरा, three sessions. Budget, यानी February to May; Monsoon, यानी July to August; Winter, यानी November to December।"
+  },
+  {
+   "k": "c3",
+   "card": 3,
+   "label": "3. Left Open",
+   "text": "तीसरा, left open. No fixed number, No minimum days, Special Session।"
+  },
+  {
+   "k": "c4",
+   "card": 4,
+   "label": "4. Who Calls It",
+   "text": "चौथा, who calls it. Council of Ministers, फिर Advises, so President summons। Prorogation ends a session; recess follows।"
+  },
+  {
+   "k": "c5",
+   "card": 5,
+   "label": "5. This Session",
+   "text": "पाँचवाँ, this session. दस days, इक्कीस to तीस December; सात sittings, planned।"
+  },
+  {
+   "k": "end",
+   "card": "all",
+   "label": "Full Concept Video on our channel",
+   "text": "पूरा Concept Video हमारे channel पर है, और HD image हमारे Telegram पर। Like, share और subscribe कीजिए।"
+  }
+ ]
+}
