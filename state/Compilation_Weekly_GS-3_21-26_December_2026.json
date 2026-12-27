@@ -55,15 +55,18 @@
   "c3-yo-31": {
    "status": "done",
    "via": "own",
-   "time": "2026-12-27T13:33+05:30",
-   "id": "FmLkjP7eMNs",
-   "url": "https://youtu.be/FmLkjP7eMNs",
+   "time": "2026-12-27T18:06+05:30",
+   "id": "74Upm-4QRmg",
+   "url": "https://youtu.be/74Upm-4QRmg",
    "uploaded": "2026-12-27T13:33+05:30",
    "thumb": "set",
    "scheduled": "2026-12-28T06:00+05:30",
    "lang": "hi",
    "processing": "succeeded",
-   "error": null
+   "error": null,
+   "replaced": "FmLkjP7eMNs",
+   "swap": "uploaded 2026-12-27T18:06+05:30",
+   "tries": 0
   }
  },
  "links": {
@@ -71,7 +74,7 @@
   "YT_PPT_2": "https://youtu.be/bEx6xrNmG3E",
   "YT_MCQ": "https://youtu.be/ZnzK6tBsO5w",
   "YT_EXP": "https://youtu.be/_pBzHbuA_jk",
-  "YT_CON": "https://youtu.be/FmLkjP7eMNs"
+  "YT_CON": "https://youtu.be/74Upm-4QRmg"
  },
  "swaps": {
   "c3-yo-31": {
