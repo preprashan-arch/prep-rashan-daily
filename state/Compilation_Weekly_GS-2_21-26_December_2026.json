@@ -27,7 +27,7 @@
    "error": null
   },
   "c2-yo-24": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-27T13:31+05:30",
    "id": "e13EyYcpdGQ",
@@ -35,7 +35,9 @@
    "uploaded": "2026-12-27T13:31+05:30",
    "thumb": "set",
    "scheduled": "2026-12-28T20:55+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "c2-yo-25": {
    "status": "done",
