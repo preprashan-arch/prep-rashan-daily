@@ -1,0 +1,48 @@
+{
+ "tid": 18,
+ "name": "Four Values Today",
+ "segments": [
+  {
+   "k": "hook",
+   "card": "hero",
+   "label": "Her work, his name – is that fair?",
+   "text": "काम उसका, नाम किसी और का – क्या यह fair है? एक picture में समझिए।"
+  },
+  {
+   "k": "c1",
+   "card": 1,
+   "label": "1. Justice",
+   "text": "पहला stop: justice। 62 percent women farmers के पास ज़मीन है, लेकिन AgriStack पर सिर्फ 21 percent के नाम पर।"
+  },
+  {
+   "k": "c2",
+   "card": 2,
+   "label": "2. Service",
+   "text": "दूसरा stop: service। Seva Bhoj में free food, सबके लिए, बिना किसी discrimination के।"
+  },
+  {
+   "k": "c3",
+   "card": 3,
+   "label": "3. Responsibility",
+   "text": "तीसरा stop: responsibility। Children online safe हों, free speech बनी रहे, और lists fair हों, appeal खुली हो।"
+  },
+  {
+   "k": "c4",
+   "card": 4,
+   "label": "4. Trusteeship",
+   "text": "चौथा stop: trusteeship। Wealth को trust में रखा जाता है, ताकि heritage की देखभाल हो। यह गांधीजी का एक विचार है।"
+  },
+  {
+   "k": "c5",
+   "card": 5,
+   "label": "5. Honesty",
+   "text": "पाँचवाँ stop: honesty। Banned chemicals फल से बाहर रहें – health पहले, profit बाद में। Quick check: donor तब पैसे दे जब एक community अलग बैठकर खाए, तो kitchen को क्या करना चाहिए – condition को मना करना। सही जवाब है option b।"
+  },
+  {
+   "k": "end",
+   "card": "all",
+   "label": "Full Concept Video on our channel",
+   "text": "पूरा Concept Video हमारे channel पर देखिए – link description में है।"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "tid": 7,
+ "name": "Foreigners Order 2026: No Protests",
+ "segments": [
+  {
+   "k": "hook",
+   "card": "hero",
+   "label": "A guest in India – can he join a protest?",
+   "text": "India में एक मेहमान – क्या वह protest में शामिल हो सकता है? एक picture में समझिए।"
+  },
+  {
+   "k": "c1",
+   "card": 1,
+   "label": "1. Who Has Which Right",
+   "text": "पहला stop: किसे कौन सा अधिकार। Citizens को Article 19 की freedoms मिलती हैं, और हर person को Article 14 और 21।"
+  },
+  {
+   "k": "c2",
+   "card": 2,
+   "label": "2. Barred For Foreigners",
+   "text": "दूसरा stop: foreigners के लिए मनाही। Protests और strikes, projects पर agitation, और visa से आगे काम करना।"
+  },
+  {
+   "k": "c3",
+   "card": 3,
+   "label": "3. The Law",
+   "text": "तीसरा stop: कानून। 2025 का Immigration and Foreigners Act, Section 7B में OCI के अधिकार, और BNS की Section 189 – unlawful assembly।"
+  },
+  {
+   "k": "c4",
+   "card": 4,
+   "label": "4. Employers And Landlords",
+   "text": "चौथा stop: employers और landlords। Passport और visa check करें, papers रखें, और officials को दिखाएँ। हर case पर 50,000 रुपये की compounding fee।"
+  },
+  {
+   "k": "c5",
+   "card": 5,
+   "label": "5. The Balance",
+   "text": "पाँचवाँ stop: संतुलन – एक तरफ national interest की security, दूसरी तरफ हर person के लिए due process। Quick check: Article 19 की freedoms किसकी हैं – सिर्फ citizens की। सही जवाब है option a।"
+  },
+  {
+   "k": "end",
+   "card": "all",
+   "label": "Full Concept Video on our channel",
+   "text": "पूरा Concept Video हमारे channel पर देखिए – link description में है।"
+  }
+ ]
+}
