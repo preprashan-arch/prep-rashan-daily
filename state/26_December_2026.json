@@ -1528,6 +1528,16 @@
    "reply_to": 3349,
    "tries": 0,
    "time": "2026-12-27T21:04+05:30"
+  },
+  "best-quiz-2026-12-27": {
+   "status": "done",
+   "id": 3351,
+   "url": "https://t.me/Prep_Rashan/3351",
+   "poll": 3352,
+   "source": "pa2712-in-3q",
+   "views": 145,
+   "tries": 0,
+   "time": "2026-12-27T21:06+05:30"
   }
  },
  "links": {
