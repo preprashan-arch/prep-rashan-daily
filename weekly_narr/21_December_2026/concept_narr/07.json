@@ -1,0 +1,48 @@
+{
+ "tid": 7,
+ "name": "Stem Cell Therapy for Autism",
+ "segments": [
+  {
+   "k": "hook",
+   "card": "hero",
+   "label": "The parents agreed – is that enough?",
+   "text": "माता-पिता ने हाँ कह दी – क्या यह काफी है? Supreme Court ने autism के लिए unproven stem cell therapy पर अपनी बात रखी है।"
+  },
+  {
+   "k": "c1",
+   "card": 1,
+   "label": "1. The Ruling",
+   "text": "पहला stop: फैसला। 30 January 2026 को Supreme Court ने कहा – सिर्फ trials, routine use नहीं।"
+  },
+  {
+   "k": "c2",
+   "card": 2,
+   "label": "2. The Law",
+   "text": "दूसरा stop: कानून। 1940 का Drugs and Cosmetics Act, 2019 के Clinical Trials Rules और 2017 की stem cell guidelines।"
+  },
+  {
+   "k": "c3",
+   "card": 3,
+   "label": "3. Who Approves",
+   "text": "तीसरा stop: मंजूरी कौन देता है। NSRC के साथ minimal, और CDSCO के साथ ज्यादा। ध्यान रहे, ABDM पर registration approval नहीं है।"
+  },
+  {
+   "k": "c4",
+   "card": 4,
+   "label": "4. Safeguards",
+   "text": "चौथा stop: safeguards – ABHA IDs, records रखना और court monitoring।"
+  },
+  {
+   "k": "c5",
+   "card": 5,
+   "label": "5. The Values",
+   "text": "पाँचवाँ stop: values – इलाज से पहले evidence, और Article 21 यानी safe healthcare। Quick check: क्या consent unproven therapy को justify कर सकती है? जवाब – नहीं।"
+  },
+  {
+   "k": "end",
+   "card": "all",
+   "label": "Full Concept Video on our channel",
+   "text": "पूरा Concept Video हमारे channel पर देखिए – link description में है।"
+  }
+ ]
+}

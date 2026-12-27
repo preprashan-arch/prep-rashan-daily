@@ -1,0 +1,48 @@
+{
+ "tid": 19,
+ "name": "Four Values Today",
+ "segments": [
+  {
+   "k": "hook",
+   "card": "hero",
+   "label": "A machine says no – should the person lose out?",
+   "text": "Machine ने मना कर दिया – तो क्या इंसान का नुकसान होना चाहिए? आज की खबरों में चार values हैं: dignity, fair play, compassion और responsibility।"
+  },
+  {
+   "k": "c1",
+   "card": 1,
+   "label": "1. Dignity",
+   "text": "पहला stop: dignity। Digital welfare accounts 35% से 89% तक पहुँचे हैं, लेकिन person first – किसी को गलत तरीके से denial नहीं मिलना चाहिए।"
+  },
+  {
+   "k": "c2",
+   "card": 2,
+   "label": "2. Fair Play",
+   "text": "दूसरा stop: fair play। Doping की trafficking एक crime है, जिसमें 5 years तक की jail है, और minors को organised तरीके से शामिल करने पर 10 years।"
+  },
+  {
+   "k": "c3",
+   "card": 3,
+   "label": "3. Compassion",
+   "text": "तीसरा stop: compassion। 2 lakh Anganwadi Centres को upgrade करना है, और अब तक 1,40,456 upgrade हो चुके हैं।"
+  },
+  {
+   "k": "c4",
+   "card": 4,
+   "label": "4. Responsibility",
+   "text": "चौथा stop: responsibility। CSR का profit test ₹5 crore से ₹10 crore का है। कानून floor है, ceiling नहीं – ethics उससे ज्यादा माँगती है।"
+  },
+  {
+   "k": "c5",
+   "card": 5,
+   "label": "5. The Thread",
+   "text": "पाँचवाँ stop: सबको जोड़ने वाला धागा – fairness, care और integrity। Quick check: pensioner का fingerprint machine पर fail हो जाए, तो officer को दूसरे तरीके से verify करना चाहिए।"
+  },
+  {
+   "k": "end",
+   "card": "all",
+   "label": "Full Concept Video on our channel",
+   "text": "पूरा Concept Video हमारे channel पर देखिए – link description में है।"
+  }
+ ]
+}
