@@ -1,0 +1,16 @@
+{
+ "result": "FAIL",
+ "md5": "830701de1e868f054892dc9e6b9444c9",
+ "why": [
+  "A6 span 1 starts inside the sound (3661.53s) – no pause there",
+  "A6 span 2 starts in a pause of only 0.21s (3717.41s) – not at a known sentence or piece end (need 0.25s)",
+  "C4 span 2 starts inside a sentence (3717.4s, in \"सही जवाब है ऑप्शन सी।\")"
+ ],
+ "checked": "2026-12-27T15:28+05:30",
+ "checker": "simple",
+ "ids": [
+  "wk2812-fa-2a",
+  "wk2812-in-2a"
+ ],
+ "name": "wk2812-in-2a_B1.mp4"
+}
