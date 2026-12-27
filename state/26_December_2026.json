@@ -106,7 +106,11 @@
    "thumb": "set",
    "lang": "hi",
    "processing": "succeeded",
-   "error": null
+   "error": null,
+   "playlist": "added",
+   "playlist_via": "own",
+   "captions": "added",
+   "captions_via": "own"
   },
   "d1-yo-065": {
    "status": "done",
@@ -119,7 +123,11 @@
    "scheduled": "2026-12-27T10:00+05:30",
    "lang": "hi",
    "processing": "succeeded",
-   "error": null
+   "error": null,
+   "playlist": "added",
+   "playlist_via": "own",
+   "captions": "added",
+   "captions_via": "own"
   },
   "d2-yo-066": {
    "status": "done",
@@ -132,7 +140,11 @@
    "scheduled": "2026-12-27T20:55+05:30",
    "lang": "hi",
    "processing": "succeeded",
-   "error": null
+   "error": null,
+   "playlist": "added",
+   "playlist_via": "own",
+   "captions": "added",
+   "captions_via": "own"
   },
   "pa2712-yo-1q": {
    "status": "done",
