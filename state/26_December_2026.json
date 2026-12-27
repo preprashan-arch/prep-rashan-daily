@@ -572,6 +572,44 @@
    "reply_to": 3279,
    "tries": 0,
    "time": "2026-12-27T07:57+05:30"
+  },
+  "pa2712-te-2q1": {
+   "status": "done",
+   "id": 3282,
+   "url": "https://t.me/Prep_Rashan/3282",
+   "poll": 3283,
+   "tries": 0,
+   "time": "2026-12-27T08:03+05:30"
+  },
+  "pa2712-te-2q2": {
+   "status": "done",
+   "id": 3284,
+   "url": "https://t.me/Prep_Rashan/3284",
+   "poll": 3285,
+   "tries": 0,
+   "time": "2026-12-27T08:03+05:30"
+  },
+  "pa2712-te-2q3": {
+   "status": "done",
+   "id": 3286,
+   "url": "https://t.me/Prep_Rashan/3286",
+   "poll": 3287,
+   "tries": 0,
+   "time": "2026-12-27T08:03+05:30"
+  },
+  "v51-08-fs": {
+   "status": "done",
+   "id": "1490608835977153",
+   "url": null,
+   "tries": 0,
+   "time": "2026-12-27T08:03+05:30"
+  },
+  "v51-08-is": {
+   "status": "done",
+   "id": "18111254182998508",
+   "url": "https://www.instagram.com/stories/prep_rashan/4061082141445149970",
+   "tries": 0,
+   "time": "2026-12-27T08:03+05:30"
   }
  },
  "links": {
