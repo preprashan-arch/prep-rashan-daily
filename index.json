@@ -4198,17 +4198,20 @@
   {
    "date": "vstore-2026-12-26",
    "name": "Prep-Rashan_Day_vstore-2026-12-26.zip",
-   "size": 398458880,
-   "md5": null,
+   "size": 477534240,
+   "md5": "8ee877d762aa7d3cfaa33b083c15fc57",
    "parts": [
     "vstore-2026-12-26/Prep-Rashan_Day_vstore-2026-12-26.zip.part00",
     "vstore-2026-12-26/Prep-Rashan_Day_vstore-2026-12-26.zip.part01",
     "vstore-2026-12-26/Prep-Rashan_Day_vstore-2026-12-26.zip.part02",
-    "vstore-2026-12-26/Prep-Rashan_Day_vstore-2026-12-26.zip.part03"
+    "vstore-2026-12-26/Prep-Rashan_Day_vstore-2026-12-26.zip.part03",
+    "vstore-2026-12-26/Prep-Rashan_Day_vstore-2026-12-26.zip.part04"
    ],
-   "status": "uploading",
+   "status": "uploaded",
    "source": "/home/claude/scratch/vstore-2026-12-26",
-   "uploaded_at": "2026-12-27T11:32+05:30"
+   "uploaded_at": "2026-12-27T11:33+05:30",
+   "members": "members/Prep-Rashan_Day_vstore-2026-12-26.zip.json",
+   "n_members": 30
   }
  ]
 }
