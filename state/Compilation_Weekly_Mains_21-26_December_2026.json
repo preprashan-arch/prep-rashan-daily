@@ -1,7 +1,7 @@
 {
  "posts": {
   "cm-yo-02": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-27T13:35+05:30",
    "id": "VbZ2jOfNgBI",
@@ -9,7 +9,9 @@
    "uploaded": "2026-12-27T13:35+05:30",
    "thumb": "set",
    "scheduled": "2026-12-28T06:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   }
  },
  "links": {
