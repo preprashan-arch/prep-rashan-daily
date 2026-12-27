@@ -1504,7 +1504,9 @@
    "id": "1752086286508115",
    "url": "https://www.facebook.com/reel/1752086286508115/",
    "tries": 0,
-   "time": "2026-12-27T21:03+05:30"
+   "time": "2026-12-27T21:03+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "v51-answers-fa": {
    "status": "done",
