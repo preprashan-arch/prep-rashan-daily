@@ -1,7 +1,7 @@
 {
  "posts": {
   "c4-yo-21": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-27T13:33+05:30",
    "id": "gmjFB-SviPs",
@@ -9,7 +9,9 @@
    "uploaded": "2026-12-27T13:33+05:30",
    "thumb": "set",
    "scheduled": "2026-12-28T06:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "c4-yo-22": {
    "status": "done",
