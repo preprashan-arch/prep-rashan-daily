@@ -72,5 +72,15 @@
   "YT_MCQ": "https://youtu.be/ZnzK6tBsO5w",
   "YT_EXP": "https://youtu.be/_pBzHbuA_jk",
   "YT_CON": "https://youtu.be/FmLkjP7eMNs"
+ },
+ "swaps": {
+  "c3-yo-31": {
+   "md5": "4fc57f2b14db5282b7a76e35bd3e98a9",
+   "live": "FmLkjP7eMNs",
+   "live_url": "https://youtu.be/FmLkjP7eMNs",
+   "why": "corrected narrated Concept files (W-H-O / I-T fault, owner 27 Dec 2026, MD orders #266/#268) - restaged, live copy still the old file",
+   "marked": "2026-12-27T17:06+05:30",
+   "status": "waiting"
+  }
  }
 }
