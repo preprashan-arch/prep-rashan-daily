@@ -42,22 +42,25 @@
   "c1-yo-24": {
    "status": "done",
    "via": "own",
-   "time": "2026-12-27T13:31+05:30",
-   "id": "7YtWt3VzzJg",
-   "url": "https://youtu.be/7YtWt3VzzJg",
+   "time": "2026-12-27T18:06+05:30",
+   "id": "Vp-SFvIxeTI",
+   "url": "https://youtu.be/Vp-SFvIxeTI",
    "uploaded": "2026-12-27T13:31+05:30",
    "thumb": "set",
    "scheduled": "2026-12-28T06:00+05:30",
    "lang": "hi",
    "processing": "succeeded",
-   "error": null
+   "error": null,
+   "replaced": "7YtWt3VzzJg",
+   "swap": "uploaded 2026-12-27T18:06+05:30",
+   "tries": 0
   }
  },
  "links": {
   "YT_PPT": "https://youtu.be/SFy4nZDnrHo",
   "YT_MCQ": "https://youtu.be/Ar3Pi0LSpNM",
   "YT_EXP": "https://youtu.be/S3K_YT5lSDw",
-  "YT_CON": "https://youtu.be/7YtWt3VzzJg"
+  "YT_CON": "https://youtu.be/Vp-SFvIxeTI"
  },
  "swaps": {
   "c1-yo-24": {
