@@ -1139,7 +1139,13 @@
    "publish_at": "2026-12-28T06:00+05:30",
    "id": "c3-yo-31",
    "paper": "GS-3",
-   "needs_links": false
+   "needs_links": false,
+   "sync": {
+    "result": "PASS",
+    "md5": "7f6d4cbe866d72220cc8d6ad363efe47",
+    "by": "COMPILE: check.py --videos 153 checks 0 FAIL on this exact file; corrected concept_fix pieces found inside it by whole-clip audio correlation 0.95-0.98 (5 clips: 21 Dec #08 #09 #13 #17; 23 Dec #13; the old 23 Dec files score 0.40-0.76 there); clip tails silent and heads identical to the old files (no new cut); robotic-name check on the 16 corrected clips: only spelling variants, Hindi words and call-to-action words flagged",
+    "checked": "2026-12-27T17:45+05:30"
+   }
   }
  ],
  "branch": "d/Compilation_Weekly_GS-3_21-26_December_2026",
