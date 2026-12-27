@@ -1,7 +1,7 @@
 {
  "posts": {
   "c3-yo-27": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-27T13:33+05:30",
    "id": "BZUkiIPh0vE",
@@ -9,7 +9,9 @@
    "uploaded": "2026-12-27T13:33+05:30",
    "thumb": "set",
    "scheduled": "2026-12-28T06:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "c3-yo-28": {
    "status": "done",
