@@ -674,7 +674,9 @@
    "photo_id": "122120042535531280",
    "url": "https://www.facebook.com/122107782309531280/posts/122120042553531280",
    "tries": 0,
-   "time": "2026-12-27T09:32+05:30"
+   "time": "2026-12-27T09:32+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa2712-fa-2c": {
    "status": "done",
