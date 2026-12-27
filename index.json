@@ -4215,6 +4215,21 @@
    "verified_md5": "8ee877d762aa7d3cfaa33b083c15fc57",
    "copied_at": "2026-12-27T13:29+05:30",
    "copied_to": "E:\\Download\\Prep-Rashan Archive\\vstore-2026-12-26\\Prep-Rashan_Day_vstore-2026-12-26.zip (2 pieces + Join_Prep-Rashan_Day_vstore-2026-12-26.zip.cmd)"
+  },
+  {
+   "date": "vcomp-Weekly_23-28_November_2026",
+   "name": "Prep-Rashan_Day_vcomp-Weekly_23-28_November_2026.zip",
+   "size": 398458880,
+   "md5": null,
+   "parts": [
+    "vcomp-Weekly_23-28_November_2026/Prep-Rashan_Day_vcomp-Weekly_23-28_November_2026.zip.part00",
+    "vcomp-Weekly_23-28_November_2026/Prep-Rashan_Day_vcomp-Weekly_23-28_November_2026.zip.part01",
+    "vcomp-Weekly_23-28_November_2026/Prep-Rashan_Day_vcomp-Weekly_23-28_November_2026.zip.part02",
+    "vcomp-Weekly_23-28_November_2026/Prep-Rashan_Day_vcomp-Weekly_23-28_November_2026.zip.part03"
+   ],
+   "status": "uploading",
+   "source": "/tmp/claude-0/s/604739705336/scratchpad/nov/Weekly_23-28_November_2026_Videos",
+   "uploaded_at": "2026-12-27T08:49+00:00"
   }
  ]
 }
