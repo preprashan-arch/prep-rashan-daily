@@ -790,7 +790,9 @@
    "id": "1570499824910384",
    "url": "https://www.facebook.com/reel/1570499824910384/",
    "tries": 0,
-   "time": "2026-12-27T10:08+05:30"
+   "time": "2026-12-27T10:08+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "tg-links-d1": {
    "status": "done",
