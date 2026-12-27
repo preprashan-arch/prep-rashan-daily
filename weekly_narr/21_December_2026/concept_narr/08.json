@@ -1,0 +1,48 @@
+{
+ "tid": 8,
+ "name": "Indian Agriculture: Output vs Income",
+ "segments": [
+  {
+   "k": "hook",
+   "card": "hero",
+   "label": "Food for 1.4 billion – so why is the farmer poor?",
+   "text": "1.4 billion लोगों का खाना उगाते हैं – फिर भी किसान गरीब क्यों? India में पैदावार बहुत है, लेकिन farm income पीछे रह जाती है।"
+  },
+  {
+   "k": "c1",
+   "card": 1,
+   "label": "1. The Gap",
+   "text": "पहला stop: gap। 42% workers खेती में हैं, लेकिन 2024-25 में GVA का सिर्फ 17.94% वहीं से आता है।"
+  },
+  {
+   "k": "c2",
+   "card": 2,
+   "label": "2. What It Achieved",
+   "text": "दूसरा stop: उपलब्धियाँ। 1974 से cereals में self-sufficient, pulses में पहले नंबर पर, और FY24 में agri-food exports USD 46.44 billion।"
+  },
+  {
+   "k": "c3",
+   "card": 3,
+   "label": "3. Where It Is Stuck",
+   "text": "तीसरा stop: कहाँ अटका है। 89.4% smallholders हैं, किसान को retail price का सिर्फ 15 से 20% मिलता है, और 63% खेती rainfed है।"
+  },
+  {
+   "k": "c4",
+   "card": 4,
+   "label": "4. Climate Risk",
+   "text": "चौथा stop: climate risk। Farm growth 4.7% से घटकर 1.4% हो सकती है, और 2080 तक rainfed rice में 47% की गिरावट का अंदाजा है।"
+  },
+  {
+   "k": "c5",
+   "card": 5,
+   "label": "5. The Way Ahead",
+   "text": "पाँचवाँ stop: आगे का रास्ता। Micro-irrigation, weather advice और credit, ताकि women farmers को फायदा मिले। PDMC का लक्ष्य 95.58 lakh hectares है। Quick check: farm GVA share jobs share से बहुत कम है, यानी low labour productivity।"
+  },
+  {
+   "k": "end",
+   "card": "all",
+   "label": "Full Concept Video on our channel",
+   "text": "पूरा Concept Video हमारे channel पर देखिए – link description में है।"
+  }
+ ]
+}

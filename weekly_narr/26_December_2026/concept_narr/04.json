@@ -1,0 +1,48 @@
+{
+ "tid": 4,
+ "name": "Cuba",
+ "segments": [
+  {
+   "k": "hook",
+   "card": "hero",
+   "label": "So close to Florida, yet so far in politics – why?",
+   "text": "Florida के इतने पास, फिर भी politics में इतनी दूर – आखिर क्यों? बात है Cuba की, जहाँ US के साथ sanctions और oil supplies को लेकर tension बढ़ रही है।"
+  },
+  {
+   "k": "c1",
+   "card": 1,
+   "label": "1. The Place",
+   "text": "पहला stop: जगह। Cuba Greater Antilles का सबसे बड़ा island है, और उसकी capital है Havana, जहाँ Spanish बोली जाती है।"
+  },
+  {
+   "k": "c2",
+   "card": 2,
+   "label": "2. The Three Seas",
+   "text": "दूसरा stop: तीन seas। Cuba वहाँ बैठा है जहाँ Gulf of Mexico, Atlantic Ocean और Caribbean Sea मिलते हैं।"
+  },
+  {
+   "k": "c3",
+   "card": 3,
+   "label": "3. The Land",
+   "text": "तीसरा stop: जमीन। Pico Turquino की ऊँचाई 1,974 metres है। Cauto सबसे लंबी river है, और Zapata wetlands हैं।"
+  },
+  {
+   "k": "c4",
+   "card": 4,
+   "label": "4. The Neighbour",
+   "text": "चौथा stop: पड़ोसी। Cuba, Florida से roughly 150 km दूर है, और Guantánamo Bay में 1903 से US Navy का base है।"
+  },
+  {
+   "k": "c5",
+   "card": 5,
+   "label": "5. Why It Matters",
+   "text": "पाँचवाँ stop: क्यों जरूरी। Nickel और cobalt steel और batteries के काम आते हैं, sugar और tobacco पुराने exports हैं, और biotechnology एक growing field है। Quick check: Cuba, Tropic of Cancer के just south में है।"
+  },
+  {
+   "k": "end",
+   "card": "all",
+   "label": "Full Concept Video on our channel",
+   "text": "पूरा Concept Video हमारे channel पर देखिए – link description में है।"
+  }
+ ]
+}

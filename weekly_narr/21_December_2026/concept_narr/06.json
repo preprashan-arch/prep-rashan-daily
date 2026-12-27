@@ -1,0 +1,48 @@
+{
+ "tid": 6,
+ "name": "VB-G RAM G",
+ "segments": [
+  {
+   "k": "hook",
+   "card": "hero",
+   "label": "125 days promised – how many were given?",
+   "text": "125 दिन का वादा – लेकिन असल में कितने दिन मिले? एक नई report VB-G RAM G, यानी rural jobs guarantee को check करती है।"
+  },
+  {
+   "k": "c1",
+   "card": 1,
+   "label": "1. The Gap",
+   "text": "पहला stop: gap। Card कहता है 125 days guaranteed, लेकिन average में सिर्फ 25 days का काम मिला।"
+  },
+  {
+   "k": "c2",
+   "card": 2,
+   "label": "2. The Rights",
+   "text": "दूसरा stop: अधिकार। काम माँगने के 15 days के अंदर काम देना है, वरना State को allowance देना पड़ता है। और farm-season में 60 days का pause होता है।"
+  },
+  {
+   "k": "c3",
+   "card": 3,
+   "label": "3. The Money",
+   "text": "तीसरा stop: पैसा। Centre अपना share तय करता है normative allocation से, और बाकी States देते हैं। North-Eastern और Himalayan States के लिए 90:10 है।"
+  },
+  {
+   "k": "c4",
+   "card": 4,
+   "label": "4. Four Priorities",
+   "text": "चौथा stop: चार priorities, जिनमें water security, rural infrastructure और extreme weather शामिल हैं।"
+  },
+  {
+   "k": "c5",
+   "card": 5,
+   "label": "5. Checks",
+   "text": "पाँचवाँ stop: checks। Social audits half-yearly होते हैं, और face authentication व geo-tagging भी है। Quick check: VB-G RAM G साल में 125 days guarantee करता है।"
+  },
+  {
+   "k": "end",
+   "card": "all",
+   "label": "Full Concept Video on our channel",
+   "text": "पूरा Concept Video हमारे channel पर देखिए – link description में है।"
+  }
+ ]
+}
