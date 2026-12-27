@@ -1167,7 +1167,10 @@
    "uploaded": "2026-12-27T15:35+05:30",
    "processing": "processing at record time – rechecked after",
    "tries": 0,
-   "time": "2026-12-27T15:43+05:30"
+   "time": "2026-12-27T15:43+05:30",
+   "premiere": "set",
+   "premiere_set_at": "2026-12-27T18:27+05:30",
+   "premiere_by": "Storage & PC (Claude in Chrome)"
   },
   "pa2712-te-6q1": {
    "status": "done",
