@@ -693,6 +693,88 @@
    "tries": 0,
    "time": "2026-12-27T09:34+05:30",
    "boost": "done"
+  },
+  "pa2712-te-3q1": {
+   "status": "done",
+   "id": 3291,
+   "url": "https://t.me/Prep_Rashan/3291",
+   "poll": 3292,
+   "tries": 0,
+   "time": "2026-12-27T10:04+05:30"
+  },
+  "pa2712-te-3q2": {
+   "status": "done",
+   "id": 3293,
+   "url": "https://t.me/Prep_Rashan/3293",
+   "poll": 3294,
+   "tries": 0,
+   "time": "2026-12-27T10:04+05:30"
+  },
+  "pa2712-te-3q3": {
+   "status": "done",
+   "id": 3295,
+   "url": "https://t.me/Prep_Rashan/3295",
+   "poll": 3296,
+   "tries": 0,
+   "time": "2026-12-27T10:04+05:30"
+  },
+  "v51-10-fs": {
+   "status": "done",
+   "id": "2057250451605633",
+   "url": null,
+   "tries": 0,
+   "time": "2026-12-27T10:04+05:30"
+  },
+  "v51-10-is": {
+   "status": "done",
+   "id": "17916313941303883",
+   "url": "https://www.instagram.com/stories/prep_rashan/4061142217999326750",
+   "tries": 0,
+   "time": "2026-12-27T10:04+05:30"
+  },
+  "v51-mains-am-te": {
+   "status": "done",
+   "id": 3297,
+   "url": "https://t.me/Prep_Rashan/3297",
+   "tries": 0,
+   "time": "2026-12-27T10:04+05:30"
+  },
+  "v51-mains-pm-te": {
+   "status": "done",
+   "id": 3298,
+   "url": "https://t.me/Prep_Rashan/3298",
+   "tries": 0,
+   "time": "2026-12-27T10:04+05:30"
+  },
+  "v51-mains-am-fa": {
+   "status": "done",
+   "id": "1465479556641770_122120047011531280",
+   "photo_id": "122120046987531280",
+   "url": "https://www.facebook.com/122107782309531280/posts/122120047011531280",
+   "tries": 0,
+   "time": "2026-12-27T10:04+05:30"
+  },
+  "v51-mains-pm-fa": {
+   "status": "done",
+   "id": "1465479556641770_122120047179531280",
+   "photo_id": "122120047059531280",
+   "url": "https://www.facebook.com/122107782309531280/posts/122120047179531280",
+   "tries": 0,
+   "time": "2026-12-27T10:04+05:30"
+  },
+  "v51-mains-am-in": {
+   "status": "done",
+   "id": "17929135551452629",
+   "url": "https://www.instagram.com/reel/DhcE57wB98u/",
+   "tries": 0,
+   "time": "2026-12-27T10:04+05:30"
+  },
+  "v51-mains-pm-in": {
+   "status": "done",
+   "id": "18030399851929669",
+   "url": "https://www.instagram.com/reel/DhcE-fSJh7A/",
+   "tries": 0,
+   "time": "2026-12-27T10:04+05:30"
   }
  },
  "links": {
