@@ -42,22 +42,25 @@
   "c2-yo-25": {
    "status": "done",
    "via": "own",
-   "time": "2026-12-27T13:31+05:30",
-   "id": "dk0LkULAlZI",
-   "url": "https://youtu.be/dk0LkULAlZI",
+   "time": "2026-12-27T18:06+05:30",
+   "id": "EjbSSLSe0A8",
+   "url": "https://youtu.be/EjbSSLSe0A8",
    "uploaded": "2026-12-27T13:31+05:30",
    "thumb": "set",
    "scheduled": "2026-12-28T06:00+05:30",
    "lang": "hi",
    "processing": "succeeded",
-   "error": null
+   "error": null,
+   "replaced": "dk0LkULAlZI",
+   "swap": "uploaded 2026-12-27T18:06+05:30",
+   "tries": 0
   }
  },
  "links": {
   "YT_PPT": "https://youtu.be/NBgRaqfrvL4",
   "YT_MCQ": "https://youtu.be/7ExCqyWKpWM",
   "YT_EXP": "https://youtu.be/e13EyYcpdGQ",
-  "YT_CON": "https://youtu.be/dk0LkULAlZI"
+  "YT_CON": "https://youtu.be/EjbSSLSe0A8"
  },
  "swaps": {
   "c2-yo-25": {
