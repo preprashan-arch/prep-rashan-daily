@@ -498,7 +498,9 @@
    "id": "1211672614880628",
    "url": "https://www.facebook.com/reel/1211672614880628/",
    "tries": 0,
-   "time": "2026-12-27T07:07+05:30"
+   "time": "2026-12-27T07:07+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa2712-in-1a": {
    "status": "done",
