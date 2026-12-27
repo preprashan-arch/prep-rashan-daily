@@ -4207,11 +4207,14 @@
     "vstore-2026-12-26/Prep-Rashan_Day_vstore-2026-12-26.zip.part03",
     "vstore-2026-12-26/Prep-Rashan_Day_vstore-2026-12-26.zip.part04"
    ],
-   "status": "uploaded",
+   "status": "copied",
    "source": "/home/claude/scratch/vstore-2026-12-26",
    "uploaded_at": "2026-12-27T11:33+05:30",
    "members": "members/Prep-Rashan_Day_vstore-2026-12-26.zip.json",
-   "n_members": 30
+   "n_members": 30,
+   "verified_md5": "8ee877d762aa7d3cfaa33b083c15fc57",
+   "copied_at": "2026-12-27T13:29+05:30",
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\vstore-2026-12-26\\Prep-Rashan_Day_vstore-2026-12-26.zip (2 pieces + Join_Prep-Rashan_Day_vstore-2026-12-26.zip.cmd)"
   }
  ]
 }
