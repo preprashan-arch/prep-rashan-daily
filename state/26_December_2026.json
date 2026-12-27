@@ -1152,6 +1152,22 @@
    "url": "https://www.instagram.com/stories/prep_rashan/4061312139117572956",
    "tries": 0,
    "time": "2026-12-27T15:39+05:30"
+  },
+  "mains-premiere-27 December 2026": {
+   "platform": "youtube",
+   "status": "done",
+   "id": "f0aDU7W_EvM",
+   "url": "https://youtu.be/f0aDU7W_EvM",
+   "publish_at": "2026-12-27T20:15:00+05:30",
+   "av_check": "PASS",
+   "av_md5": "9d1508f766034c4ac8e99c15b2e3d805",
+   "via": "own",
+   "thumb": "set",
+   "lang": "hi",
+   "uploaded": "2026-12-27T15:35+05:30",
+   "processing": "processing at record time – rechecked after",
+   "tries": 0,
+   "time": "2026-12-27T15:43+05:30"
   }
  },
  "links": {
