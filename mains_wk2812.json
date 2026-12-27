@@ -1,0 +1,722 @@
+{
+ "edition": "Week 21 Dec–26 Dec 2026",
+ "file": "wk2812",
+ "date": "Monday, 28 December 2026",
+ "kind": "weekly",
+ "items": [
+  {
+   "n": 1,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "corplaw",
+   "case": false,
+   "q": "Parliament increasingly lays down the broad policy in a law and leaves the details to rules framed by the executive. Examine the concerns that such delegated legislation raises, and suggest safeguards.",
+   "decode": {
+    "directive": "Examine the concerns, then suggest safeguards",
+    "demands": [
+     "1. Concerns raised by delegated legislation",
+     "2. Safeguards"
+    ],
+    "limiters": "Parliament – functioning and powers; separation of powers; India; hidden demand – delegation is necessary, so the real issue is its limits",
+    "skeleton": "Intro: meaning and need → Body: (a) concerns, with a current example (b) safeguards → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Delegated legislation is rule-making by the executive under powers given by a parent Act. It is needed because Parliament lacks the time and technical detail for every matter."
+    ],
+    [
+     "Concerns",
+     "• Excessive delegation: essential policy must stay with the legislature, as the Supreme Court held in the Delhi Laws Act case (1951).\n• Weak scrutiny: rules are laid before Parliament but seldom debated.\n• Uncertainty: policy can change without a vote.\n• Example: the Corporate Laws (Amendment) Bill, 2026 lets the Centre exempt whole classes of companies from corporate social responsibility duties without stating when."
+    ],
+    [
+     "Safeguards",
+     "• The parent Act should state the policy, the limits and the circumstances for using the power.\n• Stronger Committees on Subordinate Legislation, with time-bound review of rules.\n• Prior publication of draft rules for public comment.\n• Judicial review where rules go beyond the Act."
+    ],
+    [
+     "Conclusion",
+     "Delegation should fill in details, not decide policy; clear limits keep the executive answerable to Parliament."
+    ]
+   ],
+   "check": [
+    "Both demands – concerns and safeguards",
+    "Evidence: Delhi Laws Act case (1951), Committee on Subordinate Legislation, a current Bill",
+    "Balance – delegation accepted as necessary, its limits questioned",
+    "Conclusion on accountability to Parliament"
+   ],
+   "word_count": 151,
+   "narr": {
+    "q": "पहला question, GS paper दो से, दस marks का, एक सौ पचास words. Parliament increasingly lays down the broad policy in a law and leaves the details to rules framed by the executive. Examine the concerns that such delegated legislation raises, and suggest safeguards.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी concerns को परखना है, और फिर safeguards सुझाने हैं। दो demands हैं, पहली, delegated legislation से उठने वाली चिंताएँ, और दूसरी, safeguards। Hidden demand है कि delegation ज़रूरी है, इसलिए असली सवाल उसकी सीमाओं का है।",
+    "a": [
+     "Introduction में कहिए कि delegated legislation का मतलब है, parent Act से मिली शक्ति के तहत, executive का नियम बनाना। इसकी ज़रूरत इसलिए है, कि Parliament के पास हर विषय के लिए न समय होता है, न technical detail।",
+     "पहली sub heading, concerns। Excessive delegation, यानी ज़रूरी policy legislature के पास ही रहनी चाहिए, जैसा Supreme Court ने Delhi Laws Act case, उन्नीस सौ इक्यावन में कहा। कमज़ोर scrutiny, यानी rules Parliament के सामने रखे तो जाते हैं, पर उन पर बहस कम ही होती है। अनिश्चितता, यानी बिना vote के policy बदल सकती है। और एक उदाहरण, Corporate Laws Amendment Bill, दो हज़ार छब्बीस, Centre को ये शक्ति देता है, कि वो companies की पूरी classes को, corporate social responsibility के दायित्व से छूट दे दे, पर ये नहीं बताता कि कब।",
+     "दूसरी sub heading, safeguards। Parent Act में ही policy, सीमाएँ, और शक्ति के इस्तेमाल की परिस्थितियाँ लिखी हों। Committees on Subordinate Legislation मज़बूत हों, और rules की समय सीमा में review हो। Draft rules पहले publish हों, ताकि जनता राय दे सके। और जहाँ rules Act से आगे निकल जाएँ, वहाँ judicial review हो।",
+     "Conclusion में कहिए कि delegation का काम details भरना है, policy तय करना नहीं, और साफ़ सीमाएँ, executive को Parliament के प्रति जवाबदेह बनाए रखती हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी concerns और safeguards, आईं या नहीं, Delhi Laws Act case, उन्नीस सौ इक्यावन, Committee on Subordinate Legislation और एक मौजूदा Bill, evidence के रूप में हैं या नहीं, संतुलन है या नहीं, यानी delegation को ज़रूरी मानकर उसकी सीमाओं पर सवाल, और conclusion Parliament के प्रति जवाबदेही से जुड़ता है या नहीं।"
+   },
+   "src": {
+    "file": "24_December_2026",
+    "n": 5
+   }
+  },
+  {
+   "n": 2,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "judges",
+   "case": false,
+   "q": "The collegium system of appointing judges finds no mention in the Constitution. Discuss how it evolved, and examine the concerns about its functioning.",
+   "decode": {
+    "directive": "Discuss the evolution, then examine the concerns",
+    "demands": [
+     "1. How the collegium evolved",
+     "2. Concerns about its functioning"
+    ],
+    "limiters": "Structure and functioning of the judiciary; appointment of judges; hidden demand – independence must go with accountability",
+    "skeleton": "Intro: Article 124(2), full strength of 38 → Body: (a) evolution (b) concerns, with a way forward → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Under Article 124(2), the President appoints Supreme Court judges by warrant under his hand and seal. With two new judges sworn in, the Court now has its full sanctioned strength of 38, including the Chief Justice of India."
+    ],
+    [
+     "How it evolved",
+     "• First Judges Case (1981): the executive's view prevailed in appointments.\n• Second Judges Case (1993): 'consultation' was read as concurrence, giving the judiciary primacy; the collegium was born.\n• Third Judges Case (1998): for the Supreme Court, the collegium became the CJI and the four senior-most judges.\n• In 2015 the Court struck down the 99th Amendment and the National Judicial Appointments Commission, restoring the collegium."
+    ],
+    [
+     "Concerns about its functioning",
+     "• Opacity: no published criteria, and reasons are rarely given.\n• Delays, as the Memorandum of Procedure is still contested between the government and the judiciary.\n• Limited diversity among judges.\n• Way forward: published criteria, a permanent secretariat and fixed timelines."
+    ],
+    [
+     "Conclusion",
+     "Judicial independence is a basic feature; a transparent collegium can protect it while answering public concerns."
+    ]
+   ],
+   "check": [
+    "Both demands – evolution and concerns",
+    "Evidence: Article 124(2), the three Judges Cases, 2015 verdict",
+    "Balanced analysis, no harsh view",
+    "Way forward with specific steps"
+   ],
+   "word_count": 165,
+   "narr": {
+    "q": "दूसरा question, GS paper दो से, दस marks का, एक सौ पचास words. The collegium system of appointing judges finds no mention in the Constitution. Discuss how it evolved, and examine the concerns about its functioning.",
+    "decode": "इस question को decode करते हैं। Directive में दो हिस्से हैं, discuss, यानी collegium कैसे बना, और examine, यानी उसके कामकाज पर चिंताएँ परखनी हैं। Hidden demand है कि judicial independence के साथ accountability भी चाहिए।",
+    "a": [
+     "Introduction में कहिए कि Article एक सौ चौबीस, clause दो के तहत, President, Supreme Court के judges को अपने हस्ताक्षर और मुहर वाले warrant से appoint करते हैं। दो नए judges की शपथ के साथ, Court अब अपनी पूरी sanctioned संख्या, यानी Chief Justice of India समेत अड़तीस, पर है।",
+     "पहली sub heading, ये कैसे बना। First Judges Case, उन्नीस सौ इक्यासी में, appointments में executive की राय भारी रही। Second Judges Case, उन्नीस सौ तिरानवे में, consultation को concurrence माना गया, judiciary को primacy मिली, और collegium का जन्म हुआ। Third Judges Case, उन्नीस सौ अट्ठानवे में, Supreme Court के लिए collegium बना, यानी CJI और चार सबसे senior judges। और दो हज़ार पंद्रह में Court ने निन्यानवेवें Amendment और National Judicial Appointments Commission को रद्द कर दिया, जिससे collegium वापस आया।",
+     "दूसरी sub heading, कामकाज पर चिंताएँ। Opacity, यानी चयन के criteria publish नहीं होते, और कारण कम ही बताए जाते हैं। देरी, क्योंकि Memorandum of Procedure पर सरकार और judiciary के बीच अब भी मतभेद है। Judges में diversity कम है। आगे का रास्ता है, published criteria, एक permanent secretariat, और तय समय सीमाएँ।",
+     "Conclusion में कहिए कि judicial independence संविधान का basic feature है, और एक पारदर्शी collegium इसे बचाते हुए जनता की चिंताओं का जवाब दे सकता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी evolution और चिंताएँ, आईं या नहीं, Article एक सौ चौबीस clause दो, तीनों Judges Cases और दो हज़ार पंद्रह का फ़ैसला, evidence के रूप में हैं या नहीं, analysis संतुलित है या नहीं, और आगे का रास्ता specific है या नहीं।"
+   },
+   "src": {
+    "file": "23_December_2026",
+    "n": 5
+   }
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "immigration",
+   "case": false,
+   "q": "Some fundamental rights belong only to citizens, while others protect every person. In this light, examine the limits within which the State may regulate the activities of foreign nationals and Overseas Citizens of India.",
+   "decode": {
+    "directive": "Examine – what the State may do, and where its power stops",
+    "demands": [
+     "1. What the State may regulate",
+     "2. The limits on that power"
+    ],
+    "limiters": "Fundamental rights; citizenship; Indian diaspora; hidden demand – security and due process together",
+    "skeleton": "Intro: citizens and persons → Body: (a) what may be regulated (b) limits → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The Constitution separates rights of citizens from rights of persons. A recent order under the Immigration and Foreigners Act, 2025 bars foreign nationals, including OCI cardholders, from joining protests against the State."
+    ],
+    [
+     "What the State may regulate",
+     "• Article 19's freedoms of speech, assembly, movement and residence belong to citizens alone.\n• The Supreme Court has held the power to expel foreigners to be wide (Hans Muller of Nuremberg, 1955; Louis De Raedt, 1991).\n• OCI status under Section 7B of the Citizenship Act, 1955 is not dual citizenship and carries no voting rights."
+    ],
+    [
+     "Limits on that power",
+     "• Articles 14 and 21 protect every person: action must be non-arbitrary and follow fair procedure – NHRC v. State of Arunachal Pradesh (1996) protected Chakma refugees.\n• Restrictions must be proportionate and open to review.\n• Verification duties on employers and landlords, backed by a ₹50,000 compounding fee, must not become harassment."
+    ],
+    [
+     "Conclusion",
+     "Control over foreigners is a sovereign power, but it stays bound by equality, due process and dignity."
+    ]
+   ],
+   "check": [
+    "Both demands – the power and its limits",
+    "Evidence: Articles 14, 19, 21; Section 7B; three judgments",
+    "Security and rights balanced",
+    "Constitutional conclusion"
+   ],
+   "word_count": 163,
+   "narr": {
+    "q": "तीसरा question, GS paper दो से, दस marks का, एक सौ पचास words. Some fundamental rights belong only to citizens, while others protect every person. In this light, examine the limits within which the State may regulate the activities of foreign nationals and Overseas Citizens of India.",
+    "decode": "इस question को decode करते हैं। ये statement से शुरू होने वाला question है, और directive है examine, यानी evidence के साथ दिखाना है कि State क्या regulate कर सकता है, और उसकी ताक़त कहाँ रुकती है। दो demands हैं। Hidden demand है कि security और due process दोनों साथ चलें।",
+    "a": [
+     "Introduction में कहिए कि संविधान citizens के rights को persons के rights से अलग रखता है। Immigration and Foreigners Act, दो हज़ार पच्चीस के तहत हाल का एक order, OCI cardholders समेत विदेशी नागरिकों को State के ख़िलाफ़ protests में शामिल होने से रोकता है।",
+     "पहली sub heading, State क्या regulate कर सकता है। Article उन्नीस की freedoms, यानी बोलने, इकट्ठा होने, घूमने और बसने की आज़ादी, सिर्फ़ citizens की हैं। Supreme Court ने विदेशियों को निकालने की ताक़त को व्यापक माना है, उन्नीस सौ पचपन के Hans Muller of Nuremberg case में और उन्नीस सौ इक्यानवे के Louis De Raedt case में। Citizenship Act, उन्नीस सौ पचपन के Section सात B के तहत OCI status दोहरी नागरिकता नहीं है, और इसमें vote का अधिकार नहीं।",
+     "दूसरी sub heading, इस ताक़त की सीमाएँ। Article चौदह और इक्कीस हर person की रक्षा करते हैं, यानी action मनमाना नहीं हो सकता और उसे fair procedure से चलना होगा। उन्नीस सौ छियानवे के NHRC versus State of Arunachal Pradesh case ने Chakma refugees की रक्षा की। पाबंदियाँ proportionate और review के लिए खुली होनी चाहिए। और employers और मकान मालिकों पर verification की ज़िम्मेदारी, जिसके पीछे पचास हज़ार रुपये की compounding fee है, उत्पीड़न का ज़रिया नहीं बननी चाहिए।",
+     "Conclusion में कहिए कि विदेशियों पर नियंत्रण एक sovereign ताक़त है, लेकिन ये equality, due process और dignity से बँधी रहती है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी ताक़त और उसकी सीमाएँ, आईं या नहीं, Article चौदह, उन्नीस, इक्कीस, Section सात B और तीन judgments जैसा evidence है या नहीं, security और rights में संतुलन है या नहीं, और conclusion संविधान पर आधारित है या नहीं।"
+   },
+   "src": {
+    "file": "22_December_2026",
+    "n": 5
+   }
+  },
+  {
+   "n": 4,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "spmepci",
+   "case": false,
+   "q": "The Scheme to Promote Manufacturing of Electric Passenger Cars in India drew no applications, while the Production Linked Incentive scheme for automobiles attracted large investments. Analyse the reasons for this contrast, and suggest measures to make India a hub for making electric vehicles.",
+   "decode": {
+    "directive": "Analyse the contrast – reasons with evidence – then suggest measures",
+    "demands": [
+     "1. What the two schemes offer and how they fared",
+     "2. Reasons for the contrast",
+     "3. Measures for an EV manufacturing hub"
+    ],
+    "limiters": "Industrial policy and its effects on industrial growth; investment models; India; electric mobility; hidden demand – incentive design must match what investors can actually commit",
+    "skeleton": "Intro: the two schemes → Body: (a) design and results (b) reasons (c) measures → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "India uses two different tools for its automobile transition. The Scheme to Promote Manufacturing of Electric Passenger Cars in India, notified in March 2024, received no application in its 2025 window, while the Production Linked Incentive (PLI) scheme of 2021 has drawn ₹52,806 crore of investment."
+    ],
+    [
+     "Design and results",
+     "• The electric car scheme: a 15% customs duty on up to 8,000 imported cars a year for five years, in return for investing at least ₹4,150 crore within three years and reaching 25% domestic value addition by year three and 50% by year five.\n• PLI-Auto: incentives of 13–18% on sales of advanced automotive technology products with at least 50% domestic value addition; outlay ₹25,938 crore; 77,755 jobs reported."
+    ],
+    [
+     "Reasons for the contrast",
+     "• A high entry bar: a large fixed investment must be committed before demand for premium electric cars is proven.\n• A narrow benefit: a duty cut on costly imports, valued at 35,000 US dollars or more, while PLI rewards actual sales.\n• Strict localisation deadlines are hard to meet while battery cells and many components are still imported.\n• Tariff uncertainty weakens the offer.\n• PLI built on existing domestic firms and supply chains; the electric car scheme depended on new global entrants."
+    ],
+    [
+     "Measures",
+     "• Review the scheme with industry: phased investment and realistic localisation milestones.\n• Build the battery and component ecosystem, with secure supplies of critical minerals.\n• Expand charging infrastructure and keep demand support stable.\n• Offer a predictable long-term tariff path."
+    ],
+    [
+     "Conclusion",
+     "Incentives work when they reward production at home and fit investors' risks; a calibrated transition can serve decarbonisation, energy security and jobs together."
+    ]
+   ],
+   "check": [
+    "All three demands – the schemes, reasons for the contrast, measures",
+    "Evidence: ₹4,150 crore, 25% and 50% value addition, 15% duty, ₹52,806 crore, 13–18%",
+    "Analysis of incentive design, not a list of features",
+    "Practical measures and a balanced conclusion"
+   ],
+   "word_count": 264,
+   "narr": {
+    "q": "चौथा question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. The Scheme to Promote Manufacturing of Electric Passenger Cars in India drew no applications, while the Production Linked Incentive scheme for automobiles attracted large investments. Analyse the reasons for this contrast, and suggest measures to make India a hub for making electric vehicles.",
+    "decode": "इस question को decode करते हैं। Directive है analyse, यानी दोनों schemes के नतीजों का फ़र्क़, कारणों और evidence के साथ तोड़कर दिखाना है, और फिर measures सुझाने हैं। तीन demands हैं, पहली, दोनों schemes क्या देती हैं और उनका क्या हुआ, दूसरी, फ़र्क़ के कारण, और तीसरी, EV manufacturing hub बनने के उपाय। Hidden demand है कि incentive का design, उससे मेल खाए, जो investors सच में commit कर सकते हैं।",
+    "a": [
+     "Introduction में कहिए कि India अपने automobile transition के लिए दो अलग tools इस्तेमाल करता है। Scheme to Promote Manufacturing of Electric Passenger Cars in India, जो March दो हज़ार चौबीस में notify हुई, उसे दो हज़ार पच्चीस की window में एक भी application नहीं मिला, जबकि दो हज़ार इक्कीस की Production Linked Incentive, यानी PLI scheme ने, बावन हज़ार आठ सौ छह करोड़ रुपये का investment खींचा है।",
+     "पहली sub heading, design और results। Electric car scheme में, पाँच साल तक, हर साल आठ हज़ार तक imported cars पर पंद्रह percent customs duty लगती है, बदले में तीन साल के अंदर कम से कम चार हज़ार एक सौ पचास करोड़ रुपये का investment करना होता है, और domestic value addition, तीसरे साल तक पच्चीस percent, और पाँचवें साल तक पचास percent पहुँचाना होता है। PLI Auto में, advanced automotive technology products की sales पर, तेरह से अठारह percent incentive मिलता है, शर्त है कम से कम पचास percent domestic value addition, outlay पच्चीस हज़ार नौ सौ अड़तीस करोड़ रुपये है, और सतहत्तर हज़ार सात सौ पचपन jobs report हुए हैं।",
+     "दूसरी sub heading, फ़र्क़ के reasons। Entry की शर्त ऊँची है, यानी premium electric cars की demand साबित होने से पहले ही, बड़ा fixed investment commit करना पड़ता है। फ़ायदा सँकरा है, यानी महँगी imports पर duty में कटौती, जिनकी क़ीमत पैंतीस हज़ार US dollar या उससे ज़्यादा हो, जबकि PLI असल sales को reward करती है। Localisation की सख़्त deadlines पूरी करना तब मुश्किल है, जब battery cells और कई components अभी import होते हैं। Tariff की अनिश्चितता, offer को कमज़ोर करती है। और PLI, मौजूदा domestic firms और supply chains पर खड़ी हुई, जबकि electric car scheme, नए global entrants पर निर्भर थी।",
+     "तीसरी sub heading, measures। Industry के साथ scheme की review कीजिए, यानी चरणों में investment, और realistic localisation milestones। Battery और components का ecosystem बनाइए, critical minerals की सुरक्षित supply के साथ। Charging infrastructure बढ़ाइए, और demand support को स्थिर रखिए। और लंबे समय का, पहले से अंदाज़ा लगाने लायक़ tariff रास्ता दीजिए।",
+     "Conclusion में कहिए कि incentives तब काम करते हैं, जब वो देश में production को reward करें, और investors के risk से मेल खाएँ, और एक calibrated transition, decarbonisation, energy security और jobs, तीनों को साथ साध सकता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands, यानी दोनों schemes, फ़र्क़ के कारण, और measures, आईं या नहीं, चार हज़ार एक सौ पचास करोड़ रुपये, पच्चीस और पचास percent value addition, पंद्रह percent duty, बावन हज़ार आठ सौ छह करोड़ रुपये, और तेरह से अठारह percent, evidence के रूप में हैं या नहीं, features की list नहीं, बल्कि incentive design का analysis है या नहीं, और measures practical, और conclusion संतुलित है या नहीं।"
+   },
+   "src": {
+    "file": "24_December_2026",
+    "n": 7
+   }
+  },
+  {
+   "n": 5,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "olive",
+   "case": false,
+   "q": "Olive Ridley turtles nest in very large numbers on the Odisha coast, yet the species remains vulnerable. Examine the threats it faces, and evaluate the measures taken for its conservation.",
+   "decode": {
+    "directive": "Examine the threats, then evaluate the measures",
+    "demands": [
+     "1. Threats to the species",
+     "2. How well the conservation measures work"
+    ],
+    "limiters": "Conservation; biodiversity; India's east coast; hidden demand – a migratory species needs protection at sea and across borders, not only on the beach",
+    "skeleton": "Intro: species and status → Body: (a) threats (b) measures and their limits → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The Olive Ridley is known for arribada, the synchronised mass nesting seen at Gahirmatha, Rushikulya and the Devi river mouth in Odisha. It is Vulnerable on the IUCN Red List and listed in Schedule I of the Wildlife (Protection) Act, 1972."
+    ],
+    [
+     "Threats",
+     "• Accidental capture in trawl and gill nets, the biggest killer.\n• Artificial lighting and coastal construction, which misguide hatchlings and shrink beaches.\n• Marine pollution, egg harvesting and beach erosion.\n• Climate change, which alters sand temperature and so the ratio of male to female hatchlings."
+    ],
+    [
+     "Measures and their limits",
+     "• Gahirmatha Marine Wildlife Sanctuary (1997) and seasonal fishing bans protect nesting waters.\n• Operation Olivia of the Indian Coast Guard patrols the coast in the breeding season.\n• Turtle Excluder Devices let trapped turtles escape, but their use by trawlers remains patchy.\n• Satellite tagging traced one turtle's journey of nearly 7,000 km to Sri Lankan waters and back, showing the need for cross-border protection."
+    ],
+    [
+     "Conclusion",
+     "Protecting migratory corridors together with fishing communities, and not beaches alone, will secure the species."
+    ]
+   ],
+   "check": [
+    "Both demands – threats, and measures weighed for results",
+    "Evidence: Vulnerable, Schedule I, Gahirmatha (1997), Operation Olivia, 7,000 km",
+    "Evaluation – what works and where gaps remain",
+    "Conclusion that links conservation with fishing communities"
+   ],
+   "word_count": 168,
+   "narr": {
+    "q": "पाँचवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. Olive Ridley turtles nest in very large numbers on the Odisha coast, yet the species remains vulnerable. Examine the threats it faces, and evaluate the measures taken for its conservation.",
+    "decode": "इस question को decode करते हैं। Directives हैं examine और evaluate, यानी पहले threats को परखना है, फिर measures को तौलना है, कि वो कितने कारगर हैं। दो demands हैं, पहली, species के सामने ख़तरे, और दूसरी, conservation के measures कितने सफल हैं। Hidden demand है कि migratory species को समुद्र में, और सीमाओं के पार भी सुरक्षा चाहिए, सिर्फ़ beach पर नहीं।",
+    "a": [
+     "Introduction में कहिए कि Olive Ridley कछुआ, arribada के लिए जाना जाता है, यानी एक साथ बड़ी संख्या में अंडे देने आना, जो ओडिशा में गहिरमाथा, रुशिकुल्या और देवी नदी के मुहाने पर दिखता है। ये IUCN Red List में Vulnerable है, और Wildlife Protection Act, उन्नीस सौ बहत्तर की Schedule एक में है।",
+     "पहली sub heading, threats। Trawl और gill nets में ग़लती से फँसना, जो सबसे बड़ा ख़तरा है। Artificial lighting और तट पर construction, जो अंडों से निकले बच्चों को भटकाते हैं, और beaches घटाते हैं। Marine pollution, egg harvesting और beach का कटाव। और climate change, जो रेत का temperature बदलता है, और इसी से नर और मादा बच्चों का ratio बदल जाता है।",
+     "दूसरी sub heading, measures और उनकी सीमाएँ। गहिरमाथा Marine Wildlife Sanctuary, जो उन्नीस सौ सत्तानवे में बनी, और मौसमी fishing bans, nesting वाले पानी को बचाते हैं। Indian Coast Guard का Operation Olivia, breeding season में तट पर patrolling करता है। Turtle Excluder Devices, जाल में फँसे कछुओं को निकलने देते हैं, पर trawlers में इनका इस्तेमाल अब भी अधूरा है। और satellite tagging ने एक कछुए का, Sri Lanka के पानी तक और वापस, लगभग सात हज़ार kilometre का सफ़र दर्ज किया, जो दिखाता है कि सीमाओं के पार भी सुरक्षा चाहिए।",
+     "Conclusion में कहिए कि सिर्फ़ beaches नहीं, बल्कि migratory corridors को, मछुआरा समुदायों के साथ मिलकर बचाना, इस species को सुरक्षित करेगा।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी threats, और नतीजों के हिसाब से तौले गए measures, आईं या नहीं, Vulnerable, Schedule एक, गहिरमाथा उन्नीस सौ सत्तानवे, Operation Olivia और सात हज़ार kilometre, evidence के रूप में हैं या नहीं, evaluation है या नहीं, यानी क्या काम कर रहा है और कहाँ कमी है, और conclusion conservation को मछुआरा समुदायों से जोड़ता है या नहीं।"
+   },
+   "src": {
+    "file": "24_December_2026",
+    "n": 8
+   }
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "frld",
+   "case": false,
+   "q": "Explain the idea of 'loss and damage' in international climate negotiations. Examine how far the Fund for Responding to Loss and Damage can deliver climate justice to vulnerable countries.",
+   "decode": {
+    "directive": "Explain the idea, then examine how far – a judgment is needed",
+    "demands": [
+     "1. The idea of loss and damage",
+     "2. The Fund – design and first steps",
+     "3. How far it can deliver climate justice"
+    ],
+    "limiters": "Environment – climate change, international agreements; hidden demand – a fund is only as strong as its money",
+    "skeleton": "Intro: what loss and damage means → Body: (a) the idea (b) the Fund and its first package (c) how far → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Loss and damage is the harm from climate change that mitigation and adaptation can no longer prevent – sudden disasters such as cyclones, and slow changes such as sea-level rise. A fund for it was agreed at COP27 (Sharm el-Sheikh, 2022) and made operational at COP28 (Dubai, 2023)."
+    ],
+    [
+     "The idea",
+     "• It is a third pillar of climate action, beside mitigation and adaptation; Article 8 of the Paris Agreement recognises it.\n• It covers non-economic losses too – displacement, loss of cultural heritage, weaker social bonds and harm to mental health.\n• It rests on the principle of common but differentiated responsibilities: those who caused the problem should help those hit hardest."
+    ],
+    [
+     "The Fund and its first steps",
+     "• A Board of 26 – 14 from developing and 12 from developed countries – meets in Manila; the World Bank is interim trustee.\n• Its first package of $83.6 million, under the Barbados Implementation Modalities, goes to Jamaica, Somalia, Côte d'Ivoire, Vanuatu and Armenia, with about 70% for small island and least developed countries.\n• Nepal was separately allotted $20 million after its August 2026 floods."
+    ],
+    [
+     "How far it can deliver",
+     "• Its first call drew 176 requests from 119 countries seeking about $2.8 billion, leaving over 97% of the demand unmet.\n• Pledges are voluntary and small; a replenishment conference is planned only for 2028.\n• Strength: it funds non-economic losses that other climate funds rarely reach.\n• Way forward: grant-based, predictable replenishment, simple direct access for local bodies, and a strong voice for countries such as India for the Global South."
+    ],
+    [
+     "Conclusion",
+     "The Fund has proved the idea can work; climate justice will come only when its money matches the scale of the harm."
+    ]
+   ],
+   "check": [
+    "All three demands – idea, design, how far",
+    "Evidence: COP27, COP28, Article 8, $83.6 million, 176 requests, $2.8 billion",
+    "A clear 'how far' judgment with merits and limits",
+    "Way forward and concise conclusion"
+   ],
+   "word_count": 273,
+   "narr": {
+    "q": "छठा question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. Explain the idea of 'loss and damage' in international climate negotiations. Examine how far the Fund for Responding to Loss and Damage can deliver climate justice to vulnerable countries.",
+    "decode": "इस question को decode करते हैं। Directive में दो हिस्से हैं, explain, यानी loss and damage का idea समझाना है, और examine how far, यानी साफ़ judgment देना है कि Fund कितना कर सकता है। तीन demands हैं, idea, Fund का design और पहले क़दम, और climate justice तक पहुँच। Hidden demand है कि कोई fund उतना ही मज़बूत है जितना उसका पैसा।",
+    "a": [
+     "Introduction में कहिए कि loss and damage, climate change का वो नुक़सान है जिसे mitigation और adaptation अब रोक नहीं सकते, cyclones जैसी अचानक आपदाएँ, और समुद्र के बढ़ते स्तर जैसे धीमे बदलाव। इसके लिए fund पर COP सत्ताईस, यानी शर्म अल शेख़, दो हज़ार बाईस में सहमति बनी, और COP अट्ठाईस, यानी Dubai, दो हज़ार तेईस में इसे चालू किया गया।",
+     "पहली sub heading, idea। ये climate action का तीसरा स्तंभ है, mitigation और adaptation के साथ, और Paris Agreement का Article आठ इसे मान्यता देता है। इसमें non economic नुक़सान भी आते हैं, यानी विस्थापन, cultural heritage का नुक़सान, कमज़ोर होते सामाजिक रिश्ते और mental health पर असर। और ये common but differentiated responsibilities के सिद्धांत पर टिका है, यानी जिन्होंने समस्या पैदा की, वो सबसे ज़्यादा प्रभावितों की मदद करें।",
+     "दूसरी sub heading, Fund और उसके पहले क़दम। छब्बीस सदस्यों का Board, चौदह developing और बारह developed देशों से, Manila में बैठता है, और World Bank interim trustee है। इसका पहला package, तिरासी point छह million dollar का, Barbados Implementation Modalities के तहत, Jamaica, Somalia, Côte d'Ivoire, Vanuatu और Armenia को जाता है, और इसका लगभग सत्तर percent छोटे द्वीप देशों और least developed देशों के लिए है। Nepal को, अगस्त दो हज़ार छब्बीस की बाढ़ के बाद, अलग से बीस million dollar दिए गए।",
+     "तीसरी sub heading, ये कितना कर सकता है। इसके पहले call पर, एक सौ उन्नीस देशों से एक सौ छिहत्तर requests आईं, लगभग दो point आठ billion dollar की, यानी सत्तानवे percent से ज़्यादा माँग पूरी नहीं हुई। Pledges voluntary और छोटे हैं, और replenishment conference दो हज़ार अट्ठाईस में ही तय है। ताक़त ये है कि ये non economic नुक़सान को fund करता है, जहाँ दूसरे climate funds कम ही पहुँचते हैं। आगे का रास्ता है, grant आधारित और अनुमान लायक़ replenishment, local bodies के लिए आसान direct access, और Global South के लिए India जैसे देशों की मज़बूत आवाज़।",
+     "Conclusion में कहिए कि Fund ने दिखा दिया है कि ये idea काम कर सकता है, पर climate justice तभी आएगा, जब इसका पैसा नुक़सान के पैमाने के बराबर होगा।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands, यानी idea, design और कितना कर सकता है, आईं या नहीं, COP सत्ताईस, COP अट्ठाईस, Article आठ, तिरासी point छह million, एक सौ छिहत्तर requests और दो point आठ billion जैसा evidence है या नहीं, how far का साफ़ judgment ताक़त और सीमाओं के साथ है या नहीं, और आगे का रास्ता और छोटा conclusion है या नहीं।"
+   },
+   "src": {
+    "file": "23_December_2026",
+    "n": 7
+   }
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "sebi",
+   "case": false,
+   "q": "SEBI has revised the framework for initial public offerings by small and medium enterprises. Explain the key changes, and examine how they balance easier access to capital with investor protection.",
+   "decode": {
+    "directive": "Explain the changes, then examine the balance",
+    "demands": [
+     "1. The key changes",
+     "2. The balance between access to capital and investor protection"
+    ],
+    "limiters": "Indian economy – mobilisation of resources, capital markets; hidden demand – easier entry must not mean weaker safeguards",
+    "skeleton": "Intro: SME finance gap and SEBI's role → Body: (a) changes (b) the balance → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Small firms depend heavily on bank credit. SEBI, statutory under the SEBI Act, 1992, has revised its SME IPO framework to help them raise equity."
+    ],
+    [
+     "Key changes",
+     "• Market capitalisation, not paid-up capital, now decides the platform: up to ₹1,000 crore – the SME platform; ₹1,000–4,000 crore – a choice, subject to conditions; above ₹4,000 crore – the main board.\n• Eligibility: an average operating profit of ₹3 crore over three years, or at least 75% of the net offer to Qualified Institutional Buyers.\n• The minimum application falls from ₹2 lakh to ₹1 lakh, allottees rise from 200 to 500, and the trading lot is one share."
+    ],
+    [
+     "Access versus protection",
+     "• Access: more firms qualify, and long-term equity reduces their debt burden.\n• Protection: the profit test or the QIB route filters weak issuers, and more allottees improve price discovery.\n• Risk: smaller tickets draw small investors into risky stocks, so disclosure and surveillance must be strong."
+    ],
+    [
+     "Conclusion",
+     "Easier listing with firm safeguards can deepen capital markets and create jobs in the SME sector."
+    ]
+   ],
+   "check": [
+    "Both demands – changes and balance",
+    "Evidence: ₹1,000 and ₹4,000 crore, ₹3 crore, 75%, ₹2 lakh to ₹1 lakh, 200 to 500",
+    "Analysis of both access and risk",
+    "Concise conclusion"
+   ],
+   "word_count": 168,
+   "narr": {
+    "q": "सातवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. SEBI has revised the framework for initial public offerings by small and medium enterprises. Explain the key changes, and examine how they balance easier access to capital with investor protection.",
+    "decode": "इस question को decode करते हैं। Directive में दो हिस्से हैं, explain, यानी मुख्य बदलाव बताने हैं, और examine, यानी परखना है कि capital तक आसान पहुँच और investor protection में संतुलन कैसे बनता है। Hidden demand है कि आसान entry का मतलब कमज़ोर safeguards नहीं होना चाहिए।",
+    "a": [
+     "Introduction में कहिए कि छोटी firms बहुत हद तक bank credit पर निर्भर हैं। SEBI, जो SEBI Act, उन्नीस सौ बानवे के तहत statutory है, ने अपना SME IPO framework बदला है, ताकि वो equity से पैसा जुटा सकें।",
+     "पहली sub heading, मुख्य बदलाव। अब platform paid up capital नहीं, market capitalisation से तय होगा, एक हज़ार करोड़ रुपये तक SME platform, एक हज़ार से चार हज़ार करोड़ के बीच शर्तों के साथ choice, और चार हज़ार करोड़ से ऊपर main board। Eligibility, यानी तीन साल में औसतन तीन करोड़ रुपये का operating profit, या फिर net offer का कम से कम पचहत्तर percent Qualified Institutional Buyers को। Minimum application दो लाख से घटकर एक लाख रुपये, allottees की संख्या दो सौ से बढ़कर पाँच सौ, और trading lot एक share।",
+     "दूसरी sub heading, पहुँच बनाम सुरक्षा। पहुँच, यानी ज़्यादा firms qualify करेंगी, और लंबे समय की equity उनका कर्ज़ का बोझ घटाएगी। सुरक्षा, यानी profit test या QIB वाला रास्ता कमज़ोर issuers को छाँटता है, और ज़्यादा allottees से price discovery बेहतर होती है। जोखिम ये है कि छोटे tickets, छोटे investors को जोखिम वाले stocks में खींचते हैं, इसलिए disclosure और surveillance मज़बूत होने चाहिए।",
+     "Conclusion में कहिए कि मज़बूत safeguards के साथ आसान listing, capital markets को गहरा कर सकती है, और SME sector में रोज़गार पैदा कर सकती है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी बदलाव और संतुलन, आईं या नहीं, एक हज़ार और चार हज़ार करोड़, तीन करोड़, पचहत्तर percent, दो लाख से एक लाख, और दो सौ से पाँच सौ जैसा evidence है या नहीं, पहुँच और जोखिम दोनों का analysis है या नहीं, और conclusion छोटा और सटीक है या नहीं।"
+   },
+   "src": {
+    "file": "23_December_2026",
+    "n": 8
+   }
+  },
+  {
+   "n": 8,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "topic": "cyber",
+   "case": true,
+   "q": "You are the Chief Executive Officer of a State health agency whose platform holds the medical records of two crore citizens. A private vendor's misconfigured server exposed part of this data for three weeks; some records are already on sale online. The vendor, a firm close to senior officials, urges you to fix the fault quietly, warning that disclosure will invite penalties and delay a new contract. Your superior advises silence until a review meeting is over. The law requires such breaches to be reported to the authorities and the affected persons. Patients with sensitive conditions may face fraud or stigma if not warned in time. A junior engineer who found the breach fears being blamed.\n(a) Identify the ethical issues and the stakeholders.\n(b) Evaluate your options and suggest a course of action, with reasons.",
+   "decode": {
+    "directive": "Case study – (a) issues and stakeholders, (b) options and a reasoned course of action",
+    "demands": [
+     "(a) Ethical issues and stakeholders",
+     "(b) Options with merits and demerits, and the chosen course"
+    ],
+    "limiters": "Your role as Chief Executive Officer; data already exposed and on sale; pressure from a vendor and a superior; a legal duty to report",
+    "skeleton": "Dilemma → (a) issues + stakeholders → options → chosen course → long-term measures → values"
+   },
+   "answer": [
+    [
+     "The dilemma",
+     "Protecting the programme's image and powerful interests pulls one way; the duty to protect citizens whose health data has been exposed pulls the other."
+    ],
+    [
+     "(a) Ethical issues and stakeholders",
+     "• Duty of care and the right to privacy, part of Article 21, versus institutional reputation.\n• Transparency and obedience to law versus pressure from a superior and a well-connected vendor.\n• Accountability of the vendor, and fairness to the engineer who reported the fault.\n• Stakeholders: affected patients, citizens at large, the vendor, the security team and the engineer, senior officials, the State government and regulators."
+    ],
+    [
+     "Options",
+     "• Fix quietly and stay silent: avoids embarrassment, but breaks the law, leaves patients exposed to fraud and destroys trust if it leaks later.\n• Blame the vendor publicly at once: looks decisive, but may be unfair before facts are established and can cause panic.\n• Contain, report and inform in a planned way: uncomfortable, yet lawful and protective."
+    ],
+    [
+     "Course of action",
+     "• Seal the exposed server at once, preserve logs and order a forensic audit.\n• Report the incident to CERT-In and, under the Digital Personal Data Protection Act, 2023, to the Data Protection Board; brief the superior in writing.\n• Inform affected persons in plain language, with a helpline and advice against fraud.\n• After inquiry, invoke the contract's penalty clauses against the vendor; decide the pending contract on merit alone.\n• Protect and commend the engineer."
+    ],
+    [
+     "Long-term measures and values",
+     "• Regular security audits, encryption, data minimisation and breach drills; vendor contracts with clear liability.\n• Values: integrity, courage, transparency, accountability and empathy."
+    ]
+   ],
+   "check": [
+    "Both parts (a) and (b) answered",
+    "All stakeholders named",
+    "Options with merits and demerits",
+    "A lawful, humane and practical course of action with values"
+   ],
+   "word_count": 251,
+   "narr": {
+    "q": "आठवाँ question, GS paper चार से, case study, बीस marks का, दो सौ पचास words. You are the Chief Executive Officer of a State health agency whose platform holds the medical records of two crore citizens. A private vendor's misconfigured server exposed part of this data for three weeks; some records are already on sale online. The vendor, a firm close to senior officials, urges you to fix the fault quietly, warning that disclosure will invite penalties and delay a new contract. Your superior advises silence until a review meeting is over. The law requires such breaches to be reported to the authorities and the affected persons. Patients with sensitive conditions may face fraud or stigma if not warned in time. A junior engineer who found the breach fears being blamed.\n(a) Identify the ethical issues and the stakeholders.\n(b) Evaluate your options and suggest a course of action, with reasons.",
+    "decode": "इस case को decode करते हैं। ये case study है, यानी part a में ethical issues और stakeholders, और part b में options तौलकर, reasons के साथ course of action देना है। Limiters हैं, Chief Executive Officer के रूप में आपकी भूमिका, data का पहले ही बाहर आना और बिकना, vendor और superior का दबाव, और report करने का क़ानूनी कर्तव्य।",
+    "a": [
+     "पहले dilemma एक line में लिखिए। एक तरफ़ programme की छवि और ताक़तवर हितों को बचाने का खिंचाव है, दूसरी तरफ़ उन नागरिकों की रक्षा का कर्तव्य, जिनका health data बाहर आ गया है।",
+     "Part a में ethical issues लिखिए। Duty of care और privacy का अधिकार, जो Article इक्कीस का हिस्सा है, बनाम संस्था की reputation। Transparency और क़ानून का पालन, बनाम superior और पहुँच वाले vendor का दबाव। Vendor की जवाबदेही, और उस engineer के साथ निष्पक्षता, जिसने गड़बड़ी बताई। फिर stakeholders, यानी प्रभावित मरीज़, आम नागरिक, vendor, security team और engineer, senior अधिकारी, State government और regulators।",
+     "अब options। पहला, चुपचाप ठीक करके ख़ामोश रहना, शर्मिंदगी टलेगी, पर क़ानून टूटेगा, मरीज़ fraud के ख़तरे में रहेंगे, और बाद में बात खुली तो भरोसा ख़त्म हो जाएगा। दूसरा, तुरंत सबके सामने vendor पर दोष डालना, ये दृढ़ क़दम दिखेगा, पर तथ्य तय होने से पहले अनुचित हो सकता है, और घबराहट फैला सकता है। तीसरा, योजना के साथ रोकना, report करना और लोगों को बताना, असुविधाजनक है, पर lawful है, और लोगों की रक्षा करता है।",
+     "Course of action। खुले पड़े server को तुरंत seal कीजिए, logs सुरक्षित रखिए, और forensic audit का आदेश दीजिए। Incident की report CERT In को, और Digital Personal Data Protection Act, दो हज़ार तेईस के तहत, Data Protection Board को दीजिए, और superior को लिखित में जानकारी दीजिए। प्रभावित लोगों को सरल भाषा में बताइए, साथ में helpline, और fraud से बचने की सलाह दीजिए। जाँच के बाद, vendor पर contract की penalty clauses लगाइए, और pending contract का फ़ैसला सिर्फ़ merit पर कीजिए। और engineer को सुरक्षा और सराहना दीजिए।",
+     "आख़िर में long term measures और values। नियमित security audits, encryption, data minimisation और breach drills, और vendor contracts में साफ़ liability। Values हैं, integrity, courage, transparency, accountability और empathy।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Part a और part b दोनों आए या नहीं, सभी stakeholders के नाम हैं या नहीं, options के merits और demerits हैं या नहीं, और values के साथ lawful, humane और practical course of action है या नहीं।"
+   },
+   "src": {
+    "file": "24_December_2026",
+    "n": 10
+   }
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "topic": "coaching",
+   "case": true,
+   "q": "You are the District Collector of a city that has become a national coaching hub for entrance examinations. Within a month, two students have died by suicide, and a fire in a hostel that inspectors had flagged months earlier has injured several others. Local reports describe one of the deaths as a family matter. The coaching institutes are major employers and taxpayers, and their owners are close to influential local leaders. Some advertise guaranteed selection, many enrol children below sixteen, and students say classes and tests run late into the night. Parents demand that unsafe hostels be closed at once, while traders fear the city's economy will collapse. The institutes offer to regulate themselves if they are left alone. A senior official advises you to avoid any action that looks anti-business before the admission season begins.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate the options available to you and suggest the course of action you should take, with reasons.",
+   "decode": {
+    "directive": "Case study – (a) issues and stakeholders, (b) options and a reasoned course of action",
+    "demands": [
+     "(a) Ethical issues and stakeholders",
+     "(b) Options with merits and demerits, and the chosen course"
+    ],
+    "limiters": "Your role as District Collector; deaths and injuries already; economic and political pressure; the admission season",
+    "skeleton": "Dilemma → (a) issues + stakeholders → options → chosen course → long-term measures → values"
+   },
+   "answer": [
+    [
+     "The dilemma",
+     "The city's economy depends on coaching, but students' lives and safety cannot be traded for business or comfort with the powerful."
+    ],
+    [
+     "(a) Ethical issues and stakeholders",
+     "• Right to life and safety versus economic interest.\n• Duty of care towards minors, and honesty in place of misleading promises.\n• Integrity and courage versus pressure from influential people and seniors.\n• Accountability for an ignored inspection report, and truth about the deaths.\n• Stakeholders: students and parents, the families of those who died, institutes and their staff, hostel owners, traders, inspectors, local leaders and the wider public."
+    ],
+    [
+     "Options",
+     "• Accept self-regulation and wait for the season to pass: avoids conflict, but the ignored hostel warning shows it cannot be trusted alone, and more lives are at risk.\n• Close all institutes and hostels at once: shows resolve, but punishes compliant ones and hurts thousands of jobs.\n• Enforce the law firmly and fairly, case by case: harder, but lawful, proportionate and lasting."
+    ],
+    [
+     "Course of action",
+     "• Seal hostels found unsafe after a quick fire-safety audit, and move students to safe housing.\n• Enforce the Ministry of Education's 2024 guidelines – no enrolment below sixteen, reasonable class timings and no misleading claims; refer false advertisements to the consumer regulator.\n• Order a time-bound inquiry into the ignored inspection and fix responsibility.\n• Set up counselling, a helpline and regular checks on students' well-being with the institutes."
+    ],
+    [
+     "Long-term measures and values",
+     "• A district coaching cell with registration, safety standards and a public grievance channel; better remedial support in government schools.\n• Values: integrity, courage, empathy, impartiality and accountability."
+    ]
+   ],
+   "check": [
+    "Both parts (a) and (b) answered",
+    "All stakeholders named",
+    "Options with merits and demerits",
+    "A lawful, humane and practical course of action with values"
+   ],
+   "word_count": 253,
+   "narr": {
+    "q": "नौवाँ question, GS paper चार से, case study, बीस marks का, दो सौ पचास words. You are the District Collector of a city that has become a national coaching hub for entrance examinations. Within a month, two students have died by suicide, and a fire in a hostel that inspectors had flagged months earlier has injured several others. Local reports describe one of the deaths as a family matter. The coaching institutes are major employers and taxpayers, and their owners are close to influential local leaders. Some advertise guaranteed selection, many enrol children below sixteen, and students say classes and tests run late into the night. Parents demand that unsafe hostels be closed at once, while traders fear the city's economy will collapse. The institutes offer to regulate themselves if they are left alone. A senior official advises you to avoid any action that looks anti-business before the admission season begins.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate the options available to you and suggest the course of action you should take, with reasons.",
+    "decode": "इस case को decode करते हैं। ये case study है, यानी part a में ethical issues और stakeholders, और part b में options तौलकर reasons के साथ course of action देना है। Limiters हैं, District Collector के रूप में आपकी भूमिका, पहले ही हुई मौतें और चोटें, आर्थिक और political दबाव, और admission का season।",
+    "a": [
+     "पहले dilemma एक line में लिखिए। शहर की economy coaching पर टिकी है, पर students की ज़िंदगी और सुरक्षा को business या ताक़तवर लोगों की सहूलियत के लिए दाँव पर नहीं लगाया जा सकता।",
+     "Part a में ethical issues लिखिए। जीवन और सुरक्षा का अधिकार बनाम आर्थिक हित। नाबालिगों के प्रति duty of care, और गुमराह करने वाले वादों की जगह ईमानदारी। Integrity और courage बनाम प्रभावशाली लोगों और seniors का दबाव। और अनदेखी की गई inspection report के लिए जवाबदेही, और मौतों का सच। फिर stakeholders, यानी students और माता पिता, जिनके बच्चों की मौत हुई वो परिवार, institutes और उनके कर्मचारी, hostel मालिक, व्यापारी, inspectors, स्थानीय नेता और आम जनता।",
+     "अब options। पहला, self regulation मान लेना और season गुज़रने का इंतज़ार करना, टकराव टलेगा, पर hostel की अनदेखी हुई चेतावनी दिखाती है कि अकेले उस पर भरोसा नहीं किया जा सकता, और ज़्यादा ज़िंदगियाँ ख़तरे में पड़ेंगी। दूसरा, सारे institutes और hostels तुरंत बंद करना, दृढ़ता दिखेगी, पर नियम मानने वालों को भी सज़ा मिलेगी, और हज़ारों नौकरियों पर चोट होगी। तीसरा, क़ानून को सख़्ती से और निष्पक्ष तरीक़े से, case by case लागू करना, मुश्किल है, पर lawful, proportionate और टिकाऊ है।",
+     "Course of action। जल्दी fire safety audit करवाइए, जो hostels असुरक्षित निकलें उन्हें seal कीजिए, और students को सुरक्षित जगह पहुँचाइए। Ministry of Education की दो हज़ार चौबीस की guidelines लागू कीजिए, यानी सोलह साल से कम उम्र के बच्चों का दाख़िला नहीं, classes का उचित समय, और कोई गुमराह करने वाला दावा नहीं, और झूठे विज्ञापन consumer regulator को भेजिए। अनदेखी की गई inspection की समय सीमा वाली जाँच कराइए और ज़िम्मेदारी तय कीजिए। और institutes के साथ counselling, helpline और students की भलाई की नियमित जाँच की व्यवस्था कीजिए।",
+     "आख़िर में long term measures और values। एक district coaching cell, जिसमें registration, safety standards और जनता के लिए grievance channel हो, और सरकारी schools में बेहतर remedial support। Values हैं, integrity, courage, empathy, impartiality और accountability।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Part a और part b दोनों आए या नहीं, सभी stakeholders के नाम हैं या नहीं, options के merits और demerits हैं या नहीं, और values के साथ lawful, humane और practical course of action है या नहीं।"
+   },
+   "src": {
+    "file": "23_December_2026",
+    "n": 10
+   }
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "topic": "ethics_case",
+   "case": true,
+   "q": "You are the District Collector of a hilly, forested district. A private company has proposed a pumped storage project whose upper reservoir would submerge farmland and community forest of two tribal villages and cut across a known elephant corridor. To meet a national storage target, the State government wants it cleared within a month. Villagers fear losing their land and forest rights, while some young people want the promised jobs. Wildlife experts warn that blocking the corridor will push elephants into villages. A senior officer hints that delay could hurt your career, and local reporters say consent forms were signed without explanation.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate the options available to you and suggest the course of action you should take, with reasons.",
+   "decode": {
+    "directive": "Case study – (a) issues and stakeholders, (b) options and a reasoned course of action",
+    "demands": [
+     "(a) Ethical issues and stakeholders",
+     "(b) Options with merits and demerits, and the chosen course"
+    ],
+    "limiters": "Your role as District Collector; a one-month deadline; doubtful consent; career pressure",
+    "skeleton": "Dilemma → (a) issues + stakeholders → options → chosen course → long-term measures → values"
+   },
+   "answer": [
+    [
+     "The dilemma",
+     "Energy storage serves a national need, but rushing the project would override consent, forest rights and wildlife safety."
+    ],
+    [
+     "(a) Ethical issues and stakeholders",
+     "• Rule of law and free, informed consent versus speed demanded from above.\n• Integrity and courage versus career pressure.\n• Clean energy for the nation versus ecological loss and conflict locally.\n• Justice to tribal communities, and truth about the consent forms.\n• Stakeholders: villagers and their gram sabhas, young job seekers, the company, the State government, wildlife experts and the forest department, the elephants, energy users and future generations."
+    ],
+    [
+     "Options",
+     "• Clear it in a month as asked: pleases superiors, but breaks due process and invites court reversal and conflict.\n• Reject the project outright: protects the forest, but ignores national needs and is beyond my role.\n• Follow the law fully and explore alternatives: slower, but lawful, fair and lasting."
+    ],
+    [
+     "Course of action",
+     "• Inform the government in writing that the deadline cannot override legal steps.\n• Inquire into the consent forms; hold a fresh, well-explained public hearing and gram sabha consultation under the Forest Rights Act, 2006.\n• Seek a corridor and impact study with the forest department, and ask the company to examine a redesign or an existing reservoir.\n• If the project proceeds, ensure fair compensation, land for land where possible, local jobs and skill training."
+    ],
+    [
+     "Long-term measures and values",
+     "• Clear siting rules that keep projects out of elephant corridors; transparent project data.\n• Values: integrity, courage, empathy, impartiality and stewardship."
+    ]
+   ],
+   "check": [
+    "Both parts (a) and (b) answered",
+    "All stakeholders named",
+    "Options with merits and demerits",
+    "A lawful, humane and practical course of action with values"
+   ],
+   "word_count": 239,
+   "narr": {
+    "q": "दसवाँ question, GS paper चार से, case study, बीस marks का, दो सौ पचास words. You are the District Collector of a hilly, forested district. A private company has proposed a pumped storage project whose upper reservoir would submerge farmland and community forest of two tribal villages and cut across a known elephant corridor. To meet a national storage target, the State government wants it cleared within a month. Villagers fear losing their land and forest rights, while some young people want the promised jobs. Wildlife experts warn that blocking the corridor will push elephants into villages. A senior officer hints that delay could hurt your career, and local reporters say consent forms were signed without explanation.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate the options available to you and suggest the course of action you should take, with reasons.",
+    "decode": "इस case को decode करते हैं। ये case study है, यानी part a में ethical issues और stakeholders, और part b में options तौलकर reasons के साथ course of action देना है। Limiters हैं, District Collector के रूप में आपकी भूमिका, एक महीने की deadline, संदिग्ध consent और career का दबाव।",
+    "a": [
+     "पहले dilemma एक line में लिखिए। Energy storage एक राष्ट्रीय ज़रूरत है, लेकिन project को जल्दबाज़ी में आगे बढ़ाना consent, forest rights और wildlife की सुरक्षा को कुचल देगा।",
+     "Part a में ethical issues लिखिए। Rule of law और आज़ाद, informed consent बनाम ऊपर से माँगी गई रफ़्तार। Integrity और courage बनाम career का दबाव। देश के लिए clean energy बनाम स्थानीय स्तर पर ecological नुक़सान और टकराव। आदिवासी समुदायों के साथ justice, और consent forms का सच। फिर stakeholders, यानी गाँव वाले और उनकी gram sabhas, नौकरी चाहने वाले युवा, company, State government, wildlife experts और forest department, हाथी, बिजली इस्तेमाल करने वाले लोग और आने वाली पीढ़ियाँ।",
+     "अब options। पहला, जैसा कहा गया, एक महीने में मंज़ूरी, ऊपर के अधिकारी ख़ुश होंगे, लेकिन due process टूटेगा, और court में फ़ैसला पलटने और टकराव का ख़तरा है। दूसरा, project को सीधे ख़ारिज करना, जंगल बचेगा, लेकिन राष्ट्रीय ज़रूरत अनदेखी होगी, और ये मेरी भूमिका से बाहर है। तीसरा, क़ानून का पूरा पालन और विकल्पों की तलाश, धीमा है, लेकिन lawful, fair और टिकाऊ है।",
+     "Course of action। सरकार को लिखित में बताइए कि deadline क़ानूनी क़दमों से ऊपर नहीं हो सकती। Consent forms की जाँच कराइए, और Forest Rights Act, दो हज़ार छह के तहत, अच्छी तरह समझाकर, नई public hearing और gram sabha consultation कीजिए। Forest department के साथ corridor और impact study कराइए, और company से redesign या किसी मौजूदा reservoir का विकल्प परखने को कहिए। अगर project आगे बढ़े, तो fair compensation, जहाँ हो सके ज़मीन के बदले ज़मीन, स्थानीय नौकरियाँ और skill training पक्की कीजिए।",
+     "आख़िर में long term measures और values। ऐसे साफ़ siting नियम, जो projects को हाथियों के corridors से बाहर रखें, और projects का पारदर्शी data। Values हैं, integrity, courage, empathy, impartiality और stewardship।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Part a और part b दोनों आए या नहीं, सभी stakeholders के नाम हैं या नहीं, options के merits और demerits हैं या नहीं, और values के साथ lawful, humane और practical course of action है या नहीं।"
+   },
+   "src": {
+    "file": "22_December_2026",
+    "n": 10
+   }
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "Parliament increasingly lays down the broad policy in a law and leaves the details to rules framed by the executive. Examine the concerns that such delegated legislation raises, and suggest safeguards.",
+   "case": false,
+   "topic": "corplaw"
+  },
+  {
+   "n": 2,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "The collegium system of appointing judges finds no mention in the Constitution. Discuss how it evolved, and examine the concerns about its functioning.",
+   "case": false,
+   "topic": "judges"
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "Some fundamental rights belong only to citizens, while others protect every person. In this light, examine the limits within which the State may regulate the activities of foreign nationals and Overseas Citizens of India.",
+   "case": false,
+   "topic": "immigration"
+  },
+  {
+   "n": 4,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "The Scheme to Promote Manufacturing of Electric Passenger Cars in India drew no applications, while the Production Linked Incentive scheme for automobiles attracted large investments. Analyse the reasons for this contrast, and suggest measures to make India a hub for making electric vehicles.",
+   "case": false,
+   "topic": "spmepci"
+  },
+  {
+   "n": 5,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "Olive Ridley turtles nest in very large numbers on the Odisha coast, yet the species remains vulnerable. Examine the threats it faces, and evaluate the measures taken for its conservation.",
+   "case": false,
+   "topic": "olive"
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "Explain the idea of 'loss and damage' in international climate negotiations. Examine how far the Fund for Responding to Loss and Damage can deliver climate justice to vulnerable countries.",
+   "case": false,
+   "topic": "frld"
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "SEBI has revised the framework for initial public offerings by small and medium enterprises. Explain the key changes, and examine how they balance easier access to capital with investor protection.",
+   "case": false,
+   "topic": "sebi"
+  },
+  {
+   "n": 8,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "q": "You are the Chief Executive Officer of a State health agency whose platform holds the medical records of two crore citizens. A private vendor's misconfigured server exposed part of this data for three weeks; some records are already on sale online. The vendor, a firm close to senior officials, urges you to fix the fault quietly, warning that disclosure will invite penalties and delay a new contract. Your superior advises silence until a review meeting is over. The law requires such breaches to be reported to the authorities and the affected persons. Patients with sensitive conditions may face fraud or stigma if not warned in time. A junior engineer who found the breach fears being blamed.\n(a) Identify the ethical issues and the stakeholders.\n(b) Evaluate your options and suggest a course of action, with reasons.",
+   "case": true,
+   "topic": "cyber"
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "q": "You are the District Collector of a city that has become a national coaching hub for entrance examinations. Within a month, two students have died by suicide, and a fire in a hostel that inspectors had flagged months earlier has injured several others. Local reports describe one of the deaths as a family matter. The coaching institutes are major employers and taxpayers, and their owners are close to influential local leaders. Some advertise guaranteed selection, many enrol children below sixteen, and students say classes and tests run late into the night. Parents demand that unsafe hostels be closed at once, while traders fear the city's economy will collapse. The institutes offer to regulate themselves if they are left alone. A senior official advises you to avoid any action that looks anti-business before the admission season begins.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate the options available to you and suggest the course of action you should take, with reasons.",
+   "case": true,
+   "topic": "coaching"
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "q": "You are the District Collector of a hilly, forested district. A private company has proposed a pumped storage project whose upper reservoir would submerge farmland and community forest of two tribal villages and cut across a known elephant corridor. To meet a national storage target, the State government wants it cleared within a month. Villagers fear losing their land and forest rights, while some young people want the promised jobs. Wildlife experts warn that blocking the corridor will push elephants into villages. A senior officer hints that delay could hurt your career, and local reporters say consent forms were signed without explanation.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate the options available to you and suggest the course of action you should take, with reasons.",
+   "case": true,
+   "topic": "ethics_case"
+  }
+ ],
+ "vote": {
+  "am": "Which question should we decode on YouTube tonight? Comment 1, 2, 3, 4 or 5 👇",
+  "pm": "Which one should we decode tonight at 8:15 PM? Vote 6, 7, 8, 9 or 10 in the comments 👇"
+ },
+ "slots": [
+  9,
+  15
+ ],
+ "src_editions": [
+  "21_December_2026",
+  "22_December_2026",
+  "23_December_2026",
+  "24_December_2026",
+  "26_December_2026"
+ ]
+}
