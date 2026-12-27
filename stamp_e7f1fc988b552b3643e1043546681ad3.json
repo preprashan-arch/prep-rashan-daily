@@ -1,0 +1,13 @@
+{
+ "result": "FAIL",
+ "md5": "e7f1fc988b552b3643e1043546681ad3",
+ "why": [
+  "A6 span 1 starts inside the sound (789.20s) – no pause there"
+ ],
+ "checked": "2026-12-27T17:19+05:30",
+ "checker": "simple",
+ "ids": [
+  "wk2812-yo-8q"
+ ],
+ "name": "wk2812-in-8q_yt_B1.mp4"
+}
