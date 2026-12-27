@@ -1,0 +1,15 @@
+{
+ "result": "PASS",
+ "md5": "99101ce3c9eba95c58ec987cfd2ea2f0",
+ "why": [],
+ "checked": "2026-12-27T05:40+05:30",
+ "reviewed": "Listened 04:40-04:45 IST. Line 2225.1s: the voice reads the whole line – the machine's large model (word times of piece 40) and Step 4's hearing both heard '2088 .57 km, yarni roads added in 5 years' at 2225.5-2229.2. Line 2241.1s: same two hearings heard '2088 .57 km of roads in 5 years' at 2241.4-",
+ "fails_before": [
+  "T0 MISSING voice 2225.1s: \"दो हज़ार अट्ठासी point पाँच सात kilometre, यानी roads added in पाँच ye\" (heard 33%)",
+  "T0 MISSING voice 2241.1s: \"दो हज़ार अट्ठासी point पाँच सात kilometre of roads in पाँच years;\" (heard 27%)"
+ ],
+ "ids": [
+  "d1-yo-064"
+ ],
+ "name": "/mnt/user-data/outputs/Daily_Current_Affairs_-_Rashan_26_December_2026_PPT Video_Complete.mp4"
+}
