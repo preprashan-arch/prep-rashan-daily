@@ -171,14 +171,16 @@
    "lang": "hi"
   },
   "pa2712-yo-2a": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-27T05:55+05:30",
    "id": "sQTmVhlnkw0",
    "url": "https://youtu.be/sQTmVhlnkw0",
    "uploaded": "2026-12-27T05:55+05:30",
    "scheduled": "2026-12-27T09:02:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "pa2712-yo-2c": {
    "status": "processing",
@@ -202,14 +204,16 @@
    "lang": "hi"
   },
   "pa2712-yo-3a": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-27T05:55+05:30",
    "id": "Vsz5IgUge3c",
    "url": "https://youtu.be/Vsz5IgUge3c",
    "uploaded": "2026-12-27T05:55+05:30",
    "scheduled": "2026-12-27T11:03:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "pa2712-yo-3c": {
    "status": "processing",
@@ -233,14 +237,16 @@
    "lang": "hi"
   },
   "pa2712-yo-4a": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-27T05:55+05:30",
    "id": "ijR8D6Lt3V0",
    "url": "https://youtu.be/ijR8D6Lt3V0",
    "uploaded": "2026-12-27T05:55+05:30",
    "scheduled": "2026-12-27T13:05:00+05:30",
-   "lang": "hi"
+   "lang": "hi",
+   "processing": "succeeded",
+   "error": null
   },
   "pa2712-yo-4c": {
    "status": "processing",
