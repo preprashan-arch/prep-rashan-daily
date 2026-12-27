@@ -801,6 +801,27 @@
    "reply_to": 3280,
    "tries": 0,
    "time": "2026-12-27T10:08+05:30"
+  },
+  "pa2712-te-3a": {
+   "status": "done",
+   "id": 3300,
+   "url": "https://t.me/Prep_Rashan/3300",
+   "tries": 0,
+   "time": "2026-12-27T11:05+05:30"
+  },
+  "pa2712-in-3a": {
+   "status": "done",
+   "id": "18409202698206922",
+   "url": "https://www.instagram.com/reel/DhcL6TzSxZQ/",
+   "tries": 0,
+   "time": "2026-12-27T11:05+05:30"
+  },
+  "pa2712-fa-3a": {
+   "status": "done",
+   "id": "1233783342645548",
+   "url": "https://www.facebook.com/reel/1233783342645548/",
+   "tries": 0,
+   "time": "2026-12-27T11:05+05:30"
   }
  },
  "links": {
