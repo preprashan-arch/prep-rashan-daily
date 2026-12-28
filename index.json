@@ -4485,6 +4485,24 @@
    "uploaded_at": "2026-12-28T16:36+00:00",
    "members": "members/Prep-Rashan_Posting_Pack_28_December_2026_Part-1.zip.json",
    "n_members": 89
+  },
+  {
+   "date": "2026-12-28",
+   "name": "Prep-Rashan_Posting_Pack_28_December_2026_Part-2.zip",
+   "size": 407770059,
+   "md5": "c2c4a84ff6a02ccc5f9ee6ab3d6fee21",
+   "parts": [
+    "2026-12-28/Prep-Rashan_Posting_Pack_28_December_2026_Part-2.zip.part00",
+    "2026-12-28/Prep-Rashan_Posting_Pack_28_December_2026_Part-2.zip.part01",
+    "2026-12-28/Prep-Rashan_Posting_Pack_28_December_2026_Part-2.zip.part02",
+    "2026-12-28/Prep-Rashan_Posting_Pack_28_December_2026_Part-2.zip.part03",
+    "2026-12-28/Prep-Rashan_Posting_Pack_28_December_2026_Part-2.zip.part04"
+   ],
+   "status": "uploaded",
+   "source": "/tmp/claude-0/s/604739705336/scratchpad/endday28/Prep-Rashan_Posting_Pack_28_December_2026_Part-2.zip",
+   "uploaded_at": "2026-12-28T16:37+00:00",
+   "members": "members/Prep-Rashan_Posting_Pack_28_December_2026_Part-2.zip.json",
+   "n_members": 48
   }
  ]
 }
