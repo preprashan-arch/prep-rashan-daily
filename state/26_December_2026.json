@@ -2535,6 +2535,23 @@
    "time": "2026-12-28T14:11+05:30",
    "boost": "done",
    "yt_in_comment": false
+  },
+  "wk2812-mains-pm-te": {
+   "status": "done",
+   "id": 3473,
+   "url": "https://t.me/Prep_Rashan/3473",
+   "poll": 3472,
+   "poll_first": true,
+   "tries": 0,
+   "time": "2026-12-28T15:04+05:30"
+  },
+  "wk2812-mains-pm-fa": {
+   "status": "done",
+   "id": "1465479556641770_122120277009531280",
+   "photo_id": "122120276985531280",
+   "url": "https://www.facebook.com/122107782309531280/posts/122120277009531280",
+   "tries": 0,
+   "time": "2026-12-28T15:04+05:30"
   }
  },
  "links": {
