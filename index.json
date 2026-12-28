@@ -4693,8 +4693,8 @@
   {
    "date": "weekly-2026-12-26",
    "name": "Prep-Rashan_Day_weekly-2026-12-26.zip",
-   "size": 796917760,
-   "md5": null,
+   "size": 1050999652,
+   "md5": "83ebb85971a71418dc5fa188572831ab",
    "parts": [
     "weekly-2026-12-26/Prep-Rashan_Day_weekly-2026-12-26.zip.part00",
     "weekly-2026-12-26/Prep-Rashan_Day_weekly-2026-12-26.zip.part01",
@@ -4703,11 +4703,16 @@
     "weekly-2026-12-26/Prep-Rashan_Day_weekly-2026-12-26.zip.part04",
     "weekly-2026-12-26/Prep-Rashan_Day_weekly-2026-12-26.zip.part05",
     "weekly-2026-12-26/Prep-Rashan_Day_weekly-2026-12-26.zip.part06",
-    "weekly-2026-12-26/Prep-Rashan_Day_weekly-2026-12-26.zip.part07"
+    "weekly-2026-12-26/Prep-Rashan_Day_weekly-2026-12-26.zip.part07",
+    "weekly-2026-12-26/Prep-Rashan_Day_weekly-2026-12-26.zip.part08",
+    "weekly-2026-12-26/Prep-Rashan_Day_weekly-2026-12-26.zip.part09",
+    "weekly-2026-12-26/Prep-Rashan_Day_weekly-2026-12-26.zip.part10"
    ],
-   "status": "uploading",
+   "status": "uploaded",
    "source": "/home/claude/compilations/weekly/2026-12-26",
-   "uploaded_at": "2026-12-28T18:30+00:00"
+   "uploaded_at": "2026-12-28T18:30+00:00",
+   "members": "members/Prep-Rashan_Day_weekly-2026-12-26.zip.json",
+   "n_members": 228
   }
  ]
 }
