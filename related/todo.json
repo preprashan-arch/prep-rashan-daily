@@ -1,43 +1,6 @@
 {
- "updated": "2026-12-28T18:06:00+05:30",
- "count": 6,
- "items": [
-  {
-   "short": "AqqJiRuRzSo",
-   "ppt": "ANWWXz4n7cA",
-   "edition_date": "21 December 2026",
-   "ready_from": "2026-01-01T00:00:00+05:30"
-  },
-  {
-   "short": "GLsVI_7vLFw",
-   "ppt": "ANWWXz4n7cA",
-   "edition_date": "21 December 2026",
-   "ready_from": "2026-01-01T00:00:00+05:30"
-  },
-  {
-   "short": "Vuz_8ZrePHk",
-   "ppt": "FIgTO57r9Yc",
-   "edition_date": "22 December 2026",
-   "ready_from": "2026-01-01T00:00:00+05:30"
-  },
-  {
-   "short": "CUQGGUN77Pg",
-   "ppt": "FIgTO57r9Yc",
-   "edition_date": "22 December 2026",
-   "ready_from": "2026-01-01T00:00:00+05:30"
-  },
-  {
-   "short": "sGn9U4Q_8PQ",
-   "ppt": "FIgTO57r9Yc",
-   "edition_date": "22 December 2026",
-   "ready_from": "2026-01-01T00:00:00+05:30"
-  },
-  {
-   "short": "Vl4EBoBRQCE",
-   "ppt": "FIgTO57r9Yc",
-   "edition_date": "22 December 2026",
-   "ready_from": "2026-01-01T00:00:00+05:30"
-  }
- ],
+ "updated": "2026-12-28T22:02:00+05:30",
+ "count": 0,
+ "items": [],
  "script_sha256": "26a4e5b3c24cbb1219a9df6b3b63bed34c25176e726783046f4134a5565ad168"
 }
