@@ -2792,7 +2792,7 @@
   },
   "mains-premiere-28 December 2026": {
    "platform": "youtube",
-   "status": "processing",
+   "status": "done",
    "id": "tb9NscYX4A0",
    "url": "https://youtu.be/tb9NscYX4A0",
    "publish_at": "2026-12-28T20:15:00+05:30",
@@ -2807,7 +2807,9 @@
    "time": "2026-12-28T18:14+05:30",
    "premiere": "set",
    "premiere_set_at": "2026-12-28T18:27+05:30",
-   "premiere_by": "Storage & PC (Claude in Chrome)"
+   "premiere_by": "Storage & PC (Claude in Chrome)",
+   "processing": "succeeded",
+   "error": null
   },
   "mains-live-te-28 December 2026": {
    "platform": "telegram",
