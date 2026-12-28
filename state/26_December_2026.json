@@ -2122,6 +2122,44 @@
    "tries": 0,
    "time": "2026-12-28T07:42+05:30",
    "boost": "done"
+  },
+  "wk2812-te-2q1": {
+   "status": "done",
+   "id": 3366,
+   "url": "https://t.me/Prep_Rashan/3366",
+   "poll": 3367,
+   "tries": 0,
+   "time": "2026-12-28T08:03+05:30"
+  },
+  "wk2812-te-2q2": {
+   "status": "done",
+   "id": 3368,
+   "url": "https://t.me/Prep_Rashan/3368",
+   "poll": 3369,
+   "tries": 0,
+   "time": "2026-12-28T08:04+05:30"
+  },
+  "wk2812-te-2q3": {
+   "status": "done",
+   "id": 3370,
+   "url": "https://t.me/Prep_Rashan/3370",
+   "poll": 3371,
+   "tries": 0,
+   "time": "2026-12-28T08:04+05:30"
+  },
+  "wk2812-08-fs": {
+   "status": "done",
+   "id": "2731008434003080",
+   "url": null,
+   "tries": 0,
+   "time": "2026-12-28T08:04+05:30"
+  },
+  "wk2812-08-is": {
+   "status": "done",
+   "id": "18127006655318892",
+   "url": "https://www.instagram.com/stories/prep_rashan/4061807180807356409",
+   "tries": 0,
+   "time": "2026-12-28T08:04+05:30"
   }
  },
  "links": {
