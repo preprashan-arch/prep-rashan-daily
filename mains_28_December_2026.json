@@ -1,0 +1,665 @@
+{
+ "edition": "28 December 2026",
+ "file": "28_December_2026",
+ "date": "29 December 2026",
+ "vote": {
+  "am": "All 10 questions decoded tonight at 8:15 PM on our YouTube – sample answers PDF on Telegram",
+  "pm": "All 10 questions decoded tonight at 8:15 PM on our YouTube – sample answers PDF on Telegram"
+ },
+ "items": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "topic": "chad",
+   "case": false,
+   "q": "Inland lakes in the world's dry regions are shrinking. Discuss the physical and human causes with suitable examples, and bring out the consequences for the people who depend on them.",
+   "decode": {
+    "directive": "Discuss the causes, then bring out the consequences",
+    "demands": [
+     "1. Physical causes",
+     "2. Human causes",
+     "3. Consequences for dependent people"
+    ],
+    "limiters": "Inland lakes; dry regions; suitable examples; hidden demand – climate and human use act together",
+    "skeleton": "Intro: closed basin, inflow against evaporation → Body: (a) physical causes (b) human causes (c) consequences → Conclusion: basin-wide management"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "An inland or endorheic lake lies in a closed basin with no outlet to the sea, so its level depends on the balance between river inflow and evaporation. Lake Chad in the Sahel, the Aral Sea in Central Asia and Lake Urmia in Iran show how quickly this balance can fail."
+    ],
+    [
+     "Physical causes",
+     "• Rainfall in semi-arid belts such as the Sahel varies sharply; long droughts in the 1970s and 1980s cut the inflow to Lake Chad.\n• High temperatures and shallow basins mean heavy evaporation, so a small fall in level exposes a large area.\n• Global warming raises evaporation and makes rainfall more erratic."
+    ],
+    [
+     "Human causes",
+     "• Feeder rivers are diverted for irrigation: the Amu Darya and Syr Darya for cotton in the Aral basin, and the Chari and Logone rivers for Lake Chad.\n• Dams, rising population and groundwater pumping have added pressure, as at Urmia.\n• Cooperation among basin states stays weak, although the Lake Chad Basin Commission has existed since 1964."
+    ],
+    [
+     "Consequences",
+     "• Fishing, farming and pasture shrink; farmers and herders compete for the remaining land and water.\n• Distress migration and unemployment rise, which armed groups exploit in the Lake Chad Basin.\n• Exposed lake beds release salt and dust storms that harm health and crops, as around the Aral Sea.\n• Wetlands and the habitat of migratory birds are lost."
+    ],
+    [
+     "Conclusion",
+     "Inland lakes are sensitive indicators of water stress. Basin-wide water sharing, efficient irrigation and climate adaptation, in line with SDG 6, can stabilise them."
+    ]
+   ],
+   "check": [
+    "All three parts – physical causes, human causes, consequences",
+    "Examples placed correctly: Lake Chad, Aral Sea, Lake Urmia",
+    "Analysis – how a shallow closed basin magnifies a small loss of inflow",
+    "Consequences tied to livelihoods and security, with a practical conclusion"
+   ],
+   "word_count": 243,
+   "narr": {
+    "q": "पहला question, GS paper एक से, पंद्रह marks का, दो सौ पचास words. Inland lakes in the world's dry regions are shrinking. Discuss the physical and human causes with suitable examples, and bring out the consequences for the people who depend on them.",
+    "decode": "इस question को decode करते हैं। Directives हैं discuss और bring out, यानी causes पर चर्चा करनी है, और consequences साफ़ दिखाने हैं। तीन demands हैं, physical causes, human causes, और लोगों पर असर। Limiter है dry regions, और examples ज़रूरी हैं। Hidden demand है कि climate और इंसानी इस्तेमाल, दोनों मिलकर झील को सुखाते हैं।",
+    "a": [
+     "Introduction में कहिए कि inland यानी endorheic lake, एक बंद basin में होती है, जिसका समुद्र तक कोई outlet नहीं होता, इसलिए उसका level, नदियों के inflow और evaporation के balance पर टिका रहता है। साहेल की Lake Chad, Central Asia का Aral Sea, और ईरान की Lake Urmia दिखाती हैं कि ये balance कितनी जल्दी बिगड़ सकता है।",
+     "पहली sub heading, physical causes। साहेल जैसी semi arid पट्टी में बारिश बहुत बदलती रहती है, और उन्नीस सौ सत्तर और अस्सी के दशक के लंबे सूखे ने Lake Chad का inflow घटा दिया। झीलें उथली हैं और गर्मी ज़्यादा, इसलिए evaporation बहुत होता है, और level थोड़ा गिरते ही बड़ा इलाक़ा सूख जाता है। Global warming इस evaporation को और बढ़ाती है, और बारिश को अनिश्चित बनाती है।",
+     "दूसरी sub heading, human causes। झील को भरने वाली नदियों का पानी irrigation के लिए मोड़ा गया, जैसे Aral basin में कपास के लिए अमू दरिया और सिर दरिया, और Lake Chad के लिए शारी और लोगोन नदियाँ। Dams, बढ़ती आबादी और groundwater pumping ने दबाव बढ़ाया, जैसे Urmia में। और basin के देशों में cooperation कमज़ोर रहा, जबकि Lake Chad Basin Commission उन्नीस सौ चौंसठ से मौजूद है।",
+     "तीसरी sub heading, consequences। मछली पकड़ना, खेती और चरागाह घटते हैं, और किसान और चरवाहे, बची हुई ज़मीन और पानी के लिए टकराते हैं। मजबूरी का migration और बेरोज़गारी बढ़ती है, जिसका फ़ायदा Lake Chad Basin में armed groups उठाते हैं। सूखे lake bed से नमक और धूल की आँधियाँ उठती हैं, जो सेहत और फ़सलों को नुक़सान पहुँचाती हैं, जैसा Aral Sea के आसपास हुआ। और wetlands और migratory birds का habitat भी ख़त्म होता है।",
+     "Conclusion में लिखिए कि inland lakes, water stress के संवेदनशील indicators हैं। पूरे basin में पानी का बँटवारा, efficient irrigation और climate adaptation, SDG छह के अनुरूप, इन्हें स्थिर कर सकते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Physical और human, दोनों causes आए या नहीं, Lake Chad और Aral Sea जैसे examples सही जगह हैं या नहीं, consequences लोगों की रोज़ी और सुरक्षा से जुड़े हैं या नहीं, और conclusion में practical way forward है या नहीं।"
+   }
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "topic": "balpuraskar",
+   "case": false,
+   "q": "Trace the evolution of the Sikh movement from the teachings of Guru Nanak to the creation of the Khalsa in 1699, and bring out its significance for the society of the time.",
+   "decode": {
+    "directive": "Trace the evolution, then bring out the significance",
+    "demands": [
+     "1. Evolution from Guru Nanak to the Khalsa, in order of time",
+     "2. Significance for the society of the time"
+    ],
+    "limiters": "Sikh movement; up to 1699; society of the time; hidden demand – the reasons for change, not only the events",
+    "skeleton": "Intro: Guru Nanak's teaching → Body: (a) four stages of evolution (b) significance → Conclusion: reform movement to disciplined community"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Sikhism began with Guru Nanak (1469–1539) as a devotional path stressing one God, honest labour and equality, and rejecting caste."
+    ],
+    [
+     "Evolution",
+     "• Institutions: sangat (congregation) and langar (common kitchen) built a casteless community; Guru Angad promoted the Gurmukhi script.\n• Organisation: Guru Ram Das founded Amritsar, and Guru Arjan compiled the Adi Granth in 1604.\n• Self-defence: after Guru Arjan's martyrdom in 1606, Guru Hargobind adopted miri and piri, temporal and spiritual authority, and built the Akal Takht.\n• Khalsa: after Guru Tegh Bahadur's martyrdom in 1675, Guru Gobind Singh created the Khalsa at Anandpur Sahib in 1699, with a common code and identity."
+    ],
+    [
+     "Significance",
+     "• It joined devotion with courage, and gave peasants and artisans dignity and identity.\n• The sacrifice of the Guru's young sons, remembered on Veer Bal Diwas, became a lasting symbol of conviction."
+    ],
+    [
+     "Conclusion",
+     "A reform movement became a disciplined community that shaped Punjab's later history."
+    ]
+   ],
+   "check": [
+    "Correct order of time – Guru Nanak to the Khalsa, with years",
+    "Reasons for each change, not a list of events",
+    "Significance tied to society – equality, dignity, courage",
+    "Neutral, respectful language"
+   ],
+   "word_count": 147,
+   "narr": {
+    "q": "दूसरा question, GS paper एक से, दस marks का, एक सौ पचास words. Trace the evolution of the Sikh movement from the teachings of Guru Nanak to the creation of the Khalsa in 1699, and bring out its significance for the society of the time.",
+    "decode": "इस question को decode करते हैं। Directives हैं trace और bring out, यानी समय के क्रम में बदलाव दिखाना है, और फिर उसका महत्व। दो demands हैं, गुरु नानक से ख़ालसा तक का evolution, और उस समय के समाज के लिए significance।",
+    "a": [
+     "Introduction में कहिए कि सिख धर्म, गुरु नानक के साथ एक devotional path के रूप में शुरू हुआ, जिसमें एक ईश्वर, ईमानदार मेहनत और बराबरी पर ज़ोर था, और जाति का विरोध।",
+     "पहली sub heading, evolution, चार चरणों में। पहला, institutions, यानी संगत और लंगर ने बिना जाति का समुदाय बनाया, और गुरु अंगद ने गुरमुखी लिपि को बढ़ावा दिया। दूसरा, organisation, यानी गुरु राम दास ने अमृतसर बसाया, और गुरु अर्जन ने सोलह सौ चार में आदि ग्रंथ का संकलन किया। तीसरा, self defence की ओर मोड़, यानी सोलह सौ छह में गुरु अर्जन की शहादत के बाद, गुरु हरगोबिंद ने मीरी और पीरी, यानी temporal और spiritual authority अपनाई, और अकाल तख़्त बनवाया। चौथा, सोलह सौ पचहत्तर में गुरु तेग़ बहादुर की शहादत के बाद, गुरु गोबिंद सिंह ने सोलह सौ निन्यानवे में, आनंदपुर साहिब में ख़ालसा बनाया।",
+     "दूसरी sub heading, significance। इसने भक्ति को साहस से जोड़ा, और किसानों और कारीगरों को सम्मान और साझा पहचान दी। गुरु के छोटे साहिबज़ादों का बलिदान, जिसे वीर बाल दिवस पर याद किया जाता है, conviction का स्थायी प्रतीक बना।",
+     "Conclusion में लिखिए कि एक reform movement, इस तरह एक अनुशासित समुदाय बना, जिसने पंजाब के आगे के इतिहास को दिशा दी।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। क्रम सही है या नहीं, यानी गुरु नानक से ख़ालसा तक, years सही हैं या नहीं, बदलाव के कारण लिखे हैं या नहीं, और significance समाज से जुड़ा है या नहीं।"
+   }
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "reservation",
+   "case": false,
+   "q": "\"Backwardness has to be demonstrated, not presumed.\" In the light of this statement, examine how the courts have shaped the evidence required for reservation under Articles 15(4) and 16(4), and discuss its implications for the identification of backward classes.",
+   "decode": {
+    "directive": "Examine the judicial requirement of evidence, then discuss its implications",
+    "demands": [
+     "1. How the courts shaped the evidence requirement",
+     "2. Implications for identifying backward classes"
+    ],
+    "limiters": "Articles 15(4) and 16(4); evidence; identification; hidden demand – evidence protects reservation, it does not weaken it",
+    "skeleton": "Intro: the two Articles and substantive equality → Body: (a) the courts on evidence (b) implications → Conclusion: evidence makes affirmative action durable"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Articles 15(4) and 16(4) permit special provisions for socially and educationally backward classes, and for backward classes inadequately represented in State services. They express substantive equality, which treats unequally placed groups differently so that opportunity becomes real."
+    ],
+    [
+     "How the courts shaped the evidence requirement",
+     "• Indra Sawhney (1992): caste may be a starting point, but backwardness must be identified on objective criteria; the creamy layer is excluded and a 50% ceiling ordinarily applies.\n• M. Nagaraj (2006): quantifiable data is needed before reservation in promotions.\n• Davinder Singh (2024): sub-classification within the Scheduled Castes is permitted on empirical evidence.\n• In 2026, the Madras High Court set aside backward-class reservation in State employment for certain communities, as adequate evidence of social backwardness and of inadequate representation was absent."
+    ],
+    [
+     "Implications for identification",
+     "• Updated data: States need fresh socio-economic surveys; the caste enumeration proposed in Census 2027 can provide a base.\n• Institutions: backward classes commissions, including the national body under Article 338B, should review the lists periodically.\n• Neutral test: continuing social disadvantage should be judged on evidence; neither religious identity nor conversion alone should decide inclusion or exclusion.\n• Equity within groups: sub-categorisation can carry benefits to the most deprived.\n• Transparency: published data helps a policy survive judicial review."
+    ],
+    [
+     "Conclusion",
+     "Evidence makes affirmative action fair, credible and constitutionally durable. It serves both equality of opportunity under Article 16(1) and the social justice promised by Article 46."
+    ]
+   ],
+   "check": [
+    "Both parts – the courts on evidence, and the implications",
+    "Cases with years: Indra Sawhney 1992, M. Nagaraj 2006, Davinder Singh 2024",
+    "Articles correct: 15(4), 16(4), 16(1), 46, 338B",
+    "Neutral language – no comment on any community or faith",
+    "Conclusion tied to constitutional values"
+   ],
+   "word_count": 233,
+   "narr": {
+    "q": "तीसरा question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. \"Backwardness has to be demonstrated, not presumed.\" In the light of this statement, examine how the courts have shaped the evidence required for reservation under Articles 15(4) and 16(4), and discuss its implications for the identification of backward classes.",
+    "decode": "इस question को decode करते हैं। Statement कहता है कि backwardness दिखानी होती है, मानी नहीं जाती। Directives हैं examine और discuss। दो demands हैं, पहली, courts ने evidence की शर्त कैसे गढ़ी, और दूसरी, backward classes की पहचान के लिए इसका क्या मतलब है। Hidden demand है कि evidence, reservation को कमज़ोर नहीं, मज़बूत करता है।",
+    "a": [
+     "Introduction में कहिए कि Article पंद्रह clause चार और सोलह clause चार, socially और educationally backward classes के लिए, और State services में कम representation वाले backward classes के लिए, special provisions की इजाज़त देते हैं। ये substantive equality है, यानी अलग हालात वालों के साथ अलग व्यवहार, ताकि अवसर सच में बराबर हों।",
+     "पहली sub heading, courts ने evidence की शर्त कैसे गढ़ी। इंद्रा साहनी, उन्नीस सौ बानवे, यानी caste शुरुआती बिंदु हो सकती है, पर backwardness objective criteria से तय होगी, creamy layer बाहर रहेगी, और आम तौर पर पचास percent की ceiling रहेगी। एम नागराज, दो हज़ार छह, यानी promotions में reservation से पहले quantifiable data चाहिए। दविंदर सिंह, दो हज़ार चौबीस, यानी Scheduled Castes के भीतर sub classification, empirical evidence पर हो सकती है। और दो हज़ार छब्बीस में मद्रास High Court ने कुछ समुदायों का backward class reservation इसलिए रद्द किया, क्योंकि social backwardness और कम representation का पर्याप्त evidence नहीं था।",
+     "दूसरी sub heading, पहचान के लिए implications। पहला, updated data, यानी States को नए socio economic surveys चाहिए, और Census दो हज़ार सत्ताईस की प्रस्तावित caste गिनती आधार दे सकती है। दूसरा, institutions, यानी backward classes commissions, जिनमें Article तीन सौ अड़तीस B की national body भी है, lists की नियमित समीक्षा करें। तीसरा, neutral test, यानी सामाजिक disadvantage को evidence पर परखा जाए, सिर्फ़ धार्मिक पहचान या conversion से, न inclusion तय हो, न exclusion। चौथा, sub categorisation से फ़ायदे सबसे वंचित तक पहुँचें। और पाँचवाँ, data सबके सामने हो, तभी policy, judicial review में टिकेगी।",
+     "Conclusion में लिखिए कि evidence, affirmative action को fair, भरोसेमंद और constitutionally टिकाऊ बनाता है। वो Article सोलह clause एक की equality of opportunity, और Article छियालीस के social justice, दोनों की सेवा करता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands आईं या नहीं, cases के नाम और years सही हैं या नहीं, Articles सही लिखे हैं या नहीं, भाषा neutral है या नहीं, यानी किसी समुदाय या धर्म पर टिप्पणी नहीं, और conclusion constitutional values से जुड़ा है या नहीं।"
+   }
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "railbill",
+   "case": false,
+   "q": "Why is the Commission of Railway Safety placed under the Ministry of Civil Aviation rather than the Ministry of Railways? Examine the questions raised by the proposal to let the Centre designate a separate safety authority for high-speed railways.",
+   "decode": {
+    "directive": "Explain the rationale (why), then examine the questions raised",
+    "demands": [
+     "1. Why the Commission sits outside the Ministry of Railways",
+     "2. Questions raised by a separately designated safety authority"
+    ],
+    "limiters": "Statutory body; safety oversight; high-speed railways; a proposal, not yet law; hidden demand – specialisation with independence",
+    "skeleton": "Intro: status and functions → Body: (a) rationale (b) questions raised → Conclusion: safeguards"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The Commission of Railway Safety is a statutory body under the Railways Act, 1989. It certifies new lines for passenger traffic and investigates serious accidents."
+    ],
+    [
+     "Why under Civil Aviation",
+     "• Independence: whoever builds and runs the railway should not certify its own safety; this avoids conflict of interest.\n• Credibility: inquiries are trusted when the inspector does not report to the operator."
+    ],
+    [
+     "Questions raised",
+     "The Railways (Amendment) Bill, 2026 proposes that the Centre may designate an authority as Commissioner for notified railways and PPP projects.\n• Need: high-speed rail has distinct technology, so special expertise is justified.\n• Independence: an executive-chosen body may sit close to the promoter.\n• Scrutiny: exempting notified railways from provisions of the Act leaves much to rules.\n• Accountability: two safety regimes may blur who answers for a failure."
+    ],
+    [
+     "Conclusion",
+     "Specialisation is welcome if the new body has statutory independence, publishes its reports and answers to Parliament."
+    ]
+   ],
+   "check": [
+    "Rationale – independence and conflict of interest",
+    "The Bill written as a proposal, with its exact provision",
+    "Balanced questions – need as well as risks",
+    "Conclusion with clear safeguards"
+   ],
+   "word_count": 147,
+   "narr": {
+    "q": "चौथा question, GS paper दो से, दस marks का, एक सौ पचास words. Why is the Commission of Railway Safety placed under the Ministry of Civil Aviation rather than the Ministry of Railways? Examine the questions raised by the proposal to let the Centre designate a separate safety authority for high-speed railways.",
+    "decode": "इस question को decode करते हैं। पहला हिस्सा सीधा सवाल है, क्यों, यानी rationale देना है। दूसरे में directive है examine, यानी प्रस्ताव से उठे सवालों को दोनों तरफ़ से परखना है। Hidden demand है कि specialisation और independence, दोनों साथ कैसे चलें।",
+    "a": [
+     "Introduction में कहिए कि Commission of Railway Safety, Railways Act, उन्नीस सौ नवासी के तहत एक statutory body है, जो नई lines को passenger traffic के लिए certify करता है, और गंभीर accidents की जाँच करता है।",
+     "पहली sub heading, Civil Aviation के तहत क्यों। पहला कारण independence, यानी जो railway बनाता और चलाता है, वही अपनी safety को certify न करे, इससे conflict of interest टलता है। दूसरा, credibility, यानी accident की जाँच पर भरोसा तभी होता है, जब inspector, operator को report न करता हो।",
+     "दूसरी sub heading, प्रस्ताव से उठे सवाल। Railways Amendment Bill, दो हज़ार छब्बीस का प्रस्ताव है कि Centre, notified railways और PPP projects के लिए, किसी authority को Commissioner का काम दे सके। ज़रूरत सही है, क्योंकि high speed rail की technology और standards अलग हैं। पर executive की चुनी हुई body, project promoter के क़रीब हो सकती है। Notified railways को Act के provisions से छूट, बहुत कुछ rules पर छोड़ देती है। और दो safety व्यवस्थाओं से ये धुँधला हो सकता है, कि failure का जवाब कौन देगा।",
+     "Conclusion में लिखिए कि specialisation का स्वागत है, बशर्ते नई body को statutory independence मिले, उसकी reports publish हों, और वो Parliament को जवाब दे।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Rationale में independence और conflict of interest आए या नहीं, Bill को प्रस्ताव ही लिखा है या नहीं, सवाल balanced हैं या नहीं, और conclusion में safeguards हैं या नहीं।"
+   }
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "unrest",
+   "case": false,
+   "q": "A large number of peaceful protests may reflect the strength of a democracy as much as its strains. Comment, with reference to the constitutional right to protest in India and its limits.",
+   "decode": {
+    "directive": "Comment – a reasoned, balanced view on the statement",
+    "demands": [
+     "1. Protests as a sign of strength as well as strain",
+     "2. The constitutional right to protest and its limits"
+    ],
+    "limiters": "Peaceful protests; democracy; India; Article 19; hidden demand – regulation must be proportionate",
+    "skeleton": "Intro: Article 19 and the 2026 count → Body: (a) strength and strain (b) the right and its limits → Conclusion: answer protests, do not only count them"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Article 19(1)(a) and (b) protects free speech and peaceful assembly without arms. A 2026 global index ranked India first with 23,948 protests; relatively few turned violent."
+    ],
+    [
+     "Strength and strain",
+     "• Strength: protest is participation between elections; it lets workers, farmers and students be heard and corrects policy peacefully.\n• Strain: repeated protests over living costs and labour issues point to unanswered grievances and weak institutional redress."
+    ],
+    [
+     "The right and its limits",
+     "• Articles 19(2) and 19(3) allow reasonable restrictions for public order and India's sovereignty and integrity.\n• Himat Lal Shah (1973): the State may regulate meetings on public streets, but cannot prohibit them altogether.\n• Amit Sahni (2020): public ways cannot be occupied indefinitely.\n• Restrictions must be proportionate: notice and designated sites, not blanket bans."
+    ],
+    [
+     "Conclusion",
+     "A democracy is judged less by the number of protests than by how it answers them, through dialogue and fair regulation."
+    ]
+   ],
+   "check": [
+    "Both sides of the statement – strength and strain",
+    "Article 19 clauses correct: 19(1)(a), 19(1)(b), 19(2), 19(3)",
+    "At least two judgments with years",
+    "A balanced view with a clear conclusion"
+   ],
+   "word_count": 148,
+   "narr": {
+    "q": "पाँचवाँ question, GS paper दो से, दस marks का, एक सौ पचास words. A large number of peaceful protests may reflect the strength of a democracy as much as its strains. Comment, with reference to the constitutional right to protest in India and its limits.",
+    "decode": "इस question को decode करते हैं। Directive है comment, यानी statement पर अपनी संतुलित राय, तर्क के साथ। दो demands हैं, पहली, protests democracy की ताक़त भी हैं और तनाव भी, ये दिखाना, और दूसरी, protest का constitutional right और उसकी limits।",
+    "a": [
+     "Introduction में कहिए कि Article उन्नीस, clause एक a और एक b, free speech और बिना हथियार के शांतिपूर्ण assembly की रक्षा करते हैं। दो हज़ार छब्बीस के एक global index में भारत पहले स्थान पर रहा, क़रीब चौबीस हज़ार protests के साथ, और इनमें से कम ही हिंसक हुए।",
+     "पहली sub heading, ताक़त भी, तनाव भी। ताक़त इसलिए, कि protest, चुनावों के बीच की भागीदारी है, इससे मज़दूर, किसान और students की आवाज़ सुनी जाती है, और policy शांति से सुधरती है। तनाव इसलिए, कि महँगाई और labour के मुद्दों पर बार बार protest, अनसुनी शिकायतों और कमज़ोर grievance redress का संकेत है।",
+     "दूसरी sub heading, right और उसकी limits। Article उन्नीस, clause दो और तीन, public order और भारत की sovereignty और integrity के लिए, reasonable restrictions की इजाज़त देते हैं। हिम्मत लाल शाह case, उन्नीस सौ तिहत्तर, कहता है कि State सड़कों पर सभाओं को regulate कर सकता है, पूरी तरह रोक नहीं सकता। अमित साहनी case, दो हज़ार बीस, कहता है कि public रास्तों पर बेमियाद क़ब्ज़ा नहीं हो सकता। इसलिए restrictions proportionate हों, blanket ban नहीं।",
+     "Conclusion में लिखिए कि democracy की परख, protests की गिनती से कम, और इस बात से ज़्यादा होती है कि वो उन्हें कैसे सुनती है, यानी dialogue और fair regulation से।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Statement के दोनों पहलू आए या नहीं, Article उन्नीस की clauses सही हैं या नहीं, कम से कम दो judgments हैं या नहीं, और राय संतुलित है या नहीं।"
+   }
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "bankcyber",
+   "case": false,
+   "q": "The Reserve Bank of India has adopted the revised Basel III Standardised Approach for operational risk, with a Business Indicator Component and an Internal Loss Multiplier. Explain how it works. Examine how far it can address the cyber risks facing Indian banks, and suggest further measures.",
+   "decode": {
+    "directive": "Explain the working, examine how far it helps, suggest measures",
+    "demands": [
+     "1. How the revised approach works",
+     "2. How far it addresses cyber risk – strengths and limits",
+     "3. Further measures"
+    ],
+    "limiters": "Operational risk; Basel III Standardised Approach; Indian banks; cyber risk; 'how far' = both sides",
+    "skeleton": "Intro: operational risk and a recent loss → Body: (a) working (b) strengths and limits (c) measures → Conclusion: capital prices risk, resilience prevents it"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Operational risk is the risk of loss from failed processes, people, systems or external events, including fraud and cyberattacks. Recently, one bank lost ₹92.54 crore through unauthorised transactions."
+    ],
+    [
+     "How the approach works",
+     "• Business Indicator Component: a measure drawn from financial statements, with three parts – interest, lease and dividend; services; and financial – so capital rises with the size of business.\n• Internal Loss Multiplier: links capital to a bank's own loss history; its loss component equals 15 times the average annual operational-risk losses, net of recoveries.\n• Incentive: good control earns a lower charge and repeated failure a higher one.\n• Governance: Board accountability, mapping of critical services and tested recovery."
+    ],
+    [
+     "How far it addresses cyber risk",
+     "• Strength: losses now cost capital, so boards must own cyber risk.\n• Capital absorbs a loss after the event; it does not stop an attack.\n• Loss history looks backward, while AI-enabled attacks are new.\n• Data theft may show little immediate loss, yet destroys trust.\n• Vendors and legacy systems remain weak links; only about 16% of reported cyber-fraud funds were placed under lien in three years."
+    ],
+    [
+     "Further measures",
+     "• Enforce six-hour incident reporting on the RBI's DAKSH platform and to CERT-In, with honest public disclosure.\n• Adopt zero-trust architecture and real-time, AI-based transaction monitoring.\n• Audit third-party vendors and share threat intelligence through IB-CART.\n• Phase in quantum-safe encryption and build in-house talent."
+    ],
+    [
+     "Conclusion",
+     "Capital rules put a price on risk; resilience comes from technology, skills and accountable leadership, which protect financial stability and depositors' trust."
+    ]
+   ],
+   "check": [
+    "All three parts – working, how far, measures",
+    "BIC and ILM explained correctly, with '15 times, net of recoveries'",
+    "'How far' – a strength and clear limits",
+    "Evidence: ₹92.54 crore, about 16% under lien, six-hour reporting",
+    "Measures that say who does what"
+   ],
+   "word_count": 244,
+   "narr": {
+    "q": "छठा question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. The Reserve Bank of India has adopted the revised Basel III Standardised Approach for operational risk, with a Business Indicator Component and an Internal Loss Multiplier. Explain how it works. Examine how far it can address the cyber risks facing Indian banks, and suggest further measures.",
+    "decode": "इस question को decode करते हैं। Directives हैं explain, examine और suggest। तीन demands हैं, पहली, revised approach कैसे काम करती है, दूसरी, ये banks के cyber risk को कहाँ तक संभाल सकती है, और तीसरी, आगे के measures। How far का मतलब है, strengths और limits दोनों।",
+    "a": [
+     "Introduction में कहिए कि operational risk, यानी processes, लोगों, systems या बाहरी घटनाओं की नाकामी से होने वाला नुक़सान, जिसमें fraud और cyberattacks शामिल हैं। हाल में एक bank ने unauthorised transactions से, बानवे point पाँच चार crore रुपये गँवाए।",
+     "पहली sub heading, approach कैसे काम करती है। Business Indicator Component, financial statements से निकला पैमाना है, जिसके तीन हिस्से हैं, interest, lease और dividend, services, और financial, यानी जितना बड़ा business, उतनी ज़्यादा capital। Internal Loss Multiplier, capital को bank की अपनी loss history से जोड़ता है, और इसका loss component, औसत सालाना operational risk losses का पंद्रह गुना होता है, recoveries घटाकर। यानी अच्छा control, कम charge, और बार बार की नाकामी, ज़्यादा charge। साथ में Board की accountability, critical services की mapping, और recovery की testing।",
+     "दूसरी sub heading, cyber risk पर ये कहाँ तक कारगर है। Strength ये है कि अब losses की क़ीमत capital से चुकानी होगी, इसलिए board को cyber risk अपना मानना पड़ेगा। पर limits भी हैं। Capital, नुक़सान के बाद काम आती है, attack को रोकती नहीं। Loss history पीछे देखती है, जबकि AI वाले attacks नए हैं। Data theft में तुरंत नुक़सान कम दिखता है, पर भरोसा टूटता है। Vendors और पुराने systems कमज़ोर कड़ी बने रहते हैं, और तीन साल में cyber fraud की सिर्फ़ क़रीब सोलह percent रक़म पर lien लग पाया।",
+     "तीसरी sub heading, further measures। RBI के दक्ष platform और CERT In को, छह घंटे में incident reporting सख़्ती से लागू हो, और जनता को सच बताया जाए। Zero trust architecture, और real time, AI आधारित transaction monitoring अपनाई जाए। Third party vendors का audit हो, और IB CART से threat intelligence साझा हो। और quantum safe encryption और अपना talent, चरणों में तैयार हो।",
+     "Conclusion में लिखिए कि capital rules, risk की क़ीमत तय करते हैं, पर resilience, technology, skills और जवाबदेह leadership से आती है, जिससे financial stability और depositors का भरोसा बचता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। तीनों demands आईं या नहीं, BIC और ILM सही समझाए हैं या नहीं, how far में strength और limits दोनों हैं या नहीं, facts सही हैं या नहीं, और measures में साफ़ है या नहीं कि कौन क्या करेगा।"
+   }
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "mlff",
+   "case": false,
+   "q": "What is Multi-Lane Free Flow tolling? Examine its benefits and the challenges in extending it across India's National Highways.",
+   "decode": {
+    "directive": "Define (what is), then examine benefits and challenges",
+    "demands": [
+     "1. What the system is and how it works",
+     "2. Benefits and challenges of extending it"
+    ],
+    "limiters": "Infrastructure – roads; technology in toll collection; National Highways; hidden demand – enforcement without a barrier",
+    "skeleton": "Intro: definition and working → Body: (a) benefits (b) challenges → Conclusion: conditions for success"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Multi-Lane Free Flow (MLFF) tolling replaces toll booths with overhead gantries. RFID readers scan the FASTag and number-plate recognition (ANPR) cameras identify the vehicle, so the fee is deducted in motion. India's first such plaza opened in May 2026 in Gujarat."
+    ],
+    [
+     "Benefits",
+     "• No queues: less travel time, fuel and emissions.\n• Logistics: faster freight lowers costs.\n• Revenue: net collection at seven plazas rose 19.84% as leakage fell.\n• Transparency: less human handling, fewer disputes."
+    ],
+    [
+     "Challenges",
+     "• Evasion: no barrier stops a vehicle with an invalid FASTag or tampered plate; only about 60% of e-notice value has been recovered.\n• Data: non-standard number plates and gaps in the VAHAN database.\n• Privacy: continuous camera tracking needs safeguards under the Digital Personal Data Protection Act, 2023.\n• Coordination: enforcement needs State police support."
+    ],
+    [
+     "Conclusion",
+     "With accurate databases, fair penalties for deliberate evasion and data safeguards, MLFF can make highways faster and tolling honest."
+    ]
+   ],
+   "check": [
+    "A precise definition – gantry, FASTag, ANPR",
+    "Benefits backed by data: 19.84% rise at seven plazas",
+    "Challenges – evasion, data, privacy, coordination",
+    "A balanced conclusion with conditions"
+   ],
+   "word_count": 147,
+   "narr": {
+    "q": "सातवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. What is Multi-Lane Free Flow tolling? Examine its benefits and the challenges in extending it across India's National Highways.",
+    "decode": "इस question को decode करते हैं। पहला हिस्सा what is, यानी छोटी, सटीक definition और working। फिर directive है examine, यानी benefits और challenges दोनों परखने हैं। Limiter है India's National Highways, यानी पूरे देश में फैलाने की मुश्किलें।",
+    "a": [
+     "Introduction में कहिए कि Multi Lane Free Flow tolling में, toll booths की जगह overhead gantries होती हैं। RFID readers, FASTag को scan करते हैं, और number plate पहचानने वाले ANPR cameras गाड़ी को पहचानते हैं, इसलिए fee चलती गाड़ी से कट जाती है। भारत का पहला ऐसा plaza, मई दो हज़ार छब्बीस में, गुजरात में शुरू हुआ।",
+     "पहली sub heading, benefits। कतारें ख़त्म, यानी travel time, fuel और emissions कम। Freight तेज़ चलता है, तो logistics cost घटती है। सात plazas पर net collection, उन्नीस point आठ चार percent बढ़ा, क्योंकि leakage घटा। और इंसानी दख़ल कम होने से transparency बढ़ी, और झगड़े घटे।",
+     "दूसरी sub heading, challenges। Barrier न होने से, invalid FASTag या छेड़ी गई number plate वाली गाड़ी रुकती नहीं, और वसूली e notices पर टिकी है, जिनकी क़रीब साठ percent रक़म ही वसूल हुई है। Number plates एक जैसी नहीं हैं, और वाहन database में gaps हैं। लगातार camera tracking के लिए, Digital Personal Data Protection Act, दो हज़ार तेईस के तहत safeguards चाहिए। और enforcement के लिए State police का साथ ज़रूरी है।",
+     "Conclusion में लिखिए कि सही databases, जानबूझकर evasion पर fair penalty, और data safeguards के साथ, ये system highways को तेज़, और tolling को ईमानदार बना सकता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Definition में gantry, FASTag और number plate cameras आए या नहीं, benefits के साथ data है या नहीं, challenges में evasion और privacy दोनों हैं या नहीं, और conclusion संतुलित है या नहीं।"
+   }
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "nicobar",
+   "case": false,
+   "q": "The Great Nicobar Island Project combines a transhipment port, an airport, a power plant and a township. Discuss its strategic and economic rationale, and examine the environmental and tribal-rights concerns it raises.",
+   "decode": {
+    "directive": "Discuss the rationale, then examine the concerns",
+    "demands": [
+     "1. Strategic and economic rationale",
+     "2. Environmental and tribal-rights concerns"
+    ],
+    "limiters": "Infrastructure – ports; environmental impact; island ecology; tribal safeguards; hidden demand – balance, neither praise nor rejection",
+    "skeleton": "Intro: size and core of the project → Body: (a) rationale (b) concerns → Conclusion: conditions for going ahead"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The Great Nicobar Island Project covers 166.10 sq km, mostly forest land. Its core is a transhipment port at Galathea Bay, about 40 nautical miles from the East–West shipping route."
+    ],
+    [
+     "Rationale",
+     "• Strategic: a port and dual-use airport strengthen India's Indian Ocean presence near the Malacca Strait.\n• Economic: cuts dependence on foreign transhipment ports; depth above 20 metres suits large vessels."
+    ],
+    [
+     "Concerns",
+     "• Ecology: diversion of tropical rainforest on a biodiversity-rich, earthquake-prone island.\n• Tribal rights: 73.07 sq km of Tribal Reserve is proposed for de-notification; the Shompen, a PVTG of 200–300 people, live in interior forests.\n• Consent: the Tribal Council has alleged pressure on the Nicobarese to give up claims over an ancestral village; the Forest Rights Act, 2006 bars eviction before rights are settled."
+    ],
+    [
+     "Conclusion",
+     "The strategic need is real; the project must rest on free, prior and informed consent, settled rights and independent monitoring."
+    ]
+   ],
+   "check": [
+    "Both parts – rationale and concerns",
+    "Figures correct: 166.10 sq km, 73.07 sq km, 200–300 Shompen",
+    "An allegation written as an allegation – 'has alleged'",
+    "Law cited: Forest Rights Act, 2006",
+    "A balanced conclusion with conditions"
+   ],
+   "word_count": 147,
+   "narr": {
+    "q": "आठवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. The Great Nicobar Island Project combines a transhipment port, an airport, a power plant and a township. Discuss its strategic and economic rationale, and examine the environmental and tribal-rights concerns it raises.",
+    "decode": "इस question को decode करते हैं। Directives हैं discuss और examine। दो demands हैं, पहली, project का strategic और economic rationale, और दूसरी, environmental और tribal rights की चिंताएँ। Hidden demand है balance, यानी न सिर्फ़ तारीफ़, न सिर्फ़ विरोध।",
+    "a": [
+     "Introduction में कहिए कि Great Nicobar Island Project, एक सौ छियासठ point एक square kilometre में फैला है, जिसमें ज़्यादातर forest land है। इसका केंद्र, गैलाथिया Bay का transhipment port है, जो East West shipping route से क़रीब चालीस nautical miles दूर है।",
+     "पहली sub heading, rationale। Strategic, यानी port और dual use airport से, मलक्का Strait के पास, Indian Ocean में भारत की मौजूदगी मज़बूत होती है। Economic, यानी foreign transhipment ports पर निर्भरता घटती है, और बीस metre से ज़्यादा natural depth, बड़े जहाज़ों के लिए ठीक है।",
+     "दूसरी sub heading, concerns। Ecology, यानी biodiversity से भरे और भूकंप के ख़तरे वाले island पर, tropical rainforest का diversion। Tribal rights, यानी Tribal Reserve का तिहत्तर point शून्य सात square kilometre, de-notify करने का प्रस्ताव है, और शोम्पेन, जो क़रीब दो सौ से तीन सौ लोगों का PVTG है, भीतरी जंगलों में रहते हैं। Consent, यानी Tribal Council ने आरोप लगाया है, कि निकोबारी समुदाय पर, एक पुश्तैनी गाँव के claims छोड़ने का दबाव है, जबकि Forest Rights Act, दो हज़ार छह, rights तय होने से पहले eviction रोकता है।",
+     "Conclusion में लिखिए कि strategic ज़रूरत असली है, पर project, free, prior and informed consent, तय हुए rights, और independent monitoring पर ही टिके।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Rationale और concerns दोनों आए या नहीं, figures सही हैं या नहीं, आरोप को आरोप ही लिखा है या नहीं, और conclusion में balance है या नहीं।"
+   }
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "topic": "ethics",
+   "case": false,
+   "q": "Responsibility can be delegated, but accountability cannot. Explain with examples from public institutions. How can those at the top build a culture in which failures are reported and not concealed?",
+   "decode": {
+    "directive": "Explain with examples, then say how (practical steps)",
+    "demands": [
+     "1. The difference, with examples from public institutions",
+     "2. How leaders build a culture of reporting failures"
+    ],
+    "limiters": "Accountability and ethical governance; public institutions; those at the top; hidden demand – fear is what hides failures",
+    "skeleton": "Intro: the two terms → Body: (a) examples (b) steps for leaders → Conclusion: trust through owning failures"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Responsibility is the duty to perform a task; accountability is answerability for its outcome. A leader assigns work, yet remains answerable for the institution."
+    ],
+    [
+     "Examples",
+     "• A bank's board cannot leave cyber security wholly to its technology team or vendors; when customers lose money, directors must answer.\n• A District Magistrate delegates relief distribution, yet answers for those left out.\n• Lal Bahadur Shastri resigned as Railway Minister after a train accident in 1956, accepting moral responsibility."
+    ],
+    [
+     "A culture of reporting",
+     "• Lead by example: admit one's own errors first.\n• Separate honest mistakes from misconduct, so that staff do not fear reporting.\n• Reward early reporting and protect whistle-blowers.\n• Set timelines and written records for incident reporting, with independent audit.\n• Tell those affected the truth; silence erodes trust."
+    ],
+    [
+     "Conclusion",
+     "Institutions earn trust not by never failing, but by owning and correcting failures quickly. That is integrity and probity in public life."
+    ]
+   ],
+   "check": [
+    "A clear distinction between the two terms",
+    "Examples from public institutions, not private life",
+    "Practical steps for those at the top",
+    "A conclusion tied to a value – integrity, probity"
+   ],
+   "word_count": 147,
+   "narr": {
+    "q": "नौवाँ question, GS paper चार से, दस marks का, एक सौ पचास words. Responsibility can be delegated, but accountability cannot. Explain with examples from public institutions. How can those at the top build a culture in which failures are reported and not concealed?",
+    "decode": "इस question को decode करते हैं। पहला directive है explain, examples के साथ, यानी responsibility और accountability का फ़र्क़ समझाना है। दूसरा हिस्सा how से शुरू होता है, यानी practical उपाय देने हैं। Limiter है those at the top, यानी leadership की भूमिका।",
+    "a": [
+     "Introduction में कहिए कि responsibility, काम करने का कर्तव्य है, और accountability, उसके नतीजे के लिए जवाबदेही। Leader काम बाँट सकता है, पर संस्था जो करती है, उसका जवाब उसी को देना होता है।",
+     "पहली sub heading, examples। Bank का board, cyber security को पूरी तरह technology team या vendors पर नहीं छोड़ सकता, क्योंकि customers का पैसा जाने पर, जवाब directors को देना है। District Magistrate, relief बाँटने का काम सौंपता है, पर छूटे हुए लोगों का जवाब वही देता है। और लाल बहादुर शास्त्री ने उन्नीस सौ छप्पन में, एक train accident के बाद, moral responsibility लेते हुए, Railway Minister का पद छोड़ा।",
+     "दूसरी sub heading, reporting का culture। ख़ुद example बनिए, यानी पहले अपनी ग़लती मानिए। ईमानदार ग़लती और misconduct में फ़र्क़ कीजिए, ताकि staff बताने से न डरे। जल्दी report करने वाले को सराहिए, और whistle blowers की रक्षा कीजिए। Reporting की तय समय सीमा, लिखित record और independent audit रखिए। और जिन पर असर पड़ा, उन्हें सच बताइए, क्योंकि चुप्पी भरोसा तोड़ती है।",
+     "Conclusion में लिखिए कि संस्थाएँ भरोसा, कभी fail न होकर नहीं, बल्कि failure को जल्दी मानकर और सुधारकर कमाती हैं। यही public life में integrity और probity का सार है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों शब्दों का फ़र्क़ साफ़ है या नहीं, public institutions के examples हैं या नहीं, उपाय practical हैं या नहीं, और conclusion किसी value से जुड़ा है या नहीं।"
+   }
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "topic": "gibbon",
+   "case": true,
+   "q": "You are the Divisional Forest Officer of a district in the North-East. For generations, a cluster of villages there has lived alongside and protected a small group of endangered hoolock gibbons, which move through the tree canopy above the homesteads. A long-pending road-widening and power-line project, to be inaugurated in two months, will fell the roadside trees that link this canopy. Villagers want the road to reach the hospital and the market, but the elders fear that the gibbons will be stranded or electrocuted. The contractor says a redesign will add cost and delay, and the District Collector wants your clearance this week. A tour operator proposes paid 'feeding sessions' with the gibbons, promising jobs for local youth. A junior officer informs you that the number of trees to be felled was under-reported in the proposal.\n(a) Identify the ethical issues and the stakeholders.\n(b) Evaluate your options and suggest a course of action, with reasons.",
+   "decode": {
+    "directive": "Case study – (a) issues and stakeholders, (b) options and a reasoned course of action",
+    "demands": [
+     "(a) Ethical issues and stakeholders",
+     "(b) Options with merits and demerits, and the chosen course"
+    ],
+    "limiters": "Your role as the Divisional Forest Officer; an endangered species; a two-month deadline; an under-reported tree count; a commercial offer",
+    "skeleton": "Dilemma → (a) issues + stakeholders → options → chosen course → long-term measures → values"
+   },
+   "answer": [
+    [
+     "The dilemma",
+     "The villagers need the road and the power line, yet the project may end an endangered species that they themselves have protected. Speed pulls against due process."
+    ],
+    [
+     "(a) Ethical issues and stakeholders",
+     "• Compassion for other species and the claims of future generations versus access to health care and markets.\n• Integrity of records: the under-reported tree count.\n• Pressure of a deadline from a senior and the contractor.\n• Commercial use of wildlife: feeding upsets the animals' diet and risks disease.\n• Stakeholders: villagers, patients and students, the gibbons, the junior officer, the contractor, the tour operator, the Collector and future generations."
+    ],
+    [
+     "Options",
+     "• Clear the project as proposed: quick, but it rests on wrong data and may wipe out the group.\n• Reject it: saves the canopy, but denies a real need and breeds resentment against wildlife.\n• Conditional clearance after correction: slower and costlier, yet lawful and fair."
+    ],
+    [
+     "Course of action",
+     "• Verify the tree count jointly, place the corrected facts on record and shield the junior officer.\n• Inform the Collector in writing and seek a short, reasoned extension.\n• Redesign with the villagers: retain key trees, realign short stretches, insulate power lines and install canopy bridges, as used at the Hollongapar Gibbon Sanctuary.\n• Decline the feeding sessions; promote regulated, distance-based community ecotourism with trained local guides.\n• Consult the Gram Sabha and record its views."
+    ],
+    [
+     "Long-term measures and values",
+     "• Map canopy corridors before any road, rail or power-line project.\n• Seek community reserve status, with local benefit-sharing.\n• Values: integrity, compassion, objectivity, courage and stewardship."
+    ]
+   ],
+   "check": [
+    "Both parts – (a) and (b)",
+    "Stakeholders include the gibbons and future generations",
+    "Options with merits and demerits",
+    "A lawful, humane and practical course of action",
+    "Long-term measures and values named"
+   ],
+   "word_count": 248,
+   "narr": {
+    "q": "दसवाँ question, GS paper चार से, case study, बीस marks का, दो सौ पचास words. You are the Divisional Forest Officer of a district in the North-East. For generations, a cluster of villages there has lived alongside and protected a small group of endangered hoolock gibbons, which move through the tree canopy above the homesteads. A long-pending road-widening and power-line project, to be inaugurated in two months, will fell the roadside trees that link this canopy. Villagers want the road to reach the hospital and the market, but the elders fear that the gibbons will be stranded or electrocuted. The contractor says a redesign will add cost and delay, and the District Collector wants your clearance this week. A tour operator proposes paid 'feeding sessions' with the gibbons, promising jobs for local youth. A junior officer informs you that the number of trees to be felled was under-reported in the proposal.\n(a) Identify the ethical issues and the stakeholders.\n(b) Evaluate your options and suggest a course of action, with reasons.",
+    "decode": "इस case को decode करते हैं। Part a में ethical issues और stakeholders, और part b में options तौलकर, reasons के साथ course of action देना है। ध्यान रखिए, आप Divisional Forest Officer हैं।",
+    "a": [
+     "सबसे पहले dilemma। गाँव वालों को road और power line चाहिए, पर project उस endangered species को ख़त्म कर सकता है, जिसे उन्होंने ख़ुद बचाया है। यानी speed बनाम due process।",
+     "Part a, ethical issues। दूसरे जीवों के लिए compassion और आने वाली पीढ़ियों का हक़, बनाम health care और market तक पहुँच। Records की integrity, यानी कम दिखाई गई tree count। Senior और contractor का deadline का दबाव। और wildlife का commercial इस्तेमाल, क्योंकि feeding से जानवरों की diet बिगड़ती है, और बीमारी का ख़तरा है। Stakeholders में गाँव वाले, gibbons, officers, contractor, tour operator और आने वाली पीढ़ियाँ हैं।",
+     "अब options। पहला, project जैसा है वैसा pass करना, तेज़ है, पर ग़लत data पर टिका है। दूसरा, project रोक देना, canopy बचेगी, पर असली ज़रूरत अधूरी रहेगी। तीसरा, सुधार के बाद conditional clearance, धीमा और महँगा, पर lawful और fair।",
+     "Course of action। Tree count की joint जाँच करके, सही facts record पर लाइए, और junior officer को बचाइए। Collector को लिखित में बताकर, छोटा extension माँगिए। गाँव वालों के साथ redesign कीजिए, यानी ज़रूरी पेड़ बचाना, power lines को insulate करना, और canopy bridges लगाना। Feeding sessions से मना कीजिए, और दूर से देखने वाला, regulated community ecotourism बढ़ाइए। और ग्राम सभा की राय record कीजिए।",
+     "आख़िर में long term measures और values। हर road, rail या power line project से पहले canopy corridors की mapping, और benefit sharing के साथ community reserve का दर्जा। Values हैं, integrity, compassion, objectivity, courage और stewardship।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Part a और b दोनों आए या नहीं, options के merits और demerits हैं या नहीं, और course of action lawful और practical है या नहीं।"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "q": "Inland lakes in the world's dry regions are shrinking. Discuss the physical and human causes with suitable examples, and bring out the consequences for the people who depend on them.",
+   "case": false,
+   "topic": "chad"
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "q": "Trace the evolution of the Sikh movement from the teachings of Guru Nanak to the creation of the Khalsa in 1699, and bring out its significance for the society of the time.",
+   "case": false,
+   "topic": "balpuraskar"
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "\"Backwardness has to be demonstrated, not presumed.\" In the light of this statement, examine how the courts have shaped the evidence required for reservation under Articles 15(4) and 16(4), and discuss its implications for the identification of backward classes.",
+   "case": false,
+   "topic": "reservation"
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "Why is the Commission of Railway Safety placed under the Ministry of Civil Aviation rather than the Ministry of Railways? Examine the questions raised by the proposal to let the Centre designate a separate safety authority for high-speed railways.",
+   "case": false,
+   "topic": "railbill"
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "A large number of peaceful protests may reflect the strength of a democracy as much as its strains. Comment, with reference to the constitutional right to protest in India and its limits.",
+   "case": false,
+   "topic": "unrest"
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "The Reserve Bank of India has adopted the revised Basel III Standardised Approach for operational risk, with a Business Indicator Component and an Internal Loss Multiplier. Explain how it works. Examine how far it can address the cyber risks facing Indian banks, and suggest further measures.",
+   "case": false,
+   "topic": "bankcyber"
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "What is Multi-Lane Free Flow tolling? Examine its benefits and the challenges in extending it across India's National Highways.",
+   "case": false,
+   "topic": "mlff"
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "The Great Nicobar Island Project combines a transhipment port, an airport, a power plant and a township. Discuss its strategic and economic rationale, and examine the environmental and tribal-rights concerns it raises.",
+   "case": false,
+   "topic": "nicobar"
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "q": "Responsibility can be delegated, but accountability cannot. Explain with examples from public institutions. How can those at the top build a culture in which failures are reported and not concealed?",
+   "case": false,
+   "topic": "ethics"
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "q": "You are the Divisional Forest Officer of a district in the North-East. For generations, a cluster of villages there has lived alongside and protected a small group of endangered hoolock gibbons, which move through the tree canopy above the homesteads. A long-pending road-widening and power-line project, to be inaugurated in two months, will fell the roadside trees that link this canopy. Villagers want the road to reach the hospital and the market, but the elders fear that the gibbons will be stranded or electrocuted. The contractor says a redesign will add cost and delay, and the District Collector wants your clearance this week. A tour operator proposes paid 'feeding sessions' with the gibbons, promising jobs for local youth. A junior officer informs you that the number of trees to be felled was under-reported in the proposal.\n(a) Identify the ethical issues and the stakeholders.\n(b) Evaluate your options and suggest a course of action, with reasons.",
+   "case": true,
+   "topic": "gibbon"
+  }
+ ],
+ "all10": true
+}
