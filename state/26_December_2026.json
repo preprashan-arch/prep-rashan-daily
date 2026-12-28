@@ -2952,6 +2952,14 @@
    "time": "2026-12-28T20:09+05:30",
    "boost": "done",
    "yt_in_comment": false
+  },
+  "mains-pdf-28 December 2026": {
+   "platform": "telegram",
+   "status": "done",
+   "id": 3503,
+   "url": "https://t.me/Prep_Rashan/3503",
+   "tries": 0,
+   "time": "2026-12-28T20:15+05:30"
   }
  },
  "links": {
