@@ -3056,6 +3056,20 @@
    "tries": 0,
    "time": "2026-12-28T21:39+05:30",
    "boost": "done"
+  },
+  "day-zip-2026-12-28": {
+   "status": "done",
+   "parts": 3,
+   "mb": 924,
+   "md5": [
+    "9a5b06fc00eec49049370090da70289a",
+    "c2c4a84ff6a02ccc5f9ee6ab3d6fee21",
+    "7cfa29e6bbb919fb184bbd0ecca028a5"
+   ],
+   "sent": "owner",
+   "time": "2026-12-28T22:06+05:30",
+   "handover": "added",
+   "tries": 0
   }
  },
  "links": {
