@@ -4240,11 +4240,14 @@
     "vcomp-Weekly_23-28_November_2026/Prep-Rashan_Day_vcomp-Weekly_23-28_November_2026.zip.part15",
     "vcomp-Weekly_23-28_November_2026/Prep-Rashan_Day_vcomp-Weekly_23-28_November_2026.zip.part16"
    ],
-   "status": "uploaded",
+   "status": "copied",
    "source": "/tmp/claude-0/s/604739705336/scratchpad/nov/Weekly_23-28_November_2026_Videos",
    "uploaded_at": "2026-12-27T08:53+00:00",
    "members": "members/Prep-Rashan_Day_vcomp-Weekly_23-28_November_2026.zip.json",
-   "n_members": 12
+   "n_members": 12,
+   "verified_md5": "041bb22928d5a7f0714d609fb67acb1b",
+   "copied_at": "2026-12-28T12:51+05:30",
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\vcomp-Weekly_23-28_November_2026\\Prep-Rashan_Day_vcomp-Weekly_23-28_November_2026.zip (5 pieces + Join_Prep-Rashan_Day_vcomp-Weekly_23-28_November_2026.zip.cmd)"
   },
   {
    "date": "docs-Weekly_23-28_November_2026",
