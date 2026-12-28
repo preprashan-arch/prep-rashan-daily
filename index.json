@@ -4551,7 +4551,7 @@
   {
    "date": "vcomp-Weekly_21-26_December_2026",
    "name": "Prep-Rashan_Day_vcomp-Weekly_21-26_December_2026.zip",
-   "size": 1992294400,
+   "size": 2390753280,
    "md5": null,
    "parts": [
     "vcomp-Weekly_21-26_December_2026/Prep-Rashan_Day_vcomp-Weekly_21-26_December_2026.zip.part00",
@@ -4573,11 +4573,15 @@
     "vcomp-Weekly_21-26_December_2026/Prep-Rashan_Day_vcomp-Weekly_21-26_December_2026.zip.part16",
     "vcomp-Weekly_21-26_December_2026/Prep-Rashan_Day_vcomp-Weekly_21-26_December_2026.zip.part17",
     "vcomp-Weekly_21-26_December_2026/Prep-Rashan_Day_vcomp-Weekly_21-26_December_2026.zip.part18",
-    "vcomp-Weekly_21-26_December_2026/Prep-Rashan_Day_vcomp-Weekly_21-26_December_2026.zip.part19"
+    "vcomp-Weekly_21-26_December_2026/Prep-Rashan_Day_vcomp-Weekly_21-26_December_2026.zip.part19",
+    "vcomp-Weekly_21-26_December_2026/Prep-Rashan_Day_vcomp-Weekly_21-26_December_2026.zip.part20",
+    "vcomp-Weekly_21-26_December_2026/Prep-Rashan_Day_vcomp-Weekly_21-26_December_2026.zip.part21",
+    "vcomp-Weekly_21-26_December_2026/Prep-Rashan_Day_vcomp-Weekly_21-26_December_2026.zip.part22",
+    "vcomp-Weekly_21-26_December_2026/Prep-Rashan_Day_vcomp-Weekly_21-26_December_2026.zip.part23"
    ],
    "status": "uploading",
    "source": "/home/claude/scratch/wk_vout2/Weekly_21-26_December_2026",
-   "uploaded_at": "2026-12-28T18:11+00:00"
+   "uploaded_at": "2026-12-28T18:12+00:00"
   }
  ]
 }
