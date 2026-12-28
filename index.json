@@ -4262,11 +4262,14 @@
     "docs-Weekly_23-28_November_2026/Prep-Rashan_Day_docs-Weekly_23-28_November_2026.zip.part04",
     "docs-Weekly_23-28_November_2026/Prep-Rashan_Day_docs-Weekly_23-28_November_2026.zip.part05"
    ],
-   "status": "uploaded",
+   "status": "copied",
    "source": "/tmp/claude-0/s/604739705336/scratchpad/nov/Weekly_23-28_November_2026_Documents",
    "uploaded_at": "2026-12-27T08:54+00:00",
    "members": "members/Prep-Rashan_Day_docs-Weekly_23-28_November_2026.zip.json",
-   "n_members": 244
+   "n_members": 244,
+   "verified_md5": "fb6f81e8c028bd236a9b4de0fcd54d81",
+   "copied_at": "2026-12-28T13:12+05:30",
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\docs-Weekly_23-28_November_2026\\Prep-Rashan_Day_docs-Weekly_23-28_November_2026.zip (2 pieces + Join_Prep-Rashan_Day_docs-Weekly_23-28_November_2026.zip.cmd)"
   },
   {
    "date": "2026-12-27",
