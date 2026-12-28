@@ -2804,7 +2804,10 @@
    "lang": "hi",
    "uploaded": "2026-12-28T18:14+05:30",
    "tries": 0,
-   "time": "2026-12-28T18:14+05:30"
+   "time": "2026-12-28T18:14+05:30",
+   "premiere": "set",
+   "premiere_set_at": "2026-12-28T18:27+05:30",
+   "premiere_by": "Storage & PC (Claude in Chrome)"
   },
   "mains-live-te-28 December 2026": {
    "platform": "telegram",
