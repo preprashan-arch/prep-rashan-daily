@@ -118,10 +118,18 @@
    "url": "https://t.me/Prep_Rashan/3462",
    "tries": 0,
    "time": "2026-12-28T13:06+05:30"
+  },
+  "cc-te-03": {
+   "status": "done",
+   "id": 3506,
+   "url": "https://t.me/Prep_Rashan/3506",
+   "tries": 0,
+   "time": "2026-12-28T21:04+05:30"
   }
  },
  "links": {
   "TG_CDCA": "https://t.me/Prep_Rashan/3361",
-  "TG_CMCQ": "https://t.me/Prep_Rashan/3362"
+  "TG_CMCQ": "https://t.me/Prep_Rashan/3362",
+  "TG_CEXP": "https://t.me/Prep_Rashan/3506"
  }
 }
