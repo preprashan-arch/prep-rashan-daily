@@ -4518,6 +4518,21 @@
    "uploaded_at": "2026-12-28T16:37+00:00",
    "members": "members/Prep-Rashan_Posting_Pack_28_December_2026_Part-3.zip.json",
    "n_members": 62
+  },
+  {
+   "date": "docs-Weekly_21-26_December_2026",
+   "name": "Prep-Rashan_Day_docs-Weekly_21-26_December_2026.zip",
+   "size": 398458880,
+   "md5": null,
+   "parts": [
+    "docs-Weekly_21-26_December_2026/Prep-Rashan_Day_docs-Weekly_21-26_December_2026.zip.part00",
+    "docs-Weekly_21-26_December_2026/Prep-Rashan_Day_docs-Weekly_21-26_December_2026.zip.part01",
+    "docs-Weekly_21-26_December_2026/Prep-Rashan_Day_docs-Weekly_21-26_December_2026.zip.part02",
+    "docs-Weekly_21-26_December_2026/Prep-Rashan_Day_docs-Weekly_21-26_December_2026.zip.part03"
+   ],
+   "status": "uploading",
+   "source": "/home/claude/scratch/wk_out/Weekly_21-26_December_2026",
+   "uploaded_at": "2026-12-28T18:02+00:00"
   }
  ]
 }
