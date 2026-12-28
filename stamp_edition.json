@@ -1,0 +1,25 @@
+{
+ "result": "PASS",
+ "mode": "SIMPLE_NIGHT",
+ "checked": "2026-12-29T04:13+05:30",
+ "edition": "28_December_2026",
+ "note": "one stamp for the edition (owner, 25 Dec 2026): Complete videos by the old Complete-video check in Step 4, clips by every clip check as before; a file not listed here has no stamp",
+ "files": {
+  "034d666630e5e20b9e9e9fa6d808dcd0": [
+   "d1-yo-063"
+  ],
+  "3504fdadbda8553cdb198da44d0c6a4f": [
+   "v51-mains-am-in"
+  ],
+  "4d761e7ac4af1ae6e124ae9f16b2ffcd": [
+   "d1-yo-062"
+  ],
+  "7d551f5da35ba9e467fd183d6b83bc1c": [
+   "v51-mains-pm-in"
+  ],
+  "f4ffb85ca1e925c74253d657b5ce745c": [
+   "d2-yo-064"
+  ]
+ },
+ "held": {}
+}
