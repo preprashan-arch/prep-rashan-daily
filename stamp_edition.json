@@ -1,25 +1,206 @@
 {
  "result": "PASS",
  "mode": "SIMPLE_NIGHT",
- "checked": "2026-12-29T04:13+05:30",
+ "checked": "2026-12-29T04:58+05:30",
  "edition": "28_December_2026",
  "note": "one stamp for the edition (owner, 25 Dec 2026): Complete videos by the old Complete-video check in Step 4, clips by every clip check as before; a file not listed here has no stamp",
  "files": {
+  "02726eb7698c3cb42ea0d687c44c9d17": [
+   "pa2912-fa-7a",
+   "pa2912-in-7a"
+  ],
   "034d666630e5e20b9e9e9fa6d808dcd0": [
    "d1-yo-063"
+  ],
+  "046b2de455be89d8362b833ededc75e6": [
+   "pa2912-yo-1a"
+  ],
+  "08c3640ec4ef41df796d7da3de845df3": [
+   "pa2912-yo-2q"
+  ],
+  "0fe9ff56d4658a6c39ebedc6bddaaa02": [
+   "pa2912-fa-3a",
+   "pa2912-in-3a"
+  ],
+  "11996a9a4fec11ba2ee2d817c20de322": [
+   "pa2912-yo-8q"
+  ],
+  "1233f7a490d90f3bd867e0800952b712": [
+   "pa2912-yo-5c"
+  ],
+  "157d19d5becabeb742f90cd2083babf3": [
+   "pa2912-yo-5q"
+  ],
+  "169108ff74dbd9381d7bfc2dfcc4dedd": [
+   "pa2912-yo-1q"
+  ],
+  "28f547e87455757ef0b6ab3f40f332c0": [
+   "pa2912-fa-8q",
+   "pa2912-in-8q"
+  ],
+  "290a3b42cb57d3fb1c270d4a64a950ce": [
+   "pa2912-yo-6a"
+  ],
+  "2e4b35ad7ed64a5fd90a8cdb9c83aa61": [
+   "pa2912-fa-3c",
+   "pa2912-in-3c"
+  ],
+  "32f1f200be6141fb6bd0a8fee67117f3": [
+   "pa2912-fa-5c",
+   "pa2912-in-5c"
   ],
   "3504fdadbda8553cdb198da44d0c6a4f": [
    "v51-mains-am-in"
   ],
+  "38bd769fe4307adb16754e30bcef0e55": [
+   "pa2912-yo-5a"
+  ],
+  "39ce51c29e8feb5ac4d7617b52205726": [
+   "pa2912-yo-7c"
+  ],
+  "451d5ddb77da17b19826a62df7bf1e84": [
+   "pa2912-fa-6c",
+   "pa2912-in-6c"
+  ],
+  "4a02101c57ee0810daf24ee7133bc79c": [
+   "pa2912-yo-7a"
+  ],
+  "4ca2ce9daba018e9bd5776ad6721a05a": [
+   "pa2912-yo-1c"
+  ],
   "4d761e7ac4af1ae6e124ae9f16b2ffcd": [
    "d1-yo-062"
+  ],
+  "518d1f7d2ffc3e7f293188c262148dfc": [
+   "pa2912-yo-4a"
+  ],
+  "544bc3961d34dd7a686dcb64a4f4586c": [
+   "pa2912-yo-3q"
+  ],
+  "5dcdf630170d14d3b2bc8766e6854cdc": [
+   "pa2912-fa-3q",
+   "pa2912-in-3q"
+  ],
+  "5f6d2fab248956020c5d8000c3e0ff0b": [
+   "pa2912-fa-1c",
+   "pa2912-in-1c"
+  ],
+  "72f6a3efe1e7c5ecff09f31c7c6776fb": [
+   "pa2912-fa-6a",
+   "pa2912-in-6a"
+  ],
+  "7769a180b726098a4ec4ac303528b96f": [
+   "pa2912-yo-3c"
   ],
   "7d551f5da35ba9e467fd183d6b83bc1c": [
    "v51-mains-pm-in"
   ],
+  "8105bd39d8594d1675a286c391db7972": [
+   "pa2912-yo-4q"
+  ],
+  "866c3a858a27c894e4316ebbb85a9af6": [
+   "pa2912-fa-2q",
+   "pa2912-in-2q"
+  ],
+  "89206e2965a675df0d96cf66f204d7a0": [
+   "pa2912-fa-5q",
+   "pa2912-in-5q"
+  ],
+  "920aa137256ee193e7142554e313a618": [
+   "pa2912-fa-2c",
+   "pa2912-in-2c"
+  ],
+  "9260ff80df4de45e916fdd408ea6edd4": [
+   "pa2912-fa-4q",
+   "pa2912-in-4q"
+  ],
+  "9358bcf1720e18bc2de07ba72b91021e": [
+   "pa2912-fa-1a",
+   "pa2912-in-1a"
+  ],
+  "94b6a99b12d6ea84711e2133fa84d549": [
+   "pa2912-fa-7q",
+   "pa2912-in-7q"
+  ],
+  "97f1624ce20907928ddfa4a162403cf5": [
+   "pa2912-yo-6c"
+  ],
+  "990d62414bd6ddcb5c79c43c183afb9c": [
+   "pa2912-fa-1q",
+   "pa2912-in-1q"
+  ],
+  "9cfe1c5760e539006c216b1f5914a4f2": [
+   "pa2912-yo-3a"
+  ],
+  "a34cea1508fc15b0aa902d914af5bf8b": [
+   "pa2912-fa-8a",
+   "pa2912-in-8a"
+  ],
+  "a4a2867016abc0cefae358b25627c4a1": [
+   "pa2912-fa-7c",
+   "pa2912-in-7c"
+  ],
+  "abbb0aff0b1b239f630c5d7633936fde": [
+   "pa2912-fa-6q",
+   "pa2912-in-6q"
+  ],
+  "b6e9bba647777f2b37565a65c7d7e413": [
+   "pa2912-yo-8a"
+  ],
+  "bf1d025b4c1a8345ba7b53e6e98a063e": [
+   "pa2912-yo-7q"
+  ],
+  "c1a5bdb3b43ebdb2724a42a01e70c7b4": [
+   "pa2912-yo-2c"
+  ],
+  "c4a719e00a7f9028df42ffb166157035": [
+   "pa2912-fa-8c",
+   "pa2912-in-8c"
+  ],
+  "cbb65e8f13426429d93508e836755144": [
+   "pa2912-yo-4c"
+  ],
+  "d319d58fc44b2d3098a371e31d6ffcba": [
+   "pa2912-yo-6q"
+  ],
+  "dd25c4eca3ade05e533d2108c406628b": [
+   "pa2912-fa-5a",
+   "pa2912-in-5a"
+  ],
+  "e16df72f00e9cf1ee3a4aa8ca8e41b7c": [
+   "pa2912-fa-4a",
+   "pa2912-in-4a"
+  ],
+  "e8eccbceff2ad279acc74db74bcc4014": [
+   "pa2912-fa-4c",
+   "pa2912-in-4c"
+  ],
   "f4ffb85ca1e925c74253d657b5ce745c": [
    "d2-yo-064"
+  ],
+  "fea559aed61368f8b4d690c143fd59d9": [
+   "pa2912-yo-8c"
   ]
  },
- "held": {}
+ "held": {
+  "4466fc3fadb283707a556bb1a44fd4b8": {
+   "ids": [
+    "pa2912-yo-2a"
+   ],
+   "why": [
+    "A6 span 2 starts inside the sound (1192.65s) – no pause there",
+    "A6 span 2 ends inside the sound (1210.31s) – no pause there"
+   ]
+  },
+  "e817cef4d2ba3feab0b5e15c9d1c172a": {
+   "ids": [
+    "pa2912-fa-2a",
+    "pa2912-in-2a"
+   ],
+   "why": [
+    "A6 span 2 starts inside the sound (1192.65s) – no pause there",
+    "A6 span 2 ends inside the sound (1210.31s) – no pause there"
+   ]
+  }
+ }
 }
