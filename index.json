@@ -4551,8 +4551,8 @@
   {
    "date": "vcomp-Weekly_21-26_December_2026",
    "name": "Prep-Rashan_Day_vcomp-Weekly_21-26_December_2026.zip",
-   "size": 2390753280,
-   "md5": null,
+   "size": 2728626040,
+   "md5": "9bf7000d7c97a0274b41a36b82253ca8",
    "parts": [
     "vcomp-Weekly_21-26_December_2026/Prep-Rashan_Day_vcomp-Weekly_21-26_December_2026.zip.part00",
     "vcomp-Weekly_21-26_December_2026/Prep-Rashan_Day_vcomp-Weekly_21-26_December_2026.zip.part01",
@@ -4577,11 +4577,17 @@
     "vcomp-Weekly_21-26_December_2026/Prep-Rashan_Day_vcomp-Weekly_21-26_December_2026.zip.part20",
     "vcomp-Weekly_21-26_December_2026/Prep-Rashan_Day_vcomp-Weekly_21-26_December_2026.zip.part21",
     "vcomp-Weekly_21-26_December_2026/Prep-Rashan_Day_vcomp-Weekly_21-26_December_2026.zip.part22",
-    "vcomp-Weekly_21-26_December_2026/Prep-Rashan_Day_vcomp-Weekly_21-26_December_2026.zip.part23"
+    "vcomp-Weekly_21-26_December_2026/Prep-Rashan_Day_vcomp-Weekly_21-26_December_2026.zip.part23",
+    "vcomp-Weekly_21-26_December_2026/Prep-Rashan_Day_vcomp-Weekly_21-26_December_2026.zip.part24",
+    "vcomp-Weekly_21-26_December_2026/Prep-Rashan_Day_vcomp-Weekly_21-26_December_2026.zip.part25",
+    "vcomp-Weekly_21-26_December_2026/Prep-Rashan_Day_vcomp-Weekly_21-26_December_2026.zip.part26",
+    "vcomp-Weekly_21-26_December_2026/Prep-Rashan_Day_vcomp-Weekly_21-26_December_2026.zip.part27"
    ],
-   "status": "uploading",
+   "status": "uploaded",
    "source": "/home/claude/scratch/wk_vout2/Weekly_21-26_December_2026",
-   "uploaded_at": "2026-12-28T18:12+00:00"
+   "uploaded_at": "2026-12-28T18:13+00:00",
+   "members": "members/Prep-Rashan_Day_vcomp-Weekly_21-26_December_2026.zip.json",
+   "n_members": 38
   }
  ]
 }
