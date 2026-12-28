@@ -4637,6 +4637,21 @@
    "uploaded_at": "2026-12-28T18:20+00:00",
    "members": "members/Prep-Rashan_Day_weekly-2026-12-22.zip.json",
    "n_members": 248
+  },
+  {
+   "date": "weekly-2026-12-23",
+   "name": "Prep-Rashan_Day_weekly-2026-12-23.zip",
+   "size": 398458880,
+   "md5": null,
+   "parts": [
+    "weekly-2026-12-23/Prep-Rashan_Day_weekly-2026-12-23.zip.part00",
+    "weekly-2026-12-23/Prep-Rashan_Day_weekly-2026-12-23.zip.part01",
+    "weekly-2026-12-23/Prep-Rashan_Day_weekly-2026-12-23.zip.part02",
+    "weekly-2026-12-23/Prep-Rashan_Day_weekly-2026-12-23.zip.part03"
+   ],
+   "status": "uploading",
+   "source": "/home/claude/compilations/weekly/2026-12-23",
+   "uploaded_at": "2026-12-28T18:21+00:00"
   }
  ]
 }
