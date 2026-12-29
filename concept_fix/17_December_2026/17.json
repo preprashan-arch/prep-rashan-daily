@@ -1,0 +1,48 @@
+{
+ "tid": 17,
+ "name": "Sarvatra",
+ "segments": [
+  {
+   "k": "hook",
+   "card": "hero",
+   "label": "A ship for every task at sea?",
+   "text": "समुद्र में हर काम के लिए एक जहाज़? एक picture में समझिए।"
+  },
+  {
+   "k": "c1",
+   "card": 1,
+   "label": "1. The Ship",
+   "text": "पहला, the ship. Yard twelve eighty four, keel laid, at, GSL, Goa।"
+  },
+  {
+   "k": "c2",
+   "card": 2,
+   "label": "2. The Name",
+   "text": "दूसरा, the name. Sarvatra, यानी Everywhere; Sanskrit, यानी in all directions; N G O P V, यानी made in India।"
+  },
+  {
+   "k": "c3",
+   "card": 3,
+   "label": "3. Its Roles",
+   "text": "तीसरा, its roles. Surveillance, Search and rescue, Offshore assets।"
+  },
+  {
+   "k": "c4",
+   "card": 4,
+   "label": "4. Also",
+   "text": "चौथा, also. Disasters, फिर HADR, so Anti piracy। Adds to the Navy O P Vs and N O P Vs।"
+  },
+  {
+   "k": "c5",
+   "card": 5,
+   "label": "5. Why It Matters",
+   "text": "पाँचवाँ, why it matters. Self reliance, in shipbuilding; Warships, free for combat।"
+  },
+  {
+   "k": "end",
+   "card": "all",
+   "label": "Full Concept Video on our channel",
+   "text": "पूरा Concept Video हमारे channel पर है, और HD image हमारे Telegram पर। Like, share और subscribe कीजिए।"
+  }
+ ]
+}

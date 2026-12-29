@@ -1,0 +1,48 @@
+{
+ "tid": 7,
+ "name": "Doral Declaration",
+ "segments": [
+  {
+   "k": "hook",
+   "card": "hero",
+   "label": "India's wishes in – but who signed?",
+   "text": "India की बातें शामिल, पर sign किसने किया? एक picture में समझिए।"
+  },
+  {
+   "k": "c1",
+   "card": 1,
+   "label": "1. The Source",
+   "text": "पहला, the source. G बीस Summit, फ़्लोरिडा, issued, Declaration, US Presidency।"
+  },
+  {
+   "k": "c2",
+   "card": 2,
+   "label": "2. What It Says",
+   "text": "दूसरा, what it says. Against terror, Own energy mix, Food security।"
+  },
+  {
+   "k": "c3",
+   "card": 3,
+   "label": "3. Also Backs",
+   "text": "तीसरा, also backs. LPG, यानी clean cooking; Seafarers, यानी safety; Minerals, यानी recycling।"
+  },
+  {
+   "k": "c4",
+   "card": 4,
+   "label": "4. The Problem",
+   "text": "चौथा, the problem. No full consensus, फिर ब्राज़ील did not sign, so South अफ़्रीका left out। A test of Global South solidarity।"
+  },
+  {
+   "k": "c5",
+   "card": 5,
+   "label": "5. For INDIA",
+   "text": "पाँचवाँ, for INDIA. Priorities, reflected; Silence, questioned।"
+  },
+  {
+   "k": "end",
+   "card": "all",
+   "label": "Full Concept Video on our channel",
+   "text": "पूरा Concept Video हमारे channel पर है, और HD image हमारे Telegram पर। Like, share और subscribe कीजिए।"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "tid": 16,
+ "name": "Galleri",
+ "segments": [
+  {
+   "k": "hook",
+   "card": "hero",
+   "label": "One blood test, many cancers?",
+   "text": "क्या एक blood test कई cancers ढूँढ सकता है? एक picture में समझिए।"
+  },
+  {
+   "k": "c1",
+   "card": 1,
+   "label": "1. The Test",
+   "text": "पहला, the test. Blood sample, adults पचास से ज़्यादा, read, c f DNA, methylation marks।"
+  },
+  {
+   "k": "c2",
+   "card": 2,
+   "label": "2. How It Works",
+   "text": "दूसरा, how it works. Liquid biopsy, Sequencing NGS, Signal origin।"
+  },
+  {
+   "k": "c3",
+   "card": 3,
+   "label": "3. Where It Helps",
+   "text": "तीसरा, where it helps. Pancreatic, यानी no routine screen; Ovarian, यानी no routine screen; Liver, यानी no routine screen।"
+  },
+  {
+   "k": "c4",
+   "card": 4,
+   "label": "4. Its Place",
+   "text": "चौथा, its place. Signal found, फिर Further tests, so Treatment। Adds to screening, never replaces it।"
+  },
+  {
+   "k": "c5",
+   "card": 5,
+   "label": "5. Who Made It",
+   "text": "पाँचवाँ, who made it. GRAIL, US biotech firm; FDA, reportedly cleared।"
+  },
+  {
+   "k": "end",
+   "card": "all",
+   "label": "Full Concept Video on our channel",
+   "text": "पूरा Concept Video हमारे channel पर है, और HD image हमारे Telegram पर। Like, share और subscribe कीजिए।"
+  }
+ ]
+}

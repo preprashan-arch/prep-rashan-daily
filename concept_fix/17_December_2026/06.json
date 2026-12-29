@@ -1,0 +1,48 @@
+{
+ "tid": 6,
+ "name": "Mine Safety in India",
+ "segments": [
+  {
+   "k": "hook",
+   "card": "hero",
+   "label": "Strong laws – why do mines still kill?",
+   "text": "कानून मज़बूत, फिर भी mines में मौतें क्यों? एक picture में समझिए।"
+  },
+  {
+   "k": "c1",
+   "card": 1,
+   "label": "1. The News",
+   "text": "पहला, the news. Chinakuri number तीन, West Bengal, explosion, अठारह dead, about पचास trapped।"
+  },
+  {
+   "k": "c2",
+   "card": 2,
+   "label": "2. Past Disasters",
+   "text": "दूसरा, past disasters. Chasnalla, यानी उन्नीस सौ पचहत्तर, तीन सौ पचहत्तर killed; Meghalaya, यानी February दो हज़ार छब्बीस; Silkyara, यानी इकतालीस trapped।"
+  },
+  {
+   "k": "c3",
+   "card": 3,
+   "label": "3. The Law",
+   "text": "तीसरा, the law. Mines Act, उन्नीस सौ बावन, DGMS, Safety plans, दो हज़ार सत्रह।"
+  },
+  {
+   "k": "c4",
+   "card": 4,
+   "label": "4. Why It Repeats",
+   "text": "चौथा, why it repeats. Warnings ignored, फिर Ventilation fails, so Carbon monoxide। Lessons not applied।"
+  },
+  {
+   "k": "c5",
+   "card": 5,
+   "label": "5. Fixes",
+   "text": "पाँचवाँ, fixes. Root causes, not just the spark; Rescue readiness, pumps, plans।"
+  },
+  {
+   "k": "end",
+   "card": "all",
+   "label": "Full Concept Video on our channel",
+   "text": "पूरा Concept Video हमारे channel पर है, और HD image हमारे Telegram पर। Like, share और subscribe कीजिए।"
+  }
+ ]
+}

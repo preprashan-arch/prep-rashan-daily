@@ -1,0 +1,48 @@
+{
+ "tid": 5,
+ "name": "Private Higher Education",
+ "segments": [
+  {
+   "k": "hook",
+   "card": "hero",
+   "label": "More seats – but fair seats?",
+   "text": "Seats ज़्यादा, पर क्या seats सबके लिए? एक picture में समझिए।"
+  },
+  {
+   "k": "c1",
+   "card": 1,
+   "label": "1. Who Rules",
+   "text": "पहला, who rules. Education, Concurrent List, standards, Union List, higher education।"
+  },
+  {
+   "k": "c2",
+   "card": 2,
+   "label": "2. Reform",
+   "text": "दूसरा, reform. NEP दो हज़ार बीस, यानी light but tight; VBSA Bill, यानी दो हज़ार पच्चीस; One body, यानी three councils।"
+  },
+  {
+   "k": "c3",
+   "card": 3,
+   "label": "3. The Worries",
+   "text": "तीसरा, the worries. High fees, Weak reservation, Dual system।"
+  },
+  {
+   "k": "c4",
+   "card": 4,
+   "label": "4. Keralam 2001",
+   "text": "चौथा, Keralam दो हज़ार एक. Two private colleges, फिर पचास percent merit seats, so Reservation unprotected। More seats is not fair access।"
+  },
+  {
+   "k": "c5",
+   "card": 5,
+   "label": "5. The Tests",
+   "text": "पाँचवाँ, the tests. Rawls, fair equality; Sen, capability।"
+  },
+  {
+   "k": "end",
+   "card": "all",
+   "label": "Full Concept Video on our channel",
+   "text": "पूरा Concept Video हमारे channel पर है, और HD image हमारे Telegram पर। Like, share और subscribe कीजिए।"
+  }
+ ]
+}

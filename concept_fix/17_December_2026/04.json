@@ -1,0 +1,48 @@
+{
+ "tid": 4,
+ "name": "India–EU FTA Signed",
+ "segments": [
+  {
+   "k": "hook",
+   "card": "hero",
+   "label": "Zero tariff – but no free pass?",
+   "text": "Tariff zero, फिर भी रास्ता पूरा साफ़ क्यों नहीं? एक picture में समझिए।"
+  },
+  {
+   "k": "c1",
+   "card": 1,
+   "label": "1. The Deal",
+   "text": "पहला, the deal. India, and the EU, signed, FTA, ब्रसेल्स, December दो हज़ार छब्बीस।"
+  },
+  {
+   "k": "c2",
+   "card": 2,
+   "label": "2. Access",
+   "text": "दूसरा, access. निन्यानवे point पाँच percent, यानी exports covered; नब्बे point सात percent, यानी zero duty, day one; दो हज़ार सत्ताईस, यानी in force expected।"
+  },
+  {
+   "k": "c3",
+   "card": 3,
+   "label": "3. Who Gains",
+   "text": "तीसरा, who gains. Textiles, बारह percent, Leather, सत्रह percent, Marine, छब्बीस percent।"
+  },
+  {
+   "k": "c4",
+   "card": 4,
+   "label": "4. The Catch",
+   "text": "चौथा, the catch. CBAM, फिर EUDR, EPR, so Costlier compliance। Tariffs fall, standards stay।"
+  },
+  {
+   "k": "c5",
+   "card": 5,
+   "label": "5. Still Missing",
+   "text": "पाँचवाँ, still missing. Investment treaty, not agreed; Procurement, left out।"
+  },
+  {
+   "k": "end",
+   "card": "all",
+   "label": "Full Concept Video on our channel",
+   "text": "पूरा Concept Video हमारे channel पर है, और HD image हमारे Telegram पर। Like, share और subscribe कीजिए।"
+  }
+ ]
+}

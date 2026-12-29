@@ -1,0 +1,48 @@
+{
+ "tid": 10,
+ "name": "National Drug Use Survey 2025",
+ "segments": [
+  {
+   "k": "hook",
+   "card": "hero",
+   "label": "How many use drugs, and where?",
+   "text": "देश में कितने लोग drugs लेते हैं, और कहाँ? एक picture में समझिए।"
+  },
+  {
+   "k": "c1",
+   "card": 1,
+   "label": "1. The Survey",
+   "text": "पहला, the survey. बीस लाख, people, from, January दो हज़ार सत्ताईस, expected start।"
+  },
+  {
+   "k": "c2",
+   "card": 2,
+   "label": "2. Who Runs It",
+   "text": "दूसरा, who runs it. Ministry of Social Justice and Empowerment, यानी nodal ministry; NDDTC, यानी AIIMS, New Delhi; Digital app, यानी अठारह languages।"
+  },
+  {
+   "k": "c3",
+   "card": 3,
+   "label": "3. First Time",
+   "text": "तीसरा, first time. Prison inmates, Students, Indigenous use।"
+  },
+  {
+   "k": "c4",
+   "card": 4,
+   "label": "4. The Campaign",
+   "text": "चौथा, the campaign. NAPDDR, फिर Nasha Mukt Bharat, so All districts। From दो सौ बहत्तर districts to all।"
+  },
+  {
+   "k": "c5",
+   "card": 5,
+   "label": "5. Coverage",
+   "text": "पाँचवाँ, coverage. दो सौ बहत्तर, first NMBA districts; All districts, since August दो हज़ार तेईस।"
+  },
+  {
+   "k": "end",
+   "card": "all",
+   "label": "Full Concept Video on our channel",
+   "text": "पूरा Concept Video हमारे channel पर है, और HD image हमारे Telegram पर। Like, share और subscribe कीजिए।"
+  }
+ ]
+}
