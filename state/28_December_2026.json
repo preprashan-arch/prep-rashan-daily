@@ -496,7 +496,7 @@
    "yt_in_comment": false
   },
   "d2-yo-064": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-29T06:18+05:30",
    "id": "cFI-7u40AXM",
@@ -505,7 +505,9 @@
    "thumb": "set",
    "scheduled": "2026-12-29T20:55+05:30",
    "lang": "hi",
-   "tags": "ok"
+   "tags": "ok",
+   "processing": "succeeded",
+   "error": null
   },
   "pa2912-yo-2a": {
    "status": "done",
