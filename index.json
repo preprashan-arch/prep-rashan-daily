@@ -4964,6 +4964,121 @@
    "uploaded_at": "2026-12-29T09:10+00:00",
    "members": "members/posts-2026-12-22.json",
    "n_members": 11
+  },
+  {
+   "date": "2026-12-23",
+   "name": "posts-2026-12-23",
+   "kind": "folder",
+   "size": 50020816,
+   "md5": "665ab83460b68d85eca4d36a3c11901b",
+   "parts": [
+    "posts-2026-12-23/000.part00",
+    "posts-2026-12-23/001.part00",
+    "posts-2026-12-23/002.part00",
+    "posts-2026-12-23/003.part00",
+    "posts-2026-12-23/004.part00",
+    "posts-2026-12-23/005.part00",
+    "posts-2026-12-23/006.part00",
+    "posts-2026-12-23/007.part00",
+    "posts-2026-12-23/008.part00",
+    "posts-2026-12-23/009.part00",
+    "posts-2026-12-23/010.part00"
+   ],
+   "files": [
+    {
+     "name": "00_Posts_2026-12-23.docx",
+     "size": 40604,
+     "md5": "f3c8b8f7dff2f16a3e16e104ac8a3b94",
+     "parts": [
+      "posts-2026-12-23/000.part00"
+     ]
+    },
+    {
+     "name": "0600_Concept-Image-Story-GM-crops-in-India.png",
+     "size": 1032940,
+     "md5": "6a4da005ff7fa4cae556030decf1a53e",
+     "parts": [
+      "posts-2026-12-23/001.part00"
+     ]
+    },
+    {
+     "name": "1000_Concept-Image-Story-Pradhan-Mantri-Viksit-Gram-Swaraj-Yojana.png",
+     "size": 1048532,
+     "md5": "0c44ee00ca29094f3554243649882f2d",
+     "parts": [
+      "posts-2026-12-23/002.part00"
+     ]
+    },
+    {
+     "name": "1200_Concept-Image-Story-Ethics.png",
+     "size": 1021635,
+     "md5": "4de3417b2c2175a458d8317977a9d66f",
+     "parts": [
+      "posts-2026-12-23/003.part00"
+     ]
+    },
+    {
+     "name": "1400_Concept-Image-Story-Gangasagar-Mela.png",
+     "size": 1061359,
+     "md5": "64107e9482222d8860837412bea51d3d",
+     "parts": [
+      "posts-2026-12-23/004.part00"
+     ]
+    },
+    {
+     "name": "1600_Concept-Image-Story-Agriculture-and-the-Concurrent-List.png",
+     "size": 994909,
+     "md5": "296c08688229e391aedc80baa58cac65",
+     "parts": [
+      "posts-2026-12-23/005.part00"
+     ]
+    },
+    {
+     "name": "1800_Concept-Image-Story-Lebanon-on-the-map.png",
+     "size": 1022286,
+     "md5": "972bbfed5ffe38a4bd13609bdbf4a716",
+     "parts": [
+      "posts-2026-12-23/006.part00"
+     ]
+    },
+    {
+     "name": "1820_Mains-video-live-tonight-picture.jpg",
+     "size": 230819,
+     "md5": "f5a62401224b51b1c8bc4828305f80af",
+     "parts": [
+      "posts-2026-12-23/007.part00"
+     ]
+    },
+    {
+     "name": "2000_Concept-Image-Story-Siddha-Day-and-the-Siddha-system.png",
+     "size": 1080176,
+     "md5": "33af4ec1d40921115cee56c8a56d42d7",
+     "parts": [
+      "posts-2026-12-23/008.part00"
+     ]
+    },
+    {
+     "name": "2015_Mains-Answer-Writing-evening-video.mp4",
+     "size": 42255307,
+     "md5": "65e0eb057c24414a12b438b81a806f06",
+     "parts": [
+      "posts-2026-12-23/009.part00"
+     ]
+    },
+    {
+     "name": "2015_Mains-answers-PDF.pdf",
+     "size": 232249,
+     "md5": "96dde057e9c4286d7a34a325a6d8d8be",
+     "parts": [
+      "posts-2026-12-23/010.part00"
+     ]
+    }
+   ],
+   "status": "uploaded",
+   "source": "/tmp/claude-0/s/604739705336/scratchpad/onecopy/miss/2026-12-23",
+   "uploaded_at": "2026-12-29T09:10+00:00",
+   "members": "members/posts-2026-12-23.json",
+   "n_members": 11
   }
  ]
 }
