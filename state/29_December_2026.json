@@ -1,44 +1,92 @@
 {
  "posts": {
   "ci3012-yo-06": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-30T05:06+05:30"
+   "time": "2026-12-30T05:07+05:30",
+   "id": "3qD5GRvqoXY",
+   "url": "https://youtu.be/3qD5GRvqoXY",
+   "uploaded": "2026-12-30T05:06+05:30",
+   "scheduled": "2026-12-30T06:10:00+05:30",
+   "lang": "hi",
+   "tags": "set"
   },
   "ci3012-yo-08": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-30T05:06+05:30"
+   "time": "2026-12-30T05:07+05:30",
+   "id": "BgZV0YrQTT0",
+   "url": "https://youtu.be/BgZV0YrQTT0",
+   "uploaded": "2026-12-30T05:06+05:30",
+   "scheduled": "2026-12-30T08:08:00+05:30",
+   "lang": "hi",
+   "tags": "set"
   },
   "ci3012-yo-10": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-30T05:06+05:30"
+   "time": "2026-12-30T05:07+05:30",
+   "id": "-_obK_sctVQ",
+   "url": "https://youtu.be/-_obK_sctVQ",
+   "uploaded": "2026-12-30T05:07+05:30",
+   "scheduled": "2026-12-30T10:09:00+05:30",
+   "lang": "hi",
+   "tags": "ok"
   },
   "ci3012-yo-12": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-30T05:06+05:30"
+   "time": "2026-12-30T05:07+05:30",
+   "id": "TIoFvzCU0TA",
+   "url": "https://youtu.be/TIoFvzCU0TA",
+   "uploaded": "2026-12-30T05:07+05:30",
+   "scheduled": "2026-12-30T12:08:00+05:30",
+   "lang": "hi",
+   "tags": "set"
   },
   "ci3012-yo-14": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-30T05:06+05:30"
+   "time": "2026-12-30T05:07+05:30",
+   "id": "q1HRtZJ4tz0",
+   "url": "https://youtu.be/q1HRtZJ4tz0",
+   "uploaded": "2026-12-30T05:07+05:30",
+   "scheduled": "2026-12-30T14:02:00+05:30",
+   "lang": "hi",
+   "tags_error": "tags still different after the update"
   },
   "ci3012-yo-16": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-30T05:06+05:30"
+   "time": "2026-12-30T05:07+05:30",
+   "id": "CPiIiqsVA7c",
+   "url": "https://youtu.be/CPiIiqsVA7c",
+   "uploaded": "2026-12-30T05:07+05:30",
+   "scheduled": "2026-12-30T16:09:00+05:30",
+   "lang": "hi",
+   "tags": "set"
   },
   "ci3012-yo-18": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-30T05:06+05:30"
+   "time": "2026-12-30T05:07+05:30",
+   "id": "hMeX6xma47g",
+   "url": "https://youtu.be/hMeX6xma47g",
+   "uploaded": "2026-12-30T05:07+05:30",
+   "scheduled": "2026-12-30T18:07:00+05:30",
+   "lang": "hi",
+   "tags": "ok"
   },
   "ci3012-yo-20": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-30T05:06+05:30"
+   "time": "2026-12-30T05:07+05:30",
+   "id": "erab_PP06Rg",
+   "url": "https://youtu.be/erab_PP06Rg",
+   "uploaded": "2026-12-30T05:07+05:30",
+   "scheduled": "2026-12-30T20:04:00+05:30",
+   "lang": "hi",
+   "tags": "ok"
   }
  },
  "links": {}
