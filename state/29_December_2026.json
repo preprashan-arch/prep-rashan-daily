@@ -1,29 +1,33 @@
 {
  "posts": {
   "ci3012-yo-06": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
-   "time": "2026-12-30T05:07+05:30",
+   "time": "2026-12-30T05:06+05:30",
    "id": "3qD5GRvqoXY",
    "url": "https://youtu.be/3qD5GRvqoXY",
    "uploaded": "2026-12-30T05:06+05:30",
    "scheduled": "2026-12-30T06:10:00+05:30",
    "lang": "hi",
-   "tags": "set"
+   "tags": "set",
+   "processing": "succeeded",
+   "error": null
   },
   "ci3012-yo-08": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
-   "time": "2026-12-30T05:07+05:30",
+   "time": "2026-12-30T05:06+05:30",
    "id": "BgZV0YrQTT0",
    "url": "https://youtu.be/BgZV0YrQTT0",
    "uploaded": "2026-12-30T05:06+05:30",
    "scheduled": "2026-12-30T08:08:00+05:30",
    "lang": "hi",
-   "tags": "set"
+   "tags": "set",
+   "processing": "succeeded",
+   "error": null
   },
   "ci3012-yo-10": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-30T05:07+05:30",
    "id": "-_obK_sctVQ",
@@ -31,10 +35,12 @@
    "uploaded": "2026-12-30T05:07+05:30",
    "scheduled": "2026-12-30T10:09:00+05:30",
    "lang": "hi",
-   "tags": "ok"
+   "tags": "ok",
+   "processing": "succeeded",
+   "error": null
   },
   "ci3012-yo-12": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-30T05:07+05:30",
    "id": "TIoFvzCU0TA",
@@ -42,10 +48,12 @@
    "uploaded": "2026-12-30T05:07+05:30",
    "scheduled": "2026-12-30T12:08:00+05:30",
    "lang": "hi",
-   "tags": "set"
+   "tags": "set",
+   "processing": "succeeded",
+   "error": null
   },
   "ci3012-yo-14": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-30T05:07+05:30",
    "id": "q1HRtZJ4tz0",
@@ -53,10 +61,12 @@
    "uploaded": "2026-12-30T05:07+05:30",
    "scheduled": "2026-12-30T14:02:00+05:30",
    "lang": "hi",
-   "tags_error": "tags still different after the update"
+   "tags_error": "tags still different after the update",
+   "processing": "succeeded",
+   "error": null
   },
   "ci3012-yo-16": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-30T05:07+05:30",
    "id": "CPiIiqsVA7c",
@@ -64,10 +74,12 @@
    "uploaded": "2026-12-30T05:07+05:30",
    "scheduled": "2026-12-30T16:09:00+05:30",
    "lang": "hi",
-   "tags": "set"
+   "tags": "set",
+   "processing": "succeeded",
+   "error": null
   },
   "ci3012-yo-18": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-30T05:07+05:30",
    "id": "hMeX6xma47g",
@@ -75,10 +87,12 @@
    "uploaded": "2026-12-30T05:07+05:30",
    "scheduled": "2026-12-30T18:07:00+05:30",
    "lang": "hi",
-   "tags": "ok"
+   "tags": "ok",
+   "processing": "succeeded",
+   "error": null
   },
   "ci3012-yo-20": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-30T05:07+05:30",
    "id": "erab_PP06Rg",
@@ -86,7 +100,9 @@
    "uploaded": "2026-12-30T05:07+05:30",
    "scheduled": "2026-12-30T20:04:00+05:30",
    "lang": "hi",
-   "tags": "ok"
+   "tags": "ok",
+   "processing": "succeeded",
+   "error": null
   }
  },
  "links": {}
