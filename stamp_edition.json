@@ -1,0 +1,206 @@
+{
+ "result": "PASS",
+ "mode": "SIMPLE_NIGHT",
+ "checked": "2026-12-30T05:09+05:30",
+ "edition": "29_December_2026",
+ "note": "one stamp for the edition (owner, 25 Dec 2026): Complete videos by the old Complete-video check in Step 4, clips by every clip check as before; a file not listed here has no stamp",
+ "files": {
+  "13f677e09ade74b427f7c72bc1526c19": [
+   "pa3012-fa-7q",
+   "pa3012-in-7q"
+  ],
+  "14cae6a314b8042345fe045f803b2c63": [
+   "pa3012-yo-7q"
+  ],
+  "1ac681a11ef4bc17b2013e7eabe97897": [
+   "pa3012-fa-3c",
+   "pa3012-in-3c"
+  ],
+  "236ba5134fbb14cf82752d9c1cce3ead": [
+   "pa3012-yo-5c"
+  ],
+  "288fcacf95804a291c5ca1c96a7d3c8a": [
+   "pa3012-fa-5c",
+   "pa3012-in-5c"
+  ],
+  "2e63cf093f5efd95f48e25e5ba2ea65c": [
+   "pa3012-yo-4q"
+  ],
+  "327decaebfdd5d6055a6942b4030bc68": [
+   "v51-mains-pm-in"
+  ],
+  "3a8b1c87569e45c1f134b3f278a5955b": [
+   "pa3012-fa-1q",
+   "pa3012-in-1q"
+  ],
+  "3ae51d8e1b6752e75ad9a2ce973be177": [
+   "pa3012-fa-3a",
+   "pa3012-in-3a"
+  ],
+  "3d319d6527920a00fcc277a1bfcd01d1": [
+   "pa3012-fa-4q",
+   "pa3012-in-4q"
+  ],
+  "4385ca93ab4133c81ca60a7bf625619b": [
+   "pa3012-yo-5q"
+  ],
+  "459c95f1d4321c47633a9aeed2752caf": [
+   "pa3012-fa-7a",
+   "pa3012-in-7a"
+  ],
+  "47ba08f1877344bbce831d9452d59f5e": [
+   "pa3012-yo-8c"
+  ],
+  "4a6ad11048ea080bb664122764bf018c": [
+   "pa3012-yo-8q"
+  ],
+  "52c5949794586c63c0da356c20449dfb": [
+   "pa3012-yo-1q"
+  ],
+  "57d839598e532901447315fd78a5a87d": [
+   "pa3012-fa-6q",
+   "pa3012-in-6q"
+  ],
+  "5992347493155d506272f2045c530321": [
+   "pa3012-yo-5a"
+  ],
+  "5c927206bfe5fc7ed05c3ed36d009f0f": [
+   "v51-mains-am-in"
+  ],
+  "613971fad2ffc2019826fb9782f54107": [
+   "pa3012-yo-6q"
+  ],
+  "61d4b439c027e51bd12ba25818a5da34": [
+   "pa3012-yo-2c"
+  ],
+  "62a09a6e63bf26d84b665ab8587a5998": [
+   "pa3012-fa-2a",
+   "pa3012-in-2a"
+  ],
+  "64f0be5ba17a7891c3f0fc4bc4c13c73": [
+   "pa3012-yo-7a"
+  ],
+  "6d36a677a6116f2bc606ae7965c8ef88": [
+   "d2-yo-069"
+  ],
+  "764413e3faced85597ddd4559fb34c06": [
+   "pa3012-fa-1c",
+   "pa3012-in-1c"
+  ],
+  "7af56802c3c36dc77fb4e755c4c095d6": [
+   "pa3012-fa-6c",
+   "pa3012-in-6c"
+  ],
+  "7b9c2ed0d117c93f0eb842b22982e58a": [
+   "pa3012-fa-4c",
+   "pa3012-in-4c"
+  ],
+  "7e4f79cbc362af54a905a39351ee7bc7": [
+   "pa3012-fa-1a",
+   "pa3012-in-1a"
+  ],
+  "94ac7ecf805204df2cc5bf4e15b7e678": [
+   "pa3012-yo-3c"
+  ],
+  "995ff05706029d224359e704cb9b4fad": [
+   "pa3012-yo-8a"
+  ],
+  "9b9006b4e59cd5a9008ec95cd1fd055d": [
+   "pa3012-yo-4c"
+  ],
+  "a4f957da2837e186cca580a93c64131b": [
+   "pa3012-yo-6c"
+  ],
+  "acc6e644a47d6527472aaa2fc75974d7": [
+   "pa3012-fa-3q",
+   "pa3012-in-3q"
+  ],
+  "b02b0807d90ab5c033317a3592ef17e1": [
+   "pa3012-fa-8q",
+   "pa3012-in-8q"
+  ],
+  "b0a99d1fe6674ddb748a249af04a9d0b": [
+   "pa3012-fa-8a",
+   "pa3012-in-8a"
+  ],
+  "b1ab0ce17b1b068f2ef74af24b00e9f2": [
+   "d1-yo-068"
+  ],
+  "b843aa35317da32db51b491bada86a33": [
+   "pa3012-yo-1c"
+  ],
+  "be97fe44fad98adb314c28d79a5c424f": [
+   "pa3012-yo-6a"
+  ],
+  "cd07a213001dfeb62569a962a8a766b4": [
+   "pa3012-yo-2q"
+  ],
+  "d18f681701458d2a61a645422135a681": [
+   "pa3012-yo-1a"
+  ],
+  "d300237f66a571dc368bccef68acab21": [
+   "pa3012-yo-7c"
+  ],
+  "d36fcf885fd08659c51bdeed8d69e6aa": [
+   "pa3012-fa-6a",
+   "pa3012-in-6a"
+  ],
+  "d70deb7877a93e919bb74578d9e5289a": [
+   "pa3012-fa-2c",
+   "pa3012-in-2c"
+  ],
+  "d75c15e48a9c5dbd6d611b48ab72aec3": [
+   "pa3012-fa-2q",
+   "pa3012-in-2q"
+  ],
+  "dce5b369dca95554cbafa67fada0016a": [
+   "pa3012-fa-5a",
+   "pa3012-in-5a"
+  ],
+  "e4604855caebae8631bea51e2347b9d4": [
+   "pa3012-yo-3a"
+  ],
+  "e7293055f9744802c3283e003b9603f9": [
+   "pa3012-fa-5q",
+   "pa3012-in-5q"
+  ],
+  "ead2adc764b524c4b52a1f7d221cd553": [
+   "pa3012-yo-2a"
+  ],
+  "ee5c3857ddd65a27583bfc4f7fee5fad": [
+   "pa3012-yo-3q"
+  ],
+  "f7a216d4c440cfe1c07459ac033442f6": [
+   "pa3012-fa-7c",
+   "pa3012-in-7c"
+  ],
+  "f949aaa55f0b0af79b4683ceb6d7f0e0": [
+   "d1-yo-067"
+  ],
+  "fff77de045ad2fb20c6f1264b83d199a": [
+   "pa3012-fa-8c",
+   "pa3012-in-8c"
+  ]
+ },
+ "held": {
+  "1d4996ee056653bfa3dae7fafd717fa6": {
+   "ids": [
+    "pa3012-yo-4a"
+   ],
+   "why": [
+    "A6 span 3 ends in a pause of only 0.15s (3037.72s) – not at a known sentence or piece end (need 0.25s)",
+    "C4 span 3 ends inside a sentence (3037.7s, in \"ये रही answer key.\")"
+   ]
+  },
+  "c903ae5c913e011fc5a09a86b0634f44": {
+   "ids": [
+    "pa3012-fa-4a",
+    "pa3012-in-4a"
+   ],
+   "why": [
+    "A6 span 3 ends in a pause of only 0.15s (3037.72s) – not at a known sentence or piece end (need 0.25s)",
+    "C4 span 3 ends inside a sentence (3037.7s, in \"ये रही answer key.\")"
+   ]
+  }
+ }
+}
