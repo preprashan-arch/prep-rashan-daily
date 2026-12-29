@@ -4849,6 +4849,121 @@
    "uploaded_at": "2026-12-29T09:10+00:00",
    "members": "members/posts-2026-12-21.json",
    "n_members": 4
+  },
+  {
+   "date": "2026-12-22",
+   "name": "posts-2026-12-22",
+   "kind": "folder",
+   "size": 46027999,
+   "md5": "695cddd8c24fe8f37b300710683d803c",
+   "parts": [
+    "posts-2026-12-22/000.part00",
+    "posts-2026-12-22/001.part00",
+    "posts-2026-12-22/002.part00",
+    "posts-2026-12-22/003.part00",
+    "posts-2026-12-22/004.part00",
+    "posts-2026-12-22/005.part00",
+    "posts-2026-12-22/006.part00",
+    "posts-2026-12-22/007.part00",
+    "posts-2026-12-22/008.part00",
+    "posts-2026-12-22/009.part00",
+    "posts-2026-12-22/010.part00"
+   ],
+   "files": [
+    {
+     "name": "00_Posts_2026-12-22.docx",
+     "size": 40689,
+     "md5": "a7c8a9fea6c4e823e0e31ae373ae06e1",
+     "parts": [
+      "posts-2026-12-22/000.part00"
+     ]
+    },
+    {
+     "name": "0800_Concept-Image-Story-Rainwater-harvesting.png",
+     "size": 1027321,
+     "md5": "a0c598200a0e2dfc5ae9933ecf8936b7",
+     "parts": [
+      "posts-2026-12-22/001.part00"
+     ]
+    },
+    {
+     "name": "1000_Concept-Image-Story-House-of-Lords-reform-and-the-Rajya-Sabha.png",
+     "size": 1059321,
+     "md5": "64353318f80d5e6999174073f39e6f5b",
+     "parts": [
+      "posts-2026-12-22/002.part00"
+     ]
+    },
+    {
+     "name": "1200_Concept-Image-Story-Ethics.png",
+     "size": 989055,
+     "md5": "68182eabb0046175daf0076f288772c5",
+     "parts": [
+      "posts-2026-12-22/003.part00"
+     ]
+    },
+    {
+     "name": "1400_Concept-Image-Story-Sessions-of-Parliament.png",
+     "size": 1057817,
+     "md5": "538560c227a2f396f96826022e9ab5f5",
+     "parts": [
+      "posts-2026-12-22/004.part00"
+     ]
+    },
+    {
+     "name": "1600_Concept-Image-Story-Sukapaika-River.png",
+     "size": 1035317,
+     "md5": "a2804535db886797523fd9589dba8e76",
+     "parts": [
+      "posts-2026-12-22/005.part00"
+     ]
+    },
+    {
+     "name": "1800_Concept-Image-Story-Ethiopia-on-the-map.png",
+     "size": 1009580,
+     "md5": "c9390baaef6e0accb4fd7a02d46aa0b9",
+     "parts": [
+      "posts-2026-12-22/006.part00"
+     ]
+    },
+    {
+     "name": "1820_Mains-video-live-tonight-picture.jpg",
+     "size": 215800,
+     "md5": "6732aa2139c741108d182b5b747847c0",
+     "parts": [
+      "posts-2026-12-22/007.part00"
+     ]
+    },
+    {
+     "name": "2000_Concept-Image-Story-Population-policy-and-the-two-child-norm.png",
+     "size": 1045075,
+     "md5": "27b19c5bbcf5c98c4dbefe8fb21266e7",
+     "parts": [
+      "posts-2026-12-22/008.part00"
+     ]
+    },
+    {
+     "name": "2015_Mains-Answer-Writing-evening-video.mp4",
+     "size": 38317579,
+     "md5": "1b45294bc2040b6229e4f40444fc98a0",
+     "parts": [
+      "posts-2026-12-22/009.part00"
+     ]
+    },
+    {
+     "name": "2015_Mains-answers-PDF.pdf",
+     "size": 230445,
+     "md5": "db04f5b75e3f0cea63bb8a8cf7114f69",
+     "parts": [
+      "posts-2026-12-22/010.part00"
+     ]
+    }
+   ],
+   "status": "uploaded",
+   "source": "/tmp/claude-0/s/604739705336/scratchpad/onecopy/miss/2026-12-22",
+   "uploaded_at": "2026-12-29T09:10+00:00",
+   "members": "members/posts-2026-12-22.json",
+   "n_members": 11
   }
  ]
 }
