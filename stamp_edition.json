@@ -1,7 +1,7 @@
 {
  "result": "PASS",
  "mode": "SIMPLE_NIGHT",
- "checked": "2026-12-29T04:58+05:30",
+ "checked": "2026-12-29T06:13+05:30",
  "edition": "28_December_2026",
  "note": "one stamp for the edition (owner, 25 Dec 2026): Complete videos by the old Complete-video check in Step 4, clips by every clip check as before; a file not listed here has no stamp",
  "files": {
@@ -76,6 +76,9 @@
   ],
   "544bc3961d34dd7a686dcb64a4f4586c": [
    "pa2912-yo-3q"
+  ],
+  "5bdde6ca43474f05490d3dcc5533f84c": [
+   "pa2912-yo-2a"
   ],
   "5dcdf630170d14d3b2bc8766e6854cdc": [
    "pa2912-fa-3q",
@@ -157,11 +160,18 @@
    "pa2912-fa-8c",
    "pa2912-in-8c"
   ],
+  "cb5be40d7e0bbbf120d4d1318ed06384": [
+   "pa2912-fa-2a",
+   "pa2912-in-2a"
+  ],
   "cbb65e8f13426429d93508e836755144": [
    "pa2912-yo-4c"
   ],
   "d319d58fc44b2d3098a371e31d6ffcba": [
    "pa2912-yo-6q"
+  ],
+  "db809693344d9860a0cbf7890dc075dc": [
+   "d2-yo-064"
   ],
   "dd25c4eca3ade05e533d2108c406628b": [
    "pa2912-fa-5a",
@@ -175,32 +185,9 @@
    "pa2912-fa-4c",
    "pa2912-in-4c"
   ],
-  "f4ffb85ca1e925c74253d657b5ce745c": [
-   "d2-yo-064"
-  ],
   "fea559aed61368f8b4d690c143fd59d9": [
    "pa2912-yo-8c"
   ]
  },
- "held": {
-  "4466fc3fadb283707a556bb1a44fd4b8": {
-   "ids": [
-    "pa2912-yo-2a"
-   ],
-   "why": [
-    "A6 span 2 starts inside the sound (1192.65s) – no pause there",
-    "A6 span 2 ends inside the sound (1210.31s) – no pause there"
-   ]
-  },
-  "e817cef4d2ba3feab0b5e15c9d1c172a": {
-   "ids": [
-    "pa2912-fa-2a",
-    "pa2912-in-2a"
-   ],
-   "why": [
-    "A6 span 2 starts inside the sound (1192.65s) – no pause there",
-    "A6 span 2 ends inside the sound (1210.31s) – no pause there"
-   ]
-  }
- }
+ "held": {}
 }
