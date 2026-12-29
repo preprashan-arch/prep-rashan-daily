@@ -4736,6 +4736,67 @@
    "n_members": 228,
    "withdrawn_at": "2026-12-29T09:09+00:00",
    "why": "ONE COPY OF EACH POST ON THE PC – owner 29 Dec 2026, OWNER_RULES 63"
+  },
+  {
+   "date": "2026-12-28",
+   "name": "posts-2026-12-28",
+   "kind": "folder",
+   "size": 42536574,
+   "md5": "ea57fc71491bbc1408aac2e32809c82f",
+   "parts": [
+    "posts-2026-12-28/000.part00",
+    "posts-2026-12-28/001.part00",
+    "posts-2026-12-28/002.part00",
+    "posts-2026-12-28/003.part00",
+    "posts-2026-12-28/004.part00"
+   ],
+   "files": [
+    {
+     "name": "00_Posts_2026-12-28.docx",
+     "size": 41388,
+     "md5": "8e3a9f4245a1892d77dd179de944b2b8",
+     "parts": [
+      "posts-2026-12-28/000.part00"
+     ]
+    },
+    {
+     "name": "1130_Concept-3-DCA-page-14-+-concept-GS-II-Corporate-Laws-Bill-2026.jpg",
+     "size": 148485,
+     "md5": "23a8bd7fa8c916cb82f51622651db59b",
+     "parts": [
+      "posts-2026-12-28/001.part00"
+     ]
+    },
+    {
+     "name": "1820_Mains-video-live-tonight-picture.jpg",
+     "size": 230404,
+     "md5": "a51a672b01c1c48325b8de92fb57e7c4",
+     "parts": [
+      "posts-2026-12-28/002.part00"
+     ]
+    },
+    {
+     "name": "2015_Mains-Answer-Writing-evening-video.mp4",
+     "size": 41881141,
+     "md5": "2d57b475ffaa34b8edb9dbfd23756833",
+     "parts": [
+      "posts-2026-12-28/003.part00"
+     ]
+    },
+    {
+     "name": "2015_Mains-answers-PDF.pdf",
+     "size": 235156,
+     "md5": "1ed06828722eaea54b79dada3443ed2d",
+     "parts": [
+      "posts-2026-12-28/004.part00"
+     ]
+    }
+   ],
+   "status": "uploaded",
+   "source": "/tmp/claude-0/s/604739705336/scratchpad/onecopy/miss/2026-12-28",
+   "uploaded_at": "2026-12-29T09:09+00:00",
+   "members": "members/posts-2026-12-28.json",
+   "n_members": 5
   }
  ]
 }
