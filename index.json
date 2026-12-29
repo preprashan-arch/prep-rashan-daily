@@ -5079,6 +5079,103 @@
    "uploaded_at": "2026-12-29T09:10+00:00",
    "members": "members/posts-2026-12-23.json",
    "n_members": 11
+  },
+  {
+   "date": "2026-12-24",
+   "name": "posts-2026-12-24",
+   "kind": "folder",
+   "size": 48665041,
+   "md5": "751b4dd941efa9200641b59bc401cccd",
+   "parts": [
+    "posts-2026-12-24/000.part00",
+    "posts-2026-12-24/001.part00",
+    "posts-2026-12-24/002.part00",
+    "posts-2026-12-24/003.part00",
+    "posts-2026-12-24/004.part00",
+    "posts-2026-12-24/005.part00",
+    "posts-2026-12-24/006.part00",
+    "posts-2026-12-24/007.part00",
+    "posts-2026-12-24/008.part00"
+   ],
+   "files": [
+    {
+     "name": "00_Posts_2026-12-24.docx",
+     "size": 40616,
+     "md5": "be30348854f0910e9dcdf610f43bef57",
+     "parts": [
+      "posts-2026-12-24/000.part00"
+     ]
+    },
+    {
+     "name": "0600_Concept-Image-Story-Indira-Gandhi-Prize-2026.png",
+     "size": 1056165,
+     "md5": "6ee98fb2ce2cd0e851419d6ecbf6147d",
+     "parts": [
+      "posts-2026-12-24/001.part00"
+     ]
+    },
+    {
+     "name": "0800_Concept-Image-Story-Regulating-the-coaching-industry.png",
+     "size": 1065590,
+     "md5": "fb99c91ab47bf0bb0c43ebc768bcba93",
+     "parts": [
+      "posts-2026-12-24/002.part00"
+     ]
+    },
+    {
+     "name": "1200_Concept-Image-Story-Ethics.png",
+     "size": 1044427,
+     "md5": "7c6bd0f0787f3ebb2f0c1f375666f14c",
+     "parts": [
+      "posts-2026-12-24/003.part00"
+     ]
+    },
+    {
+     "name": "1600_Concept-Image-Story-Srinivasa-Ramanujan.png",
+     "size": 1022999,
+     "md5": "805adbabb070089d83faca31cd9cbf23",
+     "parts": [
+      "posts-2026-12-24/004.part00"
+     ]
+    },
+    {
+     "name": "1800_Concept-Image-Story-India-s-fertility-transition.png",
+     "size": 1055706,
+     "md5": "058edd54bc4793ff1563bba80dbcbe14",
+     "parts": [
+      "posts-2026-12-24/005.part00"
+     ]
+    },
+    {
+     "name": "1820_Mains-video-live-tonight-picture.jpg",
+     "size": 219314,
+     "md5": "23111c4f8f39c1d0ee35a7788c983199",
+     "parts": [
+      "posts-2026-12-24/006.part00"
+     ]
+    },
+    {
+     "name": "2015_Mains-Answer-Writing-evening-video.mp4",
+     "size": 42927366,
+     "md5": "e7c2078f95929799355e9c3826e5fdac",
+     "parts": [
+      "posts-2026-12-24/007.part00"
+     ]
+    },
+    {
+     "name": "2015_Mains-answers-PDF.pdf",
+     "size": 232858,
+     "md5": "1f52d629ad5e56f0c825d591ae9fd664",
+     "parts": [
+      "posts-2026-12-24/008.part00"
+     ]
+    }
+   ],
+   "status": "uploaded",
+   "source": "/tmp/claude-0/s/604739705336/scratchpad/onecopy/miss/2026-12-24",
+   "uploaded_at": "2026-12-29T09:10+00:00",
+   "members": "members/posts-2026-12-24.json",
+   "n_members": 9
   }
  ]
 }
