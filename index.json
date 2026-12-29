@@ -5176,6 +5176,58 @@
    "uploaded_at": "2026-12-29T09:10+00:00",
    "members": "members/posts-2026-12-24.json",
    "n_members": 9
+  },
+  {
+   "date": "2026-12-25",
+   "name": "posts-2026-12-25",
+   "kind": "folder",
+   "size": 42855199,
+   "md5": "f7a3b3ad43a10b5df16abfaece50630f",
+   "parts": [
+    "posts-2026-12-25/000.part00",
+    "posts-2026-12-25/001.part00",
+    "posts-2026-12-25/002.part00",
+    "posts-2026-12-25/003.part00"
+   ],
+   "files": [
+    {
+     "name": "00_Posts_2026-12-25.docx",
+     "size": 40465,
+     "md5": "a12854490a7fe68c05885b34ed8b4e17",
+     "parts": [
+      "posts-2026-12-25/000.part00"
+     ]
+    },
+    {
+     "name": "1820_Mains-video-live-tonight-picture.jpg",
+     "size": 214885,
+     "md5": "626a6dc75a3d0004950110f9f592ede2",
+     "parts": [
+      "posts-2026-12-25/001.part00"
+     ]
+    },
+    {
+     "name": "2015_Mains-Answer-Writing-evening-video.mp4",
+     "size": 42366966,
+     "md5": "505917c14dfae130551408db823ee723",
+     "parts": [
+      "posts-2026-12-25/002.part00"
+     ]
+    },
+    {
+     "name": "2015_Mains-answers-PDF.pdf",
+     "size": 232883,
+     "md5": "9570484a64a47f4e40bedfd0a099f177",
+     "parts": [
+      "posts-2026-12-25/003.part00"
+     ]
+    }
+   ],
+   "status": "uploaded",
+   "source": "/tmp/claude-0/s/604739705336/scratchpad/onecopy/miss/2026-12-25",
+   "uploaded_at": "2026-12-29T09:10+00:00",
+   "members": "members/posts-2026-12-25.json",
+   "n_members": 4
   }
  ]
 }
