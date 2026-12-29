@@ -4792,11 +4792,16 @@
      ]
     }
    ],
-   "status": "uploaded",
+   "status": "copied",
    "source": "/tmp/claude-0/s/604739705336/scratchpad/onecopy/miss/2026-12-28",
    "uploaded_at": "2026-12-29T09:09+00:00",
    "members": "members/posts-2026-12-28.json",
-   "n_members": 5
+   "n_members": 5,
+   "copied_at": "2026-12-29T15:40+05:30",
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-28\\",
+   "pc_verified_md5": "ea57fc71491bbc1408aac2e32809c82f",
+   "tag_proof": "pipeline/storage/pc_tag_proof_2026-12-29.xlsx",
+   "release_hold": "owner 29 Dec 2026 15:39: deleting anything in the cloud still needs his separate yes - verified_md5 is left out on purpose so release() keeps the files"
   },
   {
    "date": "2026-12-21",
@@ -4844,11 +4849,16 @@
      ]
     }
    ],
-   "status": "uploaded",
+   "status": "copied",
    "source": "/tmp/claude-0/s/604739705336/scratchpad/onecopy/miss/2026-12-21",
    "uploaded_at": "2026-12-29T09:10+00:00",
    "members": "members/posts-2026-12-21.json",
-   "n_members": 4
+   "n_members": 4,
+   "copied_at": "2026-12-29T15:40+05:30",
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-21\\",
+   "pc_verified_md5": "662e37146a6b287fadcd5d7a7bc8a9b0",
+   "tag_proof": "pipeline/storage/pc_tag_proof_2026-12-29.xlsx",
+   "release_hold": "owner 29 Dec 2026 15:39: deleting anything in the cloud still needs his separate yes - verified_md5 is left out on purpose so release() keeps the files"
   },
   {
    "date": "2026-12-22",
@@ -4959,11 +4969,16 @@
      ]
     }
    ],
-   "status": "uploaded",
+   "status": "copied",
    "source": "/tmp/claude-0/s/604739705336/scratchpad/onecopy/miss/2026-12-22",
    "uploaded_at": "2026-12-29T09:10+00:00",
    "members": "members/posts-2026-12-22.json",
-   "n_members": 11
+   "n_members": 11,
+   "copied_at": "2026-12-29T15:40+05:30",
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-22\\",
+   "pc_verified_md5": "695cddd8c24fe8f37b300710683d803c",
+   "tag_proof": "pipeline/storage/pc_tag_proof_2026-12-29.xlsx",
+   "release_hold": "owner 29 Dec 2026 15:39: deleting anything in the cloud still needs his separate yes - verified_md5 is left out on purpose so release() keeps the files"
   },
   {
    "date": "2026-12-23",
@@ -5074,11 +5089,16 @@
      ]
     }
    ],
-   "status": "uploaded",
+   "status": "copied",
    "source": "/tmp/claude-0/s/604739705336/scratchpad/onecopy/miss/2026-12-23",
    "uploaded_at": "2026-12-29T09:10+00:00",
    "members": "members/posts-2026-12-23.json",
-   "n_members": 11
+   "n_members": 11,
+   "copied_at": "2026-12-29T15:40+05:30",
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-23\\",
+   "pc_verified_md5": "665ab83460b68d85eca4d36a3c11901b",
+   "tag_proof": "pipeline/storage/pc_tag_proof_2026-12-29.xlsx",
+   "release_hold": "owner 29 Dec 2026 15:39: deleting anything in the cloud still needs his separate yes - verified_md5 is left out on purpose so release() keeps the files"
   },
   {
    "date": "2026-12-24",
@@ -5171,11 +5191,16 @@
      ]
     }
    ],
-   "status": "uploaded",
+   "status": "copied",
    "source": "/tmp/claude-0/s/604739705336/scratchpad/onecopy/miss/2026-12-24",
    "uploaded_at": "2026-12-29T09:10+00:00",
    "members": "members/posts-2026-12-24.json",
-   "n_members": 9
+   "n_members": 9,
+   "copied_at": "2026-12-29T15:40+05:30",
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-24\\",
+   "pc_verified_md5": "751b4dd941efa9200641b59bc401cccd",
+   "tag_proof": "pipeline/storage/pc_tag_proof_2026-12-29.xlsx",
+   "release_hold": "owner 29 Dec 2026 15:39: deleting anything in the cloud still needs his separate yes - verified_md5 is left out on purpose so release() keeps the files"
   },
   {
    "date": "2026-12-25",
@@ -5223,11 +5248,16 @@
      ]
     }
    ],
-   "status": "uploaded",
+   "status": "copied",
    "source": "/tmp/claude-0/s/604739705336/scratchpad/onecopy/miss/2026-12-25",
    "uploaded_at": "2026-12-29T09:10+00:00",
    "members": "members/posts-2026-12-25.json",
-   "n_members": 4
+   "n_members": 4,
+   "copied_at": "2026-12-29T15:40+05:30",
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-25\\",
+   "pc_verified_md5": "f7a3b3ad43a10b5df16abfaece50630f",
+   "tag_proof": "pipeline/storage/pc_tag_proof_2026-12-29.xlsx",
+   "release_hold": "owner 29 Dec 2026 15:39: deleting anything in the cloud still needs his separate yes - verified_md5 is left out on purpose so release() keeps the files"
   },
   {
    "date": "2026-12-27",
@@ -5286,11 +5316,16 @@
      ]
     }
    ],
-   "status": "uploaded",
+   "status": "copied",
    "source": "/tmp/claude-0/s/604739705336/scratchpad/onecopy/miss/2026-12-27",
    "uploaded_at": "2026-12-29T09:10+00:00",
    "members": "members/posts-2026-12-27.json",
-   "n_members": 5
+   "n_members": 5,
+   "copied_at": "2026-12-29T15:40+05:30",
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-27\\",
+   "pc_verified_md5": "2030b48c6390502db545790534632fc0",
+   "tag_proof": "pipeline/storage/pc_tag_proof_2026-12-29.xlsx",
+   "release_hold": "owner 29 Dec 2026 15:39: deleting anything in the cloud still needs his separate yes - verified_md5 is left out on purpose so release() keeps the files"
   },
   {
    "date": "2026-12-27",
@@ -5313,11 +5348,16 @@
      ]
     }
    ],
-   "status": "uploaded",
+   "status": "copied",
    "source": "/tmp/claude-0/s/604739705336/scratchpad/onecopy/extra/2026-12-27",
    "uploaded_at": "2026-12-29T10:02+00:00",
    "members": "members/posts-2026-12-27-mains.json",
-   "n_members": 1
+   "n_members": 1,
+   "copied_at": "2026-12-29T15:40+05:30",
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-27\\",
+   "pc_verified_md5": "7691bf3c4fa82852b287bde9163716eb",
+   "tag_proof": "pipeline/storage/pc_tag_proof_2026-12-29.xlsx",
+   "release_hold": "owner 29 Dec 2026 15:39: deleting anything in the cloud still needs his separate yes - verified_md5 is left out on purpose so release() keeps the files"
   }
  ]
 }
