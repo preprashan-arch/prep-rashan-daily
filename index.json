@@ -5397,11 +5397,15 @@
      ]
     }
    ],
-   "status": "uploaded",
+   "status": "copied",
    "source": "/tmp/claude-0/s/604739705336/scratchpad/onecopy/list27/2026-12-27",
    "uploaded_at": "2026-12-29T11:02+00:00",
    "members": "members/posts-2026-12-27-list.json",
-   "n_members": 1
+   "n_members": 1,
+   "copied_at": "2026-12-29T16:33+05:30",
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-27\\",
+   "pc_verified_md5": "e1a9a1bd7be054700cffdcc8828a0e56",
+   "release_hold": "owner 29 Dec 2026: deleting in the cloud needs his separate yes"
   }
  ]
 }
