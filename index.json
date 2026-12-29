@@ -5377,6 +5377,31 @@
    "pc_verified_md5": "7691bf3c4fa82852b287bde9163716eb",
    "tag_proof": "pipeline/storage/pc_tag_proof_2026-12-29.xlsx",
    "release_hold": "owner 29 Dec 2026 15:39: deleting anything in the cloud still needs his separate yes - verified_md5 is left out on purpose so release() keeps the files"
+  },
+  {
+   "date": "2026-12-27",
+   "name": "posts-2026-12-27-list",
+   "kind": "folder",
+   "size": 41064,
+   "md5": "e1a9a1bd7be054700cffdcc8828a0e56",
+   "parts": [
+    "posts-2026-12-27-list/000.part00"
+   ],
+   "files": [
+    {
+     "name": "00_Posts_2026-12-27.docx",
+     "size": 41064,
+     "md5": "94fb90206ef153d981dc8fd2a9ba09ce",
+     "parts": [
+      "posts-2026-12-27-list/000.part00"
+     ]
+    }
+   ],
+   "status": "uploaded",
+   "source": "/tmp/claude-0/s/604739705336/scratchpad/onecopy/list27/2026-12-27",
+   "uploaded_at": "2026-12-29T11:02+00:00",
+   "members": "members/posts-2026-12-27-list.json",
+   "n_members": 1
   }
  ]
 }
