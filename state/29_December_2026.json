@@ -105,16 +105,18 @@
    "error": null
   },
   "d1-yo-067": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
-   "time": "2026-12-30T05:15+05:30",
+   "time": "2026-12-30T05:14+05:30",
    "id": "kwEvhF1UhEo",
    "url": "https://youtu.be/kwEvhF1UhEo",
    "uploaded": "2026-12-30T05:14+05:30",
    "thumb": "set",
    "scheduled": "2026-12-30T05:30+05:30",
    "lang": "hi",
-   "tags": "ok"
+   "tags": "ok",
+   "processing": "succeeded",
+   "error": null
   },
   "d1-yo-068": {
    "status": "done",
