@@ -1295,7 +1295,8 @@
    "processing": "succeeded",
    "tries": 0,
    "time": "2026-12-29T17:58+05:30",
-   "error": null
+   "error": null,
+   "premiere": "set"
   },
   "mains-live-te-29 December 2026": {
    "platform": "telegram",
