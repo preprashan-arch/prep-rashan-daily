@@ -4501,11 +4501,13 @@
     "2026-12-28/Prep-Rashan_Posting_Pack_28_December_2026_Part-2.zip.part03",
     "2026-12-28/Prep-Rashan_Posting_Pack_28_December_2026_Part-2.zip.part04"
    ],
-   "status": "uploaded",
+   "status": "withdrawn",
    "source": "/tmp/claude-0/s/604739705336/scratchpad/endday28/Prep-Rashan_Posting_Pack_28_December_2026_Part-2.zip",
    "uploaded_at": "2026-12-28T16:37+00:00",
    "members": "members/Prep-Rashan_Posting_Pack_28_December_2026_Part-2.zip.json",
-   "n_members": 48
+   "n_members": 48,
+   "withdrawn_at": "2026-12-29T09:09+00:00",
+   "why": "ONE COPY OF EACH POST ON THE PC – owner 29 Dec 2026, OWNER_RULES 63"
   },
   {
    "date": "2026-12-28",
@@ -4592,11 +4594,13 @@
     "vcomp-Weekly_21-26_December_2026/Prep-Rashan_Day_vcomp-Weekly_21-26_December_2026.zip.part26",
     "vcomp-Weekly_21-26_December_2026/Prep-Rashan_Day_vcomp-Weekly_21-26_December_2026.zip.part27"
    ],
-   "status": "uploaded",
+   "status": "withdrawn",
    "source": "/home/claude/scratch/wk_vout2/Weekly_21-26_December_2026",
    "uploaded_at": "2026-12-28T18:13+00:00",
    "members": "members/Prep-Rashan_Day_vcomp-Weekly_21-26_December_2026.zip.json",
-   "n_members": 38
+   "n_members": 38,
+   "withdrawn_at": "2026-12-29T09:09+00:00",
+   "why": "ONE COPY OF EACH POST ON THE PC – owner 29 Dec 2026, OWNER_RULES 63"
   },
   {
    "date": "weekly-2026-12-21",
@@ -4616,11 +4620,13 @@
     "weekly-2026-12-21/Prep-Rashan_Day_weekly-2026-12-21.zip.part09",
     "weekly-2026-12-21/Prep-Rashan_Day_weekly-2026-12-21.zip.part10"
    ],
-   "status": "uploaded",
+   "status": "withdrawn",
    "source": "/home/claude/compilations/weekly/2026-12-21",
    "uploaded_at": "2026-12-28T18:16+00:00",
    "members": "members/Prep-Rashan_Day_weekly-2026-12-21.zip.json",
-   "n_members": 236
+   "n_members": 236,
+   "withdrawn_at": "2026-12-29T09:09+00:00",
+   "why": "ONE COPY OF EACH POST ON THE PC – owner 29 Dec 2026, OWNER_RULES 63"
   },
   {
    "date": "weekly-2026-12-22",
@@ -4641,11 +4647,13 @@
     "weekly-2026-12-22/Prep-Rashan_Day_weekly-2026-12-22.zip.part10",
     "weekly-2026-12-22/Prep-Rashan_Day_weekly-2026-12-22.zip.part11"
    ],
-   "status": "uploaded",
+   "status": "withdrawn",
    "source": "/home/claude/compilations/weekly/2026-12-22",
    "uploaded_at": "2026-12-28T18:20+00:00",
    "members": "members/Prep-Rashan_Day_weekly-2026-12-22.zip.json",
-   "n_members": 248
+   "n_members": 248,
+   "withdrawn_at": "2026-12-29T09:09+00:00",
+   "why": "ONE COPY OF EACH POST ON THE PC – owner 29 Dec 2026, OWNER_RULES 63"
   },
   {
    "date": "weekly-2026-12-23",
@@ -4667,11 +4675,13 @@
     "weekly-2026-12-23/Prep-Rashan_Day_weekly-2026-12-23.zip.part11",
     "weekly-2026-12-23/Prep-Rashan_Day_weekly-2026-12-23.zip.part12"
    ],
-   "status": "uploaded",
+   "status": "withdrawn",
    "source": "/home/claude/compilations/weekly/2026-12-23",
    "uploaded_at": "2026-12-28T18:24+00:00",
    "members": "members/Prep-Rashan_Day_weekly-2026-12-23.zip.json",
-   "n_members": 248
+   "n_members": 248,
+   "withdrawn_at": "2026-12-29T09:09+00:00",
+   "why": "ONE COPY OF EACH POST ON THE PC – owner 29 Dec 2026, OWNER_RULES 63"
   },
   {
    "date": "weekly-2026-12-24",
@@ -4693,11 +4703,13 @@
     "weekly-2026-12-24/Prep-Rashan_Day_weekly-2026-12-24.zip.part11",
     "weekly-2026-12-24/Prep-Rashan_Day_weekly-2026-12-24.zip.part12"
    ],
-   "status": "uploaded",
+   "status": "withdrawn",
    "source": "/home/claude/compilations/weekly/2026-12-24",
    "uploaded_at": "2026-12-28T18:28+00:00",
    "members": "members/Prep-Rashan_Day_weekly-2026-12-24.zip.json",
-   "n_members": 258
+   "n_members": 258,
+   "withdrawn_at": "2026-12-29T09:09+00:00",
+   "why": "ONE COPY OF EACH POST ON THE PC – owner 29 Dec 2026, OWNER_RULES 63"
   },
   {
    "date": "weekly-2026-12-26",
@@ -4717,11 +4729,13 @@
     "weekly-2026-12-26/Prep-Rashan_Day_weekly-2026-12-26.zip.part09",
     "weekly-2026-12-26/Prep-Rashan_Day_weekly-2026-12-26.zip.part10"
    ],
-   "status": "uploaded",
+   "status": "withdrawn",
    "source": "/home/claude/compilations/weekly/2026-12-26",
    "uploaded_at": "2026-12-28T18:30+00:00",
    "members": "members/Prep-Rashan_Day_weekly-2026-12-26.zip.json",
-   "n_members": 228
+   "n_members": 228,
+   "withdrawn_at": "2026-12-29T09:09+00:00",
+   "why": "ONE COPY OF EACH POST ON THE PC – owner 29 Dec 2026, OWNER_RULES 63"
   }
  ]
 }
