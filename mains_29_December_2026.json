@@ -1,0 +1,683 @@
+{
+ "edition": "29 December 2026",
+ "file": "29_December_2026",
+ "date": "30 December 2026",
+ "vote": {
+  "am": "All 10 questions decoded tonight at 8:15 PM on our YouTube – sample answers PDF on Telegram",
+  "pm": "All 10 questions decoded tonight at 8:15 PM on our YouTube – sample answers PDF on Telegram"
+ },
+ "items": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "topic": "watersys",
+   "case": false,
+   "q": "Traditional water systems in India were shaped by local relief, rock and rainfall. Discuss with suitable examples, and examine how far they can support the country's water security today.",
+   "decode": {
+    "directive": "Discuss with examples, then examine how far",
+    "demands": [
+     "1. How relief, rock and rainfall shaped the systems",
+     "2. Suitable examples from different regions",
+     "3. How far they can support water security today"
+    ],
+    "limiters": "Traditional systems; India; suitable examples; 'how far' – show both strengths and limits",
+    "skeleton": "Intro: water stored where it falls → Body: (a) systems by physical setting (b) their use today (c) limits → Conclusion: old wisdom, modern measurement"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Most of India receives its rain in a few monsoon months. Communities therefore built structures that hold, store or guide water according to the land around them."
+    ],
+    [
+     "Shaped by the local setting",
+     "• Himalaya: naulas in Uttarakhand are stone-lined tanks that collect spring water; kuls in Himachal Pradesh lead mountain streams to terraced fields.\n• Arid west: khadins, earthen embankments in Rajasthan, hold runoff so that crops grow on stored moisture; johads recharge groundwater.\n• Laterite hills of Kerala: surangams are horizontal tunnels that draw groundwater out by gravity.\n• South Bihar plain: ahar-pynes trap floodwater on a gentle slope for paddy.\n• Gujarat: vavs, or stepwells, reach a water table that falls sharply in summer."
+    ],
+    [
+     "Support for water security today",
+     "• They recharge aquifers close to the user, at low cost and without displacing people.\n• Village upkeep builds ownership; revived johads in Alwar, Rajasthan, brought water back to dry wells and streams.\n• They cushion drought and floods as rainfall grows erratic.\n• Custom protected quality: naulas were treated as sacred and kept clean."
+    ],
+    [
+     "Limits",
+     "• Their small storage cannot meet the demand of cities, industry or water-hungry crops.\n• Encroachment, silt, falling water tables and the decay of village institutions have weakened many.\n• Unchecked pumping cancels the recharge they provide."
+    ],
+    [
+     "Conclusion",
+     "They complement modern supply; they cannot replace it. Village water budgets, satellite mapping and rural employment works for desilting can revive them, in the spirit of SDG 6."
+    ]
+   ],
+   "check": [
+    "Each example tied to relief, rock or rainfall",
+    "Examples spread over regions – hills, desert, plateau, plain",
+    "'How far' answered with strengths and limits",
+    "Conclusion links old systems with water budgeting"
+   ],
+   "word_count": 232,
+   "narr": {
+    "q": "पहला question, GS paper एक से, पंद्रह marks का, दो सौ पचास words. Traditional water systems in India were shaped by local relief, rock and rainfall. Discuss with suitable examples, and examine how far they can support the country's water security today.",
+    "decode": "इस question को decode करते हैं। Directives हैं discuss और examine। तीन demands हैं, ज़मीन, चट्टान और बारिश ने इन systems को कैसे गढ़ा, अलग अलग इलाक़ों के examples, और आज की water security में इनका योगदान। Limiter है how far, यानी ताक़त और सीमाएँ, दोनों लिखनी हैं।",
+    "a": [
+     "Introduction में कहिए कि भारत के ज़्यादातर हिस्से में, बारिश मॉनसून के कुछ ही महीनों में होती है, इसलिए लोगों ने अपनी ज़मीन के हिसाब से, पानी को रोकने और बचाने के ढाँचे बनाए।",
+     "पहली sub heading, shaped by the local setting। हिमालय में, उत्तराखंड के नौले, spring का पानी जमा करते हैं, और हिमाचल की कूल, पहाड़ी streams को सीढ़ीदार खेतों तक ले जाती हैं। सूखे राजस्थान में, खड़ीन बहते पानी को रोककर ज़मीन में नमी रखता है, और जोहड़ groundwater को recharge करता है। केरल की laterite पहाड़ियों में, सुरंगम यानी आड़ी सुरंगें, gravity से पानी बाहर लाती हैं। दक्षिण बिहार में आहर पाइन, धान के लिए बाढ़ का पानी रोकते हैं। और गुजरात की वाव, गर्मी में नीचे चले गए पानी तक सीढ़ियों से पहुँचाती है।",
+     "दूसरी sub heading, आज का योगदान। ये कम ख़र्च में, और किसी को विस्थापित किए बिना, पास का aquifer भरते हैं। गाँव ख़ुद देखभाल करे, तो अपनापन बढ़ता है, जैसे राजस्थान के अलवर में, जोहड़ फिर से बने, तो सूखे कुओं और streams में पानी लौटा। और अनिश्चित बारिश में, ये सूखे और बाढ़, दोनों का झटका कम करते हैं। और परंपरा ने quality भी बचाई, जैसे नौलों को पवित्र मानकर साफ़ रखा जाता था।",
+     "तीसरी sub heading, limits। इनकी storage छोटी है, इसलिए शहर, industry और ज़्यादा पानी वाली फ़सलों की माँग, इनसे पूरी नहीं होती। कब्ज़ा, गाद, और गाँव की संस्थाओं की कमज़ोरी ने कई ढाँचे बिगाड़ दिए हैं। और बेरोक pumping, इनका recharge बेकार कर देती है।",
+     "Conclusion में लिखिए कि ये modern supply के साथी हैं, उसकी जगह नहीं ले सकते। गाँव का water budget, satellite mapping, और गाद निकालने के काम, इन्हें फिर से ज़िंदा कर सकते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। हर example, ज़मीन, चट्टान या बारिश से जुड़ा है या नहीं, examples अलग अलग इलाक़ों से हैं या नहीं, how far का जवाब, ताक़त और सीमा दोनों से दिया है या नहीं, और conclusion में रास्ता बताया है या नहीं।"
+   }
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "topic": "khadi",
+   "case": false,
+   "q": "Khadi was at once an economic programme and a political symbol of the freedom struggle. Discuss.",
+   "decode": {
+    "directive": "Discuss – both sides of the statement",
+    "demands": [
+     "1. Khadi as an economic programme",
+     "2. Khadi as a political symbol"
+    ],
+    "limiters": "Freedom struggle; 'at once' – show how the two roles strengthened each other",
+    "skeleton": "Intro: from Swadeshi to the charkha → Body: (a) economic programme (b) political symbol (c) limits → Conclusion: self-reliance as freedom"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The Swadeshi movement of 1905 had urged Indians to use Indian goods. Gandhi gave the idea a daily practice – spinning on the charkha and wearing khadi."
+    ],
+    [
+     "An economic programme",
+     "• It offered work to under-employed villagers, above all women, in the lean farm season.\n• It challenged the import of mill cloth that had ruined Indian weavers.\n• The All India Spinners' Association, set up in 1925, organised production, wages and sale."
+    ],
+    [
+     "A political symbol",
+     "• The bonfires of foreign cloth in Non-Cooperation turned dress into protest.\n• One plain cloth blurred lines of class, caste and region, and drew women into public life.\n• The charkha on the 1921 flag design made self-reliance visible."
+    ],
+    [
+     "Limits",
+     "Khadi cost more than mill cloth, so many poor families could not wear it regularly."
+    ],
+    [
+     "Conclusion",
+     "Khadi tied swaraj to the village home. The Khadi and Village Industries Commission carries that livelihood role forward today."
+    ]
+   ],
+   "check": [
+    "Both roles covered – economic and political",
+    "Link between the two, not two separate lists",
+    "Evidence: 1905, 1921, 1925, Non-Cooperation",
+    "A limit noted for balance"
+   ],
+   "word_count": 146,
+   "narr": {
+    "q": "दूसरा question, GS paper एक से, दस marks का, एक सौ पचास words. Khadi was at once an economic programme and a political symbol of the freedom struggle. Discuss.",
+    "decode": "इस question को decode करते हैं। Directive है discuss। दो demands हैं, khadi एक economic programme के रूप में, और khadi एक political symbol के रूप में। At once का मतलब है कि दोनों भूमिकाएँ, एक दूसरे को कैसे मज़बूत करती थीं, ये भी दिखाना है।",
+    "a": [
+     "Introduction में कहिए कि उन्नीस सौ पाँच के स्वदेशी आंदोलन ने, भारतीय सामान अपनाने की बात की थी। गांधी जी ने उसे रोज़ की आदत बनाया, यानी चरखा चलाना, और khadi पहनना।",
+     "पहली sub heading, economic programme। खेती के ख़ाली मौसम में, इसने गाँव के लोगों को, ख़ासकर महिलाओं को काम दिया। इसने उस मिल के कपड़े को चुनौती दी, जिसने भारतीय बुनकरों को बर्बाद किया था। और उन्नीस सौ पच्चीस में बनी All India Spinners Association ने, production, मज़दूरी और बिक्री को संगठित किया।",
+     "दूसरी sub heading, political symbol। Non Cooperation में विदेशी कपड़ों की होली ने, पहनावे को protest बना दिया। एक सादे कपड़े ने, class, caste और इलाक़े का फ़र्क़ धुंधला किया, और महिलाओं को public life में लाया। और उन्नीस सौ इक्कीस के flag design में चरखे ने, आत्मनिर्भरता को सबके सामने रखा।",
+     "तीसरी sub heading, limits। Khadi, मिल के कपड़े से महँगी थी, इसलिए कई ग़रीब परिवार, इसे रोज़ नहीं पहन पाए।",
+     "Conclusion में लिखिए कि khadi ने स्वराज को गाँव के घर से जोड़ा, और रोज़गार की वही भूमिका, आज Khadi and Village Industries Commission निभाता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Economic और political, दोनों भूमिकाएँ आईं या नहीं, उनका आपसी रिश्ता दिखा या नहीं, years सही हैं या नहीं, और balance के लिए एक limit लिखी है या नहीं।"
+   }
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "councils",
+   "case": false,
+   "q": "\"A vote weighted by education sits uneasily with a Constitution founded on universal adult suffrage.\" In the light of this statement, critically examine the case for retaining graduates' and teachers' constituencies in the Legislative Councils.",
+   "decode": {
+    "directive": "Critically examine – the case for, the case against, then a judgement",
+    "demands": [
+     "1. The constitutional basis",
+     "2. The case for retaining them",
+     "3. The case against, and a reasoned view"
+    ],
+    "limiters": "In the light of the statement – political equality is the test; Legislative Councils only",
+    "skeleton": "Intro: Article 171 → Body: (a) case for (b) case against (c) reform options → Conclusion: reasoned view"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Article 171 reserves about one-twelfth of a Legislative Council's seats each for members elected by graduates and by teachers. Six States have Councils. Eligible voters thus get a vote beyond the one that Article 326 gives every adult."
+    ],
+    [
+     "The case for retaining them",
+     "• A second chamber should differ from the Assembly; these seats bring other voices to debate.\n• Teachers can raise questions of education that territorial contests may ignore.\n• They are the only Council seats that citizens fill directly.\n• When the Constitution was framed, literacy was very low, and an informed House was thought to check haste."
+    ],
+    [
+     "The case against",
+     "• Equality: an extra vote for a degree departs from 'one person, one vote, one value'.\n• Weak logic: in Narayanaswami v. Panneerselvam (1972), the Supreme Court held that a candidate need not be a graduate.\n• Exclusion: primary teachers, farmers, workers and other professions have no such vote.\n• Changed times: most legislators in these States now hold degrees.\n• Low participation: rolls are prepared afresh for every election, so many voters drop out."
+    ],
+    [
+     "Options for reform",
+     "• Parliament can change the composition by law under Article 171(2), without a constitutional amendment.\n• The Second Administrative Reforms Commission proposed Councils elected by local bodies, giving Panchayats and Municipalities a voice.\n• Expertise can come through transparent, merit-based nominations.\n• Until then, simple online enrolment is needed."
+    ],
+    [
+     "Conclusion",
+     "Expertise is worth having in a second chamber, but not at the cost of equal votes. Local-body representation and better nominations would serve both aims."
+    ]
+   ],
+   "check": [
+    "Articles 171 and 326 used correctly",
+    "Both sides argued before the judgement",
+    "Evidence: the 1972 ruling, Second ARC",
+    "A clear, reasoned view tied to the statement"
+   ],
+   "word_count": 246,
+   "narr": {
+    "q": "तीसरा question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. \"A vote weighted by education sits uneasily with a Constitution founded on universal adult suffrage.\" In the light of this statement, critically examine the case for retaining graduates' and teachers' constituencies in the Legislative Councils.",
+    "decode": "इस question को decode करते हैं। Directive है critically examine, यानी पक्ष, विपक्ष, और फिर अपनी reasoned राय। तीन demands हैं, constitutional basis, इन सीटों को बनाए रखने के तर्क, और उनके ख़िलाफ़ तर्क। कसौटी statement में दी है, यानी वोट की बराबरी।",
+    "a": [
+     "Introduction में कहिए कि Article एक सौ इकहत्तर, Legislative Council की क़रीब बारहवाँ हिस्सा सीटें graduates को, और उतनी ही teachers को देता है। छह States में Councils हैं। यानी इन voters को, Article तीन सौ छब्बीस वाले वोट के अलावा, एक और वोट मिलता है।",
+     "पहली sub heading, पक्ष में तर्क। दूसरा सदन Assembly से अलग होना चाहिए, और ये सीटें debate में दूसरी आवाज़ें लाती हैं। Teachers, शिक्षा के वो सवाल उठा सकते हैं, जो आम चुनाव में छूट जाते हैं। Council की यही सीटें नागरिक सीधे चुनते हैं। और संविधान बनते समय literacy बहुत कम थी, इसलिए जानकार सदन को, जल्दबाज़ी पर रोक माना गया।",
+     "दूसरी sub heading, विपक्ष में तर्क। पहला, बराबरी, यानी degree पर extra वोट, एक व्यक्ति एक वोट के सिद्धांत से हटता है। दूसरा, कमज़ोर तर्क, क्योंकि उन्नीस सौ बहत्तर में Supreme Court ने कहा कि candidate का graduate होना ज़रूरी नहीं। तीसरा, primary teachers, किसान, मज़दूर और बाक़ी professions बाहर हैं। चौथा, आज इन States के ज़्यादातर MLA ख़ुद graduate हैं। और पाँचवाँ, हर चुनाव से पहले voter list नई बनती है, इसलिए कई लोग छूट जाते हैं।",
+     "तीसरी sub heading, reform के options। Article एक सौ इकहत्तर के clause दो में, Parliament साधारण क़ानून से composition बदल सकती है। Second Administrative Reforms Commission ने, local bodies से चुनी Council का सुझाव दिया था। Expertise, पारदर्शी nominations से आ सकती है। और तब तक, online enrolment आसान होना चाहिए।",
+     "Conclusion में लिखिए कि दूसरे सदन में expertise चाहिए, पर वोट की बराबरी की क़ीमत पर नहीं। Local bodies का प्रतिनिधित्व और बेहतर nominations, दोनों मक़सद पूरे कर सकते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Articles सही हैं या नहीं, दोनों पक्ष आए या नहीं, Supreme Court और Commission का evidence है या नहीं, और आख़िर में साफ़, reasoned राय है या नहीं।"
+   }
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "globalsouth",
+   "case": false,
+   "q": "India has gained visibility as a voice of the Global South, but delivery has not kept pace. Examine the reasons, and suggest measures to close this gap.",
+   "decode": {
+    "directive": "Examine the reasons, then suggest measures",
+    "demands": [
+     "1. Reasons why delivery lags behind visibility",
+     "2. Measures to close the gap"
+    ],
+    "limiters": "Global South; delivery – trade, finance, projects; hidden demand – acknowledge the gains briefly",
+    "skeleton": "Intro: gains in visibility → Body: (a) reasons for the gap (b) measures → Conclusion: from voice to partner"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "India's G20 Presidency helped bring in the African Union, and in 2026 India chaired BRICS. The test now is what partners receive."
+    ],
+    [
+     "Why delivery lags",
+     "• Irregular summitry: the last India–Africa Forum Summit was in 2015; the fourth, due in 2026, was postponed over an Ebola outbreak.\n• Weak follow-up: the Voice of the Global South platform lacks a standing mechanism to track promises.\n• Thin economics: the review of the ASEAN goods agreement is slow, and development finance is limited.\n• Diversity: members differ in debt, dependence and strategic choices."
+    ],
+    [
+     "Measures",
+     "• Hold the Africa summit in 2027, with yearly ministerial reviews.\n• Publish a public tracker of projects and credit lines.\n• Support Indian investment in local manufacturing and critical-mineral processing.\n• Press for a larger, faster New Development Bank and wider use of UPI-type public goods."
+    ],
+    [
+     "Conclusion",
+     "Influence lasts when solidarity shows up as jobs, finance and skills in partner countries."
+    ]
+   ],
+   "check": [
+    "Reasons and measures both covered",
+    "Gains acknowledged in a line, not a page",
+    "Evidence: Africa summit, ASEAN review, BRICS",
+    "Measures say who does what"
+   ],
+   "word_count": 148,
+   "narr": {
+    "q": "चौथा question, GS paper दो से, दस marks का, एक सौ पचास words. India has gained visibility as a voice of the Global South, but delivery has not kept pace. Examine the reasons, and suggest measures to close this gap.",
+    "decode": "इस question को decode करते हैं। Directives हैं examine और suggest। दो demands हैं, delivery पीछे क्यों रह गई, और इस gap को भरने के उपाय। Limiter है delivery, यानी trade, finance और projects की बात करनी है, सिर्फ़ summits की नहीं।",
+    "a": [
+     "Introduction में कहिए कि भारत की G twenty Presidency में African Union को जगह मिली, और दो हज़ार छब्बीस में भारत ने BRICS की अध्यक्षता की। अब कसौटी ये है कि partner देशों को मिला क्या।",
+     "पहली sub heading, delivery पीछे क्यों है। पहला, summits नियमित नहीं हैं। पिछला India Africa Forum Summit दो हज़ार पंद्रह में हुआ, और चौथा, Ebola outbreak की वजह से टल गया। दूसरा, follow up कमज़ोर है, यानी Voice of the Global South के वादों को track करने की, कोई स्थायी व्यवस्था नहीं है। तीसरा, ASEAN goods agreement का review धीमा है, और development finance सीमित है। चौथा, इन देशों की ज़रूरतें और रणनीतियाँ अलग अलग हैं।",
+     "दूसरी sub heading, measures। Africa summit दो हज़ार सत्ताईस में हो, और हर साल ministers उसका review करें। Projects और credit lines का public tracker बने। Local manufacturing और critical minerals की processing में, भारतीय investment को support मिले। और New Development Bank बड़ा और तेज़ बने।",
+     "Conclusion में लिखिए कि असर तब टिकता है, जब एकजुटता, partner देशों में jobs, finance और skills बनकर दिखे।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Reasons और measures, दोनों आए या नहीं, facts सही हैं या नहीं, हर measure में साफ़ है या नहीं कि कौन क्या करेगा, और tone संतुलित है या नहीं।"
+   }
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "jjm",
+   "case": false,
+   "q": "Why is keeping rural taps running a harder task than installing them? Discuss with reference to the Jal Jeevan Mission.",
+   "decode": {
+    "directive": "Explain why, and discuss with reference to the Mission",
+    "demands": [
+     "1. Why running the taps is harder than installing them",
+     "2. How the Mission responds, and what more is needed"
+    ],
+    "limiters": "Rural drinking water; Jal Jeevan Mission; hidden demand – water supply as a service, not a structure",
+    "skeleton": "Intro: coverage so far → Body: (a) why upkeep is harder (b) the Mission's response (c) what more → Conclusion: water as a service"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "By 15 December 2026, about 83% of rural households had a tap connection under the Jal Jeevan Mission, against 17% at its launch in 2019. Now supply must be assured."
+    ],
+    [
+     "Why upkeep is harder",
+     "• Source: groundwater falls in summer and many borewells dry up.\n• Money: power, repairs and staff need steady funds, while user charges are low.\n• Skills: Gram Panchayats often lack operators.\n• Quality: arsenic, fluoride and germs need regular testing."
+    ],
+    [
+     "The Mission's response",
+     "• Its second phase, up to December 2028, shifts from building assets to service delivery.\n• Jal Arpan hands completed schemes to Gram Panchayats; Sujalam Bharat maps supply from source to tap."
+    ],
+    [
+     "What more is needed",
+     "• Fair user charges with support for the poor.\n• Source recharge before new pipes.\n• Local women trained in testing; supply data made public."
+    ],
+    [
+     "Conclusion",
+     "Under Article 21, courts read the right to water into life; only a working tap honours it."
+    ]
+   ],
+   "check": [
+    "'Why' answered with causes, not data alone",
+    "Reference to the Mission's second phase",
+    "Quantity, quality and regularity all covered",
+    "Local bodies at the centre of the solution"
+   ],
+   "word_count": 149,
+   "narr": {
+    "q": "पाँचवाँ question, GS paper दो से, दस marks का, एक सौ पचास words. Why is keeping rural taps running a harder task than installing them? Discuss with reference to the Jal Jeevan Mission.",
+    "decode": "इस question को decode करते हैं। Question why से शुरू है, यानी कारण देने हैं, और फिर Jal Jeevan Mission के reference में discuss करना है। Hidden demand है कि पानी को ढाँचा नहीं, एक service मानकर लिखिए।",
+    "a": [
+     "Introduction में कहिए कि दिसंबर दो हज़ार छब्बीस तक, क़रीब तिरासी percent rural households के पास नल का connection है, जो दो हज़ार उन्नीस में सत्रह percent था। अब काम है, भरोसेमंद supply।",
+     "पहली sub heading, upkeep मुश्किल क्यों है। पहला, source, यानी गर्मी में groundwater नीचे जाता है, और borewell सूख जाते हैं। दूसरा, पैसा, क्योंकि बिजली, repair और staff को लगातार fund चाहिए, और user charges कम हैं। तीसरा, skills, यानी ग्राम पंचायत के पास अक्सर trained operator नहीं होते। चौथा, quality, यानी arsenic, fluoride और germs की नियमित जाँच चाहिए।",
+     "दूसरी sub heading, Mission का जवाब। इसका second phase, दिसंबर दो हज़ार अट्ठाईस तक, ढाँचे से हटकर service पर ज़ोर देता है। जल अर्पण में, पूरी हुई scheme ग्राम पंचायत को सौंपी जाती है, और सुजलम भारत, source से नल तक, पूरी supply का digital map बनाता है।",
+     "तीसरी sub heading, और क्या चाहिए। ठीक user charges, पर ग़रीबों को मदद के साथ। नई pipe से पहले source का recharge। और testing के लिए trained स्थानीय महिलाएँ।",
+     "Conclusion में लिखिए कि courts ने पानी के हक़ को, Article इक्कीस के जीवन के अधिकार से जोड़ा है, और उसका सम्मान, चलता हुआ नल ही करता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Why का जवाब, कारणों से दिया है या नहीं, Mission का second phase आया या नहीं, quantity, quality और regularity, तीनों हैं या नहीं, और हल में ग्राम पंचायत है या नहीं।"
+   }
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "sdgbudget",
+   "case": false,
+   "q": "What is Sustainable Development Goal (SDG) budgeting? Examine how far tagging State budgets to the SDGs can improve development outcomes in India, and suggest measures to make it more credible.",
+   "decode": {
+    "directive": "Define, examine how far, then suggest measures",
+    "demands": [
+     "1. Meaning of SDG budgeting",
+     "2. How far tagging can improve outcomes",
+     "3. Measures for credibility"
+    ],
+    "limiters": "State budgets; India; 'how far' – gains and limits; hidden demand – tagging is not the same as spending better",
+    "skeleton": "Intro: definition and scale → Body: (a) gains (b) limits (c) measures → Conclusion: from label to result"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "SDG budgeting links each budget line to the 17 Goals and their targets, so that a government can see which outcome each rupee supports. States matter most here: they account for about 60% of government spending in India."
+    ],
+    [
+     "How it can help",
+     "• Gaps become visible: low spending with poor progress calls for more funds; high spending with slow progress calls for redesign.\n• Departments can plan backwards from results such as reading skills or safe water.\n• Legislatures and the Comptroller and Auditor General get a sharper tool of scrutiny.\n• Assam, Haryana, Odisha and Meghalaya have led the way, and a common Guide issued in 2026 lets States be compared."
+    ],
+    [
+     "Its limits",
+     "• Tags often describe allocations already made; the IMF finds little evidence that they shift decisions.\n• Relabelling can raise the tagged share without a rupee moving.\n• One scheme serves many goals: an equal split or a single-goal tag is easy, but arbitrary.\n• Skills and data vary widely among States."
+    ],
+    [
+     "Measures",
+     "• Separate the expenditure that can be traced, then divide joint costs by measured effect.\n• Tag while the budget is being prepared, not afterwards.\n• Table an annual SDG Budget Statement in every State legislature, with CAG-supported audit of tags.\n• Prefer a smaller, evidence-based share to a large, loose one.\n• Extend the practice to districts and Panchayats."
+    ],
+    [
+     "Conclusion",
+     "A tag is only a label. It improves lives when it changes the next allocation, which is what the 2030 deadline and Viksit Bharat 2047 demand."
+    ]
+   ],
+   "check": [
+    "Definition first, in one or two lines",
+    "Gains and limits both, as 'how far' asks",
+    "Evidence: States, CAG, IMF finding",
+    "Specific measures, each with an actor"
+   ],
+   "word_count": 242,
+   "narr": {
+    "q": "छठा question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. What is Sustainable Development Goal (SDG) budgeting? Examine how far tagging State budgets to the SDGs can improve development outcomes in India, and suggest measures to make it more credible.",
+    "decode": "इस question को decode करते हैं। पहले definition चाहिए, फिर examine how far, यानी फ़ायदे और सीमाएँ, और आख़िर में suggest measures। Limiter है State budgets। Hidden demand है कि tag लगाना, और बेहतर ख़र्च करना, एक ही बात नहीं है।",
+    "a": [
+     "Introduction में कहिए कि SDG budgeting, हर budget line को, सत्रह Goals और उनके targets से जोड़ती है, ताकि दिखे कि कौन सा रुपया, किस नतीजे के लिए है। States इसलिए अहम हैं, क्योंकि सरकारी ख़र्च का क़रीब साठ percent वही करते हैं।",
+     "पहली sub heading, फ़ायदे। Gaps दिखते हैं, यानी कम ख़र्च और कमज़ोर progress हो, तो fund बढ़ाइए, और ज़्यादा ख़र्च पर भी progress धीमी हो, तो scheme का design बदलिए। Department, नतीजे से शुरू करके पीछे की ओर plan बना सकता है। Legislature और CAG की निगरानी मज़बूत होती है। और असम, हरियाणा, ओडिशा और मेघालय आगे रहे हैं, और अब एक common Guide से States की तुलना हो सकती है।",
+     "दूसरी sub heading, limits। Tag अक्सर, पहले से तय ख़र्च पर लगता है, और IMF को इसका कम ही सबूत मिला, कि इससे फ़ैसले बदलते हैं। सिर्फ़ नाम बदलने से हिस्सा बढ़ा दिख सकता है, जबकि ख़र्च वही रहता है। एक scheme कई goals में मदद करती है, इसलिए बराबर बाँटना या एक ही goal को देना, आसान है, पर मनमाना है। और States की क्षमता अलग अलग है।",
+     "तीसरी sub heading, measures। पहले वो ख़र्च अलग कीजिए जो साफ़ दिखता है, फिर साझा ख़र्च, असर के हिसाब से बाँटिए। Tag, budget बनाते समय लगे, बाद में नहीं। हर State, सालाना SDG Budget Statement legislature में रखे, और CAG की मदद से उसका audit हो। ढीले बड़े आँकड़े से, सबूत वाला छोटा हिस्सा बेहतर है। और इसे ज़िलों और पंचायतों तक ले जाइए।",
+     "Conclusion में लिखिए कि tag सिर्फ़ एक label है। वो ज़िंदगी तब बेहतर करता है, जब अगला allocation उससे बदले।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Definition पहले आई या नहीं, how far में फ़ायदे और सीमाएँ, दोनों हैं या नहीं, States और CAG का evidence है या नहीं, और measures साफ़ और practical हैं या नहीं।"
+   }
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "space",
+   "case": false,
+   "q": "India aims to build a $44-billion space economy by 2033. Examine how commercialisation of the space sector can be reconciled with the developmental mandate of the space programme.",
+   "decode": {
+    "directive": "Examine how – identify the tension, then the ways to reconcile it",
+    "demands": [
+     "1. What commercialisation offers and where it strains the mandate",
+     "2. Ways to reconcile the two"
+    ],
+    "limiters": "India's space sector; developmental mandate – farmers, fishers, disaster warning; hidden demand – ISRO's own capacity",
+    "skeleton": "Intro: Sarabhai's vision and the 2020 reforms → Body: (a) gains (b) strains (c) ways to reconcile → Conclusion: measure by service"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Vikram Sarabhai saw space technology as a tool for solving the problems of society. The reforms of 2020 opened it to private firms; India had about 470 space start-ups by November 2026."
+    ],
+    [
+     "What commerce adds",
+     "Investment, faster innovation, jobs and exports; mature production moves to industry, freeing ISRO for research and human spaceflight."
+    ],
+    [
+     "Where it strains the mandate",
+     "• Profitable services may crowd out disaster warning, or aid to farmers and fishers.\n• Vacancies and over-reliance on outsourcing can erode ISRO's skills; recent PSLV failures are a caution.\n• Publicly funded technology may be sold cheaply without public benefit."
+    ],
+    [
+     "Ways to reconcile",
+     "• Make access and affordability conditions of technology transfer.\n• Let States act as anchor customers for farm, flood and coastal data.\n• Keep integration and testing expertise within ISRO.\n• Give small firms fair access to test facilities."
+    ],
+    [
+     "Conclusion",
+     "Success should be judged by services delivered, not by market size alone."
+    ]
+   ],
+   "check": [
+    "Tension stated clearly before the solutions",
+    "Both sides – commerce and mandate",
+    "Evidence: 2020 reforms, start-ups, PSLV",
+    "Workable measures, including a role for States"
+   ],
+   "word_count": 148,
+   "narr": {
+    "q": "सातवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. India aims to build a $44-billion space economy by 2033. Examine how commercialisation of the space sector can be reconciled with the developmental mandate of the space programme.",
+    "decode": "इस question को decode करते हैं। Directive है examine how, यानी पहले टकराव दिखाइए, फिर उसे सुलझाने के रास्ते। दो demands हैं, commercialisation क्या देता है और कहाँ दबाव डालता है, और दोनों का मेल कैसे हो।",
+    "a": [
+     "Introduction में कहिए कि विक्रम साराभाई के लिए, space technology समाज की समस्याएँ सुलझाने का साधन थी। दो हज़ार बीस के reforms ने इसे private companies के लिए खोला, और अब क़रीब चार सौ सत्तर space start ups हैं।",
+     "पहली sub heading, commerce क्या जोड़ता है। Investment, innovation, jobs और exports। और तैयार technology का production industry को जाने से, ISRO को research और human spaceflight के लिए समय मिलता है।",
+     "दूसरी sub heading, दबाव कहाँ है। मुनाफ़े वाली services, disaster warning, या किसानों और मछुआरों की services को पीछे कर सकती हैं। ख़ाली पद और ज़्यादा outsourcing, ISRO की skills घटा सकते हैं, और PSLV की हाल की असफलताएँ एक चेतावनी हैं। और public पैसे से बनी technology, सस्ते में बिक सकती है।",
+     "तीसरी sub heading, मेल कैसे हो। Technology transfer में, सस्ती और सबकी पहुँच वाली service की शर्त रखिए। States, खेती, बाढ़ और coast के data के पक्के customer बनें। Integration और testing की expertise, ISRO में रहे। और छोटी companies को, test facilities में बराबर मौक़ा मिले।",
+     "Conclusion में लिखिए कि सफलता, सिर्फ़ market के size से नहीं, लोगों तक पहुँची services से नापी जाए।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। टकराव साफ़ बताया या नहीं, commerce और mandate, दोनों पक्ष आए या नहीं, evidence है या नहीं, और उपायों में States की भूमिका है या नहीं।"
+   }
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "gharial",
+   "case": false,
+   "q": "The gharial cannot be saved without saving the river it lives in. Explain this statement, and bring out the key features of the National Action Plan for Gharial (2027–2036).",
+   "decode": {
+    "directive": "Explain the statement, then bring out the features",
+    "demands": [
+     "1. Why the gharial depends on a healthy river",
+     "2. Key features of the Action Plan"
+    ],
+    "limiters": "Gharial; river habitat; the ten-year Plan; hidden demand – an indicator species",
+    "skeleton": "Intro: the species and its status → Body: (a) its need for a living river (b) features of the Plan → Conclusion: what else it needs"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The gharial, a fish-eating crocodilian, is Critically Endangered. The Chambal holds its largest surviving population."
+    ],
+    [
+     "Why the river matters",
+     "• It needs deep, clean, flowing water with enough fish.\n• It nests on sandbanks; sand mining and riverbed farming destroy the nests.\n• Dams and withdrawal of water cut the flow; sudden releases wash away eggs.\n• Fishing nets drown the young.\nA river that holds gharials is thus a healthy river, for people too."
+    ],
+    [
+     "Key features of the Plan",
+     "• Prepared by the Wildlife Institute of India for ten years.\n• First synchronised national survey, with a range-wide count and nesting surveys in 2027–28.\n• Threatened stretches identified; nests protected by fencing.\n• Better captive breeding and release into suitable rivers.\n• Joint action by States and local communities."
+    ],
+    [
+     "Conclusion",
+     "Release alone will not suffice; assured environmental flows, control of sand mining and gear that is safe for wildlife must go with it."
+    ]
+   ],
+   "check": [
+    "The statement explained through habitat needs",
+    "Features of the Plan stated accurately",
+    "Species and river linked – an indicator species",
+    "Conclusion adds what still has to be done"
+   ],
+   "word_count": 147,
+   "narr": {
+    "q": "आठवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. The gharial cannot be saved without saving the river it lives in. Explain this statement, and bring out the key features of the National Action Plan for Gharial (2027–2036).",
+    "decode": "इस question को decode करते हैं। Directives हैं explain और bring out। दो demands हैं, घड़ियाल को स्वस्थ नदी क्यों चाहिए, और National Action Plan की key features। Hidden demand है कि घड़ियाल, नदी की सेहत का indicator है।",
+    "a": [
+     "Introduction में कहिए कि घड़ियाल, मछली खाने वाला crocodilian है, और Critically Endangered है। इसकी सबसे बड़ी बची हुई आबादी चंबल में है।",
+     "पहली sub heading, नदी क्यों ज़रूरी है। इसे गहरा, साफ़, बहता पानी और मछलियाँ चाहिए। ये रेत के किनारों पर अंडे देता है, और sand mining और नदी के पेट में खेती, घोंसले ख़त्म कर देती है। Dams और पानी निकालने से बहाव घटता है, और अचानक छोड़ा गया पानी अंडे बहा देता है। और मछली के जाल में बच्चे फँसकर मरते हैं। यानी जिस नदी में घड़ियाल है, वो नदी लोगों के लिए भी स्वस्थ है।",
+     "दूसरी sub heading, Plan की features। ये दस साल का plan है, जिसे Wildlife Institute of India ने बनाया। पहली बार पूरे देश में एक साथ survey होगा, और दो हज़ार सत्ताईस अट्ठाईस में गिनती और nesting surveys होंगे। ख़तरे वाले हिस्से पहचानकर, घोंसलों की fencing होगी। Captive breeding बेहतर होगी, और घड़ियाल सही नदियों में छोड़े जाएँगे। और States और स्थानीय लोग मिलकर काम करेंगे।",
+     "Conclusion में लिखिए कि सिर्फ़ छोड़ना काफ़ी नहीं है। पक्का environmental flow, sand mining पर रोक, और सुरक्षित जाल भी चाहिए।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Statement, habitat की ज़रूरतों से समझाया या नहीं, Plan की features सही हैं या नहीं, घड़ियाल और नदी का रिश्ता दिखा या नहीं, और conclusion में आगे का काम है या नहीं।"
+   }
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "topic": "ethics",
+   "case": false,
+   "q": "A figure can be accurate and still mislead. Examine the ethical issues involved when public bodies report their own performance, and suggest how honesty in reporting can be ensured.",
+   "decode": {
+    "directive": "Examine the ethical issues, then suggest measures",
+    "demands": [
+     "1. Ethical issues when public bodies report their own performance",
+     "2. How honesty in reporting can be ensured"
+    ],
+    "limiters": "Public bodies; self-reporting; 'accurate and still mislead' – the hidden demand is half-truth, not falsehood",
+    "skeleton": "Intro: accuracy and honesty differ → Body: (a) ethical issues with examples (b) measures → Conclusion: trust"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Accuracy means that a figure is correct. Honesty means that it leaves a true impression. A public body owes citizens both."
+    ],
+    [
+     "Ethical issues",
+     "• Half-truth: counting taps installed, but not taps that run.\n• Relabelling: placing old spending under a new head and calling it progress.\n• Conflict of interest: the body that is judged also writes the report.\n• Pressure from above: staff learn to please, not to inform.\n• Harm to the weak: a hidden gap is a gap that nobody repairs."
+    ],
+    [
+     "Ensuring honesty",
+     "• Report outcomes beside outputs, along with failures and methods.\n• Independent audit, social audit and open data, in the spirit of the Right to Information Act.\n• Protect officers who report bad news, and reward correction.\n• Fix definitions before measuring, so that goalposts do not shift."
+    ],
+    [
+     "Conclusion",
+     "Gandhi treated truth as the basis of public life. A government that admits a shortfall earns the trust needed to correct it."
+    ]
+   ],
+   "check": [
+    "Accuracy and honesty clearly distinguished",
+    "Examples from public administration",
+    "Measures cover system and individual",
+    "Values named – truthfulness, accountability, courage"
+   ],
+   "word_count": 149,
+   "narr": {
+    "q": "नौवाँ question, GS paper चार से, दस marks का, एक सौ पचास words. A figure can be accurate and still mislead. Examine the ethical issues involved when public bodies report their own performance, and suggest how honesty in reporting can be ensured.",
+    "decode": "इस question को decode करते हैं। Directives हैं examine और suggest। दो demands हैं, public bodies जब अपने ही काम की report देती हैं, तब के ethical issues, और ईमानदार reporting के उपाय। Hidden demand है आधा सच, यानी झूठ नहीं, पर भ्रम।",
+    "a": [
+     "Introduction में कहिए कि accuracy का मतलब है, आँकड़ा सही है। Honesty का मतलब है, उससे सही तस्वीर बनती है। Public body को दोनों देने होते हैं।",
+     "पहली sub heading, ethical issues। पहला, आधा सच, यानी लगे हुए नल गिनना, पर ये न बताना कि चलते कितने हैं। दूसरा, relabelling, यानी पुराने ख़र्च को नया नाम देकर, progress कहना। तीसरा, conflict of interest, यानी जिसे परखा जाना है, report वही लिखता है। चौथा, ऊपर का दबाव, जिससे staff सच बताने के बजाय, ख़ुश करना सीखता है। और पाँचवाँ, कमज़ोर का नुक़सान, क्योंकि छिपी कमी को कोई ठीक नहीं करता।",
+     "दूसरी sub heading, honesty कैसे आए। Outputs के साथ outcomes बताइए, और असफलताएँ और तरीक़ा भी। Independent audit, social audit और open data रखिए। बुरी ख़बर बताने वाले officer की रक्षा कीजिए। और नापने से पहले, definition तय कीजिए।",
+     "Conclusion में लिखिए कि गांधी जी, सत्य को public life की बुनियाद मानते थे। जो सरकार कमी मानती है, वो उसे सुधारने का भरोसा भी कमाती है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Accuracy और honesty का फ़र्क़ साफ़ है या नहीं, examples public administration से हैं या नहीं, उपाय practical हैं या नहीं, और values के नाम आए या नहीं।"
+   }
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "topic": "corbett",
+   "case": true,
+   "q": "You are the Director of a tiger reserve. Two days before an official visit by a high dignitary, the local safari operators inform you that they will not provide vehicles. Bills for several earlier official visits, they say, have remained unpaid for over a year, and many drivers have fallen behind on their loans. Your accounts officer finds that most of those trips were never approved in writing, and suggests showing the new vehicles as 'patrolling expenses'. A senior officer tells you on the phone to arrange vehicles 'by any means', and hints that the operators' permits could be reviewed. The operators' leader offers a way out: ignore the overcharging of tourists for one season, and they will forget the old bills. The peak season is on, and hundreds of local families live by this trade.\n(a) Identify the ethical issues and the stakeholders.\n(b) Evaluate your options and suggest a course of action, with reasons.",
+   "decode": {
+    "directive": "Case study – (a) issues and stakeholders, (b) options and a reasoned course of action",
+    "demands": [
+     "(a) Ethical issues and stakeholders",
+     "(b) Options with merits and demerits, and the chosen course"
+    ],
+    "limiters": "Your role as the Director; two days; unpaid dues; false booking of expenses; a hinted threat; a corrupt bargain",
+    "skeleton": "Dilemma → (a) issues + stakeholders → options → chosen course → long-term measures → values"
+   },
+   "answer": [
+    [
+     "The dilemma",
+     "An official visit needs vehicles in two days, but the State has not paid small operators for earlier ones. The convenience of office stands against fairness."
+    ],
+    [
+     "(a) Ethical issues and stakeholders",
+     "• Justice: the State must pay for the services it uses.\n• Misuse of power: threatening permits to obtain free service.\n• Financial integrity: booking the vehicles as patrolling is falsification.\n• Corruption by exchange: letting tourists be cheated to settle a public debt.\n• Weak controls: trips taken without written approval.\n• Stakeholders: drivers and their families, tourists, the dignitary, the senior officer, reserve staff, wildlife and the taxpayer."
+    ],
+    [
+     "Options",
+     "• Coerce the operators: quick, but unjust and an abuse of authority.\n• Accept the false entry or the bargain: easy, but illegal, and it harms tourists.\n• Use the reserve's own vehicles, pay lawfully and begin clearing the dues: slower, yet honest."
+    ],
+    [
+     "Course of action",
+     "• Tell the senior officer the facts in writing, and propose a smaller convoy or a new date.\n• Refuse the false booking and the bargain, and record both.\n• Meet the operators, admit the lapse and give a dated schedule for verifying claims from log books and gate registers.\n• Seek ex post facto sanction for genuine bills.\n• Hire vehicles for this visit only on a written order, with an advance."
+    ],
+    [
+     "Long-term measures and values",
+     "• Fixed rates, a separate budget head and payment within thirty days.\n• No vehicle without a work order; dues displayed publicly.\n• Values: justice, integrity, courage, empathy and accountability."
+    ]
+   ],
+   "check": [
+    "Both parts – (a) and (b)",
+    "All the temptations refused: threat, false entry, bargain",
+    "Options with merits and demerits",
+    "Drivers' dues treated as an issue of justice",
+    "Long-term measures and values named"
+   ],
+   "word_count": 240,
+   "narr": {
+    "q": "दसवाँ question, GS paper चार से, case study, बीस marks का, दो सौ पचास words. You are the Director of a tiger reserve. Two days before an official visit by a high dignitary, the local safari operators inform you that they will not provide vehicles. Bills for several earlier official visits, they say, have remained unpaid for over a year, and many drivers have fallen behind on their loans. Your accounts officer finds that most of those trips were never approved in writing, and suggests showing the new vehicles as 'patrolling expenses'. A senior officer tells you on the phone to arrange vehicles 'by any means', and hints that the operators' permits could be reviewed. The operators' leader offers a way out: ignore the overcharging of tourists for one season, and they will forget the old bills. The peak season is on, and hundreds of local families live by this trade.\n(a) Identify the ethical issues and the stakeholders.\n(b) Evaluate your options and suggest a course of action, with reasons.",
+    "decode": "इस case को decode करते हैं। Part a में ethical issues और stakeholders, और part b में options तौलकर, reasons के साथ course of action देना है। आप tiger reserve के Director हैं, और समय सिर्फ़ दो दिन है।",
+    "a": [
+     "सबसे पहले dilemma। Official visit के लिए गाड़ियाँ चाहिए, पर पिछली visits का पैसा, operators को मिला ही नहीं। यानी पद की सुविधा बनाम fairness।",
+     "Part a, ethical issues। Justice, यानी State जो service ले, उसका पैसा दे। Power का ग़लत इस्तेमाल, यानी permit का डर दिखाकर मुफ़्त service लेना। Financial integrity, क्योंकि गाड़ियों को patrolling में दिखाना, record में झूठ है। सौदेबाज़ी, यानी tourists को ठगने की छूट देकर, सरकारी उधार चुकाना। और कमज़ोर controls, यानी लिखित मंज़ूरी के बिना trips। Stakeholders में drivers और उनके परिवार, tourists, dignitary, senior officer, reserve का staff, wildlife और taxpayer हैं।",
+     "अब options। पहला, operators पर दबाव, जल्दी होगा, पर अन्याय है। दूसरा, झूठी entry या सौदा, आसान है, पर ग़ैर क़ानूनी है। तीसरा, अपनी गाड़ियाँ, क़ानूनी payment, और बक़ाया चुकाने की शुरुआत, धीमा है, पर ईमानदार है।",
+     "Course of action। Senior officer को लिखित में सारे facts बताइए, और छोटा convoy या नई date सुझाइए। झूठी entry और सौदे से मना कीजिए, और दोनों को record कीजिए। Operators से मिलकर ग़लती मानिए, और claims जाँचने की तय dates दीजिए। सही bills के लिए, बाद की मंज़ूरी माँगिए। और इस visit की गाड़ियाँ, लिखित order और advance पर ही लीजिए।",
+     "आख़िर में long term measures और values। तय rates, अलग budget head, और तीस दिन में payment। Work order के बिना कोई गाड़ी नहीं। Values हैं, justice, integrity, courage, empathy और accountability।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Part a और b दोनों आए या नहीं, धमकी, झूठी entry और सौदा, तीनों ठुकराए या नहीं, और course of action, दो दिन में practical है या नहीं।"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "q": "Traditional water systems in India were shaped by local relief, rock and rainfall. Discuss with suitable examples, and examine how far they can support the country's water security today.",
+   "case": false,
+   "topic": "watersys"
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "q": "Khadi was at once an economic programme and a political symbol of the freedom struggle. Discuss.",
+   "case": false,
+   "topic": "khadi"
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "\"A vote weighted by education sits uneasily with a Constitution founded on universal adult suffrage.\" In the light of this statement, critically examine the case for retaining graduates' and teachers' constituencies in the Legislative Councils.",
+   "case": false,
+   "topic": "councils"
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "India has gained visibility as a voice of the Global South, but delivery has not kept pace. Examine the reasons, and suggest measures to close this gap.",
+   "case": false,
+   "topic": "globalsouth"
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "Why is keeping rural taps running a harder task than installing them? Discuss with reference to the Jal Jeevan Mission.",
+   "case": false,
+   "topic": "jjm"
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "What is Sustainable Development Goal (SDG) budgeting? Examine how far tagging State budgets to the SDGs can improve development outcomes in India, and suggest measures to make it more credible.",
+   "case": false,
+   "topic": "sdgbudget"
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "India aims to build a $44-billion space economy by 2033. Examine how commercialisation of the space sector can be reconciled with the developmental mandate of the space programme.",
+   "case": false,
+   "topic": "space"
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "The gharial cannot be saved without saving the river it lives in. Explain this statement, and bring out the key features of the National Action Plan for Gharial (2027–2036).",
+   "case": false,
+   "topic": "gharial"
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "q": "A figure can be accurate and still mislead. Examine the ethical issues involved when public bodies report their own performance, and suggest how honesty in reporting can be ensured.",
+   "case": false,
+   "topic": "ethics"
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "q": "You are the Director of a tiger reserve. Two days before an official visit by a high dignitary, the local safari operators inform you that they will not provide vehicles. Bills for several earlier official visits, they say, have remained unpaid for over a year, and many drivers have fallen behind on their loans. Your accounts officer finds that most of those trips were never approved in writing, and suggests showing the new vehicles as 'patrolling expenses'. A senior officer tells you on the phone to arrange vehicles 'by any means', and hints that the operators' permits could be reviewed. The operators' leader offers a way out: ignore the overcharging of tourists for one season, and they will forget the old bills. The peak season is on, and hundreds of local families live by this trade.\n(a) Identify the ethical issues and the stakeholders.\n(b) Evaluate your options and suggest a course of action, with reasons.",
+   "case": true,
+   "topic": "corbett"
+  }
+ ],
+ "all10": true
+}
