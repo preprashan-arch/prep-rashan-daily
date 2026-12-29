@@ -1277,6 +1277,24 @@
    "tries": 0,
    "time": "2026-12-29T17:40+05:30",
    "boost": "done"
+  },
+  "mains-premiere-29 December 2026": {
+   "platform": "youtube",
+   "status": "done",
+   "id": "A8UqAcznRUQ",
+   "url": "https://youtu.be/A8UqAcznRUQ",
+   "publish_at": "2026-12-29T20:15:00+05:30",
+   "scheduled": "2026-12-29T20:15:00+05:30",
+   "av_check": "PASS",
+   "av_md5": "10fbc260cc7eb540cf56b2535322b187",
+   "via": "own",
+   "thumb": "set",
+   "lang": "hi",
+   "tags": "ok",
+   "uploaded": "2026-12-29T17:57+05:30",
+   "processing": "processing at record time – rechecked after",
+   "tries": 0,
+   "time": "2026-12-29T17:58+05:30"
   }
  },
  "links": {
