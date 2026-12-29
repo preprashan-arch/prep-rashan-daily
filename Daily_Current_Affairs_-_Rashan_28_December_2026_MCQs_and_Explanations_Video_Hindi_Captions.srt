@@ -1075,75 +1075,75 @@ Question number twenty. The UPSC Prep Check. Match List one with List two,
 where List one is Body and List two is Main role: A, CERT In. one,
 
 270
-00:19:09,589 --> 00:19:14,828
+00:19:09,589 --> 00:19:14,761
 Sharing of threat intelligence among banks. B, NCIIPC. two,
 
 271
-00:19:14,828 --> 00:19:20,510
+00:19:14,761 --> 00:19:20,159
 National agency for cyber incident response. C, I four C.
 
 272
-00:19:20,510 --> 00:19:25,882
+00:19:20,159 --> 00:19:25,481
 three, Coordinated police action against cyber crime. D, IB CART.
 
 273
-00:19:25,882 --> 00:19:29,190
+00:19:25,481 --> 00:19:28,892
 four, Protection of critical information infrastructure.
 
 274
-00:19:29,190 --> 00:19:34,960
-Select the correct answer using the code given below: Option A, A, four. B, two.
+00:19:28,892 --> 00:19:34,624
+Select the correct answer using the code given below: Option A, A, four. B,
 
 275
-00:19:34,960 --> 00:19:40,420
-C, three. D, one. Option B, A, two. B, four.
+00:19:34,624 --> 00:19:40,520
+two. C, three. D, one. Option B, A, two. B, four. C, three.
 
 276
-00:19:40,420 --> 00:19:46,000
-C, three. D, one. Option C, A, two. B, three. C,
+00:19:40,520 --> 00:19:46,520
+D, one. Option C, A, two. B, three. C, four. D, one. Option D,
 
 277
-00:19:46,000 --> 00:19:51,980
-four. D, one. Option D, A, two. B, four. C, one. D,
+00:19:46,520 --> 00:19:51,292
+A, two. B, four. C, one. D, three.
 
 278
-00:19:51,980 --> 00:19:55,080
-three. सही जवाब है ऑप्शन बी। CERT In,
+00:19:51,292 --> 00:19:53,580
+सही जवाब है ऑप्शन बी। CERT In,
 
 279
-00:19:55,080 --> 00:19:59,340
+00:19:53,580 --> 00:19:58,200
 cyber incidents पर response देने वाली national agency है, NCIIPC,
 
 280
-00:19:59,340 --> 00:20:03,000
+00:19:58,200 --> 00:20:01,880
 critical information infrastructure को protect करता है, I चार C,
 
 281
-00:20:03,000 --> 00:20:06,540
+00:20:01,880 --> 00:20:05,498
 cyber crime के ख़िलाफ़ law enforcement agencies को साथ लाता है,
 
 282
-00:20:06,540 --> 00:20:10,310
+00:20:05,498 --> 00:20:10,085
 और IB CART में banks आपस में threat intelligence बाँटते हैं।
 
 283
-00:20:10,310 --> 00:20:12,860
+00:20:10,085 --> 00:20:13,218
 Question number twenty one. The UPSC Expert.
 
 284
-00:20:12,860 --> 00:20:17,871
+00:20:13,218 --> 00:20:18,132
 Consider the following statements about the RBI framework for operational risk in
 
 285
-00:20:17,871 --> 00:20:19,414
+00:20:18,132 --> 00:20:19,706
 banks: Statement one:
 
 286
-00:20:19,414 --> 00:20:24,639
+00:20:19,706 --> 00:20:24,656
 The Business Indicator Component is worked out from the financial statements of a
 
 287
-00:20:24,639 --> 00:20:26,164
+00:20:24,656 --> 00:20:26,164
 bank. Statement two:
 
 288

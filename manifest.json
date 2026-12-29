@@ -2596,8 +2596,8 @@
      "level": "intermediate",
      "tid": 7,
      "t0": 1140.07,
-     "t1": 1210.31,
-     "te": 1192.65
+     "t1": 1210.08,
+     "te": 1191.29
     },
     {
      "q": 21,
@@ -2605,7 +2605,7 @@
      "topic": "Cyber risk in banks",
      "level": "hard",
      "tid": 7,
-     "t0": 1210.31,
+     "t0": 1210.08,
      "t1": 1280.58,
      "te": 1261.97
     },
@@ -2886,8 +2886,8 @@
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/28_December_2026/Daily_Current_Affairs_-_Rashan_28_December_2026_MCQs_and_Explanations_Video_Complete.mp4.part00",
       "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/28_December_2026/Daily_Current_Affairs_-_Rashan_28_December_2026_MCQs_and_Explanations_Video_Complete.mp4.part01"
      ],
-     "md5": "f4ffb85ca1e925c74253d657b5ce745c",
-     "size": 107035621,
+     "md5": "db809693344d9860a0cbf7890dc075dc",
+     "size": 106942392,
      "name": "Daily_Current_Affairs_-_Rashan_28_December_2026_MCQs_and_Explanations_Video_Complete.mp4"
     }
    ],
@@ -2895,12 +2895,7 @@
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/28_December_2026/thumb_d2.jpg",
    "v51": true,
    "v51_publish": "20:55",
-   "sync": {
-    "result": "PASS",
-    "md5": "f4ffb85ca1e925c74253d657b5ce745c",
-    "why": [],
-    "checked": "2026-12-29T04:58+05:30"
-   }
+   "rebuilt": "29 Dec 2026 BUILD: Explanations voice piece 20 voiced again in three short chapters (the take had a sound bed, no pause at the clip cut) – same length, only 1154–1224 s changed; set 2 Answer clip re-cut from the rebuilt video"
   },
   {
    "platform": "telegram",
@@ -6062,15 +6057,15 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 9,
-   "length": 57.9,
+   "length": 59.1,
    "clip_at": [
     [
      1121.2,
      1139.98
     ],
     [
-     1192.65,
-     1210.31
+     1191.26,
+     1210.08
     ],
     [
      1261.94,
@@ -6078,32 +6073,23 @@
     ]
    ],
    "media": [
-    "pa2912-in-2a_B1.mp4"
+    "pa2912-in-2a_B1_R1.mp4"
    ],
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/28_December_2026/pa2912-in-2a_B1.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/28_December_2026/pa2912-in-2a_B1_R1.mp4"
      ],
-     "md5": "e817cef4d2ba3feab0b5e15c9d1c172a",
-     "size": 2215681,
-     "name": "pa2912-in-2a_B1.mp4"
+     "md5": "cb5be40d7e0bbbf120d4d1318ed06384",
+     "size": 2211874,
+     "name": "pa2912-in-2a_B1_R1.mp4"
     }
    ],
    "cover": "pa2912-in-2a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/28_December_2026/pa2912-in-2a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-III MCQ answers explained – all 3 levels: Cyber risk in banks\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – Cyber risk in banks | 28 December 2026\nThe questions went live at 8 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 9:30 AM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS3",
    "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (b) A-2, B-4, C-3, D-1\n🏆 The UPSC Expert: (c) II and V only",
-   "sync": {
-    "result": "FAIL",
-    "md5": "e817cef4d2ba3feab0b5e15c9d1c172a",
-    "why": [
-     "A6 span 2 starts inside the sound (1192.65s) – no pause there",
-     "A6 span 2 ends inside the sound (1210.31s) – no pause there"
-    ],
-    "checked": "2026-12-29T04:58+05:30",
-    "checker": "simple"
-   }
+   "recut": "29 Dec 2026 BUILD: Explanations voice piece 20 voiced again in three short chapters (the take had a sound bed, no pause at the clip cut) – same length, only 1154–1224 s changed; set 2 Answer clip re-cut from the rebuilt video"
   },
   {
    "platform": "instagram",
@@ -6256,15 +6242,15 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 9,
-   "length": 57.9,
+   "length": 59.1,
    "clip_at": [
     [
      1121.2,
      1139.98
     ],
     [
-     1192.65,
-     1210.31
+     1191.26,
+     1210.08
     ],
     [
      1261.94,
@@ -6272,31 +6258,22 @@
     ]
    ],
    "media": [
-    "pa2912-in-2a_B1.mp4"
+    "pa2912-in-2a_B1_R1.mp4"
    ],
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/28_December_2026/pa2912-in-2a_B1.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/28_December_2026/pa2912-in-2a_B1_R1.mp4"
      ],
-     "md5": "e817cef4d2ba3feab0b5e15c9d1c172a",
-     "size": 2215681,
-     "name": "pa2912-in-2a_B1.mp4"
+     "md5": "cb5be40d7e0bbbf120d4d1318ed06384",
+     "size": 2211874,
+     "name": "pa2912-in-2a_B1_R1.mp4"
     }
    ],
    "caption": "✅ GS-III MCQ answers explained – all 3 levels: Cyber risk in banks\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – Cyber risk in banks | 28 December 2026\nThe questions went live at 8 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 9:30 AM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (b) A-2, B-4, C-3, D-1\n🏆 The UPSC Expert: (c) II and V only",
    "title": "GS-III | MCQs Explained (3 levels) – Cyber risk in banks | 28 December 2026",
-   "sync": {
-    "result": "FAIL",
-    "md5": "e817cef4d2ba3feab0b5e15c9d1c172a",
-    "why": [
-     "A6 span 2 starts inside the sound (1192.65s) – no pause there",
-     "A6 span 2 ends inside the sound (1210.31s) – no pause there"
-    ],
-    "checked": "2026-12-29T04:58+05:30",
-    "checker": "simple"
-   }
+   "recut": "29 Dec 2026 BUILD: Explanations voice piece 20 voiced again in three short chapters (the take had a sound bed, no pause at the clip cut) – same length, only 1154–1224 s changed; set 2 Answer clip re-cut from the rebuilt video"
   },
   {
    "platform": "facebook",
@@ -6471,15 +6448,15 @@
    "pair_role": "a",
    "deck": "d2",
    "slot": 9,
-   "length": 57.9,
+   "length": 59.1,
    "clip_at": [
     [
      1121.2,
      1139.98
     ],
     [
-     1192.65,
-     1210.31
+     1191.26,
+     1210.08
     ],
     [
      1261.94,
@@ -6487,16 +6464,16 @@
     ]
    ],
    "media": [
-    "pa2912-in-2a_yt_B1_916.mp4"
+    "pa2912-in-2a_yt_B1_R1_916.mp4"
    ],
    "urls": [
     {
      "urls": [
-      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/28_December_2026/pa2912-in-2a_yt_B1_916.mp4"
+      "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/28_December_2026/pa2912-in-2a_yt_B1_R1_916.mp4"
      ],
-     "md5": "4466fc3fadb283707a556bb1a44fd4b8",
-     "size": 2304055,
-     "name": "pa2912-in-2a_yt_B1_916.mp4"
+     "md5": "5bdde6ca43474f05490d3dcc5533f84c",
+     "size": 2354153,
+     "name": "pa2912-in-2a_yt_B1_R1_916.mp4"
     }
    ],
    "answer": "✅ The Concept: (a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I\n🎯 The UPSC Prep-Check: (b) A-2, B-4, C-3, D-1\n🏆 The UPSC Expert: (c) II and V only",
@@ -6521,16 +6498,7 @@
     "Shorts",
     "UPSC MCQ 3 levels"
    ],
-   "sync": {
-    "result": "FAIL",
-    "md5": "4466fc3fadb283707a556bb1a44fd4b8",
-    "why": [
-     "A6 span 2 starts inside the sound (1192.65s) – no pause there",
-     "A6 span 2 ends inside the sound (1210.31s) – no pause there"
-    ],
-    "checked": "2026-12-29T04:58+05:30",
-    "checker": "simple"
-   }
+   "recut": "29 Dec 2026 BUILD: Explanations voice piece 20 voiced again in three short chapters (the take had a sound bed, no pause at the clip cut) – same length, only 1154–1224 s changed; set 2 Answer clip re-cut from the rebuilt video"
   },
   {
    "platform": "youtube",
