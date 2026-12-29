@@ -5228,6 +5228,69 @@
    "uploaded_at": "2026-12-29T09:10+00:00",
    "members": "members/posts-2026-12-25.json",
    "n_members": 4
+  },
+  {
+   "date": "2026-12-27",
+   "name": "posts-2026-12-27",
+   "kind": "folder",
+   "size": 197434792,
+   "md5": "2030b48c6390502db545790534632fc0",
+   "parts": [
+    "posts-2026-12-27/000.part00",
+    "posts-2026-12-27/001.part00",
+    "posts-2026-12-27/001.part01",
+    "posts-2026-12-27/002.part00",
+    "posts-2026-12-27/003.part00",
+    "posts-2026-12-27/004.part00"
+   ],
+   "files": [
+    {
+     "name": "00_Posts_2026-12-27.docx",
+     "size": 41090,
+     "md5": "7b994cb52a4eebe25a11e4bf076b1467",
+     "parts": [
+      "posts-2026-12-27/000.part00"
+     ]
+    },
+    {
+     "name": "1333_Weekly-Revision-GS-3-21-UPSC-Rashan-Weekly-Revision-GS-3-21-26-Decembe.mp4",
+     "size": 123735038,
+     "md5": "7f6d4cbe866d72220cc8d6ad363efe47",
+     "parts": [
+      "posts-2026-12-27/001.part00",
+      "posts-2026-12-27/001.part01"
+     ]
+    },
+    {
+     "name": "1820_Mains-video-live-tonight-picture.jpg",
+     "size": 205673,
+     "md5": "84dca16921081b65f045c61fece70067",
+     "parts": [
+      "posts-2026-12-27/002.part00"
+     ]
+    },
+    {
+     "name": "2015_Mains-Answer-Writing-evening-video.mp4",
+     "size": 73219543,
+     "md5": "9d1508f766034c4ac8e99c15b2e3d805",
+     "parts": [
+      "posts-2026-12-27/003.part00"
+     ]
+    },
+    {
+     "name": "2015_Mains-answers-PDF.pdf",
+     "size": 233448,
+     "md5": "a3ac381e7ffbbac345950b10cd19102b",
+     "parts": [
+      "posts-2026-12-27/004.part00"
+     ]
+    }
+   ],
+   "status": "uploaded",
+   "source": "/tmp/claude-0/s/604739705336/scratchpad/onecopy/miss/2026-12-27",
+   "uploaded_at": "2026-12-29T09:10+00:00",
+   "members": "members/posts-2026-12-27.json",
+   "n_members": 5
   }
  ]
 }
