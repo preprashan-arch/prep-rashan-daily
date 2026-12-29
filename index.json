@@ -5406,6 +5406,161 @@
    "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-27\\",
    "pc_verified_md5": "e1a9a1bd7be054700cffdcc8828a0e56",
    "release_hold": "owner 29 Dec 2026: deleting in the cloud needs his separate yes"
+  },
+  {
+   "date": "2026-12-29",
+   "name": "posts-2026-12-29",
+   "kind": "folder",
+   "size": 581802769,
+   "md5": "ed7e427c5eba2b9cf4051ac05a38efc2",
+   "parts": [
+    "posts-2026-12-29/000.part00",
+    "posts-2026-12-29/001.part00",
+    "posts-2026-12-29/002.part00",
+    "posts-2026-12-29/002.part01",
+    "posts-2026-12-29/003.part00",
+    "posts-2026-12-29/003.part01",
+    "posts-2026-12-29/004.part00",
+    "posts-2026-12-29/005.part00",
+    "posts-2026-12-29/006.part00",
+    "posts-2026-12-29/007.part00",
+    "posts-2026-12-29/008.part00",
+    "posts-2026-12-29/009.part00",
+    "posts-2026-12-29/010.part00",
+    "posts-2026-12-29/011.part00",
+    "posts-2026-12-29/012.part00",
+    "posts-2026-12-29/013.part00",
+    "posts-2026-12-29/014.part00"
+   ],
+   "files": [
+    {
+     "name": "00_Posts_2026-12-29.docx",
+     "size": 41249,
+     "md5": "320c4b5e251bc55011c9a728244f580b",
+     "parts": [
+      "posts-2026-12-29/000.part00"
+     ]
+    },
+    {
+     "name": "0500_Full-video-MCQs-Complete.mp4",
+     "size": 66361775,
+     "md5": "034d666630e5e20b9e9e9fa6d808dcd0",
+     "parts": [
+      "posts-2026-12-29/001.part00"
+     ]
+    },
+    {
+     "name": "0500_Full-video-MCQs-Explanations-Complete.mp4",
+     "size": 106942392,
+     "md5": "db809693344d9860a0cbf7890dc075dc",
+     "parts": [
+      "posts-2026-12-29/002.part00",
+      "posts-2026-12-29/002.part01"
+     ]
+    },
+    {
+     "name": "0500_Full-video-PPT-Complete.mp4",
+     "size": 169734356,
+     "md5": "4d761e7ac4af1ae6e124ae9f16b2ffcd",
+     "parts": [
+      "posts-2026-12-29/003.part00",
+      "posts-2026-12-29/003.part01"
+     ]
+    },
+    {
+     "name": "0600_Concept-Image-Story-Reservation-and-evidence.mp4",
+     "size": 4873833,
+     "md5": "6bbcd8ec8aae0229bc6b47c7cb19ec26",
+     "parts": [
+      "posts-2026-12-29/004.part00"
+     ]
+    },
+    {
+     "name": "0600_Concept-Image-Story-Reservation-and-evidence.png",
+     "size": 1040607,
+     "md5": "430fc82634e89df3a18387e19001b78b",
+     "parts": [
+      "posts-2026-12-29/005.part00"
+     ]
+    },
+    {
+     "name": "0600_Set-quiz-The-Concept-Q10-GS-II-Reservation-and-evidence.jpg",
+     "size": 115910,
+     "md5": "975f7d21aaed7f94e5513837db43b522",
+     "parts": [
+      "posts-2026-12-29/006.part00"
+     ]
+    },
+    {
+     "name": "0600_Set-quiz-UPSC-Expert-Q12-GS-II-Reservation-and-evidence.jpg",
+     "size": 147157,
+     "md5": "ab1f3f29cb2b73913612ddbbacd2b136",
+     "parts": [
+      "posts-2026-12-29/007.part00"
+     ]
+    },
+    {
+     "name": "0600_Set-quiz-UPSC-Prep-Check-Q11-GS-II-Reservation-and-evidence.jpg",
+     "size": 118367,
+     "md5": "d0509482a082709965da7e8e268e4e2f",
+     "parts": [
+      "posts-2026-12-29/008.part00"
+     ]
+    },
+    {
+     "name": "0610_3-level-set-1-questions-GS-II-Reservation-and-evidence.mp4",
+     "size": 6074854,
+     "md5": "169108ff74dbd9381d7bfc2dfcc4dedd",
+     "parts": [
+      "posts-2026-12-29/009.part00"
+     ]
+    },
+    {
+     "name": "0700_Set-1-answers-3-levels-GS-II-Reservation-and-evidence.jpg",
+     "size": 154813,
+     "md5": "6ce9f29d882ff38c74903c9c083b79c9",
+     "parts": [
+      "posts-2026-12-29/010.part00"
+     ]
+    },
+    {
+     "name": "0706_3-level-set-1-answers-+-explanations-GS-II-Reservation-and-evidence.mp4",
+     "size": 2643913,
+     "md5": "046b2de455be89d8362b833ededc75e6",
+     "parts": [
+      "posts-2026-12-29/011.part00"
+     ]
+    },
+    {
+     "name": "0730_Concept-1-DCA-page-10-+-concept-GS-II-Reservation-and-evidence.jpg",
+     "size": 153570,
+     "md5": "251dcbf5d1fc8b333fdf0586d8162ca6",
+     "parts": [
+      "posts-2026-12-29/012.part00"
+     ]
+    },
+    {
+     "name": "0732_Concept-Reel-1-GS-II-Reservation-and-evidence.mp4",
+     "size": 7158672,
+     "md5": "4ca2ce9daba018e9bd5776ad6721a05a",
+     "parts": [
+      "posts-2026-12-29/013.part00"
+     ]
+    },
+    {
+     "name": "0755_Daily-Current-Affairs-Rashan-PDF.pdf",
+     "size": 3107104,
+     "md5": "ca69f8b6ce25d23086e8f2b53497b1ea",
+     "parts": [
+      "posts-2026-12-29/014.part00"
+     ]
+    }
+   ],
+   "status": "uploading",
+   "source": "/tmp/claude-0/s/604739705336/scratchpad/pc29/2026-12-29",
+   "uploaded_at": "2026-12-29T16:28+00:00",
+   "members": "members/posts-2026-12-29.json",
+   "n_members": 96
   }
  ]
 }
