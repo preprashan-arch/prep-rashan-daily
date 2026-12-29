@@ -1,7 +1,7 @@
 {
  "result": "PASS",
  "mode": "SIMPLE_NIGHT",
- "checked": "2026-12-30T05:09+05:30",
+ "checked": "2026-12-30T05:11+05:30",
  "edition": "29_December_2026",
  "note": "one stamp for the edition (owner, 25 Dec 2026): Complete videos by the old Complete-video check in Step 4, clips by every clip check as before; a file not listed here has no stamp",
  "files": {
@@ -28,6 +28,10 @@
   ],
   "327decaebfdd5d6055a6942b4030bc68": [
    "v51-mains-pm-in"
+  ],
+  "33900447e2efb185fbde09f2504b0884": [
+   "pa3012-fa-4a",
+   "pa3012-in-4a"
   ],
   "3a8b1c87569e45c1f134b3f278a5955b": [
    "pa3012-fa-1q",
@@ -86,6 +90,9 @@
   "764413e3faced85597ddd4559fb34c06": [
    "pa3012-fa-1c",
    "pa3012-in-1c"
+  ],
+  "78f0005481b2b6d99f75305dd87748dc": [
+   "pa3012-yo-4a"
   ],
   "7af56802c3c36dc77fb4e755c4c095d6": [
    "pa3012-fa-6c",
@@ -182,25 +189,5 @@
    "pa3012-in-8c"
   ]
  },
- "held": {
-  "1d4996ee056653bfa3dae7fafd717fa6": {
-   "ids": [
-    "pa3012-yo-4a"
-   ],
-   "why": [
-    "A6 span 3 ends in a pause of only 0.15s (3037.72s) – not at a known sentence or piece end (need 0.25s)",
-    "C4 span 3 ends inside a sentence (3037.7s, in \"ये रही answer key.\")"
-   ]
-  },
-  "c903ae5c913e011fc5a09a86b0634f44": {
-   "ids": [
-    "pa3012-fa-4a",
-    "pa3012-in-4a"
-   ],
-   "why": [
-    "A6 span 3 ends in a pause of only 0.15s (3037.72s) – not at a known sentence or piece end (need 0.25s)",
-    "C4 span 3 ends inside a sentence (3037.7s, in \"ये रही answer key.\")"
-   ]
-  }
- }
+ "held": {}
 }
