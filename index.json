@@ -4151,9 +4151,10 @@
    "uploaded_at": "2026-12-25T12:18+05:30",
    "members": "members/Prep-Rashan_Day_vstore-2026-12-24.zip.json",
    "n_members": 14,
-   "verified_md5": "ae07503b983fd875763f53344ded12f2",
    "copied_at": "2026-12-26T15:42+05:30",
-   "copied_to": "E:\\Download\\Prep-Rashan Archive\\vstore-2026-12-24\\Prep-Rashan_Day_vstore-2026-12-24.zip (2 pieces + Join_Prep-Rashan_Day_vstore-2026-12-24.zip.cmd)"
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\vstore-2026-12-24\\Prep-Rashan_Day_vstore-2026-12-24.zip (2 pieces + Join_Prep-Rashan_Day_vstore-2026-12-24.zip.cmd)",
+   "pc_verified_md5": "ae07503b983fd875763f53344ded12f2",
+   "release_hold": "owner 29 Dec 2026 15:39: deleting anything in the cloud still needs his separate yes - to lift: rename pc_verified_md5 back to verified_md5"
   },
   {
    "date": "2026-12-25",
@@ -4171,9 +4172,10 @@
    "uploaded_at": "2026-12-25T16:29+00:00",
    "members": "members/Prep-Rashan_Posting_Pack_25_December_2026_Part-1.zip.json",
    "n_members": 37,
-   "verified_md5": "bba46ac6890269ccefe812727d0fce3a",
    "copied_at": "2026-12-26T15:42+05:30",
-   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-25\\Prep-Rashan_Posting_Pack_25_December_2026_Part-1.zip"
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-25\\Prep-Rashan_Posting_Pack_25_December_2026_Part-1.zip",
+   "pc_verified_md5": "bba46ac6890269ccefe812727d0fce3a",
+   "release_hold": "owner 29 Dec 2026 15:39: deleting anything in the cloud still needs his separate yes - to lift: rename pc_verified_md5 back to verified_md5"
   },
   {
    "date": "2026-12-25",
@@ -4191,9 +4193,10 @@
    "uploaded_at": "2026-12-25T16:31+00:00",
    "members": "members/Prep-Rashan_Posting_Pack_25_December_2026_Part-2.zip.json",
    "n_members": 93,
-   "verified_md5": "93f0382915eb8a311f36470a5b64fe46",
    "copied_at": "2026-12-26T15:42+05:30",
-   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-25\\Prep-Rashan_Posting_Pack_25_December_2026_Part-2.zip"
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-25\\Prep-Rashan_Posting_Pack_25_December_2026_Part-2.zip",
+   "pc_verified_md5": "93f0382915eb8a311f36470a5b64fe46",
+   "release_hold": "owner 29 Dec 2026 15:39: deleting anything in the cloud still needs his separate yes - to lift: rename pc_verified_md5 back to verified_md5"
   },
   {
    "date": "vstore-2026-12-26",
@@ -4212,9 +4215,10 @@
    "uploaded_at": "2026-12-27T11:33+05:30",
    "members": "members/Prep-Rashan_Day_vstore-2026-12-26.zip.json",
    "n_members": 30,
-   "verified_md5": "8ee877d762aa7d3cfaa33b083c15fc57",
    "copied_at": "2026-12-27T13:29+05:30",
-   "copied_to": "E:\\Download\\Prep-Rashan Archive\\vstore-2026-12-26\\Prep-Rashan_Day_vstore-2026-12-26.zip (2 pieces + Join_Prep-Rashan_Day_vstore-2026-12-26.zip.cmd)"
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\vstore-2026-12-26\\Prep-Rashan_Day_vstore-2026-12-26.zip (2 pieces + Join_Prep-Rashan_Day_vstore-2026-12-26.zip.cmd)",
+   "pc_verified_md5": "8ee877d762aa7d3cfaa33b083c15fc57",
+   "release_hold": "owner 29 Dec 2026 15:39: deleting anything in the cloud still needs his separate yes - to lift: rename pc_verified_md5 back to verified_md5"
   },
   {
    "date": "vcomp-Weekly_23-28_November_2026",
@@ -4245,9 +4249,10 @@
    "uploaded_at": "2026-12-27T08:53+00:00",
    "members": "members/Prep-Rashan_Day_vcomp-Weekly_23-28_November_2026.zip.json",
    "n_members": 12,
-   "verified_md5": "041bb22928d5a7f0714d609fb67acb1b",
    "copied_at": "2026-12-28T12:51+05:30",
-   "copied_to": "E:\\Download\\Prep-Rashan Archive\\vcomp-Weekly_23-28_November_2026\\Prep-Rashan_Day_vcomp-Weekly_23-28_November_2026.zip (5 pieces + Join_Prep-Rashan_Day_vcomp-Weekly_23-28_November_2026.zip.cmd)"
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\vcomp-Weekly_23-28_November_2026\\Prep-Rashan_Day_vcomp-Weekly_23-28_November_2026.zip (5 pieces + Join_Prep-Rashan_Day_vcomp-Weekly_23-28_November_2026.zip.cmd)",
+   "pc_verified_md5": "041bb22928d5a7f0714d609fb67acb1b",
+   "release_hold": "owner 29 Dec 2026 15:39: deleting anything in the cloud still needs his separate yes - to lift: rename pc_verified_md5 back to verified_md5"
   },
   {
    "date": "docs-Weekly_23-28_November_2026",
@@ -4267,9 +4272,10 @@
    "uploaded_at": "2026-12-27T08:54+00:00",
    "members": "members/Prep-Rashan_Day_docs-Weekly_23-28_November_2026.zip.json",
    "n_members": 244,
-   "verified_md5": "fb6f81e8c028bd236a9b4de0fcd54d81",
    "copied_at": "2026-12-28T13:12+05:30",
-   "copied_to": "E:\\Download\\Prep-Rashan Archive\\docs-Weekly_23-28_November_2026\\Prep-Rashan_Day_docs-Weekly_23-28_November_2026.zip (2 pieces + Join_Prep-Rashan_Day_docs-Weekly_23-28_November_2026.zip.cmd)"
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\docs-Weekly_23-28_November_2026\\Prep-Rashan_Day_docs-Weekly_23-28_November_2026.zip (2 pieces + Join_Prep-Rashan_Day_docs-Weekly_23-28_November_2026.zip.cmd)",
+   "pc_verified_md5": "fb6f81e8c028bd236a9b4de0fcd54d81",
+   "release_hold": "owner 29 Dec 2026 15:39: deleting anything in the cloud still needs his separate yes - to lift: rename pc_verified_md5 back to verified_md5"
   },
   {
    "date": "2026-12-27",
@@ -4287,9 +4293,10 @@
    "uploaded_at": "2026-12-27T16:39+00:00",
    "members": "members/Prep-Rashan_Posting_Pack_27_December_2026_Part-1.zip.json",
    "n_members": 37,
-   "verified_md5": "531a601584fcdde75de5cf9f6500f0e8",
    "copied_at": "2026-12-28T13:12+05:30",
-   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-27\\Prep-Rashan_Posting_Pack_27_December_2026_Part-1.zip"
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-27\\Prep-Rashan_Posting_Pack_27_December_2026_Part-1.zip",
+   "pc_verified_md5": "531a601584fcdde75de5cf9f6500f0e8",
+   "release_hold": "owner 29 Dec 2026 15:39: deleting anything in the cloud still needs his separate yes - to lift: rename pc_verified_md5 back to verified_md5"
   },
   {
    "date": "2026-12-27",
@@ -4306,9 +4313,10 @@
    "uploaded_at": "2026-12-27T16:40+00:00",
    "members": "members/Prep-Rashan_Posting_Pack_27_December_2026_Part-2.zip.json",
    "n_members": 47,
-   "verified_md5": "df313c1b69fa45d05a380c4755fee435",
    "copied_at": "2026-12-28T13:12+05:30",
-   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-27\\Prep-Rashan_Posting_Pack_27_December_2026_Part-2.zip"
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-27\\Prep-Rashan_Posting_Pack_27_December_2026_Part-2.zip",
+   "pc_verified_md5": "df313c1b69fa45d05a380c4755fee435",
+   "release_hold": "owner 29 Dec 2026 15:39: deleting anything in the cloud still needs his separate yes - to lift: rename pc_verified_md5 back to verified_md5"
   },
   {
    "date": "2026-12-27",
@@ -4326,9 +4334,10 @@
    "uploaded_at": "2026-12-27T16:41+00:00",
    "members": "members/Prep-Rashan_Posting_Pack_27_December_2026_Part-3.zip.json",
    "n_members": 4,
-   "verified_md5": "f67bfc95e55af4e817061adf934f81ec",
    "copied_at": "2026-12-28T13:12+05:30",
-   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-27\\Prep-Rashan_Posting_Pack_27_December_2026_Part-3.zip"
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-27\\Prep-Rashan_Posting_Pack_27_December_2026_Part-3.zip",
+   "pc_verified_md5": "f67bfc95e55af4e817061adf934f81ec",
+   "release_hold": "owner 29 Dec 2026 15:39: deleting anything in the cloud still needs his separate yes - to lift: rename pc_verified_md5 back to verified_md5"
   },
   {
    "date": "2026-12-27",
@@ -4346,9 +4355,10 @@
    "uploaded_at": "2026-12-27T16:42+00:00",
    "members": "members/Prep-Rashan_Posting_Pack_27_December_2026_Part-4.zip.json",
    "n_members": 3,
-   "verified_md5": "e6beeab4d57f19e1bd13a734f54a0e50",
    "copied_at": "2026-12-28T13:13+05:30",
-   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-27\\Prep-Rashan_Posting_Pack_27_December_2026_Part-4.zip"
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-27\\Prep-Rashan_Posting_Pack_27_December_2026_Part-4.zip",
+   "pc_verified_md5": "e6beeab4d57f19e1bd13a734f54a0e50",
+   "release_hold": "owner 29 Dec 2026 15:39: deleting anything in the cloud still needs his separate yes - to lift: rename pc_verified_md5 back to verified_md5"
   },
   {
    "date": "2026-12-27",
@@ -4366,9 +4376,10 @@
    "uploaded_at": "2026-12-27T16:43+00:00",
    "members": "members/Prep-Rashan_Posting_Pack_27_December_2026_Part-5.zip.json",
    "n_members": 3,
-   "verified_md5": "b65bc3393ece2d2fae15d98a95b9c82b",
    "copied_at": "2026-12-28T13:13+05:30",
-   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-27\\Prep-Rashan_Posting_Pack_27_December_2026_Part-5.zip"
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-27\\Prep-Rashan_Posting_Pack_27_December_2026_Part-5.zip",
+   "pc_verified_md5": "b65bc3393ece2d2fae15d98a95b9c82b",
+   "release_hold": "owner 29 Dec 2026 15:39: deleting anything in the cloud still needs his separate yes - to lift: rename pc_verified_md5 back to verified_md5"
   },
   {
    "date": "2026-12-27",
@@ -4386,9 +4397,10 @@
    "uploaded_at": "2026-12-27T16:44+00:00",
    "members": "members/Prep-Rashan_Posting_Pack_27_December_2026_Part-6.zip.json",
    "n_members": 3,
-   "verified_md5": "b63bb572bb894076b6807a84732f8202",
    "copied_at": "2026-12-28T13:13+05:30",
-   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-27\\Prep-Rashan_Posting_Pack_27_December_2026_Part-6.zip"
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-27\\Prep-Rashan_Posting_Pack_27_December_2026_Part-6.zip",
+   "pc_verified_md5": "b63bb572bb894076b6807a84732f8202",
+   "release_hold": "owner 29 Dec 2026 15:39: deleting anything in the cloud still needs his separate yes - to lift: rename pc_verified_md5 back to verified_md5"
   },
   {
    "date": "2026-12-27",
@@ -4406,9 +4418,10 @@
    "uploaded_at": "2026-12-27T16:45+00:00",
    "members": "members/Prep-Rashan_Posting_Pack_27_December_2026_Part-7.zip.json",
    "n_members": 3,
-   "verified_md5": "efcee3b1b7a1e617fbeddf3a095bc8a9",
    "copied_at": "2026-12-28T13:13+05:30",
-   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-27\\Prep-Rashan_Posting_Pack_27_December_2026_Part-7.zip"
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-27\\Prep-Rashan_Posting_Pack_27_December_2026_Part-7.zip",
+   "pc_verified_md5": "efcee3b1b7a1e617fbeddf3a095bc8a9",
+   "release_hold": "owner 29 Dec 2026 15:39: deleting anything in the cloud still needs his separate yes - to lift: rename pc_verified_md5 back to verified_md5"
   },
   {
    "date": "2026-12-27",
@@ -4426,9 +4439,10 @@
    "uploaded_at": "2026-12-27T16:46+00:00",
    "members": "members/Prep-Rashan_Posting_Pack_27_December_2026_Part-8.zip.json",
    "n_members": 2,
-   "verified_md5": "c7bec31de0ebea9c8e27726c769e1f40",
    "copied_at": "2026-12-28T13:13+05:30",
-   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-27\\Prep-Rashan_Posting_Pack_27_December_2026_Part-8.zip"
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-27\\Prep-Rashan_Posting_Pack_27_December_2026_Part-8.zip",
+   "pc_verified_md5": "c7bec31de0ebea9c8e27726c769e1f40",
+   "release_hold": "owner 29 Dec 2026 15:39: deleting anything in the cloud still needs his separate yes - to lift: rename pc_verified_md5 back to verified_md5"
   },
   {
    "date": "2026-12-27",
@@ -4445,9 +4459,10 @@
    "uploaded_at": "2026-12-27T16:46+00:00",
    "members": "members/Prep-Rashan_Posting_Pack_27_December_2026_Part-9.zip.json",
    "n_members": 6,
-   "verified_md5": "3a4931db2081efa3c9dc861654bd95ba",
    "copied_at": "2026-12-28T13:13+05:30",
-   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-27\\Prep-Rashan_Posting_Pack_27_December_2026_Part-9.zip"
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-27\\Prep-Rashan_Posting_Pack_27_December_2026_Part-9.zip",
+   "pc_verified_md5": "3a4931db2081efa3c9dc861654bd95ba",
+   "release_hold": "owner 29 Dec 2026 15:39: deleting anything in the cloud still needs his separate yes - to lift: rename pc_verified_md5 back to verified_md5"
   },
   {
    "date": "2026-12-27",
@@ -4464,9 +4479,10 @@
    "uploaded_at": "2026-12-27T16:47+00:00",
    "members": "members/Prep-Rashan_Posting_Pack_27_December_2026_Part-10.zip.json",
    "n_members": 48,
-   "verified_md5": "834a76e66a135da1dfa77a286df94242",
    "copied_at": "2026-12-28T13:13+05:30",
-   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-27\\Prep-Rashan_Posting_Pack_27_December_2026_Part-10.zip"
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-27\\Prep-Rashan_Posting_Pack_27_December_2026_Part-10.zip",
+   "pc_verified_md5": "834a76e66a135da1dfa77a286df94242",
+   "release_hold": "owner 29 Dec 2026 15:39: deleting anything in the cloud still needs his separate yes - to lift: rename pc_verified_md5 back to verified_md5"
   },
   {
    "date": "2026-12-28",
@@ -4485,9 +4501,10 @@
    "uploaded_at": "2026-12-28T16:36+00:00",
    "members": "members/Prep-Rashan_Posting_Pack_28_December_2026_Part-1.zip.json",
    "n_members": 89,
-   "verified_md5": "9a5b06fc00eec49049370090da70289a",
    "copied_at": "2026-12-29T13:37+05:30",
-   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-28\\Prep-Rashan_Posting_Pack_28_December_2026_Part-1.zip"
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-28\\Prep-Rashan_Posting_Pack_28_December_2026_Part-1.zip",
+   "pc_verified_md5": "9a5b06fc00eec49049370090da70289a",
+   "release_hold": "owner 29 Dec 2026 15:39: deleting anything in the cloud still needs his separate yes - to lift: rename pc_verified_md5 back to verified_md5"
   },
   {
    "date": "2026-12-28",
@@ -4523,9 +4540,10 @@
    "uploaded_at": "2026-12-28T16:37+00:00",
    "members": "members/Prep-Rashan_Posting_Pack_28_December_2026_Part-3.zip.json",
    "n_members": 62,
-   "verified_md5": "7cfa29e6bbb919fb184bbd0ecca028a5",
    "copied_at": "2026-12-29T13:37+05:30",
-   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-28\\Prep-Rashan_Posting_Pack_28_December_2026_Part-3.zip"
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-28\\Prep-Rashan_Posting_Pack_28_December_2026_Part-3.zip",
+   "pc_verified_md5": "7cfa29e6bbb919fb184bbd0ecca028a5",
+   "release_hold": "owner 29 Dec 2026 15:39: deleting anything in the cloud still needs his separate yes - to lift: rename pc_verified_md5 back to verified_md5"
   },
   {
    "date": "docs-Weekly_21-26_December_2026",
@@ -4555,9 +4573,10 @@
    "uploaded_at": "2026-12-28T18:05+00:00",
    "members": "members/Prep-Rashan_Day_docs-Weekly_21-26_December_2026.zip.json",
    "n_members": 275,
-   "verified_md5": "74b85b0ab30af27930d3d2a48969e5ab",
    "copied_at": "2026-12-29T13:37+05:30",
-   "copied_to": "E:\\Download\\Prep-Rashan Archive\\docs-Weekly_21-26_December_2026\\Prep-Rashan_Day_docs-Weekly_21-26_December_2026.zip (5 pieces + Join_Prep-Rashan_Day_docs-Weekly_21-26_December_2026.zip.cmd)"
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\docs-Weekly_21-26_December_2026\\Prep-Rashan_Day_docs-Weekly_21-26_December_2026.zip (5 pieces + Join_Prep-Rashan_Day_docs-Weekly_21-26_December_2026.zip.cmd)",
+   "pc_verified_md5": "74b85b0ab30af27930d3d2a48969e5ab",
+   "release_hold": "owner 29 Dec 2026 15:39: deleting anything in the cloud still needs his separate yes - to lift: rename pc_verified_md5 back to verified_md5"
   },
   {
    "date": "vcomp-Weekly_21-26_December_2026",
