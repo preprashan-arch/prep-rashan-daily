@@ -1638,6 +1638,18 @@
    "tries": 0,
    "time": "2026-12-29T21:36+05:30",
    "boost": "done"
+  },
+  "day-zip-2026-12-29": {
+   "status": "done",
+   "parts": 2,
+   "mb": 662,
+   "md5": [
+    "8b7f4265be4ebced15be9ec75c565d17",
+    "4e1b7357003c99af445696de69f5d45c"
+   ],
+   "to": "chat only",
+   "tries": 0,
+   "time": "2026-12-29T22:01+05:30"
   }
  },
  "links": {
