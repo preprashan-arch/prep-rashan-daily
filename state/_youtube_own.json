@@ -4,14 +4,47 @@
  "run": {
   "date": "2026-12-29",
   "started": "2026-12-29T06:18+05:30",
-  "phase": "processing",
+  "phase": "finished",
   "items": 2,
-  "done": [],
+  "done": [
+   {
+    "file": "28_December_2026",
+    "id": "d2-yo-064",
+    "title": "48 MCQs Explained in Hindi: Chad on the map, Palua ladu and GI tags & more | 28 December 2",
+    "status": "done",
+    "video": "cFI-7u40AXM",
+    "url": "https://youtu.be/cFI-7u40AXM",
+    "via": "own",
+    "uploaded": "2026-12-29T06:18+05:30",
+    "thumb": "set",
+    "scheduled": "2026-12-29T20:55+05:30",
+    "lang": "hi",
+    "tags": "ok",
+    "processing": "succeeded",
+    "time": "2026-12-29T06:18+05:30"
+   },
+   {
+    "file": "28_December_2026",
+    "id": "pa2912-yo-2a",
+    "title": "GS-III MCQ Answers (3 levels): Cyber risk in banks | 28 December 2026 #Shorts",
+    "status": "done",
+    "video": "U-Fbuiuz-Ys",
+    "url": "https://youtu.be/U-Fbuiuz-Ys",
+    "via": "own",
+    "uploaded": "2026-12-29T06:18+05:30",
+    "scheduled": "2026-12-29T09:10:00+05:30",
+    "lang": "hi",
+    "tags": "set",
+    "processing": "succeeded",
+    "time": "2026-12-29T06:18+05:30"
+   }
+  ],
   "processing": [],
   "fallback": [],
   "alerts": [],
   "todo_old": [],
   "mode": "morning",
+  "finished": "2026-12-29T06:30+05:30",
   "updated": "2026-12-29T06:30+05:30"
  },
  "check": {
