@@ -496,9 +496,16 @@
    "yt_in_comment": false
   },
   "d2-yo-064": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2026-12-29T06:18+05:30"
+   "time": "2026-12-29T06:18+05:30",
+   "id": "cFI-7u40AXM",
+   "url": "https://youtu.be/cFI-7u40AXM",
+   "uploaded": "2026-12-29T06:18+05:30",
+   "thumb": "set",
+   "scheduled": "2026-12-29T20:55+05:30",
+   "lang": "hi",
+   "tags": "ok"
   },
   "pa2912-yo-2a": {
    "status": "uploading",
@@ -508,6 +515,7 @@
  },
  "links": {
   "YT_PPT": "https://youtu.be/MzJPGUX2qe4",
-  "YT_MCQ": "https://youtu.be/mA9bHeAO1Y4"
+  "YT_MCQ": "https://youtu.be/mA9bHeAO1Y4",
+  "YT_EXP": "https://youtu.be/cFI-7u40AXM"
  }
 }
