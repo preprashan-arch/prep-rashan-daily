@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-29T20:13:00+05:30",
- "count": 2,
- "items": [
-  {
-   "short": "9SZ3vuAvlmc",
-   "ppt": "MzJPGUX2qe4",
-   "edition_date": "28 December 2026",
-   "ready_from": "2026-12-29T05:30:00+05:30"
-  },
-  {
-   "short": "OEWy_P14DSY",
-   "ppt": "MzJPGUX2qe4",
-   "edition_date": "28 December 2026",
-   "ready_from": "2026-12-29T05:30:00+05:30"
-  }
- ],
+ "updated": "2026-12-29T21:38:00+05:30",
+ "count": 0,
+ "items": [],
  "script_sha256": "26a4e5b3c24cbb1219a9df6b3b63bed34c25176e726783046f4134a5565ad168"
 }
