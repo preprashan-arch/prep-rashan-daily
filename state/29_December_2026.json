@@ -131,16 +131,18 @@
    "error": null
   },
   "d2-yo-069": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
-   "time": "2026-12-30T05:15+05:30",
+   "time": "2026-12-30T05:14+05:30",
    "id": "mQ5jkua6QfY",
    "url": "https://youtu.be/mQ5jkua6QfY",
    "uploaded": "2026-12-30T05:14+05:30",
    "thumb": "set",
    "scheduled": "2026-12-30T20:55+05:30",
    "lang": "hi",
-   "tags": "set"
+   "tags": "set",
+   "processing": "succeeded",
+   "error": null
   },
   "pa3012-yo-1q": {
    "status": "done",
