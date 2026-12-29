@@ -895,7 +895,9 @@
    "photo_id": "122120428497531280",
    "url": "https://www.facebook.com/122107782309531280/posts/122120428515531280",
    "tries": 0,
-   "time": "2026-12-29T11:33+05:30"
+   "time": "2026-12-29T11:33+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa2912-in-3c": {
    "status": "done",
