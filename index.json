@@ -6295,6 +6295,62 @@
    "pc_verified_md5": "ed7e427c5eba2b9cf4051ac05a38efc2",
    "release_hold": "owner 29 Dec 2026: deleting in the cloud needs his separate yes",
    "tag_proof": "prep-rashan-voice pipeline/storage/pc_tag_proof_2026-12-30.json"
+  },
+  {
+   "date": "2026-12-30",
+   "name": "posts-2026-12-30",
+   "kind": "folder",
+   "size": 844435939,
+   "md5": "9a45bd79c611e4463801b8bda398d8ba",
+   "parts": [
+    "posts-2026-12-30/000.part00",
+    "posts-2026-12-30/001.part00",
+    "posts-2026-12-30/002.part00",
+    "posts-2026-12-30/002.part01",
+    "posts-2026-12-30/003.part00",
+    "posts-2026-12-30/003.part01"
+   ],
+   "files": [
+    {
+     "name": "00_Posts_2026-12-30.docx",
+     "size": 41375,
+     "md5": "2c42d1fceaaf4a73d4d2c4befd14fdef",
+     "parts": [
+      "posts-2026-12-30/000.part00"
+     ]
+    },
+    {
+     "name": "0500_Full-video-MCQs-Complete.mp4",
+     "size": 75174266,
+     "md5": "b1ab0ce17b1b068f2ef74af24b00e9f2",
+     "parts": [
+      "posts-2026-12-30/001.part00"
+     ]
+    },
+    {
+     "name": "0500_Full-video-MCQs-Explanations-Complete.mp4",
+     "size": 114023628,
+     "md5": "6d36a677a6116f2bc606ae7965c8ef88",
+     "parts": [
+      "posts-2026-12-30/002.part00",
+      "posts-2026-12-30/002.part01"
+     ]
+    },
+    {
+     "name": "0500_Full-video-PPT-Complete.mp4",
+     "size": 187570212,
+     "md5": "f949aaa55f0b0af79b4683ceb6d7f0e0",
+     "parts": [
+      "posts-2026-12-30/003.part00",
+      "posts-2026-12-30/003.part01"
+     ]
+    }
+   ],
+   "status": "uploading",
+   "source": "/home/claude/scratch/one_copy/2026-12-30",
+   "uploaded_at": "2026-12-30T16:33+00:00",
+   "members": "members/posts-2026-12-30.json",
+   "n_members": 97
   }
  ]
 }
