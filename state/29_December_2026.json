@@ -1253,7 +1253,7 @@
    "lang": "hi",
    "tags": "ok",
    "uploaded": "2026-12-30T17:15+05:30",
-   "processing": "processing at record time – rechecked after",
+   "processing": "succeeded",
    "tries": 0,
    "time": "2026-12-30T17:20+05:30",
    "error": null
