@@ -587,6 +587,28 @@
    "tries": 0,
    "time": "2026-12-30T07:39+05:30",
    "boost": "done"
+  },
+  "v51-pdf-dca": {
+   "status": "done",
+   "id": 3605,
+   "url": "https://t.me/Prep_Rashan/3605",
+   "tries": 0,
+   "time": "2026-12-30T07:56+05:30"
+  },
+  "v51-pdf-mcq": {
+   "status": "done",
+   "id": 3606,
+   "url": "https://t.me/Prep_Rashan/3606",
+   "tries": 0,
+   "time": "2026-12-30T07:56+05:30"
+  },
+  "tg-links-ppt": {
+   "status": "done",
+   "id": 3607,
+   "url": "https://t.me/Prep_Rashan/3607",
+   "reply_to": 3605,
+   "tries": 0,
+   "time": "2026-12-30T07:56+05:30"
   }
  },
  "links": {
