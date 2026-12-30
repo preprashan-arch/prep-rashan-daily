@@ -826,7 +826,9 @@
    "id": "1764328988756803",
    "url": "https://www.facebook.com/reel/1764328988756803/",
    "tries": 0,
-   "time": "2026-12-30T10:10+05:30"
+   "time": "2026-12-30T10:10+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa3012-in-3q": {
    "status": "done",
