@@ -116,7 +116,11 @@
    "lang": "hi",
    "tags": "ok",
    "processing": "succeeded",
-   "error": null
+   "error": null,
+   "playlist": "added",
+   "playlist_via": "own",
+   "captions": "added",
+   "captions_via": "own"
   },
   "d1-yo-068": {
    "status": "done",
@@ -130,7 +134,11 @@
    "lang": "hi",
    "tags_error": "tags still different after the update",
    "processing": "succeeded",
-   "error": null
+   "error": null,
+   "playlist": "added",
+   "playlist_via": "own",
+   "captions": "added",
+   "captions_via": "own"
   },
   "d2-yo-069": {
    "status": "done",
@@ -144,7 +152,11 @@
    "lang": "hi",
    "tags": "set",
    "processing": "succeeded",
-   "error": null
+   "error": null,
+   "playlist": "added",
+   "playlist_via": "own",
+   "captions": "added",
+   "captions_via": "own"
   },
   "pa3012-yo-1q": {
    "status": "done",
