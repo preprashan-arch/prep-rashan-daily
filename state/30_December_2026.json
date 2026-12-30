@@ -9,9 +9,9 @@
    "uploaded": "2026-12-31T02:05+05:30",
    "scheduled": "2026-12-31T06:05:00+05:30",
    "lang": "hi",
-   "tags_error": "tags still different after the update",
    "processing": "succeeded",
-   "error": null
+   "error": null,
+   "tags": "ok"
   },
   "ci3112-yo-08": {
    "status": "done",
@@ -209,9 +209,9 @@
    "uploaded": "2026-12-31T02:05+05:30",
    "scheduled": "2026-12-31T09:01:00+05:30",
    "lang": "hi",
-   "tags_error": "tags still different after the update",
    "processing": "succeeded",
-   "error": null
+   "error": null,
+   "tags": "ok"
   },
   "pa3112-yo-2c": {
    "status": "done",
@@ -222,9 +222,9 @@
    "uploaded": "2026-12-31T02:05+05:30",
    "scheduled": "2026-12-31T09:35:00+05:30",
    "lang": "hi",
-   "tags_error": "tags still different after the update",
    "processing": "succeeded",
-   "error": null
+   "error": null,
+   "tags": "ok"
   },
   "pa3112-yo-3q": {
    "status": "done",
@@ -236,9 +236,9 @@
    "thumb": "set",
    "scheduled": "2026-12-31T10:06:00+05:30",
    "lang": "hi",
-   "tags_error": "tags still different after the update",
    "processing": "succeeded",
-   "error": null
+   "error": null,
+   "tags": "ok"
   },
   "pa3112-yo-3a": {
    "status": "done",
@@ -340,11 +340,10 @@
    "id": "0lRSOiDfgNo",
    "url": "https://youtu.be/0lRSOiDfgNo",
    "uploaded": "2026-12-31T02:06+05:30",
-   "schedule_error": "video 0lRSOiDfgNo not found",
    "lang": "hi",
-   "tags_error": "tags still different after the update",
    "processing": "succeeded",
-   "error": null
+   "error": null,
+   "tags": "ok"
   },
   "pa3112-yo-6q": {
    "status": "done",
@@ -409,9 +408,9 @@
    "uploaded": "2026-12-31T02:06+05:30",
    "scheduled": "2026-12-31T19:09:00+05:30",
    "lang": "hi",
-   "tags_error": "tags still different after the update",
    "processing": "succeeded",
-   "error": null
+   "error": null,
+   "tags": "ok"
   },
   "pa3112-yo-7c": {
    "status": "done",
@@ -462,9 +461,9 @@
    "uploaded": "2026-12-31T02:06+05:30",
    "scheduled": "2026-12-31T21:39:00+05:30",
    "lang": "hi",
-   "tags_error": "tags still different after the update",
    "processing": "succeeded",
-   "error": null
+   "error": null,
+   "tags": "ok"
   }
  },
  "links": {
