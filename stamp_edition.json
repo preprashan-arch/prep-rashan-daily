@@ -1,7 +1,7 @@
 {
  "result": "PASS",
  "mode": "SIMPLE_NIGHT",
- "checked": "2026-12-31T02:01+05:30",
+ "checked": "2026-12-31T02:02+05:30",
  "edition": "30_December_2026",
  "note": "one stamp for the edition (owner, 25 Dec 2026): Complete videos by the old Complete-video check in Step 4, clips by every clip check as before; a file not listed here has no stamp",
  "files": {
@@ -17,7 +17,7 @@
    "pa3112-fa-5a",
    "pa3112-in-5a"
   ],
-  "0f8ec7d8dc9b46f070fbc4dc0825f3ce": [
+  "0fae4948106c2f43691a4b306f4f42bf": [
    "pa3112-yo-5c"
   ],
   "108d3a0104d4cffefd17aa6f9b13e9ec": [
@@ -56,6 +56,10 @@
   ],
   "3b62904a3b0608e79e3603aee91fe8f6": [
    "pa3112-yo-3c"
+  ],
+  "3bda75401f7a0e2e89bb5c6928855096": [
+   "pa3112-fa-5c",
+   "pa3112-in-5c"
   ],
   "44f9468d0cfe8501f405e2bb44c3a158": [
    "v51-mains-am-in"
@@ -161,10 +165,6 @@
   "d74c23b9d575c8acbd7283c94c51e67a": [
    "pa3112-fa-7c",
    "pa3112-in-7c"
-  ],
-  "dbc50955cb6ab7d6c1a10cf02532af09": [
-   "pa3112-fa-5c",
-   "pa3112-in-5c"
   ],
   "e5cdd731e88070914e662f5dbe3e3cd1": [
    "d2-yo-062"
