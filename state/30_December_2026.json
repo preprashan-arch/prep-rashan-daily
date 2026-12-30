@@ -90,7 +90,7 @@
    "tags": "ok"
   },
   "d2-yo-062": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-31T02:05+05:30",
    "id": "flMZZYC1TLk",
@@ -99,7 +99,9 @@
    "thumb": "set",
    "scheduled": "2026-12-31T20:55+05:30",
    "lang": "hi",
-   "tags": "ok"
+   "tags": "ok",
+   "processing": "succeeded",
+   "error": null
   },
   "ci3112-yo-16": {
    "status": "done",
