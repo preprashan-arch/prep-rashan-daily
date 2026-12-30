@@ -1235,7 +1235,9 @@
    "id": "2771693006635052",
    "url": "https://www.facebook.com/reel/2771693006635052/",
    "tries": 0,
-   "time": "2026-12-30T17:12+05:30"
+   "time": "2026-12-30T17:12+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "mains-premiere-30 December 2026": {
    "platform": "youtube",
