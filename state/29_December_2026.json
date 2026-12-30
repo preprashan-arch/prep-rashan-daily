@@ -504,6 +504,20 @@
    "url": null,
    "tries": 0,
    "time": "2026-12-30T06:04+05:30"
+  },
+  "pa3012-in-1q": {
+   "status": "done",
+   "id": "18420728362089975",
+   "url": "https://www.instagram.com/reel/DhjYNGRB5DH/",
+   "tries": 0,
+   "time": "2026-12-30T06:07+05:30"
+  },
+  "pa3012-fa-1q": {
+   "status": "done",
+   "id": "1180713531592566",
+   "url": "https://www.facebook.com/reel/1180713531592566/",
+   "tries": 0,
+   "time": "2026-12-30T06:07+05:30"
   }
  },
  "links": {
