@@ -6285,11 +6285,16 @@
      ]
     }
    ],
-   "status": "uploaded",
+   "status": "copied",
    "source": "/tmp/claude-0/s/604739705336/scratchpad/pc29/2026-12-29",
    "uploaded_at": "2026-12-29T16:28+00:00",
    "members": "members/posts-2026-12-29.json",
-   "n_members": 96
+   "n_members": 96,
+   "copied_at": "2026-12-30T06:40+00:00",
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2026-12-29\\",
+   "pc_verified_md5": "ed7e427c5eba2b9cf4051ac05a38efc2",
+   "release_hold": "owner 29 Dec 2026: deleting in the cloud needs his separate yes",
+   "tag_proof": "prep-rashan-voice pipeline/storage/pc_tag_proof_2026-12-30.json"
   }
  ]
 }
