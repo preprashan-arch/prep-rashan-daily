@@ -1,0 +1,678 @@
+{
+ "edition": "30 December 2026",
+ "file": "30_December_2026",
+ "date": "31 December 2026",
+ "vote": {
+  "am": "All 10 questions decoded tonight at 8:15 PM on our YouTube – sample answers PDF on Telegram",
+  "pm": "All 10 questions decoded tonight at 8:15 PM on our YouTube – sample answers PDF on Telegram"
+ },
+ "items": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "topic": "drought",
+   "case": false,
+   "q": "Explain why south-eastern India receives most of its rain during the retreating monsoon. Discuss the factors that make this rainfall uncertain, and its implications for the region's water security.",
+   "decode": {
+    "directive": "Explain why, then discuss",
+    "demands": [
+     "1. Why the south-east gets its rain in the retreating monsoon",
+     "2. Factors that make this rainfall uncertain",
+     "3. Implications for the region's water security"
+    ],
+    "limiters": "South-eastern India; the retreating (Northeast) monsoon; the region's water security",
+    "skeleton": "Intro: a region with a different rainy season → Body: (a) mechanism (b) causes of uncertainty (c) water security → Conclusion: store the short season well"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Most of India receives its rain from June to September. The Tamil Nadu–Puducherry–Karaikal subdivision, however, gets about 48% of its annual rain from the Northeast Monsoon of October to December."
+    ],
+    [
+     "Why the rain comes in these months",
+     "• In summer the region lies in the rain shadow of the Western Ghats, and the Bay of Bengal branch of the monsoon blows parallel to this coast.\n• As the Sun moves south, northern India cools and high pressure builds over the land.\n• Winds now blow from the north-east, gather moisture over the Bay of Bengal and shed it on the Coromandel coast.\n• Depressions and cyclones of this season add heavy spells."
+    ],
+    [
+     "Why the rainfall is uncertain",
+     "• The season is short, and a few weather systems bring most of its rain; their tracks decide which districts receive it.\n• El Niño, La Niña and the Indian Ocean Dipole alter it from year to year.\n• A late withdrawal of the Southwest Monsoon delays its onset."
+    ],
+    [
+     "Implications for water security",
+     "• Tanks and reservoirs fill in these few weeks. A deficit leaves drinking water, the main paddy crop and groundwater short until the next season.\n• Excess arrives as urban floods, as in Chennai, so drought and flood alternate.\n• Rivers here are seasonal, and hard-rock aquifers store little water."
+    ],
+    [
+     "Conclusion",
+     "Water security here depends on storing a short season well: restored tanks, recharge of aquifers, crop plans tied to forecasts, and drought management based on measured indicators."
+    ]
+   ],
+   "check": [
+    "Mechanism explained through pressure, winds and relief",
+    "Causes of uncertainty named, not just 'erratic rain'",
+    "Water security tied to this region's tanks, rivers and aquifers",
+    "Conclusion offers a specific way forward"
+   ],
+   "word_count": 243,
+   "narr": {
+    "q": "पहला question, GS paper एक से, पंद्रह marks का, दो सौ पचास words. Explain why south-eastern India receives most of its rain during the retreating monsoon. Discuss the factors that make this rainfall uncertain, and its implications for the region's water security.",
+    "decode": "इस question को decode करते हैं। Directives हैं explain और discuss। तीन demands हैं, दक्षिण पूर्वी भारत में लौटते मॉनसून की बारिश का कारण, इस बारिश को अनिश्चित बनाने वाले factors, और water security पर असर। Limiter है region, यानी जवाब इसी इलाक़े से जुड़ा रहे।",
+    "a": [
+     "Introduction में कहिए कि भारत के ज़्यादातर हिस्से को बारिश, जून से सितंबर में मिलती है। पर तमिलनाडु, पुडुचेरी, कराईकल subdivision को, साल की क़रीब अड़तालीस percent बारिश, अक्टूबर से दिसंबर के Northeast Monsoon से मिलती है।",
+     "पहली sub heading, बारिश इन्हीं महीनों में क्यों। गर्मी में ये इलाक़ा, Western Ghats की rain shadow में रहता है, और Bay of Bengal वाली शाखा, इस तट के साथ साथ निकल जाती है। फिर सूरज दक्षिण की ओर जाता है, उत्तर भारत ठंडा होता है, और वहाँ high pressure बनता है। अब हवाएँ north east से चलती हैं, Bay of Bengal से नमी लेती हैं, और कोरोमंडल तट पर बरसती हैं। इसी मौसम के depressions और cyclones, तेज़ बारिश जोड़ते हैं।",
+     "दूसरी sub heading, बारिश अनिश्चित क्यों। मौसम छोटा है, और कुछ ही weather systems ज़्यादातर बारिश लाते हैं, इसलिए उनका रास्ता तय करता है, कि पानी किस ज़िले को मिलेगा। अल नीनो, ला नीना और Indian Ocean Dipole, इसे हर साल बदलते हैं। और Southwest Monsoon देर से लौटे, तो इसकी शुरुआत भी देर से होती है।",
+     "तीसरी sub heading, water security पर असर। तालाब और reservoirs इन्हीं हफ़्तों में भरते हैं, इसलिए कमी हो, तो पीने का पानी, धान की मुख्य फ़सल और groundwater, अगले मौसम तक कम पड़ते हैं। ज़्यादा बारिश, चेन्नई जैसे शहरों में बाढ़ बनकर आती है, यानी सूखा और बाढ़, दोनों आते रहते हैं। यहाँ की नदियाँ मौसमी हैं, और सख़्त चट्टानों के aquifers, कम पानी रखते हैं।",
+     "Conclusion में लिखिए कि यहाँ water security, छोटे मौसम का पानी अच्छी तरह बचाने पर टिकी है, यानी तालाबों की मरम्मत, aquifer recharge, forecast के हिसाब से फ़सल, और indicators पर आधारित drought management।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। बारिश का कारण, pressure, हवा और पहाड़ों से समझाया या नहीं, अनिश्चितता के factors के नाम आए या नहीं, water security का असर इसी इलाक़े से जुड़ा है या नहीं, और conclusion में ठोस रास्ता है या नहीं।"
+   }
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "topic": "mongolia",
+   "case": false,
+   "q": "A landlocked location shapes both the economy and the foreign policy of a country. Discuss with suitable examples from Asia and Africa.",
+   "decode": {
+    "directive": "Discuss – both parts of the statement, with examples",
+    "demands": [
+     "1. How a landlocked location shapes the economy",
+     "2. How it shapes foreign policy"
+    ],
+    "limiters": "Suitable examples; from Asia and from Africa – both continents are required",
+    "skeleton": "Intro: no coast, trade through a neighbour → Body: (a) economy (b) foreign policy → Conclusion: from landlocked to land-linked"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "A landlocked country has no coast, so its trade must cross a neighbour. Mongolia and Ethiopia show the effects."
+    ],
+    [
+     "Effects on the economy",
+     "• Costly, slow transport: most of Ethiopia's foreign trade moves through Djibouti's port.\n• Few goods, few buyers: mining of coal, copper and gold dominates Mongolia's economy, and China is its principal export destination.\n• Bulky minerals need railways across neighbours, so investment depends on transit terms."
+    ],
+    [
+     "Effects on foreign policy",
+     "• Good relations with coastal neighbours become a core national interest.\n• Mongolia, placed between Russia and China, follows a Third Neighbour Policy to add partners such as India, Japan and the USA.\n• The UN Convention on the Law of the Sea gives such States a right of access to the sea through transit States."
+    ],
+    [
+     "Conclusion",
+     "Location is a constraint, not destiny. Transport corridors, value addition and more partners can make a landlocked country land-linked."
+    ]
+   ],
+   "check": [
+    "Both parts covered – economy and foreign policy",
+    "Examples from Asia and from Africa",
+    "Each point carries a 'because' or an example",
+    "Conclusion balanced – constraint, not destiny"
+   ],
+   "word_count": 145,
+   "narr": {
+    "q": "दूसरा question, GS paper एक से, दस marks का, एक सौ पचास words. A landlocked location shapes both the economy and the foreign policy of a country. Discuss with suitable examples from Asia and Africa.",
+    "decode": "इस question को decode करते हैं। Directive है discuss। दो demands हैं, landlocked location का economy पर असर, और foreign policy पर असर। Limiter है examples, जो Asia और Africa, दोनों से देने हैं।",
+    "a": [
+     "Introduction में कहिए कि landlocked देश का अपना कोई समुद्री तट नहीं होता, इसलिए उसका व्यापार, पड़ोसी देश से होकर गुज़रता है। Asia में मंगोलिया, और Africa में इथियोपिया, इसके अच्छे examples हैं।",
+     "पहली sub heading, economy पर असर। पहला असर है, ढुलाई का ज़्यादा ख़र्च और देरी, जैसे इथियोपिया का ज़्यादातर विदेशी व्यापार, जिबूती के port से होता है। दूसरा, कम चीज़ों और कम ख़रीदारों पर निर्भरता, जैसे मंगोलिया की economy mining पर टिकी है, और उसका सबसे बड़ा ख़रीदार चीन है। और तीसरा, भारी minerals के लिए, पड़ोसी देशों से होकर railways चाहिए, इसलिए निवेश, transit की शर्तों पर निर्भर रहता है।",
+     "दूसरी sub heading, foreign policy पर असर। तट वाले पड़ोसियों से अच्छे रिश्ते, राष्ट्रीय हित बन जाते हैं। मंगोलिया, रूस और चीन के बीच है, इसलिए वो Third Neighbour Policy से, भारत, जापान और अमेरिका जैसे साझेदार जोड़ता है। और समुद्र के क़ानून पर UN Convention, ऐसे देशों को, transit देशों से होकर समुद्र तक पहुँच का अधिकार देता है।",
+     "Conclusion में लिखिए कि location एक रुकावट है, नियति नहीं। Transport corridors, value addition, और ज़्यादा साझेदार, landlocked देश को land linked बना सकते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Economy और foreign policy, दोनों हिस्से आए या नहीं, examples Asia और Africa दोनों से हैं या नहीं, हर point के साथ कारण है या नहीं, और conclusion संतुलित है या नहीं।"
+   }
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "poverty",
+   "case": false,
+   "q": "\"Crossing a poverty line is not the same as escaping poverty.\" In the light of this statement, examine the recent decline in poverty in India, and suggest measures to make the gains lasting.",
+   "decode": {
+    "directive": "Examine in the light of the statement, then suggest",
+    "demands": [
+     "1. The recent decline in poverty and what drove it",
+     "2. Why crossing the line is not the same as escaping",
+     "3. Measures to make the gains lasting"
+    ],
+    "limiters": "India; the recent decline; the statement is the test – security of the household, not the count alone",
+    "skeleton": "Intro: the data → Body: (a) what drove the decline (b) why the line is not enough (c) measures → Conclusion: from relief to resilience"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The World Bank's Poverty and Equity Brief of October 2026 places extreme poverty in India, at 3 dollars a day, at 2.6% in 2023–24, against 27.1% in 2011–12. NITI Aayog estimates that multidimensional poverty fell to 11.28% in 2022–23, from 29.17% in 2013–14."
+    ],
+    [
+     "What drove the decline",
+     "• Rising incomes and consumption.\n• Public provision of free foodgrain, health cover and housing.\n• Financial inclusion through bank accounts, direct benefit transfers and women's self-help groups.\n• Better sanitation, schooling and health care."
+    ],
+    [
+     "Why crossing the line is not escape",
+     "• Many households sit just above the line: 80% of people still live below 8.30 dollars a day.\n• Growth has produced few secure jobs; informal work gives irregular income and little social security.\n• Measured consumption counts free and subsidised goods. It shows welfare after transfers, not the capacity to earn.\n• One illness, crop failure or price rise can push a family back.\n• Surveys reveal little about assets, and changes in survey method limit comparison over time."
+    ],
+    [
+     "Measures",
+     "• Labour-intensive manufacturing, MSMEs and agro-processing for stable jobs.\n• Investment in public education, preventive health, nutrition and skills.\n• Portable social security, health insurance and pensions for informal and migrant workers.\n• Childcare, credit and property rights for women.\n• Regular, comparable surveys that also track assets, debt and the quality of jobs."
+    ],
+    [
+     "Conclusion",
+     "The decline is real. The next task is to move from relief to resilience, so that SDG 1 is met in substance."
+    ]
+   ],
+   "check": [
+    "Data given with source and years",
+    "The statement used as the test throughout",
+    "Achievement and gaps both shown – a balanced view",
+    "Measures specific: jobs, human capital, social security, measurement"
+   ],
+   "word_count": 242,
+   "narr": {
+    "q": "तीसरा question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. \"Crossing a poverty line is not the same as escaping poverty.\" In the light of this statement, examine the recent decline in poverty in India, and suggest measures to make the gains lasting.",
+    "decode": "इस question को decode करते हैं। Directive है examine, और साथ में suggest। तीन demands हैं, poverty में हाल की गिरावट, line पार करना और poverty से निकलना अलग क्यों है, और gains को टिकाऊ बनाने के उपाय। कसौटी statement में दी है, यानी सिर्फ़ गिनती नहीं, परिवार की सुरक्षा देखनी है।",
+    "a": [
+     "Introduction में कहिए कि World Bank की अक्टूबर दो हज़ार छब्बीस की Poverty and Equity Brief के अनुसार, तीन dollar रोज़ की line पर extreme poverty, दो हज़ार ग्यारह बारह के सत्ताईस point एक percent से घटकर, दो हज़ार तेईस चौबीस में दो point छह percent रह गई। और नीति आयोग के अनुसार, multidimensional poverty भी, क़रीब उनतीस percent से घटकर, क़रीब ग्यारह percent हुई।",
+     "पहली sub heading, गिरावट किससे आई। आमदनी और consumption बढ़ा। सरकार ने मुफ़्त अनाज, health cover और घर दिए। Bank खातों, direct benefit transfer, और महिलाओं के self help groups ने सहारा दिया। और sanitation, पढ़ाई और health care सुधरी।",
+     "दूसरी sub heading, line पार करना काफ़ी क्यों नहीं। पहला, बहुत से परिवार line के ठीक ऊपर हैं, क्योंकि अस्सी percent लोग, अब भी आठ dollar तीस cents रोज़ की line से नीचे हैं। दूसरा, growth ने पक्की नौकरियाँ कम बनाईं, और informal काम में आमदनी अनियमित है। तीसरा, नापे गए consumption में मुफ़्त सामान भी गिना जाता है, जो transfer के बाद की हालत दिखाता है, कमाने की क्षमता नहीं। चौथा, एक बीमारी, फ़सल ख़राब होना या महँगाई, परिवार को वापस नीचे धकेल सकती है। और पाँचवाँ, surveys संपत्ति के बारे में कम बताते हैं, और तरीक़ा बदलने से, पुरानी तुलना सीमित है।",
+     "तीसरी sub heading, उपाय। Labour intensive manufacturing, MSMEs और agro processing से पक्का रोज़गार। सरकारी पढ़ाई, health, nutrition और skills में निवेश। Informal और migrant workers के लिए, portable social security, health insurance और pension। महिलाओं के लिए childcare, credit और संपत्ति का हक़। और नियमित surveys, जो assets, क़र्ज़ और job quality भी नापें।",
+     "Conclusion में लिखिए कि गिरावट असली है। अब काम है, राहत से आगे बढ़कर resilience बनाना, ताकि SDG एक, असल में पूरा हो।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। आँकड़े source और साल के साथ दिए या नहीं, statement की कसौटी पूरे जवाब में दिखी या नहीं, उपलब्धि और कमी दोनों आईं या नहीं, और उपाय ठोस हैं या नहीं।"
+   }
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "shaishav",
+   "case": false,
+   "q": "Why are the first 1,000 days of life regarded as decisive for a child's survival and development? Examine how child-wise digital tracking can strengthen home-based care of newborns and young children in India.",
+   "decode": {
+    "directive": "Why (give reasons), then examine",
+    "demands": [
+     "1. Why the first 1,000 days are decisive",
+     "2. How child-wise digital tracking can strengthen home-based care"
+    ],
+    "limiters": "India; home-based care; 'examine' – the gains and the limits of tracking",
+    "skeleton": "Intro: the 1,000 days and Article 47 → Body: (a) why decisive (b) what tracking adds (c) limits → Conclusion: the app and the worker"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The first 1,000 days run from conception to a child's second birthday. Article 47 makes nutrition and public health a primary duty of the State."
+    ],
+    [
+     "Why they are decisive",
+     "• Brain and body grow fastest now; harm from undernutrition or infection is hard to reverse.\n• The first month accounts for the largest share of under-five deaths, mostly preventable.\n• Breastfeeding, immunisation and complementary feeding all fall in this window."
+    ],
+    [
+     "What child-wise tracking adds",
+     "• The SHAISHAV App of the Union Health Ministry registers each child from birth to 36 months.\n• It line-lists at-risk newborns, so that home visits by ASHA workers reach them first.\n• It records visits, referrals and follow-up, linking home, health centre and hospital."
+    ],
+    [
+     "Limits",
+     "Poor connectivity, the data-entry load on frontline workers and the privacy of children's records need attention."
+    ],
+    [
+     "Conclusion",
+     "An app tracks care; trained, regularly paid workers deliver it. SDG 3.2 needs both."
+    ]
+   ],
+   "check": [
+    "The 1,000 days defined correctly",
+    "Reasons given, not only asserted",
+    "Features of tracking stated accurately",
+    "Limits noted for balance"
+   ],
+   "word_count": 146,
+   "narr": {
+    "q": "चौथा question, GS paper दो से, दस marks का, एक सौ पचास words. Why are the first 1,000 days of life regarded as decisive for a child's survival and development? Examine how child-wise digital tracking can strengthen home-based care of newborns and young children in India.",
+    "decode": "इस question को decode करते हैं। Directives हैं why और examine। दो demands हैं, पहले एक हज़ार दिन निर्णायक क्यों हैं, और हर बच्चे की digital tracking, घर पर होने वाली देखभाल को कैसे मज़बूत करती है। Examine में सीमाएँ भी लिखिए।",
+    "a": [
+     "Introduction में कहिए कि पहले एक हज़ार दिन, गर्भ से लेकर बच्चे के दूसरे जन्मदिन तक गिने जाते हैं। और Article सैंतालीस, nutrition और public health को, State का प्राथमिक कर्तव्य बनाता है।",
+     "पहली sub heading, ये दिन निर्णायक क्यों। इसी समय दिमाग़ और शरीर सबसे तेज़ बढ़ते हैं, और कुपोषण या infection का नुक़सान, बाद में मुश्किल से भरता है। पाँच साल से छोटे बच्चों की मौतों में, सबसे बड़ा हिस्सा पहले महीने का है, और ज़्यादातर कारण रोके जा सकते हैं। और breastfeeding, immunisation और ऊपरी आहार, सब इसी window में आते हैं।",
+     "दूसरी sub heading, tracking क्या जोड़ती है। Health Ministry का शैशव App, जन्म से छत्तीस महीने तक, हर बच्चे का registration करता है। ये जोखिम वाले newborns की list बनाता है, ताकि आशा workers की home visits, पहले उन तक पहुँचें। और ये visits, referral और follow up record करता है, जिससे घर, health centre और hospital जुड़े रहते हैं।",
+     "तीसरी sub heading, limits। कमज़ोर connectivity, frontline workers पर data entry का बोझ, और बच्चों के records की privacy पर ध्यान देना होगा।",
+     "Conclusion में लिखिए कि App देखभाल को track करता है, पर देखभाल, trained और नियमित भुगतान पाने वाले workers देते हैं। SDG तीन point दो के लिए, दोनों ज़रूरी हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। एक हज़ार दिनों की परिभाषा सही है या नहीं, निर्णायक होने के कारण दिए या नहीं, tracking की features सही हैं या नहीं, और limits लिखकर balance रखा या नहीं।"
+   }
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "vda",
+   "case": false,
+   "q": "Department-related Standing Committees enable Parliament to scrutinise technical subjects that the floor of the House cannot. Discuss, and point out the factors that limit their effectiveness.",
+   "decode": {
+    "directive": "Discuss the statement, then point out the limits",
+    "demands": [
+     "1. How the Committees enable scrutiny of technical subjects",
+     "2. Factors that limit their effectiveness"
+    ],
+    "limiters": "Department-related Standing Committees only; the comparison with the floor of the House is the hidden demand",
+    "skeleton": "Intro: Parliament in committee → Body: (a) what they enable, with a recent example (b) limits → Conclusion: reforms"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Parliament works in its committees as much as in the House. The Department-related Standing Committees, begun in 1993, now number 24 and draw members from both Houses."
+    ],
+    [
+     "What they enable",
+     "• Time and detail: Demands for Grants, Bills and policies are examined closely.\n• Expertise: officials, regulators, industry and experts are heard. The Standing Committee on Finance, in its 46th report, studied virtual digital assets and recommended a review of their taxation, a uniform definition and safeguards for investors and minors.\n• Consensus: sittings are closed, so members speak beyond party lines.\n• Follow-up through Action Taken Reports."
+    ],
+    [
+     "Limits",
+     "• Recommendations are advisory.\n• Reference of Bills is not mandatory, so many pass without committee study.\n• A one-year term, thin attendance and little research support weaken continuity."
+    ],
+    [
+     "Conclusion",
+     "Mandatory reference of major Bills, a longer term and expert staff would deepen Parliament's oversight of the executive."
+    ]
+   ],
+   "check": [
+    "Facts on the Committees correct – 1993, 24, both Houses",
+    "The contrast with the floor of the House brought out",
+    "A recent report used as evidence",
+    "Limits followed by specific reforms"
+   ],
+   "word_count": 141,
+   "narr": {
+    "q": "पाँचवाँ question, GS paper दो से, दस marks का, एक सौ पचास words. Department-related Standing Committees enable Parliament to scrutinise technical subjects that the floor of the House cannot. Discuss, and point out the factors that limit their effectiveness.",
+    "decode": "इस question को decode करते हैं। Directive है discuss, और साथ में point out। दो demands हैं, Standing Committees, technical विषयों की जाँच कैसे संभव बनाती हैं, और उनका असर किन कारणों से सीमित रहता है। Hidden demand है, House के floor से तुलना।",
+    "a": [
+     "Introduction में कहिए कि Parliament जितना House में काम करती है, उतना ही committees में। Department related Standing Committees, उन्नीस सौ तिरानवे में शुरू हुईं, आज चौबीस हैं, और इनमें दोनों Houses के members हैं।",
+     "पहली sub heading, ये क्या संभव बनाती हैं। पहला, समय और बारीकी, यानी Demands for Grants, Bills और नीतियों की क़रीब से जाँच। दूसरा, expertise, क्योंकि ये अधिकारियों, regulators, industry और experts को सुनती हैं। जैसे Standing Committee on Finance ने, अपनी छियालीसवीं report में, virtual digital assets का अध्ययन किया, और tax की समीक्षा, एक समान definition, और निवेशकों और नाबालिगों की सुरक्षा की सिफ़ारिश की। तीसरा, सहमति, क्योंकि बैठकें बंद कमरे में होती हैं, और members party line से ऊपर बोल पाते हैं। और चौथा, Action Taken Reports से follow up।",
+     "दूसरी sub heading, limits। सिफ़ारिशें सिर्फ़ सलाह हैं। Bills को committee में भेजना ज़रूरी नहीं है, इसलिए कई Bills बिना जाँच के pass होते हैं। और एक साल का कार्यकाल, कम attendance, और research support की कमी, निरंतरता घटाती है।",
+     "Conclusion में लिखिए कि बड़े Bills का अनिवार्य reference, लंबा कार्यकाल, और expert staff, executive पर Parliament की निगरानी को गहरा करेंगे।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Committees के facts सही हैं या नहीं, floor के मुक़ाबले उनकी ताक़त दिखी या नहीं, एक ताज़ा example है या नहीं, और limits के साथ सुधार सुझाए या नहीं।"
+   }
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "treds",
+   "case": false,
+   "q": "What is the Trade Receivables Discounting System (TReDS)? Explain how the securitisation of TReDS receivables can widen the flow of credit to MSMEs, and examine the challenges that remain.",
+   "decode": {
+    "directive": "What is (define and describe), explain how, then examine",
+    "demands": [
+     "1. What TReDS is and how it works",
+     "2. How securitisation of its receivables widens credit to MSMEs",
+     "3. The challenges that remain"
+    ],
+    "limiters": "MSMEs; securitisation of TReDS receivables, not securitisation in general",
+    "skeleton": "Intro: delayed payments → Body: (a) working of TReDS (b) the securitisation chain and its gains (c) challenges → Conclusion: invoice to capital market"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Delayed payment by large buyers locks up the working capital of small firms. TReDS is an electronic platform, authorised by the Reserve Bank of India, on which the invoices of MSMEs are discounted by competing financiers."
+    ],
+    [
+     "How TReDS works",
+     "• The MSME seller uploads an invoice; the buyer – a company, government department or public sector enterprise – accepts it.\n• Banks and NBFC-Factors bid. The seller is paid at the best rate, and the buyer pays the financier on the due date.\n• The deal is without recourse: the seller is not liable if the buyer defaults.\n• Companies with turnover above ₹250 crore and all Central Public Sector Enterprises must join."
+    ],
+    [
+     "How securitisation widens credit",
+     "• Financiers pool discounted invoices and transfer them to a Special Purpose Vehicle, which issues Asset-Backed Securities to institutional investors.\n• The first co-originated deal was executed in December 2026.\n• Financiers recover their money early and can lend afresh.\n• New investors enter MSME finance, and pooling spreads risk over many buyers.\n• Wider demand can lower the discount rate for MSMEs."
+    ],
+    [
+     "Challenges",
+     "• Buyers delay acceptance of invoices, and many small MSMEs are not on any platform.\n• Pools of short tenor need frequent refilling and careful rating.\n• Investors bear the risk of default by a few large buyers.\n• The 45-day payment rule of the MSMED Act, 2006 is weakly enforced."
+    ],
+    [
+     "Conclusion",
+     "Securitisation links a small firm's invoice to the capital market. With wider onboarding, prompt acceptance and credible ratings, it can narrow the MSME credit gap."
+    ]
+   ],
+   "check": [
+    "TReDS defined, with its participants and working",
+    "The chain shown: pool → Special Purpose Vehicle → securities → investors",
+    "Gain to MSMEs reasoned, not assumed",
+    "Challenges and a way forward"
+   ],
+   "word_count": 244,
+   "narr": {
+    "q": "छठा question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. What is the Trade Receivables Discounting System (TReDS)? Explain how the securitisation of TReDS receivables can widen the flow of credit to MSMEs, and examine the challenges that remain.",
+    "decode": "इस question को decode करते हैं। Directives हैं what, explain और examine। तीन demands हैं, ट्रेड्स क्या है, इसके receivables का securitisation, MSMEs का credit कैसे बढ़ाता है, और कौन सी चुनौतियाँ बाक़ी हैं।",
+    "a": [
+     "Introduction में कहिए कि बड़े buyers की देर से payment, छोटी firms की working capital रोक देती है। ट्रेड्स, Reserve Bank से authorised एक electronic platform है, जहाँ MSMEs के invoices को, कई financiers मुक़ाबले में discount करते हैं।",
+     "पहली sub heading, ट्रेड्स कैसे काम करता है। MSME seller invoice upload करता है, और buyer, यानी company, सरकारी विभाग या public sector enterprise, उसे accept करता है। Banks और NBFC Factors बोली लगाते हैं, seller को सबसे अच्छे rate पर पैसा मिलता है, और due date पर buyer, financier को भुगतान करता है। ये सौदा without recourse है, यानी buyer के default पर, seller ज़िम्मेदार नहीं। और ढाई सौ करोड़ रुपये से ज़्यादा turnover वाली companies, और सभी Central Public Sector Enterprises के लिए, platform से जुड़ना ज़रूरी है।",
+     "दूसरी sub heading, securitisation से credit कैसे बढ़ता है। Financiers, discount किए गए invoices का pool बनाकर, उसे एक Special Purpose Vehicle को देते हैं, जो institutional investors को Asset Backed Securities जारी करता है। ऐसा पहला co originated सौदा, दिसंबर दो हज़ार छब्बीस में हुआ। इससे financiers का पैसा जल्दी लौटता है, और वे फिर से उधार दे पाते हैं। नए investors, MSME finance में आते हैं, और जोखिम कई buyers में बँट जाता है। और माँग बढ़ने से, MSMEs के लिए discount rate घट सकता है।",
+     "तीसरी sub heading, चुनौतियाँ। Buyers, invoice accept करने में देर करते हैं, और बहुत सी छोटी MSMEs, किसी platform पर नहीं हैं। कम अवधि के pools को, जल्दी जल्दी भरना और ध्यान से rate करना पड़ता है। Investors, कुछ बड़े buyers के default का जोखिम उठाते हैं। और पैंतालीस दिन में payment का नियम, कमज़ोरी से लागू होता है।",
+     "Conclusion में लिखिए कि securitisation, छोटी firm के invoice को capital market से जोड़ता है। ज़्यादा onboarding, जल्दी acceptance और भरोसेमंद ratings के साथ, ये MSME credit gap घटा सकता है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। ट्रेड्स की परिभाषा और working सही है या नहीं, securitisation की कड़ी, यानी pool, Special Purpose Vehicle और securities, साफ़ है या नहीं, credit बढ़ने का तर्क दिया या नहीं, और चुनौतियाँ लिखी हैं या नहीं।"
+   }
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "gibill",
+   "case": false,
+   "q": "A Geographical Indication belongs to a community of producers and not to an individual. Explain, and examine how the Geographical Indications of Goods (Registration and Protection) Amendment Bill, 2026 seeks to strengthen the position of producers.",
+   "decode": {
+    "directive": "Explain the statement, then examine the Bill",
+    "demands": [
+     "1. Why a Geographical Indication is a community right",
+     "2. How the Amendment Bill, 2026 seeks to strengthen producers"
+    ],
+    "limiters": "Producers are the test; it is a Bill passed by the Rajya Sabha – write 'proposes' and 'would', not 'the Act says'",
+    "skeleton": "Intro: definition and law → Body: (a) community right (b) what the Bill proposes → Conclusion: from register to producer, with a caution"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "A Geographical Indication (GI) identifies goods whose quality or reputation is due to their place of origin, such as Darjeeling Tea. India's GI Act of 1999 follows the TRIPS Agreement."
+    ],
+    [
+     "A community right",
+     "• An association of producers or an authority holds the registration; unlike a trademark, it cannot be sold or licensed.\n• Every genuine producer of the area who meets the standards may use the name."
+    ],
+    [
+     "What the Bill proposes",
+     "• Genuine producers could use and enforce a GI without separate registration as authorised users.\n• Registration would be perpetual, not renewed every ten years.\n• Higher protection against labels such as 'kind', 'type' or 'style' would cover all GIs.\n• Notified government agencies could enforce rights for producers."
+    ],
+    [
+     "Conclusion",
+     "Passed by the Rajya Sabha, the Bill shifts the law's focus from the register to the producer. Clear rules on who is 'genuine' will decide its worth."
+    ]
+   ],
+   "check": [
+    "GI defined; the community character explained",
+    "The Bill's provisions stated accurately",
+    "Written as a Bill – 'proposes', 'would'",
+    "A concern noted for balance"
+   ],
+   "word_count": 144,
+   "narr": {
+    "q": "सातवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. A Geographical Indication belongs to a community of producers and not to an individual. Explain, and examine how the Geographical Indications of Goods (Registration and Protection) Amendment Bill, 2026 seeks to strengthen the position of producers.",
+    "decode": "इस question को decode करते हैं। Directives हैं explain और examine। दो demands हैं, GI एक community का अधिकार क्यों है, और Amendment Bill, producers की स्थिति कैसे मज़बूत करना चाहता है। ध्यान रहे, ये अभी Bill है, Act नहीं।",
+    "a": [
+     "Introduction में कहिए कि Geographical Indication, यानी GI, ऐसे सामान की पहचान है, जिसकी quality या reputation, उसकी जगह से जुड़ी है, जैसे दार्जिलिंग Tea। भारत में इसकी रक्षा, उन्नीस सौ निन्यानवे के Act से होती है, जो TRIPS Agreement के अनुसार बना।",
+     "पहली sub heading, community का अधिकार। Registration, producers की association या किसी authority के नाम होता है, और इसे trademark की तरह, बेचा या license नहीं किया जा सकता। इलाक़े का हर असली producer, जो standards पूरे करे, ये नाम इस्तेमाल कर सकता है।",
+     "दूसरी sub heading, Bill क्या प्रस्ताव रखता है। असली producers, authorised user के अलग registration के बिना, GI का इस्तेमाल और बचाव कर सकेंगे। Registration, दस साल के renewal की जगह, हमेशा के लिए होगा। Kind, type या style जैसे labels के ख़िलाफ़ ऊँची सुरक्षा, सभी GIs को मिलेगी। और notified सरकारी agencies, producers की ओर से कार्रवाई कर सकेंगी।",
+     "Conclusion में लिखिए कि राज्यसभा से pass हुआ ये Bill, क़ानून का ध्यान register से producer की ओर ले जाता है। पर असली producer कौन है, इसके साफ़ नियम ही, इसकी क़ीमत तय करेंगे।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। GI की परिभाषा और community वाला स्वभाव समझाया या नहीं, Bill के provisions सही हैं या नहीं, Bill को Act तो नहीं लिख दिया, और एक concern से balance रखा या नहीं।"
+   }
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "saf",
+   "case": false,
+   "q": "Sustainable Aviation Fuel (SAF) is described as a 'drop-in' fuel. Explain the term, and examine the challenges in meeting the blending targets proposed for international flights from India.",
+   "decode": {
+    "directive": "Explain the term, then examine the challenges",
+    "demands": [
+     "1. What makes Sustainable Aviation Fuel a 'drop-in' fuel",
+     "2. Challenges in meeting the proposed blending targets"
+    ],
+    "limiters": "The targets are proposed, not notified; international flights from India",
+    "skeleton": "Intro: aviation is hard to electrify → Body: (a) 'drop-in' (b) the proposed targets (c) challenges → Conclusion: from mandate to market"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Aircraft are hard to electrify, so aviation must cut emissions through its fuel. SAF is made from renewable or waste material."
+    ],
+    [
+     "Why 'drop-in'",
+     "• Within approved limits it blends with conventional jet fuel and runs in existing aircraft, pipelines and tanks.\n• Made from used cooking oil, farm residue and municipal waste, it lowers lifecycle emissions.\n• It helps airlines comply with ICAO's CORSIA, whose mandatory phase begins in 2027."
+    ],
+    [
+     "The proposed targets",
+     "The draft framework proposes 1% blending in 2027, rising to 5% by 2030, for international flights."
+    ],
+    [
+     "Challenges",
+     "• Cost: two to three times that of conventional fuel.\n• Feedstock: supply is scattered and competes with food, fodder and other biofuels.\n• Land-use change can cancel the emission gain.\n• Refining capacity and credible certification are yet to be built."
+    ],
+    [
+     "Conclusion",
+     "Assured purchase, aggregation of waste feedstock and digital Proof of Sustainability can turn the mandate into a market."
+    ]
+   ],
+   "check": [
+    "'Drop-in' explained correctly",
+    "Targets written as proposed",
+    "Challenges span cost, feedstock, land and certification",
+    "Conclusion gives a way forward"
+   ],
+   "word_count": 145,
+   "narr": {
+    "q": "आठवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. Sustainable Aviation Fuel (SAF) is described as a 'drop-in' fuel. Explain the term, and examine the challenges in meeting the blending targets proposed for international flights from India.",
+    "decode": "इस question को decode करते हैं। Directives हैं explain और examine। दो demands हैं, drop in fuel का मतलब, और proposed blending targets को पूरा करने की चुनौतियाँ। Limiter है, India से जाने वाली international flights।",
+    "a": [
+     "Introduction में कहिए कि हवाई जहाज़ों को बिजली से चलाना मुश्किल है, इसलिए emissions, ईंधन बदलकर ही घटेंगे। Sustainable Aviation Fuel, renewable या waste material से बनता है।",
+     "पहली sub heading, drop in क्यों। इसे approved limits के अंदर, आम jet fuel में मिलाकर, मौजूदा aircraft, pipelines और tanks में इस्तेमाल किया जा सकता है। ये used cooking oil, खेती के अवशेष और शहरी कचरे से बनता है, इसलिए lifecycle emissions कम हैं। और ये airlines को कोर्सिया पूरा करने में मदद करता है, जिसका mandatory phase, दो हज़ार सत्ताईस से शुरू होता है।",
+     "दूसरी sub heading, proposed targets। Draft framework में, international flights के लिए, दो हज़ार सत्ताईस में एक percent blending का प्रस्ताव है, जो दो हज़ार तीस तक पाँच percent होगी।",
+     "तीसरी sub heading, चुनौतियाँ। पहली है cost, जो आम ईंधन से दो से तीन गुना है। दूसरी है feedstock, जो बिखरा हुआ है, और खाने, चारे और दूसरे biofuels से मुक़ाबला करता है। तीसरी, land use बदलने से, emissions का फ़ायदा ख़त्म हो सकता है। और चौथी, refining capacity और भरोसेमंद certification, अभी बननी है।",
+     "Conclusion में लिखिए कि पक्की ख़रीद, waste feedstock को इकट्ठा करने की व्यवस्था, और digital Proof of Sustainability, इस mandate को market में बदल सकती है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Drop in का मतलब सही समझाया या नहीं, targets को proposed लिखा या नहीं, चुनौतियाँ cost, feedstock और certification तक फैली हैं या नहीं, और conclusion में रास्ता है या नहीं।"
+   }
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "topic": "ethics",
+   "case": false,
+   "q": "The State collects detailed health data of infants in order to care for them, yet an infant cannot consent. Examine the ethical issues involved, and suggest how a public servant should balance the duty of care with the child's privacy.",
+   "decode": {
+    "directive": "Examine the ethical issues, then suggest",
+    "demands": [
+     "1. Ethical issues in collecting the health data of infants",
+     "2. How a public servant should balance care with privacy"
+    ],
+    "limiters": "Infants; the State as collector; 'cannot consent' – consent given by others is the hidden demand",
+    "skeleton": "Intro: care needs data, data needs trust → Body: (a) ethical issues (b) how to balance → Conclusion: trusteeship"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Tracking every newborn lets the State reach the weakest child. Yet the record is made without the child's consent. In Puttaswamy (2017), the Supreme Court held privacy to be a fundamental right."
+    ],
+    [
+     "Ethical issues",
+     "• Beneficence versus autonomy: parents consent for the child, often without full understanding.\n• Stigma: an 'at-risk' label or a disclosed illness can hurt the family.\n• Purpose creep: health data may be put to other uses.\n• Unequal power: a poor family cannot refuse a frontline worker."
+    ],
+    [
+     "Balancing care with privacy",
+     "• Collect only what care requires, and use it only for care.\n• Explain to parents in their language; never deny a service for want of data.\n• Limit access by role, and audit it.\n• Erase or anonymise records once the purpose is served."
+    ],
+    [
+     "Conclusion",
+     "Kant's test applies: the child is an end, never merely a data point. The official is the record's trustee, not its owner."
+    ]
+   ],
+   "check": [
+    "Care and privacy both treated as values",
+    "The question of consent addressed",
+    "Measures practical for a field officer",
+    "Values named – beneficence, autonomy, trusteeship"
+   ],
+   "word_count": 147,
+   "narr": {
+    "q": "नौवाँ question, GS paper चार से, दस marks का, एक सौ पचास words. The State collects detailed health data of infants in order to care for them, yet an infant cannot consent. Examine the ethical issues involved, and suggest how a public servant should balance the duty of care with the child's privacy.",
+    "decode": "इस question को decode करते हैं। Directives हैं examine और suggest। दो demands हैं, शिशुओं का health data जुटाने के ethical issues, और care और privacy के बीच संतुलन के उपाय। Hidden demand है consent, क्योंकि शिशु ख़ुद हाँ या ना नहीं कह सकता।",
+    "a": [
+     "Introduction में कहिए कि हर newborn की tracking से, State सबसे कमज़ोर बच्चे तक पहुँचता है। पर ये record, बच्चे की सहमति के बिना बनता है। और दो हज़ार सत्रह के पुट्टास्वामी फ़ैसले में, Supreme Court ने privacy को fundamental right माना।",
+     "पहली sub heading, ethical issues। पहला, भलाई बनाम autonomy, यानी सहमति माता पिता देते हैं, और अक्सर पूरी बात समझे बिना। दूसरा, stigma, क्योंकि at risk जैसा label, या बीमारी का खुलासा, परिवार को चोट पहुँचा सकता है। तीसरा, purpose creep, यानी health का data, किसी और काम में लगना। और चौथा, ताक़त का फ़र्क़, क्योंकि ग़रीब परिवार, frontline worker को मना नहीं कर पाता।",
+     "दूसरी sub heading, संतुलन कैसे बने। उतना ही data लीजिए, जितना देखभाल के लिए ज़रूरी है, और उसी काम में लगाइए। माता पिता को उनकी भाषा में समझाइए, और data न मिलने पर, service कभी मत रोकिए। Access, role के हिसाब से दीजिए, और उसका audit कीजिए। और मक़सद पूरा होने पर, records मिटाइए या anonymise कीजिए।",
+     "Conclusion में लिखिए कि Kant की कसौटी यहाँ लागू होती है, यानी बच्चा अपने आप में एक end है, सिर्फ़ data point नहीं। अधिकारी, record का मालिक नहीं, trustee है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Care और privacy, दोनों को value माना या नहीं, consent का सवाल उठाया या नहीं, उपाय practical हैं या नहीं, और values के नाम आए या नहीं।"
+   }
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "topic": "droughtrelief",
+   "case": true,
+   "q": "You are the District Collector of a district declared drought-affected. Crops failed after sowing, and many cultivators had borrowed for seed and fertiliser. Relief funds have arrived, and the State wants them paid within ten days. The list of affected farmers, drawn from land records, leaves out tenant farmers and many women who till family land without title. A fresh survey would take a month. Village officials tell you privately that some names were added in return for money. An elected representative asks you to pay the present list at once, before a local festival, and says that complaints can wait. Farmers' groups threaten to block the highway if tenants are ignored. Fodder is running short, and distress sale of cattle has begun. Two junior officers advise you to 'follow the list and stay safe'.\n(a) Identify the ethical issues and the stakeholders.\n(b) Evaluate the options available to you and suggest a course of action, with reasons.",
+   "decode": {
+    "directive": "Case study – (a) issues and stakeholders, (b) options and a reasoned course of action",
+    "demands": [
+     "(a) Ethical issues and stakeholders",
+     "(b) Options with merits and demerits, and the chosen course"
+    ],
+    "limiters": "Your role as the District Collector; ten days; a list built on land titles; names added for money; pressure to pay at once",
+    "skeleton": "Dilemma → (a) issues + stakeholders → options → chosen course → long-term measures → values"
+   },
+   "answer": [
+    [
+     "The dilemma",
+     "Speed of relief stands against its fairness. Paying a flawed list quickly is safe for the officer but unjust to the person who actually tilled the land."
+    ],
+    [
+     "(a) Ethical issues and stakeholders",
+     "• Justice: relief should follow the loss, not merely the title.\n• Rule of law: land records are the legal basis, yet they miss the real cultivator.\n• Integrity: names added for money are corruption inside a relief effort.\n• Compassion and urgency: families and cattle cannot wait a month.\n• Courage: resisting both pressure and 'safe' advice.\n• Stakeholders: owner and tenant farmers, women cultivators, cattle owners, village officials, the representative, the State and taxpayers."
+    ],
+    [
+     "Options",
+     "• Pay the present list: quick and safe, but it excludes the neediest and rewards fraud.\n• Withhold payment until a fresh survey: fair on paper, but too slow.\n• Pay undisputed names now and verify the excluded quickly and openly: harder, yet both fair and timely."
+    ],
+    [
+     "Course of action",
+     "• Release payment to undisputed names within the ten days.\n• Within a week, verify tenants and women cultivators in open village meetings, through neighbours, crop records and self-declaration.\n• Display the lists and open a helpline for objections.\n• Order an inquiry into the paid entries, remove them and act against the guilty.\n• Start fodder depots, cattle camps and employment works at once.\n• Inform the State and the representative in writing, and meet the farmers' groups."
+    ],
+    [
+     "Long-term measures and values",
+     "• A register of actual cultivators, and social audit of relief.\n• Values: fairness, compassion, integrity, courage and transparency."
+    ]
+   ],
+   "check": [
+    "Both parts – (a) and (b)",
+    "Three options weighed with merits and demerits",
+    "A workable way to include tenants and women cultivators",
+    "Fraud and fodder both addressed",
+    "Long-term measures and values named"
+   ],
+   "word_count": 246,
+   "narr": {
+    "q": "दसवाँ question, GS paper चार से, case study, बीस marks का, दो सौ पचास words. You are the District Collector of a district declared drought-affected. Crops failed after sowing, and many cultivators had borrowed for seed and fertiliser. Relief funds have arrived, and the State wants them paid within ten days. The list of affected farmers, drawn from land records, leaves out tenant farmers and many women who till family land without title. A fresh survey would take a month. Village officials tell you privately that some names were added in return for money. An elected representative asks you to pay the present list at once, before a local festival, and says that complaints can wait. Farmers' groups threaten to block the highway if tenants are ignored. Fodder is running short, and distress sale of cattle has begun. Two junior officers advise you to 'follow the list and stay safe'.\n(a) Identify the ethical issues and the stakeholders.\n(b) Evaluate the options available to you and suggest a course of action, with reasons.",
+    "decode": "इस case को decode करते हैं। Part a में ethical issues और stakeholders, और part b में options तौलकर, course of action देना है। आप District Collector हैं, और समय सिर्फ़ दस दिन है।",
+    "a": [
+     "पहले dilemma। राहत की तेज़ी बनाम उसकी fairness। ग़लत list पर जल्दी payment, officer के लिए सुरक्षित है, पर असली किसान के साथ अन्याय है।",
+     "Part a, ethical issues। Justice, यानी राहत नुक़सान के हिसाब से मिले, सिर्फ़ ज़मीन के काग़ज़ से नहीं। Rule of law, क्योंकि land records क़ानूनी आधार हैं, पर असली किसान उनमें नहीं है। Integrity, क्योंकि पैसे लेकर जोड़े गए नाम, भ्रष्टाचार हैं। Compassion, क्योंकि परिवार और मवेशी इंतज़ार नहीं कर सकते। और courage, यानी दबाव के सामने टिकना। Stakeholders हैं, मालिक और बटाईदार किसान, महिला किसान, पशुपालक, गाँव के कर्मचारी, जन प्रतिनिधि, State और taxpayer।",
+     "अब options। पहला, इसी list पर payment, तेज़ है, पर ज़रूरतमंद छूटते हैं, और धोखे को इनाम मिलता है। दूसरा, नए survey तक रुकना, काग़ज़ पर सही है, पर धीमा है। तीसरा, बिना विवाद वाले नामों को अभी payment, और छूटे हुए लोगों की तेज़, खुली जाँच, ये मुश्किल है, पर न्यायपूर्ण है।",
+     "Course of action। बिना विवाद वाले नामों को, दस दिन में payment दीजिए। एक हफ़्ते में, गाँव की खुली बैठकों में, बटाईदारों और महिला किसानों की जाँच कीजिए। Lists सबके सामने लगाइए, helpline खोलिए। पैसे वाले नामों की जाँच कराकर, दोषियों पर कार्रवाई कीजिए। चारा depots, cattle camps और रोज़गार के काम, तुरंत शुरू कीजिए। और State और जन प्रतिनिधि को, लिखित में बताइए।",
+     "अब long term measures और values। असली खेती करने वालों का register, और राहत का social audit। Values हैं, fairness, compassion, integrity, courage और transparency।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Part a और b दोनों आए या नहीं, तीनों options तौले या नहीं, छूटे हुए किसानों के लिए ठोस तरीक़ा दिया या नहीं, और course of action, दस दिन में practical है या नहीं।"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "q": "Explain why south-eastern India receives most of its rain during the retreating monsoon. Discuss the factors that make this rainfall uncertain, and its implications for the region's water security.",
+   "case": false,
+   "topic": "drought"
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "q": "A landlocked location shapes both the economy and the foreign policy of a country. Discuss with suitable examples from Asia and Africa.",
+   "case": false,
+   "topic": "mongolia"
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "\"Crossing a poverty line is not the same as escaping poverty.\" In the light of this statement, examine the recent decline in poverty in India, and suggest measures to make the gains lasting.",
+   "case": false,
+   "topic": "poverty"
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "Why are the first 1,000 days of life regarded as decisive for a child's survival and development? Examine how child-wise digital tracking can strengthen home-based care of newborns and young children in India.",
+   "case": false,
+   "topic": "shaishav"
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "Department-related Standing Committees enable Parliament to scrutinise technical subjects that the floor of the House cannot. Discuss, and point out the factors that limit their effectiveness.",
+   "case": false,
+   "topic": "vda"
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "What is the Trade Receivables Discounting System (TReDS)? Explain how the securitisation of TReDS receivables can widen the flow of credit to MSMEs, and examine the challenges that remain.",
+   "case": false,
+   "topic": "treds"
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "A Geographical Indication belongs to a community of producers and not to an individual. Explain, and examine how the Geographical Indications of Goods (Registration and Protection) Amendment Bill, 2026 seeks to strengthen the position of producers.",
+   "case": false,
+   "topic": "gibill"
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "Sustainable Aviation Fuel (SAF) is described as a 'drop-in' fuel. Explain the term, and examine the challenges in meeting the blending targets proposed for international flights from India.",
+   "case": false,
+   "topic": "saf"
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "q": "The State collects detailed health data of infants in order to care for them, yet an infant cannot consent. Examine the ethical issues involved, and suggest how a public servant should balance the duty of care with the child's privacy.",
+   "case": false,
+   "topic": "ethics"
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "q": "You are the District Collector of a district declared drought-affected. Crops failed after sowing, and many cultivators had borrowed for seed and fertiliser. Relief funds have arrived, and the State wants them paid within ten days. The list of affected farmers, drawn from land records, leaves out tenant farmers and many women who till family land without title. A fresh survey would take a month. Village officials tell you privately that some names were added in return for money. An elected representative asks you to pay the present list at once, before a local festival, and says that complaints can wait. Farmers' groups threaten to block the highway if tenants are ignored. Fodder is running short, and distress sale of cattle has begun. Two junior officers advise you to 'follow the list and stay safe'.\n(a) Identify the ethical issues and the stakeholders.\n(b) Evaluate the options available to you and suggest a course of action, with reasons.",
+   "case": true,
+   "topic": "droughtrelief"
+  }
+ ],
+ "all10": true
+}
