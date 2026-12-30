@@ -609,6 +609,37 @@
    "reply_to": 3605,
    "tries": 0,
    "time": "2026-12-30T07:56+05:30"
+  },
+  "pa3012-te-2q1": {
+   "status": "done",
+   "id": 3608,
+   "url": "https://t.me/Prep_Rashan/3608",
+   "poll": 3609,
+   "tries": 0,
+   "time": "2026-12-30T08:03+05:30"
+  },
+  "pa3012-te-2q2": {
+   "status": "done",
+   "id": 3610,
+   "url": "https://t.me/Prep_Rashan/3610",
+   "poll": 3611,
+   "tries": 0,
+   "time": "2026-12-30T08:03+05:30"
+  },
+  "pa3012-te-2q3": {
+   "status": "done",
+   "id": 3612,
+   "url": "https://t.me/Prep_Rashan/3612",
+   "poll": 3613,
+   "tries": 0,
+   "time": "2026-12-30T08:03+05:30"
+  },
+  "v51-08-fs": {
+   "status": "done",
+   "id": "1876845346789192",
+   "url": null,
+   "tries": 0,
+   "time": "2026-12-30T08:03+05:30"
   }
  },
  "links": {
