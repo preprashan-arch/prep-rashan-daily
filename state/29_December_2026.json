@@ -1080,7 +1080,9 @@
    "id": "18107990180552992",
    "url": "https://www.instagram.com/reel/DhkPtqigavs/",
    "tries": 0,
-   "time": "2026-12-30T14:11+05:30"
+   "time": "2026-12-30T14:11+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "pa3012-fa-5q": {
    "status": "done",
