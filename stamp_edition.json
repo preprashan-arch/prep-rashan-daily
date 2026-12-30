@@ -1,0 +1,193 @@
+{
+ "result": "PASS",
+ "mode": "SIMPLE_NIGHT",
+ "checked": "2026-12-31T02:01+05:30",
+ "edition": "30_December_2026",
+ "note": "one stamp for the edition (owner, 25 Dec 2026): Complete videos by the old Complete-video check in Step 4, clips by every clip check as before; a file not listed here has no stamp",
+ "files": {
+  "031fe4f15eea7a2a10ef45ce301242a6": [
+   "pa3112-fa-6c",
+   "pa3112-in-6c"
+  ],
+  "093087247272d9d052f7cf866d3f8ff2": [
+   "pa3112-fa-6q",
+   "pa3112-in-6q"
+  ],
+  "0baaaff2d3b9ddd9447129caff64ed3e": [
+   "pa3112-fa-5a",
+   "pa3112-in-5a"
+  ],
+  "0f8ec7d8dc9b46f070fbc4dc0825f3ce": [
+   "pa3112-yo-5c"
+  ],
+  "108d3a0104d4cffefd17aa6f9b13e9ec": [
+   "pa3112-fa-3a",
+   "pa3112-in-3a"
+  ],
+  "17c276234b080c6003b2e7eef9aaba1f": [
+   "pa3112-yo-7c"
+  ],
+  "22c38673fa14dbe64ef847217feef6cb": [
+   "pa3112-yo-1q"
+  ],
+  "292c58bf491c0e94ad77127671442f1e": [
+   "pa3112-fa-2c",
+   "pa3112-in-2c"
+  ],
+  "2a2e7055cf411bc1152bfeb0a1185ca9": [
+   "pa3112-fa-7q",
+   "pa3112-in-7q"
+  ],
+  "2ee145d222bf77c05d9d7d4555b0e2ec": [
+   "d1-yo-060"
+  ],
+  "3290bb67cefcfe9dfa79c978d3009f2f": [
+   "pa3112-yo-7a"
+  ],
+  "32feca8ce552dd72264f5c0283246618": [
+   "pa3112-fa-2q",
+   "pa3112-in-2q"
+  ],
+  "37e81e39a1dbe04764eeb926e1291953": [
+   "pa3112-yo-1a"
+  ],
+  "3a8cd9a0baa3a01743e6a966e4d1e01e": [
+   "pa3112-yo-2q"
+  ],
+  "3b62904a3b0608e79e3603aee91fe8f6": [
+   "pa3112-yo-3c"
+  ],
+  "44f9468d0cfe8501f405e2bb44c3a158": [
+   "v51-mains-am-in"
+  ],
+  "4605c5c83c44439eda4b7164db22e263": [
+   "pa3112-yo-7q"
+  ],
+  "4c2d7c3862785f9e8c5b5cb4ce6a9228": [
+   "pa3112-fa-5q",
+   "pa3112-in-5q"
+  ],
+  "4e713f0e192c2ca239452ccece9a6081": [
+   "pa3112-fa-4a",
+   "pa3112-in-4a"
+  ],
+  "52b86d208e6eb3eeafc6ccc5081cf06f": [
+   "pa3112-fa-4q",
+   "pa3112-in-4q"
+  ],
+  "52e8c1dd839cc00bf486b64331533a2e": [
+   "pa3112-yo-4c"
+  ],
+  "5825ef7528fa261bc0e2bc131179f824": [
+   "pa3112-yo-6c"
+  ],
+  "5e2e038c768a6a8d82b982596f15a9ab": [
+   "pa3112-fa-6a",
+   "pa3112-in-6a"
+  ],
+  "5e478e9eb1724869dd58ad73209a8d30": [
+   "pa3112-fa-1a",
+   "pa3112-in-1a"
+  ],
+  "5eccc9af265ffcccb5b3e9b2be02b5ee": [
+   "pa3112-fa-3q",
+   "pa3112-in-3q"
+  ],
+  "7d5afa7230d1cbed3baf78b29f07e5bc": [
+   "pa3112-yo-6a"
+  ],
+  "82f400ff9569d07ec7ead3c96bd10272": [
+   "pa3112-yo-2c"
+  ],
+  "83043709431b6197271abbfea5011b7e": [
+   "pa3112-yo-4a"
+  ],
+  "833cde41e692a426a3fb20db0ad4e720": [
+   "pa3112-yo-5q"
+  ],
+  "84591a884adc699cbe8816d4ef3a19c5": [
+   "d1-yo-061"
+  ],
+  "89001a5723e13792972f058dae876f99": [
+   "pa3112-fa-3c",
+   "pa3112-in-3c"
+  ],
+  "8f20707d66ac55107b5aa1188da0b908": [
+   "pa3112-yo-8a"
+  ],
+  "95f5b9fbf67f04d207e2de6a91d214bf": [
+   "pa3112-fa-7a",
+   "pa3112-in-7a"
+  ],
+  "974fe59c2ed339dc6c712d0f4ec1d33a": [
+   "pa3112-yo-8c"
+  ],
+  "9db3ff7b305d9217ea50e3d3416e5712": [
+   "pa3112-yo-1c"
+  ],
+  "a09c9776bbe4efae228552f212fb7d77": [
+   "pa3112-fa-8q",
+   "pa3112-in-8q"
+  ],
+  "a1b41a19b3fe7ecae8a6479fe54c03c1": [
+   "pa3112-yo-2a"
+  ],
+  "af89d9a0396a43702f118e182290c8ec": [
+   "pa3112-yo-3a"
+  ],
+  "b353d050b47e9d160ab27b5c266b151b": [
+   "pa3112-fa-8c",
+   "pa3112-in-8c"
+  ],
+  "bfddb2fe88d0ae003d7ed3f8046ebf4a": [
+   "pa3112-fa-1c",
+   "pa3112-in-1c"
+  ],
+  "c0c1f66d8222eb0b1fabab371f255403": [
+   "pa3112-yo-8q"
+  ],
+  "c184c52e632a7f95648406d1f4f9c094": [
+   "pa3112-fa-8a",
+   "pa3112-in-8a"
+  ],
+  "c3caeba53130b778bb39cc0f1b7e78e4": [
+   "pa3112-fa-4c",
+   "pa3112-in-4c"
+  ],
+  "d26f76a95b541ce8ed9582a3cfe8e00f": [
+   "pa3112-fa-1q",
+   "pa3112-in-1q"
+  ],
+  "d74c23b9d575c8acbd7283c94c51e67a": [
+   "pa3112-fa-7c",
+   "pa3112-in-7c"
+  ],
+  "dbc50955cb6ab7d6c1a10cf02532af09": [
+   "pa3112-fa-5c",
+   "pa3112-in-5c"
+  ],
+  "e5cdd731e88070914e662f5dbe3e3cd1": [
+   "d2-yo-062"
+  ],
+  "efbd213cdaf0958403677169fcdcf66a": [
+   "pa3112-yo-4q"
+  ],
+  "f1af96a4b83170ca82a92ecbd687c264": [
+   "v51-mains-pm-in"
+  ],
+  "f44407062f4065839cb6b5d00ff2a2f8": [
+   "pa3112-yo-6q"
+  ],
+  "f453c2e4aef3ef359f3e57cec1fb8a60": [
+   "pa3112-yo-3q"
+  ],
+  "f9ebbd7048c3c742bc2b61bbe50070dd": [
+   "pa3112-yo-5a"
+  ],
+  "ffffdac85e10721eab6b5e86a0e3b4a2": [
+   "pa3112-fa-2a",
+   "pa3112-in-2a"
+  ]
+ },
+ "held": {}
+}
