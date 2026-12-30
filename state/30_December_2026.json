@@ -66,7 +66,7 @@
    "error": null
   },
   "d1-yo-060": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2026-12-31T02:05+05:30",
    "id": "LNixvtVg2ls",
@@ -75,7 +75,9 @@
    "thumb": "set",
    "scheduled": "2026-12-31T05:30+05:30",
    "lang": "hi",
-   "tags": "set"
+   "tags": "set",
+   "processing": "succeeded",
+   "error": null
   },
   "d1-yo-061": {
    "status": "done",
