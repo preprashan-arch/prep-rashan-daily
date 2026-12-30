@@ -3,17 +3,19 @@
   "cm-yo-02": {
    "status": "done",
    "via": "own",
-   "time": "2026-12-27T13:35+05:30",
-   "id": "VbZ2jOfNgBI",
-   "url": "https://youtu.be/VbZ2jOfNgBI",
-   "uploaded": "2026-12-27T13:35+05:30",
+   "time": "2026-12-30T06:00+05:30",
+   "id": "K16bjhOd-DM",
+   "url": "https://youtu.be/K16bjhOd-DM",
+   "uploaded": "2026-12-30T00:05+05:30",
    "thumb": "set",
-   "scheduled": "2026-12-28T06:00+05:30",
+   "scheduled": "2026-12-30T06:00+05:30",
    "lang": "hi",
    "processing": "succeeded",
    "error": null,
    "playlist": "added",
-   "tries": 0
+   "tries": 0,
+   "replaced": "VbZ2jOfNgBI",
+   "swap": "complete video (all chapters) for the short one, owner 30 Dec 2026; the short one stays public until every link is changed"
   },
   "cm-te-01": {
    "status": "done",
@@ -24,7 +26,7 @@
   }
  },
  "links": {
-  "YT_MAINS": "https://youtu.be/VbZ2jOfNgBI",
+  "YT_MAINS": "https://youtu.be/K16bjhOd-DM",
   "TG_CDCA": "https://t.me/Prep_Rashan/3361",
   "TG_CMCQ": "https://t.me/Prep_Rashan/3362",
   "TG_CEXP": "https://t.me/Prep_Rashan/3506"
