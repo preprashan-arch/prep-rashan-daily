@@ -70,7 +70,15 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/pa0101-in-1q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "47bbf103f062d0ff872e20960604e6b5",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "facebook",
@@ -133,7 +141,15 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "47bbf103f062d0ff872e20960604e6b5",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "day": 1,
@@ -283,7 +299,15 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/pa0101-in-2q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "4b896a125b620abed0207460df769e7f",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "facebook",
@@ -346,7 +370,15 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "4b896a125b620abed0207460df769e7f",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "day": 1,
@@ -496,7 +528,15 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/pa0101-in-3q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "e50da1eaecdae0abfbbee31f2da4692a",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "facebook",
@@ -559,7 +599,15 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "e50da1eaecdae0abfbbee31f2da4692a",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "day": 1,
@@ -709,7 +757,15 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/pa0101-in-4q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "978ddb1b0751ad24a6f5bc691d6f7e04",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "facebook",
@@ -772,7 +828,15 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "978ddb1b0751ad24a6f5bc691d6f7e04",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "day": 1,
@@ -922,7 +986,15 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/pa0101-in-5q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "a8a8e291773ca8424f16ff9a150ff94c",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "facebook",
@@ -985,7 +1057,15 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "a8a8e291773ca8424f16ff9a150ff94c",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "day": 1,
@@ -1135,7 +1215,15 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/pa0101-in-6q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "2af795e90905aa87b9a6276408454718",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "facebook",
@@ -1198,7 +1286,15 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "2af795e90905aa87b9a6276408454718",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "day": 1,
@@ -1348,7 +1444,15 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/pa0101-in-7q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "4734129b93feaec96284911de746d061",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "facebook",
@@ -1411,7 +1515,15 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "4734129b93feaec96284911de746d061",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "day": 1,
@@ -1561,7 +1673,15 @@
    ],
    "v51": true,
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/pa0101-in-8q_cover_B1.jpg",
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "52eae94529964a33d1dcd3028826d208",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "facebook",
@@ -1624,7 +1744,15 @@
     }
    ],
    "v51": true,
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "52eae94529964a33d1dcd3028826d208",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "day": 1,
@@ -1757,7 +1885,15 @@
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/Daily_Current_Affairs_-_Rashan_31_December_2026_PPT_Video_Hindi_Captions.srt",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/thumb_ppt.jpg",
    "v51": true,
-   "v51_publish": "05:30"
+   "v51_publish": "05:30",
+   "sync": {
+    "result": "PASS",
+    "md5": "62211d979cbaa20b89136c2cc9d7c366",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "youtube",
@@ -2293,7 +2429,15 @@
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/Daily_Current_Affairs_-_Rashan_31_December_2026_MCQs_Video_Hindi_Captions.srt",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/thumb_d1.jpg",
    "v51": true,
-   "v51_publish": "10:00"
+   "v51_publish": "10:00",
+   "sync": {
+    "result": "PASS",
+    "md5": "156de7130d29e952656936938bbff92c",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "youtube",
@@ -2884,7 +3028,15 @@
    "captions_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/Daily_Current_Affairs_-_Rashan_31_December_2026_MCQs_and_Explanations_Video_Hindi_Captions.srt",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/thumb_d2.jpg",
    "v51": true,
-   "v51_publish": "20:55"
+   "v51_publish": "20:55",
+   "sync": {
+    "result": "PASS",
+    "md5": "3ce544588c70867e347ae9ee0a3ebf28",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "telegram",
@@ -2990,7 +3142,15 @@
    "mains_reel": true,
    "cover": "mains_31_December_2026_am_cover.jpg",
    "ig_cover": true,
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/mains_31_December_2026_am_cover.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/mains_31_December_2026_am_cover.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "1d5ae25d4bb1c862d4ac031431362dc7",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "day": 1,
@@ -3093,7 +3253,15 @@
    "mains_reel": true,
    "cover": "mains_31_December_2026_pm_cover.jpg",
    "ig_cover": true,
-   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/mains_31_December_2026_pm_cover.jpg"
+   "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/mains_31_December_2026_pm_cover.jpg",
+   "sync": {
+    "result": "PASS",
+    "md5": "1462a9464c971f126b6312edf9863cd1",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "day": 1,
@@ -3444,7 +3612,15 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "8c8ed8d7ef23e960599f83017ae04d9b",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "youtube",
@@ -3564,7 +3740,15 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "d5254640a0090ddc4eb23cb18a7adfee",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "youtube",
@@ -3684,7 +3868,15 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "7e469cf383e7e0ed22c224bd1e811eac",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "youtube",
@@ -3804,7 +3996,15 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "c2d2939f2fc7f948071f7b1671da5f9d",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "youtube",
@@ -3924,7 +4124,15 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "03bd91cd138c175e61f84741e6659a90",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "youtube",
@@ -4044,7 +4252,15 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "673a22ad67c46bc94baf0899c8480924",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "youtube",
@@ -4164,7 +4380,15 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "e78c83d59643b1ae930c6d45996cb90a",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "youtube",
@@ -4284,7 +4508,15 @@
     "Prep-Rashan",
     "Shorts"
    ],
-   "preban": true
+   "preban": true,
+   "sync": {
+    "result": "PASS",
+    "md5": "378edbb58cad244b6e769f562886a2a0",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "youtube",
@@ -5443,7 +5675,15 @@
    "cover": "pa0101-in-1a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/pa0101-in-1a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-III MCQ answers explained – all 3 levels: Mine safety and outsourcing\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – Mine safety and outsourcing | 31 December 2026\nThe questions went live at 6 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 7:30 AM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS3",
-   "answer": "✅ The Concept: (c) The owner controls the mine and the choice of contractor, so the duty of care stays\n🎯 The UPSC Prep-Check: (d) A-4, B-1, C-2, D-3\n🏆 The UPSC Expert: (c) Only three"
+   "answer": "✅ The Concept: (c) The owner controls the mine and the choice of contractor, so the duty of care stays\n🎯 The UPSC Prep-Check: (d) A-4, B-1, C-2, D-3\n🏆 The UPSC Expert: (c) Only three",
+   "sync": {
+    "result": "PASS",
+    "md5": "b9f8571217393ed597807a69b7e145d3",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "instagram",
@@ -5495,7 +5735,15 @@
    "cover": "pa0101-in-1c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/pa0101-in-1c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-III MCQ: Mine Safety and Outsourcing\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – Mine Safety and Outsourcing | 31 December 2026\nThe concept behind the 6 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 18.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS3",
-   "next_tag": "Next Question Tests your Knowledge on Sutiya community of Assam at 8 AM"
+   "next_tag": "Next Question Tests your Knowledge on Sutiya community of Assam at 8 AM",
+   "sync": {
+    "result": "PASS",
+    "md5": "bcc786ee09f4cf0be3153d8dc3f09634",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "facebook",
@@ -5619,7 +5867,15 @@
    ],
    "caption": "✅ GS-III MCQ answers explained – all 3 levels: Mine safety and outsourcing\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – Mine safety and outsourcing | 31 December 2026\nThe questions went live at 6 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 7:30 AM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (c) The owner controls the mine and the choice of contractor, so the duty of care stays\n🎯 The UPSC Prep-Check: (d) A-4, B-1, C-2, D-3\n🏆 The UPSC Expert: (c) Only three",
-   "title": "GS-III | MCQs Explained (3 levels) – Mine safety and outsourcing | 31 December 2026"
+   "title": "GS-III | MCQs Explained (3 levels) – Mine safety and outsourcing | 31 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "b9f8571217393ed597807a69b7e145d3",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "facebook",
@@ -5670,7 +5926,15 @@
    ],
    "caption": "💡 The concept behind the GS-III MCQ: Mine Safety and Outsourcing\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – Mine Safety and Outsourcing | 31 December 2026\nThe concept behind the 6 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 18.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Sutiya community of Assam at 8 AM",
-   "title": "GS-III | Concept – Mine Safety and Outsourcing | 31 December 2026"
+   "title": "GS-III | Concept – Mine Safety and Outsourcing | 31 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "bcc786ee09f4cf0be3153d8dc3f09634",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "kind": "photo",
@@ -5836,7 +6100,15 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "7f21e787827ead85b7d8bed8edbf211b",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "youtube",
@@ -5906,7 +6178,15 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "5fe626e0e569b597aa3ce1f1d3ea3dd8",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "instagram",
@@ -5967,7 +6247,15 @@
    "cover": "pa0101-in-2a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/pa0101-in-2a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: Sutiya community of Assam\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Sutiya community of Assam | 31 December 2026\nThe questions went live at 8 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 9:30 AM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS1",
-   "answer": "✅ The Concept: (c) The Constitution lets only a law of Parliament add a name to a list once notified\n🎯 The UPSC Prep-Check: (a) I and III only\n🏆 The UPSC Expert: (d) All four"
+   "answer": "✅ The Concept: (c) The Constitution lets only a law of Parliament add a name to a list once notified\n🎯 The UPSC Prep-Check: (a) I and III only\n🏆 The UPSC Expert: (d) All four",
+   "sync": {
+    "result": "PASS",
+    "md5": "8c8d1cbcd48f9357b32983818b3b316f",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "instagram",
@@ -6019,7 +6307,15 @@
    "cover": "pa0101-in-2c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/pa0101-in-2c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: The Sutiya of Assam\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – The Sutiya of Assam | 31 December 2026\nThe concept behind the 8 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 5.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS1",
-   "next_tag": "Next Question Tests your Knowledge on Delimitation Commission at 10 AM"
+   "next_tag": "Next Question Tests your Knowledge on Delimitation Commission at 10 AM",
+   "sync": {
+    "result": "PASS",
+    "md5": "76a425e0f1026a46e397cc9a66af1b51",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "facebook",
@@ -6143,7 +6439,15 @@
    ],
    "caption": "✅ GS-I MCQ answers explained – all 3 levels: Sutiya community of Assam\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Sutiya community of Assam | 31 December 2026\nThe questions went live at 8 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 9:30 AM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (c) The Constitution lets only a law of Parliament add a name to a list once notified\n🎯 The UPSC Prep-Check: (a) I and III only\n🏆 The UPSC Expert: (d) All four",
-   "title": "GS-I | MCQs Explained (3 levels) – Sutiya community of Assam | 31 December 2026"
+   "title": "GS-I | MCQs Explained (3 levels) – Sutiya community of Assam | 31 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "8c8d1cbcd48f9357b32983818b3b316f",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "facebook",
@@ -6194,7 +6498,15 @@
    ],
    "caption": "💡 The concept behind the GS-I MCQ: The Sutiya of Assam\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – The Sutiya of Assam | 31 December 2026\nThe concept behind the 8 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 5.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Delimitation Commission at 10 AM",
-   "title": "GS-I | Concept – The Sutiya of Assam | 31 December 2026"
+   "title": "GS-I | Concept – The Sutiya of Assam | 31 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "76a425e0f1026a46e397cc9a66af1b51",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "kind": "photo",
@@ -6360,7 +6672,15 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "8f62dcf5b25322cae18861c5b8377a9f",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "youtube",
@@ -6430,7 +6750,15 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "dab0fb681de15237652426208ee91624",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "instagram",
@@ -6491,7 +6819,15 @@
    "cover": "pa0101-in-3a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/pa0101-in-3a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-II MCQ answers explained – all 3 levels: Delimitation Commission\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II MCQs Explained – Delimitation Commission | 31 December 2026\nThe questions went live at 10 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 11:30 AM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS2",
-   "answer": "✅ The Concept: (d) Votes spread across seats can give such a gap even when boundaries are fair\n🎯 The UPSC Prep-Check: (c) I and II only\n🏆 The UPSC Expert: (b) I and III only"
+   "answer": "✅ The Concept: (d) Votes spread across seats can give such a gap even when boundaries are fair\n🎯 The UPSC Prep-Check: (c) I and II only\n🏆 The UPSC Expert: (b) I and III only",
+   "sync": {
+    "result": "PASS",
+    "md5": "80a2d62e457fc26649ff8ee031237c9d",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "instagram",
@@ -6543,7 +6879,15 @@
    "cover": "pa0101-in-3c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/pa0101-in-3c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-II MCQ: The Delimitation Commission Is Set Up\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – The Delimitation Commission Is Set Up | 31 December 2026\nThe concept behind the 10 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 7.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS2",
-   "next_tag": "Next Question Tests your Knowledge on Ethics at 12 PM"
+   "next_tag": "Next Question Tests your Knowledge on Ethics at 12 PM",
+   "sync": {
+    "result": "PASS",
+    "md5": "f36ad36d115db96765f6f078558ba678",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "facebook",
@@ -6667,7 +7011,15 @@
    ],
    "caption": "✅ GS-II MCQ answers explained – all 3 levels: Delimitation Commission\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II MCQs Explained – Delimitation Commission | 31 December 2026\nThe questions went live at 10 AM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 11:30 AM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (d) Votes spread across seats can give such a gap even when boundaries are fair\n🎯 The UPSC Prep-Check: (c) I and II only\n🏆 The UPSC Expert: (b) I and III only",
-   "title": "GS-II | MCQs Explained (3 levels) – Delimitation Commission | 31 December 2026"
+   "title": "GS-II | MCQs Explained (3 levels) – Delimitation Commission | 31 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "80a2d62e457fc26649ff8ee031237c9d",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "facebook",
@@ -6718,7 +7070,15 @@
    ],
    "caption": "💡 The concept behind the GS-II MCQ: The Delimitation Commission Is Set Up\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – The Delimitation Commission Is Set Up | 31 December 2026\nThe concept behind the 10 AM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 7.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Ethics at 12 PM",
-   "title": "GS-II | Concept – The Delimitation Commission Is Set Up | 31 December 2026"
+   "title": "GS-II | Concept – The Delimitation Commission Is Set Up | 31 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "f36ad36d115db96765f6f078558ba678",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "kind": "photo",
@@ -6884,7 +7244,15 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "ecebeb8fb98b7f3222b3003450ea1338",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "youtube",
@@ -6954,7 +7322,15 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "e5c68c777fa208a6e3954b27ac706d63",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "instagram",
@@ -7015,7 +7391,15 @@
    "cover": "pa0101-in-4a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/pa0101-in-4a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-IV MCQ answers explained – all 3 levels: Ethics\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV MCQs Explained – Ethics | 31 December 2026\nThe questions went live at 12 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 1:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS4",
-   "answer": "✅ The Concept: (b) Stop work there until it is checked, whoever employs the men\n🎯 The UPSC Prep-Check: (a) Verify the tip quietly, then act by law on what is found\n🏆 The UPSC Expert: (d) Disclose the link, leave that ward to others, open the draft"
+   "answer": "✅ The Concept: (b) Stop work there until it is checked, whoever employs the men\n🎯 The UPSC Prep-Check: (a) Verify the tip quietly, then act by law on what is found\n🏆 The UPSC Expert: (d) Disclose the link, leave that ward to others, open the draft",
+   "sync": {
+    "result": "PASS",
+    "md5": "0a383399e1394fb640d885c40dae6c5b",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "instagram",
@@ -7067,7 +7451,15 @@
    "cover": "pa0101-in-4c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/pa0101-in-4c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-IV MCQ: Ethics in the News\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV Concept – Ethics in the News | 31 December 2026\nThe concept behind the 12 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 41.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS4",
-   "next_tag": "Next Question Tests your Knowledge on India's trade strategy at 2 PM"
+   "next_tag": "Next Question Tests your Knowledge on India's trade strategy at 2 PM",
+   "sync": {
+    "result": "PASS",
+    "md5": "2b50879fe44db305214b81b0fc12d26d",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "facebook",
@@ -7191,7 +7583,15 @@
    ],
    "caption": "✅ GS-IV MCQ answers explained – all 3 levels: Ethics\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV MCQs Explained – Ethics | 31 December 2026\nThe questions went live at 12 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 1:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (b) Stop work there until it is checked, whoever employs the men\n🎯 The UPSC Prep-Check: (a) Verify the tip quietly, then act by law on what is found\n🏆 The UPSC Expert: (d) Disclose the link, leave that ward to others, open the draft",
-   "title": "GS-IV | MCQs Explained (3 levels) – Ethics | 31 December 2026"
+   "title": "GS-IV | MCQs Explained (3 levels) – Ethics | 31 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "0a383399e1394fb640d885c40dae6c5b",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "facebook",
@@ -7242,7 +7642,15 @@
    ],
    "caption": "💡 The concept behind the GS-IV MCQ: Ethics in the News\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-IV Concept – Ethics in the News | 31 December 2026\nThe concept behind the 12 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 41.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on India's trade strategy at 2 PM",
-   "title": "GS-IV | Concept – Ethics in the News | 31 December 2026"
+   "title": "GS-IV | Concept – Ethics in the News | 31 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "2b50879fe44db305214b81b0fc12d26d",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "kind": "photo",
@@ -7408,7 +7816,15 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "77b35774575a563e0a9bcf447d691903",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "youtube",
@@ -7478,7 +7894,15 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "d10974108a13ef656d4981f656e9387b",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "instagram",
@@ -7539,7 +7963,15 @@
    "cover": "pa0101-in-5a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/pa0101-in-5a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-III MCQ answers explained – all 3 levels: India's trade strategy\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – India's trade strategy | 31 December 2026\nThe questions went live at 2 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 3:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS3",
-   "answer": "✅ The Concept: (b) To stop goods of a third country from using the lower duty\n🎯 The UPSC Prep-Check: (b) Only two\n🏆 The UPSC Expert: (b) There are two correct statements, that are statements I and III."
+   "answer": "✅ The Concept: (b) To stop goods of a third country from using the lower duty\n🎯 The UPSC Prep-Check: (b) Only two\n🏆 The UPSC Expert: (b) There are two correct statements, that are statements I and III.",
+   "sync": {
+    "result": "PASS",
+    "md5": "d31c2b1bbdbfd673756f5a478ab97cbc",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "instagram",
@@ -7591,7 +8023,15 @@
    "cover": "pa0101-in-5c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/pa0101-in-5c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-III MCQ: When Trade Becomes a Weapon\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – When Trade Becomes a Weapon | 31 December 2026\nThe concept behind the 2 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 21.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS3",
-   "next_tag": "Next Question Tests your Knowledge on Self-defence and the UN Charter at 4 PM"
+   "next_tag": "Next Question Tests your Knowledge on Self-defence and the UN Charter at 4 PM",
+   "sync": {
+    "result": "PASS",
+    "md5": "52875bf60a5490d675db41c79c0838e7",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "facebook",
@@ -7715,7 +8155,15 @@
    ],
    "caption": "✅ GS-III MCQ answers explained – all 3 levels: India's trade strategy\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III MCQs Explained – India's trade strategy | 31 December 2026\nThe questions went live at 2 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 3:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (b) To stop goods of a third country from using the lower duty\n🎯 The UPSC Prep-Check: (b) Only two\n🏆 The UPSC Expert: (b) There are two correct statements, that are statements I and III.",
-   "title": "GS-III | MCQs Explained (3 levels) – India's trade strategy | 31 December 2026"
+   "title": "GS-III | MCQs Explained (3 levels) – India's trade strategy | 31 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "d31c2b1bbdbfd673756f5a478ab97cbc",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "facebook",
@@ -7766,7 +8214,15 @@
    ],
    "caption": "💡 The concept behind the GS-III MCQ: When Trade Becomes a Weapon\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-III Concept – When Trade Becomes a Weapon | 31 December 2026\nThe concept behind the 2 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 21.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Self-defence and the UN Charter at 4 PM",
-   "title": "GS-III | Concept – When Trade Becomes a Weapon | 31 December 2026"
+   "title": "GS-III | Concept – When Trade Becomes a Weapon | 31 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "52875bf60a5490d675db41c79c0838e7",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "kind": "photo",
@@ -7932,7 +8388,15 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "5d8fac369696296218b7616b7424c3ef",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "youtube",
@@ -8002,7 +8466,15 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "cc9b7435839a43019bd3c01dc87c74d9",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "instagram",
@@ -8063,7 +8535,15 @@
    "cover": "pa0101-in-6a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/pa0101-in-6a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-II MCQ answers explained – all 3 levels: Self-defence and the UN Charter\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II MCQs Explained – Self-defence and the UN Charter | 31 December 2026\nThe questions went live at 4 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 5:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS2",
-   "answer": "✅ The Concept: (b) To keep force as a last resort, when no time is left for any other choice\n🎯 The UPSC Prep-Check: (c) I and II only\n🏆 The UPSC Expert: (d) Statement-I is incorrect but Statement-II is correct"
+   "answer": "✅ The Concept: (b) To keep force as a last resort, when no time is left for any other choice\n🎯 The UPSC Prep-Check: (c) I and II only\n🏆 The UPSC Expert: (d) Statement-I is incorrect but Statement-II is correct",
+   "sync": {
+    "result": "PASS",
+    "md5": "48c8039d4b6675ab6fed904a027bd621",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "instagram",
@@ -8115,7 +8595,15 @@
    "cover": "pa0101-in-6c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/pa0101-in-6c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-II MCQ: Self-Defence Before the Attack\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – Self-Defence Before the Attack | 31 December 2026\nThe concept behind the 4 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 12.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS2",
-   "next_tag": "Next Question Tests your Knowledge on Zero Hour in Parliament at 6 PM"
+   "next_tag": "Next Question Tests your Knowledge on Zero Hour in Parliament at 6 PM",
+   "sync": {
+    "result": "PASS",
+    "md5": "3931984c7e366a0240d7e37c5fbdd286",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "facebook",
@@ -8239,7 +8727,15 @@
    ],
    "caption": "✅ GS-II MCQ answers explained – all 3 levels: Self-defence and the UN Charter\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II MCQs Explained – Self-defence and the UN Charter | 31 December 2026\nThe questions went live at 4 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 5:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (b) To keep force as a last resort, when no time is left for any other choice\n🎯 The UPSC Prep-Check: (c) I and II only\n🏆 The UPSC Expert: (d) Statement-I is incorrect but Statement-II is correct",
-   "title": "GS-II | MCQs Explained (3 levels) – Self-defence and the UN Charter | 31 December 2026"
+   "title": "GS-II | MCQs Explained (3 levels) – Self-defence and the UN Charter | 31 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "48c8039d4b6675ab6fed904a027bd621",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "facebook",
@@ -8290,7 +8786,15 @@
    ],
    "caption": "💡 The concept behind the GS-II MCQ: Self-Defence Before the Attack\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – Self-Defence Before the Attack | 31 December 2026\nThe concept behind the 4 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 12.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Zero Hour in Parliament at 6 PM",
-   "title": "GS-II | Concept – Self-Defence Before the Attack | 31 December 2026"
+   "title": "GS-II | Concept – Self-Defence Before the Attack | 31 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "3931984c7e366a0240d7e37c5fbdd286",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "kind": "photo",
@@ -8456,7 +8960,15 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "abf2435892f150c48d82b4fd1eab42d7",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "youtube",
@@ -8526,7 +9038,15 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "6badd10741e0d68c89e2cb4232515787",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "instagram",
@@ -8587,7 +9107,15 @@
    "cover": "pa0101-in-7a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/pa0101-in-7a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-II MCQ answers explained – all 3 levels: Zero Hour in Parliament\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II MCQs Explained – Zero Hour in Parliament | 31 December 2026\nThe questions went live at 6 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 7:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS2",
-   "answer": "✅ The Concept: (a) I only\n🎯 The UPSC Prep-Check: (c) All three\n🏆 The UPSC Expert: (d) II and III only"
+   "answer": "✅ The Concept: (a) I only\n🎯 The UPSC Prep-Check: (c) All three\n🏆 The UPSC Expert: (d) II and III only",
+   "sync": {
+    "result": "PASS",
+    "md5": "6abb87b35882cf9b6c9c05fa41c9a33e",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "instagram",
@@ -8639,7 +9167,15 @@
    "cover": "pa0101-in-7c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/pa0101-in-7c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-II MCQ: Zero Hour\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – Zero Hour | 31 December 2026\nThe concept behind the 6 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 10.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS2",
-   "next_tag": "Next Question Tests your Knowledge on Türkiye on the map at 8 PM"
+   "next_tag": "Next Question Tests your Knowledge on Türkiye on the map at 8 PM",
+   "sync": {
+    "result": "PASS",
+    "md5": "2856d282e191e8ea65b35ff29664dab2",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "facebook",
@@ -8763,7 +9299,15 @@
    ],
    "caption": "✅ GS-II MCQ answers explained – all 3 levels: Zero Hour in Parliament\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II MCQs Explained – Zero Hour in Parliament | 31 December 2026\nThe questions went live at 6 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 7:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (a) I only\n🎯 The UPSC Prep-Check: (c) All three\n🏆 The UPSC Expert: (d) II and III only",
-   "title": "GS-II | MCQs Explained (3 levels) – Zero Hour in Parliament | 31 December 2026"
+   "title": "GS-II | MCQs Explained (3 levels) – Zero Hour in Parliament | 31 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "6abb87b35882cf9b6c9c05fa41c9a33e",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "facebook",
@@ -8814,7 +9358,15 @@
    ],
    "caption": "💡 The concept behind the GS-II MCQ: Zero Hour\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-II Concept – Zero Hour | 31 December 2026\nThe concept behind the 6 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 10.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Question Tests your Knowledge on Türkiye on the map at 8 PM",
-   "title": "GS-II | Concept – Zero Hour | 31 December 2026"
+   "title": "GS-II | Concept – Zero Hour | 31 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "2856d282e191e8ea65b35ff29664dab2",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "kind": "photo",
@@ -8980,7 +9532,15 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "d7dff2f2bb7214c63a6e80f0e055e0fa",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "youtube",
@@ -9050,7 +9610,15 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "cf151efda31c7498f11b92c2fbd54351",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "instagram",
@@ -9111,7 +9679,15 @@
    "cover": "pa0101-in-8a_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/pa0101-in-8a_cover.jpg",
    "caption": "UPSC Current Affairs | ✅ GS-I MCQ answers explained – all 3 levels: Türkiye on the map\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Türkiye on the map | 31 December 2026\nThe questions went live at 8 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: Concept Reel at 9:30 PM on @prep_rashan\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #MCQ #GS1",
-   "answer": "✅ The Concept: (a) The straits are the only passage by sea from the Black Sea to the open seas\n🎯 The UPSC Prep-Check: (d) A-3, B-4, C-1, D-2\n🏆 The UPSC Expert: (b) Only two"
+   "answer": "✅ The Concept: (a) The straits are the only passage by sea from the Black Sea to the open seas\n🎯 The UPSC Prep-Check: (d) A-3, B-4, C-1, D-2\n🏆 The UPSC Expert: (b) Only two",
+   "sync": {
+    "result": "PASS",
+    "md5": "a9b720316d09c5beab0a4d206c4f7c0b",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "instagram",
@@ -9163,7 +9739,15 @@
    "cover": "pa0101-in-8c_cover.jpg",
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/d/31_December_2026/pa0101-in-8c_cover.jpg",
    "caption": "UPSC Current Affairs | 💡 The concept behind the GS-I MCQ: Türkiye on the Map\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Türkiye on the Map | 31 December 2026\nThe concept behind the 8 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 3.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n💾 Save it for revision • Follow @prep_rashan for daily UPSC MCQs\n\n▶️ Full video on YouTube – link in bio\n📥 PDFs on our Telegram channel – link in bio\n\nTap @prep_rashan for tomorrow's 24 questions\nSend this to your UPSC study partner 📲\n\n#UPSC #UPSCRashan #PrepRashan #Concept #GS1",
-   "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan"
+   "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
+   "sync": {
+    "result": "PASS",
+    "md5": "8a8dc34e1b1762a616965c9c723a5ebc",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "facebook",
@@ -9287,7 +9871,15 @@
    ],
    "caption": "✅ GS-I MCQ answers explained – all 3 levels: Türkiye on the map\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I MCQs Explained – Türkiye on the map | 31 December 2026\nThe questions went live at 8 PM – how many did you get right? Comment 3/3, 2/3 or 1/3 👇\nAnswer + key reason for every level.\n🧠 The concept involved: video at 9:30 PM on this Page\nGot it right? Share it to your story and challenge a friend 🔁\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "answer": "✅ The Concept: (a) The straits are the only passage by sea from the Black Sea to the open seas\n🎯 The UPSC Prep-Check: (d) A-3, B-4, C-1, D-2\n🏆 The UPSC Expert: (b) Only two",
-   "title": "GS-I | MCQs Explained (3 levels) – Türkiye on the map | 31 December 2026"
+   "title": "GS-I | MCQs Explained (3 levels) – Türkiye on the map | 31 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "a9b720316d09c5beab0a4d206c4f7c0b",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "facebook",
@@ -9338,7 +9930,15 @@
    ],
    "caption": "💡 The concept behind the GS-I MCQ: Türkiye on the Map\nTelegram – Daily PDFs: https://t.me/Prep_Rashan | YouTube – Full Videos: https://www.youtube.com/channel/UCSIYewCD5ru2dFNBJ373IPQ\n\nGS-I Concept – Türkiye on the Map | 31 December 2026\nThe concept behind the 8 PM questions (all 3 levels) – revise it in under 3 minutes.\n📖 Read it in full: Daily Current Affairs – Rashan, page 3.\n\n🔥 Like, Share & Follow – one step closer to your UPSC rank, every single day!\n🔔 Don't forget to press the bell icon!!! Never miss a day's Rashan.\n\nSend this to your UPSC study partner 📲\n\n#UPSC #CurrentAffairs #UPSCRashan #PrepRashan",
    "next_tag": "Next Questions: tomorrow at 6 AM on @prep_rashan",
-   "title": "GS-I | Concept – Türkiye on the Map | 31 December 2026"
+   "title": "GS-I | Concept – Türkiye on the Map | 31 December 2026",
+   "sync": {
+    "result": "PASS",
+    "md5": "8a8dc34e1b1762a616965c9c723a5ebc",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "kind": "photo",
@@ -9504,7 +10104,15 @@
     "GS Paper",
     "Shorts",
     "UPSC MCQ 3 levels"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "67160bdae477a1814e077489c7d66c23",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   },
   {
    "platform": "youtube",
@@ -9574,7 +10182,15 @@
     "GS Paper",
     "Shorts",
     "UPSC concept"
-   ]
+   ],
+   "sync": {
+    "result": "PASS",
+    "md5": "993af09be031162e356cfa1f8965b62d",
+    "why": [],
+    "checked": "2027-01-01T03:45+05:30",
+    "checker": "SIMPLE_NIGHT",
+    "one": true
+   }
   }
  ],
  "extras": [
