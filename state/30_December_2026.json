@@ -1227,6 +1227,39 @@
    "url": "https://www.instagram.com/reel/DhnBbjtuzqE/",
    "tries": 0,
    "time": "2026-12-31T16:06+05:30"
+  },
+  "mains-live-te-31 December 2026": {
+   "platform": "telegram",
+   "status": "done",
+   "id": 3738,
+   "url": "https://t.me/Prep_Rashan/3738",
+   "tries": 0,
+   "time": "2026-12-31T16:07+05:30"
+  },
+  "mains-live-fa-31 December 2026": {
+   "platform": "facebook",
+   "status": "done",
+   "id": "1465479556641770_122120836257531280",
+   "photo_id": "122120836203531280",
+   "url": "https://www.facebook.com/122107782309531280/posts/122120836257531280",
+   "tries": 0,
+   "time": "2026-12-31T16:07+05:30"
+  },
+  "mains-live-fs-31 December 2026": {
+   "platform": "facebook",
+   "status": "done",
+   "id": "1072029132337611",
+   "url": null,
+   "tries": 0,
+   "time": "2026-12-31T16:07+05:30"
+  },
+  "mains-live-is-31 December 2026": {
+   "platform": "instagram",
+   "status": "done",
+   "id": "18660695629057256",
+   "url": "https://www.instagram.com/stories/prep_rashan/4064225483466035876",
+   "tries": 0,
+   "time": "2026-12-31T16:07+05:30"
   }
  },
  "links": {
