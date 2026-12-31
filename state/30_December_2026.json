@@ -1210,7 +1210,8 @@
    "processing": "succeeded",
    "tries": 0,
    "time": "2026-12-31T16:10+05:30",
-   "error": null
+   "error": null,
+   "premiere": "set"
   },
   "pa3112-fa-6q": {
    "status": "done",
