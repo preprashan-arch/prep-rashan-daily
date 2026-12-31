@@ -1192,6 +1192,25 @@
    "url": null,
    "tries": 0,
    "time": "2026-12-31T16:03+05:30"
+  },
+  "mains-premiere-31 December 2026": {
+   "platform": "youtube",
+   "status": "done",
+   "id": "UnUtsnDAjWY",
+   "url": "https://youtu.be/UnUtsnDAjWY",
+   "publish_at": "2026-12-31T20:15:00+05:30",
+   "scheduled": "2026-12-31T20:15:00+05:30",
+   "av_check": "PASS",
+   "av_md5": "2e79a86e7a25d05e2b9cf82e6d587c3c",
+   "via": "own",
+   "thumb": "set",
+   "lang": "hi",
+   "tags": "ok",
+   "uploaded": "2026-12-31T16:03+05:30",
+   "processing": "processing",
+   "tries": 0,
+   "time": "2026-12-31T16:10+05:30",
+   "error": null
   }
  },
  "links": {
