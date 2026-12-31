@@ -5,7 +5,7 @@
 #   print(post("<file>", "<post id>", {"YT_PPT": "...", ...}))
 # Every function returns a dict: {"status": "done"|"pending"|"error", ...}. "pending" = call again later with the
 # returned "resume" value (Reels still processing). Approved captions come from the day's manifest unchanged.
-import datetime as dt, hashlib, html, json, os, re, shutil, time, urllib.request
+import datetime as dt, hashlib, html, json, os, re, shutil, threading, time, urllib.request
 
 RAWBASE = "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/"
 PAGE_ID = "1465479556641770"; TG_CHAT = "@Prep_Rashan"; TG_LINK = "https://t.me/Prep_Rashan"
@@ -122,10 +122,30 @@ def _ig(method, path, body=None):
     if isinstance(r, dict) and "error" in r: raise RuntimeError(f"instagram {path}: {r['error']}")
     return r
 
+IG_STATUS_S, IG_STATUS_TRIES = 40, 3
+
+def _ig_status(cid):
+    """status_code of a container; None = no answer after all tries (owner's yes, 30 Dec 2026, point 11: a refused or silent status
+    request is asked again, up to 3 times, 40 seconds each – two Stories were late on 30 Dec). Only this READ is repeated, never the
+    publish request. Refused in every try -> raised as before, with the container id."""
+    last = None
+    for k in range(IG_STATUS_TRIES):
+        box = {}
+        def ask(box=box):
+            try: box["st"] = _ig("GET", f"/{cid}?fields=status_code,status").get("status_code")
+            except Exception as e: box["err"] = e
+        th = threading.Thread(target=ask, daemon=True); th.start(); th.join(IG_STATUS_S)
+        if "st" in box: return box["st"]
+        last = box.get("err")                      # None = silent: this try is given up, a late answer is ignored
+        if last is not None and k + 1 < IG_STATUS_TRIES: time.sleep(5)
+    if last is not None: raise RuntimeError(f"instagram container {cid}: status refused {IG_STATUS_TRIES} times – {str(last)[:300]}")
+    return None
+
 def _ig_wait(cid, seconds):
     t0 = time.time()
     while time.time() - t0 < seconds:
-        st = _ig("GET", f"/{cid}?fields=status_code,status").get("status_code")
+        st = _ig_status(cid)
+        if st is None: return False                # silent three times: pending + resume, the finished file is not made again
         if st == "FINISHED": return True
         if st in ("ERROR", "EXPIRED"): raise RuntimeError(f"instagram container {cid} {st}")
         time.sleep(5)
