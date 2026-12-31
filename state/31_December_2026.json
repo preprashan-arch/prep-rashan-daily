@@ -26,19 +26,40 @@
    "time": "2027-01-01T03:47+05:30"
   },
   "d1-yo-067": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2027-01-01T03:47+05:30"
+   "time": "2027-01-01T03:48+05:30",
+   "id": "x7lO0fzCzLY",
+   "url": "https://youtu.be/x7lO0fzCzLY",
+   "uploaded": "2027-01-01T03:48+05:30",
+   "thumb": "set",
+   "scheduled": "2027-01-01T05:30+05:30",
+   "lang": "hi",
+   "tags": "ok"
   },
   "d1-yo-068": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2027-01-01T03:47+05:30"
+   "time": "2027-01-01T03:48+05:30",
+   "id": "pHk1MT6SLIM",
+   "url": "https://youtu.be/pHk1MT6SLIM",
+   "uploaded": "2027-01-01T03:48+05:30",
+   "thumb": "set",
+   "scheduled": "2027-01-01T10:00+05:30",
+   "lang": "hi",
+   "tags": "ok"
   },
   "d2-yo-069": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2027-01-01T03:47+05:30"
+   "time": "2027-01-01T03:48+05:30",
+   "id": "vYQAmIdZrQY",
+   "url": "https://youtu.be/vYQAmIdZrQY",
+   "uploaded": "2027-01-01T03:48+05:30",
+   "thumb": "set",
+   "scheduled": "2027-01-01T20:55+05:30",
+   "lang": "hi",
+   "tags": "set"
   },
   "ci0101-yo-16": {
    "status": "uploading",
@@ -176,5 +197,9 @@
    "time": "2027-01-01T03:47+05:30"
   }
  },
- "links": {}
+ "links": {
+  "YT_PPT": "https://youtu.be/x7lO0fzCzLY",
+  "YT_MCQ": "https://youtu.be/pHk1MT6SLIM",
+  "YT_EXP": "https://youtu.be/vYQAmIdZrQY"
+ }
 }
