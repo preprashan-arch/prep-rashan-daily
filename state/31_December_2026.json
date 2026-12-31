@@ -78,7 +78,7 @@
    "tags": "ok"
   },
   "d1-yo-068": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2027-01-01T03:48+05:30",
    "id": "pHk1MT6SLIM",
@@ -87,7 +87,9 @@
    "thumb": "set",
    "scheduled": "2027-01-01T10:00+05:30",
    "lang": "hi",
-   "tags": "ok"
+   "tags": "ok",
+   "processing": "succeeded",
+   "error": null
   },
   "d2-yo-069": {
    "status": "processing",
