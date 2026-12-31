@@ -7197,6 +7197,393 @@
    "pc_verified_md5": "9a45bd79c611e4463801b8bda398d8ba",
    "release_hold": "owner 29 Dec 2026: deleting in the cloud needs his separate yes",
    "tag_proof": "prep-rashan-voice pipeline/storage/pc_tag_proof_2026-12-31.json"
+  },
+  {
+   "date": "2026-12-31",
+   "name": "posts-2026-12-31",
+   "kind": "folder",
+   "size": 527853003,
+   "md5": "f939f9c5b5d4b7596f87903736013bcb",
+   "parts": [
+    "posts-2026-12-31/000.part00",
+    "posts-2026-12-31/001.part00",
+    "posts-2026-12-31/002.part00",
+    "posts-2026-12-31/003.part00",
+    "posts-2026-12-31/003.part01",
+    "posts-2026-12-31/004.part00",
+    "posts-2026-12-31/005.part00",
+    "posts-2026-12-31/006.part00",
+    "posts-2026-12-31/007.part00",
+    "posts-2026-12-31/008.part00",
+    "posts-2026-12-31/009.part00",
+    "posts-2026-12-31/010.part00",
+    "posts-2026-12-31/011.part00",
+    "posts-2026-12-31/012.part00",
+    "posts-2026-12-31/013.part00",
+    "posts-2026-12-31/014.part00",
+    "posts-2026-12-31/015.part00",
+    "posts-2026-12-31/016.part00",
+    "posts-2026-12-31/017.part00",
+    "posts-2026-12-31/018.part00",
+    "posts-2026-12-31/019.part00",
+    "posts-2026-12-31/020.part00",
+    "posts-2026-12-31/021.part00",
+    "posts-2026-12-31/022.part00",
+    "posts-2026-12-31/023.part00",
+    "posts-2026-12-31/024.part00",
+    "posts-2026-12-31/025.part00",
+    "posts-2026-12-31/026.part00",
+    "posts-2026-12-31/027.part00",
+    "posts-2026-12-31/028.part00",
+    "posts-2026-12-31/029.part00",
+    "posts-2026-12-31/030.part00",
+    "posts-2026-12-31/031.part00",
+    "posts-2026-12-31/032.part00",
+    "posts-2026-12-31/033.part00",
+    "posts-2026-12-31/034.part00",
+    "posts-2026-12-31/035.part00",
+    "posts-2026-12-31/036.part00",
+    "posts-2026-12-31/037.part00",
+    "posts-2026-12-31/038.part00",
+    "posts-2026-12-31/039.part00",
+    "posts-2026-12-31/040.part00"
+   ],
+   "files": [
+    {
+     "name": "00_Posts_2026-12-31.docx",
+     "size": 41239,
+     "md5": "62bab33bd628e5559f808dd156368479",
+     "parts": [
+      "posts-2026-12-31/000.part00"
+     ]
+    },
+    {
+     "name": "0500_Full-video-MCQs-Complete.mp4",
+     "size": 60372587,
+     "md5": "84591a884adc699cbe8816d4ef3a19c5",
+     "parts": [
+      "posts-2026-12-31/001.part00"
+     ]
+    },
+    {
+     "name": "0500_Full-video-MCQs-Explanations-Complete.mp4",
+     "size": 94129570,
+     "md5": "e5cdd731e88070914e662f5dbe3e3cd1",
+     "parts": [
+      "posts-2026-12-31/002.part00"
+     ]
+    },
+    {
+     "name": "0500_Full-video-PPT-Complete.mp4",
+     "size": 145045464,
+     "md5": "2ee145d222bf77c05d9d7d4555b0e2ec",
+     "parts": [
+      "posts-2026-12-31/003.part00",
+      "posts-2026-12-31/003.part01"
+     ]
+    },
+    {
+     "name": "0600_Concept-Image-Story-Drought-and-the-Northeast-Monsoon.mp4",
+     "size": 4226310,
+     "md5": "5986749e9dba8fb0b485edf25cd82dda",
+     "parts": [
+      "posts-2026-12-31/004.part00"
+     ]
+    },
+    {
+     "name": "0600_Concept-Image-Story-Drought-and-the-Northeast-Monsoon.png",
+     "size": 998569,
+     "md5": "956f6fc8a07aa42c0123c42b5847efcc",
+     "parts": [
+      "posts-2026-12-31/005.part00"
+     ]
+    },
+    {
+     "name": "0600_Set-quiz-The-Concept-Q7-GS-I-Drought-and-the-Northeast-Monsoon.jpg",
+     "size": 119354,
+     "md5": "2fb6d744432eb5cb9a9c769d30bec191",
+     "parts": [
+      "posts-2026-12-31/006.part00"
+     ]
+    },
+    {
+     "name": "0600_Set-quiz-UPSC-Expert-Q9-GS-I-Drought-and-the-Northeast-Monsoon.jpg",
+     "size": 122614,
+     "md5": "3cb7d5906c30f42259c7443ea68887be",
+     "parts": [
+      "posts-2026-12-31/007.part00"
+     ]
+    },
+    {
+     "name": "0600_Set-quiz-UPSC-Prep-Check-Q8-GS-I-Drought-and-the-Northeast-Monsoon.jpg",
+     "size": 119308,
+     "md5": "ff75a23d4f2737502309879b7367d958",
+     "parts": [
+      "posts-2026-12-31/008.part00"
+     ]
+    },
+    {
+     "name": "0601_3-level-set-1-questions-GS-I-Drought-and-the-Northeast-Monsoon.mp4",
+     "size": 5223976,
+     "md5": "22c38673fa14dbe64ef847217feef6cb",
+     "parts": [
+      "posts-2026-12-31/009.part00"
+     ]
+    },
+    {
+     "name": "0700_Set-1-answers-3-levels-GS-I-Drought-and-the-Northeast-Monsoon.jpg",
+     "size": 176192,
+     "md5": "150dfbb89dae3f5cf4efb10ed33ed7bd",
+     "parts": [
+      "posts-2026-12-31/010.part00"
+     ]
+    },
+    {
+     "name": "0707_3-level-set-1-answers-+-explanations-GS-I-Drought-and-the-Northeast-Mo.mp4",
+     "size": 2318417,
+     "md5": "37e81e39a1dbe04764eeb926e1291953",
+     "parts": [
+      "posts-2026-12-31/011.part00"
+     ]
+    },
+    {
+     "name": "0730_Concept-1-DCA-page-8-+-concept-GS-I-Drought-and-the-Northeast-Monsoon.jpg",
+     "size": 150849,
+     "md5": "f50ecb471097b60888fdd6d645dc1156",
+     "parts": [
+      "posts-2026-12-31/012.part00"
+     ]
+    },
+    {
+     "name": "0731_Concept-Reel-1-GS-I-Drought-and-the-Northeast-Monsoon.mp4",
+     "size": 6213222,
+     "md5": "9db3ff7b305d9217ea50e3d3416e5712",
+     "parts": [
+      "posts-2026-12-31/013.part00"
+     ]
+    },
+    {
+     "name": "0755_Daily-Current-Affairs-Rashan-PDF.pdf",
+     "size": 2605098,
+     "md5": "346111621f849a32248d14c1c2d430e8",
+     "parts": [
+      "posts-2026-12-31/014.part00"
+     ]
+    },
+    {
+     "name": "0755_MCQs-PDF.pdf",
+     "size": 533675,
+     "md5": "251dce7d5c66ea31f8dcccac0e1cf205",
+     "parts": [
+      "posts-2026-12-31/015.part00"
+     ]
+    },
+    {
+     "name": "0800_Concept-Image-Story-Poverty-reduction-beyond-the-numbers.mp4",
+     "size": 5251169,
+     "md5": "c7c9a951854fde130a701d2dc6f1c2c6",
+     "parts": [
+      "posts-2026-12-31/016.part00"
+     ]
+    },
+    {
+     "name": "0800_Concept-Image-Story-Poverty-reduction-beyond-the-numbers.png",
+     "size": 1063425,
+     "md5": "5c0c1ba2474e6947cf4df3d160eb50e1",
+     "parts": [
+      "posts-2026-12-31/017.part00"
+     ]
+    },
+    {
+     "name": "0800_Set-quiz-The-Concept-Q16-GS-III-Poverty-reduction-beyond-the-numbers.jpg",
+     "size": 111154,
+     "md5": "116f5997f7ec711b80ebadb1b1fd655e",
+     "parts": [
+      "posts-2026-12-31/018.part00"
+     ]
+    },
+    {
+     "name": "0800_Set-quiz-UPSC-Expert-Q18-GS-III-Poverty-reduction-beyond-the-numbers.jpg",
+     "size": 128811,
+     "md5": "655bd29d20f2ebc5fc5aeb58970665c8",
+     "parts": [
+      "posts-2026-12-31/019.part00"
+     ]
+    },
+    {
+     "name": "0800_Set-quiz-UPSC-Prep-Check-Q17-GS-III-Poverty-reduction-beyond-the-numbe.jpg",
+     "size": 119305,
+     "md5": "20f9740fa7ce825a188ee3efd2a8b36a",
+     "parts": [
+      "posts-2026-12-31/020.part00"
+     ]
+    },
+    {
+     "name": "0803_3-level-set-2-questions-GS-III-Poverty-reduction-beyond-the-numbers.mp4",
+     "size": 5476123,
+     "md5": "3a8cd9a0baa3a01743e6a966e4d1e01e",
+     "parts": [
+      "posts-2026-12-31/021.part00"
+     ]
+    },
+    {
+     "name": "0900_Set-2-answers-3-levels-GS-III-Poverty-reduction-beyond-the-numbers.jpg",
+     "size": 181051,
+     "md5": "683f8e4c278203cee9c59b0cfd871c34",
+     "parts": [
+      "posts-2026-12-31/022.part00"
+     ]
+    },
+    {
+     "name": "0901_3-level-set-2-answers-+-explanations-GS-III-Poverty-reduction-beyond-t.mp4",
+     "size": 2597442,
+     "md5": "a1b41a19b3fe7ecae8a6479fe54c03c1",
+     "parts": [
+      "posts-2026-12-31/023.part00"
+     ]
+    },
+    {
+     "name": "0930_Concept-2-DCA-page-14-+-concept-GS-III-Poverty-reduction-beyond-the-nu.jpg",
+     "size": 147527,
+     "md5": "b95a7c01dd54abb1ea9539f0d7ec76fc",
+     "parts": [
+      "posts-2026-12-31/024.part00"
+     ]
+    },
+    {
+     "name": "0931_Concept-Reel-2-GS-III-Poverty-reduction-beyond-the-numbers.mp4",
+     "size": 6921207,
+     "md5": "82f400ff9569d07ec7ead3c96bd10272",
+     "parts": [
+      "posts-2026-12-31/025.part00"
+     ]
+    },
+    {
+     "name": "1000_Concept-Image-Story-Shaishav-App.mp4",
+     "size": 4177032,
+     "md5": "a1531faa2594f22ffd1328b4c02d6b0d",
+     "parts": [
+      "posts-2026-12-31/026.part00"
+     ]
+    },
+    {
+     "name": "1000_Concept-Image-Story-Shaishav-App.png",
+     "size": 1019267,
+     "md5": "9d139dbe83c74fda48aab7680d0e44be",
+     "parts": [
+      "posts-2026-12-31/027.part00"
+     ]
+    },
+    {
+     "name": "1000_Mains-questions-AM-Q1-Q5-Reel.mp4",
+     "size": 1294375,
+     "md5": "44f9468d0cfe8501f405e2bb44c3a158",
+     "parts": [
+      "posts-2026-12-31/028.part00"
+     ]
+    },
+    {
+     "name": "1000_Mains-questions-AM-Q1-Q5-image-post.jpg",
+     "size": 335282,
+     "md5": "3340014b9b0644b42189ff46ad3ed3b2",
+     "parts": [
+      "posts-2026-12-31/029.part00"
+     ]
+    },
+    {
+     "name": "1000_Mains-questions-PM-Q6-Q10-Reel.mp4",
+     "size": 1398003,
+     "md5": "f1af96a4b83170ca82a92ecbd687c264",
+     "parts": [
+      "posts-2026-12-31/030.part00"
+     ]
+    },
+    {
+     "name": "1000_Mains-questions-PM-Q6-Q10-image-post.jpg",
+     "size": 417890,
+     "md5": "4f28e392813c4be1ad9c60872b0e1bd4",
+     "parts": [
+      "posts-2026-12-31/031.part00"
+     ]
+    },
+    {
+     "name": "1000_Set-quiz-The-Concept-Q10-GS-II-Shaishav-App.jpg",
+     "size": 110793,
+     "md5": "dd165bd359fbe4f5f828d05b2e3a6949",
+     "parts": [
+      "posts-2026-12-31/032.part00"
+     ]
+    },
+    {
+     "name": "1000_Set-quiz-UPSC-Expert-Q12-GS-II-Shaishav-App.jpg",
+     "size": 127469,
+     "md5": "6c3c364b16c66d06340f0997c043886c",
+     "parts": [
+      "posts-2026-12-31/033.part00"
+     ]
+    },
+    {
+     "name": "1000_Set-quiz-UPSC-Prep-Check-Q11-GS-II-Shaishav-App.jpg",
+     "size": 100464,
+     "md5": "e0ffe6754c4ea43ae9d005a8383f657a",
+     "parts": [
+      "posts-2026-12-31/034.part00"
+     ]
+    },
+    {
+     "name": "1006_3-level-set-3-questions-GS-II-Shaishav-App.mp4",
+     "size": 5028805,
+     "md5": "f453c2e4aef3ef359f3e57cec1fb8a60",
+     "parts": [
+      "posts-2026-12-31/035.part00"
+     ]
+    },
+    {
+     "name": "1100_Set-3-answers-3-levels-GS-II-Shaishav-App.jpg",
+     "size": 173096,
+     "md5": "927df357070ab411a49543db19c1adb0",
+     "parts": [
+      "posts-2026-12-31/036.part00"
+     ]
+    },
+    {
+     "name": "1102_3-level-set-3-answers-+-explanations-GS-II-Shaishav-App.mp4",
+     "size": 2050071,
+     "md5": "af89d9a0396a43702f118e182290c8ec",
+     "parts": [
+      "posts-2026-12-31/037.part00"
+     ]
+    },
+    {
+     "name": "1130_Concept-3-DCA-page-10-+-concept-GS-II-Shaishav-App.jpg",
+     "size": 147086,
+     "md5": "8b4689930290edae725f742433ac2262",
+     "parts": [
+      "posts-2026-12-31/038.part00"
+     ]
+    },
+    {
+     "name": "1133_Concept-Reel-3-GS-II-Shaishav-App.mp4",
+     "size": 5796117,
+     "md5": "3b62904a3b0608e79e3603aee91fe8f6",
+     "parts": [
+      "posts-2026-12-31/039.part00"
+     ]
+    },
+    {
+     "name": "1200_Concept-Image-Story-Ethics.mp4",
+     "size": 4248464,
+     "md5": "f4e085473a936e9a1fcecaa7bf5e3b17",
+     "parts": [
+      "posts-2026-12-31/040.part00"
+     ]
+    }
+   ],
+   "status": "uploading",
+   "source": "/home/claude/scratch/one_copy/2026-12-31",
+   "uploaded_at": "2026-12-31T16:32+00:00",
+   "members": "members/posts-2026-12-31.json",
+   "n_members": 96
   }
  ]
 }
