@@ -464,6 +464,44 @@
    "processing": "succeeded",
    "error": null,
    "tags": "ok"
+  },
+  "pa3112-te-1q1": {
+   "status": "done",
+   "id": 3681,
+   "url": "https://t.me/Prep_Rashan/3681",
+   "poll": 3682,
+   "tries": 0,
+   "time": "2026-12-31T06:04+05:30"
+  },
+  "pa3112-te-1q2": {
+   "status": "done",
+   "id": 3683,
+   "url": "https://t.me/Prep_Rashan/3683",
+   "poll": 3684,
+   "tries": 0,
+   "time": "2026-12-31T06:04+05:30"
+  },
+  "pa3112-te-1q3": {
+   "status": "done",
+   "id": 3685,
+   "url": "https://t.me/Prep_Rashan/3685",
+   "poll": 3686,
+   "tries": 0,
+   "time": "2026-12-31T06:04+05:30"
+  },
+  "pa3112-fa-1q": {
+   "status": "done",
+   "id": "1898353661306772",
+   "url": "https://www.facebook.com/reel/1898353661306772/",
+   "tries": 0,
+   "time": "2026-12-31T06:04+05:30"
+  },
+  "v51-06-fs": {
+   "status": "done",
+   "id": "3400434146806603",
+   "url": null,
+   "tries": 0,
+   "time": "2026-12-31T06:04+05:30"
   }
  },
  "links": {
