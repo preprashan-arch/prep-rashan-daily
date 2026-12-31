@@ -1,0 +1,683 @@
+{
+ "edition": "31 December 2026",
+ "file": "31_December_2026",
+ "date": "1 January 2027",
+ "vote": {
+  "am": "All 10 questions decoded tonight at 8:15 PM on our YouTube – sample answers PDF on Telegram",
+  "pm": "All 10 questions decoded tonight at 8:15 PM on our YouTube – sample answers PDF on Telegram"
+ },
+ "items": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "topic": "turkiye",
+   "case": false,
+   "q": "Explain how sea straits are formed. Discuss why some narrow straits acquire an economic and strategic importance far beyond their size, with suitable examples.",
+   "decode": {
+    "directive": "Explain how, then discuss why",
+    "demands": [
+     "1. How sea straits are formed",
+     "2. Why some straits gain economic importance",
+     "3. Why they gain strategic importance"
+    ],
+    "limiters": "Narrow straits; suitable examples from more than one region",
+    "skeleton": "Intro: definition with an example → Body: (a) formation (b) economic importance (c) strategic importance → Conclusion: few alternatives, so safe passage"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "A strait is a narrow natural passage that joins two larger water bodies and separates two land masses. The Bosporus, for instance, links the Black Sea with the Sea of Marmara and parts Europe from Asia."
+    ],
+    [
+     "How straits are formed",
+     "• Drowned valleys: after the last Ice Age the sea rose and flooded river valleys; the Bosporus and the Dardanelles are usually explained in this way.\n• Submerged shelves: the Strait of Malacca lies over a shallow shelf that was once dry land.\n• Plate movement: rifting opened Bab-el-Mandeb between Africa and Arabia.\n• Erosion of a land bridge, as at Dover."
+    ],
+    [
+     "Economic importance",
+     "• They shorten routes: Malacca is the main sea link between the Indian Ocean and the South China Sea.\n• They are chokepoints with few substitutes. Gulf oil and gas leave through Hormuz; Black Sea grain moves through the Turkish Straits.\n• Ports, ship repair and refuelling grow beside them, as at Istanbul and Singapore."
+    ],
+    [
+     "Strategic importance",
+     "• Control of a strait can open or close a sea to navies. The Montreux Convention, 1936 regulates the passage of warships through the Turkish Straits.\n• A blockade or an accident raises freight, insurance and energy prices far away.\n• The law of the sea therefore protects transit through straits used for international navigation.\n• India depends on Hormuz for much of its energy and on Malacca for much of its eastern trade."
+    ],
+    [
+     "Conclusion",
+     "Straits matter because geography offers few alternatives. Safe passage under international law, and diversified routes and energy sources, serve every trading nation."
+    ]
+   ],
+   "check": [
+    "Formation explained through more than one process",
+    "Examples from different regions",
+    "Economic and strategic reasons kept apart",
+    "India's stake brought in briefly"
+   ],
+   "word_count": 248,
+   "narr": {
+    "q": "पहला question, GS paper एक से, पंद्रह marks का, दो सौ पचास words. Explain how sea straits are formed. Discuss why some narrow straits acquire an economic and strategic importance far beyond their size, with suitable examples.",
+    "decode": "इस question को decode करते हैं। Directives हैं explain और discuss। तीन demands हैं, straits बनते कैसे हैं, उनकी economic अहमियत क्यों है, और strategic अहमियत क्यों है। Limiter है examples, जो एक से ज़्यादा इलाक़ों से हों।",
+    "a": [
+     "Introduction में strait की परिभाषा दीजिए। ये पानी का वो पतला, क़ुदरती रास्ता है, जो दो बड़े समुद्री हिस्सों को जोड़ता है, और दो ज़मीनों को अलग करता है। जैसे बॉस्फ़ोरस, जो Black Sea को मरमरा सागर से जोड़ता है, और Europe को Asia से अलग करता है।",
+     "पहली sub heading, straits कैसे बनते हैं। पहला तरीक़ा, डूबी हुई घाटियाँ। आख़िरी Ice Age के बाद समुद्र का level बढ़ा, और नदी की घाटियाँ पानी से भर गईं। बॉस्फ़ोरस और डार्डनेल्स, आम तौर पर ऐसे ही समझाए जाते हैं। दूसरा, डूबे हुए shelf, जैसे मलक्का, जहाँ कभी सूखी ज़मीन थी। तीसरा, plates का खिसकना, जैसे Africa और Arabia के बीच बाब अल मंदब। और चौथा, ज़मीन के पुल का कटना, जैसे Dover।",
+     "दूसरी sub heading, economic अहमियत। ये रास्ता छोटा करते हैं, जैसे मलक्का, Indian Ocean और South China Sea के बीच मुख्य रास्ता है। ये chokepoints हैं, जिनके विकल्प कम हैं। Gulf का तेल और गैस होर्मुज़ से, और Black Sea का अनाज, Turkish Straits से निकलता है। और इनके किनारे ports और ship repair बढ़ते हैं, जैसे इस्तांबुल और सिंगापुर।",
+     "तीसरी sub heading, strategic अहमियत। Strait पर control, किसी समुद्र को navies के लिए खोल या बंद कर सकता है। उन्नीस सौ छत्तीस का मॉन्ट्रो Convention, Turkish Straits से warships का आना जाना regulate करता है। रास्ता रुके, तो दूर के देशों में भी freight, insurance और energy महँगी होती है। इसीलिए समुद्र का क़ानून, transit को बचाता है। और भारत की energy का बड़ा हिस्सा होर्मुज़ से, और पूर्वी व्यापार का बड़ा हिस्सा मलक्का से गुज़रता है।",
+     "Conclusion में लिखिए कि straits इसलिए अहम हैं, क्योंकि geography कम विकल्प देती है। International law के तहत सुरक्षित रास्ता, और अलग अलग routes और energy sources, हर देश के हित में हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। बनने के एक से ज़्यादा तरीक़े समझाए या नहीं, examples अलग अलग इलाक़ों से हैं या नहीं, economic और strategic कारण अलग रखे या नहीं, और भारत का हित जोड़ा या नहीं।"
+   }
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "topic": "sutiya",
+   "case": false,
+   "q": "The demand for recognition as a Scheduled Tribe is as much about identity as about opportunity. Discuss with suitable examples.",
+   "decode": {
+    "directive": "Discuss – both sides of the statement",
+    "demands": [
+     "1. The demand as a question of identity",
+     "2. The demand as a question of opportunity"
+    ],
+    "limiters": "Suitable examples; the tension between new claims and existing tribes is the hidden demand",
+    "skeleton": "Intro: Article 342 and a live example → Body: (a) identity (b) opportunity (c) questions raised → Conclusion: respect with evidence"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Under Article 342 the President notifies Scheduled Tribes, and only Parliament can alter the list. In Assam six communities, among them the Sutiya (Chutia), Moran and Matak, seek inclusion."
+    ],
+    [
+     "Identity",
+     "• Recognition affirms a distinct history. The Sutiya recall their own medieval kingdom, absorbed by the Ahoms in 1524, and honour Queen Sati Sadhani.\n• It promises to protect language, custom and land in a changing society."
+    ],
+    [
+     "Opportunity",
+     "• Reserved seats in legislatures, education and public employment.\n• Scholarships and tribal development funds."
+    ],
+    [
+     "Questions raised",
+     "• Tribes already listed fear a smaller share.\n• The Lokur Committee's criteria of 1965, such as isolation and shyness of contact, fit poorly with communities now part of the wider society.\n• Claims must rest on evidence, not numbers."
+    ],
+    [
+     "Conclusion",
+     "Identity deserves respect; opportunity needs proof. Fresh ethnographic study, consultation with listed tribes and development support outside the list can serve both."
+    ]
+   ],
+   "check": [
+    "Both parts – identity and opportunity",
+    "Article 342 stated correctly",
+    "Example used with respect and accuracy",
+    "The concern of listed tribes noted for balance"
+   ],
+   "word_count": 142,
+   "narr": {
+    "q": "दूसरा question, GS paper एक से, दस marks का, एक सौ पचास words. The demand for recognition as a Scheduled Tribe is as much about identity as about opportunity. Discuss with suitable examples.",
+    "decode": "इस question को decode करते हैं। Directive है discuss। दो demands हैं, ये माँग identity से कैसे जुड़ी है, और opportunity से कैसे। Hidden demand है, नई माँग और पहले से listed tribes के बीच का तनाव।",
+    "a": [
+     "Introduction में कहिए कि Article तीन सौ बयालीस के तहत, Scheduled Tribes को President notify करते हैं, और list में बदलाव सिर्फ़ Parliament कर सकती है। असम में छह communities, जिनमें सुतिया, मोरान और मटक शामिल हैं, इस list में आना चाहती हैं।",
+     "पहली sub heading, identity। Recognition, अलग इतिहास को मान देती है। सुतिया community को अपना medieval राज्य याद है, जो पंद्रह सौ चौबीस में आहोम राज्य में मिल गया, और वे रानी सती साधनी का सम्मान करते हैं। और इससे भाषा, रिवाज और ज़मीन को बचाने की उम्मीद जुड़ी है।",
+     "दूसरी sub heading, opportunity। यानी legislatures, पढ़ाई और सरकारी नौकरियों में reserved seats, और साथ में scholarships और tribal development funds।",
+     "तीसरी sub heading, कौन से सवाल उठते हैं। पहले से listed tribes को डर है, कि उनका हिस्सा घटेगा। उन्नीस सौ पैंसठ की लोकुर Committee की कसौटियाँ, जैसे अलग थलग रहना, आज की कई communities पर ठीक नहीं बैठतीं। और दावा evidence पर टिके, संख्या पर नहीं।",
+     "Conclusion में लिखिए कि identity को सम्मान चाहिए, और opportunity को सबूत। ताज़ा ethnographic study, listed tribes से बातचीत, और list के बाहर भी development support, दोनों के काम आ सकते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Identity और opportunity, दोनों हिस्से आए या नहीं, Article सही लिखा या नहीं, example सम्मान के साथ दिया या नहीं, और listed tribes की चिंता लिखकर balance रखा या नहीं।"
+   }
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "delim",
+   "case": false,
+   "q": "\"Equal votes mean little if constituencies are unequal or unfairly drawn.\" Discuss the arrangements that keep delimitation impartial in India, and suggest safeguards against gerrymandering.",
+   "decode": {
+    "directive": "Discuss in the light of the statement, then suggest",
+    "demands": [
+     "1. Arrangements that keep delimitation impartial",
+     "2. Why the risk still remains",
+     "3. Safeguards against gerrymandering"
+    ],
+    "limiters": "India; the statement joins two ideas – equal size and fair boundaries",
+    "skeleton": "Intro: delimitation and equal votes → Body: (a) arrangements (b) remaining risk (c) safeguards → Conclusion: process over promise"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Delimitation draws constituency boundaries so that votes carry comparable weight. Articles 82 and 170 provide for it, and a new Commission has been set up under the Delimitation Act, 2026."
+    ],
+    [
+     "Arrangements for impartiality",
+     "• A serving or retired Supreme Court judge heads the Commission; election commissioners of the Union and the State are members.\n• MPs and MLAs are only associate members, without a vote.\n• Draft proposals are published, objections invited and public hearings held.\n• Final orders have the force of law; legislatures cannot modify them.\n• The 2011 Census is the common base for boundaries, while each State's share of seats stays frozen until 2051."
+    ],
+    [
+     "Why the risk remains",
+     "• Under first-past-the-post, a small shift in a boundary can change a result.\n• Criteria such as compactness and public convenience leave room for discretion.\n• Manipulation is hard to prove, because a gap between votes and seats also arises from where voters live."
+    ],
+    [
+     "Safeguards",
+     "• A statutory limit on deviation from the average size; the United Kingdom generally permits 5% and Canada 25%.\n• Publication of alternative maps with population data and written reasons.\n• Open geospatial data, so that independent experts can test each proposal.\n• Wide consultation, including on the choice of reserved seats.\n• Transparent selection of the Commission's members."
+    ],
+    [
+     "Conclusion",
+     "Impartial delimitation rests on process, not on promise. Clear criteria, open data and reasoned orders would give substance to the adult suffrage guaranteed by Article 326."
+    ]
+   ],
+   "check": [
+    "Articles 82 and 170 used correctly",
+    "Both ideas in the statement – equal size and fair boundaries",
+    "Neutral: no party or State named as winner or loser",
+    "Safeguards specific, with comparative practice"
+   ],
+   "word_count": 231,
+   "narr": {
+    "q": "तीसरा question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. \"Equal votes mean little if constituencies are unequal or unfairly drawn.\" Discuss the arrangements that keep delimitation impartial in India, and suggest safeguards against gerrymandering.",
+    "decode": "इस question को decode करते हैं। Directives हैं discuss और suggest। तीन demands हैं, delimitation को impartial रखने वाले arrangements, ख़तरा फिर भी क्यों बचता है, और gerrymandering से बचाव के उपाय। Statement में दो बातें हैं, बराबर आकार और fair सीमाएँ।",
+    "a": [
+     "Introduction में कहिए कि delimitation, constituencies की सीमाएँ ऐसे तय करता है, कि हर vote का वज़न क़रीब क़रीब बराबर रहे। इसका आधार, Article बयासी और एक सौ सत्तर हैं। और Delimitation Act, दो हज़ार छब्बीस के तहत, नया Commission बन चुका है।",
+     "पहली sub heading, impartial रखने वाले arrangements। Commission के head, Supreme Court के मौजूदा या retired judge होते हैं, और election commissioners, members होते हैं। MPs और MLAs सिर्फ़ associate members हैं, और vote नहीं दे सकते। Draft सामने रखा जाता है, आपत्तियाँ ली जाती हैं, और public hearings होती हैं। Final orders क़ानून की तरह लागू होते हैं, और legislatures उन्हें बदल नहीं सकतीं। सीमाओं के लिए, दो हज़ार ग्यारह की Census आधार है, और seats में हर State का हिस्सा, दो हज़ार इक्यावन तक वही रहेगा।",
+     "दूसरी sub heading, ख़तरा क्यों बचता है। First past the post में, सीमा का छोटा सा बदलाव भी, नतीजा बदल सकता है। Compactness और public convenience जैसी कसौटियाँ, discretion की जगह छोड़ती हैं। और गड़बड़ी साबित करना मुश्किल है, क्योंकि votes और seats का फ़र्क़, इससे भी बनता है कि voters कहाँ रहते हैं।",
+     "तीसरी sub heading, safeguards। पहला, average आकार से कितना फ़र्क़ चलेगा, इसकी सीमा क़ानून में हो, जैसे UK में पाँच percent, और Canada में पच्चीस percent। दूसरा, alternative maps, population data और लिखित कारणों के साथ छपें। तीसरा, geospatial data खुला हो, ताकि independent experts जाँच सकें। चौथा, reserved seats पर भी सबसे सलाह हो। और पाँचवाँ, members का चुनाव transparent हो।",
+     "Conclusion में लिखिए कि impartial delimitation, वादे से नहीं, process से बनता है। साफ़ कसौटियाँ, खुला data और कारण सहित orders, Article तीन सौ छब्बीस के adult suffrage को मज़बूत करेंगे।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Articles सही हैं या नहीं, बराबर आकार और fair सीमाएँ, दोनों पर लिखा या नहीं, जवाब neutral है या नहीं, और safeguards ठोस हैं या नहीं।"
+   }
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "zerohour",
+   "case": false,
+   "q": "How does Zero Hour differ from Question Hour? Examine its value as a means of holding the executive to account.",
+   "decode": {
+    "directive": "How does it differ (distinguish), then examine",
+    "demands": [
+     "1. Differences between Zero Hour and Question Hour",
+     "2. Value of Zero Hour for executive accountability"
+    ],
+    "limiters": "Accountability of the executive; 'examine' – the value and the limits",
+    "skeleton": "Intro: an Indian innovation → Body: (a) differences (b) value (c) limits → Conclusion: alert and answer"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Zero Hour, an Indian innovation of 1962, lets members raise urgent public matters with the permission of the Chair."
+    ],
+    [
+     "Differences",
+     "• Basis: Question Hour rests on the Rules of Procedure; Zero Hour rests on convention and the directions of the Chair.\n• Notice: questions need several days; Zero Hour matters are taken up at short notice, by ballot in the Rajya Sabha.\n• Reply: Ministers must answer admitted questions; in Zero Hour no immediate reply is due."
+    ],
+    [
+     "Value",
+     "• Local distress reaches national notice quickly.\n• Backbenchers and smaller parties get a voice.\n• What is said enters the record and builds public pressure."
+    ],
+    [
+     "Limits",
+     "• No assured reply or follow-up.\n• Only about three minutes each.\n• Doubts about how notices are selected weaken trust."
+    ],
+    [
+     "Conclusion",
+     "Zero Hour alerts the government; Question Hour makes it answer. Written replies within a fixed time and an open method of selection would add to its worth."
+    ]
+   ],
+   "check": [
+    "Clear points of difference, not two separate notes",
+    "Origin and status stated correctly",
+    "Value linked to accountability",
+    "Limits and a specific reform"
+   ],
+   "word_count": 146,
+   "narr": {
+    "q": "चौथा question, GS paper दो से, दस marks का, एक सौ पचास words. How does Zero Hour differ from Question Hour? Examine its value as a means of holding the executive to account.",
+    "decode": "इस question को decode करते हैं। पहला directive है फ़र्क़ बताना, और दूसरा examine। दो demands हैं, Zero Hour और Question Hour में फ़र्क़, और executive की accountability में Zero Hour की क़ीमत। Examine में limits भी लिखिए।",
+    "a": [
+     "Introduction में कहिए कि Zero Hour, उन्नीस सौ बासठ में शुरू हुई भारतीय खोज है। इसमें members, Chair की अनुमति से, तुरंत ध्यान देने वाले public मुद्दे उठाते हैं।",
+     "पहली sub heading, फ़र्क़। पहला, आधार। Question Hour, Rules of Procedure पर टिका है, और Zero Hour, convention और Chair के निर्देशों पर। दूसरा, notice। Questions के लिए कई दिन चाहिए, जबकि Zero Hour में मुद्दा जल्दी उठता है, और राज्यसभा में ballot से चुना जाता है। और तीसरा, जवाब। Question Hour में Minister को जवाब देना होता है, Zero Hour में तुरंत जवाब ज़रूरी नहीं।",
+     "दूसरी sub heading, क़ीमत। Local परेशानी, जल्दी देश के सामने आती है। पीछे बैठने वाले members और छोटी parties को आवाज़ मिलती है। और कही गई बात record में जाती है, जिससे दबाव बनता है।",
+     "तीसरी sub heading, limits। जवाब या follow up पक्का नहीं है। हर member को सिर्फ़ क़रीब तीन minutes मिलते हैं। और notices कैसे चुने जाते हैं, इस पर शक हो, तो भरोसा घटता है।",
+     "Conclusion में लिखिए कि Zero Hour सरकार को सचेत करता है, और Question Hour उससे जवाब लेता है। तय समय में लिखित जवाब, और चुनने का खुला तरीक़ा, इसकी क़ीमत बढ़ाएँगे।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। फ़र्क़ point के हिसाब से लिखा या नहीं, शुरुआत और दर्जा सही है या नहीं, क़ीमत को accountability से जोड़ा या नहीं, और limits के साथ सुधार दिया या नहीं।"
+   }
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "selfdef",
+   "case": false,
+   "q": "Distinguish between pre-emptive and preventive self-defence in international law. Examine whether cheap and easily concealed drones justify a wider reading of Article 51 of the UN Charter.",
+   "decode": {
+    "directive": "Distinguish, then examine whether",
+    "demands": [
+     "1. Pre-emptive and preventive self-defence told apart",
+     "2. Whether drones justify a wider reading of Article 51"
+    ],
+    "limiters": "International law; 'whether' asks for both sides and a clear view",
+    "skeleton": "Intro: Articles 2(4) and 51 → Body: (a) distinction (b) the case for (c) the case against → Conclusion: evidence of imminence"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Article 2(4) of the UN Charter prohibits the use of force. Article 51 preserves self-defence when an armed attack occurs, subject to a report to the Security Council."
+    ],
+    [
+     "The distinction",
+     "• Pre-emptive: force against an attack that is imminent. The Caroline test (1837) requires an instant and overwhelming necessity. Many States accept this narrow view.\n• Preventive: force against a danger that may arise later. It finds little support in law."
+    ],
+    [
+     "For a wider reading",
+     "Drones are cheap, hidden and quick to launch, so warning time shrinks."
+    ],
+    [
+     "Against it",
+     "• Possessing a weapon does not prove an imminent attack.\n• The International Court of Justice rejected self-defence pleas in Nicaragua (1986) and Oil Platforms (2003).\n• If suspicion were enough, weaker States would lose protection."
+    ],
+    [
+     "Conclusion",
+     "Technology may change how imminence is judged, not the need to prove it. Credible evidence, necessity and proportionality should remain the test."
+    ]
+   ],
+   "check": [
+    "The two ideas distinguished by imminence",
+    "Articles 2(4) and 51 stated correctly",
+    "Both sides heard before the view is given",
+    "Neutral – principle, not a country, is judged"
+   ],
+   "word_count": 145,
+   "narr": {
+    "q": "पाँचवाँ question, GS paper दो से, दस marks का, एक सौ पचास words. Distinguish between pre-emptive and preventive self-defence in international law. Examine whether cheap and easily concealed drones justify a wider reading of Article 51 of the UN Charter.",
+    "decode": "इस question को decode करते हैं। Directives हैं distinguish और examine। दो demands हैं, pre emptive और preventive self defence में फ़र्क़, और क्या drones की वजह से, Article इक्यावन का मतलब और चौड़ा होना चाहिए। Whether है, तो दोनों पक्ष लिखिए।",
+    "a": [
+     "Introduction में कहिए कि UN Charter का Article दो का clause चार, force के इस्तेमाल को रोकता है। और Article इक्यावन, armed attack होने पर self defence का अधिकार देता है, जिसकी report Security Council को देनी होती है।",
+     "पहली sub heading, फ़र्क़। Pre emptive यानी उस हमले के ख़िलाफ़ force, जो बस होने ही वाला है। अठारह सौ सैंतीस का Caroline test कहता है, कि ज़रूरत तुरंत और भारी हो, और इस छोटे दायरे को कई देश मानते हैं। Preventive यानी उस ख़तरे के ख़िलाफ़ force, जो शायद आगे कभी आए, और इसे क़ानून में कम समर्थन है।",
+     "दूसरी sub heading, चौड़े मतलब के पक्ष में। Drones सस्ते हैं, छिपाए जा सकते हैं, और जल्दी छोड़े जा सकते हैं, इसलिए warning का समय घटता है।",
+     "तीसरी sub heading, इसके विरोध में। हथियार होना, हमले का सबूत नहीं है। International Court of Justice ने, Nicaragua और Oil Platforms, दोनों cases में, self defence की दलील नहीं मानी। और अगर शक ही काफ़ी हो, तो कमज़ोर देशों का बचाव घटेगा।",
+     "Conclusion में लिखिए कि technology ये बदल सकती है, कि ख़तरा कितना पास है, ये कैसे परखें, पर सबूत की ज़रूरत नहीं बदलती। Credible evidence, necessity और proportionality ही कसौटी रहें।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। फ़र्क़ imminence के आधार पर समझाया या नहीं, दोनों Articles सही हैं या नहीं, दोनों पक्ष लिखे या नहीं, और जवाब किसी देश पर नहीं, सिद्धांत पर टिका है या नहीं।"
+   }
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "trade",
+   "case": false,
+   "q": "What is meant by the weaponisation of trade? Examine its implications for India, and suggest how trade agreements can be made an instrument of industrialisation.",
+   "decode": {
+    "directive": "What is meant (define), examine, then suggest",
+    "demands": [
+     "1. Meaning and forms of the weaponisation of trade",
+     "2. Implications for India",
+     "3. How trade agreements can serve industrialisation"
+    ],
+    "limiters": "India; the third part is about industry at home, not about export volume alone",
+    "skeleton": "Intro: definition → Body: (a) forms (b) implications, risk and opening (c) measures → Conclusion: agreements open doors, factories walk through"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Weaponisation of trade is the use of tariffs, sanctions, export controls and market access to gain geopolitical ends. It strains the rule-based system of the World Trade Organization."
+    ],
+    [
+     "Forms",
+     "• Tariffs, sanctions and controls on technology.\n• Environmental and product standards, such as the European Union's Carbon Border Adjustment Mechanism. A genuine standard must be told apart from a protectionist one.\n• Curbs on the export of critical minerals."
+    ],
+    [
+     "Implications for India",
+     "• Uncertain access: sudden duties upset labour-intensive exports such as textiles and leather.\n• Compliance cost: carbon accounting and certification weigh most on MSMEs.\n• Dependence: imported electronic components, drug ingredients and critical minerals expose factories to disruption.\n• An opening: firms spreading their supply chains may turn to India, whose share of world merchandise trade is only about 2%."
+    ],
+    [
+     "Agreements for industrialisation",
+     "• Tie market access to investment and technology. The India–EFTA agreement targets $100 billion in 15 years.\n• Lower duties on inputs and machinery, with time-bound, WTO-compatible support for new industries.\n• Give MSMEs export credit, testing and certification.\n• Simplify rules of origin, so that exporters actually use the agreements.\n• Diversify sources of critical inputs and cut logistics costs.\n• Review each agreement by jobs, investment and domestic value addition."
+    ],
+    [
+     "Conclusion",
+     "Agreements open doors; only competitive factories can walk through them. Openness must therefore be matched by manufacturing strength and resilient supply chains."
+    ]
+   ],
+   "check": [
+    "Term defined in one or two lines",
+    "Legitimate standards separated from protectionism",
+    "Risk and opportunity both shown",
+    "Measures tied to industry, with a real agreement as evidence"
+   ],
+   "word_count": 219,
+   "narr": {
+    "q": "छठा question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. What is meant by the weaponisation of trade? Examine its implications for India, and suggest how trade agreements can be made an instrument of industrialisation.",
+    "decode": "इस question को decode करते हैं। Directives हैं what, examine और suggest। तीन demands हैं, trade को हथियार बनाने का मतलब, भारत पर असर, और trade agreements को industrialisation का ज़रिया कैसे बनाएँ।",
+    "a": [
+     "Introduction में परिभाषा दीजिए। Weaponisation of trade, यानी tariffs, sanctions, export controls और market access का इस्तेमाल, geopolitical मक़सद के लिए। इससे World Trade Organization के rule based system पर दबाव आता है।",
+     "पहली sub heading, इसके रूप। Tariffs, sanctions और technology पर controls। Environment और product के standards, जैसे European Union का Carbon Border Adjustment Mechanism, पर यहाँ असली standard और protectionism में फ़र्क़ कीजिए। और critical minerals के export पर रोक।",
+     "दूसरी sub heading, भारत पर असर। पहला, अनिश्चित access, यानी अचानक लगी duty, textiles और leather जैसे exports को हिला देती है। दूसरा, compliance का ख़र्च, जो MSMEs पर सबसे भारी है। तीसरा, dependence, क्योंकि electronic components, दवाओं के ingredients और critical minerals बाहर से आते हैं। और चौथा, एक मौक़ा भी है, क्योंकि जो firms अपनी supply chain फैला रही हैं, वे भारत आ सकती हैं, जिसका हिस्सा world trade में, सिर्फ़ क़रीब दो percent है।",
+     "तीसरी sub heading, agreements से industrialisation। Market access को, investment और technology से जोड़िए, जैसे India एफ़्टा agreement में, पंद्रह साल में एक सौ billion dollar का target है। Inputs और machinery पर duty घटाइए, और नई industries को तय समय का support दीजिए। MSMEs को export credit, testing और certification दीजिए। Rules of origin आसान कीजिए। Critical inputs के sources बढ़ाइए, और logistics का ख़र्च घटाइए। और हर agreement को, jobs, investment और domestic value addition से परखिए।",
+     "Conclusion में लिखिए कि agreements दरवाज़े खोलते हैं, पर उनसे गुज़रती competitive factories ही हैं। इसलिए openness के साथ, manufacturing की ताक़त, और मज़बूत supply chains चाहिए।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। परिभाषा दी या नहीं, असली standards और protectionism में फ़र्क़ किया या नहीं, ख़तरा और मौक़ा, दोनों दिखाए या नहीं, और उपाय industry से जुड़े हैं या नहीं।"
+   }
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "abs",
+   "case": false,
+   "q": "What is the Access and Benefit-Sharing mechanism under the Biological Diversity Act, 2002? Examine the difficulties in ensuring that benefits reach the communities that conserve biological resources.",
+   "decode": {
+    "directive": "What is (describe), then examine",
+    "demands": [
+     "1. The Access and Benefit-Sharing mechanism and its working",
+     "2. Difficulties in taking the benefits to communities"
+    ],
+    "limiters": "The Act of 2002; communities as the test – money realised is not the same as money received",
+    "skeleton": "Intro: the idea and its sources → Body: (a) working (b) difficulties → Conclusion: a reward for conservation"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Access and Benefit-Sharing asks those who use biological resources or related traditional knowledge to share the gains fairly with their custodians. It follows the Convention on Biological Diversity and the Nagoya Protocol."
+    ],
+    [
+     "How it works",
+     "• Prior informed consent and mutually agreed terms.\n• Benefits: money, such as royalties and fees, or technology, research and training.\n• The National Biodiversity Authority, State Biodiversity Boards and local Biodiversity Management Committees run it.\n• About ₹250 crore has been disbursed out of ₹278 crore realised."
+    ],
+    [
+     "Difficulties",
+     "• Knowledge is often shared by many communities, so the rightful claimant is hard to identify.\n• People's Biodiversity Registers are uneven in quality.\n• Local committees lack funds, staff and legal advice.\n• Users may not disclose the source of a resource; digital genetic data is harder still to trace."
+    ],
+    [
+     "Conclusion",
+     "Better registers, disclosure of origin, direct transfers and public accounts would make benefit-sharing a true reward for conservation."
+    ]
+   ],
+   "check": [
+    "Mechanism described with its institutions",
+    "International basis named",
+    "Difficulties seen from the community's side",
+    "Conclusion offers practical steps"
+   ],
+   "word_count": 147,
+   "narr": {
+    "q": "सातवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. What is the Access and Benefit-Sharing mechanism under the Biological Diversity Act, 2002? Examine the difficulties in ensuring that benefits reach the communities that conserve biological resources.",
+    "decode": "इस question को decode करते हैं। Directives हैं what और examine। दो demands हैं, Access and Benefit Sharing क्या है और कैसे चलता है, और फ़ायदा communities तक पहुँचाने में मुश्किलें क्या हैं। कसौटी community है, सिर्फ़ रक़म नहीं।",
+    "a": [
+     "Introduction में कहिए कि Access and Benefit Sharing का मतलब है, कि जो biological resources या traditional knowledge इस्तेमाल करे, वो फ़ायदा, उसे सँभालने वालों के साथ बाँटे। इसका आधार, Convention on Biological Diversity, और नागोया Protocol है।",
+     "पहली sub heading, ये चलता कैसे है। पहले सहमति ली जाती है, और शर्तें मिलकर तय होती हैं। फ़ायदा, royalty और fees जैसा पैसा हो सकता है, या technology, research और training। इसे National Biodiversity Authority, State Boards, और local committees चलाते हैं। अब तक दो सौ अठहत्तर करोड़ रुपये में से, क़रीब ढाई सौ करोड़ बाँटे जा चुके हैं।",
+     "दूसरी sub heading, मुश्किलें। पहली, knowledge कई communities के पास होती है, इसलिए असली हक़दार पहचानना मुश्किल है। दूसरी, People's Biodiversity Registers की quality एक जैसी नहीं है। तीसरी, local committees के पास, पैसा, staff और क़ानूनी सलाह कम है। और चौथी, users, resource का source छिपा सकते हैं, और digital genetic data को पकड़ना, और भी मुश्किल है।",
+     "Conclusion में लिखिए कि बेहतर registers, source का खुलासा, सीधा transfer, और भुगतान का खुला हिसाब, benefit sharing को, conservation का असली इनाम बना सकते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Mechanism और institutions सही हैं या नहीं, international आधार लिखा या नहीं, मुश्किलें community की नज़र से देखीं या नहीं, और conclusion में practical क़दम हैं या नहीं।"
+   }
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "aviation",
+   "case": false,
+   "q": "Examine the causes of high market concentration in India's domestic aviation sector, and suggest measures to keep air travel competitive and affordable.",
+   "decode": {
+    "directive": "Examine, then suggest",
+    "demands": [
+     "1. Causes of high market concentration",
+     "2. Measures to keep air travel competitive and affordable"
+    ],
+    "limiters": "Domestic aviation; both tests in the second part – competitive and affordable",
+    "skeleton": "Intro: data → Body: (a) causes (b) measures → Conclusion: several healthy airlines"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Two airline groups carried about 91% of India's domestic passengers in October 2026. In the same month airfare inflation touched 43.2%."
+    ],
+    [
+     "Causes",
+     "• High fixed costs: leases, spare parts and loans are paid largely in foreign currency.\n• Costly fuel: aviation turbine fuel is outside GST, and State taxes differ.\n• Thin margins: weaker airlines cannot absorb an oil shock, and their traffic shifts to the strong.\n• Scarce slots at busy airports favour established carriers."
+    ],
+    [
+     "Measures",
+     "• Bring aviation turbine fuel under GST through Union–State consensus.\n• Give the fuel price stabilisation fund a permanent, rule-based form.\n• Early checks on airline finances by the DGCA, and protection of advance ticket money.\n• Slots for new entrants, and scrutiny of fares by the Competition Commission.\n• Leasing, maintenance and repair within India."
+    ],
+    [
+     "Conclusion",
+     "Affordable flying needs several healthy airlines, not cheap tickets from failing ones. Stable costs and fair entry can provide both."
+    ]
+   ],
+   "check": [
+    "Data used to open the answer",
+    "Causes reasoned, no airline blamed",
+    "Measures name who should act",
+    "Both tests met – competitive and affordable"
+   ],
+   "word_count": 148,
+   "narr": {
+    "q": "आठवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. Examine the causes of high market concentration in India's domestic aviation sector, and suggest measures to keep air travel competitive and affordable.",
+    "decode": "इस question को decode करते हैं। Directives हैं examine और suggest। दो demands हैं, domestic aviation में market concentration ज़्यादा क्यों है, और हवाई सफ़र को competitive और affordable रखने के उपाय।",
+    "a": [
+     "Introduction data से कीजिए। अक्टूबर दो हज़ार छब्बीस में, भारत के क़रीब इक्यानवे percent domestic passengers, सिर्फ़ दो airline groups ने उड़ाए। और उसी महीने airfare inflation, तैंतालीस point दो percent तक पहुँची।",
+     "पहली sub heading, कारण। पहला, भारी fixed cost, क्योंकि lease, parts और loans का भुगतान, ज़्यादातर विदेशी currency में होता है। दूसरा, महँगा fuel, क्योंकि aviation turbine fuel, GST से बाहर है, और हर State का tax अलग है। तीसरा, कम margin। कमज़ोर airlines, तेल का झटका नहीं झेल पातीं, और उनके रुकते ही, traffic मज़बूत airlines के पास चला जाता है। और चौथा, busy airports पर slots कम हैं, जिसका फ़ायदा पुरानी airlines को मिलता है।",
+     "दूसरी sub heading, उपाय। पहला, Union और States की सहमति से, ये fuel GST में आए। दूसरा, fuel price stabilisation fund, permanent हो, और rules से चले। तीसरा, DGCA, airlines की हालत पहले से जाँचे, और tickets का advance पैसा सुरक्षित रहे। चौथा, नई airlines को slots मिलें, और Competition Commission, किराए पर नज़र रखे। और पाँचवाँ, leasing, maintenance और repair, भारत में ही हो।",
+     "Conclusion में लिखिए कि सस्ते सफ़र के लिए, कई मज़बूत airlines चाहिए, डूबती airlines के सस्ते tickets नहीं। Stable cost और fair entry, दोनों दे सकते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। शुरुआत data से की या नहीं, कारण तर्क के साथ हैं या नहीं, किसी airline को दोष तो नहीं दिया, और हर उपाय में कौन क्या करेगा, ये लिखा या नहीं।"
+   }
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "topic": "ethics",
+   "case": false,
+   "q": "A life-saving medicine is a commodity for its seller but a necessity for the patient. Examine the ethical issues involved in its pricing, and bring out the responsibilities of companies, traders and the State.",
+   "decode": {
+    "directive": "Examine the ethical issues, then bring out responsibilities",
+    "demands": [
+     "1. Ethical issues in pricing a life-saving medicine",
+     "2. Responsibilities of companies, traders and the State"
+    ],
+    "limiters": "Life-saving medicines; three actors named – each needs its own point",
+    "skeleton": "Intro: the patient cannot bargain → Body: (a) ethical issues (b) three responsibilities → Conclusion: a fair margin"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "A cancer patient can neither bargain nor wait, so price becomes a moral question. India has capped trade margins on 137 anti-cancer drugs at 30% of the retail price."
+    ],
+    [
+     "Ethical issues",
+     "• Profit against need: an excessive margin uses the patient as a means.\n• Distributive justice: ability to pay should not decide who is treated.\n• Unequal knowledge: the patient cannot judge the price or the alternatives.\n• Fair reward: without reasonable profit, research and supply suffer."
+    ],
+    [
+     "Responsibilities",
+     "• Companies: honest pricing, open data on cost and help for poor patients.\n• Traders and hospitals: fair margins, no inducements, and information on cheaper equivalents.\n• The State: reasoned price regulation, public procurement, and insurance that covers costly treatment."
+    ],
+    [
+     "Conclusion",
+     "Gandhi counted 'commerce without morality' among the social sins. A fair margin rewards work; an excessive one feeds on suffering. The market may set a price, but conscience must set its limit."
+    ]
+   ],
+   "check": [
+    "Both sides – the patient's need and a fair reward",
+    "All three actors covered separately",
+    "A current example used briefly",
+    "Values named – justice, honesty, compassion"
+   ],
+   "word_count": 146,
+   "narr": {
+    "q": "नौवाँ question, GS paper चार से, दस marks का, एक सौ पचास words. A life-saving medicine is a commodity for its seller but a necessity for the patient. Examine the ethical issues involved in its pricing, and bring out the responsibilities of companies, traders and the State.",
+    "decode": "इस question को decode करते हैं। Directives हैं examine और bring out। दो demands हैं, जान बचाने वाली दवा की pricing के ethical issues, और companies, traders और State की ज़िम्मेदारियाँ। तीनों पर अलग अलग लिखना है।",
+    "a": [
+     "Introduction में कहिए कि cancer का मरीज़, न मोल भाव कर सकता है, न इंतज़ार, इसलिए क़ीमत एक नैतिक सवाल बन जाती है। भारत में एक सौ सैंतीस anti cancer दवाओं पर, trade margin की सीमा, retail price का तीस percent रखी गई है।",
+     "पहली sub heading, ethical issues। पहला, मुनाफ़ा बनाम ज़रूरत, यानी बहुत ज़्यादा margin, मरीज़ को सिर्फ़ ज़रिया बना देता है। दूसरा, distributive justice, यानी इलाज किसे मिले, ये जेब तय न करे। तीसरा, जानकारी का फ़र्क़, क्योंकि मरीज़, क़ीमत या विकल्प परख नहीं पाता। और चौथा, fair reward, क्योंकि उचित मुनाफ़े के बिना, research और supply रुकती है।",
+     "दूसरी sub heading, ज़िम्मेदारियाँ। Companies, ईमानदार pricing करें, cost का data खुला रखें, और ग़रीब मरीज़ों की मदद करें। Traders और hospitals, उचित margin लें, और सस्ते विकल्प बताएँ। और State, तर्क के साथ price regulation, सरकारी ख़रीद, और महँगे इलाज का insurance दे।",
+     "Conclusion में लिखिए कि Gandhi ने, commerce without morality को, social sins में गिना था। उचित margin, मेहनत का इनाम है, और ज़्यादा margin, तकलीफ़ पर पलता है। क़ीमत market तय करे, पर उसकी सीमा conscience तय करे।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। मरीज़ की ज़रूरत और fair reward, दोनों पक्ष आए या नहीं, तीनों की ज़िम्मेदारी अलग लिखी या नहीं, ताज़ा example है या नहीं, और values के नाम आए या नहीं।"
+   }
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "topic": "minesafety",
+   "case": true,
+   "q": "You are the General Manager of a mining area in a coal company. An underground mine there is run by a contractor, whose output has helped your area meet its target. A group of contract workers hands you a written complaint: gas readings are not recorded, ventilation is poor, and several men go down without numbered lamps, so nobody knows exactly who is below. The contractor calls them troublemakers. Your safety officer privately confirms part of the complaint, but fears putting it in writing. Stopping work would cost the company heavily, delay coal for a power plant and leave 300 workers without wages. A senior officer advises you to wait until the quarter ends. Two of the complainants have already been told not to report for duty.\n(a) Identify the ethical issues and the stakeholders.\n(b) Evaluate the options available to you and suggest a course of action, with reasons.",
+   "decode": {
+    "directive": "Case study – (a) issues and stakeholders, (b) options and a reasoned course of action",
+    "demands": [
+     "(a) Ethical issues and stakeholders",
+     "(b) Options with merits and demerits, and the chosen course"
+    ],
+    "limiters": "Your role as General Manager; a contractor runs the mine; a written warning; silence and pressure around you",
+    "skeleton": "Dilemma → (a) issues + stakeholders → options → chosen course → long-term measures → values"
+   },
+   "answer": [
+    [
+     "The dilemma",
+     "Output, revenue and wages stand against the lives of workers. A danger that is known and ignored is no longer an accident."
+    ],
+    [
+     "(a) Ethical issues and stakeholders",
+     "• Right to life: Article 21 and the duty of care cover contract workers equally.\n• Accountability: work can be outsourced, responsibility cannot.\n• Integrity: an unrecorded gas reading is a hidden risk.\n• Justice: those who spoke up are being punished.\n• Courage: the safety officer is silent, and the senior advises delay.\n• Stakeholders: workers and their families, the contractor, the company, the safety officer, the regulator and the power plant."
+    ],
+    [
+     "Options",
+     "• Wait until the quarter ends: the target is safe, but lives are put at risk.\n• Warn the contractor in writing and continue: it leaves a record, yet the danger stays.\n• Withdraw workers now, inspect, and resume only when safe: costly, but lost output can be recovered, a life cannot."
+    ],
+    [
+     "Course of action",
+     "• Withdraw workers from unsafe sections today, and keep ventilation running.\n• Inform the Directorate General of Mines Safety and seek a joint inspection, with workers' representatives present.\n• Account for every person below through numbered lamps and attendance.\n• Recall the two workers; protect the complainants and the safety officer.\n• Secure wages for the stoppage, and arrange coal from other mines.\n• Issue notice to the contractor, and report facts and costs to seniors in writing."
+    ],
+    [
+     "Long-term measures and values",
+     "• Safety record as a condition for contracts, live gas monitoring and a confidential complaint line.\n• Values: courage, compassion, integrity and accountability."
+    ]
+   ],
+   "check": [
+    "Both parts – (a) and (b)",
+    "Three options weighed with merits and demerits",
+    "Complainants and the safety officer protected",
+    "Wages and coal supply also cared for",
+    "Long-term measures and values named"
+   ],
+   "word_count": 246,
+   "narr": {
+    "q": "दसवाँ question, GS paper चार से, case study, बीस marks का, दो सौ पचास words. You are the General Manager of a mining area in a coal company. An underground mine there is run by a contractor, whose output has helped your area meet its target. A group of contract workers hands you a written complaint: gas readings are not recorded, ventilation is poor, and several men go down without numbered lamps, so nobody knows exactly who is below. The contractor calls them troublemakers. Your safety officer privately confirms part of the complaint, but fears putting it in writing. Stopping work would cost the company heavily, delay coal for a power plant and leave 300 workers without wages. A senior officer advises you to wait until the quarter ends. Two of the complainants have already been told not to report for duty.\n(a) Identify the ethical issues and the stakeholders.\n(b) Evaluate the options available to you and suggest a course of action, with reasons.",
+    "decode": "इस case को decode करते हैं। Part a में ethical issues और stakeholders, और part b में options तौलकर, course of action देना है। आप General Manager हैं, और लिखित चेतावनी आपके हाथ में है।",
+    "a": [
+     "पहले dilemma। एक तरफ़ output, revenue और wages, दूसरी तरफ़ workers की जान। जो ख़तरा पता हो, और फिर भी अनदेखा रहे, वो सिर्फ़ हादसा नहीं रहता।",
+     "Part a, ethical issues। Right to life, यानी Article इक्कीस, contract workers पर भी बराबर लागू है। Accountability, क्योंकि काम outsource हो सकता है, ज़िम्मेदारी नहीं। Integrity, क्योंकि gas की जो reading लिखी नहीं गई, वो छिपा हुआ ख़तरा है। Justice, क्योंकि बोलने वालों को सज़ा मिल रही है। और courage, क्योंकि safety officer चुप हैं। Stakeholders हैं, workers और उनके परिवार, contractor, company, safety officer, regulator और power plant।",
+     "अब options। पहला, quarter ख़त्म होने तक रुकना, target बचता है, पर जान दाँव पर लगती है। दूसरा, contractor को लिखित चेतावनी देकर काम चलाना, record बनता है, पर ख़तरा वहीं रहता है। तीसरा, workers को अभी निकालना, और जाँच के बाद ही काम शुरू करना, महँगा है, पर output वापस आ सकता है, जान नहीं।",
+     "Course of action। Unsafe हिस्सों से workers को आज ही निकालिए, और ventilation चालू रखिए। Directorate General of Mines Safety से, joint inspection कराइए। Numbered lamps से, नीचे गए हर व्यक्ति का हिसाब रखिए। दोनों workers को वापस बुलाइए, और शिकायत करने वालों को बचाइए। रुके दिनों की wages दिलाइए, और coal दूसरी mines से भेजिए। Contractor को notice दीजिए, और seniors को लिखित में बताइए।",
+     "अब long term measures और values। Contract के लिए safety record की शर्त, live gas monitoring, और confidential complaint line। Values हैं, courage, compassion, integrity और accountability।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Part a और b दोनों आए या नहीं, तीनों options तौले या नहीं, शिकायत करने वालों को बचाया या नहीं, और wages और coal supply का भी ध्यान रखा या नहीं।"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "paper": "GS-I",
+   "marks": 15,
+   "words": 250,
+   "q": "Explain how sea straits are formed. Discuss why some narrow straits acquire an economic and strategic importance far beyond their size, with suitable examples.",
+   "case": false,
+   "topic": "turkiye"
+  },
+  {
+   "n": 2,
+   "paper": "GS-I",
+   "marks": 10,
+   "words": 150,
+   "q": "The demand for recognition as a Scheduled Tribe is as much about identity as about opportunity. Discuss with suitable examples.",
+   "case": false,
+   "topic": "sutiya"
+  },
+  {
+   "n": 3,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "\"Equal votes mean little if constituencies are unequal or unfairly drawn.\" Discuss the arrangements that keep delimitation impartial in India, and suggest safeguards against gerrymandering.",
+   "case": false,
+   "topic": "delim"
+  },
+  {
+   "n": 4,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "How does Zero Hour differ from Question Hour? Examine its value as a means of holding the executive to account.",
+   "case": false,
+   "topic": "zerohour"
+  },
+  {
+   "n": 5,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "Distinguish between pre-emptive and preventive self-defence in international law. Examine whether cheap and easily concealed drones justify a wider reading of Article 51 of the UN Charter.",
+   "case": false,
+   "topic": "selfdef"
+  },
+  {
+   "n": 6,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "What is meant by the weaponisation of trade? Examine its implications for India, and suggest how trade agreements can be made an instrument of industrialisation.",
+   "case": false,
+   "topic": "trade"
+  },
+  {
+   "n": 7,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "What is the Access and Benefit-Sharing mechanism under the Biological Diversity Act, 2002? Examine the difficulties in ensuring that benefits reach the communities that conserve biological resources.",
+   "case": false,
+   "topic": "abs"
+  },
+  {
+   "n": 8,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "Examine the causes of high market concentration in India's domestic aviation sector, and suggest measures to keep air travel competitive and affordable.",
+   "case": false,
+   "topic": "aviation"
+  },
+  {
+   "n": 9,
+   "paper": "GS-IV",
+   "marks": 10,
+   "words": 150,
+   "q": "A life-saving medicine is a commodity for its seller but a necessity for the patient. Examine the ethical issues involved in its pricing, and bring out the responsibilities of companies, traders and the State.",
+   "case": false,
+   "topic": "ethics"
+  },
+  {
+   "n": 10,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "q": "You are the General Manager of a mining area in a coal company. An underground mine there is run by a contractor, whose output has helped your area meet its target. A group of contract workers hands you a written complaint: gas readings are not recorded, ventilation is poor, and several men go down without numbered lamps, so nobody knows exactly who is below. The contractor calls them troublemakers. Your safety officer privately confirms part of the complaint, but fears putting it in writing. Stopping work would cost the company heavily, delay coal for a power plant and leave 300 workers without wages. A senior officer advises you to wait until the quarter ends. Two of the complainants have already been told not to report for duty.\n(a) Identify the ethical issues and the stakeholders.\n(b) Evaluate the options available to you and suggest a course of action, with reasons.",
+   "case": true,
+   "topic": "minesafety"
+  }
+ ],
+ "all10": true
+}
