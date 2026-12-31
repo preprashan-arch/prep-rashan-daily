@@ -930,7 +930,9 @@
    "id": "1492259122421542",
    "url": "https://www.facebook.com/reel/1492259122421542/",
    "tries": 0,
-   "time": "2026-12-31T12:03+05:30"
+   "time": "2026-12-31T12:03+05:30",
+   "boost": "done",
+   "yt_in_comment": false
   },
   "v51-12-fs": {
    "status": "done",
