@@ -92,7 +92,7 @@
    "error": null
   },
   "d2-yo-069": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2027-01-01T03:48+05:30",
    "id": "vYQAmIdZrQY",
@@ -101,7 +101,9 @@
    "thumb": "set",
    "scheduled": "2027-01-01T20:55+05:30",
    "lang": "hi",
-   "tags": "set"
+   "tags": "set",
+   "processing": "succeeded",
+   "error": null
   },
   "ci0101-yo-16": {
    "status": "done",
