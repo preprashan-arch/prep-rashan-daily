@@ -1108,7 +1108,8 @@
    "uploaded": "2027-01-01T14:49+05:30",
    "processing": "succeeded",
    "error": null,
-   "time": "2027-01-01T14:49+05:30"
+   "time": "2027-01-01T14:49+05:30",
+   "premiere": "set"
   },
   "mains-live-te-1 January 2027": {
    "platform": "telegram",
