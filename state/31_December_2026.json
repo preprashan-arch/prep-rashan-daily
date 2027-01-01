@@ -1565,6 +1565,17 @@
    "url": "https://www.facebook.com/reel/1176397218447756/",
    "tries": 0,
    "time": "2027-01-01T21:04+05:30"
+  },
+  "best-quiz-2027-01-01": {
+   "platform": "telegram",
+   "status": "done",
+   "id": 3847,
+   "url": "https://t.me/Prep_Rashan/3847",
+   "poll": 3848,
+   "source": "pa0101-in-1q",
+   "views": 120,
+   "tries": 0,
+   "time": "2027-01-01T21:05+05:30"
   }
  },
  "links": {
