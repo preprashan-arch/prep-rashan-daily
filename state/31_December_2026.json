@@ -1094,7 +1094,7 @@
   },
   "mains-premiere-1 January 2027": {
    "platform": "youtube",
-   "status": "processing",
+   "status": "done",
    "id": "lTdN0hkKQc4",
    "url": "https://youtu.be/lTdN0hkKQc4",
    "publish_at": "2027-01-01T20:15:00+05:30",
@@ -1106,8 +1106,9 @@
    "lang": "hi",
    "tags": "ok",
    "uploaded": "2027-01-01T14:49+05:30",
-   "processing": "uploaded",
-   "error": null
+   "processing": "succeeded",
+   "error": null,
+   "time": "2027-01-01T14:49+05:30"
   },
   "mains-live-te-1 January 2027": {
    "platform": "telegram",
