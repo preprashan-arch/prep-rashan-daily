@@ -1,30 +1,71 @@
 {
  "posts": {
   "c4-yo-23": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2027-01-02T13:31+05:30"
+   "time": "2027-01-02T13:34+05:30",
+   "id": "APhN6jSE3Zc",
+   "url": "https://youtu.be/APhN6jSE3Zc",
+   "uploaded": "2027-01-02T13:33+05:30",
+   "thumb": "set",
+   "scheduled": "2027-01-03T06:00+05:30",
+   "lang": "hi",
+   "tags": "ok"
   },
   "c4-yo-24": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2027-01-02T13:31+05:30"
+   "time": "2027-01-02T13:34+05:30",
+   "id": "c3yeTQjm-ek",
+   "url": "https://youtu.be/c3yeTQjm-ek",
+   "uploaded": "2027-01-02T13:33+05:30",
+   "thumb": "set",
+   "scheduled": "2027-01-03T06:00+05:30",
+   "lang": "hi",
+   "tags": "ok"
   },
   "c4-yo-25": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2027-01-02T13:31+05:30"
+   "time": "2027-01-02T13:34+05:30",
+   "id": "orSlRG-ywDY",
+   "url": "https://youtu.be/orSlRG-ywDY",
+   "uploaded": "2027-01-02T13:33+05:30",
+   "thumb": "set",
+   "scheduled": "2027-01-03T06:00+05:30",
+   "lang": "hi",
+   "tags": "ok"
   },
   "c4-yo-26": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2027-01-02T13:31+05:30"
+   "time": "2027-01-02T13:34+05:30",
+   "id": "Y6Cu4YadYyY",
+   "url": "https://youtu.be/Y6Cu4YadYyY",
+   "uploaded": "2027-01-02T13:33+05:30",
+   "thumb": "set",
+   "scheduled": "2027-01-03T20:55+05:30",
+   "lang": "hi",
+   "tags": "set"
   },
   "c4-yo-27": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2027-01-02T13:31+05:30"
+   "time": "2027-01-02T13:34+05:30",
+   "id": "JF8fQ6Bfop8",
+   "url": "https://youtu.be/JF8fQ6Bfop8",
+   "uploaded": "2027-01-02T13:33+05:30",
+   "thumb": "set",
+   "scheduled": "2027-01-03T06:00+05:30",
+   "lang": "hi",
+   "tags_error": "tags still different after the update"
   }
  },
- "links": {}
+ "links": {
+  "YT_PPT": "https://youtu.be/APhN6jSE3Zc",
+  "YT_PPT_2": "https://youtu.be/c3yeTQjm-ek",
+  "YT_MCQ": "https://youtu.be/orSlRG-ywDY",
+  "YT_EXP": "https://youtu.be/Y6Cu4YadYyY",
+  "YT_CON": "https://youtu.be/JF8fQ6Bfop8"
+ }
 }
