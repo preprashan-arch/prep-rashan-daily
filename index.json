@@ -8973,6 +8973,61 @@
    "pc_verified_md5": "2a64d7804d0a1ce8831da00ae822e07f",
    "release_hold": "owner 29 Dec 2026: deleting in the cloud needs his separate yes",
    "tag_proof": "pipeline/storage/pc_tag_proof_2027-01-01.json"
+  },
+  {
+   "date": "2027-01-02",
+   "name": "posts-2027-01-02",
+   "kind": "folder",
+   "size": 10898929459,
+   "md5": "47cf3310c831fa673f76cb7b4b3f94ce",
+   "parts": [
+    "posts-2027-01-02/000.part00",
+    "posts-2027-01-02/001.part00",
+    "posts-2027-01-02/001.part01",
+    "posts-2027-01-02/001.part02",
+    "posts-2027-01-02/001.part03",
+    "posts-2027-01-02/002.part00",
+    "posts-2027-01-02/002.part01",
+    "posts-2027-01-02/002.part02",
+    "posts-2027-01-02/002.part03"
+   ],
+   "files": [
+    {
+     "name": "00_Posts_2027-01-02.docx",
+     "size": 38259,
+     "md5": "7a9ec723721824f9fa42fa862bd315c0",
+     "parts": [
+      "posts-2027-01-02/000.part00"
+     ]
+    },
+    {
+     "name": "1331_Monthly-Revision-GS-1-11-UPSC-Rashan-Monthly-Revision-GS-1-1-31-Decemb.mp4",
+     "size": 325054196,
+     "md5": "94cf4195c73a7c9cf9ac1dfbd5d41fcc",
+     "parts": [
+      "posts-2027-01-02/001.part00",
+      "posts-2027-01-02/001.part01",
+      "posts-2027-01-02/001.part02",
+      "posts-2027-01-02/001.part03"
+     ]
+    },
+    {
+     "name": "1331_Monthly-Revision-GS-1-11-UPSC-Rashan-Monthly-Revision-GS-1-1-31-Decemb_2.mp4",
+     "size": 322664556,
+     "md5": "2ca5ddc8676d621e82aef3094c415f8a",
+     "parts": [
+      "posts-2027-01-02/002.part00",
+      "posts-2027-01-02/002.part01",
+      "posts-2027-01-02/002.part02",
+      "posts-2027-01-02/002.part03"
+     ]
+    }
+   ],
+   "status": "uploading",
+   "source": "/home/claude/scratch/one_copy/2027-01-02",
+   "uploaded_at": "2027-01-02T16:15+00:00",
+   "members": "members/posts-2027-01-02.json",
+   "n_members": 45
   }
  ]
 }
