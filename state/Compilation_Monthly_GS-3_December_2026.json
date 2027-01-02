@@ -169,16 +169,18 @@
    "tags": "ok"
   },
   "c3-yo-80": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
-   "time": "2027-01-02T13:34+05:30",
+   "time": "2027-01-02T13:33+05:30",
    "id": "OQ79TnQDEqg",
    "url": "https://youtu.be/OQ79TnQDEqg",
    "uploaded": "2027-01-02T13:33+05:30",
    "thumb": "set",
    "scheduled": "2027-01-03T20:55+05:30",
    "lang": "hi",
-   "tags_error": "tags still different after the update"
+   "tags_error": "tags still different after the update",
+   "processing": "succeeded",
+   "error": null
   },
   "c3-yo-81": {
    "status": "processing",
