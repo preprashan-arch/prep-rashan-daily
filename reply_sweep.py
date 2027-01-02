@@ -18,11 +18,17 @@ def _sw_unloop():
             while c in m and c not in seen: seen.add(c); c = m[c]
             if c in seen: m.pop(c, None)
 
+def _sw_igone(m):
+    try: return _ig_comments(m)
+    except Exception as e: return [], ["instagram %s: %s" % (m.get("id"), str(e)[:120])]
+
 def _sw_ig(w):
     try:
         ms = _ig_media(10); un, er = [], []
         with _SP(6) as ex:
-            for u, e in ex.map(_ig_comments, ms): un += u; er += e
+            res, n = _rc_twice(_sw_igone, ms, ex)
+            for u, e in res: un += u or []; er += e or []
+        w["re_ig"] = n
         w["ig"] = (len(ms), un, er)
     except Exception as e: w["ig"] = (0, [], ["instagram: " + str(e)[:200]])
 
@@ -37,7 +43,9 @@ def _sw_fb(w):
             try: return _fb_comments(p)
             except Exception as e: return [], ["facebook %s: %s" % (p, str(e)[:120])]
         with _SP(4) as ex:
-            for u, e in ex.map(one, ids): un += u or []; er += e or []
+            res, n = _rc_twice(one, ids, ex)
+            for u, e in res: un += u or []; er += e or []
+        w["re_fb"] = n
         w["fb"] = (len(ids), un, er)
     except Exception as e: w["fb"] = (0, [], ["facebook: " + str(e)[:200]])
 
@@ -68,5 +76,5 @@ def sweep_step(offset, wait=25):
     ig, tg, fb = w["ig"], w["tg"], w["fb"]; _SW.clear()
     bad = [n for n, c in (("instagram", ig[0]), ("facebook", fb[0])) if not c]
     out = _j.dumps(dict(instagram_posts=ig[0], facebook_posts=fb[0], unanswered=ig[1] + fb[1] + tg[0], errors=ig[2] + fb[2] + tg[1],
-                              nothing_read=bad, tg_next=tg[2], polls=dict(TG_POLLS), seconds=sec, second_try=sorted(w["again"]), finished_utc=_t.strftime("%H:%M:%S", _t.gmtime())), ensure_ascii=False)
+                              nothing_read=bad, tg_next=tg[2], polls=dict(TG_POLLS), seconds=sec, second_try=sorted(w["again"]), read_twice=w.get("re_ig", 0) + w.get("re_fb", 0), finished_utc=_t.strftime("%H:%M:%S", _t.gmtime())), ensure_ascii=False)
     _SW["last"] = (_t.time(), offset, out); _SPR("DONE", out)

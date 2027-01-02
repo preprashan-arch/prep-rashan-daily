@@ -27,6 +27,15 @@ def _ig_media(days):
         if not after: break
     return [m for m in out if m["timestamp"] >= since]
 
+def _rc_twice(read, posts, ex, pause=8):
+    """owner, 2 Jan 2027 (proposal 7, "Yes"): a post that could not be read is read ONCE more, a little later, in the same run.
+    -> (results in the order of posts, number of posts read a second time); still failing = its error stays in the result"""
+    posts = list(posts); res = list(ex.map(read, posts)); bad = [i for i, x in enumerate(res) if x[1]]
+    if bad:
+        time.sleep(pause)
+        for i, x in zip(bad, ex.map(read, [posts[i] for i in bad])): res[i] = x
+    return res, len(bad)
+
 def _is_us_ig(c): return c.get("username") == RC_IG_USER or (c.get("from") or {}).get("username") == RC_IG_USER
 
 def _ig_comments(m):
@@ -143,12 +152,12 @@ def sweep(days=10, tg_offset=None, youtube=True):
     U, E, C = [], [], {}
     try:
         media = [m for m in _ig_media(days) if m.get("comments_count", 0) > 0]
-        with _TPE(12) as ex: res = list(ex.map(_ig_comments, media))
+        with _TPE(12) as ex: res = _rc_twice(_ig_comments, media, ex)[0]
         for o, e in res: U += o; E += e
         C["instagram_posts_with_comments"] = len(media)
     except Exception as ex: E.append(f"instagram: {ex}"[:200])
     ids, e = _fb_objects(days); E += e
-    with _TPE(12) as ex: res = list(ex.map(_fb_comments, ids))
+    with _TPE(12) as ex: res = _rc_twice(_fb_comments, ids, ex)[0]
     for o, e in res: U += o; E += e
     C["facebook_posts"] = len(ids)
     if youtube:
