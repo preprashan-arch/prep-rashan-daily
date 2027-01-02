@@ -66,14 +66,26 @@ def _ig_comments(m):
                         text=c.get("text", ""), time=c.get("timestamp", "")))
     return out, []
 
+def _rc_tool(slug, args, secs=20):
+    """run_composio_tool with a time limit, tried twice (2 Jan 2027: a Facebook list page never answered and the whole check waited)"""
+    import threading
+    for _ in range(2):
+        box = {}
+        def go():
+            try: box["x"] = run_composio_tool(slug, args)
+            except Exception as ex: box["x"] = ({}, str(ex))
+        t = threading.Thread(target=go, daemon=True); t.start(); t.join(secs)
+        if "x" in box and not box["x"][1]: return box["x"]
+    return box.get("x") or ({}, f"no answer within {secs} s, tried twice")
+
 def _fb_objects(days):
     ids, errs, since = [], [], _since(days)
     for slug in ("FACEBOOK_GET_PAGE_POSTS", "FACEBOOK_GET_PAGE_VIDEOS"):
         after = None
         for _ in range(10):
-            a = {"page_id": RC_PAGE, "limit": 100}
+            a = {"page_id": RC_PAGE, "limit": 100, "fields": "id,created_time"}
             if after: a["after"] = after
-            r, e = run_composio_tool(slug, a)
+            r, e = _rc_tool(slug, a)
             if e: errs.append(f"{slug}: {str(e)[:120]}"); break
             d = r.get("data") or {}; items = d.get("data") or []
             ids += [x["id"] for x in items if x.get("created_time", "") >= since]
