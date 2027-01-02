@@ -1,40 +1,97 @@
 {
  "posts": {
   "c1-yo-37": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2027-01-02T13:31+05:30"
+   "time": "2027-01-02T13:32+05:30",
+   "id": "nDj0tUIZ_8o",
+   "url": "https://youtu.be/nDj0tUIZ_8o",
+   "uploaded": "2027-01-02T13:31+05:30",
+   "thumb": "set",
+   "scheduled": "2027-01-03T06:00+05:30",
+   "lang": "hi",
+   "tags": "ok"
   },
   "c1-yo-38": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2027-01-02T13:31+05:30"
+   "time": "2027-01-02T13:32+05:30",
+   "id": "GRf3Vu6kmmE",
+   "url": "https://youtu.be/GRf3Vu6kmmE",
+   "uploaded": "2027-01-02T13:31+05:30",
+   "thumb": "set",
+   "scheduled": "2027-01-03T06:00+05:30",
+   "lang": "hi",
+   "tags": "ok"
   },
   "c1-yo-39": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2027-01-02T13:31+05:30"
+   "time": "2027-01-02T13:32+05:30",
+   "id": "LsF1pYHyDJI",
+   "url": "https://youtu.be/LsF1pYHyDJI",
+   "uploaded": "2027-01-02T13:31+05:30",
+   "thumb": "set",
+   "scheduled": "2027-01-03T06:00+05:30",
+   "lang": "hi",
+   "tags": "ok"
   },
   "c1-yo-40": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2027-01-02T13:31+05:30"
+   "time": "2027-01-02T13:32+05:30",
+   "id": "kIW7oKT31kc",
+   "url": "https://youtu.be/kIW7oKT31kc",
+   "uploaded": "2027-01-02T13:31+05:30",
+   "thumb": "set",
+   "scheduled": "2027-01-03T06:00+05:30",
+   "lang": "hi",
+   "tags": "set"
   },
   "c1-yo-41": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2027-01-02T13:31+05:30"
+   "time": "2027-01-02T13:32+05:30",
+   "id": "5ANq0rQE4iY",
+   "url": "https://youtu.be/5ANq0rQE4iY",
+   "uploaded": "2027-01-02T13:31+05:30",
+   "thumb": "set",
+   "scheduled": "2027-01-03T20:55+05:30",
+   "lang": "hi",
+   "tags_error": "tags still different after the update"
   },
   "c1-yo-42": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2027-01-02T13:31+05:30"
+   "time": "2027-01-02T13:32+05:30",
+   "id": "I2ZkbUd_5a4",
+   "url": "https://youtu.be/I2ZkbUd_5a4",
+   "uploaded": "2027-01-02T13:31+05:30",
+   "thumb": "set",
+   "scheduled": "2027-01-03T20:55+05:30",
+   "lang": "hi",
+   "tags": "ok"
   },
   "c1-yo-43": {
-   "status": "uploading",
+   "status": "processing",
    "via": "own",
-   "time": "2027-01-02T13:31+05:30"
+   "time": "2027-01-02T13:32+05:30",
+   "id": "ci4KY7qMYVE",
+   "url": "https://youtu.be/ci4KY7qMYVE",
+   "uploaded": "2027-01-02T13:31+05:30",
+   "thumb": "set",
+   "scheduled": "2027-01-03T06:00+05:30",
+   "lang": "hi",
+   "tags": "ok"
   }
  },
- "links": {}
+ "links": {
+  "YT_PPT": "https://youtu.be/nDj0tUIZ_8o",
+  "YT_PPT_2": "https://youtu.be/GRf3Vu6kmmE",
+  "YT_PPT_3": "https://youtu.be/LsF1pYHyDJI",
+  "YT_MCQ": "https://youtu.be/kIW7oKT31kc",
+  "YT_EXP": "https://youtu.be/5ANq0rQE4iY",
+  "YT_EXP_2": "https://youtu.be/I2ZkbUd_5a4",
+  "YT_CON": "https://youtu.be/ci4KY7qMYVE"
+ }
 }
