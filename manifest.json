@@ -30,7 +30,7 @@
      "name": "01_UPSC-Rashan_Monthly_Revision_Mains_Answer_Writing_1-31_December_2026.pdf"
     }
    ],
-   "day": 1,
+   "day": 2,
    "slot": 13,
    "id": "cm-te-01",
    "paper": "Mains Answer Writing",
@@ -82,11 +82,12 @@
    ],
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/v/Monthly_December_2026_Mains22/02_UPSC-Rashan_Monthly_Revision_Mains_Answer_Writing_1-31_December_2026_Video_Part-1-of-3_Thumbnail.jpg",
    "slot": 13,
-   "privacyStatus": "public",
+   "privacyStatus": "private",
    "day": 1,
    "id": "cm-yo-02",
    "paper": "Mains Answer Writing",
-   "needs_links": false
+   "needs_links": false,
+   "publish_at": "2027-01-03T06:00+05:30"
   },
   {
    "platform": "youtube",
@@ -133,11 +134,12 @@
    ],
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/v/Monthly_December_2026_Mains22/02_UPSC-Rashan_Monthly_Revision_Mains_Answer_Writing_1-31_December_2026_Video_Part-2-of-3_Thumbnail.jpg",
    "slot": 13,
-   "privacyStatus": "public",
+   "privacyStatus": "private",
    "day": 1,
    "id": "cm-yo-03",
    "paper": "Mains Answer Writing",
-   "needs_links": false
+   "needs_links": false,
+   "publish_at": "2027-01-03T06:00+05:30"
   },
   {
    "platform": "youtube",
@@ -184,11 +186,12 @@
    ],
    "thumb_url": "https://raw.githubusercontent.com/preprashan-arch/prep-rashan-daily/v/Monthly_December_2026_Mains22/02_UPSC-Rashan_Monthly_Revision_Mains_Answer_Writing_1-31_December_2026_Video_Part-3-of-3_Thumbnail.jpg",
    "slot": 13,
-   "privacyStatus": "public",
+   "privacyStatus": "private",
    "day": 1,
    "id": "cm-yo-04",
    "paper": "Mains Answer Writing",
-   "needs_links": false
+   "needs_links": false,
+   "publish_at": "2027-01-03T06:00+05:30"
   }
  ],
  "branch": "d/Compilation_Monthly_Mains_December_2026",
