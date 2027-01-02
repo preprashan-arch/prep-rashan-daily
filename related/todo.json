@@ -1,13 +1,6 @@
 {
- "updated": "2027-01-01T22:08:00+05:30",
- "count": 1,
- "items": [
-  {
-   "short": "ClSW0snyBsA",
-   "ppt": "x7lO0fzCzLY",
-   "edition_date": "31 December 2026",
-   "ready_from": "2027-01-01T05:30:00+05:30"
-  }
- ],
+ "updated": "2027-01-02T06:06:00+05:30",
+ "count": 0,
+ "items": [],
  "script_sha256": "26a4e5b3c24cbb1219a9df6b3b63bed34c25176e726783046f4134a5565ad168"
 }
