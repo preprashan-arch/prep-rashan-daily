@@ -66,32 +66,73 @@ def _ig_comments(m):
                         text=c.get("text", ""), time=c.get("timestamp", "")))
     return out, []
 
-def _rc_tool(slug, args, secs=20):
-    """run_composio_tool with a time limit, tried twice (2 Jan 2027: a Facebook list page never answered and the whole check waited)"""
+def _rc_timed(fn, secs=20):
+    """a read with a time limit, tried twice (2 Jan 2027: a Facebook list page never answered and the whole check waited)"""
     import threading
     for _ in range(2):
         box = {}
-        def go():
-            try: box["x"] = run_composio_tool(slug, args)
-            except Exception as ex: box["x"] = ({}, str(ex))
+        def go(box=box):
+            try: box["x"] = fn()
+            except Exception as ex: box["x"] = ({}, str(ex) or "error")
         t = threading.Thread(target=go, daemon=True); t.start(); t.join(secs)
         if "x" in box and not box["x"][1]: return box["x"]
     return box.get("x") or ({}, f"no answer within {secs} s, tried twice")
 
+def _rc_tool(slug, args, secs=20): return _rc_timed(lambda: run_composio_tool(slug, args), secs)
+
+_FB_IN = "id,created_time,comments.limit(50){id,message,created_time,from,comments.limit(25){from,created_time}}"
+def _fb_walk(read, days, pages):
+    """Facebook ignores "after" here and gives the newest 100 again and again (found 2 Jan 2027: only about 4 of the 10 days were read).
+    So the list is walked back by time: "until" = the time of the last item read"""
+    got, until, since = {}, None, _since(days)
+    for _ in range(pages):
+        r, e = _rc_timed(lambda: read(until))
+        if e: return got, [str(e)[:120]]
+        d = r if isinstance(r, dict) else {}
+        d = d["data"] if isinstance(d.get("data"), dict) else d
+        it = d.get("data") or []; new = [x for x in it if x["id"] not in got]
+        got.update({x["id"]: x for x in new})
+        if not new or it[-1].get("created_time", "") < since: return got, []
+        until = int(_dt.datetime.strptime(it[-1]["created_time"], "%Y-%m-%dT%H:%M:%S%z").timestamp()) + 1
+    return got, [f"more than {pages} list pages, older posts not read"]
+
+def _fb_all(days):
+    """every post of the last days with its comments in ONE list read -> (number of posts, unanswered, errors, ids still to be read one by one)"""
+    def posts(u):
+        a = {"page_id": RC_PAGE, "limit": 50, "fields": _FB_IN}
+        if u: a["until"] = str(u)
+        return run_composio_tool("FACEBOOK_GET_PAGE_POSTS", a)
+    def videos(u):
+        q = {"limit": "100", "fields": "id,created_time,post_id,comments.limit(0).summary(true)"}
+        if u: q["until"] = str(u)
+        return proxy_execute("GET", f"/{RC_PAGE}/videos", "facebook", query_params=q)
+    P, e1 = _fb_walk(posts, days, 40); V, e2 = _fb_walk(videos, days, 15); since = _since(days); out, single = [], []
+    for p in P.values():
+        cs = (p.get("comments") or {}).get("data") or []
+        if len(cs) >= 50: single.append(p["id"]); continue
+        out += _fb_open(p["id"], cs)
+    seen = {x.split("_")[-1] for x in P}
+    for v in V.values():
+        n = ((v.get("comments") or {}).get("summary") or {}).get("total_count")
+        if v.get("created_time", "") >= since and n != 0 and str(v.get("post_id", "")).split("_")[-1] not in seen: single.append(v["id"])
+    return len(P), out, [f"facebook posts list: {x}" for x in e1] + [f"facebook videos list: {x}" for x in e2], single
+
 def _fb_objects(days):
-    ids, errs, since = [], [], _since(days)
-    for slug in ("FACEBOOK_GET_PAGE_POSTS", "FACEBOOK_GET_PAGE_VIDEOS"):
-        after = None
-        for _ in range(10):
-            a = {"page_id": RC_PAGE, "limit": 100, "fields": "id,created_time"}
-            if after: a["after"] = after
-            r, e = _rc_tool(slug, a)
-            if e: errs.append(f"{slug}: {str(e)[:120]}"); break
-            d = r.get("data") or {}; items = d.get("data") or []
-            ids += [x["id"] for x in items if x.get("created_time", "") >= since]
-            after = ((d.get("paging") or {}).get("cursors") or {}).get("after")
-            if not after or not items or items[-1].get("created_time", "") < since: break
-    return list(dict.fromkeys(ids)), errs
+    """ids only, for workbench_helpers.py (fbobj)"""
+    def ids(u):
+        a = {"page_id": RC_PAGE, "limit": 100, "fields": "id,created_time"}
+        if u: a["until"] = str(u)
+        return run_composio_tool("FACEBOOK_GET_PAGE_POSTS", a)
+    got, e = _fb_walk(ids, days, 20); return list(got), e
+
+def _fb_open(pid, cs):
+    out = []
+    for c in cs:
+        if (c.get("from") or {}).get("id") == RC_PAGE: continue
+        if any((x.get("from") or {}).get("id") == RC_PAGE for x in (c.get("comments") or {}).get("data") or []): continue
+        out.append(dict(platform="facebook", post=pid, link=f"https://www.facebook.com/{pid}", comment_id=c["id"], reply_to=c["id"],
+                        user=(c.get("from") or {}).get("name"), text=c.get("message", ""), time=c.get("created_time", "")))
+    return out
 
 def _fb_comments(pid):
     r, e = run_composio_tool("FACEBOOK_GET_COMMENTS", {"object_id": pid, "fields": "id,message,created_time,from,comments{from,created_time}"})
@@ -101,14 +142,7 @@ def _fb_comments(pid):
                                                            "fields": "id,message,created_time,from,comments{from,created_time}"})
     if e:
         return [], ([] if "does not exist" in str(e) else [f"facebook {pid}: {str(e)[:120]}"])
-    out = []
-    for c in (r.get("data") or {}).get("data") or []:
-        if (c.get("from") or {}).get("id") == RC_PAGE: continue
-        reps = (c.get("comments") or {}).get("data") or []
-        if any((x.get("from") or {}).get("id") == RC_PAGE for x in reps): continue
-        out.append(dict(platform="facebook", post=pid, link=f"https://www.facebook.com/{pid}", comment_id=c["id"], reply_to=c["id"],
-                        user=(c.get("from") or {}).get("name"), text=c.get("message", ""), time=c.get("created_time", "")))
-    return out, []
+    return _fb_open(pid, (r.get("data") or {}).get("data") or []), []
 
 def _yt_threads(days):
     out, errs, token, since = [], [], None, _since(days)
@@ -168,10 +202,10 @@ def sweep(days=10, tg_offset=None, youtube=True):
         for o, e in res: U += o; E += e
         C["instagram_posts_with_comments"] = len(media)
     except Exception as ex: E.append(f"instagram: {ex}"[:200])
-    ids, e = _fb_objects(days); E += e
-    with _TPE(12) as ex: res = _rc_twice(_fb_comments, ids, ex)[0]
+    n, o, e, ids = _fb_all(days); U += o; E += e
+    with _TPE(4) as ex: res = _rc_twice(_fb_comments, ids, ex)[0]
     for o, e in res: U += o; E += e
-    C["facebook_posts"] = len(ids)
+    C["facebook_posts"] = n
     if youtube:
         o, e = _yt_threads(days); U += o; E += e; C["youtube_threads_unanswered"] = len(o)
     nxt = tg_offset

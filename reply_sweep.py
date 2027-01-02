@@ -38,7 +38,7 @@ def _sw_tg(w, off):
 
 def _sw_fb(w):
     try:
-        ids, er = _fb_objects(10); un = []
+        np, un, er, ids = _fb_all(10)
         def one(p):
             try: return _fb_comments(p)
             except Exception as e: return [], ["facebook %s: %s" % (p, str(e)[:120])]
@@ -46,7 +46,7 @@ def _sw_fb(w):
             res, n = _rc_twice(one, ids, ex)
             for u, e in res: un += u or []; er += e or []
         w["re_fb"] = n
-        w["fb"] = (len(ids), un, er)
+        w["fb"] = (np, un, er)
     except Exception as e: w["fb"] = (0, [], ["facebook: " + str(e)[:200]])
 
 def sweep_step(offset, wait=25):
