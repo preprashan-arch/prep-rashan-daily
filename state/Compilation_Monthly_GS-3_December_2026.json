@@ -39,16 +39,18 @@
    "error": null
   },
   "c3-yo-69": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
-   "time": "2027-01-02T13:34+05:30",
+   "time": "2027-01-02T13:33+05:30",
    "id": "OBOgx-lS1og",
    "url": "https://youtu.be/OBOgx-lS1og",
    "uploaded": "2027-01-02T13:33+05:30",
    "thumb": "set",
    "scheduled": "2027-01-03T06:00+05:30",
    "lang": "hi",
-   "tags": "ok"
+   "tags": "ok",
+   "processing": "succeeded",
+   "error": null
   },
   "c3-yo-70": {
    "status": "done",
