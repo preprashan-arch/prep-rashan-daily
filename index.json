@@ -8963,11 +8963,16 @@
      ]
     }
    ],
-   "status": "uploaded",
+   "status": "copied",
    "source": "/home/claude/scratch/one_copy/2027-01-01",
    "uploaded_at": "2027-01-01T16:40+00:00",
    "members": "members/posts-2027-01-01.json",
-   "n_members": 96
+   "n_members": 96,
+   "copied_at": "2027-01-02T06:40:06+00:00",
+   "copied_to": "E:\\Download\\Prep-Rashan Archive\\2027-01-01",
+   "pc_verified_md5": "2a64d7804d0a1ce8831da00ae822e07f",
+   "release_hold": "owner 29 Dec 2026: deleting in the cloud needs his separate yes",
+   "tag_proof": "pipeline/storage/pc_tag_proof_2027-01-01.json"
   }
  ]
 }
