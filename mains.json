@@ -1,0 +1,744 @@
+{
+ "edition": "Month 1–24 Dec 2026",
+ "file": "mn0301",
+ "date": "Sunday, 3 January 2027",
+ "kind": "monthly",
+ "items": [
+  {
+   "n": 11,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "vbgramg",
+   "case": false,
+   "q": "A legal guarantee of work is only as strong as the work actually given on demand. Examine the gaps between entitlement and delivery in India's rural employment guarantee, and suggest measures.",
+   "decode": {
+    "directive": "Examine the gaps with evidence, then suggest measures",
+    "demands": [
+     "1. Gaps between entitlement and delivery",
+     "2. Measures"
+    ],
+    "limiters": "Welfare schemes for vulnerable sections and their performance; hidden demand – who bears the cost of the gap",
+    "skeleton": "Intro: the guarantee → Body: (a) gaps (b) measures → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The rural employment law of 2025, in force since 1 July 2026 in place of the 2005 Act, promises 125 days of unskilled wage work a year to every rural household, within 15 days of asking."
+    ],
+    [
+     "Gaps between entitlement and delivery",
+     "• A civil-society report finds an average of only about 25 days of work so far.\n• Work that is not registered as a demand never shows as a gap, so unemployment allowance is rarely paid.\n• Normative state allocations, with states bearing any excess and 40% of the cost in most states, can make states ration work.\n• Delayed wages despite the 15-day rule.\n• Face authentication and digital attendance can exclude genuine workers."
+    ],
+    [
+     "Measures",
+     "• Record every demand with a dated receipt.\n• Pay the allowance and compensation for delay automatically.\n• Release funds on demand, not on a fixed ceiling.\n• Keep offline options and hold the half-yearly social audits."
+    ],
+    [
+     "Conclusion",
+     "A right on paper becomes real only when work and wages arrive on time."
+    ]
+   ],
+   "check": [
+    "Both demands – gaps and measures",
+    "Evidence: 125 days, 15-day rule, 25-day average, funding share",
+    "Demand-side view shown",
+    "Crisp conclusion"
+   ],
+   "word_count": 161,
+   "narr": {
+    "q": "ग्यारहवाँ question, GS paper दो से, दस marks का, एक सौ पचास words. A legal guarantee of work is only as strong as the work actually given on demand. Examine the gaps between entitlement and delivery in India's rural employment guarantee, and suggest measures.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी evidence के साथ entitlement और delivery के बीच के gaps दिखाने हैं, और फिर measures suggest करने हैं। दो demands हैं। Hidden demand है कि इस gap की क़ीमत कौन चुकाता है।",
+    "a": [
+     "Introduction में कहिए कि दो हज़ार पच्चीस का rural employment law, दो हज़ार पाँच के Act की जगह, एक July दो हज़ार छब्बीस से लागू है, और हर ग्रामीण परिवार को साल में एक सौ पच्चीस दिन का unskilled wage work, माँगने के पंद्रह दिन के अंदर देने का वादा करता है।",
+     "पहली sub heading, entitlement और delivery के gaps। एक civil society report के मुताबिक़ अब तक औसतन सिर्फ़ लगभग पच्चीस दिन का काम मिला है। जो माँग register ही नहीं होती, वो gap के रूप में दिखती ही नहीं, इसलिए unemployment allowance शायद ही मिलता है। राज्यों को normative allocation मिलता है, और ज़्यादा ख़र्च राज्य उठाते हैं, ज़्यादातर राज्यों में लागत का चालीस percent भी, तो राज्य काम कम दे सकते हैं। पंद्रह दिन के नियम के बावजूद wages में देरी। और face authentication और digital attendance असली workers को बाहर कर सकती है।",
+     "दूसरी sub heading, measures। हर माँग की तारीख़ वाली receipt के साथ entry हो। Allowance और देरी का मुआवज़ा अपने आप दिया जाए। Funds माँग पर जारी हों, तय ceiling पर नहीं। Offline options रहें, और हर छह महीने के social audits हों।",
+     "Conclusion में कहिए कि काग़ज़ पर लिखा हक़ तभी असली बनता है, जब काम और मज़दूरी समय पर पहुँचें।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, gaps और measures, आईं या नहीं, एक सौ पच्चीस दिन, पंद्रह दिन का नियम, पच्चीस दिन का औसत और funding का हिस्सा जैसा evidence है या नहीं, माँग की तरफ़ से देखा गया या नहीं, और conclusion crisp है या नहीं।"
+   },
+   "src": {
+    "file": "21_December_2026",
+    "n": 5
+   }
+  },
+  {
+   "n": 12,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "bis",
+   "case": false,
+   "q": "Standards serve consumers only when enforced and widely understood. In this light, discuss the role of the Bureau of Indian Standards, with reference to gold hallmarking.",
+   "decode": {
+    "directive": "Discuss – explain the role and its limits, then reach a view",
+    "demands": [
+     "1. The role of BIS",
+     "2. Hallmarking as an example",
+     "3. Gaps in enforcement and awareness"
+    ],
+    "limiters": "BIS; gold hallmarking; consumer protection",
+    "skeleton": "Intro: BIS → Body: functions; hallmark; gaps; measures → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "The Bureau of Indian Standards, a statutory body under the Department of Consumer Affairs, began in 1987 and now works under the BIS Act, 2016."
+    ],
+    [
+     "Role of BIS",
+     "• Sets Indian Standards and runs certification schemes.\n• Recognises testing labs and assaying centres.\n• Standards become compulsory through Quality Control Orders."
+    ],
+    [
+     "Hallmarking",
+     "• A hallmark carries the BIS logo, the purity such as 22K916 (91.6% gold) and a six-character HUID.\n• Buyers can verify the HUID on the BIS Care app.\n• Rhenium and tungsten have now been prohibited after adulteration reports."
+    ],
+    [
+     "Gaps",
+     "• Adulterants that pass ordinary tests.\n• Low buyer awareness of how to read and check a mark."
+    ],
+    [
+     "Conclusion",
+     "Better testing methods, surprise checks and consumer awareness can turn the hallmark from a symbol into real protection."
+    ]
+   ],
+   "check": [
+    "All three demands answered",
+    "Hallmark parts: logo, 22K916, HUID",
+    "The new ban on rhenium and tungsten",
+    "Measures in the conclusion"
+   ],
+   "narr": {
+    "q": "बारहवाँ question, GS paper दो से, दस marks का, एक सौ पचास words. Standards serve consumers only when enforced and widely understood. In this light, discuss the role of the Bureau of Indian Standards, with reference to gold hallmarking.",
+    "decode": "इसे decode करते हैं। Directive है discuss। तीन demands हैं, BIS की भूमिका, hallmarking का example, और enforcement और awareness की कमियाँ।",
+    "a": [
+     "Introduction में BIS रखिए। यह Department of Consumer Affairs के तहत एक statutory body है, उन्नीस सौ सत्तासी में शुरू हुई, और अब BIS Act दो हज़ार सोलह के तहत काम करती है।",
+     "भूमिका, Indian Standards बनाना और certification चलाना, testing labs और assaying centres को मान्यता देना, और Quality Control Orders से standards को compulsory बनाना।",
+     "Hallmark में BIS logo, purity, जैसे बाईस K नौ सौ सोलह, यानी इक्यानवे point छह percent सोना, और छह अक्षरों का HUID होता है, जिसे BIS Care app पर check कर सकते हैं। मिलावट की ख़बरों के बाद rhenium और tungsten पर रोक लगी है।",
+     "कमियाँ, ऐसी मिलावट जो आम test में पकड़ी नहीं जाती, और buyers को mark पढ़ना और check करना नहीं आता।",
+     "Conclusion में कहिए कि बेहतर testing, अचानक जाँच और consumer awareness से hallmark एक निशान से असली सुरक्षा बनेगा।"
+    ],
+    "check": "अब check कीजिए। तीनों demands आईं या नहीं, hallmark के तीनों हिस्से लिखे या नहीं, नई रोक का ज़िक्र है या नहीं, और conclusion में measures हैं या नहीं।"
+   },
+   "word_count": 117,
+   "src": {
+    "file": "07_December_2026",
+    "n": 5
+   }
+  },
+  {
+   "n": 13,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "topic": "lahdc",
+   "case": false,
+   "q": "In a Union Territory without a legislature, how far can statutory hill councils deliver democratic decentralisation? Examine with reference to Ladakh.",
+   "decode": {
+    "directive": "How far … examine – assess the extent, with strengths and limits",
+    "demands": [
+     "1. What the councils deliver",
+     "2. Their limits"
+    ],
+    "limiters": "Ladakh; statutory hill councils; Union Territory without legislature",
+    "skeleton": "Intro: councils and the UT → Body: (a) strengths (b) limits → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Ladakh has no Legislative Assembly; its Autonomous Hill Development Councils, created under the LAHDC Act, 1997, carry the people's elected voice. On 4 December 2026 all eight district councils voted together, with a 71.85% turnout."
+    ],
+    [
+     "What they deliver",
+     "• District development plans and budgets made by elected members.\n• Powers over local subjects, including land vested in them.\n• Women's voice: 36 of the 100 elected seats were reserved for women."
+    ],
+    [
+     "Their limits",
+     "• Being statutory, their powers can be changed by an Act, unlike Sixth Schedule councils.\n• The Deputy Commissioner serves as Chief Executive Officer, so the administration stays close to the Union.\n• Three Kargil seats drew no nominations this time."
+    ],
+    [
+     "Conclusion",
+     "The councils deliver real local voice but limited autonomy; secure finances and clear powers can deepen decentralisation."
+    ]
+   ],
+   "check": [
+    "Both demands – strengths and limits – examined",
+    "Evidence: 1997 Act, 71.85%, 36 seats, DC as CEO",
+    "Sixth Schedule distinction",
+    "Balanced conclusion"
+   ],
+   "narr": {
+    "q": "तेरहवाँ question, GS paper दो से, दस marks का, एक सौ पचास words. In a Union Territory without a legislature, how far can statutory hill councils deliver democratic decentralisation? Examine with reference to Ladakh.",
+    "decode": "इस question को decode करते हैं। Directive है how far और examine, यानी हद आँकनी है, ताक़त और सीमाएँ दोनों। दो demands हैं, councils क्या देती हैं, और उनकी सीमाएँ।",
+    "a": [
+     "Introduction में context है। लद्दाख में Legislative Assembly नहीं है, और LAHDC Act उन्नीस सौ सत्तानवे से बनी hill councils लोगों की चुनी हुई आवाज़ हैं। चार December दो हज़ार छब्बीस को आठों district councils के चुनाव एक साथ हुए, इकहत्तर point आठ पाँच percent voting के साथ।",
+     "पहली sub heading में councils की देन है। चुने हुए members district development plans और budget बनाते हैं, local विषयों पर, उन्हें दी गई ज़मीन समेत, powers हैं, और एक सौ में से छत्तीस seats महिलाओं के लिए reserved थीं।",
+     "दूसरी sub heading में सीमाएँ हैं। Statutory होने से इनकी powers किसी Act से बदल सकती हैं, Sixth Schedule वाली councils की तरह नहीं। Deputy Commissioner इनके Chief Executive Officer हैं, इसलिए administration Union के क़रीब रहता है। और कारगिल की तीन seats पर इस बार कोई nomination नहीं आया।",
+     "Conclusion में बात पूरी होती है। Councils असली local आवाज़ देती हैं पर autonomy सीमित है, पक्का पैसा और साफ़ powers decentralisation को गहरा कर सकते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। ताक़त और सीमाएँ, दोनों examine हुईं या नहीं। उन्नीस सौ सत्तानवे का Act, इकहत्तर point आठ पाँच percent, छत्तीस seats और DC as CEO जैसे points आए या नहीं।"
+   },
+   "word_count": 120,
+   "src": {
+    "file": "05_December_2026",
+    "n": 5
+   }
+  },
+  {
+   "n": 14,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "topic": "bigtech",
+   "case": false,
+   "q": "Examine how the safe-harbour protection to intermediaries under the Information Technology Act, 2000 balances free speech with the removal of unlawful content. Suggest safeguards for content moderation.",
+   "decode": {
+    "directive": "Examine … suggest – probe how the balance works, then give safeguards",
+    "demands": [
+     "1. How safe harbour balances free speech and removal of unlawful content",
+     "2. Safeguards for content moderation"
+    ],
+    "limiters": "Section 79 of the IT Act, 2000; India; free speech",
+    "skeleton": "Intro: what safe harbour is → Body: (a) how the balance works (b) where it strains (c) safeguards → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Section 79 of the Information Technology Act, 2000 protects intermediaries – social media, search and messaging platforms – from liability for users' content, if they meet set conditions."
+    ],
+    [
+     "How the balance works",
+     "• Platforms need not pre-screen every post, which protects free speech and innovation.\n• Once a court or the government brings unlawful content to their actual knowledge under Section 79(3)(b), they must act.\n• In Shreya Singhal (2015) the Supreme Court held that a government message is not by itself a takedown order."
+    ],
+    [
+     "Where it strains",
+     "• A 2026 amendment to the IT Rules set a three-hour limit for some removals, leaving little time to check legality.\n• Platforms often remove content without examining the complaint; about 50 lakh blocking instances were cited, with few matching cases against users.\n• The removal of a train-vandalism report and of content on Opposition leaders raised fears of political censorship.\n• A few large firms and their algorithms shape what people see."
+    ],
+    [
+     "Safeguards",
+     "• Reasons for every removal and public reports of government requests.\n• Quick appeals and human review of flagged content.\n• The right to refuse requests without legal basis.\n• Interoperability and competition rules to reduce lock-in."
+    ],
+    [
+     "Conclusion",
+     "Safe harbour works only if both platforms and the State act transparently; speed must not come at the cost of the citizen's right to be heard."
+    ]
+   ],
+   "check": [
+    "Both demands – the balance examined and safeguards suggested",
+    "Evidence: Section 79, Section 79(3)(b), Shreya Singhal 2015, three-hour rule, 50 lakh",
+    "Balance between harm and speech",
+    "Specific safeguards"
+   ],
+   "narr": {
+    "q": "चौदहवाँ question, GS paper दो से, पंद्रह marks का, दो सौ पचास words. Examine how the safe harbour protection to intermediaries under the Information Technology Act, two thousand balances free speech with the removal of unlawful content. Suggest safeguards for content moderation.",
+    "decode": "इस question को decode करते हैं। Directive है examine और suggest, यानी balance कैसे काम करता है ये परखना है, और फिर safeguards देने हैं। दो demands हैं, safe harbour free speech और unlawful content हटाने में balance कैसे बनाता है, और content moderation के safeguards।",
+    "a": [
+     "Introduction में बताते हैं कि IT Act दो हज़ार का Section उन्यासी intermediaries, यानी social media, search और messaging platforms, को users के content की liability से बचाता है, अगर वो तय शर्तें पूरी करें।",
+     "पहली sub heading में balance है। Platforms को हर post पहले से जाँचनी नहीं पड़ती, जिससे free speech और innovation बचती है। जब court या सरकार Section उन्यासी, sub section तीन, clause B के तहत unlawful content की actual knowledge देती है, तब action लेना होता है। श्रेया सिंघल case दो हज़ार पंद्रह में Supreme Court ने कहा कि सरकार का message अपने आप takedown order नहीं है।",
+     "दूसरी sub heading में दबाव है। दो हज़ार छब्बीस के amendment ने कुछ removals के लिए तीन घंटे की सीमा रखी, जिससे legality जाँचने का समय कम है। Platforms अक्सर complaint जाँचे बिना content हटा देते हैं, और लगभग पचास लाख blocking instances बताए गए जिनके मुक़ाबले users पर cases बहुत कम हैं। एक train vandalism report और Opposition leaders से जुड़ा content हटाए जाने से political censorship का डर उठा। कुछ बड़ी firms और उनके algorithms तय करते हैं कि लोग क्या देखें।",
+     "तीसरी sub heading में safeguards हैं। हर removal का कारण और सरकार की requests की public report, जल्दी appeal और human review, बिना legal आधार वाली request ठुकराने का हक़, और interoperability और competition rules।",
+     "Conclusion में बात पूरी होती है। Safe harbour तभी काम करता है जब platforms और State दोनों transparent हों। Speed की कीमत citizen के सुने जाने का हक़ नहीं हो सकता।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Balance परखा गया और safeguards दिए गए या नहीं। Section उन्यासी, श्रेया सिंघल और तीन घंटे के rule जैसे evidence आए या नहीं।"
+   },
+   "word_count": 206,
+   "src": {
+    "file": "04_December_2026",
+    "n": 5
+   }
+  },
+  {
+   "n": 15,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "pumped",
+   "case": false,
+   "q": "As solar power grows, energy storage has become central to India's grid. Compare pumped storage hydropower with battery energy storage systems as options for India, and examine the environmental concerns over the push for pumped storage.",
+   "decode": {
+    "directive": "Compare two options, then examine the concerns",
+    "demands": [
+     "1. Pumped storage and batteries compared as options for India",
+     "2. Environmental concerns over the push for pumped storage"
+    ],
+    "limiters": "Infrastructure – energy; environment; hidden demand – a balanced mix, not one technology",
+    "skeleton": "Intro: the evening peak → Body: (a) comparison (b) India's push (c) concerns (d) way forward → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Solar output falls in the evening just as demand peaks. Storage that absorbs surplus power by day and releases it later has become the key to integrating renewable energy into the grid."
+    ],
+    [
+     "Comparing the two options",
+     "• Pumped storage pumps water to an upper reservoir when power is surplus and releases it through turbines when needed; batteries, mostly lithium iron phosphate, store power chemically.\n• Pumped storage gives long-duration, fast-responding support for decades; batteries are modular, quick to build and falling in cost, but suit shorter durations.\n• Batteries depend heavily on supplies from China; pumped storage relies on domestic civil engineering."
+    ],
+    [
+     "India's push",
+     "• 7.43 GW of pumped storage operates across 10 projects, with 15.87 GW under construction across 11.\n• The Central Electricity Authority's 2025 roadmap aims at 100 GW by 2035–36.\n• A ₹17,500-crore viability gap funding scheme (2026–27 to 2030–31) backs 30 GWh of batteries and 60 GWh of pumped storage."
+    ],
+    [
+     "Environmental concerns",
+     "• Two reservoirs mean submerged land and forests, besides tunnels, roads and transmission lines.\n• Proposals to exempt projects on existing dams and off-river sites from environmental clearance and public hearings.\n• Recommendations to allow projects inside eco-sensitive zones and to relax Western Ghats safeguards.\n• Off-river projects may draw outside water and disturb natural drainage.\n• The Purulia project in West Bengal reportedly disturbed elephant movement in the Dalma corridor and local streams."
+    ],
+    [
+     "Way forward",
+     "• Prefer existing reservoirs and closed-loop sites away from rivers.\n• Site-specific impact assessment and real public consultation.\n• A balanced mix of pumped storage and batteries."
+    ],
+    [
+     "Conclusion",
+     "Storage must serve clean energy without sacrificing fragile ecosystems."
+    ]
+   ],
+   "check": [
+    "Both demands – the comparison and the concerns",
+    "Evidence: 7.43 GW, 15.87 GW, 100 GW by 2035–36, ₹17,500 crore",
+    "A comparison table adds value",
+    "Balanced conclusion"
+   ],
+   "word_count": 260,
+   "narr": {
+    "q": "पंद्रहवाँ question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. As solar power grows, energy storage has become central to India's grid. Compare pumped storage hydropower with battery energy storage systems as options for India, and examine the environmental concerns over the push for pumped storage.",
+    "decode": "इस question को decode करते हैं। Directive है compare, यानी दो options को साथ रखकर फ़र्क़ और समानता दिखानी है, और फिर examine, यानी pumped storage की दौड़ से जुड़ी environmental चिंताएँ परखनी हैं। दो demands हैं। Hidden demand है कि हल एक technology नहीं, बल्कि संतुलित mix है।",
+    "a": [
+     "Introduction में कहिए कि शाम को solar output ठीक तब गिरता है, जब demand सबसे ऊपर होती है। जो storage दिन में बची हुई बिजली सोखकर बाद में दे, वही अब grid में renewable energy को जोड़ने की चाबी है।",
+     "पहली sub heading, दोनों options की तुलना। Pumped storage बिजली बचने पर पानी ऊपर के reservoir में pump करता है, और ज़रूरत पर उसे turbines से छोड़ता है, जबकि batteries, ज़्यादातर lithium iron phosphate, बिजली को रासायनिक रूप में रखती हैं। Pumped storage दशकों तक लंबी अवधि का और तुरंत जवाब देने वाला support देता है, batteries modular हैं, जल्दी बनती हैं और सस्ती हो रही हैं, लेकिन कम अवधि के लिए ठीक हैं। Batteries supply के लिए चीन पर बहुत निर्भर हैं, जबकि pumped storage देश की अपनी civil engineering पर टिका है।",
+     "दूसरी sub heading, भारत की पहल। दस projects में सात point चार तीन GW pumped storage चल रहा है, और ग्यारह projects में पंद्रह point आठ सात GW बन रहा है। Central Electricity Authority के दो हज़ार पच्चीस के roadmap का लक्ष्य दो हज़ार पैंतीस छत्तीस तक सौ GW है। और सत्रह हज़ार पाँच सौ करोड़ रुपये की viability gap funding scheme, दो हज़ार छब्बीस सत्ताईस से दो हज़ार तीस इकतीस तक, तीस GWh batteries और साठ GWh pumped storage को सहारा देती है।",
+     "तीसरी sub heading, environmental चिंताएँ। दो reservoirs का मतलब है ज़मीन और जंगल का डूबना, साथ में tunnels, सड़कें और transmission lines। मौजूदा dams पर और नदी से दूर वाले projects को environmental clearance और public hearing से छूट देने के प्रस्ताव। Eco sensitive zones के भीतर projects की अनुमति और Western Ghats के safeguards ढीले करने की सिफ़ारिशें। नदी से दूर वाले projects बाहर से पानी ले सकते हैं और प्राकृतिक drainage बिगाड़ सकते हैं। और पश्चिम बंगाल के पुरुलिया project से, बताया जाता है, दलमा corridor में हाथियों की आवाजाही और स्थानीय नाले प्रभावित हुए।",
+     "चौथी sub heading, आगे का रास्ता। मौजूदा reservoirs और नदी से दूर closed loop sites को प्राथमिकता। हर site के हिसाब से impact assessment और असली public consultation। और pumped storage और batteries का संतुलित mix।",
+     "Conclusion में कहिए कि storage को नाज़ुक ecosystems की क़ुर्बानी दिए बिना clean energy की सेवा करनी चाहिए।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी तुलना और चिंताएँ, आईं या नहीं, सात point चार तीन GW, पंद्रह point आठ सात GW, दो हज़ार पैंतीस छत्तीस तक सौ GW और सत्रह हज़ार पाँच सौ करोड़ रुपये जैसा evidence है या नहीं, तुलना की एक छोटी table है या नहीं, और conclusion संतुलित है या नहीं।"
+   },
+   "src": {
+    "file": "22_December_2026",
+    "n": 7
+   }
+  },
+  {
+   "n": 16,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "gstbills",
+   "case": false,
+   "q": "The GST Amendment Bills, 2026 propose to remove the power of arrest and raise the threshold for prosecution. Examine how far such decriminalisation can make tax administration trust-based without weakening deterrence against evasion.",
+   "decode": {
+    "directive": "Examine how far – weigh the gain in trust against the risk to deterrence",
+    "demands": [
+     "1. How decriminalisation builds trust",
+     "2. Whether deterrence against evasion is weakened, and how to keep it"
+    ],
+    "limiters": "Indian economy – mobilisation of resources; indirect taxes; hidden demand – detection, not arrest, as the deterrent",
+    "skeleton": "Intro: GST and the Bills → Body: (a) what they propose (b) trust gained (c) risks and safeguards → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "GST, in force since 1 July 2017 under the 101st Amendment, began with heavy enforcement. Three Bills introduced after the GST Council's 57th meeting now move it further toward compliance by consent."
+    ],
+    [
+     "What the Bills propose",
+     "• Omit Section 69 of the CGST Act, 2017, which allows arrest.\n• Raise the prosecution threshold under Section 132 from ₹1 crore to ₹5 crore.\n• A ₹10,000 floor for show-cause notices; the maximum general penalty cut from ₹25,000 to ₹10,000.\n• Interception of goods vehicles only with a Joint Commissioner's recorded approval."
+    ],
+    [
+     "How it builds trust",
+     "• Fewer coercive actions and less harassment of small businesses.\n• It follows the decriminalisation of minor offences under the Jan Vishwas Act, 2023."
+    ],
+    [
+     "Risks and safeguards",
+     "• Fake invoices and input tax credit fraud persist, and organised evaders may exploit softer rules.\n• Data analytics, e-invoicing and e-way bill matching can catch fraud early; stiff civil penalties keep deterrence."
+    ],
+    [
+     "Conclusion",
+     "Trust works when detection is strong; technology, not arrest, should be the main deterrent."
+    ]
+   ],
+   "check": [
+    "Both demands – trust and deterrence weighed",
+    "Evidence: Sections 69, 132, 125; thresholds; 101st Amendment",
+    "'How far' answered with a clear judgment",
+    "Concise conclusion"
+   ],
+   "word_count": 162,
+   "narr": {
+    "q": "सोलहवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. The GST Amendment Bills, 2026 propose to remove the power of arrest and raise the threshold for prosecution. Examine how far such decriminalisation can make tax administration trust-based without weakening deterrence against evasion.",
+    "decode": "इस question को decode करते हैं। Directive है examine how far, यानी तौलना है कि decriminalisation से भरोसा कितना बढ़ता है, और evasion के ख़िलाफ़ डर कितना घटता है। दो demands हैं। Hidden demand है कि डर गिरफ़्तारी से नहीं, पकड़े जाने की क्षमता से आए।",
+    "a": [
+     "Introduction में कहिए कि GST, एक सौ एकवें amendment के तहत, एक July दो हज़ार सत्रह से लागू है, और शुरुआत में इसमें enforcement भारी था। GST Council की सत्तावनवीं बैठक के बाद लाए गए तीन Bills इसे सहमति वाले compliance की ओर और आगे ले जाते हैं।",
+     "पहली sub heading, Bills क्या प्रस्ताव करते हैं। CGST Act, दो हज़ार सत्रह का Section उनहत्तर हटाना, जो गिरफ़्तारी की अनुमति देता है। Section एक सौ बत्तीस में prosecution की सीमा एक करोड़ से बढ़ाकर पाँच करोड़ रुपये। Show cause notices के लिए दस हज़ार रुपये की न्यूनतम सीमा, और सबसे बड़ी general penalty पच्चीस हज़ार से घटाकर दस हज़ार रुपये। और माल ढोने वाली गाड़ियों को रोकना, सिर्फ़ Joint Commissioner की लिखित मंज़ूरी से।",
+     "दूसरी sub heading, इससे भरोसा कैसे बनता है। कम ज़बरदस्ती वाली कार्रवाई, और छोटे कारोबारों का कम उत्पीड़न। और ये Jan Vishwas Act, दो हज़ार तेईस के तहत छोटे अपराधों को decriminalise करने की राह पर ही है।",
+     "तीसरी sub heading, ख़तरे और safeguards। Fake invoices और input tax credit की धोखाधड़ी जारी है, और संगठित evaders नरम नियमों का फ़ायदा उठा सकते हैं। Data analytics, e invoicing और e way bill matching से धोखाधड़ी जल्दी पकड़ी जा सकती है, और कड़ी civil penalties से डर बना रहता है।",
+     "Conclusion में कहिए कि भरोसा तभी काम करता है, जब पकड़ने की क्षमता मज़बूत हो। मुख्य deterrent गिरफ़्तारी नहीं, technology होनी चाहिए।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, यानी भरोसा और deterrence, तौले गए या नहीं, Section उनहत्तर, एक सौ बत्तीस, एक सौ पच्चीस, सीमाएँ और एक सौ एकवाँ amendment जैसा evidence है या नहीं, how far का साफ़ जवाब है या नहीं, और conclusion छोटा और सटीक है या नहीं।"
+   },
+   "src": {
+    "file": "22_December_2026",
+    "n": 8
+   }
+  },
+  {
+   "n": 17,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "topic": "exports",
+   "case": false,
+   "q": "India signed several free trade agreements after 2024 and recorded its highest-ever exports in 2025-26, yet its export share of GDP remains below the global average. Analyse why India's constraint lies more in the number and capacity of its exporters than in market access, and suggest measures.",
+   "decode": {
+    "directive": "Analyse the reasons, then suggest measures",
+    "demands": [
+     "1. Why the constraint is exporters, not market access",
+     "2. Measures"
+    ],
+    "limiters": "Indian economy – growth, trade, industrial policy; hidden demand – what trade agreements cannot do by themselves",
+    "skeleton": "Intro: record exports, low share → Body: (a) why exporters are the constraint (b) measures → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "India's exports reached a record US$ 863.1 billion in 2025-26 – US$ 441.8 billion of goods and US$ 421.3 billion of services. New agreements with the EU, the UK, Oman and New Zealand cut tariffs, yet exports are about 20% of GDP against a global average of about 30%."
+    ],
+    [
+     "Why exporters are the constraint",
+     "• Thin manufacturing base: manufacturing is only 15–16% of GDP, against about 40% in China for four decades, so there is little surplus to sell abroad.\n• Few firms export: most manufacturers serve the large home market and never cross the border.\n• Quality gaps: products often miss international standards, so lower tariffs do not bring orders.\n• Weak links to global value chains: policy has focused on tariff cuts more than deep integration.\n• High costs of credit, land and logistics compared with rivals.\n• Agreements lower barriers both ways; India runs trade deficits with most partners."
+    ],
+    [
+     "Measures",
+     "• Raise manufacturing investment through cheaper finance and ready industrial land.\n• Help firms export: market information, export credit and support to meet quality standards.\n• Build scale through clusters and vertical integration to cut costs.\n• Join global value chains in electronics, chemicals and textiles.\n• Cut delays at ports and customs so that small firms can meet export deadlines.\n• Encourage competition rather than protection."
+    ],
+    [
+     "Conclusion",
+     "Trade agreements open doors, but only competitive firms walk through them. The focus must shift from signing deals to building exporters."
+    ]
+   ],
+   "check": [
+    "Both demands – analysis and measures",
+    "Evidence: US$ 863.1 billion, 20% versus 30%, 15–16% versus 40%",
+    "Agreements' limits shown",
+    "Forward-looking conclusion"
+   ],
+   "word_count": 231,
+   "narr": {
+    "q": "सत्रहवाँ question, GS paper तीन से, पंद्रह marks का, दो सौ पचास words. India signed several free trade agreements after 2024 and recorded its highest-ever exports in 2025-26, yet its export share of GDP remains below the global average. Analyse why India's constraint lies more in the number and capacity of its exporters than in market access, and suggest measures.",
+    "decode": "इस question को decode करते हैं। Directive है analyse, यानी हिस्सों में तोड़कर कारण दिखाने हैं कि रुकावट market access से ज़्यादा exporters की संख्या और क्षमता में क्यों है, और फिर measures suggest करने हैं। दो demands हैं। Hidden demand है कि trade agreements अकेले क्या नहीं कर सकते।",
+    "a": [
+     "Introduction में कहिए कि दो हज़ार पच्चीस छब्बीस में भारत के exports रिकॉर्ड आठ सौ तिरसठ point एक billion dollar पहुँचे, चार सौ इकतालीस point आठ billion dollar का सामान और चार सौ इक्कीस point तीन billion dollar की services। EU, UK, Oman और New Zealand के साथ नए agreements ने tariffs घटाए, फिर भी exports GDP के लगभग बीस percent हैं, जबकि दुनिया का औसत लगभग तीस percent है।",
+     "पहली sub heading, exporters रुकावट क्यों हैं। Manufacturing का आधार पतला है, ये GDP का सिर्फ़ पंद्रह से सोलह percent है, जबकि चीन में चार दशकों से लगभग चालीस percent, तो बाहर बेचने के लिए ज़्यादा माल नहीं बचता। कम firms export करती हैं, ज़्यादातर manufacturers बड़े घरेलू market में ही बेचते हैं। Quality की कमी, products अक्सर international standards पर खरे नहीं उतरते, तो कम tariffs से भी orders नहीं आते। Global value chains से कमज़ोर जुड़ाव, policy का ध्यान गहरे integration से ज़्यादा tariff घटाने पर रहा। Credit, ज़मीन और logistics की लागत rivals से ज़्यादा है। और agreements दोनों तरफ़ रुकावटें घटाते हैं, भारत ज़्यादातर partners के साथ trade deficit में है।",
+     "दूसरी sub heading, measures। सस्ते finance और तैयार industrial ज़मीन से manufacturing investment बढ़ाएँ। Firms को export में मदद, यानी market की जानकारी, export credit और quality standards पूरे करने में support। Clusters और vertical integration से scale बनाकर लागत घटाएँ। Electronics, chemicals और textiles में global value chains से जुड़ें। Ports और customs पर देरी घटाएँ, ताकि छोटी firms export की deadlines पूरी कर सकें। और protection की जगह competition को बढ़ावा दें।",
+     "Conclusion में कहिए कि trade agreements दरवाज़े खोलते हैं, लेकिन उनसे होकर सिर्फ़ competitive firms ही निकलती हैं। ध्यान deals पर दस्तख़त से हटकर exporters बनाने पर होना चाहिए।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, analysis और measures, आईं या नहीं, आठ सौ तिरसठ point एक billion dollar, बीस बनाम तीस percent और पंद्रह सोलह बनाम चालीस percent जैसा evidence है या नहीं, agreements की सीमाएँ दिखीं या नहीं, और conclusion आगे की सोच वाला है या नहीं।"
+   },
+   "src": {
+    "file": "21_December_2026",
+    "n": 7
+   }
+  },
+  {
+   "n": 18,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "drones",
+   "case": false,
+   "q": "Cheap drones have lowered the cost of asymmetric attacks across borders. Examine the security challenges they pose to India and evaluate the adequacy of India's counter-drone framework.",
+   "decode": {
+    "directive": "Examine the challenges, then evaluate the framework",
+    "demands": [
+     "1. Security challenges from drones",
+     "2. How adequate India's counter-drone framework is"
+    ],
+    "limiters": "Internal security – challenges in border areas, role of technology; hidden demand – dual use",
+    "skeleton": "Intro: asymmetric warfare → Body: (a) challenges (b) framework – strengths and gaps → Conclusion"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Asymmetric warfare lets a weaker actor hurt a stronger one by cheap, unconventional means. The wars in Nagorno-Karabakh and Ukraine showed how small drones change the balance."
+    ],
+    [
+     "Security challenges",
+     "• Cross-border drops of weapons and narcotics, linking crime with terror.\n• Threats to bases, ports, power plants and crowds.\n• A cheap drone can force costly defences.\n• Many agencies – army, central and state police, civil aviation – share the airspace.\n• Dual use: the same machines serve farms and logistics."
+    ],
+    [
+     "Is the framework adequate?",
+     "• Strengths: Drone Rules 2021 and the Digital Sky platform for civilian flying; iDEX for start-ups; a National Military Drone Technology Hub at IIT Kanpur (December 2026, ₹500 crore); the PRAHAAR counter-terror policy (2026).\n• Gaps: imported components, few trained operators, slow rules and patchy inter-agency coordination."
+    ],
+    [
+     "Conclusion",
+     "A layered, indigenous and well-coordinated counter-drone shield is now a core part of internal security."
+    ]
+   ],
+   "check": [
+    "Both demands – challenges and evaluation",
+    "Evidence: Drone Rules 2021, Digital Sky, iDEX, the hub at IIT Kanpur, PRAHAAR",
+    "Strengths and gaps both shown",
+    "Crisp conclusion"
+   ],
+   "word_count": 141,
+   "narr": {
+    "q": "अठारहवाँ question, GS paper तीन से, दस marks का, एक सौ पचास words. Cheap drones have lowered the cost of asymmetric attacks across borders. Examine the security challenges they pose to India and evaluate the adequacy of India's counter-drone framework.",
+    "decode": "इस question को decode करते हैं। पहले examine करना है कि drones भारत की सुरक्षा के लिए क्या चुनौतियाँ खड़ी करते हैं, फिर evaluate करना है कि भारत का counter drone framework कितना काफ़ी है। दो demands हैं। Hidden demand है dual use।",
+    "a": [
+     "Introduction में कहिए कि asymmetric warfare में कमज़ोर पक्ष सस्ते और ग़ैर पारंपरिक तरीक़ों से ताक़तवर पक्ष को चोट पहुँचाता है। Nagorno Karabakh और Ukraine की लड़ाइयों ने दिखाया कि छोटे drones संतुलन कैसे बदलते हैं।",
+     "पहली sub heading, सुरक्षा की चुनौतियाँ। सीमा पार से हथियार और drugs गिराना, जो crime और terror को जोड़ता है। Military bases, ports, power plants और भीड़ पर ख़तरा। एक सस्ता drone महँगी defence के लिए मजबूर करता है। Army, central और state police और civil aviation जैसी कई agencies एक ही airspace साझा करती हैं। और dual use, यानी वही machines खेती और logistics में भी काम आती हैं।",
+     "दूसरी sub heading, framework कितना काफ़ी है। ताक़त ये है, civilian उड़ान के लिए Drone Rules दो हज़ार इक्कीस और Digital Sky platform, start ups के लिए iDEX, IIT कानपुर में December दो हज़ार छब्बीस में पाँच सौ crore rupee से बना National Military Drone Technology Hub, और दो हज़ार छब्बीस की PRAHAAR counter terror policy। कमियाँ ये हैं, imported components, कम trained operators, धीमे नियम और agencies के बीच अधूरा तालमेल।",
+     "Conclusion में कहिए कि एक layered, स्वदेशी और अच्छे तालमेल वाला counter drone कवच, अब internal security का बुनियादी हिस्सा है।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। दोनों demands, चुनौतियाँ और evaluation, आईं या नहीं, Drone Rules दो हज़ार इक्कीस, Digital Sky, iDEX, IIT कानपुर का hub और PRAHAAR जैसा evidence है या नहीं, ताक़त और कमियाँ दोनों दिखीं या नहीं, और conclusion crisp है या नहीं।"
+   },
+   "src": {
+    "file": "21_December_2026",
+    "n": 8
+   }
+  },
+  {
+   "n": 19,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "topic": "msp",
+   "case": false,
+   "q": "Should Minimum Support Price be fixed on C2 cost rather than A2 + FL? Examine the implications for farmers and public finances.",
+   "decode": {
+    "directive": "Examine – weigh both sides and give a view",
+    "demands": [
+     "1. Difference between A2 + FL and C2",
+     "2. Implications for farmers",
+     "3. Implications for public finances"
+    ],
+    "limiters": "MSP; C2 vs A2 + FL",
+    "skeleton": "Intro: current rule → Body: cost concepts, farmers, fisc → Balanced view"
+   },
+   "answer": [
+    [
+     "Introduction",
+     "Since 2018–19, MSP is fixed at least at 1.5 times the A2 + FL cost. Farmer groups seek the same margin on C2."
+    ],
+    [
+     "Cost concepts",
+     "• A2: paid-out costs such as seed, fertiliser and hired labour.\n• A2 + FL: adds unpaid family labour.\n• C2: further adds rent on owned land and interest on owned capital, so it is higher."
+    ],
+    [
+     "For farmers",
+     "• Higher MSP would raise incomes and cover the full cost of owning land and capital.\n• But MSP helps only where procurement happens; most farmers and crops gain little."
+    ],
+    [
+     "For public finances",
+     "• Costlier procurement and stocks raise the food subsidy.\n• Higher prices may distort cropping towards procured crops and fuel inflation."
+    ],
+    [
+     "Conclusion",
+     "A C2 basis is fairer on paper but costly in practice. Wider procurement reach, price deficiency payments and lower input costs may help farmers more sustainably."
+    ]
+   ],
+   "check": [
+    "Cost concepts explained correctly",
+    "Both sides – farmers and fisc",
+    "Balanced, reasoned view"
+   ],
+   "narr": {
+    "q": "उन्नीसवाँ question, GS paper तीन से, दस marks का, डेढ़ सौ words. Should Minimum Support Price be fixed on C2 cost rather than A2 plus FL? Examine the implications for farmers and public finances.",
+    "decode": "इस question को decode करते हैं। Directive है examine, यानी दोनों पक्ष तौलकर राय देना। तीन demands हैं, A2 plus FL और C2 का फ़र्क़, किसानों पर असर, और public finances पर असर।",
+    "a": [
+     "Introduction में मौजूदा नियम बताइए, दो हज़ार अठारह से उन्नीस से MSP कम से कम A2 plus FL cost का डेढ़ गुना है, और किसान यही margin C2 पर माँगते हैं।",
+     "फिर cost concepts। A2 में बीज, खाद और मज़दूरी जैसे paid out costs, A2 plus FL में परिवार की बिना वेतन की मेहनत भी, और C2 में अपनी ज़मीन का rent और अपनी capital का interest भी, इसलिए यह ज़्यादा है।",
+     "किसानों के लिए, ऊँचा MSP आमदनी बढ़ाएगा, पर फ़ायदा वहीं होगा जहाँ ख़रीद होती है, ज़्यादातर किसान और फसलें इससे बाहर हैं।",
+     "Public finances के लिए, महँगी ख़रीद और stocks से food subsidy बढ़ेगी, और ऊँचे दाम cropping pattern बिगाड़ सकते हैं और महँगाई बढ़ा सकते हैं।",
+     "Conclusion में balanced राय दीजिए, C2 काग़ज़ पर ज़्यादा fair है पर महँगा है, ख़रीद की पहुँच बढ़ाना, price deficiency payments और input cost घटाना ज़्यादा टिकाऊ रास्ते हैं।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Cost concepts सही समझाए या नहीं, किसान और fisc दोनों पक्ष आए या नहीं, और राय balanced है या नहीं।"
+   },
+   "word_count": 129,
+   "src": {
+    "file": "10_December_2026",
+    "n": 8
+   }
+  },
+  {
+   "n": 20,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "topic": "ethics_case",
+   "case": true,
+   "q": "You head the authority restoring a large coastal lagoon whose water spread and fish catch have been falling for years. Thousands of traditional fishing families depend on it, and the migratory birds that winter there are declining. A new restoration plan includes dredging silted channels and removing illegal prawn enclosures that block fish movement. Most enclosures belong to traders from outside who are linked to influential people; a few belong to poor local fishers who borrowed to build them. Fishing cooperatives urge you to act at once before the breeding season. The traders threaten protests and court cases, and a senior official suggests waiting until after the coming local elections. Delay would waste the dredging season and the funds already released.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate the options available to you and suggest the course of action you should take, with reasons.",
+   "decode": {
+    "directive": "Case study – (a) issues and stakeholders, (b) options and a reasoned course of action",
+    "demands": [
+     "(a) Ethical issues and stakeholders",
+     "(b) Options with merits and demerits, and the chosen course"
+    ],
+    "limiters": "Your role as head of the restoration authority; the breeding and dredging season; pressure to delay before elections",
+    "skeleton": "Dilemma → (a) issues + stakeholders → options → chosen course → long-term measures → values"
+   },
+   "answer": [
+    [
+     "The dilemma",
+     "The lagoon and the livelihoods of traditional fishers need action now, but removing the enclosures will hurt some poor fishers and invite pressure, while delay serves powerful interests."
+    ],
+    [
+     "(a) Ethical issues and stakeholders",
+     "• Rule of law and environmental stewardship versus political convenience.\n• Integrity and impartiality versus pressure from the influential and a senior's advice.\n• Justice for traditional fishers versus hardship to poor enclosure owners.\n• Duty to use public funds well.\n• Stakeholders: traditional fishers and cooperatives, poor enclosure owners, traders, the senior official, local leaders, tourism workers, future generations and the lagoon's wildlife."
+    ],
+    [
+     "Options",
+     "• Wait until after the elections: avoids conflict, but loses the season, wastes funds and rewards illegality.\n• Remove every enclosure at once by force: lawful, but harsh on the poor fishers and may provoke unrest.\n• Act now in phases with fairness: lawful and humane, though harder to manage."
+    ],
+    [
+     "Course of action",
+     "• Serve notices under the law and remove the large traders' enclosures first, with police support and video records.\n• Give poor local fishers time, help them dismantle and link them to cooperatives, credit and alternative work.\n• Hold open meetings with fishers and record the senior's advice in writing.\n• Start dredging on schedule and publish progress."
+    ],
+    [
+     "Long-term measures and values",
+     "• Community co-management, regular mapping by satellite and fair fishing rights.\n• A grievance cell and a time-bound support plan for any fisher who loses income.\n• Values: integrity, courage, impartiality, compassion and stewardship."
+    ]
+   ],
+   "check": [
+    "Both parts (a) and (b) answered",
+    "All stakeholders named",
+    "Options with merits and demerits",
+    "A lawful, humane and practical course of action with values"
+   ],
+   "word_count": 234,
+   "narr": {
+    "q": "बीसवाँ question, GS paper चार से, case study, बीस marks का, दो सौ पचास words. You head the authority restoring a large coastal lagoon whose water spread and fish catch have been falling for years. Thousands of traditional fishing families depend on it, and the migratory birds that winter there are declining. A new restoration plan includes dredging silted channels and removing illegal prawn enclosures that block fish movement. Most enclosures belong to traders from outside who are linked to influential people; a few belong to poor local fishers who borrowed to build them. Fishing cooperatives urge you to act at once before the breeding season. The traders threaten protests and court cases, and a senior official suggests waiting until after the coming local elections. Delay would waste the dredging season and the funds already released.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate the options available to you and suggest the course of action you should take, with reasons.",
+    "decode": "इस case को decode करते हैं। ये case study है, यानी part a में ethical issues और stakeholders, और part b में options तौलकर reasons के साथ course of action देना है। Limiters हैं, restoration authority के head के रूप में आपकी भूमिका, breeding और dredging का season, और elections से पहले टालने का दबाव।",
+    "a": [
+     "पहले dilemma एक line में लिखिए। Lagoon और पारंपरिक मछुआरों की रोज़ी के लिए अभी action चाहिए, लेकिन enclosures हटाने से कुछ ग़रीब मछुआरों को नुक़सान होगा और दबाव आएगा, जबकि देरी ताक़तवर हितों को फ़ायदा देती है।",
+     "Part a में ethical issues लिखिए। Rule of law और पर्यावरण की stewardship बनाम political सुविधा। Integrity और impartiality बनाम रसूख़दारों का दबाव और senior की सलाह। पारंपरिक मछुआरों के लिए justice बनाम ग़रीब enclosure मालिकों की तकलीफ़। और public funds के सही इस्तेमाल का फ़र्ज़। फिर stakeholders, यानी पारंपरिक मछुआरे और cooperatives, ग़रीब enclosure मालिक, traders, senior official, local नेता, tourism से जुड़े लोग, आने वाली पीढ़ियाँ और lagoon के जीव।",
+     "अब options। पहला, elections तक रुकना, टकराव टलता है, लेकिन season और funds बर्बाद होते हैं और ग़ैरक़ानूनी काम को इनाम मिलता है। दूसरा, हर enclosure एक साथ ताक़त से हटाना, lawful है, लेकिन ग़रीब मछुआरों पर कठोर है और अशांति भड़का सकता है। तीसरा, fairness के साथ चरणों में अभी action, ये lawful और humane है, भले सँभालना मुश्किल हो।",
+     "Course of action। क़ानून के तहत notices दीजिए, और पहले बड़े traders के enclosures police की मदद और video record के साथ हटाइए। ग़रीब local मछुआरों को समय दीजिए, उन्हें हटाने में मदद कीजिए, और cooperatives, credit और दूसरे काम से जोड़िए। मछुआरों के साथ खुली बैठकें कीजिए, और senior की सलाह को लिखित में record कीजिए। Dredging समय पर शुरू कीजिए और progress public कीजिए।",
+     "आख़िर में long term measures और values। Community के साथ co management, satellite से नियमित mapping और मछली पकड़ने के fair हक़। कमाई खोने वाले हर मछुआरे के लिए grievance cell और समयबद्ध support plan। Values हैं, integrity, courage, impartiality, compassion और stewardship।"
+    ],
+    "check": "अब examiner की नज़र से check कीजिए। Part a और part b दोनों आए या नहीं, सभी stakeholders के नाम हैं या नहीं, options के merits और demerits हैं या नहीं, और values के साथ lawful, humane और practical course of action है या नहीं।"
+   },
+   "src": {
+    "file": "21_December_2026",
+    "n": 10
+   }
+  }
+ ],
+ "questions": [
+  {
+   "n": 11,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "A legal guarantee of work is only as strong as the work actually given on demand. Examine the gaps between entitlement and delivery in India's rural employment guarantee, and suggest measures.",
+   "case": false,
+   "topic": "vbgramg"
+  },
+  {
+   "n": 12,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "Standards serve consumers only when enforced and widely understood. In this light, discuss the role of the Bureau of Indian Standards, with reference to gold hallmarking.",
+   "case": false,
+   "topic": "bis"
+  },
+  {
+   "n": 13,
+   "paper": "GS-II",
+   "marks": 10,
+   "words": 150,
+   "q": "In a Union Territory without a legislature, how far can statutory hill councils deliver democratic decentralisation? Examine with reference to Ladakh.",
+   "case": false,
+   "topic": "lahdc"
+  },
+  {
+   "n": 14,
+   "paper": "GS-II",
+   "marks": 15,
+   "words": 250,
+   "q": "Examine how the safe-harbour protection to intermediaries under the Information Technology Act, 2000 balances free speech with the removal of unlawful content. Suggest safeguards for content moderation.",
+   "case": false,
+   "topic": "bigtech"
+  },
+  {
+   "n": 15,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "As solar power grows, energy storage has become central to India's grid. Compare pumped storage hydropower with battery energy storage systems as options for India, and examine the environmental concerns over the push for pumped storage.",
+   "case": false,
+   "topic": "pumped"
+  },
+  {
+   "n": 16,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "The GST Amendment Bills, 2026 propose to remove the power of arrest and raise the threshold for prosecution. Examine how far such decriminalisation can make tax administration trust-based without weakening deterrence against evasion.",
+   "case": false,
+   "topic": "gstbills"
+  },
+  {
+   "n": 17,
+   "paper": "GS-III",
+   "marks": 15,
+   "words": 250,
+   "q": "India signed several free trade agreements after 2024 and recorded its highest-ever exports in 2025-26, yet its export share of GDP remains below the global average. Analyse why India's constraint lies more in the number and capacity of its exporters than in market access, and suggest measures.",
+   "case": false,
+   "topic": "exports"
+  },
+  {
+   "n": 18,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "Cheap drones have lowered the cost of asymmetric attacks across borders. Examine the security challenges they pose to India and evaluate the adequacy of India's counter-drone framework.",
+   "case": false,
+   "topic": "drones"
+  },
+  {
+   "n": 19,
+   "paper": "GS-III",
+   "marks": 10,
+   "words": 150,
+   "q": "Should Minimum Support Price be fixed on C2 cost rather than A2 + FL? Examine the implications for farmers and public finances.",
+   "case": false,
+   "topic": "msp"
+  },
+  {
+   "n": 20,
+   "paper": "GS-IV",
+   "marks": 20,
+   "words": 250,
+   "q": "You head the authority restoring a large coastal lagoon whose water spread and fish catch have been falling for years. Thousands of traditional fishing families depend on it, and the migratory birds that winter there are declining. A new restoration plan includes dredging silted channels and removing illegal prawn enclosures that block fish movement. Most enclosures belong to traders from outside who are linked to influential people; a few belong to poor local fishers who borrowed to build them. Fishing cooperatives urge you to act at once before the breeding season. The traders threaten protests and court cases, and a senior official suggests waiting until after the coming local elections. Delay would waste the dredging season and the funds already released.\n(a) What are the ethical issues involved, and who are the stakeholders?\n(b) Evaluate the options available to you and suggest the course of action you should take, with reasons.",
+   "case": true,
+   "topic": "ethics_case"
+  }
+ ],
+ "vote": {
+  "am": "Which question should we decode on YouTube tonight? Comment 11, 12, 13, 14 or 15 👇",
+  "pm": "Which one should we decode tonight at 8:15 PM? Vote 16, 17, 18, 19 or 20 in the comments 👇"
+ },
+ "slots": [
+  11,
+  17
+ ],
+ "src_editions": [
+  "01_December_2026",
+  "02_December_2026",
+  "03_December_2026",
+  "04_December_2026",
+  "05_December_2026",
+  "07_December_2026",
+  "09_December_2026",
+  "10_December_2026",
+  "11_December_2026",
+  "12_December_2026",
+  "14_December_2026",
+  "16_December_2026",
+  "17_December_2026",
+  "18_December_2026",
+  "21_December_2026",
+  "22_December_2026",
+  "23_December_2026",
+  "24_December_2026"
+ ]
+}
