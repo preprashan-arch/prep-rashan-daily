@@ -15,7 +15,7 @@
    "error": null
   },
   "cm-yo-03": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
    "time": "2027-01-02T13:35+05:30",
    "id": "PvRvs6fHdDQ",
@@ -24,7 +24,9 @@
    "thumb": "set",
    "scheduled": "2027-01-03T06:00+05:30",
    "lang": "hi",
-   "tags": "set"
+   "tags": "set",
+   "processing": "succeeded",
+   "error": null
   },
   "cm-yo-04": {
    "status": "done",
