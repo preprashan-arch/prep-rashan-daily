@@ -9109,7 +9109,14 @@
     "posts-2027-01-02/042.part00",
     "posts-2027-01-02/042.part01",
     "posts-2027-01-02/042.part02",
-    "posts-2027-01-02/042.part03"
+    "posts-2027-01-02/042.part03",
+    "posts-2027-01-02/043.part00",
+    "posts-2027-01-02/043.part01",
+    "posts-2027-01-02/043.part02",
+    "posts-2027-01-02/043.part03",
+    "posts-2027-01-02/044.part00",
+    "posts-2027-01-02/044.part01",
+    "posts-2027-01-02/044.part02"
    ],
    "files": [
     {
@@ -9541,9 +9548,30 @@
       "posts-2027-01-02/042.part02",
       "posts-2027-01-02/042.part03"
      ]
+    },
+    {
+     "name": "1335_Monthly-Revision-Mains-Answer-Writing-02-UPSC-Rashan-Monthly-Revision_2.mp4",
+     "size": 316168548,
+     "md5": "08622163943c82b7e43d9174c0894844",
+     "parts": [
+      "posts-2027-01-02/043.part00",
+      "posts-2027-01-02/043.part01",
+      "posts-2027-01-02/043.part02",
+      "posts-2027-01-02/043.part03"
+     ]
+    },
+    {
+     "name": "1335_Monthly-Revision-Mains-Answer-Writing-02-UPSC-Rashan-Monthly-Revision_3.mp4",
+     "size": 284900247,
+     "md5": "82ad3182e7cbc239c059de35bf0a231f",
+     "parts": [
+      "posts-2027-01-02/044.part00",
+      "posts-2027-01-02/044.part01",
+      "posts-2027-01-02/044.part02"
+     ]
     }
    ],
-   "status": "uploading",
+   "status": "uploaded",
    "source": "/home/claude/scratch/one_copy/2027-01-02",
    "uploaded_at": "2027-01-02T16:15+00:00",
    "members": "members/posts-2027-01-02.json",
