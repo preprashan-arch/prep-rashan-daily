@@ -99,16 +99,18 @@
    "error": null
   },
   "c3-yo-73": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
-   "time": "2027-01-02T13:34+05:30",
+   "time": "2027-01-02T13:33+05:30",
    "id": "GM1U6wA7FM4",
    "url": "https://youtu.be/GM1U6wA7FM4",
    "uploaded": "2027-01-02T13:33+05:30",
    "thumb": "set",
    "scheduled": "2027-01-03T06:00+05:30",
    "lang": "hi",
-   "tags_error": "tags still different after the update"
+   "tags_error": "tags still different after the update",
+   "processing": "succeeded",
+   "error": null
   },
   "c3-yo-74": {
    "status": "done",
