@@ -13,16 +13,18 @@
    "tags_error": "tags still different after the update"
   },
   "c3-yo-67": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
-   "time": "2027-01-02T13:34+05:30",
+   "time": "2027-01-02T13:33+05:30",
    "id": "9AWEotwtVTw",
    "url": "https://youtu.be/9AWEotwtVTw",
    "uploaded": "2027-01-02T13:33+05:30",
    "thumb": "set",
    "scheduled": "2027-01-03T06:00+05:30",
    "lang": "hi",
-   "tags": "ok"
+   "tags": "ok",
+   "processing": "succeeded",
+   "error": null
   },
   "c3-yo-68": {
    "status": "done",
@@ -147,16 +149,18 @@
    "tags": "ok"
   },
   "c3-yo-77": {
-   "status": "processing",
+   "status": "done",
    "via": "own",
-   "time": "2027-01-02T13:34+05:30",
+   "time": "2027-01-02T13:33+05:30",
    "id": "JBsjNhPoG0I",
    "url": "https://youtu.be/JBsjNhPoG0I",
    "uploaded": "2027-01-02T13:33+05:30",
    "thumb": "set",
    "scheduled": "2027-01-03T20:55+05:30",
    "lang": "hi",
-   "tags": "ok"
+   "tags": "ok",
+   "processing": "succeeded",
+   "error": null
   },
   "c3-yo-78": {
    "status": "processing",
